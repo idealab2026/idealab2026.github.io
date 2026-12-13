@@ -68982,6 +68982,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5360, 5730)",
+          "characterRange": [
+            5360,
+            5730
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La narración alude a la leva de menores cristianos al describir la formación histórica de los jenízaros."
         }
       ]
     },
@@ -69014,6 +69027,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2370, 2940)",
+          "characterRange": [
+            2370,
+            2940
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El documental presenta la incorporación de Constantinopla como una aspiración de Mehmed II para establecer un nuevo centro imperial."
         }
       ],
       "documentaryReferences": [
@@ -71428,6 +71454,468 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1570",
+      "title": "Fecha de la caída y duración declarada del sitio de 1453",
+      "statement": "La narración fecha la caída el 29 de mayo, de acuerdo con el diario de Barbaro. La duración que anuncia la apertura requiere definir el inicio y compararlo con la fecha de abril que el propio vídeo presenta más adelante.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [300, 1190)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué día marcan las crónicas como inicio de las operaciones, y cuántos días resultan con cada convención de cómputo?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [300, 1190)",
+          "characterRange": [
+            300,
+            1190
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Nicolò Barbaro · diario veneciano de la caída de Constantinopla",
+          "url": "https://fontes.page/texts/venetian-nicolo-barbaro/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1571",
+      "title": "Continuidad romana y función de Constantinopla como capital",
+      "statement": "El guion vincula la antigua Roma con la capital fundada por Constantino. Duración de la sede, continuidad de instituciones y autodenominación permiten reconstruir aspectos diferentes de esa sucesión.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1180, 1650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos registran la forma en que la corte y los habitantes se identificaron en siglos diferentes?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1180, 1650)",
+          "characterRange": [
+            1180,
+            1650
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · periodización de Bizancio y toma y recuperación de Constantinopla",
+          "url": "https://www.metmuseum.org/fr/essays/byzantium-ca-330-1453"
+        }
+      ]
+    },
+    {
+      "id": "idea-1572",
+      "title": "Restauración de Constantinopla y recuperación territorial limitada",
+      "statement": "El vídeo distingue la toma cruzada de 1204 de la recuperación bizantina de 1261. El retorno a la capital dejó a la corte con una base territorial más reducida que la anterior a 1204.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1710, 2380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué territorios, rutas comerciales y fuentes fiscales recuperó la corte y cuáles quedaron fuera?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1710, 2380)",
+          "characterRange": [
+            1710,
+            2380
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · periodización de Bizancio y toma y recuperación de Constantinopla",
+          "url": "https://www.metmuseum.org/fr/essays/byzantium-ca-330-1453"
+        }
+      ]
+    },
+    {
+      "id": "idea-1573",
+      "title": "Tránsito, comercio y soberanía en torno al Bósforo",
+      "statement": "La narración presenta la relación entre el dominio de los estrechos y la presión diplomática sobre Constantinopla. El efecto comercial del control debe reconstruirse con autorizaciones, incidentes y registros de los puertos.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2440, 3420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos muestran cómo cambió la circulación de mercancías y embajadas antes de la toma?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2440, 3420)",
+          "characterRange": [
+            2440,
+            3420
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1574",
+      "title": "Ayuda discutida, ayuda recibida y pluralidad de contingentes",
+      "statement": "La narración distingue la ayuda debatida en el exterior de los grupos que llegaron a combatir. El diario de Barbaro registra la perspectiva veneciana y las expectativas acerca de una flota.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3480, 4600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actores prometieron ayuda, cuáles la enviaron y cómo se pueden cotejar sus recuentos?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3480, 4600)",
+          "characterRange": [
+            3480,
+            4600
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Nicolò Barbaro · diario veneciano de la caída de Constantinopla",
+          "url": "https://fontes.page/texts/venetian-nicolo-barbaro/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1575",
+      "title": "Recuentos incompatibles de participantes en 1453",
+      "statement": "El guion expone recuentos divergentes y propone uno que suma soldados, reclutas y aliados. La comparación requiere identificar qué fechas y categorías cuenta cada autor y de qué testimonios depende.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4650, 6270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué listas permiten separar combatientes, tripulaciones, no combatientes y estimaciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4650, 6270)",
+          "characterRange": [
+            4650,
+            6270
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Institute of Historical Research · reseña y respuesta sobre los trabajos de Philippides y Hanak",
+          "url": "https://reviews.history.ac.uk/review/1101/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1576",
+      "title": "Infraestructura defensiva conservada y fases de construcción",
+      "statement": "El relato trata el conjunto de murallas como infraestructura heredada de la Antigüedad tardía. Distinguir las fases del monumento, sus reconstrucciones y su estado en 1453 evita trasladar automáticamente una descripción de otra época.",
+      "kind": "concepto",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6860, 8240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de la estructura se datan mediante estudios materiales y cuáles mediante documentación escrita?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6860, 8240)",
+          "characterRange": [
+            6860,
+            8240
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Institute of Historical Research · reseña y respuesta sobre los trabajos de Philippides y Hanak",
+          "url": "https://reviews.history.ac.uk/review/1101/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1577",
+      "title": "Balance local de un episodio y resultado global del sitio",
+      "statement": "La secuencia del vídeo distingue episodios favorables a los defensores de la derrota final. La historia de la toma requiere pesar testimonios y cambios a lo largo del tiempo antes de atribuir la resolución a una sola innovación.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9170, 10510)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué explicaciones aportan la duración, los recursos de ambos bandos y las fases registradas del sitio?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9170, 10510)",
+          "characterRange": [
+            9170,
+            10510
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Nicolò Barbaro · diario veneciano de la caída de Constantinopla",
+          "url": "https://fontes.page/texts/venetian-nicolo-barbaro/"
+        },
+        {
+          "label": "Bryn Mawr Classical Review · análisis de testimonios y problemas historiográficos del sitio",
+          "url": "https://bmcr.brynmawr.edu/2012/2012.03.27/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1578",
+      "title": "Portentos, heroización y versiones del final bizantino",
+      "statement": "El relato incorpora presagios y una lectura dramática del desenlace. La historiografía examina esas escenas también como productos de la memoria y contrasta las tradiciones sobre la muerte de Constantino XI.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11255, 12240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonios son contemporáneos y qué detalles aparecen primero en fuentes derivadas o relatos literarios?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11255, 12240)",
+          "characterRange": [
+            11255,
+            12240
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Bryn Mawr Classical Review · análisis de testimonios y problemas historiográficos del sitio",
+          "url": "https://bmcr.brynmawr.edu/2012/2012.03.27/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1579",
+      "title": "La Kerkoporta y la atribución de una causa única a la caída",
+      "statement": "La narración atribuye parte del desenlace a una puerta menor. La historiografía discute el episodio y su dependencia de un testimonio singular, además de la relación con otros sucesos de la jornada.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11830, 12840)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes independientes confirman el relato y qué aspectos del desenlace pueden establecerse sin asumirlo?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11830, 12840)",
+          "characterRange": [
+            11830,
+            12840
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Institute of Historical Research · reseña y respuesta sobre los trabajos de Philippides y Hanak",
+          "url": "https://reviews.history.ac.uk/review/1101/"
+        },
+        {
+          "label": "Bryn Mawr Classical Review · análisis de testimonios y problemas historiográficos del sitio",
+          "url": "https://bmcr.brynmawr.edu/2012/2012.03.27/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1580",
+      "title": "Experiencias desiguales tras la entrada otomana",
+      "statement": "El guion reúne saqueo, fuga y supuestos acuerdos para algunos barrios. Las reacciones y condiciones de cada grupo requieren cotejar documentación local y relatos de testigos situados en distintos puntos.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12650, 13270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes identifican las condiciones efectivas de un barrio o grupo y qué casos se conocen solo por tradición?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12650, 13270)",
+          "characterRange": [
+            12650,
+            13270
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Nicolò Barbaro · diario veneciano de la caída de Constantinopla",
+          "url": "https://fontes.page/texts/venetian-nicolo-barbaro/"
+        },
+        {
+          "label": "Bryn Mawr Classical Review · análisis de testimonios y problemas historiográficos del sitio",
+          "url": "https://bmcr.brynmawr.edu/2012/2012.03.27/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1581",
+      "title": "Título de césar y legitimación del poder de Mehmed II",
+      "statement": "Academia Play cierra con el título Kayser-i Rum. Çizakça lo vincula a una lectura otomana de continuidad imperial a través de la posesión de Constantinopla. Su reconocimiento puede variar entre comunidades y cancillerías.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F43",
+        "title": "La Caída de Constantinopla",
+        "author": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13240, 13502)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Dónde se atestigua el uso del título y qué actores aceptaron la interpretación que expresaba?",
+      "evidence": [
+        {
+          "sourceId": "F43",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13240, 13502)",
+          "characterRange": [
+            13240,
+            13502
+          ],
+          "speaker": "Academia Play, guion de José Soto Chica y voz de Gonzalo Bans",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Murat Çizakça · el gobierno otomano y la reclamación de continuidad imperial",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-turkey/ottoman-government-and-economic-life/EA20595803D8682BA3821F4FF0C4427F"
         }
       ]
     }
@@ -93347,6 +93835,114 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La oferta y la distribución modifican la exposición antes de medir la demanda.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2388",
+      "from": "idea-1570",
+      "to": "idea-1486",
+      "kind": "ejemplifica",
+      "note": "Una fecha de cierre puede ser firme aunque se discuta el comienzo del periodo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2389",
+      "from": "idea-1571",
+      "to": "idea-1570",
+      "kind": "precisa",
+      "note": "La duración del orden imperial depende del punto de partida y la institución que se siga.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2390",
+      "from": "idea-1572",
+      "to": "idea-1571",
+      "kind": "matiza",
+      "note": "La continuidad de la sede incluye periodos de interrupción y cambios del territorio administrado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2391",
+      "from": "idea-1573",
+      "to": "idea-1504",
+      "kind": "precisa",
+      "note": "Vincula la política de una vía marítima con la autoridad sobre la capital.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2392",
+      "from": "idea-1574",
+      "to": "idea-1573",
+      "kind": "relaciona",
+      "note": "La circulación marítima y la cooperación política inciden en el acceso al exterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2393",
+      "from": "idea-1575",
+      "to": "idea-1574",
+      "kind": "precisa",
+      "note": "Los aportes externos pueden quedar incluidos o excluidos según la definición de cada recuento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2394",
+      "from": "idea-1576",
+      "to": "idea-1572",
+      "kind": "relaciona",
+      "note": "La conservación de la capital reúne un legado material que atravesó cambios de poder.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2395",
+      "from": "idea-1577",
+      "to": "idea-1523",
+      "kind": "ejemplifica",
+      "note": "Un éxito localizado y el resultado del conflicto describen escalas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2396",
+      "from": "idea-1578",
+      "to": "idea-1570",
+      "kind": "matiza",
+      "note": "Una fecha corroborada puede convivir con una escena transmitida por fuentes de distinto valor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2397",
+      "from": "idea-1579",
+      "to": "idea-1577",
+      "kind": "requiere_prueba",
+      "note": "Explicar el sitio por un solo incidente exige corroborar tanto su ocurrencia como su peso causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2398",
+      "from": "idea-1580",
+      "to": "idea-1574",
+      "kind": "relaciona",
+      "note": "La posición y procedencia del observador condicionan los hechos a los que tuvo acceso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2399",
+      "from": "idea-1581",
+      "to": "idea-1571",
+      "kind": "precisa",
+      "note": "Un título reivindicado permite estudiar la continuidad política que se quiso construir.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -96153,6 +96749,44 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 160.477 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan afirmaciones concretas y registran el alcance de cada testimonio. Sigue pendiente el cotejo audiovisual."
+    },
+    "F43": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "85f71069257225fe5dd2f607b5556a2af46a3c60cbdc86ace910e201146c8d45",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 13502,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 4500,
+          "sha256": "c90eaddfdc9e234ab40dfc50bd8e044607edfd4aea1b002d22fa56e888ae8bfd",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Fecha de la caída, antecedentes de Bizancio, restauración de la capital, expansión otomana y auxilio exterior."
+        },
+        {
+          "start": 4500,
+          "end": 9000,
+          "sha256": "7fc3d6d45f9512c3f44c420427c8662d8a3771de4153f67e6b448cae360efaee",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Estimaciones de participantes, composición de los contingentes, infraestructura histórica y comienzo del sitio."
+        },
+        {
+          "start": 9000,
+          "end": 13502,
+          "sha256": "9b2eea70a51b9dd337292fd78913bf80474e15f83fa2ef8c25f1fa50bdce6745",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Incidencias del sitio, discrepancias narrativas del desenlace, efectos sobre la población y legitimación posterior."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 13.502 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan afirmaciones concretas mediante testimonios e historiografía identificables. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
