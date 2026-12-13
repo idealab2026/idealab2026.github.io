@@ -22554,6 +22554,62 @@
         "bookSourceId": "libro-utopia",
         "methodologicalLimits": "La edición de 1637 transmite el libro segundo. El manuscrito II/1087 es un testimonio previo, de datación y atribución estudiadas por la Real Biblioteca."
       }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-fundacion-netscape",
+      "y": 1994.2547945205479,
+      "t": "Se funda la empresa que se convertiría en Netscape",
+      "c": "Acontecimientos",
+      "d": "Marc Andreessen y Jim Clark fundaron Mosaic Communications Corp., posteriormente llamada Netscape Communications. El navegador aparece en el libro como recuerdo temprano de Suleyman del acceso a la web.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1994-04-04",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Computer History Museum · fundación de Mosaic Communications, después Netscape",
+          "url": "https://www.computerhistory.org/tdih/april/4/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-netscape"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la fundación de la empresa. El relato autobiográfico no fija el día en que Suleyman usó el navegador."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-fundacion-deepmind",
+      "y": 2010,
+      "t": "Se funda DeepMind en Londres",
+      "c": "Acontecimientos",
+      "d": "Demis Hassabis, Shane Legg y Mustafa Suleyman fundaron DeepMind en 2010. El capítulo inicial conecta esa experiencia con el objetivo de construir sistemas de inteligencia artificial general y con el problema de gobernarlos.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2010",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Google DeepMind · testimonio de Demis Hassabis sobre la fundación",
+          "url": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-deepmind",
+          "libro-la-ola-que-viene-demis-hassabis",
+          "libro-la-ola-que-viene-shane-legg"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El testimonio institucional confirma el año y los fundadores. Las metas sobre capacidades futuras se recogen como programa de investigación."
+      }
     }
   ]
 }
