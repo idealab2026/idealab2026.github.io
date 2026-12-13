@@ -4467,6 +4467,226 @@
           98862
         ],
         "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "deep-blue",
+        "name": "Deep Blue",
+        "kind": "Computadora",
+        "note": "4. La tecnología de la inteligencia. Sistema ajedrecístico de IBM contrastado con el trabajo posterior de DeepMind en el juego de go.",
+        "characterRange": [
+          110627,
+          110668
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "garri-kasparov",
+        "name": "Garri Kaspárov",
+        "kind": "Persona",
+        "note": "4. La tecnología de la inteligencia. El capítulo utiliza su encuentro con Deep Blue como referencia para la comparación de competencias.",
+        "characterRange": [
+          110670,
+          110720
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "dqn",
+        "name": "DQN",
+        "kind": "Modelo de IA",
+        "note": "4. La tecnología de la inteligencia. Modelo de aprendizaje por refuerzo de DeepMind descrito con el ejemplo de juegos de Atari.",
+        "characterRange": [
+          105852,
+          105896
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "alphago",
+        "name": "AlphaGo",
+        "kind": "Modelo de IA",
+        "note": "4. La tecnología de la inteligencia. Sistema vinculado a la serie de cinco partidas de go celebrada en Seúl en 2016.",
+        "characterRange": [
+          111846,
+          111877
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "lee-sedol",
+        "name": "Lee Sedol",
+        "kind": "Persona",
+        "note": "4. La tecnología de la inteligencia. Competidor humano en el encuentro de go de 2016 descrito por Suleyman.",
+        "characterRange": [
+          111868,
+          111907
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "alexnet",
+        "name": "AlexNet",
+        "kind": "Modelo de IA",
+        "note": "4. La tecnología de la inteligencia. Modelo de visión cuya actuación en ILSVRC-2012 se examina como un salto cuantificable para el aprendizaje profundo.",
+        "characterRange": [
+          124886,
+          124940
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "fei-fei-li",
+        "name": "Fei-Fei Li",
+        "kind": "Persona",
+        "note": "4. La tecnología de la inteligencia. El relato la vincula con ImageNet y la coordinación de un problema común de evaluación en visión.",
+        "characterRange": [
+          127033,
+          127070
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "geoffrey-hinton",
+        "name": "Geoffrey Hinton",
+        "kind": "Persona",
+        "note": "4. La tecnología de la inteligencia. Investigador que firma el trabajo de AlexNet junto con Alex Krizhevsky e Ilya Sutskever.",
+        "characterRange": [
+          126738,
+          126774
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "kind": "Producto",
+        "note": "4. La tecnología de la inteligencia. El producto se presenta como hito de difusión pública de los modelos de lenguaje, con lanzamiento en noviembre de 2022.",
+        "characterRange": [
+          134991,
+          135019
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "transformer",
+        "name": "Transformer",
+        "kind": "Arquitectura de IA",
+        "note": "4. La tecnología de la inteligencia. Arquitectura que el capítulo relaciona con la atención y con la expansión de los modelos de lenguaje.",
+        "characterRange": [
+          138984,
+          139026
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "lamda",
+        "name": "LaMDA",
+        "kind": "Modelo de IA",
+        "note": "4. La tecnología de la inteligencia. Modelo de diálogo de Google que el autor usa para estudiar la atribución de conciencia a una conversación.",
+        "characterRange": [
+          159209,
+          159268
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "alan-turing",
+        "name": "Alan Turing",
+        "kind": "Persona",
+        "note": "4. La tecnología de la inteligencia. Autor del juego de imitación de 1950. El capítulo propone una prueba posterior centrada en la capacidad de actuar.",
+        "characterRange": [
+          171714,
+          171773
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "proyecto-genoma-humano",
+        "name": "Proyecto Genoma Humano",
+        "kind": "Proyecto",
+        "note": "5. La tecnología de la vida. Consorcio internacional utilizado para analizar el desarrollo de la genómica y el cambio en los costes de secuenciar.",
+        "characterRange": [
+          185252,
+          185306
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "rosalind-franklin",
+        "name": "Rosalind Franklin",
+        "kind": "Persona",
+        "note": "5. La tecnología de la vida. Su trabajo está citado en el recorrido histórico por el descubrimiento de la estructura del ADN.",
+        "characterRange": [
+          184139,
+          184174
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "jennifer-doudna",
+        "name": "Jennifer Doudna",
+        "kind": "Persona",
+        "note": "5. La tecnología de la vida. Investigadora vinculada en el texto al trabajo de 2012 y al desarrollo de la edición del genoma.",
+        "characterRange": [
+          187807,
+          187847
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "emmanuelle-charpentier",
+        "name": "Emmanuelle Charpentier",
+        "kind": "Persona",
+        "note": "5. La tecnología de la vida. Investigadora cuyo trabajo en edición del genoma se documenta también mediante el Nobel de Química de 2020.",
+        "characterRange": [
+          187771,
+          187847
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "frances-arnold",
+        "name": "Frances Arnold",
+        "kind": "Persona",
+        "note": "5. La tecnología de la vida. La obra se refiere a sus trabajos en enzimas al explorar usos industriales de la biotecnología.",
+        "characterRange": [
+          202172,
+          202203
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "alphafold",
+        "name": "AlphaFold",
+        "kind": "Modelo de IA",
+        "note": "5. La tecnología de la vida. El ensayo usa sus resultados en predicción de estructuras de proteínas para estudiar la convergencia entre IA y biología.",
+        "characterRange": [
+          208360,
+          208393
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "embl-ebi",
+        "name": "Instituto Europeo de Bioinformática",
+        "kind": "Institución",
+        "note": "5. La tecnología de la vida. Socio institucional en la publicación de predicciones de estructura proteica, según su propia documentación.",
+        "characterRange": [
+          211175,
+          211230
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "casp",
+        "name": "CASP",
+        "kind": "Evaluación científica",
+        "note": "5. La tecnología de la vida. Evaluación comunitaria de predicciones de estructura proteica. Su programa posterior a AlphaFold documenta su continuidad.",
+        "characterRange": [
+          207635,
+          207706
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
       }
     ],
     "canonicalDriveReview": {
@@ -4509,6 +4729,22 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Imprenta otomana, resistencia a la industrialización, contención geopolítica, tratados y medidas ambientales. Los casos con riesgos de seguridad se tratan en términos institucionales."
+        },
+        {
+          "start": 104969,
+          "end": 181272,
+          "sha256": "be936486d4121e95a4c97599dc429e6bc8af506c578ebdf3f4ff4bc0d90b91af",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Deep Blue, DQN, AlphaGo, AlexNet, transformadores, modelos de lenguaje y debates sobre inteligencia general. Se distinguen pruebas acotadas, productos y previsiones del autor."
+        },
+        {
+          "start": 181272,
+          "end": 215836,
+          "sha256": "2c50eb2f0b97ebd965a8428351b779749c5c9fc694c4e450afe91ea6338d2cb3",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Historia de la genómica, aplicaciones terapéuticas, evaluación de estructuras, revisión de afirmaciones y supervisión de edición heredable. El tratamiento de seguridad es de alcance regulatorio."
         }
       ]
     },
@@ -4540,6 +4776,27 @@
         "type": "Demostración",
         "source": "https://group.mercedes-benz.com/company/tradition/founders-pioneers/bertha-benz.html",
         "note": "El archivo histórico documenta el viaje de Bertha Benz en una versión del vehículo en 1888."
+      },
+      {
+        "a": "alphago",
+        "b": "lee-sedol",
+        "type": "Encuentro de go",
+        "source": "https://blog.google/innovation-and-ai/products/what-we-learned-in-seoul-with-alphago/",
+        "note": "El informe contemporáneo de Google documenta la competición de marzo de 2016 en Seúl."
+      },
+      {
+        "a": "geoffrey-hinton",
+        "b": "alexnet",
+        "type": "Investigación",
+        "source": "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf",
+        "note": "El artículo de 2012 identifica a Hinton, Krizhevsky y Sutskever como firmantes."
+      },
+      {
+        "a": "alphafold",
+        "b": "embl-ebi",
+        "type": "Colaboración científica",
+        "source": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million/",
+        "note": "EMBL-EBI documenta la colaboración con DeepMind en la publicación de las predicciones de AlphaFold."
       }
     ]
   },
