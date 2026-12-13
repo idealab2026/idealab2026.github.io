@@ -121245,6 +121245,414 @@ window.IDEALAB_IDEAS_GRAPH = {
           "speaker": "Yuval Noah Harari"
         }
       ]
+    },
+    {
+      "id": "idea-2774",
+      "title": "Desajuste evolutivo y alimentación",
+      "statement": "Harari atribuye la atracción por alimentos densos en energía a condiciones de escasez pasadas. Tratar un mecanismo de selección por hambrunas como explicación establecida simplifica un debate con hipótesis rivales.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "mecanismo",
+      "status": "indeterminada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué observaciones distinguirían la selección por escasez de otras explicaciones?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            90973,
+            91035
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari atribuye la atracción por alimentos densos en energía a condiciones de escasez pasadas. Tratar un mecanismo de selección por hambrunas como explicación establecida simplifica un debate con hipótesis rivales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Speakman · International Journal of Obesity, 2008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18852699/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2775",
+      "title": "Paternidad compartida y variedad de hogares",
+      "statement": "El capítulo confronta dos reconstrucciones universales de la familia preagrícola. El caso barí acredita una práctica cultural de paternidad compartida y admite diversidad de arreglos familiares.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia permitiría discriminar entre hipótesis sobre los hogares antiguos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            92059,
+            92131
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo confronta dos reconstrucciones universales de la familia preagrícola. El caso barí acredita una práctica cultural de paternidad compartida y admite diversidad de arreglos familiares.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Beckerman et al. · Current Anthropology, 1998",
+          "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/204706"
+        }
+      ]
+    },
+    {
+      "id": "idea-2776",
+      "title": "Sesgo de conservación arqueológica",
+      "statement": "El registro favorece materiales duraderos como la piedra. Su frecuencia en los hallazgos puede exagerar su peso en la vida cotidiana frente a materiales orgánicos.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambia en la interpretación cuando un yacimiento conserva madera y fibras?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            94881,
+            95006
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El registro favorece materiales duraderos como la piedra. Su frecuencia en los hallazgos puede exagerar su peso en la vida cotidiana frente a materiales orgánicos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2777",
+      "title": "Límites de la analogía etnográfica",
+      "statement": "Harari señala que la observación de recolectores contemporáneos amplía el conjunto de casos posibles. Ambiente, contacto con otros grupos y diversidad entre comunidades condicionan la extrapolación al pasado.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué variables ambientales e históricas hacen comparables dos sociedades?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            98500,
+            98589
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari señala que la observación de recolectores contemporáneos amplía el conjunto de casos posibles. Ambiente, contacto con otros grupos y diversidad entre comunidades condicionan la extrapolación al pasado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2778",
+      "title": "Perros antes de la expansión agrícola",
+      "statement": "Harari sitúa al perro entre los recolectores anteriores a la agricultura. El ADN antiguo respalda la existencia de perros paleolíticos en Eurasia occidental y acota la cronología de su dispersión.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué distingue la edad de un resto identificado de la del proceso inicial de domesticación?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            103701,
+            103768
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari sitúa al perro entre los recolectores anteriores a la agricultura. El ADN antiguo respalda la existencia de perros paleolíticos en Eurasia occidental y acota la cronología de su dispersión.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Nature · Estudio paleogenómico de perros en Eurasia occidental, 2026",
+          "url": "https://www.nature.com/articles/s41586-026-10170-x"
+        }
+      ]
+    },
+    {
+      "id": "idea-2779",
+      "title": "Pericia individual y conocimiento colectivo",
+      "statement": "El autor distingue un repertorio práctico amplio en cada recolector de un acervo social más amplio distribuido entre muchos especialistas. Usa esa distinción para comparar la dependencia de otros expertos.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Con qué indicadores se pueden comparar pericia individual y conocimiento colectivo?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            111852,
+            111914
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor distingue un repertorio práctico amplio en cada recolector de un acervo social más amplio distribuido entre muchos especialistas. Usa esa distinción para comparar la dependencia de otros expertos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2780",
+      "title": "Cómo medir la opulencia de los recolectores",
+      "statement": "La tesis de la opulencia original depende de cómo se miden la jornada, el trabajo doméstico, la dieta y la salud. El propio capítulo reconoce el efecto de la mortalidad infantil y advierte contra la idealización.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tareas y riesgos han de incluirse para comparar bienestar entre economías?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            119615,
+            119691
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La tesis de la opulencia original depende de cómo se miden la jornada, el trabajo doméstico, la dieta y la salud. El propio capítulo reconoce el efecto de la mortalidad infantil y advierte contra la idealización.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Gurven y Kaplan · Population and Development Review, 2007",
+          "url": "https://doi.org/10.1111/j.1728-4457.2007.00171.x"
+        }
+      ]
+    },
+    {
+      "id": "idea-2781",
+      "title": "Esperanza de vida al nacer y supervivencia adulta",
+      "statement": "La mortalidad temprana reduce la esperanza de vida al nacer aunque una parte de los adultos viva varias décadas más. Estudios de poblaciones contemporáneas permiten contrastar esa distinción demográfica.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambia la comparación al medir años esperados desde una edad adulta dada?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            116425,
+            116497
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La mortalidad temprana reduce la esperanza de vida al nacer aunque una parte de los adultos viva varias décadas más. Estudios de poblaciones contemporáneas permiten contrastar esa distinción demográfica.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Gurven y Kaplan · Population and Development Review, 2007",
+          "url": "https://doi.org/10.1111/j.1728-4457.2007.00171.x"
+        }
+      ]
+    },
+    {
+      "id": "idea-2782",
+      "title": "El significado del arte rupestre queda abierto",
+      "statement": "La escena de Lascaux y las improntas de la Cueva de las Manos documentan producción de imágenes. Una explicación ritual precisa requiere evidencia adicional que permita distinguirla de otras interpretaciones.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué patrones materiales darían apoyo independiente a una lectura ritual?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            128901,
+            128982
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La escena de Lascaux y las improntas de la Cueva de las Manos documentan producción de imágenes. Una explicación ritual precisa requiere evidencia adicional que permita distinguirla de otras interpretaciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Cultura de Francia · Ficha patrimonial de Lascaux",
+          "url": "https://pop.culture.gouv.fr/notice/merimee/PA00082696"
+        },
+        {
+          "label": "UNESCO · Cueva de las Manos, Río Pinturas",
+          "url": "https://whc.unesco.org/en/list/936"
+        }
+      ]
+    },
+    {
+      "id": "idea-2783",
+      "title": "Ajuar funerario como indicio de diferenciación",
+      "statement": "Harari ofrece varias interpretaciones del ajuar de Sungir. El tratamiento diferencial está documentado. Inferir herencia política o rango en vida requiere contrastar parentesco, contexto y prácticas funerarias.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencias distinguirían la posición social del tratamiento otorgado en el entierro?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            133827,
+            133874
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari ofrece varias interpretaciones del ajuar de Sungir. El tratamiento diferencial está documentado. Inferir herencia política o rango en vida requiere contrastar parentesco, contexto y prácticas funerarias.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Trinkaus y Buzhilova · Antiquity, 2018",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/diversity-and-differential-disposal-of-the-dead-at-sunghir/B7672FB594E94A505A35E10C869F3808"
+        },
+        {
+          "label": "Sikora et al. · Science, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28982795/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2784",
+      "title": "Violencia prehistórica y representatividad de un cementerio",
+      "statement": "La frecuencia de traumatismos observados depende de la conservación, la muestra funeraria y el criterio de identificación. La revisión de Jebel Sahaba apoya episodios repetidos en ese lugar.",
+      "domain": "Sociedades cazadoras-recolectoras",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué se necesita para estimar la incidencia de violencia de una población a partir de sus observaciones funerarias?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "characterRange": [
+            140246,
+            140323
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La frecuencia de traumatismos observados depende de la conservación, la muestra funeraria y el criterio de identificación. La revisión de Jebel Sahaba apoya episodios repetidos en ese lugar.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Crevecoeur et al. · Scientific Reports, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34045477/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -153862,6 +154270,46 @@ window.IDEALAB_IDEAS_GRAPH = {
       "kind": "requiere_prueba",
       "note": "Determinar que hubo traslado no identifica comercio ni permite inferir automáticamente la convención que habría coordinado a los agentes.",
       "evidence": []
+    },
+    {
+      "id": "r-3578",
+      "from": "idea-2775",
+      "to": "idea-2777",
+      "kind": "ejemplifica",
+      "note": "La práctica barí aporta una posibilidad observada. La distancia temporal y las condiciones locales limitan su extrapolación.",
+      "evidence": []
+    },
+    {
+      "id": "r-3579",
+      "from": "idea-2776",
+      "to": "idea-2782",
+      "kind": "relaciona",
+      "note": "Los objetos que sobreviven caracterizan parte del repertorio material. Los significados que se transmitían por otras vías resultan más difíciles de recuperar.",
+      "evidence": []
+    },
+    {
+      "id": "r-3580",
+      "from": "idea-2781",
+      "to": "idea-2780",
+      "kind": "matiza",
+      "note": "Condicionar la esperanza de vida a alcanzar la edad adulta permite evaluar un aspecto del bienestar que el promedio al nacer mezcla con la mortalidad infantil.",
+      "evidence": []
+    },
+    {
+      "id": "r-3581",
+      "from": "idea-2783",
+      "to": "idea-2784",
+      "kind": "relaciona",
+      "note": "Ambas inferencias dependen de qué personas fueron enterradas en un lugar y de qué rasgos conservan sus restos.",
+      "evidence": []
+    },
+    {
+      "id": "r-3582",
+      "from": "idea-2779",
+      "to": "idea-2772",
+      "kind": "relaciona",
+      "note": "El aprendizaje de técnicas amplía el conocimiento acumulado de un grupo a través de la transmisión cultural.",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -159548,6 +159996,14 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
           "findings": "Lenguaje, cooperación, límites reputacionales, personalidad jurídica y transmisión cultural."
+        },
+        {
+          "start": 87703,
+          "end": 144313,
+          "sha256": "40d2bd928f38e06378672f709a1aba74f689d553bdd73c036de220b7131bb834",
+          "readAt": "2026-12-13",
+          "method": "Lectura del texto disponible, devuelto por el Drive institucional con hash verificado.",
+          "findings": "Variabilidad cultural, sesgo de preservación, analogía etnográfica, longevidad, domesticación y límites de inferencia funeraria."
         }
       ]
     },

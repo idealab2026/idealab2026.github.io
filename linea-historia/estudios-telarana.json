@@ -19647,6 +19647,118 @@
         "bookSourceId": "libro-sapiens",
         "methodologicalLimits": "La ficha documenta la creación de la sociedad de 1896. La analogía institucional es una interpretación del libro."
       }
+    },
+    {
+      "id": "study-libro-sapiens-descubrimiento-lascaux",
+      "y": 1940.6967213114754,
+      "t": "Descubrimiento de la cueva de Lascaux",
+      "c": "Acontecimientos",
+      "d": "El Ministerio de Cultura de Francia registra el descubrimiento de la cueva decorada de Lascaux en septiembre de 1940. Sapiens menciona la escena del Pozo para discutir la interpretación de la pintura paleolítica.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1940-09-12",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Ministerio de Cultura de Francia · Ficha patrimonial de Lascaux",
+          "url": "https://pop.culture.gouv.fr/notice/merimee/PA00082696"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens",
+          "libro-sapiens-lascaux"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde al descubrimiento moderno. La intención de la escena prehistórica admite varias lecturas."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-genomas-sungir",
+      "y": 2017.8383561643836,
+      "t": "Publicación en Science del análisis genómico de Sungir",
+      "c": "Acontecimientos",
+      "d": "El estudio comparó genomas de individuos del yacimiento paleolítico de Sungir. Los investigadores observaron parentesco cercano limitado en la muestra y discutieron sus implicaciones para las redes sociales del Paleolítico superior.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-11-03",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Sikora et al. · Science, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28982795/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens",
+          "libro-sapiens-sungir"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha es la del número de Science. El estudio apareció primero en línea el 5 de octubre de 2017."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-revision-jebel-sahaba",
+      "y": 2021.4,
+      "t": "Reanálisis del cementerio paleolítico de Jebel Sahaba",
+      "c": "Acontecimientos",
+      "d": "La revisión de los restos del cementerio del valle del Nilo identificó lesiones cicatrizadas y sin cicatrizar. La distribución ofreció a sus autores evidencia de episodios de violencia interpersonal repetidos.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2021-05-27",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Crevecoeur et al. · Scientific Reports, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34045477/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens",
+          "libro-sapiens-jebel-sahaba"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde a la publicación. El cementerio documenta un caso local y la selección funeraria condiciona la comparación."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-genomas-perros-paleoliticos",
+      "y": 2026.227397260274,
+      "t": "Publicación de genomas de perros paleolíticos de Eurasia occidental",
+      "c": "Acontecimientos",
+      "d": "Nature publicó un estudio de ADN antiguo que identificó perros en Eurasia occidental durante el Paleolítico. Entre sus muestras figura un canino de Pınarbaşı, en Anatolia, de hace aproximadamente 15.800 años.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2026-03-25",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Nature · Estudio paleogenómico de perros en Eurasia occidental, 2026",
+          "url": "https://www.nature.com/articles/s41586-026-10170-x"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens",
+          "libro-sapiens-perro"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde a la publicación. La antigüedad de las muestras acota la distribución conocida de perros tempranos."
+      }
     }
   ]
 }
