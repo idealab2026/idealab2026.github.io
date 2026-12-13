@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08",
-  "scope": "Registro de 77 entradas, 74 fuentes distintas y tres referencias duplicadas. F77 incorpora una transcripción manual en Google Docs, lectura textual íntegra de 865 segmentos en cuatro lotes auditados y contraste documental. Audio y QA editorial integral pendientes. La web no publica esta tabla ni el texto completo de los documentos.",
-  "total": 82,
+  "updatedAt": "2026-12-13",
+  "scope": "83 entradas audiovisuales y documentales; 80 fuentes distintas y tres referencias duplicadas. F92 conserva en Drive institucional la transcripción automática íntegra mostrada por YouTube (638 segmentos), sin cotejo del audio ni revisión de afirmaciones. El registro privado y el texto no se publican en la web.",
+  "total": 83,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 76,
+    "inReview": 77,
     "notStarted": 3,
-    "pending": 79,
+    "pending": 80,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 79
+    "uniqueSources": 80
   },
   "reviewed": [
     {
@@ -11865,6 +11865,24 @@
           }
         ]
       }
+    },
+    {
+      "order": 92,
+      "videoId": "gfoj5hBq-Rs",
+      "title": "LO QUE VIENE CON TRUMP CAMBIARÁ el MUNDO: ESTOS SON SUS PLANES | César Vidal #169",
+      "sourceUrl": "https://www.youtube.com/watch?v=gfoj5hBq-Rs",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Roberto Vaquero",
+        "César Vidal"
+      ],
+      "lastUpdated": "2026-12-13",
+      "qualityNotes": "638 segmentos con marcas de inicio recuperados directamente del panel de transcripción de YouTube y leídos de vuelta del Doc privado institucional. No se ha cotejado el audio, las voces, los nombres ni las alegaciones políticas. Las cifras y afirmaciones del episodio no son hechos verificados."
     }
   ],
   "timeline": {
@@ -12956,7 +12974,7 @@
   },
   "sourceCatalog": {
     "provenance": "TSV NotebookLM del 09/11/2026 + fuentes remitidas por el usuario, cinco nuevas el 13/11/2026; títulos de estas cinco por verificar.",
-    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026.",
+    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026.",
     "entries": [
       {
         "order": 1,
@@ -33343,6 +33361,71 @@
               "findings": "Opiniones sobre Trump, Israel, flotilla, bases de EEUU y rivales; no deben convertirse en acciones de gobierno."
             }
           ]
+        }
+      },
+      {
+        "order": 92,
+        "notebook": null,
+        "title": "LO QUE VIENE CON TRUMP CAMBIARÁ el MUNDO: ESTOS SON SUS PLANES | César Vidal #169",
+        "sourceUrl": "https://www.youtube.com/watch?v=gfoj5hBq-Rs",
+        "originalUrl": "https://www.youtube.com/watch?v=gfoj5hBq-Rs",
+        "videoId": "gfoj5hBq-Rs",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "en_revision",
+        "reviewComplete": false,
+        "episodeDurationSeconds": 5031,
+        "tracking": {
+          "initiated": true,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": true,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-13",
+          "driveReadbackVerified": true,
+          "transcriptCharactersReadBack": 81216,
+          "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
+          "timecodedTranscriptSegments": 638,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "1d1aabdb0972b24d6d00c25c4133c80e20b4babdb196833cbda6f4d754fb83af"
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "transcripcion_recuperada_sin_analisis",
+          "readyForDeepReview": true,
+          "confidence": "texto_automatico_de_youtube_sin_cotejo_de_audio",
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 638
+          },
+          "nextAction": "Cotejar audio y nombres, revisar atribución de voces, contrastar las alegaciones con fuentes independientes y realizar QA editorial antes de elevar la cobertura analítica."
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "1d1aabdb0972b24d6d00c25c4133c80e20b4babdb196833cbda6f4d754fb83af",
+          "unit": "caption_segments",
+          "totalUnits": 638,
+          "readbackVerified": true,
+          "lastRead": "2026-12-13",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "ee0be9ef4e0ae2a4015d67d09dec962b7ac3b8aaecef13cea11112b7188477da",
+            "checkedAt": "2026-12-13",
+            "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los 638 segmentos capturados del panel visible de YouTube. El lote documenta integridad de ingestión, no análisis semántico ni cotejo de audio.",
+            "result": "Transcripción automática íntegra recuperada; lectura analítica, voces, nombres, cifras y afirmaciones pendientes de revisar."
+          }
         }
       }
     ]
