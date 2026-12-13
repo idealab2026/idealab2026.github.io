@@ -1849,6 +1849,204 @@
           58632
         ],
         "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "ana-orantes",
+        "name": "Ana Orantes",
+        "kind": "Persona",
+        "note": "II. La ley que lo cambió todo · Parte I. Su testimonio público y su asesinato en 1997 son referencias centrales del capítulo al estudiar la visibilidad de la violencia en la pareja.",
+        "characterRange": [
+          77830,
+          77862
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "canal-sur",
+        "name": "Canal Sur Televisión",
+        "kind": "Institución",
+        "note": "II. La ley que lo cambió todo · Parte I. El archivo de la televisión andaluza conserva la intervención pública que comenta el autor.",
+        "characterRange": [
+          82066,
+          82105
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "iciar-bollain",
+        "name": "Icíar Bollaín",
+        "kind": "Persona",
+        "note": "II. La ley que lo cambió todo · Parte I. Soto Ivars analiza el tratamiento de la violencia en la pareja en una película dirigida por Bollaín.",
+        "characterRange": [
+          75616,
+          75646
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "te-doy-mis-ojos",
+        "name": "Te doy mis ojos",
+        "kind": "Obra",
+        "note": "II. La ley que lo cambió todo · Parte I. La película de 2003 sirve al ensayo como ejemplo de representación pública del maltrato.",
+        "characterRange": [
+          75639,
+          75662
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "beijing-1995",
+        "name": "Cuarta Conferencia Mundial sobre la Mujer",
+        "kind": "Conferencia",
+        "note": "II. La ley que lo cambió todo · Parte I. El autor relaciona la plataforma de 1995 con el lenguaje del posterior debate español.",
+        "characterRange": [
+          88006,
+          88052
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "ley-organica-14-1999",
+        "name": "Ley Orgánica 14/1999",
+        "kind": "Documento",
+        "note": "II. La ley que lo cambió todo · Parte I. El capítulo incluye la reforma de 1999 entre las medidas adoptadas antes de la Ley Orgánica 1/2004.",
+        "characterRange": [
+          86005,
+          86062
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "congreso-diputados",
+        "name": "Congreso de los Diputados",
+        "kind": "Institución",
+        "note": "II. La ley que lo cambió todo · Parte I. El ensayo sigue varias sesiones parlamentarias dedicadas a las propuestas legislativas y al proyecto aprobado en 2004.",
+        "characterRange": [
+          115830,
+          115871
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "tribunal-constitucional-es",
+        "name": "Tribunal Constitucional de España",
+        "kind": "Institución",
+        "note": "II. La ley que lo cambió todo · Parte II. El autor disputa el razonamiento adoptado al examinar el artículo 153.1 del Código Penal.",
+        "characterRange": [
+          147023,
+          147062
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "stc-59-2008",
+        "name": "Sentencia 59/2008 del Tribunal Constitucional",
+        "kind": "Documento",
+        "note": "II. La ley que lo cambió todo · Parte II. La resolución desestima la cuestión de inconstitucionalidad sobre el artículo 153.1 e incorpora votos particulares.",
+        "characterRange": [
+          147023,
+          147062
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "tribunal-supremo-es",
+        "name": "Tribunal Supremo de España",
+        "kind": "Institución",
+        "note": "II. La ley que lo cambió todo · Parte II. El capítulo cita la interpretación de la Sala de lo Penal en un supuesto de agresiones mutuas en la pareja.",
+        "characterRange": [
+          135955,
+          136010
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "sts-677-2018",
+        "name": "Sentencia 677/2018 del Tribunal Supremo",
+        "kind": "Documento",
+        "note": "II. La ley que lo cambió todo · Parte II. El número de resolución es 677/2018 y 4353/2018 corresponde a su identificador ROJ.",
+        "characterRange": [
+          136129,
+          136161
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "tjue",
+        "name": "Tribunal de Justicia de la Unión Europea",
+        "kind": "Institución",
+        "note": "II. La ley que lo cambió todo · Parte II. El ensayo se refiere a sus decisiones sobre el complemento de pensión regulado en España.",
+        "characterRange": [
+          167448,
+          167511
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "ley-catalana-5-2008",
+        "name": "Ley catalana 5/2008",
+        "kind": "Documento",
+        "note": "II. La ley que lo cambió todo · Parte II. El ensayo cita esta norma autonómica como parte de su recorrido por diferentes instrumentos legislativos.",
+        "characterRange": [
+          158390,
+          158454
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "real-decreto-ley-9-2018",
+        "name": "Real Decreto-ley 9/2018",
+        "kind": "Documento",
+        "note": "III. Lo que no existe. La norma modificó el artículo 23 de la Ley Orgánica 1/2004 y amplió los medios de acreditación de las situaciones de violencia de género.",
+        "characterRange": [
+          175930,
+          176014
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "acuerdo-acreditacion-2021",
+        "name": "Acuerdo sobre acreditación de las situaciones de violencia de género de 2021",
+        "kind": "Documento",
+        "note": "III. Lo que no existe. La resolución publica un procedimiento común de solicitud, valoración profesional y emisión de la acreditación administrativa.",
+        "characterRange": [
+          176707,
+          176786
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "fiscalia-general-estado",
+        "name": "Fiscalía General del Estado",
+        "kind": "Institución",
+        "note": "III. Lo que no existe. El capítulo discute los criterios de seguimiento de procedimientos y la presentación de estadísticas en las memorias de la Fiscalía.",
+        "characterRange": [
+          208039,
+          208084
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "codigo-civil-es",
+        "name": "Código Civil español",
+        "kind": "Documento",
+        "note": "III. Lo que no existe. El capítulo vincula el trámite de divorcio, las decisiones sobre guarda y custodia y la interacción entre procesos.",
+        "characterRange": [
+          244845,
+          244898
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "lo-10-2022",
+        "name": "Ley Orgánica 10/2022",
+        "kind": "Documento",
+        "note": "III. Lo que no existe. El ensayo compara su ámbito con el de la legislación sobre violencia en la pareja.",
+        "characterRange": [
+          185770,
+          185810
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
       }
     ],
     "canonicalDriveReview": {
@@ -1875,6 +2073,30 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Nicholas Shackel, Montserrat Comas, el Defensor del Pueblo, el Ministerio del Interior, el INE y el plan de 1998."
+        },
+        {
+          "start": 63303,
+          "end": 120877,
+          "sha256": "eae04e12c416475167fd97061db793d7adc8ba941fbd390c2edfad8cc067af6a",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Ana Orantes, Canal Sur, Icíar Bollaín, Te doy mis ojos, la Conferencia de Beijing, la reforma penal de 1999 y el Congreso."
+        },
+        {
+          "start": 120877,
+          "end": 171184,
+          "sha256": "335173a95dea6f237c7453af56d3b575891e97849439b64dd5e29e0d2ce92111",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. Se coteja y cuenta una sola vez el tramo repetido entre las dos partes del capítulo II.",
+          "findings": "Tribunal Constitucional, Tribunal Supremo, resoluciones de 2008 y 2018, TJUE y Ley catalana 5/2008."
+        },
+        {
+          "start": 171184,
+          "end": 259958,
+          "sha256": "b663f67dd57237f63fd8378f44a36ec1e9185696d1fae9a9264b228aa3f3c7fc",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Real Decreto-ley 9/2018, acuerdo de acreditación de 2021, Fiscalía General del Estado, Código Civil y Ley Orgánica 10/2022."
         }
       ],
       "appendices": {
@@ -1926,6 +2148,34 @@
         "type": "Autoría documentada",
         "source": "https://www.planetadelibros.com/libro-hombres-los-odio/324498",
         "note": "La editorial atribuye el ensayo Hombres, los odio a Pauline Harmange."
+      },
+      {
+        "a": "iciar-bollain",
+        "b": "te-doy-mis-ojos",
+        "type": "Dirección documentada",
+        "source": "https://www.cultura.gob.es/dam/jcr%3Adbfc58e4-584f-4d6f-b816-9c93806f355a/21-pelestrenadas2003.pdf",
+        "note": "El registro anual del ICAA atribuye la dirección de la película a Icíar Bollaín."
+      },
+      {
+        "a": "ana-orantes",
+        "b": "canal-sur",
+        "type": "Testimonio audiovisual documentado",
+        "source": "https://blogs.canalsur.es/documentacionyarchivo/ana-orantes-relata-los-malos-tratos-sufridos-durante-40-anos/",
+        "note": "El archivo de la televisión andaluza conserva la entrevista pública de Ana Orantes."
+      },
+      {
+        "a": "tribunal-constitucional-es",
+        "b": "stc-59-2008",
+        "type": "Resolución documentada",
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2008-9606",
+        "note": "El BOE registra la sentencia del Pleno del Tribunal Constitucional."
+      },
+      {
+        "a": "tribunal-supremo-es",
+        "b": "sts-677-2018",
+        "type": "Resolución documentada",
+        "source": "https://www.uc3m.es/igualdad/media/igualdad/doc/archivo/doc_pleno-2018/sts-pleno-20-12-2018.pdf",
+        "note": "La copia del CENDOJ identifica a la Sala de lo Penal como órgano que dicta la resolución."
       }
     ]
   },

@@ -125502,6 +125502,883 @@ window.IDEALAB_IDEAS_GRAPH = {
           "url": "https://www.defensordelpueblo.es/informe-monografico/la-violencia-domestica-contra-las-mujeres-1998/"
         }
       ]
+    },
+    {
+      "id": "idea-2889",
+      "title": "El precepto penal de 1944 dejó de regir en 1963",
+      "statement": "El capítulo sitúa el final de la vigencia del precepto que atenuaba el castigo por uxoricidio en 1967. La reconstrucción histórica de la Revista del Ministerio Fiscal lo sitúa entre 1944 y 1963, año del texto revisado del Código Penal.",
+      "domain": "Historia de la protección y debate legislativo",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos permiten fechar la desaparición de un precepto con independencia de posteriores reformas del Código Penal?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte I",
+          "characterRange": [
+            64321,
+            64359
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo sitúa el final de la vigencia del precepto que atenuaba el castigo por uxoricidio en 1967. La reconstrucción histórica de la Revista del Ministerio Fiscal lo sitúa entre 1944 y 1963, año del texto revisado del Código Penal.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Texto revisado del Código Penal de 1963",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1963-7722"
+        },
+        {
+          "label": "Revista del Ministerio Fiscal · Cuarenta años de Constitución",
+          "url": "https://www.fiscal.es/documents/20142/99352/Revista%2Bdel%2BMinisterio%2BFiscal%2C%2Ba%C3%B1o%2B2018%2C%2Bn%C3%BAmero%2Bespecial.%2BCuarenta%2Ba%C3%B1os%2Bde%2BConstituci%C3%B3n%2BEspa%C3%B1ola/4a03cd1b-d177-060d-8b1d-096d35a25383?t=1739360535069"
+        }
+      ]
+    },
+    {
+      "id": "idea-2890",
+      "title": "La atención mediática puede cambiar la agenda pública",
+      "statement": "El capítulo reconstruye la secuencia entre el testimonio de Ana Orantes, su asesinato y posteriores medidas de protección. El archivo acredita el testimonio y su difusión. Atribuir cambios legales a un solo antecedente requeriría reconstruir debates, campañas e iniciativas previas.",
+      "domain": "Historia de la protección y debate legislativo",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos mostrarían si la atención al caso modificó una iniciativa ya en marcha o abrió otra nueva?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte I",
+          "characterRange": [
+            78178,
+            78229
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo reconstruye la secuencia entre el testimonio de Ana Orantes, su asesinato y posteriores medidas de protección. El archivo acredita el testimonio y su difusión. Atribuir cambios legales a un solo antecedente requeriría reconstruir debates, campañas e iniciativas previas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Archivo de Canal Sur · Testimonio de Ana Orantes",
+          "url": "https://blogs.canalsur.es/documentacionyarchivo/ana-orantes-relata-los-malos-tratos-sufridos-durante-40-anos/"
+        },
+        {
+          "label": "La Moncloa · Referencia del Consejo de Ministros de 30 de abril de 1998",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/1998/c3004980.aspx"
+        }
+      ]
+    },
+    {
+      "id": "idea-2891",
+      "title": "La protección legislativa frente a los malos tratos tuvo varias etapas",
+      "statement": "El Consejo de Ministros aprobó un plan en 1998. La Ley Orgánica 14/1999 modificó el tratamiento penal y procesal de los malos tratos, incluida la violencia psíquica habitual. La ley integral de 2004 incorporó otros instrumentos y otra delimitación.",
+      "domain": "Historia de la protección y debate legislativo",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué medidas nuevas introduce cada documento y cuáles desarrolla a partir de normas previas?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte I",
+          "characterRange": [
+            85987,
+            86030
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El Consejo de Ministros aprobó un plan en 1998. La Ley Orgánica 14/1999 modificó el tratamiento penal y procesal de los malos tratos, incluida la violencia psíquica habitual. La ley integral de 2004 incorporó otros instrumentos y otra delimitación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "La Moncloa · Referencia del Consejo de Ministros de 30 de abril de 1998",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/1998/c3004980.aspx"
+        },
+        {
+          "label": "BOE · Ley Orgánica 14/1999 de protección a las víctimas de malos tratos",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-12907"
+        },
+        {
+          "label": "BOE · Ley Orgánica 1/2004",
+          "url": "https://www.boe.es/eli/es/lo/2004/12/28/1"
+        }
+      ]
+    },
+    {
+      "id": "idea-2892",
+      "title": "Distinguir un marco internacional de su incorporación al derecho nacional",
+      "statement": "El ensayo asocia parte del vocabulario usado en España con la Plataforma de Beijing. Los documentos internacionales y el expediente parlamentario permiten comparar formulaciones. Una semejanza textual deja abierta la evidencia necesaria para establecer una vía de influencia.",
+      "domain": "Historia de la protección y debate legislativo",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué actas o referencias legislativas permiten seguir un concepto desde la conferencia hasta la ley?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte I",
+          "characterRange": [
+            93275,
+            93298
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo asocia parte del vocabulario usado en España con la Plataforma de Beijing. Los documentos internacionales y el expediente parlamentario permiten comparar formulaciones. Una semejanza textual deja abierta la evidencia necesaria para establecer una vía de influencia.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Cuarta Conferencia Mundial sobre la Mujer",
+          "url": "https://www.un.org/es/conferences/women/beijing1995"
+        },
+        {
+          "label": "Congreso de los Diputados · Tramitación del proyecto de ley integral",
+          "url": "https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=121%2F000002&_iniciativas_legislatura=VIII&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas"
+        }
+      ]
+    },
+    {
+      "id": "idea-2893",
+      "title": "El Congreso aprobó el proyecto por 320 votos en octubre de 2004",
+      "statement": "El Diario de Sesiones recoge 320 votos favorables el 7 de octubre. La ficha de tramitación documenta el posterior paso por el Senado y la vuelta al Congreso en diciembre.",
+      "domain": "Historia de la protección y debate legislativo",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué decisiones del trámite corresponden a votación de conjunto, resolución de enmiendas y publicación?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte I",
+          "characterRange": [
+            115872,
+            115918
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El Diario de Sesiones recoge 320 votos favorables el 7 de octubre. La ficha de tramitación documenta el posterior paso por el Senado y la vuelta al Congreso en diciembre.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Congreso de los Diputados · Votación de 7 de octubre de 2004",
+          "url": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=%28CDP200410070039.CODI.%29&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones"
+        },
+        {
+          "label": "Congreso de los Diputados · Tramitación del proyecto de ley integral",
+          "url": "https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=121%2F000002&_iniciativas_legislatura=VIII&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas"
+        }
+      ]
+    },
+    {
+      "id": "idea-2894",
+      "title": "¿Qué hechos justifican un trato penal diferenciado?",
+      "statement": "El autor cuestiona cómo se delimita el tipo y utiliza analogías para defender un modelo centrado en la conducta. El análisis documental exige distinguir el texto aprobado, su finalidad y las resoluciones que han examinado su aplicación.",
+      "domain": "Historia de la protección y debate legislativo",
+      "kind": "concepto",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué elementos del tipo y qué razonamiento judicial permiten evaluar ese debate en un artículo concreto?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte I",
+          "characterRange": [
+            104861,
+            104939
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor cuestiona cómo se delimita el tipo y utiliza analogías para defender un modelo centrado en la conducta. El análisis documental exige distinguir el texto aprobado, su finalidad y las resoluciones que han examinado su aplicación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 1/2004",
+          "url": "https://www.boe.es/eli/es/lo/2004/12/28/1"
+        },
+        {
+          "label": "Congreso de los Diputados · Tramitación del proyecto de ley integral",
+          "url": "https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=121%2F000002&_iniciativas_legislatura=VIII&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas"
+        }
+      ]
+    },
+    {
+      "id": "idea-2895",
+      "title": "El Constitucional examinó el artículo 153.1 en una cuestión concreta",
+      "statement": "La STC 59/2008 desestimó la cuestión sobre igualdad y culpabilidad relativa al artículo 153.1. La mayoría fundamentó el trato en la finalidad protectora y la mayor lesividad que apreció en el contexto definido. Los votos particulares recogen otros razonamientos.",
+      "domain": "Jurisprudencia y diseño de prestaciones",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué argumentos corresponden a la decisión mayoritaria y cuáles a los votos particulares?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte II",
+          "characterRange": [
+            132285,
+            132335
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La STC 59/2008 desestimó la cuestión sobre igualdad y culpabilidad relativa al artículo 153.1. La mayoría fundamentó el trato en la finalidad protectora y la mayor lesividad que apreció en el contexto definido. Los votos particulares recogen otros razonamientos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Sentencia del Tribunal Constitucional 59/2008",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2008-9606"
+        }
+      ]
+    },
+    {
+      "id": "idea-2896",
+      "title": "La sentencia de 2018 distingue el dolo de la agresión de un propósito adicional de dominio",
+      "statement": "La Sala de lo Penal examinó una agresión mutua en la pareja y concluyó que el artículo 153 no exige acreditar un ánimo específico de dominación adicional al dolo. La prueba de los hechos y de los elementos del delito se mantiene en el análisis del caso.",
+      "domain": "Jurisprudencia y diseño de prestaciones",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué elementos del tipo y qué hechos probados delimitaron el razonamiento de la sentencia?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte II",
+          "characterRange": [
+            136463,
+            136515
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La Sala de lo Penal examinó una agresión mutua en la pareja y concluyó que el artículo 153 no exige acreditar un ánimo específico de dominación adicional al dolo. La prueba de los hechos y de los elementos del delito se mantiene en el análisis del caso.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "CENDOJ · Sentencia del Tribunal Supremo 677/2018, copia de la UC3M",
+          "url": "https://www.uc3m.es/igualdad/media/igualdad/doc/archivo/doc_pleno-2018/sts-pleno-20-12-2018.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2897",
+      "title": "Comparar penas exige citar el artículo, la versión y los supuestos",
+      "statement": "El capítulo incluye una tabla comparativa fechada en abril de 2023. Las variantes del artículo 153 y otras disposiciones tienen elementos de aplicación propios. La competencia del órgano, el tipo aplicado y la pena acordada son cuestiones distintas.",
+      "domain": "Jurisprudencia y diseño de prestaciones",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la diferencia corresponde a la redacción del tipo y qué parte depende de las circunstancias acreditadas?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte II",
+          "characterRange": [
+            148399,
+            148440
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo incluye una tabla comparativa fechada en abril de 2023. Las variantes del artículo 153 y otras disposiciones tienen elementos de aplicación propios. La competencia del órgano, el tipo aplicado y la pena acordada son cuestiones distintas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 1/2004",
+          "url": "https://www.boe.es/eli/es/lo/2004/12/28/1"
+        },
+        {
+          "label": "BOE · Sentencia del Tribunal Constitucional 59/2008",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2008-9606"
+        },
+        {
+          "label": "CENDOJ · Sentencia del Tribunal Supremo 677/2018, copia de la UC3M",
+          "url": "https://www.uc3m.es/igualdad/media/igualdad/doc/archivo/doc_pleno-2018/sts-pleno-20-12-2018.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2898",
+      "title": "La evaluación de medidas de acción positiva requiere comprobar su convocatoria y resultados",
+      "statement": "Soto Ivars propone evaluar el alcance y duración de ayudas con criterios de sexo o infrarrepresentación. Las bases de cada programa determinan quién puede participar. Para establecer su efecto hace falta observar resultados y solicitantes comparables.",
+      "domain": "Jurisprudencia y diseño de prestaciones",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evaluación y qué criterio de revisión prevé cada medida en los documentos que la regulan?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte II",
+          "characterRange": [
+            169277,
+            169305
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Soto Ivars propone evaluar el alcance y duración de ayudas con criterios de sexo o infrarrepresentación. Las bases de cada programa determinan quién puede participar. Para establecer su efecto hace falta observar resultados y solicitantes comparables.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte II",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2899",
+      "title": "La segunda sentencia sobre el complemento de pensión se dictó en 2025",
+      "statement": "El autor fecha en 2023 la segunda decisión europea que cita. En 2023 se remitieron las cuestiones prejudiciales. La resolución de los asuntos acumulados se dictó en mayo de 2025. La sentencia de 2019 examinó la versión anterior del complemento.",
+      "domain": "Jurisprudencia y diseño de prestaciones",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué norma, versión y etapa procesal corresponde a cada resolución europea?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "II. La ley que lo cambió todo · Parte II",
+          "characterRange": [
+            167915,
+            167938
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor fecha en 2023 la segunda decisión europea que cita. En 2023 se remitieron las cuestiones prejudiciales. La resolución de los asuntos acumulados se dictó en mayo de 2025. La sentencia de 2019 examinó la versión anterior del complemento.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "II. La ley que lo cambió todo · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "TJUE · Sentencia del asunto C-450/18 sobre el complemento de pensión",
+          "url": "https://infocuria.curia.europa.eu/tabs/redirect/juris/liste.jsf?language=ES&num=C-450%2F18"
+        },
+        {
+          "label": "EUR-Lex · Sentencia de 15 de mayo de 2025 en los asuntos C-623/23 y C-626/23",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62023CJ0623"
+        }
+      ]
+    },
+    {
+      "id": "idea-2900",
+      "title": "Solicitar la acreditación administrativa y obtenerla son pasos distintos",
+      "statement": "El libro presenta la sola manifestación de la solicitante como suficiente. El acuerdo publicado en 2021 enumera situaciones que permiten solicitar la acreditación y establece un informe de valoración previo a su emisión por el órgano habilitado.",
+      "domain": "Acreditación, resultados procesales y medición",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos acreditan la secuencia entre solicitud, valoración, concesión y acceso a una prestación concreta?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "III. Lo que no existe",
+          "characterRange": [
+            176298,
+            176341
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro presenta la sola manifestación de la solicitante como suficiente. El acuerdo publicado en 2021 enumera situaciones que permiten solicitar la acreditación y establece un informe de valoración previo a su emisión por el órgano habilitado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "III. Lo que no existe",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Real Decreto-ley 9/2018",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-11135"
+        },
+        {
+          "label": "BOE · Acuerdo de la Conferencia Sectorial sobre acreditación de las situaciones de violencia de género",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-20570"
+        }
+      ]
+    },
+    {
+      "id": "idea-2901",
+      "title": "La atención y la determinación de responsabilidad penal cumplen funciones distintas",
+      "statement": "La legislación contempla vías de acceso a medidas de apoyo y el Estatuto de la víctima reconoce derechos con independencia del resultado procesal. En la vía penal se mantienen las exigencias propias de prueba y de resolución judicial.",
+      "domain": "Acreditación, resultados procesales y medición",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué decisiones reconocen acceso a un recurso y cuáles resuelven los hechos y la responsabilidad penal?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "III. Lo que no existe",
+          "characterRange": [
+            174106,
+            174164
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La legislación contempla vías de acceso a medidas de apoyo y el Estatuto de la víctima reconoce derechos con independencia del resultado procesal. En la vía penal se mantienen las exigencias propias de prueba y de resolución judicial.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "III. Lo que no existe",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 4/2015 del Estatuto de la víctima del delito",
+          "url": "https://www.boe.es/eli/es/l/2015/04/27/4/con"
+        },
+        {
+          "label": "BOE · Acuerdo de la Conferencia Sectorial sobre acreditación de las situaciones de violencia de género",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-20570"
+        }
+      ]
+    },
+    {
+      "id": "idea-2902",
+      "title": "Las reglas de guarda conjunta y de visitas dependen de su norma y situación procesal",
+      "statement": "La formulación del capítulo reduce el efecto a la mera denuncia. El artículo 92.7 del Código Civil distingue proceso penal iniciado e indicios fundados apreciados por el juez. El Constitucional examinó separadamente la decisión judicial sobre visitas y estancias del artículo 94.",
+      "domain": "Acreditación, resultados procesales y medición",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resolución se discute y qué hechos procesales constan al adoptarla?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "III. Lo que no existe",
+          "characterRange": [
+            181624,
+            181677
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La formulación del capítulo reduce el efecto a la mera denuncia. El artículo 92.7 del Código Civil distingue proceso penal iniciado e indicios fundados apreciados por el juez. El Constitucional examinó separadamente la decisión judicial sobre visitas y estancias del artículo 94.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "III. Lo que no existe",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Código Civil, artículo 92",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a92"
+        },
+        {
+          "label": "BOE · Sentencia 106/2022 del Tribunal Constitucional sobre visitas y estancias",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17272"
+        }
+      ]
+    },
+    {
+      "id": "idea-2903",
+      "title": "Una tasa procesal requiere vincular denominadores y cohortes",
+      "statement": "El capítulo compara denuncias de un periodo con sentencias y archivos. Interpretar el cociente como resultado individual requiere conocer cómo se cuentan las entradas, las resoluciones, los años de seguimiento y los asuntos pendientes.",
+      "domain": "Acreditación, resultados procesales y medición",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué expedientes están vinculados a las denuncias que integran cada denominador?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "III. Lo que no existe",
+          "characterRange": [
+            193431,
+            193470
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo compara denuncias de un periodo con sentencias y archivos. Interpretar el cociente como resultado individual requiere conocer cómo se cuentan las entradas, las resoluciones, los años de seguimiento y los asuntos pendientes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "III. Lo que no existe",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Fiscalía General del Estado · Actividad de la Unidad de Violencia sobre la Mujer en 2024",
+          "url": "https://www.fiscal.es/memorias/memoria2025/FISCALIA_SITE/capitulo_III/cap_III_1_5.html"
+        },
+        {
+          "label": "INE · Estadística de Violencia Doméstica y Violencia de Género 2024",
+          "url": "https://www.ine.es/dyngs/Prensa/EVDVG2024.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2904",
+      "title": "Las comunicaciones y resoluciones registradas miden actividad observada",
+      "statement": "La memoria de Fiscalía distingue asuntos comunicados, trámites y resoluciones. El Código Penal exige elementos propios para el delito de acusación o denuncia falsa. Ni las proporciones calculadas sobre denuncias registradas ni las impresiones profesionales estiman por sí solas su incidencia total.",
+      "domain": "Acreditación, resultados procesales y medición",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué datos conectarían expedientes, comunicaciones y sentencias firmes en una cohorte definida?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "III. Lo que no existe",
+          "characterRange": [
+            206348,
+            206393
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La memoria de Fiscalía distingue asuntos comunicados, trámites y resoluciones. El Código Penal exige elementos propios para el delito de acusación o denuncia falsa. Ni las proporciones calculadas sobre denuncias registradas ni las impresiones profesionales estiman por sí solas su incidencia total.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "III. Lo que no existe",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Fiscalía General del Estado · Actividad de la Unidad de Violencia sobre la Mujer en 2024",
+          "url": "https://www.fiscal.es/memorias/memoria2025/FISCALIA_SITE/capitulo_III/cap_III_1_5.html"
+        },
+        {
+          "label": "BOE · Código Penal, artículo 456",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a456"
+        }
+      ]
+    },
+    {
+      "id": "idea-2905",
+      "title": "La memoria fiscal declara que revisa cifras de años anteriores",
+      "statement": "El libro sostiene como regla que el procedimiento y la condena deben darse el mismo año para computar. La memoria sobre 2024 explica que puede incorporar una deducción en el año en que fue acordada aunque la Unidad la conozca al recibir una resolución posterior.",
+      "domain": "Acreditación, resultados procesales y medición",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué fecha asigna cada tabla a una deducción y cómo cambia al incorporar resoluciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "III. Lo que no existe",
+          "characterRange": [
+            206923,
+            206993
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro sostiene como regla que el procedimiento y la condena deben darse el mismo año para computar. La memoria sobre 2024 explica que puede incorporar una deducción en el año en que fue acordada aunque la Unidad la conozca al recibir una resolución posterior.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "III. Lo que no existe",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Fiscalía General del Estado · Actividad de la Unidad de Violencia sobre la Mujer en 2024",
+          "url": "https://www.fiscal.es/memorias/memoria2025/FISCALIA_SITE/capitulo_III/cap_III_1_5.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2906",
+      "title": "La absolución en una causa y la prueba de falsedad pertenecen a análisis distintos",
+      "statement": "El propio capítulo reconoce diversos motivos de absolución o archivo. El artículo 456 exige prueba de los elementos de la imputación falsa en su propio procedimiento, previa resolución firme en la causa de origen.",
+      "domain": "Acreditación, resultados procesales y medición",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué diferencia hay entre falta de prueba de un hecho e indicios suficientes para investigar una imputación falsa?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "III. Lo que no existe",
+          "characterRange": [
+            246788,
+            246842
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El propio capítulo reconoce diversos motivos de absolución o archivo. El artículo 456 exige prueba de los elementos de la imputación falsa en su propio procedimiento, previa resolución firme en la causa de origen.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "III. Lo que no existe",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Código Penal, artículo 456",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a456"
+        }
+      ]
+    },
+    {
+      "id": "idea-2907",
+      "title": "El corte parcial de 2024 difiere del balance anual oficial",
+      "statement": "El libro señala que la gráfica llega hasta noviembre y presenta 41 como cifra del año. El boletín anual de la Delegación registra 49 víctimas mortales en el ámbito de pareja o expareja para 2024. Las actualizaciones del registro pueden modificar cifras previas.",
+      "domain": "Acreditación, resultados procesales y medición",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿A qué fecha de extracción corresponde la cifra y qué modalidad de violencia registra la serie?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "III. Lo que no existe",
+          "characterRange": [
+            195594,
+            195622
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro señala que la gráfica llega hasta noviembre y presenta 41 como cifra del año. El boletín anual de la Delegación registra 49 víctimas mortales en el ámbito de pareja o expareja para 2024. Las actualizaciones del registro pueden modificar cifras previas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "III. Lo que no existe",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Delegación del Gobierno contra la Violencia de Género · Boletín estadístico anual 2024",
+          "url": "https://violenciagenero.igualdad.gob.es/wp-content/uploads/BEA_2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2908",
+      "title": "Atribuir un cambio de mortalidad requiere comparar tendencias y población",
+      "statement": "El autor pregunta por otras explicaciones de la evolución de los homicidios. Una evaluación necesita series comparables, fechas precisas de implantación y una estrategia que separe los efectos de la ley y de los cambios concurrentes.",
+      "domain": "Acreditación, resultados procesales y medición",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tendencia anterior y qué comparación permitirían estimar un efecto atribuible a la política?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "III. Lo que no existe",
+          "characterRange": [
+            195741,
+            195791
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor pregunta por otras explicaciones de la evolución de los homicidios. Una evaluación necesita series comparables, fechas precisas de implantación y una estrategia que separe los efectos de la ley y de los cambios concurrentes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "III. Lo que no existe",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Delegación del Gobierno contra la Violencia de Género · Boletín estadístico anual 2024",
+          "url": "https://violenciagenero.igualdad.gob.es/wp-content/uploads/BEA_2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2909",
+      "title": "Una revisión de sentencias puede identificar patrones sin estimar la prevalencia general",
+      "statement": "El libro recoge la revisión de un conjunto de resoluciones absolutorias. Las valoraciones de un lector sobre indicios, las decisiones judiciales y la distribución de denuncias en la población son medidas diferentes.",
+      "domain": "Acreditación, resultados procesales y medición",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se definió la muestra, quién codificó los indicios y qué fuentes independientes permitirían evaluar su consistencia?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "III. Lo que no existe",
+          "characterRange": [
+            255767,
+            255831
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro recoge la revisión de un conjunto de resoluciones absolutorias. Las valoraciones de un lector sobre indicios, las decisiones judiciales y la distribución de denuncias en la población son medidas diferentes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "III. Lo que no existe",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Fiscalía General del Estado · Actividad de la Unidad de Violencia sobre la Mujer en 2024",
+          "url": "https://www.fiscal.es/memorias/memoria2025/FISCALIA_SITE/capitulo_III/cap_III_1_5.html"
+        },
+        {
+          "label": "BOE · Código Penal, artículo 456",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a456"
+        }
+      ]
     }
   ],
   "edges": [
@@ -158575,6 +159452,94 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-2888",
       "to": "idea-2887"
+    },
+    {
+      "id": "r-3635",
+      "kind": "matiza",
+      "note": "La relevancia de un caso para la agenda y la frecuencia de los hechos son dimensiones distintas.",
+      "evidence": [],
+      "from": "idea-2890",
+      "to": "idea-2875"
+    },
+    {
+      "id": "r-3636",
+      "kind": "relaciona",
+      "note": "Reconstruir las herramientas disponibles en cada etapa ayuda a investigar las barreras que persistieron en su aplicación.",
+      "evidence": [],
+      "from": "idea-2891",
+      "to": "idea-2872"
+    },
+    {
+      "id": "r-3637",
+      "kind": "relaciona",
+      "note": "El expediente permite separar las propuestas de los artículos finalmente aprobados y de su interpretación posterior.",
+      "evidence": [],
+      "from": "idea-2893",
+      "to": "idea-2894"
+    },
+    {
+      "id": "r-3638",
+      "kind": "precisa",
+      "note": "La cuestión puede examinarse en un artículo concreto a partir del razonamiento de la mayoría y de los votos particulares.",
+      "evidence": [],
+      "from": "idea-2895",
+      "to": "idea-2894"
+    },
+    {
+      "id": "r-3639",
+      "kind": "ejemplifica",
+      "note": "El supuesto de agresión mutua muestra la importancia de identificar el hecho, la relación y la versión interpretada.",
+      "evidence": [],
+      "from": "idea-2896",
+      "to": "idea-2897"
+    },
+    {
+      "id": "r-3640",
+      "kind": "relaciona",
+      "note": "En los complementos de pensión, la comparación de criterios depende de la versión de la norma sometida a examen.",
+      "evidence": [],
+      "from": "idea-2898",
+      "to": "idea-2899"
+    },
+    {
+      "id": "r-3641",
+      "kind": "precisa",
+      "note": "La valoración y la emisión de una acreditación se estudian en el procedimiento administrativo correspondiente.",
+      "evidence": [],
+      "from": "idea-2900",
+      "to": "idea-2901"
+    },
+    {
+      "id": "r-3642",
+      "kind": "precisa",
+      "note": "El año de asignación de un expediente es decisivo para interpretar los recuentos fiscales.",
+      "evidence": [],
+      "from": "idea-2905",
+      "to": "idea-2904"
+    },
+    {
+      "id": "r-3643",
+      "kind": "relaciona",
+      "note": "Las dos comparaciones requieren definir población de referencia, unidad de análisis y mecanismo de selección.",
+      "evidence": [],
+      "from": "idea-2903",
+      "to": "idea-2873"
+    },
+    {
+      "id": "r-3644",
+      "kind": "matiza",
+      "note": "La revisión de absoluciones debe conservar la diferencia entre indicios valorados y resoluciones que establecen un hecho.",
+      "evidence": [],
+      "from": "idea-2906",
+      "to": "idea-2909"
+    },
+    {
+      "id": "r-3645",
+      "kind": "precisa",
+      "note": "La cobertura anual y la versión del registro forman parte de la comparabilidad previa a una evaluación causal.",
+      "evidence": [],
+      "from": "idea-2907",
+      "to": "idea-2908"
     }
   ],
   "sourceProgress": {
@@ -164477,6 +165442,30 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Hipótesis sobre el miedo, calidad de la comparación presupuestaria, criterios de cobertura de registros y series, y límites del análisis de homicidios."
+        },
+        {
+          "start": 63303,
+          "end": 120877,
+          "sha256": "eae04e12c416475167fd97061db793d7adc8ba941fbd390c2edfad8cc067af6a",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Cronología de las reformas, visibilidad mediática y marco parlamentario. La interpretación política de Soto Ivars queda atribuida."
+        },
+        {
+          "start": 120877,
+          "end": 171184,
+          "sha256": "335173a95dea6f237c7453af56d3b575891e97849439b64dd5e29e0d2ce92111",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. Se coteja y cuenta una sola vez el tramo repetido entre las dos partes del capítulo II.",
+          "findings": "Interpretación de los tipos, distinción entre motivación y hechos probados, alcance de las comparaciones de ayudas, y rectificación de la fecha de la segunda sentencia europea."
+        },
+        {
+          "start": 171184,
+          "end": 259958,
+          "sha256": "b663f67dd57237f63fd8378f44a36ec1e9185696d1fae9a9264b228aa3f3c7fc",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Contraste de acreditación administrativa, resoluciones, series revisables y límites de las estimaciones testimoniales. Los relatos familiares se manejan como atribuciones privadas."
         }
       ],
       "appendices": {
