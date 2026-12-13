@@ -65767,6 +65767,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 167–168; caracteres UTF-16 [260480, 263320)",
+          "characterRange": [
+            260480,
+            263320
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Timeo 24e–25d recoge ubicación, magnitud, guerra y desaparición en el relato de Critias. Identificar un evento geológico requiere datación independiente."
+        },
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, p. 278; caracteres UTF-16 [468950, 470320)",
+          "characterRange": [
+            468950,
+            470320
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El Critias vuelve a situar la guerra nueve mil años antes dentro del relato y atribuye el hundimiento a terremotos."
         }
       ],
       "documentaryReferences": [
@@ -75874,6 +75900,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 161–163; caracteres UTF-16 [249000, 253800)",
+          "characterRange": [
+            249000,
+            253800
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Critias atribuye a Solón la transmisión desde los sacerdotes de Sais; la atribución consta en el propio diálogo."
+        },
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 284–285; caracteres UTF-16 [482350, 483490)",
+          "characterRange": [
+            482350,
+            483490
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El comienzo del relato atlante del Critias ofrece una explicación interna de traducción y conservación de los nombres."
         }
       ],
       "documentaryReferences": [
@@ -77006,6 +77058,3936 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Universidad de Oxford, Griffith Institute · archivo y materiales sobre el descubrimiento de Tutankamón",
           "url": "https://www.griffith.ox.ac.uk/learning/learn/discovering-tutankhamun-education-resources.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "id": "idea-1705",
+      "title": "Conversación en curso y cierre argumental en el Filebo",
+      "statement": "La introducción de María Ángeles Durán observa que cambia el interlocutor tras una discusión previa y que el diálogo conserva la continuidad de la conversación aun después de establecer una jerarquía.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "María Ángeles Durán · introducción al Filebo",
+        "location": "Gredos, pp. 9–12; caracteres UTF-16 [978, 6200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromiso permanece abierto al final y qué proposiciones considera resueltas la intérprete?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 9–12; caracteres UTF-16 [978, 6200)",
+          "characterRange": [
+            978,
+            6200
+          ],
+          "speaker": "María Ángeles Durán · introducción al Filebo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "WorldCat · ficha bibliográfica de Diálogos VI, Gredos, 1992",
+          "url": "https://search.worldcat.org/title/Dialogos-%3A-VI.-Filebo-Timeo-Critias/oclc/34206307"
+        }
+      ]
+    },
+    {
+      "id": "idea-1706",
+      "title": "Disposición para una vida feliz como objeto de evaluación",
+      "statement": "En Filebo 11a–d el objeto es la disposición capaz de hacer feliz una vida humana. Las posiciones iniciales proponen respectivamente el disfrute y el ejercicio de facultades cognitivas.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 21–22; caracteres UTF-16 [20660, 22400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué implicaciones tiene fijar la vida humana como unidad al comparar estados, acciones y resultados?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 21–22; caracteres UTF-16 [20660, 22400)",
+          "characterRange": [
+            20660,
+            22400
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1707",
+      "title": "Unidad de género y oposición entre especies",
+      "statement": "Sócrates compara los placeres con colores y figuras. Compartir un género permite afirmar un rasgo común, mientras quedan abiertas diferencias internas con importancia para juzgar su valor.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 23–25; caracteres UTF-16 [24570, 28500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué propiedad común justificaría extender el mismo juicio de bondad a cada especie del género?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 23–25; caracteres UTF-16 [24570, 28500)",
+          "characterRange": [
+            24570,
+            28500
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1708",
+      "title": "Objetivo común en una disputa filosófica",
+      "statement": "Sócrates propone a Protarco coordinar la discusión para averiguar si alguna tesis resiste las objeciones. La prueba se aplica también a las categorías que el propio Sócrates defiende.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, p. 27; caracteres UTF-16 [30800, 31580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Se sostienen ambos interlocutores con el mismo criterio al pasar de su posición preferida a una alternativa común?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, p. 27; caracteres UTF-16 [30800, 31580)",
+          "characterRange": [
+            30800,
+            31580
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1709",
+      "title": "Identidad de una forma y multiplicidad de sus casos",
+      "statement": "El diálogo distingue la multiplicidad ordinaria de partes y propiedades del problema de cómo una unidad estable puede estar presente en múltiples cosas que cambian.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 28–29; caracteres UTF-16 [32800, 34700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué significan presencia y unidad en cada interpretación y qué dificultad suscita concebir una forma repartida?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 28–29; caracteres UTF-16 [32800, 34700)",
+          "characterRange": [
+            32800,
+            34700
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1710",
+      "title": "Divisiones intermedias en la investigación de un género",
+      "statement": "El método de Filebo 16c–17a exige determinar las especies y su número entre el género inicial y la variación indefinida. Así se justifica cada transición de nivel en la clasificación.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 31–32; caracteres UTF-16 [37580, 40940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué criterios separan las especies y cómo se comprueba que la enumeración es suficiente en el dominio estudiado?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 31–32; caracteres UTF-16 [37580, 40940)",
+          "characterRange": [
+            37580,
+            40940
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · el Filebo en la ética de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-ethics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1711",
+      "title": "Intervalos y combinaciones como conocimiento del sonido",
+      "statement": "La analogía musical atribuye competencia al conocimiento de la cantidad, tipos y combinaciones de intervalos. Reconocer que los sonidos son diversos o distinguir graves y agudos aporta una clasificación inicial.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 32–34; caracteres UTF-16 [40890, 43070)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estructura se vuelve observable cuando se especifican intervalos, límites y combinaciones?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 32–34; caracteres UTF-16 [40890, 43070)",
+          "characterRange": [
+            40890,
+            43070
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1712",
+      "title": "Elementos del habla y conocimiento del sistema",
+      "statement": "El relato de Theuth distribuye los sonidos en clases y presenta la gramática como conocimiento de las relaciones entre elementos. La atribución a una tradición egipcia forma parte del relato de Sócrates.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 34–35; caracteres UTF-16 [43085, 45540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se articula lo que se conoce de cada elemento con la clasificación del conjunto?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 34–35; caracteres UTF-16 [43085, 45540)",
+          "characterRange": [
+            43085,
+            45540
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1713",
+      "title": "Suficiencia como prueba del candidato a bien",
+      "statement": "En Filebo 20d–21a se acuerda que el bien debe ser completo, suficiente y elegible. El diálogo evalúa por separado la vida de placer y la vida de prudencia mediante esa prueba.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 38–39; caracteres UTF-16 [51380, 52790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué concepción de lo elegible sostiene los tres requisitos y qué casos podrían ponerla en cuestión?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 38–39; caracteres UTF-16 [51380, 52790)",
+          "characterRange": [
+            51380,
+            52790
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · el Filebo en la ética de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-ethics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1714",
+      "title": "Placer sin memoria ni reconocimiento reflexivo",
+      "statement": "En el caso propuesto por Sócrates, una vida de placer privado de memoria y opinión verdadera pierde la capacidad de reconocer, recordar o anticipar su disfrute.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 39–41; caracteres UTF-16 [53200, 55180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿La elección depende de la experiencia en el momento o de poder integrarla en una trayectoria reconocible?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 39–41; caracteres UTF-16 [53200, 55180)",
+          "characterRange": [
+            53200,
+            55180
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1715",
+      "title": "Vida mixta como resultado de la comparación de vidas",
+      "statement": "Tras considerar también una vida intelectual insensible al placer y al dolor, Protarco prefiere la mezcla de placer y prudencia. La investigación posterior pregunta qué vuelve buena esta combinación.",
+      "kind": "tesis",
+      "domain": "Filosofía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 41–43; caracteres UTF-16 [55150, 59250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia si se distingue el ingrediente necesario del principio que ordena la mezcla?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 41–43; caracteres UTF-16 [55150, 59250)",
+          "characterRange": [
+            55150,
+            59250
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · el Filebo en la ética de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-ethics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1716",
+      "title": "Variación de más y menos frente a relaciones determinadas",
+      "statement": "Filebo 23c–25a usa grados de temperatura e intensidad para caracterizar lo ilimitado. Igualdad, duplicación y relaciones de medida ilustran el límite.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 44–47; caracteres UTF-16 [60650, 65480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia hay entre admitir un grado mayor y fijar una relación capaz de ordenar dos cantidades?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 44–47; caracteres UTF-16 [60650, 65480)",
+          "characterRange": [
+            60650,
+            65480
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1717",
+      "title": "Producto de la mezcla y causa de su producción",
+      "statement": "El esquema de cuatro géneros separa lo ilimitado, el límite, el producto de su interacción y la causa que actúa. La armonía musical sirve de ejemplo de un resultado determinado por proporciones.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 47–51; caracteres UTF-16 [66950, 72850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué papel causal corresponde a la regla o medida y qué papel al agente que la aplica?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 47–51; caracteres UTF-16 [66950, 72850)",
+          "characterRange": [
+            66950,
+            72850
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · el Filebo en la ética de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-ethics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1718",
+      "title": "Intensidad variable como criterio insuficiente de valor",
+      "statement": "Filebo vincula la condición de bien con un placer ilimitado. Sócrates señala que el dolor también admite el más y el menos, lo que motiva buscar otro criterio para evaluar ambos.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 52–53; caracteres UTF-16 [73500, 75800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Puede una misma propiedad formal explicar por sí sola el valor de fenómenos juzgados opuestos?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 52–53; caracteres UTF-16 [73500, 75800)",
+          "characterRange": [
+            73500,
+            75800
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1719",
+      "title": "Atribución del orden cósmico al intelecto por analogía",
+      "statement": "Sócrates vincula la composición de los seres vivos con el conjunto cósmico y propone un intelecto que ordena ciclos. El argumento extiende la relación entre cuerpo y alma individual al todo.",
+      "kind": "tesis",
+      "domain": "Filosofía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 53–57; caracteres UTF-16 [76650, 82260)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué premisa justifica el paso de composición corporal compartida a una causa inteligente del cosmos?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 53–57; caracteres UTF-16 [76650, 82260)",
+          "characterRange": [
+            76650,
+            82260
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1720",
+      "title": "Restauración de un equilibrio como clase de placer",
+      "statement": "El diálogo caracteriza una clase de placer corporal mediante el retorno a un estado propio del organismo. Hambre y sed ilustran la disolución y la reposición en ese esquema.",
+      "kind": "tesis",
+      "domain": "Filosofía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 58–61; caracteres UTF-16 [84700, 88820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué experiencias encajan en el modelo de restauración y qué ejemplos requieren una categoría de placer distinta?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 58–61; caracteres UTF-16 [84700, 88820)",
+          "characterRange": [
+            84700,
+            88820
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1721",
+      "title": "Estado afectivo sin placer ni dolor",
+      "statement": "La discusión deduce un estado intermedio cuando el organismo no se disuelve ni se restaura. El estado neutro servirá para evaluar la identificación de alivio y placer.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 61–62; caracteres UTF-16 [89150, 91080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observación distinguiría la ausencia de malestar de una experiencia positiva?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 61–62; caracteres UTF-16 [89150, 91080)",
+          "characterRange": [
+            89150,
+            91080
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1722",
+      "title": "Sensación, recuerdo y recuperación de un contenido",
+      "statement": "Sócrates distingue la afección compartida del cuerpo y el alma, su conservación en el recuerdo y la recuperación posterior de un contenido perdido. También diferencia ausencia de sensación y olvido.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 63–64; caracteres UTF-16 [91870, 94500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condición debe cumplirse para calificar un fallo como pérdida de un recuerdo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 63–64; caracteres UTF-16 [91870, 94500)",
+          "characterRange": [
+            91870,
+            94500
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1723",
+      "title": "Deseo de un estado ausente y dificultad del primer deseo",
+      "statement": "La sed ilustra el deseo de un estado distinto del actual. Sócrates atribuye a la memoria el acceso a la satisfacción y deja abierta la dificultad de desearla por primera vez, señalada por la nota de la edición.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 66–67; caracteres UTF-16 [97300, 98362)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué alternativa permitiría explicar el primer deseo sin recuerdo de su satisfacción?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 66–67; caracteres UTF-16 [97300, 98362)",
+          "characterRange": [
+            97300,
+            98362
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1724",
+      "title": "Esperanza y carencia como afectos simultáneos",
+      "statement": "El diálogo contrasta la carencia acompañada de esperanza de saciedad con la misma carencia sin expectativa de alivio. En el primer caso puede haber dolor presente y disfrute anticipado.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 68–69; caracteres UTF-16 [99000, 101230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia al evaluar por separado el estado corporal, la expectativa y el afecto total?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 68–69; caracteres UTF-16 [99000, 101230)",
+          "characterRange": [
+            99000,
+            101230
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1725",
+      "title": "Ocurrencia de un placer y verdad de su objeto",
+      "statement": "Protarco objeta que un disfrute sigue ocurriendo aunque la creencia que lo acompaña sea errónea. Sócrates explora si la relación con un objeto fundamenta predicados de verdad también para la afección.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 69–73; caracteres UTF-16 [101330, 106250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué teoría del placer permitiría distinguir que ocurra realmente de que sea correcto respecto a su objeto?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 69–73; caracteres UTF-16 [101330, 106250)",
+          "characterRange": [
+            101330,
+            106250
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · el Filebo en la ética de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-ethics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1726",
+      "title": "Escritura e imagen como modelos de la expectativa",
+      "statement": "Sócrates compara el juicio que se forma con un escribano y la representación posterior con un pintor. Las imágenes pueden figurar un futuro placentero dependiente de una creencia previa.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 73–76; caracteres UTF-16 [106275, 111420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo distinguir un error de identificación inicial de una expectativa posterior que amplifica lo que se creyó ver?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 73–76; caracteres UTF-16 [106275, 111420)",
+          "characterRange": [
+            106275,
+            111420
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1727",
+      "title": "Distancia y cambio aparente en la intensidad afectiva",
+      "statement": "La analogía de lo visto de lejos y de cerca permite proponer que una comparación altere la intensidad aparente de un placer o dolor. Es distinta de la falsedad de una expectativa por su objeto.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 78–80; caracteres UTF-16 [114610, 117290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comparación permitiría separar la intensidad sentida de la magnitud atribuida por contraste?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 78–80; caracteres UTF-16 [114610, 117290)",
+          "characterRange": [
+            114610,
+            117290
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1728",
+      "title": "Ausencia de dolor y atribución errónea de placer",
+      "statement": "Sócrates mantiene la categoría neutra aun admitiendo cambios corporales imperceptibles. Con ello discute la identificación de una vida sin dolor con una vida de disfrute continuo.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 81–84; caracteres UTF-16 [118620, 122720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observación permite decidir entre alivio percibido, tranquilidad sin afección y placer positivo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 81–84; caracteres UTF-16 [118620, 122720)",
+          "characterRange": [
+            118620,
+            122720
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1729",
+      "title": "Máximos de intensidad y representatividad de un placer",
+      "statement": "Sócrates concede valor diagnóstico a casos extremos de una afección y separa los picos intensos de su frecuencia o del goce global de una vida.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 84–86; caracteres UTF-16 [122770, 126580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué distingue un caso extremo que revela un mecanismo de uno que distorsiona un juicio sobre el conjunto?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 84–86; caracteres UTF-16 [122770, 126580)",
+          "characterRange": [
+            122770,
+            126580
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1730",
+      "title": "Combinaciones de dolor y placer según dónde se producen",
+      "statement": "El diálogo organiza los casos en afecciones corporales, combinaciones entre cuerpo y alma y casos atribuidos al alma. El llanto placentero de la tragedia ilustra el tercer grupo.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 87–89; caracteres UTF-16 [128400, 131600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos permiten decidir si se trata de dos afecciones simultáneas o de una experiencia cualitativamente mixta?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 87–89; caracteres UTF-16 [128400, 131600)",
+          "characterRange": [
+            128400,
+            131600
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1731",
+      "title": "Desconocimiento propio, poder y reacción ante la burla",
+      "statement": "Sócrates distingue sobreestimaciones de riqueza, apariencia y virtud. En la comedia, el poder de la persona afectada modifica las consecuencias de la ignorancia que suscita la risa.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 90–93; caracteres UTF-16 [132630, 136820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia la valoración de una misma falsa opinión propia cuando cambia la capacidad de perjudicar a otros?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 90–93; caracteres UTF-16 [132630, 136820)",
+          "characterRange": [
+            132630,
+            136820
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1732",
+      "title": "Placer puro y carencia previa inadvertida",
+      "statement": "El diálogo propone como ejemplos ciertas figuras, sonidos, olores y conocimientos. Su rasgo común es una satisfacción perceptible cuya carencia previa no se siente como dolor.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 94–96; caracteres UTF-16 [139050, 142420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Es suficiente la ausencia de dolor previo para clasificar el disfrute de aprender o contemplar una figura?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 94–96; caracteres UTF-16 [139050, 142420)",
+          "characterRange": [
+            139050,
+            142420
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · el Filebo en la ética de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-ethics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1733",
+      "title": "Pureza como criterio distinto de cantidad",
+      "statement": "El ejemplo de una pequeña superficie blanca sin mezcla ilustra por qué la abundancia y la intensidad no deciden la pureza. Sócrates lo aplica al placer sin dolor.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 96–98; caracteres UTF-16 [143250, 145730)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué debe concederse para trasladar una analogía entre colores al valor relativo de las experiencias?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 96–98; caracteres UTF-16 [143250, 145730)",
+          "characterRange": [
+            143250,
+            145730
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1734",
+      "title": "Proceso, finalidad y valor del placer como génesis",
+      "statement": "Sócrates considera condicionalmente que, si el placer es un proceso, debe examinarse aquello en vista de lo cual ocurre. La analogía separa la construcción naval del barco que persigue.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 99–101; caracteres UTF-16 [146300, 150630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué placeres son procesos instrumentales en este sentido y en cuáles tiene valor la actividad misma?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 99–101; caracteres UTF-16 [146300, 150630)",
+          "characterRange": [
+            146300,
+            150630
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1735",
+      "title": "Instrumentos de medición y exactitud de una técnica",
+      "statement": "El Filebo contrasta la estimación ejercitada en la práctica con el uso de números, pesos y medidas. La construcción ejemplifica cómo los instrumentos aumentan la exactitud.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 102–104; caracteres UTF-16 [151040, 154320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué incertidumbre resuelve un instrumento y qué conocimiento sigue dependiendo de la práctica?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 102–104; caracteres UTF-16 [151040, 154320)",
+          "characterRange": [
+            151040,
+            154320
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1736",
+      "title": "Unidades abstractas y objetos contados en la doble aritmética",
+      "statement": "El diálogo distingue la práctica de contar objetos desiguales del examen filosófico de unidades que se postulan iguales. Extiende la distinción a formas de medición.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 104–106; caracteres UTF-16 [154430, 158620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué propiedades de las unidades se conservan al pasar del cálculo aplicado al abstracto?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 104–106; caracteres UTF-16 [154430, 158620)",
+          "characterRange": [
+            154430,
+            158620
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1737",
+      "title": "Utilidad de una técnica y pretensión de verdad",
+      "statement": "Distingue el poder práctico atribuido a la retórica de la pregunta por la precisión y verdad de un saber. El diálogo privilegia aquí los objetos estables como base del conocimiento más exacto.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 107–110; caracteres UTF-16 [159810, 164770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Se sostiene la conexión entre estabilidad del objeto y certeza, y cómo se valora un saber preciso sobre objetos cambiantes?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 107–110; caracteres UTF-16 [159810, 164770)",
+          "characterRange": [
+            159810,
+            164770
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1738",
+      "title": "Conocimientos prácticos necesarios en la vida mixta",
+      "statement": "El saber sobre un círculo ideal no basta para construir o desenvolverse en la vida cotidiana. Protarco admite también conocimientos y destrezas cuya exactitud juzga inferior.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 113–115; caracteres UTF-16 [169780, 173200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencias excluidas por una jerarquía de precisión resultan necesarias al evaluar la vida humana completa?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 113–115; caracteres UTF-16 [169780, 173200)",
+          "characterRange": [
+            169780,
+            173200
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · el Filebo en la ética de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-ethics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1739",
+      "title": "Selección asimétrica de saberes y placeres en la mezcla",
+      "statement": "La composición admite todos los saberes junto con los principales. El acceso de placeres se decide según verdad, necesidad y compatibilidad con el intelecto, la salud y la moderación.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 115–118; caracteres UTF-16 [173210, 177300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Por qué las dos clases de ingredientes se someten a condiciones distintas de admisión?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 115–118; caracteres UTF-16 [173210, 177300)",
+          "characterRange": [
+            173210,
+            177300
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1740",
+      "title": "Medida y proporción como principios de composición",
+      "statement": "Sócrates atribuye la calidad de la mezcla a su proporción y formula belleza, proporción y verdad como modos de identificar el bien que la ordena.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 118–119; caracteres UTF-16 [178000, 180500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Las tres notas describen funciones diferentes o criterios convergentes para reconocer una misma composición?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 118–119; caracteres UTF-16 [178000, 180500)",
+          "characterRange": [
+            178000,
+            180500
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · el Filebo en la ética de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-ethics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1741",
+      "title": "Orden de prioridades en el cierre del Filebo",
+      "statement": "La conclusión distingue cinco lugares para medida y oportunidad, proporción y belleza, intelecto, saberes y opiniones correctas, y placeres puros. La vida mixta conserva elementos de distinto rango.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 121–123; caracteres UTF-16 [183760, 186600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se deduce ese orden de las pruebas previas de suficiencia, verdad y proporción?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 121–123; caracteres UTF-16 [183760, 186600)",
+          "characterRange": [
+            183760,
+            186600
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · el Filebo en la ética de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-ethics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1742",
+      "title": "Autoría del diálogo y atribución al autor de un discurso dramático",
+      "statement": "Francisco Lisi distingue la datación y autenticidad del Timeo de la cuestión de si Platón respalda cada tesis del personaje. Su introducción discute además el alcance literario del relato cosmológico.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Francisco Lisi · introducción al Timeo",
+        "location": "Gredos, pp. 127–130; caracteres UTF-16 [187966, 194430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué apoyos ofrecen el marco dramático, el resto del corpus y el testimonio de lectores antiguos para cada atribución?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 127–130; caracteres UTF-16 [187966, 194430)",
+          "characterRange": [
+            187966,
+            194430
+          ],
+          "speaker": "Francisco Lisi · introducción al Timeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1743",
+      "title": "Cronología de composición y cronología dramática del Timeo",
+      "statement": "La introducción separa cuándo se escribió el diálogo de cuándo sitúa su conversación. Examina el hiato, la tradición antigua y la posible influencia del tipo de exposición sobre los rasgos del lenguaje.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Francisco Lisi · introducción al Timeo",
+        "location": "Gredos, pp. 130–135; caracteres UTF-16 [194435, 204810)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo comprobar si un rasgo estilométrico responde a época, género o ambos?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 130–135; caracteres UTF-16 [194435, 204810)",
+          "characterRange": [
+            194435,
+            204810
+          ],
+          "speaker": "Francisco Lisi · introducción al Timeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1744",
+      "title": "Continuidad dramática e hipótesis de un tercer discurso",
+      "statement": "El comentario compara el programa del Timeo con la República y el Critias. La hipotética culminación en un discurso de Hermócrates debe valorarse según lo anunciado y lo efectivamente conservado.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Francisco Lisi · introducción al Timeo",
+        "location": "Gredos, pp. 135–140; caracteres UTF-16 [205050, 213920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puntos del programa están expresos y qué añade cada reconstrucción de una posible trilogía?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 135–140; caracteres UTF-16 [205050, 213920)",
+          "characterRange": [
+            205050,
+            213920
+          ],
+          "speaker": "Francisco Lisi · introducción al Timeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1745",
+      "title": "Fundamentación política a partir de la relación entre cosmos y ser humano",
+      "statement": "Lisi lee el discurso sobre la naturaleza como parte de un proyecto que vincula orden cósmico, formación del ser humano y organización de la ciudad. Es una interpretación de la arquitectura del conjunto.",
+      "kind": "tesis",
+      "domain": "Filosofía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Francisco Lisi · introducción al Timeo",
+        "location": "Gredos, pp. 146–147; caracteres UTF-16 [224700, 228040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasajes establecen esa conexión y qué partes dependen de la reconstrucción del editor?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 146–147; caracteres UTF-16 [224700, 228040)",
+          "characterRange": [
+            224700,
+            228040
+          ],
+          "speaker": "Francisco Lisi · introducción al Timeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1746",
+      "title": "Acceso parcial a una obra y perfil de su recepción",
+      "statement": "La introducción atribuye un peso especial a la traducción incompleta de Calcidio y a otros mediadores en la recepción latina de Platón. El material disponible condiciona qué doctrinas se toman como representativas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Francisco Lisi · introducción al Timeo",
+        "location": "Gredos, pp. 147–149; caracteres UTF-16 [228190, 231690)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué secciones circulaban en cada momento y cómo se incorporaron al comentario y a la enseñanza?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 147–149; caracteres UTF-16 [228190, 231690)",
+          "characterRange": [
+            228190,
+            231690
+          ],
+          "speaker": "Francisco Lisi · introducción al Timeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1747",
+      "title": "Filiación manuscrita y valor de los testimonios indirectos del Timeo",
+      "statement": "Lisi distingue códices, ramas con lecturas compartidas, traducciones y citas antiguas. La antigüedad de una copia y la de la tradición que transmite pueden ser diferentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Francisco Lisi · introducción al Timeo",
+        "location": "Gredos, pp. 149–151; caracteres UTF-16 [231030, 232950)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se evalúa una variante cuando reaparece en ramas emparentadas o en una cita antigua?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 149–151; caracteres UTF-16 [231030, 232950)",
+          "characterRange": [
+            231030,
+            232950
+          ],
+          "speaker": "Francisco Lisi · introducción al Timeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1748",
+      "title": "Especialización y disposiciones dobles del guardián de la ciudad",
+      "statement": "El resumen de Sócrates atribuye a los guardianes una función específica, un régimen común y formación en disposiciones apropiadas para tratar de modo diferente a ciudadanos y enemigos.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 156–158; caracteres UTF-16 [239180, 242985)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo justifica el modelo la convivencia entre fuerza, moderación y dedicación exclusiva?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 156–158; caracteres UTF-16 [239180, 242985)",
+          "characterRange": [
+            239180,
+            242985
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1749",
+      "title": "Sorteo aparente y control deliberado de las uniones en la ciudad ideal",
+      "statement": "La recapitulación de Sócrates propone que las autoridades intervengan en las uniones y que los afectados perciban el resultado como azar. Es una práctica descrita dentro del modelo político del diálogo.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, p. 158; caracteres UTF-16 [243005, 244360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tensión introduce esa ocultación entre el fin del régimen y la agencia de quienes obedecen sus reglas?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, p. 158; caracteres UTF-16 [243005, 244360)",
+          "characterRange": [
+            243005,
+            244360
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1750",
+      "title": "Constitución ideal puesta a prueba en la acción",
+      "statement": "Sócrates compara su petición con la de ver moverse animales antes contemplados en reposo. Pide una historia donde la ciudad muestre su formación en la conducta y en sus tratos con otras ciudades.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 159–160; caracteres UTF-16 [244510, 247400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comportamiento permitiría evaluar si una institución cumple el propósito que le atribuye el modelo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 159–160; caracteres UTF-16 [244510, 247400)",
+          "characterRange": [
+            244510,
+            247400
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1751",
+      "title": "Supervivencia diferencial de archivos y memoria de las catástrofes",
+      "statement": "En el relato de Critias, el sacerdote distingue efectos del fuego y del agua y atribuye a los registros de templos una supervivencia desigual de la información. Los incendios e inundaciones forman parte del argumento narrativo.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 163–165; caracteres UTF-16 [253360, 258040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pruebas externas serían necesarias para vincular una expansión o pérdida documental a eventos concretos?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 163–165; caracteres UTF-16 [253360, 258040)",
+          "characterRange": [
+            253360,
+            258040
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · función de los mitos en los diálogos de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-myths/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1752",
+      "title": "Seguridad del recuerdo infantil y transmisión de un relato",
+      "statement": "Critias presenta su recuerdo como especialmente firme y relata que volvió a reconstruirlo antes de contarlo. Esos pasos documentan la seguridad del narrador dentro del diálogo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 168–170; caracteres UTF-16 [262910, 266180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonios independientes permitirían evaluar fidelidad, omisiones o transformación entre transmisiones?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 168–170; caracteres UTF-16 [262910, 266180)",
+          "characterRange": [
+            262910,
+            266180
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1753",
+      "title": "Grado de certeza del discurso según su objeto",
+      "statement": "Timeo distingue el modelo inteligible del devenir sensible y asigna al discurso cosmológico una verosimilitud proporcionada a su objeto. La calificación admite límites de precisión y coherencia.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 170–172; caracteres UTF-16 [267530, 271490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿El estatuto probable procede del objeto, de la perspectiva humana o de ambos?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 170–172; caracteres UTF-16 [267530, 271490)",
+          "characterRange": [
+            267530,
+            271490
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1754",
+      "title": "Bondad del artífice y unidad del cosmos como viviente",
+      "statement": "Timeo presenta el orden como mejor que el desorden y razona que el cosmos debe parecerse a un modelo que abarca todos los vivientes inteligibles. Ese supuesto sostiene la singularidad del mundo descrito.",
+      "kind": "tesis",
+      "domain": "Filosofía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 173–174; caracteres UTF-16 [271902, 274770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del argumento depende de que el modelo incluya todas las especies y qué parte depende de la finalidad atribuida al artífice?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 173–174; caracteres UTF-16 [271902, 274770)",
+          "characterRange": [
+            271902,
+            274770
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1755",
+      "title": "Proporción continua como vínculo entre componentes corpóreos",
+      "statement": "Timeo introduce el aire y el agua como términos intermedios que vinculan fuego y tierra. Las proporciones hacen del vínculo una relación estructurada entre componentes diferentes.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 174–176; caracteres UTF-16 [275030, 278100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué papel cumple la comparación matemática entre superficies y sólidos en el argumento físico antiguo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 174–176; caracteres UTF-16 [275030, 278100)",
+          "characterRange": [
+            275030,
+            278100
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1756",
+      "title": "Clausura y suficiencia del universo en el Timeo",
+      "statement": "El cosmos reúne la totalidad de sus componentes. La forma esférica y el movimiento de rotación se justifican en el relato por la autosuficiencia del todo y la inexistencia de un exterior disponible.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 176–177; caracteres UTF-16 [278110, 281830)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué propiedades se deducen de la clausura del todo y a cuáles se llega por razones de perfección formal?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 176–177; caracteres UTF-16 [278110, 281830)",
+          "characterRange": [
+            278110,
+            281830
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1757",
+      "title": "Composición del alma del mundo mediante relaciones armónicas",
+      "statement": "Timeo hace intervenir ser, identidad y diferencia y divide la mezcla con series dobles y triples y medios intercalados. El orden de exposición del cuerpo primero no fija la prioridad del alma en el relato.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 177–181; caracteres UTF-16 [281835, 288400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se relacionan los ingredientes metafísicos, las proporciones armónicas y los círculos de la narración?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 177–181; caracteres UTF-16 [281835, 288400)",
+          "characterRange": [
+            281835,
+            288400
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1758",
+      "title": "Identidad y diferencia como condiciones del juicio del alma",
+      "statement": "Timeo describe el reconocimiento de lo idéntico, lo distinto y lo relativo. Distingue opiniones sobre lo sensible y conocimiento de lo inteligible mediante los círculos de lo otro y de lo mismo.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 181–182; caracteres UTF-16 [288530, 290450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué papel concede el argumento a relacionar antes de predicar y qué depende de su cosmología?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 181–182; caracteres UTF-16 [288530, 290450)",
+          "characterRange": [
+            288530,
+            290450
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1759",
+      "title": "Tiempo numerable como imitación móvil de la eternidad",
+      "statement": "El Timeo hace surgir el tiempo con el universo y atribuye pasado y futuro a lo que deviene. Los ciclos mensurables son el modo en que el mundo generado puede parecerse a su modelo eterno.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 182–183; caracteres UTF-16 [290660, 293490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia distingue el relato entre una sucesión regular y un modelo al que no se aplica la sucesión?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 182–183; caracteres UTF-16 [290660, 293490)",
+          "characterRange": [
+            290660,
+            293490
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1760",
+      "title": "Retorno simultáneo de los ciclos y año perfecto",
+      "statement": "Timeo diferencia las unidades observables de día, mes y año del ciclo en que todas las revoluciones alcanzarían sus posiciones iniciales a la vez. La idea pertenece a su modelo astronómico.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 184–185; caracteres UTF-16 [295620, 298200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué supuestos sobre períodos y conmensurabilidad hacen posible definir ese retorno simultáneo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 184–185; caracteres UTF-16 [295620, 298200)",
+          "characterRange": [
+            295620,
+            298200
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1761",
+      "title": "Pronóstico calculado y tradición genealógica en el Timeo",
+      "statement": "Para las apariciones celestes Timeo menciona el cálculo y la necesidad de representaciones, mientras que para las genealogías divinas apela a la autoridad de la tradición.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 186–187; caracteres UTF-16 [299740, 302430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué criterios usa el personaje al pasar de un registro explicativo a otro?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 186–187; caracteres UTF-16 [299740, 302430)",
+          "characterRange": [
+            299740,
+            302430
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · función de los mitos en los diálogos de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-myths/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1762",
+      "title": "Delegación cosmológica de la hechura de vivientes mortales",
+      "statement": "El demiurgo entrega a dioses subordinados la formación del cuerpo y el enlace de lo mortal e inmortal. El reparto de tareas explica en el relato cómo el cosmos se completa sin equiparar todos sus vivientes.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 188–189; caracteres UTF-16 [302670, 305800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones de disolución y de responsabilidad conserva cada nivel de creación?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 188–189; caracteres UTF-16 [302670, 305800)",
+          "characterRange": [
+            302670,
+            305800
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1763",
+      "title": "Destino del alma como esquema moral y jerarquía antigua",
+      "statement": "Timeo asocia la conducta a la vuelta al astro propio o a reencarnaciones sucesivas. Su esquema presupone una jerarquía entre sexos y especies que pertenece al argumento antiguo.",
+      "kind": "tesis",
+      "domain": "Filosofía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 189–190; caracteres UTF-16 [305510, 307830)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué distingue en el relato una condición inicial, una consecuencia de la conducta y un supuesto jerárquico del autor antiguo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 189–190; caracteres UTF-16 [305510, 307830)",
+          "characterRange": [
+            305510,
+            307830
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1764",
+      "title": "Sensación desordenada y educación como recuperación del juicio",
+      "statement": "Timeo describe cómo los cambios corporales alteran las revoluciones del alma y desordenan la identificación de lo mismo y lo otro. El crecimiento y la educación permiten restablecer el juicio.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 191–192; caracteres UTF-16 [309500, 312310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conecta el diálogo entre desarrollo corporal, aprendizaje y capacidad de reconocer correctamente?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 191–192; caracteres UTF-16 [309500, 312310)",
+          "characterRange": [
+            309500,
+            312310
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1765",
+      "title": "La visión como encuentro de luces en una teoría antigua",
+      "statement": "Timeo explica visión, sueño y reflejo mediante un fuego visual que sale del ojo, la luz exterior y los cambios de su contacto con superficies. Es una reconstrucción histórica de una explicación física antigua.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 193–195; caracteres UTF-16 [313615, 317420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones intenta unificar el modelo y cómo se distinguen de su premisa sobre la emisión del ojo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 193–195; caracteres UTF-16 [313615, 317420)",
+          "characterRange": [
+            313615,
+            317420
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1766",
+      "title": "Condiciones físicas y finalidad de la vista en el Timeo",
+      "statement": "El diálogo distingue la mecánica que permite ver de la finalidad asignada a la visión. Observar los ciclos celestes permite, según Timeo, contar, investigar el cielo y ordenar el pensamiento.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 195–197; caracteres UTF-16 [317470, 321540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aclara cada clase de explicación y qué supuestos son necesarios para pasar de una función a un propósito?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 195–197; caracteres UTF-16 [317470, 321540)",
+          "characterRange": [
+            317470,
+            321540
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1767",
+      "title": "Necesidad e inteligencia como causalidades que concurren",
+      "statement": "Timeo reinicia su relato para incorporar la necesidad y la causa errante. Propone una inteligencia que ordena una parte de los procesos sujetos a esta última.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 197–199; caracteres UTF-16 [321630, 324600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aspectos del devenir explica cada clase causal y qué limita el alcance de su cooperación?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 197–199; caracteres UTF-16 [321630, 324600)",
+          "characterRange": [
+            321630,
+            324600
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1768",
+      "title": "Receptáculo como condición del devenir de las imágenes",
+      "statement": "Timeo añade a modelo y copia aquello en lo que aparecen y desaparecen las formas sensibles. Las figuras de oro ilustran la distinción entre lo que permanece y la forma que cambia.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 199–202; caracteres UTF-16 [325340, 331710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ilumina la analogía del oro y qué deja abierto sobre la naturaleza del receptáculo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 199–202; caracteres UTF-16 [325340, 331710)",
+          "characterRange": [
+            325340,
+            331710
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1769",
+      "title": "Indeterminación del soporte para recibir formas distintas",
+      "statement": "El relato compara un material alisado y un líquido sin olor propio con lo que puede soportar configuraciones diversas. La analogía busca explicar la falta de una forma sensible propia del receptáculo.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 202–203; caracteres UTF-16 [331750, 334360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia hay entre neutralidad del soporte en los ejemplos y la indeterminación del receptáculo filosófico?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 202–203; caracteres UTF-16 [331750, 334360)",
+          "characterRange": [
+            331750,
+            334360
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1770",
+      "title": "Opinión verdadera y entendimiento según su modo de formación",
+      "statement": "Timeo distingue lo adquirido por enseñanza razonada de lo obtenido mediante persuasión. Con esa diferencia pretende fundamentar la distinción entre formas inteligibles y objetos sensibles.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 204–205; caracteres UTF-16 [334500, 337490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿De qué modo justificaría una diferencia en el origen de un estado cognitivo la existencia de objetos diferentes?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 204–205; caracteres UTF-16 [334500, 337490)",
+          "characterRange": [
+            334500,
+            337490
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1771",
+      "title": "Separación espontánea y ordenación mediante forma y número",
+      "statement": "El cedazo ilustra un primer agrupamiento de huellas semejantes en un receptáculo agitado. Timeo diferencia ese agrupamiento de asignarles proporción y forma mediante una inteligencia.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 206–207; caracteres UTF-16 [338550, 341150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué regularidades admite el relato antes de introducir el principio de ordenación?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 206–207; caracteres UTF-16 [338550, 341150)",
+          "characterRange": [
+            338550,
+            341150
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1772",
+      "title": "Geometrías elementales y límite de la transformación en el Timeo",
+      "statement": "El relato construye tres clases de sólidos con un tipo de triángulo rectángulo y el cubo con otro. Fuego, aire y agua pueden recombinarse en el modelo, mientras que la tierra recompone su propia clase.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 207–210; caracteres UTF-16 [341180, 347070)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se deducen las conversiones permitidas de las piezas geométricas postuladas?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 207–210; caracteres UTF-16 [341180, 347070)",
+          "characterRange": [
+            341180,
+            347070
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1773",
+      "title": "Tamaño y forma como explicación antigua de propiedades sensibles",
+      "statement": "Timeo atribuye a los sólidos tipos de movilidad, agudeza y estabilidad. Las unidades se postulan demasiado pequeñas para verse por separado y las masas se consideran perceptibles.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 210–212; caracteres UTF-16 [347100, 352120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observación se propone explicar con cada propiedad geométrica y qué prueba sería independiente de esa explicación?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 210–212; caracteres UTF-16 [347100, 352120)",
+          "characterRange": [
+            347100,
+            352120
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1774",
+      "title": "Desequilibrio y continuidad del movimiento en una física sin vacío",
+      "statement": "Timeo vincula reposo con equilibrio y movimiento con desigualdad. Atribuye la persistencia de los desplazamientos a la interacción de tamaños diferentes y a la clausura del cosmos.",
+      "kind": "tesis",
+      "domain": "Filosofía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 213–214; caracteres UTF-16 [352575, 355240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ocurre en el modelo si se modifica el supuesto de que los cuerpos llenan continuamente sus intersticios?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 213–214; caracteres UTF-16 [352575, 355240)",
+          "characterRange": [
+            352575,
+            355240
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1775",
+      "title": "Clasificación antigua de sustancias por fusibilidad y mezcla",
+      "statement": "Timeo agrupa ciertos metales entre las aguas fusibles y describe piedras, sales y sustancias cerosas mediante combinaciones de elementos e intersticios. Las categorías proceden del modelo físico del diálogo.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 214–218; caracteres UTF-16 [356110, 363920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones justifican una agrupación antigua y qué criterios producen una clasificación química diferente?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 214–218; caracteres UTF-16 [356110, 363920)",
+          "characterRange": [
+            356110,
+            363920
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1776",
+      "title": "Arriba y abajo según la posición en un universo esférico",
+      "statement": "Timeo usa la simetría respecto del centro y un desplazamiento hasta las antípodas para criticar un arriba y un abajo absolutos. Su explicación de pesado y liviano depende de regiones propias de los elementos.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 220–222; caracteres UTF-16 [366460, 371290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se sigue de la simetría por sí sola y qué necesita la física de los elementos que añade el diálogo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 220–222; caracteres UTF-16 [366460, 371290)",
+          "characterRange": [
+            366460,
+            371290
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1777",
+      "title": "Transmisión de una afección y umbral perceptivo en el Timeo",
+      "statement": "El diálogo distingue un cambio local de uno transmitido hasta el alma. También emplea la rapidez de salida o retorno al estado natural para caracterizar el dolor, el placer o su ausencia.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 222–224; caracteres UTF-16 [371850, 374990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia establece entre magnitud, propagación y velocidad de la afección?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 222–224; caracteres UTF-16 [371850, 374990)",
+          "characterRange": [
+            371850,
+            374990
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1778",
+      "title": "Unificación de sentidos por mecanismos de interacción corpuscular",
+      "statement": "Timeo aplica combinaciones y desplazamientos a estímulos de gusto, olor, oído y color. Incluso donde las causas propuestas son distintas, busca un repertorio físico compartido para ordenar fenómenos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 224–228; caracteres UTF-16 [374995, 382530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos observables son específicos de cada sentido y qué requiere el modelo común para explicarlos?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 224–228; caracteres UTF-16 [374995, 382530)",
+          "characterRange": [
+            374995,
+            382530
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1779",
+      "title": "Proporciones desconocidas al describir mezclas de colores",
+      "statement": "Timeo enumera mezclas que juzga plausibles y separa esas propuestas de una demostración exacta de las proporciones. El pasaje subraya el límite del conocimiento humano en su relato.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 228–229; caracteres UTF-16 [382535, 385250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia hay entre reproducir un efecto y conocer la composición y proporción que lo producen?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 228–229; caracteres UTF-16 [382535, 385250)",
+          "characterRange": [
+            382535,
+            385250
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1780",
+      "title": "Orden del alma y topografía simbólica del cuerpo",
+      "statement": "Timeo sitúa razón, ánimo y apetito en regiones distintas y presenta el corazón como puesto de guardia. La distribución traduce una jerarquía ética en anatomía narrativa.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 230–231; caracteres UTF-16 [386100, 389785)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué papel cumple cada separación espacial al explicar los conflictos y alianzas entre facultades?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 230–231; caracteres UTF-16 [386100, 389785)",
+          "characterRange": [
+            386100,
+            389785
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1781",
+      "title": "Producción de una visión e interpretación posterior en la adivinación",
+      "statement": "Timeo diferencia el trance al que atribuye las imágenes de la tarea de quien las examina luego. La descripción pertenece a su psicología antigua y no prueba capacidad predictiva.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 232–233; caracteres UTF-16 [390050, 393360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prueba independiente exigiría evaluar una interpretación y distinguirla de una lectura retrospectiva?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 232–233; caracteres UTF-16 [390050, 393360)",
+          "characterRange": [
+            390050,
+            393360
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1782",
+      "title": "Médula como anclaje corporal en la anatomía del Timeo",
+      "statement": "La exposición atribuye a la médula las ataduras mediante las cuales se vinculan las especies del alma al cuerpo. La analogía de las anclas organiza la explicación de huesos y tejidos en el relato.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 234–236; caracteres UTF-16 [395250, 398760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de la analogía explican protección y cuáles pretenden explicar vínculo entre cuerpo y alma?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 234–236; caracteres UTF-16 [395250, 398760)",
+          "characterRange": [
+            395250,
+            398760
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1783",
+      "title": "Intercambio entre protección, sensibilidad y longevidad en un diseño",
+      "statement": "Timeo contrapone una cabeza más protegida a otra más sensible y declara preferible una vida más breve y mejor. El argumento introduce una restricción dentro de la explicación finalista.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 236–238; caracteres UTF-16 [399650, 402250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué presupuestos anatómicos y qué preferencias de valor hacen falta para obtener esa elección?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 236–238; caracteres UTF-16 [399650, 402250)",
+          "characterRange": [
+            399650,
+            402250
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1784",
+      "title": "Criterio de vida vegetal en la gradación de facultades",
+      "statement": "Timeo distingue la vida de las plantas de la capacidad de deliberar y moverse por sí. Les atribuye en su modelo la facultad apetitiva y sitúa los cultivos después de las especies silvestres.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 239–241; caracteres UTF-16 [405280, 408150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del pasaje describe la relación histórica entre cultivo y plantas silvestres y qué parte depende de la psicología del diálogo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 239–241; caracteres UTF-16 [405280, 408150)",
+          "characterRange": [
+            405280,
+            408150
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1785",
+      "title": "Modelo de irrigación para relacionar respiración y nutrición",
+      "statement": "Timeo une ventilación, transformación del alimento y distribución por los vasos con analogías de redes y canales. La explicación es una hipótesis antigua que depende de su rechazo del vacío.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 241–245; caracteres UTF-16 [408680, 416190)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones se agrupan mediante la analogía y cuáles exigirían mecanismos distintos?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 241–245; caracteres UTF-16 [408680, 416190)",
+          "characterRange": [
+            408680,
+            416190
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1786",
+      "title": "Balance de intercambios al explicar crecimiento y declive",
+      "statement": "El discurso compara lo incorporado y lo perdido para distinguir crecimiento y agotamiento. Atribuye haber cambiado ese balance durante la vejez a propiedades de los triángulos del cuerpo.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 245–246; caracteres UTF-16 [416215, 419375)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué distingue el criterio de balance y el mecanismo antiguo propuesto para explicar su cambio?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 245–246; caracteres UTF-16 [416215, 419375)",
+          "characterRange": [
+            416215,
+            419375
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1787",
+      "title": "Desorden de elementos y reversión de tejidos en una patología antigua",
+      "statement": "Timeo agrupa afecciones por desequilibrio elemental, por inversión del proceso de formación de tejidos y por causas atribuidas al aire y a humores. Son categorías de su descripción antigua de la enfermedad.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 246–251; caracteres UTF-16 [419480, 428305)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué supuestos compartidos organizan los tres grupos de causas en la edición y cuáles pertenecen a cada grupo?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 246–251; caracteres UTF-16 [419480, 428305)",
+          "characterRange": [
+            419480,
+            428305
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1788",
+      "title": "Mala disposición, educación y atribución de responsabilidad",
+      "statement": "Timeo atribuye la conducta viciosa a constitución corporal y mala educación y reparte responsabilidad entre quienes forman y quienes son formados. A la vez conserva un papel para aprender y ejercitarse.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 252–254; caracteres UTF-16 [430750, 435090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo admite el argumento la intervención educativa si las condiciones de partida no se eligen?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 252–254; caracteres UTF-16 [430750, 435090)",
+          "characterRange": [
+            430750,
+            435090
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1789",
+      "title": "Formación corporal e intelectual como proporción recíproca",
+      "statement": "Timeo propone que el desarrollo de una dimensión se acompañe de actividad en la otra. Su idea de equilibrio entre cuerpo y alma traslada al cuidado la proporción que organiza el cosmos.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 254–256; caracteres UTF-16 [435100, 439420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿El equilibrio se entiende como un estado, como actividad compensatoria o como combinación de ambos?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 254–256; caracteres UTF-16 [435100, 439420)",
+          "characterRange": [
+            435100,
+            439420
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1790",
+      "title": "Ejercicio de facultades y afinidad del pensamiento con su objeto",
+      "statement": "El cierre antropológico vincula qué facultad se fortalece con qué se practica. Presenta el aprendizaje de los movimientos del cosmos como corrección de los desórdenes del alma.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 257–258; caracteres UTF-16 [440820, 443670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conexión establece el diálogo entre cultivo de la razón, conocimiento y felicidad?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 257–258; caracteres UTF-16 [440820, 443670)",
+          "characterRange": [
+            440820,
+            443670
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1791",
+      "title": "Transformación de especies como conclusión moral de la cosmología",
+      "statement": "El discurso concluye con una narración de reencarnación en clases de animales, organizada mediante supuestas jerarquías de inteligencia y de sexo. La composición del mundo queda completa dentro del relato.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 259–261; caracteres UTF-16 [443810, 448760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué función cumple esa clasificación en la estructura del discurso y qué premisas éticas antiguas la sostienen?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 259–261; caracteres UTF-16 [443810, 448760)",
+          "characterRange": [
+            443810,
+            448760
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · análisis del Timeo y su recepción",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1792",
+      "title": "Final conservado del Critias e interpretaciones de su interrupción",
+      "statement": "La introducción de Lisi distingue la hipótesis de abandono para componer las Leyes de una interrupción deliberada. La transmisión deja en suspenso el discurso de Zeus, por lo que la intención no queda decidida por el texto conservado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Francisco Lisi · introducción al Critias",
+        "location": "Gredos, pp. 265–266; caracteres UTF-16 [448777, 451250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia externa permitiría distinguir pérdida, abandono y cierre intencional?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 265–266; caracteres UTF-16 [448777, 451250)",
+          "characterRange": [
+            448777,
+            451250
+          ],
+          "speaker": "Francisco Lisi · introducción al Critias",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · función de los mitos en los diálogos de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-myths/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1793",
+      "title": "Cataclismo local y ciclos cósmicos en una interpretación de Platón",
+      "statement": "Lisi distingue el cataclismo de Atenas y Atlántida del cambio cósmico narrado en el Político. En su interpretación, ambos pertenecen a tiempos distintos del esquema histórico platónico.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Francisco Lisi · introducción al Critias",
+        "location": "Gredos, pp. 268–271; caracteres UTF-16 [455450, 460285)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasajes identifican la escala del desastre y el modo de gobierno atribuido a cada período?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 268–271; caracteres UTF-16 [455450, 460285)",
+          "characterRange": [
+            455450,
+            460285
+          ],
+          "speaker": "Francisco Lisi · introducción al Critias",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · función de los mitos en los diálogos de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-myths/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1794",
+      "title": "Castigo como rectificación del desorden en el relevo de discursos",
+      "statement": "Al comienzo del Critias, Timeo pide que una equivocación reciba una rectificación que restituya el orden. La edición señala el doble sentido musical y moral de esa formulación.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 275–276; caracteres UTF-16 [464190, 465230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué continuidad hay entre rectificar una exposición y el castigo anunciado en la última página?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 275–276; caracteres UTF-16 [464190, 465230)",
+          "characterRange": [
+            464190,
+            465230
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1795",
+      "title": "Familiaridad del público y detección de una imitación deficiente",
+      "statement": "Critias sostiene que la familiaridad con el tema permite examinar con más exigencia el parecido, mientras que temas remotos pueden aceptar descripciones de escasa precisión.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 276–277; caracteres UTF-16 [465270, 467820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo separar el efecto de la familiaridad de la exactitud real del relato o de la imagen?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 276–277; caracteres UTF-16 [465270, 467820)",
+          "characterRange": [
+            465270,
+            467820
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1796",
+      "title": "Invocación de la memoria y plan incompleto de la guerra",
+      "statement": "Critias invoca a Mnemósine, recapitula la guerra anunciada y empieza por las formas políticas. El resto del texto conservado desarrolla ese marco y se interrumpe antes del relato detallado de la guerra.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, p. 278; caracteres UTF-16 [468965, 470390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información procede de un resumen, cuál recibe desarrollo y cuál queda anunciada?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, p. 278; caracteres UTF-16 [468965, 470390)",
+          "characterRange": [
+            468965,
+            470390
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        },
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1797",
+      "title": "Distribución divina del territorio y gobierno por convicción",
+      "statement": "Critias describe un reparto sin disputa y una conducción del alma comparada con el timón. La afinidad de Atenea y Hefesto con la sabiduría se vincula a la constitución atribuida a Atenas.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 278–279; caracteres UTF-16 [470400, 472600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué justificación del orden político ofrece la analogía pastoral y qué tipo de autoridad asigna a sus fundadores?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 278–279; caracteres UTF-16 [470400, 472600)",
+          "characterRange": [
+            470400,
+            472600
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1798",
+      "title": "Supervivencia de nombres y coste de conservar acciones antiguas",
+      "statement": "En la página 280, Critias separa la conservación de nombres de la memoria de las acciones y leyes. Atribuye parte de la pérdida a la prioridad que imponen las carencias de varias generaciones.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, p. 280; caracteres UTF-16 [472730, 473625)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones materiales permiten sostener una tradición o emprender una investigación del pasado?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, p. 280; caracteres UTF-16 [472730, 473625)",
+          "characterRange": [
+            472730,
+            473625
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1799",
+      "title": "Estatua armada como argumento narrativo sobre funciones compartidas",
+      "statement": "En las páginas 280–281, Critias usa la representación armada de la diosa para apoyar la atribución de una virtud común a mujeres y hombres. El paso de imagen a práctica histórica requiere pruebas distintas.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 281–282; caracteres UTF-16 [474830, 477050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permitiría evaluar si una imagen religiosa refleja funciones sociales en el período que se le atribuye?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 281–282; caracteres UTF-16 [474830, 477050)",
+          "characterRange": [
+            474830,
+            477050
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1800",
+      "title": "Erosión de Ática y huellas aducidas por Critias",
+      "statement": "El relato reconstruye un suelo más fértil, bosques y agua retenida a partir de indicios atribuidos al presente del narrador. La metáfora de un cuerpo erosionado organiza esa comparación.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 282–284; caracteres UTF-16 [477200, 481150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datación y controles harían falta para vincular las huellas citadas a los cambios ambientales concretos?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 282–284; caracteres UTF-16 [477200, 481150)",
+          "characterRange": [
+            477200,
+            481150
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1801",
+      "title": "Distribución espacial de los guardianes en la Atenas narrada",
+      "statement": "Critias sitúa en la acrópolis las viviendas, comedores y espacios comunes de los guardianes y en sus laderas otras ocupaciones. La disposición concreta materialmente la separación institucional descrita antes.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 283–284; caracteres UTF-16 [479450, 482080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo modifica la residencia común el ejercicio de la vigilancia y la relación de los guardianes con los demás ciudadanos?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 283–284; caracteres UTF-16 [479450, 482080)",
+          "characterRange": [
+            479450,
+            482080
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1802",
+      "title": "Traducciones sucesivas de nombres en la cadena de transmisión",
+      "statement": "Critias justifica los nombres griegos de los atlantes mediante una traducción egipcia previa y una segunda realizada por Solón. Es una explicación interna de la forma de los nombres.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 284–285; caracteres UTF-16 [482350, 483490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué falta para comparar un nombre griego con un referente anterior independiente de la narración?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 284–285; caracteres UTF-16 [482350, 483490)",
+          "characterRange": [
+            482350,
+            483490
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1803",
+      "title": "Reparto dinástico y prelación del linaje de Atlante",
+      "statement": "Critias distribuye diez territorios entre cinco pares de gemelos y otorga prelación al primogénito. La narración diferencia gobierno de un territorio y dirección del conjunto.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 286–287; caracteres UTF-16 [484690, 488243)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué facultades conserva cada rey y cuáles dependen del linaje que encabeza la alianza?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 286–287; caracteres UTF-16 [484690, 488243)",
+          "characterRange": [
+            484690,
+            488243
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1804",
+      "title": "Infraestructura concéntrica para controlar el acceso a la metrópoli",
+      "statement": "Los anillos, puentes, canal y guardias de la Atlántida narrada ordenan el acceso al centro real y a los puertos. Las medidas y materiales detallan el diseño dentro del relato.",
+      "kind": "concepto",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 288–291; caracteres UTF-16 [489190, 495460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte de la disposición describe defensa, acceso comercial y representación del poder, respectivamente?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 288–291; caracteres UTF-16 [489190, 495460)",
+          "characterRange": [
+            489190,
+            495460
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1805",
+      "title": "Llanura canalizada y capacidad de movilización de un reino",
+      "statement": "Critias conecta transporte, riego y cosechas con la división en distritos que aportan tropas, carros y tripulación. Las cifras especifican una capacidad dentro del modelo narrado.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 292–293; caracteres UTF-16 [496980, 499475)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué supuestos sobre población, recursos y reclutamiento permiten pasar de la extensión narrada a las fuerzas enumeradas?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 292–293; caracteres UTF-16 [496980, 499475)",
+          "characterRange": [
+            496980,
+            499475
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1806",
+      "title": "Obligaciones de los reyes atlantes y juicio entre pares",
+      "statement": "El Critias describe autoridad local, cooperación bajo la estirpe de Atlante, restricciones sobre conflicto entre reyes y un juicio ritual que deja constancia escrita.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 293–295; caracteres UTF-16 [499515, 502878)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones quedan sujetas a revisión colectiva aunque cada rey gobierne en su región?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 293–295; caracteres UTF-16 [499515, 502878)",
+          "characterRange": [
+            499515,
+            502878
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1807",
+      "title": "Riqueza, virtud común y cambio de criterio en la decadencia atlante",
+      "statement": "Critias atribuye la prosperidad inicial a la virtud y la concordia y vincula la decadencia a tomar los bienes externos como medida de excelencia. La mezcla de naturalezas funciona como explicación interna del relato.",
+      "kind": "tesis",
+      "domain": "Filosofía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, p. 295; caracteres UTF-16 [502900, 504260)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del diagnóstico depende de un supuesto mítico y qué relación política se propone entre riqueza, virtud y juicio?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, p. 295; caracteres UTF-16 [502900, 504260)",
+          "characterRange": [
+            502900,
+            504260
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · función de los mitos en los diálogos de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-myths/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1808",
+      "title": "Convocatoria de Zeus y desenlace transmitido en suspenso",
+      "statement": "Zeus observa la degradación y anuncia que intervendrá para corregirla. El texto se corta al comenzar su discurso y deja sin exponer la forma del castigo que se disponía a comunicar.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F48",
+        "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+        "author": "Platón",
+        "location": "Gredos, pp. 295–296; caracteres UTF-16 [503020, 504912)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué consecuencias están narradas en el Timeo y cuáles sólo quedan anunciadas en el cierre del Critias?",
+      "evidence": [
+        {
+          "sourceId": "F48",
+          "anchor": "Gredos, pp. 295–296; caracteres UTF-16 [503020, 504912)",
+          "characterRange": [
+            503020,
+            504912
+          ],
+          "speaker": "Platón",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        },
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
         }
       ]
     }
@@ -100140,6 +104122,942 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La distinción entre estado material y alcance de la licencia aparece en regímenes históricos diferentes.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2523",
+      "from": "idea-1705",
+      "to": "idea-1708",
+      "kind": "relaciona",
+      "note": "La forma del diálogo distingue el progreso de la investigación del triunfo de un interlocutor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2524",
+      "from": "idea-1706",
+      "to": "idea-1713",
+      "kind": "presupone",
+      "note": "El criterio de suficiencia evalúa vidas completas con respecto a esa pregunta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2525",
+      "from": "idea-1707",
+      "to": "idea-1710",
+      "kind": "presupone",
+      "note": "La división por especies busca diferencias que la etiqueta común deja abiertas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2526",
+      "from": "idea-1708",
+      "to": "idea-1707",
+      "kind": "ejemplifica",
+      "note": "El reconocimiento de diferencias se aplica de forma simétrica a placeres y conocimientos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2527",
+      "from": "idea-1709",
+      "to": "idea-1707",
+      "kind": "precisa",
+      "note": "Las dificultades relativas a la forma van más allá de clasificar casos bajo un nombre.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2528",
+      "from": "idea-1710",
+      "to": "idea-1709",
+      "kind": "relaciona",
+      "note": "La clasificación intermedia concreta una parte del problema de lo uno y lo múltiple.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2529",
+      "from": "idea-1711",
+      "to": "idea-1710",
+      "kind": "ejemplifica",
+      "note": "Los intervalos proporcionan un conjunto intermedio entre una voz y sus variaciones indefinidas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2530",
+      "from": "idea-1712",
+      "to": "idea-1710",
+      "kind": "ejemplifica",
+      "note": "La enumeración puede partir de la diversidad observada para reconstruir una unidad organizada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2531",
+      "from": "idea-1713",
+      "to": "idea-1708",
+      "kind": "ejemplifica",
+      "note": "Dos tesis rivales quedan sometidas a los mismos requisitos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2532",
+      "from": "idea-1714",
+      "to": "idea-1713",
+      "kind": "permite_contrastar",
+      "note": "El caso pone a prueba la autosuficiencia del placer.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2533",
+      "from": "idea-1715",
+      "to": "idea-1713",
+      "kind": "ejemplifica",
+      "note": "La mezcla responde a los límites mostrados por las dos vidas consideradas aisladamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2534",
+      "from": "idea-1716",
+      "to": "idea-1710",
+      "kind": "precisa",
+      "note": "La distinción entre límite e ilimitado se aplica al ordenar una pluralidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2535",
+      "from": "idea-1717",
+      "to": "idea-1716",
+      "kind": "presupone",
+      "note": "Para identificar el producto hay que distinguir variación, regularidad y agente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2536",
+      "from": "idea-1718",
+      "to": "idea-1716",
+      "kind": "ejemplifica",
+      "note": "El más y el menos identifica un género compartido sin resolver la evaluación ética.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2537",
+      "from": "idea-1719",
+      "to": "idea-1717",
+      "kind": "ejemplifica",
+      "note": "El intelecto se sitúa en el género de la causa de la composición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2538",
+      "from": "idea-1720",
+      "to": "idea-1717",
+      "kind": "relaciona",
+      "note": "La salud se presenta como un equilibrio de la mezcla sometido a cambio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2539",
+      "from": "idea-1721",
+      "to": "idea-1720",
+      "kind": "precisa",
+      "note": "El modelo de restauración deja abierta una tercera condición además de dolor y placer.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2540",
+      "from": "idea-1722",
+      "to": "idea-1723",
+      "kind": "presupone",
+      "note": "La distinción aporta la facultad que permitiría orientar el deseo hacia un estado ausente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2541",
+      "from": "idea-1723",
+      "to": "idea-1720",
+      "kind": "precisa",
+      "note": "El estado que orienta la conducta puede estar ausente mientras se experimenta el desequilibrio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2542",
+      "from": "idea-1724",
+      "to": "idea-1723",
+      "kind": "ejemplifica",
+      "note": "El estado presente puede diferir del contenido anticipado por la memoria.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2543",
+      "from": "idea-1725",
+      "to": "idea-1724",
+      "kind": "relaciona",
+      "note": "La anticipación hace posible plantear la pregunta por la verdad de aquello que se disfruta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2544",
+      "from": "idea-1726",
+      "to": "idea-1725",
+      "kind": "precisa",
+      "note": "La distinción entre juicio e imagen ofrece dos lugares donde puede entrar el error.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2545",
+      "from": "idea-1727",
+      "to": "idea-1725",
+      "kind": "matiza",
+      "note": "El desajuste puede deberse a la escala de evaluación además de a la creencia sobre el objeto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2546",
+      "from": "idea-1728",
+      "to": "idea-1721",
+      "kind": "precisa",
+      "note": "El estado neutro se sostiene por la diferencia entre cambiar y percibir el cambio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2547",
+      "from": "idea-1729",
+      "to": "idea-1718",
+      "kind": "matiza",
+      "note": "El grado aporta información descriptiva aunque no resuelva la evaluación ética.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2548",
+      "from": "idea-1730",
+      "to": "idea-1724",
+      "kind": "precisa",
+      "note": "El ejemplo de carencia y esperanza es una clase de mezcla entre cuerpo y alma.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2549",
+      "from": "idea-1731",
+      "to": "idea-1730",
+      "kind": "ejemplifica",
+      "note": "El diálogo interpreta la risa cómica como un placer mezclado con otras afecciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2550",
+      "from": "idea-1732",
+      "to": "idea-1728",
+      "kind": "precisa",
+      "note": "El placer puro añade una experiencia positiva a una situación sin dolor previo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2551",
+      "from": "idea-1733",
+      "to": "idea-1732",
+      "kind": "relaciona",
+      "note": "El criterio de pureza permite comparar placeres que difieren en intensidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2552",
+      "from": "idea-1734",
+      "to": "idea-1720",
+      "kind": "relaciona",
+      "note": "El modelo de restauración permite preguntar si el bien está en la transición o en el estado resultante.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2553",
+      "from": "idea-1735",
+      "to": "idea-1733",
+      "kind": "relaciona",
+      "note": "Cantidad, precisión y pureza corresponden a criterios diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2554",
+      "from": "idea-1736",
+      "to": "idea-1735",
+      "kind": "precisa",
+      "note": "La exactitud también depende del estatuto de aquello que se mide o cuenta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2555",
+      "from": "idea-1737",
+      "to": "idea-1736",
+      "kind": "precisa",
+      "note": "La distinción de objetos se usa para fijar el criterio de una jerarquía de saberes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2556",
+      "from": "idea-1738",
+      "to": "idea-1737",
+      "kind": "matiza",
+      "note": "Un orden de exactitud y un criterio práctico de admisión responden a preguntas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2557",
+      "from": "idea-1739",
+      "to": "idea-1738",
+      "kind": "precisa",
+      "note": "La apertura a técnicas útiles permite comparar el caso de placeres que interfieren en la mezcla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2558",
+      "from": "idea-1740",
+      "to": "idea-1717",
+      "kind": "ejemplifica",
+      "note": "La buena mezcla requiere una organización identificable más allá de la lista de ingredientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2559",
+      "from": "idea-1741",
+      "to": "idea-1740",
+      "kind": "precisa",
+      "note": "El orden final aplica criterios obtenidos del examen de la mezcla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2560",
+      "from": "idea-1742",
+      "to": "idea-1753",
+      "kind": "matiza",
+      "note": "El propio discurso del personaje declara el estatuto de lo que expone.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2561",
+      "from": "idea-1743",
+      "to": "idea-1742",
+      "kind": "precisa",
+      "note": "La datación y la atribución doctrinal plantean problemas filológicos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2562",
+      "from": "idea-1744",
+      "to": "idea-1743",
+      "kind": "matiza",
+      "note": "La proximidad dramática entre textos no fija por sí sola el plan de composición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2563",
+      "from": "idea-1745",
+      "to": "idea-1750",
+      "kind": "relaciona",
+      "note": "La petición de mostrar en acción una ciudad proporciona un vínculo explícito con el marco político.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2564",
+      "from": "idea-1746",
+      "to": "idea-1742",
+      "kind": "relaciona",
+      "note": "El acceso a una obra o parte de ella condiciona las doctrinas que se le atribuyen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2565",
+      "from": "idea-1747",
+      "to": "idea-1743",
+      "kind": "relaciona",
+      "note": "Cada testimonio filológico tiene un tipo de información cronológica propio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2566",
+      "from": "idea-1748",
+      "to": "idea-1750",
+      "kind": "presupone",
+      "note": "El relato posterior debe mostrar cómo se comporta esa institución bajo presión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2567",
+      "from": "idea-1749",
+      "to": "idea-1748",
+      "kind": "matiza",
+      "note": "El reparto de funciones de la ciudad incorpora mecanismos de control que merecen examen separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2568",
+      "from": "idea-1750",
+      "to": "idea-1744",
+      "kind": "precisa",
+      "note": "El prólogo declara un propósito que puede distinguirse de proyectos posteriores hipotéticos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2569",
+      "from": "idea-1751",
+      "to": "idea-1673",
+      "kind": "precisa",
+      "note": "La autoridad del archivo egipcio se apoya en una explicación interna de su preservación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2570",
+      "from": "idea-1752",
+      "to": "idea-1751",
+      "kind": "relaciona",
+      "note": "La continuidad oral y la conservación documental son mecanismos distintos en la historia narrada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2571",
+      "from": "idea-1753",
+      "to": "idea-1737",
+      "kind": "relaciona",
+      "note": "Ambos diálogos vinculan el grado de certeza con la estabilidad del objeto estudiado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2572",
+      "from": "idea-1754",
+      "to": "idea-1719",
+      "kind": "relaciona",
+      "note": "El Timeo da una formulación teleológica a la atribución de inteligencia al cosmos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2573",
+      "from": "idea-1755",
+      "to": "idea-1717",
+      "kind": "ejemplifica",
+      "note": "Una mezcla ordenada se explica mediante relaciones definidas entre sus términos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2574",
+      "from": "idea-1756",
+      "to": "idea-1754",
+      "kind": "precisa",
+      "note": "La unidad postulada tiene consecuencias para las relaciones del conjunto con un posible exterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2575",
+      "from": "idea-1757",
+      "to": "idea-1755",
+      "kind": "relaciona",
+      "note": "La proporción se aplica también a una estructura que el relato distingue del cuerpo visible.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2576",
+      "from": "idea-1758",
+      "to": "idea-1757",
+      "kind": "precisa",
+      "note": "La composición del alma explica las distinciones que puede reconocer.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2577",
+      "from": "idea-1759",
+      "to": "idea-1753",
+      "kind": "ejemplifica",
+      "note": "La oposición entre devenir y ser estable tiene una consecuencia para el lenguaje temporal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2578",
+      "from": "idea-1760",
+      "to": "idea-1759",
+      "kind": "precisa",
+      "note": "Los ciclos concretan la medida de la imagen temporal del modelo eterno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2579",
+      "from": "idea-1761",
+      "to": "idea-1753",
+      "kind": "matiza",
+      "note": "La exposición combina clases de afirmaciones con fundamentos diferenciables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2580",
+      "from": "idea-1762",
+      "to": "idea-1754",
+      "kind": "precisa",
+      "note": "La plenitud del todo exige que incluya también vivientes mortales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2581",
+      "from": "idea-1763",
+      "to": "idea-1762",
+      "kind": "relaciona",
+      "note": "La génesis corporal y la existencia moral del viviente se tratan en pasajes consecutivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2582",
+      "from": "idea-1764",
+      "to": "idea-1758",
+      "kind": "ejemplifica",
+      "note": "El reconocimiento falla cuando se perturban las relaciones en que se apoya.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2583",
+      "from": "idea-1765",
+      "to": "idea-1764",
+      "kind": "relaciona",
+      "note": "El diálogo pasa de la conmoción perceptiva a una hipótesis sobre una modalidad sensorial particular.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2584",
+      "from": "idea-1766",
+      "to": "idea-1765",
+      "kind": "precisa",
+      "note": "La explicación teleológica se presenta después de describir una causa auxiliar física.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2585",
+      "from": "idea-1767",
+      "to": "idea-1766",
+      "kind": "precisa",
+      "note": "La distinción entre dos clases de causa pasa de la vista a la explicación del cosmos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2586",
+      "from": "idea-1768",
+      "to": "idea-1753",
+      "kind": "matiza",
+      "note": "El binomio de modelo e imagen se amplía al buscar condiciones de su manifestación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2587",
+      "from": "idea-1769",
+      "to": "idea-1768",
+      "kind": "precisa",
+      "note": "El discurso atribuye al soporte propiedades distintas de las de cada forma recibida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2588",
+      "from": "idea-1770",
+      "to": "idea-1758",
+      "kind": "precisa",
+      "note": "El contraste de opinión y conocimiento se apoya aquí en los procesos por los que se forman.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2589",
+      "from": "idea-1771",
+      "to": "idea-1767",
+      "kind": "ejemplifica",
+      "note": "Un fenómeno regular puede atribuirse a la necesidad antes de introducir una finalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2590",
+      "from": "idea-1772",
+      "to": "idea-1771",
+      "kind": "precisa",
+      "note": "Asignar formas a los componentes permite derivar reglas de recomposición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2591",
+      "from": "idea-1773",
+      "to": "idea-1772",
+      "kind": "precisa",
+      "note": "Las figuras elementales se usan para enlazar estructura postulada y propiedades visibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2592",
+      "from": "idea-1774",
+      "to": "idea-1756",
+      "kind": "precisa",
+      "note": "La clausura del cosmos reaparece como restricción de una explicación física concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2593",
+      "from": "idea-1775",
+      "to": "idea-1773",
+      "kind": "ejemplifica",
+      "note": "Una teoría de partículas postula estructuras distintas para propiedades macroscópicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2594",
+      "from": "idea-1776",
+      "to": "idea-1756",
+      "kind": "ejemplifica",
+      "note": "La forma del cosmos sustenta una objeción al traslado de una orientación local a todo el universo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2595",
+      "from": "idea-1777",
+      "to": "idea-1720",
+      "kind": "relaciona",
+      "note": "El Timeo aporta una explicación física antigua a la relación entre restauración y placer.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2596",
+      "from": "idea-1778",
+      "to": "idea-1777",
+      "kind": "precisa",
+      "note": "El paso de una teoría general de la sensibilidad a un órgano requiere premisas adicionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2597",
+      "from": "idea-1779",
+      "to": "idea-1773",
+      "kind": "matiza",
+      "note": "La apariencia observada tampoco identifica por sí sola la estructura que la explica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2598",
+      "from": "idea-1780",
+      "to": "idea-1762",
+      "kind": "precisa",
+      "note": "La hechura del cuerpo incluye la ubicación de facultades que el diálogo considera mortales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2599",
+      "from": "idea-1781",
+      "to": "idea-1562",
+      "kind": "relaciona",
+      "note": "La procedencia de una visión y la comprobación de su contenido son preguntas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2600",
+      "from": "idea-1782",
+      "to": "idea-1780",
+      "kind": "precisa",
+      "note": "La ubicación de facultades y su soporte material reciben explicaciones complementarias en el texto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2601",
+      "from": "idea-1783",
+      "to": "idea-1767",
+      "kind": "ejemplifica",
+      "note": "La finalidad se formula bajo condiciones que limitan la combinación de propiedades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2602",
+      "from": "idea-1784",
+      "to": "idea-1780",
+      "kind": "relaciona",
+      "note": "La facultad apetitiva se separa de la razón en el cuerpo humano y también se usa para clasificar otros vivientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2603",
+      "from": "idea-1785",
+      "to": "idea-1774",
+      "kind": "ejemplifica",
+      "note": "El rechazo del vacío condiciona la explicación del intercambio respiratorio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2604",
+      "from": "idea-1786",
+      "to": "idea-1785",
+      "kind": "precisa",
+      "note": "El transporte interno se conecta con retención y pérdida de materiales a lo largo de la vida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2605",
+      "from": "idea-1787",
+      "to": "idea-1786",
+      "kind": "relaciona",
+      "note": "El modelo de formación explica por inversión parte de la descomposición que postula el diálogo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2606",
+      "from": "idea-1788",
+      "to": "idea-1763",
+      "kind": "matiza",
+      "note": "La explicación del mal involuntario precisa cómo se interpreta la responsabilidad en el marco moral del diálogo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2607",
+      "from": "idea-1789",
+      "to": "idea-1740",
+      "kind": "relaciona",
+      "note": "La proporción sirve en ambos diálogos para caracterizar el orden de un conjunto con partes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2608",
+      "from": "idea-1790",
+      "to": "idea-1766",
+      "kind": "precisa",
+      "note": "La finalidad atribuida a la observación celeste se retoma como práctica formativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2609",
+      "from": "idea-1791",
+      "to": "idea-1763",
+      "kind": "precisa",
+      "note": "La coda aplica la ley del destino del relato a clases de vivientes antes pendientes de explicar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2610",
+      "from": "idea-1792",
+      "to": "idea-1744",
+      "kind": "relaciona",
+      "note": "El estado de transmisión limita la reconstrucción de un programa dramático más amplio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2611",
+      "from": "idea-1793",
+      "to": "idea-1751",
+      "kind": "precisa",
+      "note": "La continuidad egipcia descrita en el Timeo delimita el alcance de una ruptura narrada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2612",
+      "from": "idea-1794",
+      "to": "idea-1808",
+      "kind": "relaciona",
+      "note": "La idea de corregir el desorden aparece en la transición y en el desenlace conservado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2613",
+      "from": "idea-1795",
+      "to": "idea-1753",
+      "kind": "matiza",
+      "note": "Al estatuto del objeto se añade la capacidad de examen del auditorio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2614",
+      "from": "idea-1796",
+      "to": "idea-1792",
+      "kind": "precisa",
+      "note": "La distinción entre programa y texto conservado delimita qué episodios se pueden atribuir al Critias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2615",
+      "from": "idea-1797",
+      "to": "idea-1748",
+      "kind": "relaciona",
+      "note": "El programa de instituciones se reinscribe en una narración de origen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2616",
+      "from": "idea-1798",
+      "to": "idea-1751",
+      "kind": "matiza",
+      "note": "La guerra y los cataclismos explican rupturas, mientras la reconstrucción documental también tiene costes sostenidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2617",
+      "from": "idea-1799",
+      "to": "idea-1748",
+      "kind": "permite_contrastar",
+      "note": "El Critias ofrece un argumento figurativo para una disposición antes expuesta como parte de la ciudad ideal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2618",
+      "from": "idea-1800",
+      "to": "idea-1420",
+      "kind": "precisa",
+      "note": "La cronología ambiental necesita contrastes independientes de la fecha narrada por Platón.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2619",
+      "from": "idea-1801",
+      "to": "idea-1750",
+      "kind": "ejemplifica",
+      "note": "La descripción transforma la organización abstracta de la ciudad en una distribución espacial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2620",
+      "from": "idea-1802",
+      "to": "idea-1673",
+      "kind": "precisa",
+      "note": "La autoridad invocada incluye una cadena de mediación lingüística explícita.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2621",
+      "from": "idea-1803",
+      "to": "idea-1806",
+      "kind": "presupone",
+      "note": "El reparto territorial permite distinguir autoridad local y obligaciones comunes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2622",
+      "from": "idea-1804",
+      "to": "idea-1803",
+      "kind": "relaciona",
+      "note": "El plano establece una centralidad espacial que acompaña a la prelación política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2623",
+      "from": "idea-1805",
+      "to": "idea-1804",
+      "kind": "precisa",
+      "note": "El sistema de canales también interviene en la articulación del territorio productivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2624",
+      "from": "idea-1806",
+      "to": "idea-1803",
+      "kind": "precisa",
+      "note": "La autoridad compartida impone obligaciones concretas a un reparto dinástico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2625",
+      "from": "idea-1807",
+      "to": "idea-1740",
+      "kind": "relaciona",
+      "note": "Ambos diálogos distinguen bienes disponibles de los criterios que ordenan su uso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2626",
+      "from": "idea-1808",
+      "to": "idea-1796",
+      "kind": "precisa",
+      "note": "La comparación verifica hasta dónde se cumplen los anuncios narrativos.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -103226,6 +108144,164 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 85.732 caracteres UTF-16 del archivo de subtítulos recuperados sin minutaje. Las referencias complementarias contrastan aspectos identificables. Sigue pendiente el cotejo audiovisual."
+    },
+    "F48": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "bbef21b3e3178ce456dfadc2fbfdd84a31a1db4b11616f9842b48232385a72db",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 504912,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 22000,
+          "sha256": "5ea0092a87c6eeb58d8ce9773076ad2320593ce624116400703c715ad18ba77a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Portadilla, créditos, introducción y bibliografía del Filebo, y apertura de la discusión."
+        },
+        {
+          "start": 22000,
+          "end": 46000,
+          "sha256": "ef1fb0419f86a658238646635e0fd40199338ff1db32ba8bd4a705ddf1801973",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Tesis en liza, unidad y multiplicidad, divisiones intermedias, intervalos y letras."
+        },
+        {
+          "start": 46000,
+          "end": 73000,
+          "sha256": "22a0b2fa2c04b566d2ccc0a38e73acfc849c0e886497ad776b5452ba51d067e6",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Suficiencia del bien, vidas sometidas a prueba, límite, ilimitado, mezcla y causa."
+        },
+        {
+          "start": 73000,
+          "end": 99000,
+          "sha256": "5f437d56ed3a65e0c2dbada248d6ed55c519f44e3effc19ec72935f9a8aa1116",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Razón cósmica, restauración, anticipación, estado neutro, sensación, memoria y deseo."
+        },
+        {
+          "start": 99000,
+          "end": 127000,
+          "sha256": "62add1b41d65912b2424da6cba6529e2d07606a375fd1260a96116c5083c600d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Concurrencia de sensaciones, falsedad, imaginación, distancia y casos extremos."
+        },
+        {
+          "start": 127000,
+          "end": 157000,
+          "sha256": "1eaf6f71093f608a5e0fd8734a6c2c81d2feb4a2c53c30eab8e271aee8ee38b0",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Afectos mixtos, comedia, placer puro, génesis y grados de exactitud de los saberes."
+        },
+        {
+          "start": 157000,
+          "end": 187966,
+          "sha256": "f439fe701e37697e8f477ed04c39ed21a16ed734503f33c9e11b03d516b82002",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Dialéctica, composición de la vida mixta, proporción y jerarquía final del Filebo."
+        },
+        {
+          "start": 187966,
+          "end": 214000,
+          "sha256": "12dcb3a24fc0bf091bd8f0caf78c8d7b14280e5d7e3947282d19d33839b468e6",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Introducción al Timeo, autenticidad, cronologías, recepción oral y relación con la República."
+        },
+        {
+          "start": 214000,
+          "end": 243000,
+          "sha256": "06363e9f1318d3d899c64e2544f1414c870ab0266db37344aefc06de0683e2ef",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Estructura, lectura política, tradición, aparato bibliográfico y comienzo del Timeo."
+        },
+        {
+          "start": 243000,
+          "end": 271000,
+          "sha256": "66486570383e198ca4e5b693b5b9630157a813a2e600b5f15747a5b3d20b2dad",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Orden político, petición de Sócrates, relato de Critias, archivo egipcio e inicio de la cosmología."
+        },
+        {
+          "start": 271000,
+          "end": 299000,
+          "sha256": "fbab4f6e281fe02866ff4d00b79680cd736bb9d957769d9968954e21b96425ba",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Causa, modelo y cosmos, proporción, alma del mundo, tiempo y revoluciones planetarias."
+        },
+        {
+          "start": 299000,
+          "end": 328000,
+          "sha256": "97ece5853e51b7dea2b5ee061f245d6db02996f6590736cd7c5b6b033fd27ed7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Astros, generaciones divinas, alma humana, percepción, causas auxiliares y necesidad."
+        },
+        {
+          "start": 328000,
+          "end": 356000,
+          "sha256": "0ace9e737bc098f71f6968df66add0fbd43da1f5a3a505f96a2d80054353453e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Receptáculo, opinión y entendimiento, huellas, forma geométrica, transformación y movimiento."
+        },
+        {
+          "start": 356000,
+          "end": 386040,
+          "sha256": "67521baed2086f6a4d317a4316e1ffdb7bf080855fd0c9def716ae552ddc6ee6",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Clases de sustancias, cualidades, direcciones relativas, sensación, colores y tipos de causalidad."
+        },
+        {
+          "start": 386040,
+          "end": 416040,
+          "sha256": "8c9e21e208c39624faff69d1cb4b0b4b7c60256f2a4fc7c75be1166ddba2ffce",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "División y ubicación del alma, adivinación, anatomía, plantas, nutrición y respiración."
+        },
+        {
+          "start": 416040,
+          "end": 448777,
+          "sha256": "d8bdb75e5dfb870902d141507061f96ee8d178c69761c15f8f2c18bbda649060",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Crecimiento, vejez, patología, educación, cultivo del alma y coda zoológica del Timeo."
+        },
+        {
+          "start": 448777,
+          "end": 477000,
+          "sha256": "d949caf26e4e2e5092ac33d44aa5d5bfcc8ff570887f171cfca7ffe4981a52d3",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Introducción y bibliografía del Critias, marco de la memoria, Atenas originaria y pp. 280–281."
+        },
+        {
+          "start": 477000,
+          "end": 504912,
+          "sha256": "fa091f9eed02ef3855bb1687ed54af60849dcbd1a0961729abe5ce0e0f61a723",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del OCR canónico del PDF en Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Paisaje de Ática, traducción de nombres, Atlántida, infraestructura, gobierno, decadencia y final transmitido."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 504.912 caracteres UTF-16 del OCR institucional de Diálogos VI, Gredos (1992, primera reimpresión de 1997), con 296 páginas y las pp. 280–281 presentes. Las fichas distinguen diálogos e introducciones. Los rangos empiezan en el archivo OCR, que conserva saltos de página. El cotejo visual con el PDF completo queda pendiente. El Critias termina en la interrupción del relato transmitido."
     }
   }
 };
