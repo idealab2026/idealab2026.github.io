@@ -70914,6 +70914,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11300, 13480)",
+          "characterRange": [
+            11300,
+            13480
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas presenta un itinerario de peregrinación que atraviesa lugares con testimonios arqueológicos de épocas diferentes."
         }
       ],
       "documentaryReferences": [
@@ -70956,6 +70969,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33500, 35200)",
+          "characterRange": [
+            33500,
+            35200
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El ponente distingue Belén como parte del relato y Nazaret como propuesta sobre el contexto de la infancia."
         }
       ],
       "documentaryReferences": [
@@ -72026,6 +72052,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18090, 19940)",
+          "characterRange": [
+            18090,
+            19940
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista describe objetos y marcas del recorrido y los atribuye expresamente a la tradición devocional."
         }
       ],
       "documentaryReferences": [
@@ -95137,6 +95176,816 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "EUR-Lex · Tratado de la Unión Europea",
           "url": "https://eur-lex.europa.eu/EN/legal-content/summary/treaty-on-european-union.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2160",
+      "title": "Mateo y el alcance del testimonio canónico sobre la huida",
+      "statement": "Vivas delimita el relato a Mateo 2 entre los cuatro evangelios canónicos y menciona narraciones posteriores. El texto de Mateo da Egipto como destino y el regreso tras la muerte de Herodes. El itinerario detallado corresponde a tradiciones de distinta fecha.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2200, 3190)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirma Mateo, cuáles detalles aparecen en otros textos y qué pruebas los podrían corroborar de forma independiente?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2200, 3190)",
+          "characterRange": [
+            2200,
+            3190
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Evangelio según Mateo, capítulo 2",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2161",
+      "title": "Oseas y Jeremías reutilizados en la construcción del relato de Mateo",
+      "statement": "Vivas destaca las fórmulas de cumplimiento. Mateo aplica a Jesús una frase que en Oseas se refiere a Israel y presenta el lamento de Raquel con palabras de Jeremías. El cotejo distingue los contextos anteriores de la nueva función narrativa.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3070, 3780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia el sujeto o el escenario cuando Mateo cita a cada profeta?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3070, 3780)",
+          "characterRange": [
+            3070,
+            3780
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Evangelio según Mateo, capítulo 2",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        },
+        {
+          "label": "USCCB · Oseas 11",
+          "url": "https://bible.usccb.org/bible/hosea/11"
+        },
+        {
+          "label": "USCCB · Jeremías 31",
+          "url": "https://bible.usccb.org/bible/jeremiah/31"
+        }
+      ]
+    },
+    {
+      "id": "idea-2162",
+      "title": "Arquelao y función de Nazaret en el relato del regreso",
+      "statement": "La charla recoge el temor a Arquelao como paso narrativo hacia Galilea. Flavio Josefo permite contrastar los cargos de los sucesores de Herodes; ese contexto tiene alcance diferente de la prueba de un viaje de la familia.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4150, 5060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué destinos justifican los personajes del relato y qué territorios llegó a gobernar Arquelao según Josefo?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4150, 5060)",
+          "characterRange": [
+            4150,
+            5060
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Evangelio según Mateo, capítulo 2",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        },
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Flavio Josefo, Antigüedades judías XVII",
+          "url": "https://penelope.uchicago.edu/josephus/ant-17.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2163",
+      "title": "Visión atribuida a Teófilo y formación de la tradición copta",
+      "statement": "Vivas asocia itinerarios coptos con visiones de Teófilo de Alejandría. Los fragmentos estudiados por Alin Suciu permiten distinguir autoría atribuida, fecha de manuscritos conservados y transmisión del itinerario en tradiciones posteriores.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5210, 6140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué episodios atestigua el fragmento copto y cuáles dependen de otras versiones de la visión?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5210, 6140)",
+          "characterRange": [
+            5210,
+            6140
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Alin Suciu · fragmento copto de la Visión de Teófilo",
+          "url": "https://alinsuciu.com/wp-content/uploads/2012/12/suciu-visio-theophili-coptic.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2164",
+      "title": "Huida, descanso y retorno como escenas iconográficas",
+      "statement": "Vivas separa tres momentos representados por pintores y señala motivos de árbol y agua en escenas de reposo. Las fichas de arte permiten comprobar ejemplos y difusión del motivo; estimar prevalencia de una escena exigiría delimitar un corpus.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6180, 7700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se distinguen los episodios en el repertorio visual y cuándo aparecen atributos que no enumera Mateo?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6180, 7700)",
+          "characterRange": [
+            6180,
+            7700
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · El reposo en la huida a Egipto, Giovanni Domenico Tiepolo",
+          "url": "https://www.metmuseum.org/art/collection/search/459702"
+        },
+        {
+          "label": "USCCB · Evangelio según Mateo, capítulo 2",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2165",
+      "title": "Nuevo Moisés como lectura literaria de la infancia de Jesús",
+      "statement": "Al comentar a Antonio Piñero, Vivas compara el peligro bajo el faraón y el de Jesús bajo Herodes. Las semejanzas ofrecen una hipótesis de uso tipológico de una tradición anterior en el relato de Mateo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7820, 10280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué paralelos de secuencia y motivos conservan los textos y qué diferencias introducen sus contextos y desenlaces?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7820, 10280)",
+          "characterRange": [
+            7820,
+            10280
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Evangelio según Mateo, capítulo 2",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        },
+        {
+          "label": "Biblioteca Sefaria · Éxodo, capítulos 1–15",
+          "url": "https://www.sefaria.org/Exodus.1-15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2166",
+      "title": "Silencio de Josefo y corroboración de un episodio atribuido a Herodes",
+      "statement": "Vivas observa que las Antigüedades judías relatan actos violentos de Herodes y no registran la matanza de niños que narra Mateo. Lo que permite inferir ese silencio depende del propósito, alcance y selección de información de Josefo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10300, 11900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué episodios sí registra Josefo y qué clase de testimonio adicional permitiría evaluar la escena de Mateo?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10300, 11900)",
+          "characterRange": [
+            10300,
+            11900
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Flavio Josefo, Antigüedades judías XVII",
+          "url": "https://penelope.uchicago.edu/josephus/ant-17.html"
+        },
+        {
+          "label": "USCCB · Evangelio según Mateo, capítulo 2",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2167",
+      "title": "Ruta devocional contemporánea y patrimonio inmaterial",
+      "statement": "Vivas describe una ruta turística y de peregrinación organizada por instituciones egipcias. La UNESCO inscribió festividades relacionadas con el viaje, una documentación de prácticas vivas cuya función es distinta de acreditar un recorrido del siglo I.",
+      "kind": "concepto",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11880, 12980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué celebraciones y procesos de transmisión identifica la UNESCO y qué describe la ruta de turismo cultural?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11880, 12980)",
+          "characterRange": [
+            11880,
+            12980
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · festividades relacionadas con el viaje de la Sagrada Familia en Egipto",
+          "url": "https://ich.unesco.org/en/RL/festivals-related-to-the-journey-of-the-holy-family-in-egypt-01700"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2168",
+      "title": "Pelusio y plausibilidad de una puerta oriental egipcia",
+      "statement": "La charla ubica el acceso a Egipto por el corredor donde se encuentra Pelusio, hoy Tell el-Farma. Las ruinas documentan ocupaciones antiguas y su posición ayuda a examinar desplazamientos entre el delta oriental y el Sinaí.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12980, 15010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fases del yacimiento y del brazo del Nilo corresponden al periodo alegado y qué evidencia conectaría esa ruta con alguien concreto?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12980, 15010)",
+          "characterRange": [
+            12980,
+            15010
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Servicio de Información de Egipto · excavación en Tell el-Farma",
+          "url": "https://sis.gov.eg/en/media-center/news/remains-of-temple-of-god-pelousios-discovered-at-tell-el-farma-in-north-sinai/"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2169",
+      "title": "Bubastis y motivos de confrontación con cultos anteriores",
+      "statement": "En la tradición comentada, un manantial y la caída de imágenes sagradas marcan la estancia en Bubastis. Las evidencias del culto a Bastet sirven para contextualizar la ciudad; la escena cristiana habla también del modo en que una tradición posterior reinterpreta cultos anteriores.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15000, 16220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué materiales acreditan la antigüedad del santuario y cuándo se documenta la versión cristiana de la escena?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15000, 16220)",
+          "characterRange": [
+            15000,
+            16220
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2170",
+      "title": "Pozos, árboles y repetición de marcas de devoción",
+      "statement": "Vivas identifica agua y sombra en varias paradas, como Musturud y Bilbeis. La recurrencia permite estudiar cómo se materializa un itinerario a través de lugares concretos, fechas de culto y prácticas de visitantes.",
+      "kind": "concepto",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [16310, 18190)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cronologías documentan los pozos y los árboles y cómo aparecen asociados a la peregrinación?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16310, 18190)",
+          "characterRange": [
+            16310,
+            18190
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · festividades relacionadas con el viaje de la Sagrada Familia en Egipto",
+          "url": "https://ich.unesco.org/en/RL/festivals-related-to-the-journey-of-the-holy-family-in-egypt-01700"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2171",
+      "title": "Artesa y huella atribuidas a la Sagrada Familia",
+      "statement": "La fuente menciona una artesa de granito en Samanud y una piedra con huella venerada en Saja. Se puede documentar su custodia y la práctica devocional; identificar a las personas que dejaron una marca o usaron una pieza exige otra prueba.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18180, 20220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inventarios, menciones antiguas y análisis de materiales respaldan la trayectoria de cada objeto?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18180, 20220)",
+          "characterRange": [
+            18180,
+            20220
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2172",
+      "title": "Wadi el Natrún y fases de los centros monásticos",
+      "statement": "Vivas explica que la ruta entra en el valle donde se citan varios monasterios de la tradición copta. La implantación de las comunidades, las fases constructivas y las historias sobre una estancia anterior se deben fechar por separado.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [20230, 22330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué manuscritos, restos monásticos y fases arquitectónicas permiten situar cada comunidad en el valle?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20230, 22330)",
+          "characterRange": [
+            20230,
+            22330
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2173",
+      "title": "Heliópolis, Mataría y localización discutida del santuario de Onías",
+      "statement": "Vivas menciona el santuario de Onías como indicio de presencia judía en el distrito. Josefo liga un templo a Leontópolis, en el nomo heliopolita. Diferenciar el templo, la región administrativa y la parada devocional evita identificarlos por cercanía.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [22160, 24240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué relación hay entre la localización propuesta del templo y los lugares que identifica la tradición posterior?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22160, 24240)",
+          "characterRange": [
+            22160,
+            24240
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Flavio Josefo, Antigüedades judías XIII",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-13.html"
+        },
+        {
+          "label": "Oxford Research Encyclopedia · templo de Leontópolis",
+          "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/550526240"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2174",
+      "title": "Relato de apariciones en Zeitún y clases de evidencia",
+      "statement": "Vivas menciona relatos, dibujos y fotografías vinculados al templo mariano de Zeitún. Estudiar el episodio exige separar los registros contemporáneos, la interpretación religiosa y la historia devocional del lugar.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23960, 25580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fechas y procedencias tienen los testimonios y cuáles permiten identificar qué se observó físicamente?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23960, 25580)",
+          "characterRange": [
+            23960,
+            25580
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2175",
+      "title": "Fortaleza de Babilonia, Abu Serga y memoria monumental copta",
+      "statement": "Vivas distingue el área de la fortaleza de otros barrios de El Cairo y menciona la cripta de Abu Serga. El inventario patrimonial local documenta la historia y arquitectura del edificio y presenta la atribución devocional de la estancia.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [25480, 28050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fases se pueden fechar y en qué momento está documentada la asociación de la cripta con la familia?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25480, 28050)",
+          "characterRange": [
+            25480,
+            28050
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · iglesia de San Sergio y San Baco",
+          "url": "https://egymonuments.gov.eg/ar/monuments/church-of-saint-sergius-and-bacchus/"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2176",
+      "title": "Maadi y formación de memoria alrededor de un embarcadero",
+      "statement": "La charla atribuye a un embarcadero el paso de un tramo terrestre a otro fluvial y cuenta una tradición reciente sobre una Biblia. Una secuencia documentada de usos del edificio ayudaría a separar historia del sitio y formación de relatos milagrosos.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [28100, 30460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuándo se documentan el acceso al río, la iglesia y la historia del objeto conservado?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28100, 30460)",
+          "characterRange": [
+            28100,
+            30460
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2177",
+      "title": "Tramos fluviales y geografía de un itinerario de peregrinación",
+      "statement": "Vivas señala que las paradas del Egipto medio incluyen cruces del río y visitas a lugares alejados de la orilla. Un mapa puede reconstruir el orden de la tradición y estudiar su vínculo con el paisaje monástico.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29780, 32090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué desplazamientos resultan del orden de paradas de cada versión y qué pruebas fecharían un recorrido histórico concreto?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29780, 32090)",
+          "characterRange": [
+            29780,
+            32090
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2178",
+      "title": "Al-Muharraq y variantes del final del recorrido",
+      "statement": "Vivas recoge la tradición de que la estancia terminó cerca de Asiut tras un sueño de José y la compara con una extensión al lago Tana en otra tradición. La diferencia ofrece una manera de examinar cómo comunidades incorporan santuarios al itinerario.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31410, 33500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes y fechas sostienen cada final y qué episodios se mantienen en distintas versiones?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31410, 33500)",
+          "characterRange": [
+            31410,
+            33500
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Alin Suciu · fragmento copto de la Visión de Teófilo",
+          "url": "https://alinsuciu.com/wp-content/uploads/2012/12/suciu-visio-theophili-coptic.pdf"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · recorrido de la Sagrada Familia",
+          "url": "https://egymonuments.gov.eg/en/news/the-journey-of-the-holy-family"
+        }
+      ]
+    },
+    {
+      "id": "idea-2179",
+      "title": "Lugar de nacimiento de Jesús y grados de inferencia",
+      "statement": "Vivas propone Nazaret como lugar histórico de nacimiento y trata Belén en el plano narrativo. Ambos lugares se deben examinar mediante la cronología y el género de las fuentes, distinguiendo crianza, asociación pública y testimonio de nacimiento.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F58",
+        "title": "La huida a Egipto: relato bíblico y contexto histórico",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33620, 34990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué atestigua cada evangelio y qué permitiría corroborar un nacimiento en uno de esos lugares?",
+      "evidence": [
+        {
+          "sourceId": "F58",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33620, 34990)",
+          "characterRange": [
+            33620,
+            34990
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Evangelio según Mateo, capítulo 2",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        },
+        {
+          "label": "USCCB · Evangelio según Lucas, capítulo 2",
+          "url": "https://bible.usccb.org/bible/luke/2"
         }
       ]
     }
@@ -122366,6 +123215,186 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Compartir instituciones europeas y construir una pertenencia política son dimensiones que varían con las decisiones.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2978",
+      "from": "idea-2160",
+      "to": "idea-1535",
+      "kind": "precisa",
+      "note": "Una ruta devocional posterior no fija el recorrido que describía la fuente canónica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2979",
+      "from": "idea-2161",
+      "to": "idea-2160",
+      "kind": "precisa",
+      "note": "El pasaje se puede comparar con fuentes identificables antes de inferir un propósito de su adaptación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2980",
+      "from": "idea-2162",
+      "to": "idea-1536",
+      "kind": "precisa",
+      "note": "La ubicación de la familia puede cumplir una función narrativa aunque la sucesión pueda comprobarse de forma independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2981",
+      "from": "idea-2163",
+      "to": "idea-2160",
+      "kind": "precisa",
+      "note": "La diferencia de fecha y género ayuda a seguir el desarrollo de detalles posteriores a Mateo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2982",
+      "from": "idea-2164",
+      "to": "idea-1997",
+      "kind": "ejemplifica",
+      "note": "Una representación altera o añade detalles al modo en que el público imagina el relato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2983",
+      "from": "idea-2165",
+      "to": "idea-2072",
+      "kind": "permite_contrastar",
+      "note": "Un mismo episodio bíblico puede relacionarse con otras tradiciones por afinidades narrativas de alcance diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2984",
+      "from": "idea-2166",
+      "to": "idea-2129",
+      "kind": "precisa",
+      "note": "Los relatos de las obras y de los actos políticos de Herodes no acreditan todas las escenas posteriores que se le atribuyen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2985",
+      "from": "idea-2167",
+      "to": "idea-1561",
+      "kind": "precisa",
+      "note": "El reconocimiento patrimonial de una peregrinación responde a las prácticas con que se transmite.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2986",
+      "from": "idea-2168",
+      "to": "idea-2060",
+      "kind": "ejemplifica",
+      "note": "Un paso geográfico posible y un itinerario individual documentado requieren pruebas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2987",
+      "from": "idea-2169",
+      "to": "idea-2165",
+      "kind": "relaciona",
+      "note": "El uso de motivos anteriores puede expresar conflicto religioso en un relato posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2988",
+      "from": "idea-2170",
+      "to": "idea-2167",
+      "kind": "precisa",
+      "note": "Las marcas naturales pueden convertirse en hitos de una práctica patrimonial viva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2989",
+      "from": "idea-2171",
+      "to": "idea-1564",
+      "kind": "precisa",
+      "note": "Una atribución ritual debe contrastarse con el registro material y con la historia de custodia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2990",
+      "from": "idea-2172",
+      "to": "idea-2163",
+      "kind": "relaciona",
+      "note": "Los monasterios son posibles contextos de mantenimiento de la tradición en manuscritos posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2991",
+      "from": "idea-2173",
+      "to": "idea-2098",
+      "kind": "ejemplifica",
+      "note": "Una comunidad judía en Egipto puede documentarse independientemente de relatos sobre una familia concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2992",
+      "from": "idea-2174",
+      "to": "idea-2167",
+      "kind": "relaciona",
+      "note": "La circulación de un relato puede agregar nuevas capas de peregrinación a un sitio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2993",
+      "from": "idea-2175",
+      "to": "idea-2172",
+      "kind": "permite_contrastar",
+      "note": "Edificios urbanos y monasterios desérticos conservan distintas clases de prueba de una tradición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2994",
+      "from": "idea-2176",
+      "to": "idea-2171",
+      "kind": "relaciona",
+      "note": "Una reliquia asociada al paisaje necesita historia de custodia además de una ubicación material.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2995",
+      "from": "idea-2177",
+      "to": "idea-2168",
+      "kind": "precisa",
+      "note": "Comparar la accesibilidad de una ruta con su documentación permite distinguir posibilidad geográfica y evidencia de viaje.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2996",
+      "from": "idea-2178",
+      "to": "idea-2163",
+      "kind": "precisa",
+      "note": "Los testimonios de transmisión permiten distinguir un trazado común de ampliaciones locales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2997",
+      "from": "idea-2179",
+      "to": "idea-1536",
+      "kind": "precisa",
+      "note": "La asociación estable de Jesús con una localidad no fija por sí sola el lugar del nacimiento.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -126296,6 +127325,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 129.129 caracteres UTF-16 de los subtítulos recuperados sin minutaje, incluida su cabecera interna. Se atribuyen al entrevistado sus explicaciones y se enlazan testimonios históricos, arqueológicos y jurídicos fechados. Sigue pendiente el cotejo audiovisual."
+    },
+    "F58": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "0eca8445e6b2595409c84c404acb3c92ef1828b266411feba0982cfb37f63440",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 38132,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 8000,
+          "sha256": "ba68279919ab1b41a5e2299a05b062b3ca210553ab30699a202b624bb62d5f00",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, Mateo, alusiones proféticas, tradición copta y escenas del viaje."
+        },
+        {
+          "start": 8000,
+          "end": 16200,
+          "sha256": "ac0cce0f42e8ab50b13efae8233315aca0eb7465e91ae0da6fde4a8fc5577ffe",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Lectura de Piñero, paralelo con Moisés, Josefo, ruta tradicional, Pelusio y Bubastis."
+        },
+        {
+          "start": 16200,
+          "end": 24600,
+          "sha256": "25a7776705210ec670dafca0abeca39d61a687b31f9bbbc6515020944e754b6a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Paradas del delta, huellas y agua, Wadi el Natrún, Mataría y Zeitún."
+        },
+        {
+          "start": 24600,
+          "end": 32500,
+          "sha256": "1c76a7813a25a592ea3f1f2719a93bbf19985549e25b367b93f368bcd1256d44",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "El Cairo copto, embarque en Maadi, Egipto medio y monasterio de Al-Muharraq."
+        },
+        {
+          "start": 32500,
+          "end": 38132,
+          "sha256": "23d55f35e05670fe4b3c475152863b642870cf37cead3758cad9e23bf0e19a5b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Final del viaje en tradiciones distintas, regreso a Galilea, historicidad, belenismo y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 38.132 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Las fichas distinguen pasajes canónicos, tradiciones coptas, patrimonio vivo y evidencia material. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
