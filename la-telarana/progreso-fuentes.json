@@ -1,16 +1,16 @@
 {
   "version": 2,
   "updatedAt": "2026-12-13",
-  "scope": "83 entradas audiovisuales y documentales; 80 fuentes distintas y tres referencias duplicadas. F92 conserva en Drive institucional la transcripción automática íntegra mostrada por YouTube (638 segmentos), sin cotejo del audio ni revisión de afirmaciones. El registro privado y el texto no se publican en la web.",
-  "total": 83,
+  "scope": "84 entradas audiovisuales y documentales; 81 fuentes distintas y tres referencias duplicadas. F92 y F93 conservan en Drive institucional las transcripciones automáticas íntegras mostradas por YouTube (638 y 711 segmentos), sin cotejo del audio ni revisión de afirmaciones. El registro privado y los textos no se publican en la web.",
+  "total": 84,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 77,
+    "inReview": 78,
     "notStarted": 3,
-    "pending": 80,
+    "pending": 81,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 80
+    "uniqueSources": 81
   },
   "reviewed": [
     {
@@ -11883,6 +11883,23 @@
       ],
       "lastUpdated": "2026-12-13",
       "qualityNotes": "638 segmentos con marcas de inicio recuperados directamente del panel de transcripción de YouTube y leídos de vuelta del Doc privado institucional. No se ha cotejado el audio, las voces, los nombres ni las alegaciones políticas. Las cifras y afirmaciones del episodio no son hechos verificados."
+    },
+    {
+      "order": 93,
+      "videoId": "231fdeXwCus",
+      "title": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+      "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Iván Espinosa de los Monteros"
+      ],
+      "lastUpdated": "2026-12-13",
+      "qualityNotes": "711 segmentos con marcas de inicio recuperados directamente del panel de transcripción de YouTube y leídos de vuelta del Doc privado institucional. No se ha cotejado el audio, las voces, los nombres ni las afirmaciones del episodio; el texto automático puede contener errores."
     }
   ],
   "timeline": {
@@ -12974,7 +12991,7 @@
   },
   "sourceCatalog": {
     "provenance": "TSV NotebookLM del 09/11/2026 + fuentes remitidas por el usuario, cinco nuevas el 13/11/2026; títulos de estas cinco por verificar.",
-    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026.",
+    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026. F93: entrevista Aladetres 213 con Iván Espinosa de los Monteros, incorporada el 13/12/2026.",
     "entries": [
       {
         "order": 1,
@@ -33424,6 +33441,70 @@
             "sha256": "ee0be9ef4e0ae2a4015d67d09dec962b7ac3b8aaecef13cea11112b7188477da",
             "checkedAt": "2026-12-13",
             "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los 638 segmentos capturados del panel visible de YouTube. El lote documenta integridad de ingestión, no análisis semántico ni cotejo de audio.",
+            "result": "Transcripción automática íntegra recuperada; lectura analítica, voces, nombres, cifras y afirmaciones pendientes de revisar."
+          }
+        }
+      },
+      {
+        "order": 93,
+        "notebook": null,
+        "title": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "originalUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "videoId": "231fdeXwCus",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "en_revision",
+        "reviewComplete": false,
+        "tracking": {
+          "initiated": true,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": true,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-13",
+          "driveReadbackVerified": true,
+          "transcriptCharactersReadBack": 108597,
+          "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
+          "timecodedTranscriptSegments": 711,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "fdaba8ea1051c500ecef5d3ab2eb2352c3f0b806098dcb7f44e915f0c7c8c178"
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "transcripcion_recuperada_sin_analisis",
+          "readyForDeepReview": true,
+          "confidence": "texto_automatico_de_youtube_sin_cotejo_de_audio",
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 711
+          },
+          "nextAction": "Cotejar audio y nombres, revisar atribución de voces, contrastar las afirmaciones con fuentes independientes y realizar QA editorial antes de elevar la cobertura analítica."
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "fdaba8ea1051c500ecef5d3ab2eb2352c3f0b806098dcb7f44e915f0c7c8c178",
+          "unit": "caption_segments",
+          "totalUnits": 711,
+          "readbackVerified": true,
+          "lastRead": "2026-12-13",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "2b6fddf1d5b6e67ce09a2a34fcb8bd6feb94f1e6fb392f85f60b607a576bd0cd",
+            "checkedAt": "2026-12-13",
+            "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los 711 segmentos capturados del panel visible de YouTube. El lote documenta integridad de ingestión, no análisis semántico ni cotejo de audio.",
             "result": "Transcripción automática íntegra recuperada; lectura analítica, voces, nombres, cifras y afirmaciones pendientes de revisar."
           }
         }

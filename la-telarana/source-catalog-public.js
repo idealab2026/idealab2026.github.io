@@ -1,4 +1,4 @@
-/* Catálogo público F01–F82 y F92: enlaces, participantes y cobertura textual auditada cuando existe; F83–F91 son libros. Sin transcripciones ni documentos privados. */
+/* Catálogo público F01–F82 y F92–F93: enlaces, participantes y cobertura textual auditada cuando existe; F83–F91 son libros. Sin transcripciones ni documentos privados. */
 window.IDEA_TELARANA_PUBLIC_SOURCES = [
   {
     "order": 1,
@@ -2439,6 +2439,33 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 14,
       "targetStatements": 24,
       "targetReferences": 8,
+      "textCoverage": null,
+      "textBasis": null,
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false
+    }
+  },
+  {
+    "order": 93,
+    "title": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "Aladetres",
+    "participants": [
+      "Iván Espinosa de los Monteros"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 19,
+      "targetStatements": 32,
+      "targetReferences": 11,
       "textCoverage": null,
       "textBasis": null,
       "anchorRecovery": null,
