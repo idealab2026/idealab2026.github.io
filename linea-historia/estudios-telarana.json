@@ -21978,6 +21978,314 @@
         "bookSourceId": "libro-libertad-igualdad",
         "methodologicalLimits": "La fecha corresponde a la incorporación monetaria. Los billetes y monedas entraron en circulación en 2002."
       }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-ley-creacion-medicare-medicaid",
+      "y": 1965.5753424657535,
+      "t": "Aprobación de la ley que establece Medicare y Medicaid",
+      "c": "Acontecimientos",
+      "d": "Lyndon B. Johnson firmó las enmiendas a la Seguridad Social que establecieron Medicare y Medicaid. Los respectivos programas iniciaron sus operaciones en 1966.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1965-07-30",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "CMS · Historia de Medicare y Medicaid",
+          "url": "https://www.cms.gov/about-cms/who-we-are/history"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-medicare",
+          "libro-libertad-igualdad-medicaid",
+          "libro-libertad-igualdad-estados-unidos"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde a la aprobación de la ley. El calendario de inicio de cada programa se documenta por separado."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-aprobacion-affordable-care-act",
+      "y": 2010.2219178082191,
+      "t": "Aprobación de la Patient Protection and Affordable Care Act",
+      "c": "Acontecimientos",
+      "d": "Estados Unidos aprobó la Ley Pública 111-148, que introdujo cambios en el seguro sanitario individual y medidas de ampliación de la cobertura.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2010-03-23",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "GovInfo · Patient Protection and Affordable Care Act",
+          "url": "https://www.govinfo.gov/app/details/PLAW-111publ148"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-aca",
+          "libro-libertad-igualdad-estados-unidos"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha la aprobación de la ley. Sus disposiciones entraron en vigor con calendarios distintos."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-anuncio-iniciativa-haven",
+      "y": 2018.0794520547945,
+      "t": "Amazon, Berkshire Hathaway y JPMorgan Chase anuncian una iniciativa sanitaria conjunta",
+      "c": "Acontecimientos",
+      "d": "Las tres compañías anunciaron una iniciativa para explorar opciones de atención sanitaria y control de costes para sus empleados en Estados Unidos. La entidad recibió después el nombre de Haven.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2018-01-30",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Berkshire Hathaway, Amazon y JPMorgan Chase · Anuncio conjunto de 2018",
+          "url": "https://www.berkshirehathaway.com/news/jan3018.pdf"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-haven",
+          "libro-libertad-igualdad-amazon",
+          "libro-libertad-igualdad-berkshire-hathaway",
+          "libro-libertad-igualdad-jpmorgan-chase"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde al anuncio de la colaboración y se refiere al alcance que las empresas describieron en su comunicado."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-anuncio-fin-haven",
+      "y": 2021.0082191780823,
+      "t": "Haven anuncia el fin de sus operaciones",
+      "c": "Acontecimientos",
+      "d": "La empresa sanitaria conjunta de Amazon, Berkshire Hathaway y JPMorgan Chase anunció que cesaría sus operaciones al final de febrero de 2021.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2021-01-04",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Reuters · Anuncio de cierre de Haven en febrero de 2021",
+          "url": "https://uk.investing.com/news/stock-market-news/amazon-berkshire-jpmorgan-healthcare-joint-venture-to-shut-business-next-month-2275066"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-haven",
+          "libro-libertad-igualdad-amazon",
+          "libro-libertad-igualdad-berkshire-hathaway",
+          "libro-libertad-igualdad-jpmorgan-chase"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha el anuncio comunicado a la prensa. Cada empresa pudo continuar iniciativas propias por separado."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-sipri-publicacion-gasto-2016",
+      "y": 2017.309589041096,
+      "t": "SIPRI publica sus estimaciones de gasto militar mundial de 2016",
+      "c": "Acontecimientos",
+      "d": "SIPRI actualizó su base de gasto militar para 2016 y publicó las cifras mundiales y por países. El capítulo cita sus estimaciones al comparar órdenes de magnitud presupuestarios.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-04-24",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "SIPRI · Estimaciones de gasto militar mundial de 2016",
+          "url": "https://www.sipri.org/media/press-release/2017/world-military-spending-increases-usa-and-europe"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-sipri"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde a la publicación de la actualización. Las estimaciones miden gasto agregado según la definición de SIPRI."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-votacion-suiza-renta-basica",
+      "y": 2016.4262295081967,
+      "t": "Suiza vota la iniciativa de renta básica incondicional",
+      "c": "Acontecimientos",
+      "d": "Los votantes suizos rechazaron la iniciativa federal para una renta básica incondicional con el 76,9 % de votos en contra. La propuesta se sometió a votación el 5 de junio.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2016-06-05",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Biblioteca del Congreso de EE. UU. · Resultados de la votación suiza",
+          "url": "https://www.loc.gov/item/global-legal-monitor/2016-06-06/switzerland-voters-reject-unconditional-basic-income/"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-renta-basica-universal"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito documenta el resultado electoral. La votación no mide los efectos de una política aplicada."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-resultados-piloto-renta-basica-finlandia",
+      "y": 2020.344262295082,
+      "t": "Finlandia publica los resultados finales de su experimento de renta básica",
+      "c": "Acontecimientos",
+      "d": "El Gobierno finlandés y Kela presentaron los resultados del ensayo de 2017–2018. Describieron efectos pequeños sobre el empleo y una mejor percepción de seguridad económica y de bienestar.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2020-05-06",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Gobierno finlandés y Kela · Resultados del experimento de renta básica de 2017–2018",
+          "url": "https://valtioneuvosto.fi/en/-/1271139/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-renta-basica-universal",
+          "libro-libertad-igualdad-experimento-finlandes-rbu"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde a la evaluación. Su alcance es el piloto y las personas seleccionadas para participar."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-publicacion-ensayo-poblacion-malthus",
+      "y": 1798,
+      "t": "Publicación del Ensayo sobre el principio de población de Thomas Malthus",
+      "c": "Acontecimientos",
+      "d": "La primera edición del ensayo apareció en 1798. Malthus examinó la relación entre el crecimiento potencial de la población y el aumento de los medios de subsistencia.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1798",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Project Gutenberg · Ensayo sobre el principio de población, de Thomas Malthus",
+          "url": "https://www.gutenberg.org/files/4239/4239-h/4239-h.htm"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-thomas-malthus"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha la primera edición. Las tesis se interpretan con los supuestos formulados en esa obra."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-publicacion-limites-crecimiento-1972",
+      "y": 1972,
+      "t": "Publicación de Los límites del crecimiento",
+      "c": "Acontecimientos",
+      "d": "Se publicó el informe preparado para el Club de Roma sobre modelos de crecimiento y límites de recursos. El estudio utilizó escenarios con distintas hipótesis sobre la evolución de población, producción y contaminación.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1972",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Club de Roma · The Limits to Growth",
+          "url": "https://www.clubofrome.org/publication/the-limits-to-growth/"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-club-de-roma",
+          "libro-libertad-igualdad-limites-al-crecimiento"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha la publicación del informe. Evaluar una trayectoria del modelo requiere identificar el escenario y sus supuestos."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-reorganizacion-ferrocarriles-japon",
+      "y": 1987.2465753424658,
+      "t": "JR Central inicia su historia con la reorganización ferroviaria japonesa",
+      "c": "Acontecimientos",
+      "d": "Central Japan Railway Company se constituyó como parte de la división y privatización de los ferrocarriles nacionales japoneses en 1987. Su historia corporativa sitúa el cambio el 1 de abril.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1987-04-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "JR Central · Historia de la empresa y reorganización de los ferrocarriles nacionales japoneses",
+          "url": "https://global.jr-central.co.jp/en/company/ir/annualreport/_pdf/annualreport2023.pdf#page=4"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-japon"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde a la reorganización y creación de la empresa. Su rendimiento requiere comparar servicios, costes y condiciones de partida."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-paris-entrada-vigor-2016",
+      "y": 2016.8415300546449,
+      "t": "Entrada en vigor del Acuerdo de París",
+      "c": "Acontecimientos",
+      "d": "El Acuerdo de París entró en vigor después de alcanzarse el umbral de ratificaciones y emisiones establecido por sus disposiciones. Su adopción había ocurrido en diciembre de 2015.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2016-11-04",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "CMNUCC · Estado de ratificación y entrada en vigor del Acuerdo de París",
+          "url": "https://unfccc.int/process/the-paris-agreement/status-of-ratification"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-acuerdo-paris"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito identifica la entrada en vigor del tratado. Los resultados de las contribuciones nacionales se examinan por separado."
+      }
     }
   ]
 }

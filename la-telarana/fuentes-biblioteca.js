@@ -3115,6 +3115,325 @@
           282206
         ],
         "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "gerhard-schroeder",
+        "name": "Gerhard Schröder",
+        "kind": "Persona",
+        "note": "9. El funcionamiento del capitalismo social. El capítulo incluye un epígrafe atribuido a Schröder sobre la compatibilidad de mercados abiertos y protección social.",
+        "characterRange": [
+          291710,
+          291726
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "medicare",
+        "name": "Medicare",
+        "kind": "Institución",
+        "note": "9. El funcionamiento del capitalismo social. El capítulo compara el programa federal con otras modalidades de financiación de la asistencia sanitaria en Estados Unidos.",
+        "characterRange": [
+          321501,
+          321551
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "medicaid",
+        "name": "Medicaid",
+        "kind": "Institución",
+        "note": "9. El funcionamiento del capitalismo social. El capítulo cita este programa compartido por los gobiernos federal y estatales al describir la financiación sanitaria.",
+        "characterRange": [
+          321501,
+          321551
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "aca",
+        "name": "Patient Protection and Affordable Care Act",
+        "kind": "Documento",
+        "note": "9. El funcionamiento del capitalismo social. Lacalle discute la reforma estadounidense de la cobertura sanitaria y sus efectos sobre el mercado de seguros.",
+        "characterRange": [
+          331964,
+          332012
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "haven",
+        "name": "Haven",
+        "kind": "Organización",
+        "note": "9. El funcionamiento del capitalismo social. El autor cita la iniciativa de Amazon, Berkshire Hathaway y JPMorgan Chase como ejemplo de colaboración empresarial en sanidad.",
+        "characterRange": [
+          337437,
+          337453
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "amazon",
+        "name": "Amazon",
+        "kind": "Organización",
+        "note": "9. El funcionamiento del capitalismo social. El capítulo menciona a Amazon como promotora de la iniciativa de asistencia sanitaria empresarial Haven.",
+        "characterRange": [
+          332537,
+          332587
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "berkshire-hathaway",
+        "name": "Berkshire Hathaway",
+        "kind": "Organización",
+        "note": "9. El funcionamiento del capitalismo social. El capítulo menciona a Berkshire Hathaway como promotora de Haven.",
+        "characterRange": [
+          332537,
+          332587
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "jpmorgan-chase",
+        "name": "JPMorgan Chase",
+        "kind": "Organización",
+        "note": "9. El funcionamiento del capitalismo social. El capítulo menciona a JPMorgan Chase como promotora de Haven.",
+        "characterRange": [
+          332537,
+          332587
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "kingston-grammar-school",
+        "name": "Kingston Grammar School",
+        "kind": "Institución",
+        "note": "10. El presupuesto del capitalismo social. El capítulo lo presenta al comparar centros selectivos ingleses. La institución se identifica como centro independiente.",
+        "characterRange": [
+          347662,
+          347696
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "sipri",
+        "name": "Instituto Internacional de Estocolmo para la Investigación de la Paz",
+        "kind": "Institución",
+        "note": "10. El presupuesto del capitalismo social. Lacalle cita sus comparaciones del gasto militar agregado de distintos países para 2016.",
+        "characterRange": [
+          355318,
+          355387
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "oficina-estadisticas-laborales-eeuu",
+        "name": "Oficina de Estadísticas Laborales de Estados Unidos",
+        "kind": "Institución",
+        "note": "10. El presupuesto del capitalismo social. El libro utiliza series laborales estadounidenses en sus comparaciones de empleo y participación.",
+        "characterRange": [
+          367734,
+          367776
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "john-f-kennedy",
+        "name": "John F. Kennedy",
+        "kind": "Persona",
+        "note": "11. Los resultados, la libertad es mejor que la igualdad forzosa. El epígrafe de la transcripción atribuye a Kennedy una reflexión sobre conformismo, libertad y crecimiento.",
+        "characterRange": [
+          374180,
+          374195
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "bpi",
+        "name": "Banco de Pagos Internacionales",
+        "kind": "Institución",
+        "note": "11. Los resultados, la libertad es mejor que la igualdad forzosa. La fuente cita estudios sobre empresas con dificultades persistentes para cubrir los intereses de su deuda.",
+        "characterRange": [
+          376669,
+          376724
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "euro-stoxx-50",
+        "name": "EURO STOXX 50",
+        "kind": "Documento",
+        "note": "11. Los resultados, la libertad es mejor que la igualdad forzosa. Lacalle usa este índice para comentar la composición sectorial y empresarial de la zona del euro.",
+        "characterRange": [
+          377938,
+          377959
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "tarp",
+        "name": "Troubled Asset Relief Program (TARP)",
+        "kind": "Documento",
+        "note": "11. Los resultados, la libertad es mejor que la igualdad forzosa. El capítulo utiliza el programa de Estados Unidos al comparar la respuesta financiera a la crisis.",
+        "characterRange": [
+          378715,
+          378753
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "renta-basica-universal",
+        "name": "Renta básica universal",
+        "kind": "Concepto",
+        "note": "11. Los resultados, la libertad es mejor que la igualdad forzosa. El capítulo expone la definición y discute sus posibles efectos sobre empleo, financiación y protección social.",
+        "characterRange": [
+          392147,
+          392205
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "experimento-finlandes-rbu",
+        "name": "Experimento finlandés de renta básica 2017–2018",
+        "kind": "Documento",
+        "note": "11. Los resultados, la libertad es mejor que la igualdad forzosa. El capítulo presenta el piloto finlandés como caso para discutir incentivos laborales. Kela publicó la evaluación final en 2020.",
+        "characterRange": [
+          394232,
+          394296
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "bo-rothstein",
+        "name": "Bo Rothstein",
+        "kind": "Persona",
+        "note": "11. Los resultados, la libertad es mejor que la igualdad forzosa. El capítulo cita su investigación conjunta sobre igualdad, corrupción y confianza social.",
+        "characterRange": [
+          406741,
+          406771
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "deirdre-mccloskey",
+        "name": "Deirdre N. McCloskey",
+        "kind": "Persona",
+        "note": "11. Los resultados, la libertad es mejor que la igualdad forzosa. El capítulo utiliza su distinción entre suficiencia económica y el valor moral que se atribuye a la igualdad económica.",
+        "characterRange": [
+          407688,
+          407722
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "thomas-malthus",
+        "name": "Thomas Malthus",
+        "kind": "Persona",
+        "note": "12. Nuestros hijos y nietos vivirán mejor que nosotros. El capítulo cita su tesis sobre los ritmos potenciales de crecimiento de la población y del suministro de alimentos.",
+        "characterRange": [
+          426409,
+          426435
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "club-de-roma",
+        "name": "Club de Roma",
+        "kind": "Organización",
+        "note": "12. Nuestros hijos y nietos vivirán mejor que nosotros. Lacalle discute las proyecciones sobre crecimiento y recursos que asocia al Club de Roma.",
+        "characterRange": [
+          412590,
+          412637
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "limites-al-crecimiento",
+        "name": "Los límites del crecimiento",
+        "kind": "Documento",
+        "note": "12. Nuestros hijos y nietos vivirán mejor que nosotros. El libro utiliza este informe como caso de debate sobre pronósticos, recursos e innovación.",
+        "characterRange": [
+          412590,
+          412637
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "oms",
+        "name": "Organización Mundial de la Salud",
+        "kind": "Institución",
+        "note": "12. Nuestros hijos y nietos vivirán mejor que nosotros. La fuente cita a la OMS como referencia para la evolución de la esperanza de vida mundial.",
+        "characterRange": [
+          419471,
+          419518
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "pnud",
+        "name": "Programa de las Naciones Unidas para el Desarrollo",
+        "kind": "Institución",
+        "note": "12. Nuestros hijos y nietos vivirán mejor que nosotros. El capítulo cita esta institución como responsable de elaborar el Índice de Desarrollo Humano.",
+        "characterRange": [
+          427049,
+          427106
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "ayn-rand",
+        "name": "Ayn Rand",
+        "kind": "Persona",
+        "note": "12. Nuestros hijos y nietos vivirán mejor que nosotros. Lacalle utiliza su defensa del capitalismo para exponer un argumento moral acerca de la iniciativa productiva.",
+        "characterRange": [
+          421859,
+          421899
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "alejandro-chafuen",
+        "name": "Alejandro A. Chafuen",
+        "kind": "Persona",
+        "note": "12. Nuestros hijos y nietos vivirán mejor que nosotros. El capítulo cita su trabajo sobre los escolásticos tardíos y la historia de las ideas económicas.",
+        "characterRange": [
+          423563,
+          423598
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "acuerdo-paris",
+        "name": "Acuerdo de París",
+        "kind": "Documento",
+        "note": "Epílogo. Una nueva mentalidad. Lacalle utiliza el acuerdo internacional sobre clima al discutir objetivos ambientales e instrumentos de mercado.",
+        "characterRange": [
+          439908,
+          439951
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "japon",
+        "name": "Japón",
+        "kind": "País",
+        "note": "Epílogo. Una nueva mentalidad. El epílogo cita la reorganización ferroviaria japonesa como ejemplo de participación privada en el transporte.",
+        "characterRange": [
+          459123,
+          459185
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "van-halen",
+        "name": "Van Halen",
+        "kind": "Organización",
+        "note": "Epílogo. Una nueva mentalidad. El epílogo abre con una referencia a la canción Top of the World.",
+        "characterRange": [
+          428329,
+          428341
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
       }
     ],
     "canonicalDriveReview": {
@@ -3189,6 +3508,46 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Marco nórdico, reforma escolar sueca, ejemplos de Grecia y de la transición de la RDA, Treuhandanstalt y André Steiner."
+        },
+        {
+          "start": 291500,
+          "end": 341750,
+          "sha256": "4c3f2527162ffe7414c42825510d6c3d74115746c2f0cfb5eac6af2e3514fa3c",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Banco Mundial, Medicare, Medicaid, Affordable Care Act y el proyecto empresarial Haven."
+        },
+        {
+          "start": 341750,
+          "end": 373965,
+          "sha256": "accc89a584b075e6349e8a4b30a9740b669d17e7343291d72e2381bf6dafebcc",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Kingston Grammar School, tipos de centros ingleses, formación profesional alemana, SIPRI y Oficina Presupuestaria del Congreso."
+        },
+        {
+          "start": 373965,
+          "end": 410939,
+          "sha256": "51701fe9d2968253b44d392c2fea55db2f1d55c4bcdb2373df7cae36f5d354af",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Banco de Pagos Internacionales, TARP, EURO STOXX 50, experimento finlandés, votación suiza y estudios sobre confianza."
+        },
+        {
+          "start": 410939,
+          "end": 428074,
+          "sha256": "620c8989475b932a08cb6562f43bb389cb8c0fcf9c1b7a5c81b46ad9cde17301",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Thomas Malthus, Club de Roma, OMS, Unesco, PNUD y autores citados en la defensa moral del mercado."
+        },
+        {
+          "start": 428074,
+          "end": 467322,
+          "sha256": "270d62a421b6aff1fef3ffe2fed84e5377f78423981a9561a2b1ed2520d63480",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Acuerdo de París, organización ferroviaria japonesa y debates sobre recursos, transporte compartido y acceso digital."
         }
       ],
       "appendices": {
@@ -3235,6 +3594,27 @@
         "type": "Publicación estadística",
         "source": "https://www.ine.es/prensa/ecv_2018.pdf",
         "note": "El INE publica los resultados de la Encuesta de Condiciones de Vida."
+      },
+      {
+        "a": "amazon",
+        "b": "haven",
+        "type": "Colaboración empresarial",
+        "source": "https://www.berkshirehathaway.com/news/jan3018.pdf",
+        "note": "Amazon figura en el anuncio de la iniciativa sanitaria conjunta."
+      },
+      {
+        "a": "berkshire-hathaway",
+        "b": "haven",
+        "type": "Colaboración empresarial",
+        "source": "https://www.berkshirehathaway.com/news/jan3018.pdf",
+        "note": "Berkshire Hathaway figura en el anuncio de la iniciativa sanitaria conjunta."
+      },
+      {
+        "a": "jpmorgan-chase",
+        "b": "haven",
+        "type": "Colaboración empresarial",
+        "source": "https://www.berkshirehathaway.com/news/jan3018.pdf",
+        "note": "JPMorgan Chase figura en el anuncio de la iniciativa sanitaria conjunta."
       }
     ]
   },
