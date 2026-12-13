@@ -45398,6 +45398,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F26",
+          "anchor": "00:11:30–00:13:11",
+          "segmentRange": [
+            364,
+            416
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez describe presiones de anunciantes sobre la elección y publicación de temas en prensa económica."
         }
       ]
     },
@@ -45475,6 +45488,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El ponente plantea que la política exterior comparte líneas de continuidad entre las administraciones de Biden y Trump."
+        },
+        {
+          "sourceId": "F26",
+          "anchor": "00:41:08–00:42:24",
+          "segmentRange": [
+            1312,
+            1351
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez propone examinar la permanencia de determinados cargos a través de cambios de administración."
         }
       ]
     },
@@ -45897,6 +45923,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F26",
+          "anchor": "00:58:45–00:59:55",
+          "segmentRange": [
+            1884,
+            1920
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo vuelve a interpretar el peso de preferencias e identidades dentro y entre sociedades."
         }
       ]
     },
@@ -45942,6 +45981,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El ponente plantea que Estados Unidos y China pueden mantener cooperación en algunas materias pese a la rivalidad."
+        },
+        {
+          "sourceId": "F26",
+          "anchor": "00:56:45–00:58:09",
+          "segmentRange": [
+            1819,
+            1864
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez vuelve a defender la cooperación selectiva a partir de dependencias entre Estados Unidos y China."
         }
       ]
     },
@@ -46199,6 +46251,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista vuelve sobre la carrera previa de responsables de organismos económicos y su posible efecto en el ejercicio del cargo."
+        },
+        {
+          "sourceId": "F26",
+          "anchor": "00:42:47–00:45:03",
+          "segmentRange": [
+            1365,
+            1438
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo vuelve sobre el contexto de nombramientos públicos y las fuentes necesarias para valorar alegaciones sobre cargos."
         }
       ],
       "documentaryReferences": [
@@ -46620,6 +46685,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F26",
+          "anchor": "00:11:23–00:13:05",
+          "segmentRange": [
+            360,
+            413
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado menciona la necesidad de examinar si relaciones publicitarias afectan a piezas específicas."
         }
       ]
     },
@@ -46716,6 +46794,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F26",
+          "anchor": "00:43:50–00:45:08",
+          "segmentRange": [
+            1398,
+            1441
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se plantea si los intereses comerciales pueden coexistir con la adopción de una decisión pública."
         }
       ]
     },
@@ -48154,6 +48245,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Ramírez invoca la idea de Eisenhower y plantea cómo aplicarla a los proveedores contemporáneos de tecnología."
+        },
+        {
+          "sourceId": "F26",
+          "anchor": "00:40:41–00:41:57",
+          "segmentRange": [
+            1298,
+            1337
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado amplía la comparación del complejo militar-industrial al sector tecnológico contemporáneo."
         }
       ],
       "documentaryReferences": [
@@ -49127,6 +49231,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F26",
+          "anchor": "00:22:59–00:23:58",
+          "segmentRange": [
+            734,
+            764
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista vuelve sobre el cambio de lo que se considera aceptable al repetirse determinadas narrativas."
         }
       ]
     },
@@ -49668,6 +49785,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F26",
+          "anchor": "00:57:59–00:59:24",
+          "segmentRange": [
+            1861,
+            1903
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez se refiere de nuevo a la trampa de Tucídides y a escenarios distintos de una confrontación abierta."
         }
       ]
     },
@@ -51168,6 +51298,864 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1051",
+      "title": "Influencia intelectual y decisiones observables en empresas tecnológicas",
+      "statement": "Ramírez atribuye peso a una corriente intelectual en empresas de IA. Contrastar esa influencia requiere distinguir textos, declaraciones, vínculos profesionales y decisiones que puedan atribuirse a esos antecedentes.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:04:21–00:05:34",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión empresarial refleja una posición explícita y qué evidencia permite relacionarlas?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:04:21–00:05:34",
+          "segmentRange": [
+            139,
+            175
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1052",
+      "title": "Respuestas generadas y trazabilidad de las fuentes consultadas",
+      "statement": "Los interlocutores comparan usar IA con consultar un buscador. Un criterio de evaluación es identificar qué afirmaciones pueden comprobarse en documentos reales y cuáles aparecen con referencias ausentes o incorrectas.",
+      "kind": "objecion",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:05:34–00:07:02",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proporción de las afirmaciones puede comprobarse localizando las fuentes citadas por la respuesta?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:05:34–00:07:02",
+          "segmentRange": [
+            176,
+            220
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "NIST · perfil de riesgos de la inteligencia artificial generativa",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1053",
+      "title": "Competencias previas y aprovechamiento de herramientas de IA",
+      "statement": "La conversación propone que dos personas con acceso a herramientas similares pueden obtener resultados distintos por su experiencia previa y su capacidad de revisar errores.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:06:56–00:08:37",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados cambian entre usuarios expertos y principiantes ante el mismo encargo y con el mismo acceso?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:06:56–00:08:37",
+          "segmentRange": [
+            218,
+            271
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1054",
+      "title": "Resumen asistido para seleccionar lecturas y verificación en el original",
+      "statement": "Los interlocutores describen el resumen de libros como filtro inicial. La técnica se puede evaluar por el tiempo que ahorra y por los documentos relevantes que descarta o representa mal.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:08:50–00:09:53",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proporción de lecturas relevantes se perdería al aplicar el filtro sin revisar una muestra de originales?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:08:50–00:09:53",
+          "segmentRange": [
+            279,
+            312
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1055",
+      "title": "Honestidad metodológica y exposición de supuestos editoriales",
+      "statement": "Ramírez sostiene que el periodismo independiente requiere explicitar la perspectiva desde la que se trabaja. La propuesta se puede examinar por documentación accesible, pautas de corrección y separación entre hechos e inferencias.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:10:40–00:12:08",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué supuestos, fuentes contradictorias o correcciones se muestran al lector?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:10:40–00:12:08",
+          "segmentRange": [
+            337,
+            381
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1056",
+      "title": "Oferta editorial polarizada y diversidad efectiva de enfoques",
+      "statement": "Ramírez interpreta parte de la oferta mediática como un menú de pocos enfoques. La diversidad de posiciones puede medirse por temas, fuentes y opciones que reciben cobertura comparable en cada medio.",
+      "kind": "tesis",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:13:28–00:15:16",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué marcos aparecen y qué propuestas quedan sistemáticamente fuera de la cobertura?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:13:28–00:15:16",
+          "segmentRange": [
+            425,
+            487
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1057",
+      "title": "Capacidad de presión según la concentración de ingresos de un medio",
+      "statement": "La entrevista vincula la posición de anunciantes y acreedores con la vulnerabilidad financiera de una redacción. Para evaluar el riesgo interesa medir concentración de ingresos y vencimientos por separado.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:16:00–00:17:41",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dependencia financiera podría cambiar la viabilidad del medio y qué decisión editorial se relacionó con ella?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:16:00–00:17:41",
+          "segmentRange": [
+            511,
+            566
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1058",
+      "title": "Valor de una redacción cuando la noticia inmediata se vuelve abundante",
+      "statement": "Ramírez propone que una redacción puede aportar más mediante investigación, crónica y corresponsalías que compitiendo solo por inmediatez. Se puede evaluar su aportación con medidas de profundidad, originalidad, retención y coste.",
+      "kind": "tesis",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:17:59–00:19:04",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tipo de cobertura preserva audiencia recurrente y aporta hallazgos que otros canales no ofrecen?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:17:59–00:19:04",
+          "segmentRange": [
+            575,
+            610
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1059",
+      "title": "Consultas automatizadas y visitas humanas a medios digitales",
+      "statement": "El diálogo propone que la IA puede reducir las visitas directas sin eliminar el uso del contenido. Una medición debe separar accesos automatizados, clics humanos, fuentes citadas e ingresos asociados.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:19:04–00:20:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio se observa en referencias y clics tras mostrar resúmenes bajo condiciones comparables?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:19:04–00:20:21",
+          "segmentRange": [
+            611,
+            651
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · clics y resúmenes generados en una muestra de Google",
+          "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1060",
+      "title": "Coste de seleccionar y ordenar la agenda informativa",
+      "statement": "Ramírez describe fijar agenda como una tarea de selección y ordenación. Cuando cambia el intermediario se puede estudiar qué parte del trabajo pasa al público y qué criterios usa el nuevo filtro.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:20:42–00:22:17",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué señales permiten evaluar si las noticias omitidas tienen relevancia para el usuario?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:20:42–00:22:17",
+          "segmentRange": [
+            663,
+            711
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1061",
+      "title": "Contraprueba deliberada frente a una interpretación preferida",
+      "statement": "Ramírez recomienda prestar atención a información que contradice la visión propia. Una aplicación verificable registra qué evidencia cambiaría la conclusión antes de seleccionar nuevos ejemplos.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:22:28–00:23:30",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hallazgo plausible obligaría a modificar la interpretación y cómo se buscaría?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:22:28–00:23:30",
+          "segmentRange": [
+            717,
+            749
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1062",
+      "title": "Indicadores de clic y calidad percibida de la información",
+      "statement": "La entrevista asocia incentivos por clic con titulares más enfáticos. Comparar ambos efectos requiere medir correspondencia entre titular y contenido, retención, correcciones y frecuencia del formato.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:23:50–00:25:35",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué titulares lograron más clics y qué indicadores muestran su calidad informativa?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:23:50–00:25:35",
+          "segmentRange": [
+            761,
+            812
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1063",
+      "title": "Automatización del producto y práctica de las habilidades subyacentes",
+      "statement": "Los interlocutores comparan una imagen generada con un dibujo manual y discuten aprendizaje. Un diseño de evaluación puede medir el resultado inmediato y la capacidad de aplicar después lo aprendido a otra tarea.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:27:13–00:29:49",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué habilidad se conserva en una prueba de transferencia tras usar cada modo de trabajo?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:27:13–00:29:49",
+          "segmentRange": [
+            864,
+            949
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Informe de seguimiento de la educación 2023 sobre tecnología",
+          "url": "https://www.unesco.org/gem-report/en/technology"
+        }
+      ]
+    },
+    {
+      "id": "idea-1064",
+      "title": "Verificación de edad con revelación limitada de identidad",
+      "statement": "Ramírez atribuye a los controles de edad una posible pérdida de anonimato. El Comité Europeo de Protección de Datos ofrece criterios de necesidad, proporcionalidad y minimización para evaluar qué datos exige cada diseño.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:30:06–00:31:27",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué atributo recibe el servicio y qué actores pueden vincularlo con una identidad o un historial de navegación?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:30:06–00:31:27",
+          "segmentRange": [
+            959,
+            1001
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comité Europeo de Protección de Datos · declaración sobre verificación de edad",
+          "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/statements/statement-12025-age-assurance_en"
+        },
+        {
+          "label": "Comisión Europea · especificaciones para acreditar la edad",
+          "url": "https://digital-strategy.ec.europa.eu/en/factpages/blueprint-age-verification-solution-help-protect-minors-online"
+        }
+      ]
+    },
+    {
+      "id": "idea-1065",
+      "title": "Tipo de actividad digital, contexto familiar y resultado observado",
+      "statement": "El diálogo distingue videojuegos narrativos, interacciones en línea y consumo rápido de vídeos. Una evaluación del aprendizaje debe especificar actividad, tiempo, contexto y habilidades medidas.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:31:31–00:32:47",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio se observa para un tipo de uso concreto y qué factores familiares pueden explicarlo?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:31:31–00:32:47",
+          "segmentRange": [
+            1004,
+            1045
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Informe de seguimiento de la educación 2023 sobre tecnología",
+          "url": "https://www.unesco.org/gem-report/en/technology"
+        }
+      ]
+    },
+    {
+      "id": "idea-1066",
+      "title": "Incidencia distributiva según el orden de acceso a nueva liquidez",
+      "statement": "Ramírez usa el efecto Cantillon para explicar beneficios distintos según cuándo y cómo llega la liquidez. El mecanismo requiere identificar instrumentos, receptores iniciales y efectos posteriores en precios y carteras.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:37:56–00:39:55",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué grupo recibió qué instrumento y qué cambio de precios puede atribuirse a su transmisión?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:37:56–00:39:55",
+          "segmentRange": [
+            1207,
+            1271
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1067",
+      "title": "Asesoramiento técnico, autoridad formal y rendición de cuentas",
+      "statement": "La entrevista usa tecnocracia para discutir quién ejerce poder cuando participan especialistas y contratistas. Para evaluar el caso se distingue quién asesora, quién decide y quién debe justificar la decisión.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:40:17–00:42:08",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órgano tiene facultad de aprobar el acto y qué revisión independiente puede examinarlo?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:40:17–00:42:08",
+          "segmentRange": [
+            1284,
+            1343
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1068",
+      "title": "Novedad documental, volumen de información y capacidad de revisión",
+      "statement": "Ramírez cuestiona cuánto añaden algunas publicaciones masivas de documentos. Se puede evaluar su novedad por versión, fecha, fuente y campos legibles, midiendo qué materiales amplían la capacidad de verificar un hecho.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:47:53–00:49:43",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fracción del conjunto añade información verificable frente a las versiones públicas anteriores?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:47:53–00:49:43",
+          "segmentRange": [
+            1534,
+            1593
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1069",
+      "title": "Motivos generales de un conflicto y momento de la decisión",
+      "statement": "El diálogo diferencia razones estructurales de la fecha en que una autoridad decide actuar. Para contrastar un motivo inmediato hacen falta registros contemporáneos que lo vinculen con la decisión y alternativas explícitas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:51:16–00:54:43",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia fechada distingue la hipótesis sobre el momento de una explicación aplicable desde años antes?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:51:16–00:54:43",
+          "segmentRange": [
+            1643,
+            1753
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1070",
+      "title": "Áreas de influencia y alcance textual de una doctrina oficial",
+      "statement": "Ramírez interpreta el uso de hemisferio y la idea de reparto regional. La estrategia de seguridad estadounidense de noviembre de 2025 permite identificar dónde se aplica cada finalidad y examinar qué actos posteriores se amparan en ella.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "00:59:52–01:01:29",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué país, región o medida menciona efectivamente el documento y qué consecuencia se puede observar?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "00:59:52–01:01:29",
+          "segmentRange": [
+            1920,
+            1970
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Casa Blanca · Estrategia de Seguridad Nacional de noviembre de 2025",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1071",
+      "title": "Contratos de software público y facultades reales del proveedor",
+      "statement": "El entrevistado interpreta la adopción de software extranjero como vía de influencia. La comprobación exige identificar el contrato, las facultades de acceso, la supervisión y la capacidad del organismo para sustituir al proveedor.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "01:01:31–01:02:48",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué función quedó delegada y qué registros comprueban el ejercicio de esa facultad?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "01:01:31–01:02:48",
+          "segmentRange": [
+            1972,
+            2015
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1072",
+      "title": "Primer uso de una norma, evaluación del caso y prueba de un piloto",
+      "statement": "La entrevista agrupa políticas públicas españolas como ejemplos de experimentación. La resolución de Banco Popular puede comprobarse en la decisión de la Junta Única de Resolución. Considerarla un piloto requiere evidencia de diseño, evaluación y transferencia a otras actuaciones.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "01:02:42–01:04:17",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué objetivo de aprendizaje se formuló y qué modificación posterior se atribuyó a ese caso?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "01:02:42–01:04:17",
+          "segmentRange": [
+            2013,
+            2065
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Junta Única de Resolución · decisión sobre Banco Popular",
+          "url": "https://www.srb.europa.eu/en/node/315"
+        }
+      ]
+    },
+    {
+      "id": "idea-1073",
+      "title": "Fuentes de crecimiento agregado y contribuciones comprobables",
+      "statement": "El diálogo atribuye parte del crecimiento español a empleo, turismo y exposición energética. Comparar dichas contribuciones exige definir crecimiento agregado y per cápita, periodos y variables por sector.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "01:04:13–01:05:41",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué descomposición identifica la aportación de ocupación, productividad y actividad sectorial?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "01:04:13–01:05:41",
+          "segmentRange": [
+            2064,
+            2113
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1074",
+      "title": "Bloqueo de fondos, identificación digital y reglas de cada instrumento",
+      "statement": "Ramírez vincula restricciones de acceso a cuentas con la identidad digital y un posible euro digital. El análisis distingue la orden de una autoridad, las características del sistema de pagos y los derechos de impugnación de cada titular.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "01:07:05–01:08:09",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué autoridad puede ordenar un bloqueo, bajo qué norma y con qué recurso?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "01:07:05–01:08:09",
+          "segmentRange": [
+            2158,
+            2194
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco Central Europeo · preguntas frecuentes sobre el euro digital",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.es.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1075",
+      "title": "Un reportaje de empresa como fuente sobre prácticas observadas",
+      "statement": "Ramírez recomienda Empire of AI, de Karen Hao. Un reportaje de este tipo permite identificar observaciones y testimonios, enlazar documentos citados y distinguir los casos directamente investigados de generalizaciones sobre todo el sector.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F26",
+        "title": "La IA, los medios y el nuevo sistema de control | Lorenzo Ramírez #72 Minimal Design Talks",
+        "author": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+        "location": "01:08:50–01:09:49",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirmación remite a un documento verificable y qué alcance reconoce la autora a su investigación?",
+      "evidence": [
+        {
+          "sourceId": "F26",
+          "anchor": "01:08:50–01:09:49",
+          "segmentRange": [
+            2217,
+            2245
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Minimal Design Talks",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Penguin Random House · Empire of AI, de Karen Hao",
+          "url": "https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/"
         }
       ]
     }
@@ -68416,6 +69404,231 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Calcular el arancel permite identificar el shock que después se debe rastrear en los flujos.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1869",
+      "from": "idea-1051",
+      "to": "idea-1041",
+      "kind": "relaciona",
+      "note": "La coincidencia de autores o miembros es una pista que requiere comprobar responsabilidades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1870",
+      "from": "idea-1052",
+      "to": "idea-0892",
+      "kind": "precisa",
+      "note": "La trazabilidad permite comprobar si varias respuestas dependen de la misma procedencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1871",
+      "from": "idea-1053",
+      "to": "idea-1052",
+      "kind": "precisa",
+      "note": "La revisión de respuestas requiere competencias que pueden examinarse en una tarea controlada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1872",
+      "from": "idea-1054",
+      "to": "idea-1052",
+      "kind": "ejemplifica",
+      "note": "Un resumen ofrece un caso específico para medir la conservación de fuentes y argumentos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1873",
+      "from": "idea-1055",
+      "to": "idea-0892",
+      "kind": "relaciona",
+      "note": "La independencia del reportero y la independencia de sus evidencias se pueden comprobar por vías diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1874",
+      "from": "idea-1056",
+      "to": "idea-1055",
+      "kind": "precisa",
+      "note": "El alcance de una perspectiva editorial se observa también en la selección de temas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1875",
+      "from": "idea-1057",
+      "to": "idea-0923",
+      "kind": "precisa",
+      "note": "La composición general de ingresos se puede desglosar por contraparte e instrumento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1876",
+      "from": "idea-1058",
+      "to": "idea-1057",
+      "kind": "relaciona",
+      "note": "La estrategia editorial afecta a la mezcla de ingresos y a la exposición a financiadores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1877",
+      "from": "idea-1059",
+      "to": "idea-0917",
+      "kind": "precisa",
+      "note": "La comparación de audiencias requiere distinguir eventos técnicos y lectores reales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1878",
+      "from": "idea-1060",
+      "to": "idea-1056",
+      "kind": "precisa",
+      "note": "La diversidad de oferta y los costes de selección afectan al acceso efectivo a cada perspectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1879",
+      "from": "idea-1061",
+      "to": "idea-0956",
+      "kind": "precisa",
+      "note": "Fijar la contraprueba de antemano ayuda a distinguir una predicción de un patrón construido después.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1880",
+      "from": "idea-1062",
+      "to": "idea-1059",
+      "kind": "relaciona",
+      "note": "Los clics humanos permiten medir interés inicial y requieren otras medidas para estimar la lectura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1881",
+      "from": "idea-1063",
+      "to": "idea-1053",
+      "kind": "precisa",
+      "note": "La experiencia previa puede compararse con el aprendizaje que genera la propia herramienta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1882",
+      "from": "idea-1064",
+      "to": "idea-0977",
+      "kind": "precisa",
+      "note": "El acceso efectivo de cada actor es una cuestión distinta de la finalidad declarada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1883",
+      "from": "idea-1065",
+      "to": "idea-1063",
+      "kind": "relaciona",
+      "note": "El efecto que se atribuye al medio depende de la tarea y del tipo de participación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1884",
+      "from": "idea-1066",
+      "to": "idea-0984",
+      "kind": "precisa",
+      "note": "El instrumento de política monetaria permite distinguir canales y grupos expuestos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1885",
+      "from": "idea-1067",
+      "to": "idea-0925",
+      "kind": "precisa",
+      "note": "La asignación de autoridad permite evaluar dónde operan las salvaguardas frente a intereses particulares.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1886",
+      "from": "idea-1068",
+      "to": "idea-1060",
+      "kind": "ejemplifica",
+      "note": "La revisión de grandes volúmenes expone el coste de ordenar y priorizar evidencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1887",
+      "from": "idea-1069",
+      "to": "idea-0897",
+      "kind": "precisa",
+      "note": "La atribución necesita explicar la cronología concreta además de la motivación general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1888",
+      "from": "idea-1070",
+      "to": "idea-1007",
+      "kind": "relaciona",
+      "note": "La interpretación de una transición requiere separar los marcos declarados de resultados y acuerdos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1889",
+      "from": "idea-1071",
+      "to": "idea-0977",
+      "kind": "precisa",
+      "note": "Un contrato concreto permite separar dependencia técnica, acceso y autoridad institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1890",
+      "from": "idea-1072",
+      "to": "idea-0976",
+      "kind": "relaciona",
+      "note": "Examinar un precedente requiere identificar la base jurídica y el alcance del acto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1891",
+      "from": "idea-1073",
+      "to": "idea-1026",
+      "kind": "precisa",
+      "note": "Las cuentas por industrias permiten desglosar la variación agregada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1892",
+      "from": "idea-1074",
+      "to": "idea-0934",
+      "kind": "precisa",
+      "note": "Las reglas de uso y remuneración del euro digital se pueden revisar por separado de una orden individual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1893",
+      "from": "idea-1075",
+      "to": "idea-1051",
+      "kind": "precisa",
+      "note": "Investigar ideas y prácticas empresariales requiere conocer el tipo y el alcance de cada testimonio.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -70046,6 +71259,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 162.780 caracteres UTF-16 del archivo canónico. Los subtítulos recuperados carecen de minutaje y no se han cotejado con el audio. Los enlaces de contraste documentan conclusiones o matices concretos. Las hipótesis pendientes de contraste se indican en las fichas."
+    },
+    "F26": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "c8794cfd84219a23694f29f5ce2cc41327260ce6fb71c63ba2d2879b4f6b2621",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 2289,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 570,
+          "sha256": "d790b32b0d713814b5cbe3bde466840808554dbeb0dea677923d2baac701fc2e",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Presentación, IA como acceso a información, competencias, trayectoria periodística, polarización y financiación de medios."
+        },
+        {
+          "start": 570,
+          "end": 1140,
+          "sha256": "03f3cf43649eac572ffab2d4098900ce9dbe1fce3c5f4b3735453f8f81ca4519",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Transformación digital, tráfico y agenda informativa, contraste de fuentes, aprendizaje, pantallas y verificación de edad."
+        },
+        {
+          "start": 1140,
+          "end": 1720,
+          "sha256": "96b8a8a28adea3fd1c4bfebd419ccd46d00e23db4aec79f32a33c424785c8571",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Liquidez y distribución, toma de decisiones, contratación, atribución de responsabilidades y revisión de documentos."
+        },
+        {
+          "start": 1720,
+          "end": 2289,
+          "sha256": "2c8d4ae1e6c14d286064864e8fb746e9b262c9c16a79e9a3e68b8ca26e546f89",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Escenarios geopolíticos, interdependencia, estrategia declarada, software público, evaluación de políticas, libertades y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 2289 de 2289 segmentos hasta 01:11:08. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
