@@ -71315,6 +71315,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14120, 14920)",
+          "characterRange": [
+            14120,
+            14920
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La narración relaciona la reutilización del bloque en Cesarea con la inscripción donde figura Pilato."
         }
       ],
       "documentaryReferences": [
@@ -71475,6 +71488,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23230, 23900)",
+          "characterRange": [
+            23230,
+            23900
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El cierre cita la casa y la sinagoga de Cafarnaún como lugares de interés sin individualizar sus fases."
         }
       ],
       "documentaryReferences": [
@@ -72023,6 +72049,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19710, 20190)",
+          "characterRange": [
+            19710,
+            20190
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje cita las fechas de la prueba de radiocarbono del Sudario de Turín."
         }
       ],
       "documentaryReferences": [
@@ -72078,6 +72117,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista describe objetos y marcas del recorrido y los atribuye expresamente a la tradición devocional."
+        },
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19600, 20730)",
+          "characterRange": [
+            19600,
+            20730
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La fuente distingue la recepción de una reliquia de lo que permite acreditar un objeto con procedencia documentada."
         }
       ],
       "documentaryReferences": [
@@ -100109,6 +100161,768 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "UNESCO · Masada",
           "url": "https://whc.unesco.org/en/list/1040/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2272",
+      "title": "Atestación múltiple y dependencia de testimonios antiguos",
+      "statement": "El narrador presenta la coincidencia entre relatos como criterio histórico. Para contar como atestaciones independientes se necesita descartar copia, dependencia literaria o una tradición compartida. Distancia y discrepancia de actitudes son indicios, pero no resuelven por sí solas la procedencia.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1980, 2860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos separan transmisión independiente y repetición de una versión común?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1980, 2860)",
+          "characterRange": [
+            1980,
+            2860
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2273",
+      "title": "Criterio de dificultad y posible función de un motivo incómodo",
+      "statement": "El vídeo trata la crucifixión como detalle que habría sido difícil inventar. La investigación debate el alcance del criterio de dificultad porque una escena incómoda puede adquirir valor teológico o narrativo en un contexto concreto.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2380, 3020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestra que un motivo resultaba difícil para su autor y qué función pudo adquirir al transmitirlo?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2380, 3020)",
+          "characterRange": [
+            2380,
+            3020
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Revue des études juives · debate sobre el criterio de dificultad en la investigación histórica",
+          "url": "https://poj.peeters-leuven.be/content.php?id=3146819&url=article"
+        }
+      ]
+    },
+    {
+      "id": "idea-2274",
+      "title": "Tácito, ejecución bajo Pilato y acceso alegado a un archivo",
+      "statement": "El vídeo cita Anales 15.44 y deduce que Tácito consultó un registro oficial. El pasaje atribuye la ejecución de Cristo a Pilato en tiempos de Tiberio y no identifica cuál fue la fuente del historiador para ese dato.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3280, 4460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué escribió Tácito y qué permitiría identificar la procedencia de su información?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3280, 4460)",
+          "characterRange": [
+            3280,
+            4460
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Dickinson College Commentaries · Tácito, Anales 15.44",
+          "url": "https://dcc.dickinson.edu/tacitus-annals/15-44"
+        },
+        {
+          "label": "Journal of Early Christian History · debate sobre la procedencia de información en Anales 15.44",
+          "url": "https://journals.co.za/doi/pdf/10.1080/2222582X.2023.2173628"
+        }
+      ]
+    },
+    {
+      "id": "idea-2275",
+      "title": "Cartas de Plinio y correspondencia administrativa sobre comunidades cristianas",
+      "statement": "El narrador recoge la consulta del gobernador a Trajano. Las cartas acreditan qué prácticas y declaraciones describió Plinio en Bitinia y cómo respondió el emperador. Su alcance es distinto del de un testimonio biográfico sobre Jesús en Judea.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4350, 5150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas describe Plinio, cómo obtuvo la información y qué parte se refiere a su propia intervención?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4350, 5150)",
+          "characterRange": [
+            4350,
+            5150
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Dickinson College Commentaries · Plinio, Cartas 10.96",
+          "url": "https://dcc.dickinson.edu/pliny-letters/10-96"
+        },
+        {
+          "label": "Dickinson College Commentaries · respuesta de Trajano, Cartas 10.97",
+          "url": "https://dcc.dickinson.edu/pliny-letters/10-97"
+        }
+      ]
+    },
+    {
+      "id": "idea-2276",
+      "title": "Chrestus en Suetonio y dificultad de identificar al referente",
+      "statement": "El vídeo interpreta Chrestus como Cristo en la noticia sobre disturbios y expulsión en tiempos de Claudio. La grafía, la expresión del autor y el contexto de la medida admiten interpretaciones que requieren prueba adicional.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5120, 5780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué admite el pasaje latino y qué otro testimonio apoyaría la identificación?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5120, 5780)",
+          "characterRange": [
+            5120,
+            5780
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Suetonio, Claudio",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2277",
+      "title": "Luciano de Samósata y uso satírico de tradiciones sobre cristianos",
+      "statement": "El vídeo presenta la referencia al fundador en la Muerte de Peregrino como confirmación independiente. El género satírico documenta qué rasgos atribuye Luciano al grupo y a su fundador, y no determina por sí solo si obtuvo sus datos de tradiciones cristianas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5750, 6510)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué detalles identifica el texto y de dónde pudo conocerlos el autor?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5750, 6510)",
+          "characterRange": [
+            5750,
+            6510
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Early Church Texts · Luciano, Sobre la muerte de Peregrino",
+          "url": "https://earlychurchtexts.com/public/lucian_passing_of_peregrinus.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2278",
+      "title": "El rey sabio de Mara bar Serapión y datación de una alusión",
+      "statement": "El narrador identifica con Jesús al rey sabio mencionado sin nombre en la carta siríaca y sitúa su composición al final del siglo I. La edición y la investigación discuten fecha, contexto e identificación de una figura aludida indirectamente.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6500, 7350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos del texto respaldan una identificación y qué margen dejan las propuestas de datación?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6500, 7350)",
+          "characterRange": [
+            6500,
+            7350
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Brill · introducción al estudio de la carta de Mara bar Serapión",
+          "url": "https://brill.com/previewpdf/book/edcoll/9789004233010/B9789004233010_002.xml"
+        }
+      ]
+    },
+    {
+      "id": "idea-2279",
+      "title": "Grafito de Alexámenos como testimonio de recepción",
+      "statement": "El vídeo presenta la pieza como imagen de Jesús y prueba de escarnio. La ficha arqueológica registra una figura crucificada, un adorador y una inscripción. Su interpretación como caricatura del culto cristiano aporta indicios de recepción en el lugar y periodo de la pieza.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7330, 7920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten fechar la incisión e interpretar a quién representa, y qué frecuencia de burlas puede acreditarse con un objeto?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7330, 7920)",
+          "characterRange": [
+            7330,
+            7920
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parco archeologico del Colosseo · grafito de Alexámenos",
+          "url": "https://colosseo.it/en/opere/scratched-graffito-with-blasphemous-crucifix/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2280",
+      "title": "Testimonium Flavianum y reconstrucción de un texto transmitido",
+      "statement": "El narrador distingue cláusulas confesionales de un supuesto núcleo de Josefo. La investigación debate la extensión de una posible interpolación y los testigos de transmisión. Suprimir frases discutidas produce una reconstrucción crítica cuya lectura debe diferenciarse del texto atestiguado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7990, 9230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué manuscritos, citas y variantes respaldan las hipótesis y qué conclusiones cambian al adoptar una u otra?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7990, 9230)",
+          "characterRange": [
+            7990,
+            9230
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Flavio Josefo, Antigüedades judías XVIII",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-18.html"
+        },
+        {
+          "label": "Wiley · estudio del Testimonium Flavianum",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781118325162.ch22"
+        }
+      ]
+    },
+    {
+      "id": "idea-2281",
+      "title": "Santiago identificado en Antigüedades XX y alcance del parentesco",
+      "statement": "El vídeo señala que Josefo menciona a Santiago como hermano de Jesús llamado Cristo. Identificar con esa fórmula a un personaje es distinto de verificar detalles de las relaciones familiares o de la biografía narrada sobre el referido.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9210, 9820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué función cumple la expresión en el pasaje de Santiago y qué se sigue de ella en combinación con textos independientes?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9210, 9820)",
+          "characterRange": [
+            9210,
+            9820
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Flavio Josefo, Antigüedades judías XX",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-20.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2282",
+      "title": "Maqueronte y alcance de localizar un escenario asociado a Juan",
+      "statement": "La conversación menciona la fortaleza de Maqueronte y una localización exacta de prisión. Josefo ubica allí la muerte de Juan el Bautista y la excavación documenta fases del recinto. Identificar una habitación concreta requiere evidencia más específica.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9910, 10600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de la afirmación apoya el texto y qué fase y significado atribuye la excavación a los espacios?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9910, 10600)",
+          "characterRange": [
+            9910,
+            10600
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Flavio Josefo, Antigüedades judías XVIII",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-18.html"
+        },
+        {
+          "label": "Studium Biblicum Franciscanum · excavaciones de Maqueronte",
+          "url": "https://sbf.custodia.org/it/macheronte-scavi"
+        }
+      ]
+    },
+    {
+      "id": "idea-2283",
+      "title": "Yeshu en Sanedrín 43a y distancia entre compilación y episodio",
+      "statement": "El vídeo trata un pasaje talmúdico como testimonio hostil y temprano sobre Jesús. Conviene distinguir las fechas de redacción y transmisión, la identificación de Yeshu y las posibles funciones polémicas en una comunidad posterior.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10570, 11630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué atestiguan las versiones del texto y qué permitiría fechar las tradiciones anteriores que pudo usar?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10570, 11630)",
+          "characterRange": [
+            10570,
+            11630
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Talmud de Babilonia, Sanedrín 43a",
+          "url": "https://www.sefaria.org/Sanhedrin.43a?with=Talmud"
+        }
+      ]
+    },
+    {
+      "id": "idea-2284",
+      "title": "Relaciones entre evangelios y alcance de los detalles concordantes",
+      "statement": "La fuente propone separar los sinópticos y Juan al buscar testimonios distintos. Cada conjunto contiene coincidencias, divergencias y modelos de relación que afectan qué episodios se pueden contar como atestiguaciones separadas.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11750, 12950)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos compartidos se pueden explicar por una fuente común y cuáles requieren examinar otra vía de transmisión?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11750, 12950)",
+          "characterRange": [
+            11750,
+            12950
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Arizona · evaluación crítica de los métodos de investigación sobre Jesús",
+          "url": "https://bibleinterp.arizona.edu/articles/quest-historical-jesus-critical-and-comprehensive-assessment"
+        }
+      ]
+    },
+    {
+      "id": "idea-2285",
+      "title": "Gálatas y mención temprana de Santiago por Pablo",
+      "statement": "El vídeo señala el encuentro narrado en Gálatas 1, con referencia a Cefas y Santiago. La carta constituye un testimonio temprano sobre contactos de Pablo y una fórmula de parentesco cuya interpretación debe sostenerse por la lengua y el contexto.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13020, 14100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirma Pablo de su visita y en qué coincide su identificación de Santiago con la de Josefo?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13020, 14100)",
+          "characterRange": [
+            13020,
+            14100
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Gálatas 1",
+          "url": "https://bible.usccb.org/bible/galatians/1"
+        }
+      ]
+    },
+    {
+      "id": "idea-2286",
+      "title": "Restos de Yehohanan y límites de inferir una práctica general",
+      "statement": "El vídeo presenta restos de Giv'at ha-Mivtar como evidencia independiente de crucifixión en Judea. El reexamen de la evidencia osteológica permite distinguir lo documentado para ese individuo de afirmaciones sobre frecuencia o sobre la muerte de Jesús.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [14970, 15790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prueba el hallazgo en ese contexto funerario y qué tipo de registro permitiría estimar su frecuencia?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14970, 15790)",
+          "characterRange": [
+            14970,
+            15790
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Joseph Zias y Eliezer Sekeles · reevaluación de los restos de Giv'at ha-Mivtar",
+          "url": "https://www.journals.uchicago.edu/doi/pdf/10.2307/3209939"
+        }
+      ]
+    },
+    {
+      "id": "idea-2287",
+      "title": "Nazaret del periodo romano y prueba de ocupación",
+      "statement": "El vídeo cita excavaciones para responder a la duda sobre la existencia de Nazaret en el siglo I. La excavación de estructuras de habitación y su secuencia permite documentar ocupación, con alcance distinto del de identificar a los ocupantes.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15740, 16660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estratos, materiales y fechas sostienen la ocupación temprana en los sitios publicados?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15740, 16660)",
+          "characterRange": [
+            15740,
+            16660
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ken Dark · Nazaret en época romana temprana y convento de las Hermanas de Nazaret",
+          "url": "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/early-romanperiod-nazareth-and-the-sisters-of-nazareth-convent/CC6D566B2F905B663540434FC495A37B"
+        }
+      ]
+    },
+    {
+      "id": "idea-2288",
+      "title": "Embarcación de Galilea y reconstrucción de prácticas locales",
+      "statement": "La pieza menciona el barco recuperado en Galilea y su atribución al entorno de cambio de era. Su construcción y fecha estimada permiten investigar prácticas de navegación. La identificación como propiedad de personas nombradas en los evangelios requeriría otra prueba.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [16510, 17500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rango cronológico ofrecen las dataciones y qué rasgos permiten explicar su uso local?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16510, 17500)",
+          "characterRange": [
+            16510,
+            17500
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Shelley Wachsmann · navegación antigua en el mar de Galilea",
+          "url": "https://www.jesusboat.com/jesusboat-archive/ancient-seafaring-and-the-jesus-boat/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2289",
+      "title": "Moneda tiria, tributo del templo y límites de una explicación de la ejecución",
+      "statement": "El vídeo propone una relación entre cambio de moneda, culto y condena de Jesús. El tesoro de Isfiya incluye shekels, fracciones y denarios, mientras los estudios sobre fiscalidad del templo abordan contextos y usos. La circulación de moneda no demuestra por sí sola motivaciones ni causa de una condena.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17540, 19670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuente identifica reglas de pago y cuál permitiría demostrar el vínculo entre una protesta y la decisión de ejecutar?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17540, 19670)",
+          "characterRange": [
+            17540,
+            19670
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "American Jewish Archives · publicación del tesoro monetario de Isfiya",
+          "url": "https://collections.americanjewisharchives.org/ms/ms0763/ms0763.027.016.pdf#page=126"
+        },
+        {
+          "label": "Cambridge University Press · economía y fiscalidad del culto en Palestina romana",
+          "url": "https://www.cambridge.org/core/books/class-and-power-in-roman-palestine/economy-of-the-sacred/2DAAD99576327AD2549273828B9699D5"
+        }
+      ]
+    },
+    {
+      "id": "idea-2290",
+      "title": "Tradición del Grial y procedencia de reliquias cristianas",
+      "statement": "El vídeo agrupa la Sábana Santa, la Vera Cruz y el Grial para valorar su fuerza probatoria. El motivo literario del Grial y la datación de un tejido son problemas que requieren metodologías diferentes antes de atribuir una procedencia.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19700, 20790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permite rastrear cada lectura, inscripción, inventario o datación y con qué límites?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19700, 20790)",
+          "characterRange": [
+            19700,
+            20790
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2291",
+      "title": "Alcance de reconstrucciones sobre el Jesús histórico",
+      "statement": "El cierre distingue proposiciones biográficas, prácticas de comunidades, objetos propios del contexto y afirmaciones de fe. No todas las fuentes del conjunto acreditan los mismos hechos ni sus fechas o atribuciones tienen la misma precisión.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F66",
+        "title": "JESÚS DE NAZARET: Todas las pruebas escritas y arqueológicas de su existencia",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21530, 24390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirmaciones concretas pueden contrastarse de forma convergente y cuáles siguen dependiendo de narrativa teológica o hipótesis?",
+      "evidence": [
+        {
+          "sourceId": "F66",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21530, 24390)",
+          "characterRange": [
+            21530,
+            24390
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -128346,6 +129160,186 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El grado de autonomía de un reino cliente exige distinguir investidura externa y control propio.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3090",
+      "from": "idea-2272",
+      "to": "idea-0642",
+      "kind": "precisa",
+      "note": "La independencia se establece por la historia de transmisión, además de por el número de testimonios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3091",
+      "from": "idea-2273",
+      "to": "idea-2272",
+      "kind": "relaciona",
+      "note": "Detectar la función de un motivo complementa la comprobación de independencia entre fuentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3092",
+      "from": "idea-2274",
+      "to": "idea-2272",
+      "kind": "ejemplifica",
+      "note": "Una fuente de autoría distinta no acredita por sí sola el origen independiente de cada dato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3093",
+      "from": "idea-2275",
+      "to": "idea-2274",
+      "kind": "permite_contrastar",
+      "note": "Un relato histórico y una consulta administrativa registran aspectos distintos de la recepción romana de comunidades cristianas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3094",
+      "from": "idea-2276",
+      "to": "idea-2274",
+      "kind": "permite_contrastar",
+      "note": "El reconocimiento del nombre en una fuente no resuelve automáticamente las variantes de otra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3095",
+      "from": "idea-2277",
+      "to": "idea-2275",
+      "kind": "permite_contrastar",
+      "note": "Una sátira y un informe administrativo permiten observar recepciones distintas de una comunidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3096",
+      "from": "idea-2278",
+      "to": "idea-2276",
+      "kind": "relaciona",
+      "note": "En ambos textos la identificación de una figura es una inferencia adicional al sentido literal del pasaje.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3097",
+      "from": "idea-2279",
+      "to": "idea-2277",
+      "kind": "relaciona",
+      "note": "La sátira escrita y una caricatura registran actitudes situadas y con géneros diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3098",
+      "from": "idea-2280",
+      "to": "idea-1615",
+      "kind": "ejemplifica",
+      "note": "La transmisión manuscrita puede conservar un pasaje y a la vez dejar incierta su forma anterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3099",
+      "from": "idea-2281",
+      "to": "idea-2280",
+      "kind": "permite_contrastar",
+      "note": "Los dos pasajes de Josefo tienen contextos y problemas textuales que deben examinarse por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3100",
+      "from": "idea-2282",
+      "to": "idea-2281",
+      "kind": "permite_contrastar",
+      "note": "Un pasaje de Josefo puede identificar un lugar sin acreditar cada detalle material que añade una reconstrucción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3101",
+      "from": "idea-2283",
+      "to": "idea-2252",
+      "kind": "precisa",
+      "note": "Una discusión de la Guemará no tiene necesariamente la fecha del núcleo de la Mishná.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3102",
+      "from": "idea-2284",
+      "to": "idea-2272",
+      "kind": "precisa",
+      "note": "La coincidencia de varios textos necesita una prueba de independencia en el pasaje concreto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3103",
+      "from": "idea-2285",
+      "to": "idea-2281",
+      "kind": "permite_contrastar",
+      "note": "Dos autores nombran a Santiago en circunstancias y géneros diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3104",
+      "from": "idea-2286",
+      "to": "idea-2273",
+      "kind": "precisa",
+      "note": "La arqueología puede corroborar una práctica general en una época sin demostrar cada episodio narrado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3105",
+      "from": "idea-2287",
+      "to": "idea-1536",
+      "kind": "precisa",
+      "note": "La existencia de un asentamiento ayuda a establecer un contexto que no atribuye por sí solo una biografía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3106",
+      "from": "idea-2288",
+      "to": "idea-2287",
+      "kind": "permite_contrastar",
+      "note": "Un barco y una vivienda documentan contextos de actividad en lugar de propietarios nombrados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3107",
+      "from": "idea-2289",
+      "to": "idea-2274",
+      "kind": "precisa",
+      "note": "El registro material y los textos sobre la ejecución demuestran hechos de naturaleza diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3108",
+      "from": "idea-2290",
+      "to": "idea-1563",
+      "kind": "precisa",
+      "note": "El alcance de una prueba de datación se debe distinguir de las afirmaciones más amplias sobre una reliquia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3109",
+      "from": "idea-2291",
+      "to": "idea-2272",
+      "kind": "precisa",
+      "note": "La convergencia es específica de cada proposición y de qué testimonios son realmente independientes.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -132638,6 +133632,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 13.974 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se contrastan las hipótesis de identificación, la cronología de cambios de gobierno y la documentación sobre localización de estructuras antiguas. Sigue pendiente el cotejo audiovisual."
+    },
+    "F66": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "bf6ddf2bdae9867807a4544b902c2262afeef367a7c111b16eb3390e2c8448d2",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 24493,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 6350,
+          "sha256": "f7ce0bba531bf9c3e00cdc59e056f115536d4025646b55d654dca9510b7083ae",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, criterios históricos, Tácito, Plinio, Suetonio y Luciano."
+        },
+        {
+          "start": 6350,
+          "end": 11800,
+          "sha256": "0a39ecb91603cee4edc5297358fdd6fd9ffce88303b51bc7bd3ecf1adad944d7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Carta siríaca, grafito, Josefo, Juan el Bautista, Maqueronte y Talmud."
+        },
+        {
+          "start": 11800,
+          "end": 17900,
+          "sha256": "5e3f7ed83dfd4748453df804e6e45cc9377f3546d5af1686b398b37aa7f584d6",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Evangelios, cartas de Pablo, inscripciones, osteología, Nazaret y embarcación de Galilea."
+        },
+        {
+          "start": 17900,
+          "end": 24493,
+          "sha256": "2bc2c775c8c8e5ffa6dc5f0f0fc6dfda28ad81e837a3d199acf9a83502a5f18b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Moneda del templo, reliquias, balance documental, afirmaciones de fe y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 24.493 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se registra el alcance de cada testimonio y se distingue contexto arqueológico, datación, transmisión y corroboración de una afirmación concreta. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
