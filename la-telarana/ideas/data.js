@@ -91013,6 +91013,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8050, 9350)",
+          "characterRange": [
+            8050,
+            9350
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas presenta a Moisés como figura narrativa y afirma que no se ha documentado una biografía independiente."
         }
       ],
       "documentaryReferences": [
@@ -91165,6 +91178,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1120, 1390)",
+          "characterRange": [
+            1120,
+            1390
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado señala que el texto no identifica por nombre al faraón."
         }
       ],
       "documentaryReferences": [
@@ -91207,6 +91233,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6850, 7430)",
+          "characterRange": [
+            6850,
+            7430
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista cita la inscripción de Merneptah como testimonio que menciona Israel."
         }
       ],
       "documentaryReferences": [
@@ -91319,6 +91358,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3060, 4410)",
+          "characterRange": [
+            3060,
+            4410
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas propone un proceso de llegadas al delta y posterior consolidación de gobernantes hicsos."
         }
       ],
       "documentaryReferences": [
@@ -91361,6 +91413,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6460, 7000)",
+          "characterRange": [
+            6460,
+            7000
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El relato de José se comenta como una interpretación narrativa del ascenso de un extranjero en Egipto."
         }
       ],
       "documentaryReferences": [
@@ -91521,6 +91586,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4200, 5580)",
+          "characterRange": [
+            4200,
+            5580
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista cuenta la disputa atribuida a Seqenenra y Apepi y señala la parte no conservada del relato."
         }
       ],
       "documentaryReferences": [
@@ -91559,6 +91637,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5490, 5850)",
+          "characterRange": [
+            5490,
+            5850
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje cita las lesiones de la momia de Seqenenra al contextualizar un posible conflicto."
         }
       ],
       "documentaryReferences": [
@@ -91610,6 +91701,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El narrador contrasta la tradición del Éxodo y la expulsión documentada de los hicsos, vinculándolas de forma hipotética."
+        },
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7300, 8350)",
+          "characterRange": [
+            7300,
+            8350
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado propone que la expulsión de los hicsos pudo convertirse en un relato de liberación."
         }
       ],
       "documentaryReferences": [
@@ -91652,6 +91756,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7850, 9440)",
+          "characterRange": [
+            7850,
+            9440
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado asocia la fijación escrita del relato al exilio babilónico."
         }
       ],
       "documentaryReferences": [
@@ -91690,6 +91807,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8310, 9250)",
+          "characterRange": [
+            8310,
+            9250
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje compara elementos de nombres egipcios con la forma de Moisés."
         }
       ],
       "documentaryReferences": [
@@ -95986,6 +96116,322 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "USCCB · Evangelio según Lucas, capítulo 2",
           "url": "https://bible.usccb.org/bible/luke/2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2180",
+      "title": "Escala de una migración alegada y huellas en el Sinaí",
+      "statement": "La conversación cuestiona la evidencia de una estancia masiva de cuarenta años. Evaluar la ausencia de hallazgos exige especificar población, duración, formas de ocupación, conservación y área investigada.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F59",
+        "title": "\"MOISÉS NO EXISTIÓ - Arqueólogo sorprende a Jordi Wild explicando la realidad del \"\"Éxodo\"\" judío\"",
+        "author": "Tito Vivas y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [910, 1770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué restos se esperarían para una estancia pequeña y breve frente a otra multitudinaria y prolongada?",
+      "evidence": [
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [910, 1770)",
+          "characterRange": [
+            910,
+            1770
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2181",
+      "title": "Elefantina y testimonio de una comunidad judía en el Egipto persa",
+      "statement": "Vivas cita Elefantina para recordar una presencia judía documentada en Egipto. Los papiros arameos del periodo persa permiten conocer prácticas de esa comunidad y se sitúan en un periodo distinto al de los hicsos y de las fechas que se han propuesto para el Éxodo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F59",
+        "title": "\"MOISÉS NO EXISTIÓ - Arqueólogo sorprende a Jordi Wild explicando la realidad del \"\"Éxodo\"\" judío\"",
+        "author": "Tito Vivas y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2270, 2720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registran los papiros sobre templo, familias y autoridades y qué fecha tiene cada documento?",
+      "evidence": [
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2270, 2720)",
+          "characterRange": [
+            2270,
+            2720
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museos Estatales de Berlín · fuentes escritas de Elefantina",
+          "url": "https://elephantine.smb.museum/project/work.php?w=57FQDAC8"
+        },
+        {
+          "label": "Oxford University Press · escribas sacerdotales de Elefantina y Jerusalén en el siglo V a. C.",
+          "url": "https://academic.oup.com/book/59872/chapter-abstract/511591388"
+        }
+      ]
+    },
+    {
+      "id": "idea-2182",
+      "title": "Filisteos de la Edad del Hierro y sentido de un gentilicio posterior",
+      "statement": "La conversación aproxima filisteos y palestinos a partir de nombres históricos. Los testimonios egipcios que se asocian a los filisteos y los usos posteriores de Palestina pertenecen a contextos diferentes, sin establecer la identidad de poblaciones contemporáneas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F59",
+        "title": "\"MOISÉS NO EXISTIÓ - Arqueólogo sorprende a Jordi Wild explicando la realidad del \"\"Éxodo\"\" judío\"",
+        "author": "Tito Vivas y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7010, 7860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué nombre tiene cada fuente, qué lugar y época indica y qué pruebas faltan para seguir su transmisión posterior?",
+      "evidence": [
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7010, 7860)",
+          "characterRange": [
+            7010,
+            7860
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Feldman y colaboradores · ADN antiguo en Ascalón al comienzo de la Edad del Hierro",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6609216/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2183",
+      "title": "Defensas naturales y continuidad de instituciones en Egipto y Mesopotamia",
+      "statement": "Vivas interpreta diferencias de continuidad estatal a partir de desiertos, mares y valles fluviales. La comparación debe usar el mismo significado de continuidad y examinar guerras internas, contactos y cambios de régimen en ambas regiones.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F59",
+        "title": "\"MOISÉS NO EXISTIÓ - Arqueólogo sorprende a Jordi Wild explicando la realidad del \"\"Éxodo\"\" judío\"",
+        "author": "Tito Vivas y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10300, 12450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué secuencias de fragmentación y reintegración quedan ocultas al contar duración total de cada civilización?",
+      "evidence": [
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10300, 12450)",
+          "characterRange": [
+            10300,
+            12450
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2184",
+      "title": "Tenencia de tierras y redistribución egipcia por periodos",
+      "statement": "El diálogo reúne propiedad real, recaudación y reparto de productos en un modelo general. La documentación sobre tenencia distingue derechos, obligaciones y beneficiarios que variaron con el periodo y la institución.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F59",
+        "title": "\"MOISÉS NO EXISTIÓ - Arqueólogo sorprende a Jordi Wild explicando la realidad del \"\"Éxodo\"\" judío\"",
+        "author": "Tito Vivas y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11030, 11900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos separan titularidad, gestión del terreno, cobro de rentas y recepción de producto?",
+      "evidence": [
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11030, 11900)",
+          "characterRange": [
+            11030,
+            11900
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de California, Los Ángeles · Land Tenure (to the End of the Ptolemaic Period)",
+          "url": "https://escholarship.org/uc/item/1nr1d3s9"
+        }
+      ]
+    },
+    {
+      "id": "idea-2185",
+      "title": "Declaraciones funerarias y contraste con normas civiles",
+      "statement": "Vivas aproxima la declaración de inocencia en el juicio funerario egipcio a preceptos bíblicos y la contrapone a estelas de leyes mesopotámicas. Una declaración ante divinidades y una regla jurídica pueden tratar conductas parecidas y cumplir funciones diferentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F59",
+        "title": "\"MOISÉS NO EXISTIÓ - Arqueólogo sorprende a Jordi Wild explicando la realidad del \"\"Éxodo\"\" judío\"",
+        "author": "Tito Vivas y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12990, 14570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién habla, ante qué audiencia y qué consecuencia describe cada texto para la conducta que enuncia?",
+      "evidence": [
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12990, 14570)",
+          "characterRange": [
+            12990,
+            14570
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "British Museum · papiro del Libro de los Muertos de Ani",
+          "url": "https://artsandculture.google.com/asset/papyrus-from-the-book-of-the-dead-of-ani/UgHfZBaRoZAhvg?hl=en"
+        },
+        {
+          "label": "Museo del Louvre · estela de Hammurabi",
+          "url": "https://www.louvre.fr/en/the-code-of-hammurabi"
+        },
+        {
+          "label": "Biblioteca Sefaria · Éxodo 20",
+          "url": "https://www.sefaria.org/Exodus.20"
+        }
+      ]
+    },
+    {
+      "id": "idea-2186",
+      "title": "Gramática del Decálogo y prueba de un préstamo textual",
+      "statement": "El entrevistado propone atribuir prohibiciones a fuentes egipcias y mandatos afirmativos a fuentes mesopotámicas. La forma negativa o imperativa es un criterio insuficiente para decidir una procedencia sin correspondencias más específicas y cronología de contacto.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F59",
+        "title": "\"MOISÉS NO EXISTIÓ - Arqueólogo sorprende a Jordi Wild explicando la realidad del \"\"Éxodo\"\" judío\"",
+        "author": "Tito Vivas y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13880, 15150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué secuencias, fórmulas o traducciones aportarían pruebas adicionales a la semejanza de forma?",
+      "evidence": [
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13880, 15150)",
+          "characterRange": [
+            13880,
+            15150
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "British Museum · papiro del Libro de los Muertos de Ani",
+          "url": "https://artsandculture.google.com/asset/papyrus-from-the-book-of-the-dead-of-ani/UgHfZBaRoZAhvg?hl=en"
+        },
+        {
+          "label": "Museo del Louvre · estela de Hammurabi",
+          "url": "https://www.louvre.fr/en/the-code-of-hammurabi"
+        },
+        {
+          "label": "Biblioteca Sefaria · Éxodo 20",
+          "url": "https://www.sefaria.org/Exodus.20"
+        },
+        {
+          "label": "Biblioteca Sefaria · Deuteronomio 5",
+          "url": "https://www.sefaria.org/Deuteronomy.5"
+        }
+      ]
+    },
+    {
+      "id": "idea-2187",
+      "title": "Avaris y Pi-Ramsés como asentamientos de una región con fases distintas",
+      "statement": "El invitado explica que el nombre usado en el relato pertenece a una fase ramésida posterior a la capital hicsa. Los proyectos arqueológicos distinguen Tell el-Dab'a y Qantir en una zona próxima con solapamientos y extensiones diferentes. La secuencia de ocupación no fija por sí sola el uso del topónimo en un texto posterior.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F59",
+        "title": "\"MOISÉS NO EXISTIÓ - Arqueólogo sorprende a Jordi Wild explicando la realidad del \"\"Éxodo\"\" judío\"",
+        "author": "Tito Vivas y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15140, 16112)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué sectores corresponden a uso hicso y a ocupación ramésida, y qué testimonios documentan cada nombre?",
+      "evidence": [
+        {
+          "sourceId": "F59",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15140, 16112)",
+          "characterRange": [
+            15140,
+            16112
+          ],
+          "speaker": "Tito Vivas y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Arqueológico Austriaco · Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
         }
       ]
     }
@@ -123395,6 +123841,78 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La asociación estable de Jesús con una localidad no fija por sí sola el lugar del nacimiento.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2998",
+      "from": "idea-2180",
+      "to": "idea-2060",
+      "kind": "precisa",
+      "note": "La localización propuesta de un itinerario determina dónde sería razonable buscar huellas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2999",
+      "from": "idea-2181",
+      "to": "idea-2098",
+      "kind": "precisa",
+      "note": "Un archivo local permite situar una comunidad particular anterior al año 70.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3000",
+      "from": "idea-2182",
+      "to": "idea-2101",
+      "kind": "permite_contrastar",
+      "note": "Un nombre antiguo y el desarrollo de una identificación nacional se investigan con fuentes propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3001",
+      "from": "idea-2183",
+      "to": "idea-1636",
+      "kind": "precisa",
+      "note": "Una comparación entre regiones permite especificar qué parte se atribuye al terreno y qué parte a otras instituciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3002",
+      "from": "idea-2184",
+      "to": "idea-1639",
+      "kind": "matiza",
+      "note": "El reparto registrado de recursos no identifica una única estructura de tenencia para toda la historia egipcia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3003",
+      "from": "idea-2185",
+      "to": "idea-1484",
+      "kind": "precisa",
+      "note": "El programa funerario permite comparar la ética en un juicio ultraterreno con otros géneros sin confundir su función.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3004",
+      "from": "idea-2186",
+      "to": "idea-2185",
+      "kind": "precisa",
+      "note": "Una comparación de géneros necesita examinar contenido, lengua y transmisión además de formas gramaticales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3005",
+      "from": "idea-2187",
+      "to": "idea-2058",
+      "kind": "precisa",
+      "note": "Situar las dos ciudades permite comprobar qué relación tiene el topónimo de Éxodo con la secuencia material.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -127379,6 +127897,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 38.132 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Las fichas distinguen pasajes canónicos, tradiciones coptas, patrimonio vivo y evidencia material. Sigue pendiente el cotejo audiovisual."
+    },
+    "F59": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "f7b4106646379075d1904461a2dfdb9912bce3c8d5892ecb4c9572ecd8c5c0f8",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 16112,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 4000,
+          "sha256": "3d588fce5786b18004d3db48ad58ff9f0baf9b8bb95ec558ad90e79537cc0fbb",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, evidencias alegadas del Éxodo, Elefantina, presencia en el delta y ascenso hicso."
+        },
+        {
+          "start": 4000,
+          "end": 8000,
+          "sha256": "0188e7d0aa73e198c7a5167f13669ab25ac64668812e1843e93b89235f065434",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Sallier I, Seqenenra, Ahmose, José, Merneptah y propuesta de inversión narrativa."
+        },
+        {
+          "start": 8000,
+          "end": 12600,
+          "sha256": "a0c881f635ddbb032300679709ae4c49fd2a21a237b87d635f67a0e85ae58f40",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Nombre de Moisés, composición, geografía de Egipto y Mesopotamia y recursos."
+        },
+        {
+          "start": 12600,
+          "end": 16112,
+          "sha256": "4507477ac56776d34e6413d3525844edc16d49b3895c5177a9d54e0b50771aa8",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Juicio funerario, leyes, supuestos préstamos y toponimia de Avaris y Pi-Ramsés."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 16.112 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se vinculan a las fichas anteriores los pasajes sobre Moisés y los hicsos y se registran contrastes sobre archivos de Elefantina, paisaje, propiedad y préstamos textuales. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
