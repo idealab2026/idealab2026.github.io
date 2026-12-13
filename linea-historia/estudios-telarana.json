@@ -24026,6 +24026,159 @@
         "bookSourceId": "libro-sapiens",
         "methodologicalLimits": "Se enriquece el registro histórico de julio de 1997 sin duplicar la ficha. Las condiciones jurídicas del traspaso son distintas de las posteriores controversias políticas."
       }
+    },
+    {
+      "id": "study-libro-sapiens-adrianopolis-378",
+      "y": 378.6027397260274,
+      "t": "Batalla de Adrianópolis y muerte de Valente",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "La batalla de Adrianópolis enfrentó fuerzas romanas y godas el 9 de agosto de 378 d. C. y en ella murió el emperador Valente. El contraste corrige la indicación a. C. del TXT y permite situar correctamente la comparación cronológica con Tikal.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "TUR"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "0378-08-09",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "A. D. Lee · Encyclopedia of Ancient History",
+          "url": "https://doi.org/10.1002/9781444338386.wbeah19003"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-adrianopolis",
+          "libro-sapiens-valente"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se corrige la fecha consignada en el TXT sin modificar el original. La coincidencia anual con Tikal no constituye prueba de una conexión causal."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-adriano-117",
+      "y": 117,
+      "t": "Acceso de Adriano al poder imperial romano",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "En 117 d. C. Adriano sucedió a Trajano como emperador romano. La ficha del Metropolitan Museum sitúa ambos reinados en el contexto de la incorporación de élites de origen provincial al poder imperial.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ITA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "0117",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Metropolitan Museum of Art · The Antonine Dynasty",
+          "url": "https://www.metmuseum.org/essays/the-antonine-dynasty-138-193"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-trajano",
+          "libro-sapiens-adriano"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La sucesión y su año se documentan independientemente; no se adopta una interpretación unívoca sobre las circunstancias de la adopción."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-antonino-138",
+      "y": 138,
+      "t": "Acceso de Antonino Pío al poder imperial romano",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "En 138 d. C. Antonino Pío sucedió a Adriano, que lo había adoptado. Esta sucesión ilustra la continuidad de la dinastía imperial y permite relacionar los gobernantes mencionados en el capítulo 11.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ITA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "0138",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Metropolitan Museum of Art · The Antonine Dynasty",
+          "url": "https://www.metmuseum.org/essays/the-antonine-dynasty-138-193"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-adriano",
+          "libro-sapiens-antonino-pio"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El año fecha la sucesión. No se convierte la pertenencia a una misma dinastía en prueba de uniformidad política."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-marco-aurelio-161",
+      "y": 161,
+      "t": "Acceso de Marco Aurelio y Lucio Vero al poder imperial",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "Tras la muerte de Antonino Pío en 161 d. C., sus hijos adoptivos Marco Aurelio y Lucio Vero compartieron el poder imperial. El hito precisa el contexto histórico de la sucesión mencionada por Harari.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ITA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "0161",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Metropolitan Museum of Art · The Antonine Dynasty",
+          "url": "https://www.metmuseum.org/essays/the-antonine-dynasty-138-193"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-antonino-pio",
+          "libro-sapiens-marco-aurelio"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El hito documenta el comienzo del gobierno compartido; no atribuye a Harari la mención explícita de todos sus protagonistas."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-festinger-1957",
+      "y": 1957,
+      "t": "Publicación de A Theory of Cognitive Dissonance",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "En 1957 se publicó la obra de Leon Festinger dedicada a la teoría de la disonancia cognitiva. Se incorpora como contexto bibliográfico independiente para delimitar el concepto psicológico que Harari emplea en su argumento cultural.",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1957",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "National Library of Medicine · Catálogo bibliográfico de Festinger",
+          "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/60644"
+        },
+        "relatedTelarana": [
+          "libro-sapiens"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Referencia externa de historia de la psicología; no se afirma que Festinger sea citado nominalmente por Harari ni que su libro demuestre la tesis cultural de Sapiens."
+      }
     }
   ]
 }

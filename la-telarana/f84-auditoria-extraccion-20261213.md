@@ -106,3 +106,17 @@ Pendiente: segunda lectura semántica completa, variantes de nombres, conceptos 
 Teorías del entrecruzamiento y de la sustitución; teoría del chismorreo; trampa del lujo; orden imaginado; escritura parcial y completa; caos de nivel dos; memética; comparación del posmodernismo con la difusión cultural; juego de suma cero; consumismo; comunidades imaginadas; bienestar y expectativas; teoría del gen egoísta; diseño deliberado de organismos.
 
 **Estado:** QA semántica abierta. Los nuevos registros están localizados en los módulos públicos correspondientes. No se altera el 100 % de cobertura textual ni se utiliza como certificación de exhaustividad. Quedan la lectura semántica integral, el cotejo de variantes nominales, las demás relaciones relevantes y el inventario histórico completo.
+
+
+## Cuarta pasada: precisión conceptual y contraste histórico
+
+- Se conserva el TXT canónico (SHA-256 ya registrado); se revisaron localizadores de los capítulos 2, 6, 8–14 y 19–20, contrastando candidatos con las fichas anteriores.
+- 30 registros de entidades adicionales (225 → 255), todos con rango de caracteres y tema revisado. Incluye personas, estados, obras y personajes de ficción o mitología. Se reutilizan las denominaciones canónicas de Napoleón, Wellington y Trajano para no crear identidades nuevas en el grafo global.
+- 7 relaciones con contraste documental: Napoleón–Wellington, Trajano–Adriano, Adriano–Antonino Pío, Antonino Pío–Marco Aurelio, Luis XVI–María Antonieta, Valente–Adrianópolis, Jules Verne–Phileas Fogg (relación literaria). Se distingue autor/personaje de vínculo entre personas históricas.
+- 15 ideas y 15 relaciones conceptuales añadidas: realidad imaginada, distinción objetiva/subjetiva/intersubjetiva, convertibilidad y confianza monetarias, Mandato del Cielo, animismo, politeísmo, monoteísmo, dualismo religioso, caos de nivel uno, Proyecto Gilgamesh, regulación bioquímica del bienestar, ingeniería biológica, de cíborgs y de vida inorgánica.
+- La ficha de disonancia cognitiva incorpora la referencia bibliográfica de Festinger (1957). Festinger es contexto independiente, no una mención nominal acreditada en el libro.
+- 5 hitos históricos documentados: sucesiones imperiales de 117, 138 y 161 d. C., Adrianópolis (378 d. C.) y publicación de Festinger (1957, contexto bibliográfico). Waterloo ya estaba documentado en F50; se evita crear un duplicado. Se corrige el error «378 a. C.» del TXT mediante contraste con A. D. Lee, sin modificar la fuente canónica.
+- Fuentes externas consultadas: Metropolitan Museum of Art (dinastía antonina), National Army Museum (Waterloo), Château de Versailles (boda real), Encyclopedia of Ancient History (Adrianópolis), Project Gutenberg (novela de Verne), National Library of Medicine y Stanford University Press (Festinger).
+- Se revalidó la referencia de Dow (DOI 10.1017/S0071368600005206) del fondo escocés de 1744 y la cronología académica de Maclaurin, así como el estudio del Mississippi Department of Archives and History.
+
+**Estado:** auditoría semántica todavía abierta. Esta es una extracción focalizada y no una certificación de exhaustividad capítulo a capítulo. Se mantiene la medición de cobertura del texto original.

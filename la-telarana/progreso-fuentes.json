@@ -11906,10 +11906,10 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 807,
+    "committedVerifiedEvents": 812,
     "fromReviewedSource": 126,
     "fromSourceInReview": 511,
-    "fromBibliography": 163,
+    "fromBibliography": 168,
     "publishedInPages": false,
     "eventsBySource": {
       "1": [
@@ -12728,7 +12728,12 @@
         "study-libro-sapiens-fondo-viudas-escocia-1744",
         "study-libro-sapiens-burbuja-mississippi-1720",
         "study-libro-sapiens-nankin-1842",
-        "study-libro-sapiens-hong-kong-1997"
+        "study-libro-sapiens-hong-kong-1997",
+        "study-libro-sapiens-adrianopolis-378",
+        "study-libro-sapiens-adriano-117",
+        "study-libro-sapiens-antonino-138",
+        "study-libro-sapiens-marco-aurelio-161",
+        "study-libro-sapiens-festinger-1957"
       ],
       "pendiente-de-numero-frattini-150": [
         "study-vf150-eichmann-1960",

@@ -13468,5 +13468,125 @@ window.IDEA_TELARANA_THEME_REVIEW = {
  "libro-sapiens-retina-implant": [
   "tecnologia",
   "actividad: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-alemania-oriental": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-napoleon": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-wellington": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-tetis": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-trajano": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-adriano": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-imperio-han": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-jupiter": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-ganesha": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-laksmi": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-sarasvati": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-zeus": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-hera": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-apolo": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-isis": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-cibeles": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-robespierre": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-maria-antonieta": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-luis-xvi": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-revolucion-francesa": [
+  "historia",
+  "contexto_historico: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-iliada": [
+  "cultura",
+  "obra_fuente: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-aquiles": [
+  "cultura",
+  "ficcion: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-patroclo": [
+  "cultura",
+  "ficcion: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-guillermo-tell": [
+  "cultura",
+  "ficcion: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-jules-verne": [
+  "cultura",
+  "actividad: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-phileas-fogg": [
+  "cultura",
+  "ficcion: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-rip-van-winkle": [
+  "cultura",
+  "ficcion: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-gilgamesh": [
+  "cultura",
+  "ficcion: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-jurassic-park": [
+  "cultura",
+  "obra_fuente: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-agustin-hipona": [
+  "iglesia",
+  "actividad: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
  ]
 };

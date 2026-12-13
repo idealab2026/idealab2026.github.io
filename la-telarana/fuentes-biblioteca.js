@@ -605,7 +605,7 @@
         "id": "adrianopolis",
         "name": "Adrianópolis",
         "kind": "Ciudad",
-        "note": "Capítulo 9 · LA FLECHA DE LA HISTORIA. La batalla se usa como ejemplo de acontecimientos simultáneos en sociedades sin relación directa. El contraste documental sitúa el episodio en 378 d. C.",
+        "note": "Capítulo 9 · LA FLECHA DE LA HISTORIA. La batalla se usa como ejemplo de acontecimientos simultáneos en sociedades sin relación directa. El contraste documental sitúa el episodio en 378 d. C. Corrección cronológica independiente: la batalla y muerte de Valente ocurrieron el 9 de agosto de 378 d. C., no 378 a. C. como figura en el TXT. Referencia: A. D. Lee, Encyclopedia of Ancient History, DOI 10.1002/9781444338386.wbeah19003.",
         "characterRange": [
           433344,
           433373
@@ -2536,6 +2536,336 @@
           990474
         ],
         "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "alemania-oriental",
+        "name": "Alemania Oriental",
+        "kind": "Estado histórico",
+        "note": "Capítulo 2. Mención en la obra: Estado citado en un ejemplo de cambios de régimen político.",
+        "characterRange": [
+          75077,
+          75094
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "napoleon",
+        "name": "Napoleón Bonaparte",
+        "kind": "Persona",
+        "note": "Capítulo 8. Mención en la obra: Harari lo menciona como adversario de Wellington al discutir el acceso a la oficialidad.",
+        "characterRange": [
+          412785,
+          412793
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "wellington",
+        "name": "Arthur Wellesley, duque de Wellington",
+        "kind": "Persona",
+        "note": "Capítulo 8. Mención en la obra: Ejemplo sobre rango militar y estratificación social.",
+        "characterRange": [
+          412747,
+          412766
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "iliada",
+        "name": "Ilíada",
+        "kind": "Obra",
+        "note": "Capítulo 8. Mención en la obra: Poema épico citado al discutir las convenciones culturales en la Grecia antigua.",
+        "characterRange": [
+          393355,
+          393361
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "aquiles",
+        "name": "Aquiles",
+        "kind": "Personaje mitológico",
+        "note": "Capítulo 8. Mención en la obra: Héroe de la Ilíada mencionado en un argumento sobre normas históricas de género.",
+        "characterRange": [
+          393438,
+          393445
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "patroclo",
+        "name": "Patroclo",
+        "kind": "Personaje mitológico",
+        "note": "Capítulo 8. Mención en la obra: Personaje de la Ilíada citado junto a Aquiles; se conserva la distinción entre relato literario y hecho histórico.",
+        "characterRange": [
+          393452,
+          393460
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "tetis",
+        "name": "Tetis",
+        "kind": "Deidad",
+        "note": "Capítulo 8. Mención en la obra: Figura de la mitología griega citada como madre de Aquiles.",
+        "characterRange": [
+          393379,
+          393384
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "guillermo-tell",
+        "name": "Guillermo Tell",
+        "kind": "Personaje legendario",
+        "note": "Capítulo 9. Mención en la obra: Figura legendaria empleada como ejemplo literario de difusión de alimentos.",
+        "characterRange": [
+          439153,
+          439167
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "trajano",
+        "name": "Trajano",
+        "kind": "Persona",
+        "note": "Capítulo 11. Mención en la obra: Emperador citado al tratar las élites provinciales del Imperio romano.",
+        "characterRange": [
+          511092,
+          511099
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "adriano",
+        "name": "Adriano",
+        "kind": "Persona",
+        "note": "Capítulo 11. Mención en la obra: Emperador citado en la sucesión de gobernantes romanos de origen provincial.",
+        "characterRange": [
+          511101,
+          511108
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "imperio-han",
+        "name": "Imperio Han",
+        "kind": "Imperio",
+        "note": "Capítulo 11. Mención en la obra: Ejemplo de expansión cultural e integración imperial.",
+        "characterRange": [
+          495370,
+          495381
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "jupiter",
+        "name": "Júpiter",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Divinidad romana citada al tratar cultos politeístas.",
+        "characterRange": [
+          541391,
+          541398
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "ganesha",
+        "name": "Ganesha",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Divinidad hindú citada en la exposición de poderes parciales.",
+        "characterRange": [
+          540282,
+          540289
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "laksmi",
+        "name": "Laksmí",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Divinidad hindú mencionada en la exposición del politeísmo.",
+        "characterRange": [
+          540291,
+          540297
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "sarasvati",
+        "name": "Sarasvati",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Divinidad hindú mencionada en la exposición del politeísmo.",
+        "characterRange": [
+          540300,
+          540309
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "zeus",
+        "name": "Zeus",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Divinidad griega citada al distinguir dioses y destino.",
+        "characterRange": [
+          538025,
+          538029
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "hera",
+        "name": "Hera",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Divinidad griega citada en la discusión sobre el destino.",
+        "characterRange": [
+          538031,
+          538035
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "apolo",
+        "name": "Apolo",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Divinidad griega citada en la discusión sobre el destino.",
+        "characterRange": [
+          538037,
+          538042
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "isis",
+        "name": "Isis",
+        "kind": "Deidad",
+        "note": "Capítulo 13. Mención en la obra: Divinidad citada al enumerar alternativas religiosas del Imperio romano.",
+        "characterRange": [
+          593253,
+          593257
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "cibeles",
+        "name": "Cibeles",
+        "kind": "Deidad",
+        "note": "Capítulo 13. Mención en la obra: Divinidad citada al enumerar alternativas religiosas en época de Constantino.",
+        "characterRange": [
+          593260,
+          593267
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "jules-verne",
+        "name": "Jules Verne",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Escritor citado como ejemplo del cambio histórico de las posibilidades de transporte.",
+        "characterRange": [
+          613991,
+          614002
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "phileas-fogg",
+        "name": "Phileas Fogg",
+        "kind": "Personaje ficticio",
+        "note": "Capítulo 14. Mención en la obra: Protagonista de la novela de Verne citado al comparar velocidades de viaje.",
+        "characterRange": [
+          614021,
+          614033
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "rip-van-winkle",
+        "name": "Rip van Winkle",
+        "kind": "Personaje ficticio",
+        "note": "Capítulo 14. Mención en la obra: Personaje literario empleado en una comparación contrafactual del ritmo de cambio histórico.",
+        "characterRange": [
+          611133,
+          611147
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "gilgamesh",
+        "name": "Gilgamesh",
+        "kind": "Personaje legendario",
+        "note": "Capítulo 14. Mención en la obra: Héroe de la tradición mesopotámica empleado en la discusión sobre la búsqueda de inmortalidad.",
+        "characterRange": [
+          658764,
+          658773
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "robespierre",
+        "name": "Maximilien Robespierre",
+        "kind": "Persona",
+        "note": "Capítulo 19. Mención en la obra: Figura de la Revolución francesa citada en un argumento sobre bienestar y cambio político.",
+        "characterRange": [
+          950835,
+          950846
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "maria-antonieta",
+        "name": "María Antonieta",
+        "kind": "Persona",
+        "note": "Capítulo 19. Mención en la obra: Reina citada al plantear si los cambios políticos alteran el bienestar subjetivo.",
+        "characterRange": [
+          950925,
+          950940
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "luis-xvi",
+        "name": "Luis XVI",
+        "kind": "Persona",
+        "note": "Capítulo 19. Mención en la obra: Rey citado en una comparación de la felicidad antes y después de la Revolución francesa.",
+        "characterRange": [
+          950914,
+          950922
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "revolucion-francesa",
+        "name": "Revolución francesa",
+        "kind": "Acontecimiento",
+        "note": "Capítulo 19. Mención en la obra: Acontecimiento utilizado para interrogar la relación entre cambio político y bienestar subjetivo.",
+        "characterRange": [
+          950188,
+          950208
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "agustin-hipona",
+        "name": "Agustín de Hipona",
+        "kind": "Persona",
+        "note": "Capítulo 19. Mención en la obra: Teólogo cristiano citado al discutir los límites de los sentimientos como criterio moral.",
+        "characterRange": [
+          961140,
+          961152
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "jurassic-park",
+        "name": "Jurassic Park",
+        "kind": "Obra",
+        "note": "Capítulo 20. Mención en la obra: Referencia de ficción en el debate sobre recuperación de especies extinguidas.",
+        "characterRange": [
+          983399,
+          983412
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
       }
     ],
     "canonicalDriveReview": {
@@ -2979,6 +3309,55 @@
         "type": "Cesión de la isla en el acuerdo de 1842",
         "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/hong-kong-and-the-opium-wars/",
         "note": "The National Archives documenta la cesión de la isla de Hong Kong en 1842; las ampliaciones territoriales posteriores fueron otros actos."
+      },
+      {
+        "a": "napoleon",
+        "b": "wellington",
+        "type": "Adversarios militares",
+        "source": "https://www.nam.ac.uk/explore/battle-waterloo",
+        "note": "El National Army Museum documenta que ambos dirigieron fuerzas enfrentadas en Waterloo en 1815. No se deduce una relación personal fuera del contexto militar."
+      },
+      {
+        "a": "trajano",
+        "b": "adriano",
+        "type": "Sucesión imperial",
+        "source": "https://www.metmuseum.org/essays/the-antonine-dynasty-138-193",
+        "note": "El Met documenta la sucesión de Trajano (98–117) por Adriano (117–138)."
+      },
+      {
+        "a": "adriano",
+        "b": "antonino-pio",
+        "type": "Adopción y sucesión imperial",
+        "source": "https://www.metmuseum.org/essays/the-antonine-dynasty-138-193",
+        "note": "El Met documenta que Adriano adoptó a Antonino Pío, su sucesor en 138."
+      },
+      {
+        "a": "antonino-pio",
+        "b": "marco-aurelio",
+        "type": "Adopción y sucesión imperial",
+        "source": "https://www.metmuseum.org/essays/the-antonine-dynasty-138-193",
+        "note": "El Met identifica a Marco Aurelio como hijo adoptivo y sucesor de Antonino Pío, junto con Lucio Vero."
+      },
+      {
+        "a": "luis-xvi",
+        "b": "maria-antonieta",
+        "type": "Matrimonio",
+        "source": "https://en.chateauversailles.fr/discover/history/key-dates/marriage-dauphin-louis-and-marie-antoinette",
+        "note": "El palacio de Versalles documenta la boda del futuro Luis XVI y María Antonieta el 16 de mayo de 1770."
+      },
+      {
+        "a": "valente",
+        "b": "adrianopolis",
+        "type": "Muerte en el acontecimiento",
+        "source": "https://doi.org/10.1002/9781444338386.wbeah19003",
+        "note": "La entrada académica de A. D. Lee fecha la batalla de Adrianópolis y la muerte del emperador Valente el 9 de agosto de 378 d. C."
+      },
+      {
+        "a": "jules-verne",
+        "b": "phileas-fogg",
+        "type": "Autor y personaje de ficción",
+        "source": "https://www.gutenberg.org/files/103/103-h/103-h.htm",
+        "note": "La novela de Jules Verne permite comprobar que Phileas Fogg es un personaje literario; no se registra como persona histórica."
       }
     ]
   },

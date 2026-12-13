@@ -7,7 +7,7 @@
   {
     "id": "idea-f84-qa-disonancia",
     "title": "Disonancia cognitiva",
-    "statement": "Harari usa el término para describir la convivencia de creencias y valores incompatibles en los miembros de una cultura. La tensión psicológica individual debe distinguirse de las contradicciones colectivas entre normas.",
+    "statement": "Harari usa el término para describir la convivencia de creencias y valores incompatibles en los miembros de una cultura. La tensión psicológica individual debe distinguirse de las contradicciones colectivas entre normas. La teoría psicológica de Festinger (1957) es un antecedente documental independiente: la aplicación cultural de Harari no equivale a una verificación de sus hipótesis.",
     "kind": "concepto",
     "domain": "Psicología y cultura",
     "status": "marco_analitico",
@@ -34,6 +34,16 @@
         "description": "El autor nombra explícitamente la disonancia cognitiva al tratar creencias y valores contradictorios.",
         "verifiedFromCanonical": true,
         "speaker": "Yuval Noah Harari"
+      }
+    ],
+    "documentaryReferences": [
+      {
+        "label": "Leon Festinger · A Theory of Cognitive Dissonance (1957), catálogo NLM",
+        "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/60644"
+      },
+      {
+        "label": "Festinger · exposición original de la teoría, Stanford University Press",
+        "url": "https://doi.org/10.1515/9781503620766-002"
       }
     ]
   },
@@ -795,6 +805,501 @@
         "speaker": "Yuval Noah Harari"
       }
     ]
+  },
+  {
+    "id": "idea-f84-qa-realidad-imaginada",
+    "title": "Realidad imaginada",
+    "statement": "Harari usa esta expresión para realidades que adquieren eficacia social mediante creencias compartidas. Distingue la creencia sincera de la falsedad intencional; no toda representación compartida es una mentira.",
+    "kind": "concepto",
+    "domain": "Cognición y cooperación",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 2 · EL ÁRBOL DEL SABER",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se distingue una convención intersubjetiva de una afirmación empírica falsa?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · EL ÁRBOL DEL SABER",
+        "characterRange": [
+          68458,
+          69086
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-intersubjetividad",
+    "title": "Realidad objetiva, subjetiva e intersubjetiva",
+    "statement": "El texto distingue fenómenos independientes de las creencias individuales, experiencias dependientes de una conciencia y fenómenos sostenidos por redes de conciencias. Se trata de una distinción analítica, no de una jerarquía de importancia.",
+    "kind": "concepto",
+    "domain": "Cultura y cooperación",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué casos ponen a prueba las fronteras entre los tres tipos?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+        "characterRange": [
+          262790,
+          263414
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-convertibilidad-universal",
+    "title": "Convertibilidad monetaria universal",
+    "statement": "Harari describe la capacidad del dinero para facilitar intercambios entre bienes, servicios y ámbitos diferentes. La convertibilidad real está limitada por instituciones, derechos, precios y restricciones normativas.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 10 · EL OLOR DEL DINERO",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué bienes o derechos no son intercambiables por dinero y por qué?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 10 · EL OLOR DEL DINERO",
+        "characterRange": [
+          476305,
+          476940
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-confianza-universal",
+    "title": "Confianza monetaria entre desconocidos",
+    "statement": "El autor describe el dinero como intermediario aceptado que reduce la necesidad de confianza personal entre agentes. El mecanismo requiere confianza en la aceptación futura y en las instituciones del sistema monetario.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 10 · EL OLOR DEL DINERO",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo sustituye el dinero la confianza interpersonal y cuándo necesita complementarla?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 10 · EL OLOR DEL DINERO",
+        "characterRange": [
+          476460,
+          477089
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-mandato-cielo",
+    "title": "Mandato del Cielo",
+    "statement": "Harari expone una doctrina de legitimación imperial china que atribuye al Cielo la autorización de un gobernante para ejercer el poder. No representa de manera exhaustiva todos los usos históricos de la doctrina.",
+    "kind": "concepto",
+    "domain": "Política y legitimidad",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 11 · VISIONES IMPERIALES",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo cambiaron sus usos políticos entre dinastías y en situaciones de pérdida de legitimidad?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 11 · VISIONES IMPERIALES",
+        "characterRange": [
+          500656,
+          501283
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-animismo",
+    "title": "Animismo",
+    "statement": "El texto caracteriza sistemas religiosos en los que entidades naturales y otros seres tienen agencia o cualidades espirituales, y señala la continuidad de algunas prácticas en tradiciones politeístas. No se presupone una secuencia universal de evolución religiosa.",
+    "kind": "concepto",
+    "domain": "Religión y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencias antropológicas existen entre prácticas denominadas animistas?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "characterRange": [
+          535449,
+          536067
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-politeismo",
+    "title": "Politeísmo",
+    "statement": "Harari examina tradiciones con varias deidades y diferencia entre poderes particulares y un posible principio general de orden. Su interpretación histórica requiere distinguir creencias, prácticas e instituciones concretas.",
+    "kind": "concepto",
+    "domain": "Religión y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se relacionan culto, autoridad y concepciones del orden en distintas tradiciones?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "characterRange": [
+          537828,
+          538448
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-monoteismo",
+    "title": "Monoteísmo",
+    "statement": "El libro examina sistemas religiosos centrados en una divinidad única y su tratamiento del problema del mal. No se presupone que todas las tradiciones monoteístas compartan idénticas soluciones doctrinales.",
+    "kind": "concepto",
+    "domain": "Religión y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencias existen entre las teodiceas de las distintas tradiciones?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "characterRange": [
+          552904,
+          553524
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-dualismo",
+    "title": "Dualismo religioso",
+    "statement": "Harari explica una visión en que el bien y el mal se conciben como poderes enfrentados e independientes. Esta descripción se refiere al dualismo religioso del pasaje, no a todas las formas de dualismo filosófico.",
+    "kind": "concepto",
+    "domain": "Religión y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se distingue este planteamiento de otras explicaciones metafísicas y morales del mal?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "characterRange": [
+          553170,
+          553788
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-caos-nivel-uno",
+    "title": "Caos de nivel uno",
+    "statement": "Harari distingue sistemas que no cambian su dinámica por conocer una predicción sobre ellos de aquellos en que la previsión modifica el comportamiento. No implica que los primeros sean siempre predecibles ni identifica esta tipología con la definición matemática de caos.",
+    "kind": "concepto",
+    "domain": "Predicción y sistemas complejos",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué límites de predicción persisten cuando no existe retroalimentación informativa?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "characterRange": [
+          598910,
+          599537
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-proyecto-gilgamesh",
+    "title": "Proyecto Gilgamesh",
+    "statement": "Nombre metafórico utilizado por Harari para agrupar investigaciones y aspiraciones orientadas a vencer la muerte. No es el nombre de una institución científica única y no se confunde con un programa clínico específico.",
+    "kind": "concepto",
+    "domain": "Ciencia y longevidad",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencias existen entre reducir mortalidad evitable, retrasar envejecimiento y eliminar la muerte?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+        "characterRange": [
+          667055,
+          667683
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-felicidad-bioquimica",
+    "title": "Regulación bioquímica del bienestar",
+    "statement": "Harari presenta una interpretación biológica del bienestar según la cual procesos neurobiológicos contribuyen a estabilizar las experiencias de satisfacción. No se deduce que factores sociales, psicológicos y materiales carezcan de efectos causales.",
+    "kind": "tesis",
+    "domain": "Psicología y bienestar",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué muestran los estudios longitudinales sobre diferencias individuales, adaptación y efectos ambientales?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "characterRange": [
+          947626,
+          948246
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-ingenieria-biologica",
+    "title": "Ingeniería biológica",
+    "statement": "Harari distingue la intervención deliberada sobre organismos biológicos como una vía de modificación de capacidades y rasgos. Su definición abarca diversas tecnologías y no implica que toda intervención sea edición genética.",
+    "kind": "concepto",
+    "domain": "Biotecnología y evolución",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencias hay entre modificar genes, tejidos, desarrollo o condiciones ambientales?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "characterRange": [
+          977066,
+          977696
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-ingenieria-ciborgs",
+    "title": "Ingeniería de cíborgs",
+    "statement": "El libro identifica la combinación de componentes biológicos y artificiales como otra vía de intervención sobre capacidades. Distingue la integración funcional de una sustitución total del organismo.",
+    "kind": "concepto",
+    "domain": "Biotecnología y evolución",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué separa una prótesis, una interfaz cerebro-máquina y un sistema de ampliación de capacidades?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "characterRange": [
+          976885,
+          977516
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-vida-inorganica",
+    "title": "Ingeniería de vida inorgánica",
+    "statement": "Harari plantea la eventual construcción de sistemas no orgánicos como una tercera vía de transformación. Es un marco prospectivo, no una demostración de que los sistemas informáticos posean vida o experiencia consciente.",
+    "kind": "concepto",
+    "domain": "Biotecnología y evolución",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué criterios operativos permitirían distinguir simulación, autonomía, vida y conciencia?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "characterRange": [
+          977017,
+          977642
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
   }
 ];
  const edges=[
@@ -1340,6 +1845,351 @@
         "characterRange": [
           971071,
           971699
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-25",
+    "from": "idea-f84-qa-realidad-imaginada",
+    "to": "idea-2771",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · EL ÁRBOL DEL SABER",
+        "characterRange": [
+          68458,
+          69086
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-26",
+    "from": "idea-f84-qa-intersubjetividad",
+    "to": "idea-f84-qa-orden-imaginado",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+        "characterRange": [
+          262790,
+          263414
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-27",
+    "from": "idea-f84-qa-convertibilidad-universal",
+    "to": "idea-2816",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 10 · EL OLOR DEL DINERO",
+        "characterRange": [
+          476305,
+          476940
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-28",
+    "from": "idea-f84-qa-confianza-universal",
+    "to": "idea-2814",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 10 · EL OLOR DEL DINERO",
+        "characterRange": [
+          476460,
+          477089
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-29",
+    "from": "idea-f84-qa-mandato-cielo",
+    "to": "idea-2818",
+    "kind": "ejemplifica",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 11 · VISIONES IMPERIALES",
+        "characterRange": [
+          500656,
+          501283
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-30",
+    "from": "idea-f84-qa-animismo",
+    "to": "idea-2822",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "characterRange": [
+          535449,
+          536067
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-31",
+    "from": "idea-f84-qa-politeismo",
+    "to": "idea-2821",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "characterRange": [
+          537828,
+          538448
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-32",
+    "from": "idea-f84-qa-monoteismo",
+    "to": "idea-2823",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "characterRange": [
+          552904,
+          553524
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-33",
+    "from": "idea-f84-qa-dualismo",
+    "to": "idea-2823",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "characterRange": [
+          553170,
+          553788
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-34",
+    "from": "idea-f84-qa-caos-nivel-uno",
+    "to": "idea-f84-qa-caos-nivel-dos",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "characterRange": [
+          598910,
+          599537
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-35",
+    "from": "idea-f84-qa-proyecto-gilgamesh",
+    "to": "idea-2835",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+        "characterRange": [
+          667055,
+          667683
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-36",
+    "from": "idea-f84-qa-felicidad-bioquimica",
+    "to": "idea-f84-qa-expectativas-bienestar",
+    "kind": "cuestiona",
+    "note": "Delimita el alcance de las formulaciones; no demuestra una incompatibilidad universal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "characterRange": [
+          947626,
+          948246
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-37",
+    "from": "idea-f84-qa-ingenieria-biologica",
+    "to": "idea-f84-qa-diseno-biologico",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "characterRange": [
+          977066,
+          977696
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-38",
+    "from": "idea-f84-qa-ingenieria-ciborgs",
+    "to": "idea-2865",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "characterRange": [
+          976885,
+          977516
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-39",
+    "from": "idea-f84-qa-vida-inorganica",
+    "to": "idea-2867",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "characterRange": [
+          977017,
+          977642
         ],
         "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
         "readAt": "2026-12-13",
