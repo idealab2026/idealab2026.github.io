@@ -5215,6 +5215,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe una disputa sobre custodia y circulación de archivos; falta cotejo documental."
+        },
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [46784, 53836)",
+          "characterRange": [
+            46784,
+            53836
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista contrasta varias instituciones de custodia y restricciones que atribuye a sus colecciones."
         }
       ],
       "editorial": "Se trata de un relato y de un requisito metodológico; no prueba el contenido o destino de los archivos."
@@ -7500,6 +7513,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El entrevistado atribuye cooperación concreta a servicios de varios países, con testimonios de acceso limitado."
+        },
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [64509, 67685)",
+          "characterRange": [
+            64509,
+            67685
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se afirma una transferencia de informes entre varias instituciones que requiere comprobar destinatarios y contexto."
         }
       ],
       "editorial": "No se corroboran las operaciones ni los intereses concretos atribuidos."
@@ -20551,6 +20577,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Crítica expresa a la opacidad y al alcance del control parlamentario según el entrevistado."
+        },
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [58532, 62255)",
+          "characterRange": [
+            58532,
+            62255
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se aborda el secreto de documentos internos y la publicación de una parte en el caso Vatileaks."
         }
       ],
       "editorial": "No se certifica su descripción de las normas ni se equipara la reserva legítima a ausencia de control."
@@ -26976,6 +27015,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Contrapone una respuesta citada de manera aislada al mensaje anterior que, según su relato, modifica su interpretación."
+        },
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [48810, 51204)",
+          "characterRange": [
+            48810,
+            51204
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se propone buscar correspondencia diplomática en el archivo de la contraparte para reconstruir el intercambio."
         }
       ],
       "editorial": "No se verifica el contenido de los correos ni se atribuye responsabilidad por su difusión."
@@ -29017,6 +29069,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [54282, 56567)",
+          "characterRange": [
+            54282,
+            56567
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se discute la autenticidad alegada de un documento firmado y lo que podría acreditar sobre un episodio."
         }
       ],
       "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
@@ -36110,6 +36175,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [89837, 92865)",
+          "characterRange": [
+            89837,
+            92865
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se discute la obligación de proteger a menores, las responsabilidades institucionales y la reparación."
         }
       ],
       "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
@@ -62084,6 +62162,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [30452, 33629)",
+          "characterRange": [
+            30452,
+            33629
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se atribuyen negociaciones previas al cónclave y se comenta la opacidad del escrutinio."
         }
       ],
       "documentaryReferences": [
@@ -102032,6 +102123,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [41969, 43955)",
+          "characterRange": [
+            41969,
+            43955
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación distingue la asistencia a actos públicos de tendencias en vocaciones y otras series de alcance distinto."
         }
       ]
     },
@@ -104684,6 +104788,1214 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "BOE · Ley Orgánica del Régimen Electoral General, censo, circunscripciones y voto postal",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+        }
+      ]
+    },
+    {
+      "id": "idea-2381",
+      "title": "Santa Sede, Estado de la Ciudad del Vaticano y Curia romana",
+      "statement": "La conversación introduce el Vaticano como un Estado y usa esa palabra también para referirse al gobierno de la Iglesia. Los Pactos de Letrán y las normas sobre la Curia y la Gobernación permiten identificar la personalidad, las competencias y el ámbito de cada institución.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [5337, 7121)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actor ejerce cada competencia religiosa, administrativa o diplomática?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [5337, 7121)",
+          "characterRange": [
+            5337,
+            7121
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Praedicate Evangelium",
+          "url": "https://press.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html"
+        },
+        {
+          "label": "Gobernación del Estado de la Ciudad del Vaticano · nota sobre la Ley Fundamental",
+          "url": "https://press.vatican.va/content/salastampa/en/info/2026/07/31/260731b.html"
+        },
+        {
+          "label": "Secretaría de Estado · Pactos de Letrán",
+          "url": "https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19290211_patti-lateranensi_it.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2382",
+      "title": "Afiliación religiosa y evidencia de influencia política",
+      "statement": "Frattini compara la población católica con una audiencia en redes y atribuye capacidad política al mensaje pontificio. Afiliación registrada, atención a un mensaje y cambio atribuible de una decisión requieren indicadores diferentes.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [7101, 9672)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Con qué datos se medirían afiliación, exposición a un mensaje y efecto sobre decisiones?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [7101, 9672)",
+          "characterRange": [
+            7101,
+            9672
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · tablas de estadísticas de la Iglesia católica publicadas en 2025",
+          "url": "https://press.vatican.va/content/dam/salastampa/it/fuori-bollettino/IT%20-%20Statistiche%20Chiesa%20ok%20.PDF"
+        }
+      ]
+    },
+    {
+      "id": "idea-2383",
+      "title": "Acreditación oficial, acceso periodístico y calidad de una fuente",
+      "statement": "El invitado cuenta que realizó cobertura desde fuera del recinto y que recibió documentos por otras vías. La posición desde la que se obtiene información condiciona su selección y debe quedar registrada. Corroborar un documento requiere autenticarlo y revisar cómo se obtuvo.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [9909, 12829)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información pudo observarse directamente y qué parte depende de fuentes intermediarias?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [9909, 12829)",
+          "characterRange": [
+            9909,
+            12829
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2384",
+      "title": "Sede vacante y continuidad administrativa de la Curia",
+      "statement": "La entrevista atribuye continuidad automática a directivos de la Curia. La constitución regula el cese de jefes y miembros y prevé excepciones, así como funciones ordinarias durante la transición. Un nombramiento o confirmación posterior debe buscarse por separado.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [15260, 18905)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cargos cesan, cuáles tienen un régimen específico y qué actos sostienen la continuidad?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [15260, 18905)",
+          "characterRange": [
+            15260,
+            18905
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Praedicate Evangelium",
+          "url": "https://press.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html"
+        },
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2385",
+      "title": "Mandato de auditoría y resultados verificables de una reforma",
+      "statement": "La conversación juzga reformas de control financiero por ejemplos y por el mandato de un comité. Evaluar la ejecución requiere seguir qué entidades entraron en su perímetro, qué produjeron las auditorías y qué medidas o incumplimientos se documentaron.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [21167, 23204)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se acordó, qué parte se ejecutó y qué resultados se pueden medir?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [21167, 23204)",
+          "characterRange": [
+            21167,
+            23204
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Europa, MONEYVAL · informe de seguimiento de la Santa Sede y el Estado de la Ciudad del Vaticano",
+          "url": "https://rm.coe.int/moneyval-2024-6-hs-vcs-5thround-1stenhfur/1680afcb11"
+        }
+      ]
+    },
+    {
+      "id": "idea-2386",
+      "title": "Responsabilidad ante denuncias de abusos y reconstrucción del trámite",
+      "statement": "Frattini atribuye respuestas distintas a varios pontificados y menciona el caso de Marcial Maciel. Una investigación fija cuándo se recibieron denuncias, quién podía actuar y qué medidas constan. La visita apostólica documentada en 2010 es una pieza de esa cronología.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [24206, 26886)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros muestran quién conocía una denuncia y qué respuesta produjo cada autoridad?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [24206, 26886)",
+          "characterRange": [
+            24206,
+            26886
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · comunicado sobre la visita apostólica a los Legionarios de Cristo de mayo de 2010",
+          "url": "https://www.vatican.va/resources/resources_comunicato-legionari-cristo-2010_en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2387",
+      "title": "Renuncia de Benedicto XVI y diferencia entre motivo declarado e hipótesis",
+      "statement": "El entrevistado conecta la renuncia con conflictos internos y la dificultad de reformar el gobierno eclesiástico. En su declaración de 2013, Benedicto XVI explica su decisión por la disminución de sus fuerzas. Las hipótesis sobre presiones adicionales necesitan testimonios o documentos independientes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [26806, 28287)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué declara el documento y con qué evidencia sería posible explicar motivos adicionales?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [26806, 28287)",
+          "characterRange": [
+            26806,
+            28287
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Benedicto XVI · declaración de renuncia de febrero de 2013",
+          "url": "https://www.vatican.va/content/benedict-xvi/it/speeches/2013/february/documents/hf_ben-xvi_spe_20130211_declaratio.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2388",
+      "title": "Tribunal competente y estado procesal en el caso inmobiliario de Londres",
+      "statement": "La entrevista localiza erróneamente la condena en la justicia británica. La operación se refiere a un inmueble de Londres y la sentencia de primera instancia fue dictada por el Tribunal vaticano. La apertura de la apelación en 2025 es otra etapa procesal.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [28466, 30432)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Dónde ocurrió la operación, qué jurisdicción juzgó el caso y qué decisión corresponde a cada fecha?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [28466, 30432)",
+          "characterRange": [
+            28466,
+            30432
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Vatican News · fundamentos de la sentencia vaticana sobre la operación inmobiliaria de Londres",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2024-10/london-building-trial-reasons-for-judgement-issued.html"
+        },
+        {
+          "label": "Vatican News · apertura del procedimiento de apelación en septiembre de 2025",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2025-09/vatican-appeal-trial-opens-over-management-of-holy-see-finances.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2389",
+      "title": "Derecho de voto y límites de compromisos electorales en el cónclave",
+      "statement": "La entrevista diferencia las conversaciones previas de la elección e interpreta posibles acuerdos sobre cargos. Universi Dominici Gregis regula el criterio de edad y prohíbe compromisos que obliguen a dar o negar el voto. Las afirmaciones sobre acuerdos concretos requieren prueba independiente.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [30491, 33817)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pueden discutir los electores y qué clase de compromiso queda prohibido por la norma?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [30491, 33817)",
+          "characterRange": [
+            30491,
+            33817
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2390",
+      "title": "Opacidad institucional y prueba de una organización clandestina",
+      "statement": "Los interlocutores comentan leyendas sobre grupos que supuestamente dirigen la Curia. Una restricción de acceso permite describir una práctica institucional. Probar la existencia y la continuidad de un grupo específico exige evidencias directas de estructura, personas, decisiones y fechas.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [33936, 35465)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hallazgo distinguiría una práctica reservada de una coordinación clandestina comprobable?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [33936, 35465)",
+          "characterRange": [
+            33936,
+            35465
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2391",
+      "title": "Asistencia a actos, afiliación y vocaciones religiosas",
+      "statement": "Frattini compara la asistencia a actos de Juan Pablo II con la evolución de las vocaciones y remite a estadísticas eclesiásticas. Las series de bautizados, seminaristas, ordenaciones y asistencia se deben analizar por separado, con ámbito y periodo coherentes.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [40492, 44440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué series permiten comprobar tendencias y cuáles solo captan la participación en un acto?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [40492, 44440)",
+          "characterRange": [
+            40492,
+            44440
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · tablas de estadísticas de la Iglesia católica publicadas en 2025",
+          "url": "https://press.vatican.va/content/dam/salastampa/it/fuori-bollettino/IT%20-%20Statistiche%20Chiesa%20ok%20.PDF"
+        }
+      ]
+    },
+    {
+      "id": "idea-2392",
+      "title": "Alcance de redes sociales y cambio de práctica religiosa",
+      "statement": "La entrevista atribuye a una estrategia de comunicación digital un posible aumento del interés religioso. Para estudiar efectos conviene separar exposición, participación, intención y práctica sostenida, y comparar con cambios que ocurren fuera de las campañas.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [44351, 46526)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos conectarían el alcance de una publicación con un cambio que perdure?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [44351, 46526)",
+          "characterRange": [
+            44351,
+            46526
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2393",
+      "title": "Archivo Apostólico y Biblioteca Apostólica como instituciones de consulta distintas",
+      "statement": "La entrevista presenta el archivo como inaccesible y atribuye a la biblioteca un requisito confesional. Ambas instituciones publican criterios propios de admisión académica. El acto de 2019 explica el cambio de nombre del archivo y el sentido histórico de la denominación anterior.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [46893, 49346)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acceso ofrece cada institución, bajo qué condiciones y qué fondos tienen sus propias restricciones?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [46893, 49346)",
+          "characterRange": [
+            46893,
+            49346
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo Apostólico Vaticano · acceso y consulta",
+          "url": "https://www.archivioapostolicovaticano.va/content/aav/en/consultazione/accesso-e-consultazione.html"
+        },
+        {
+          "label": "Biblioteca Apostólica Vaticana · criterios de admisión",
+          "url": "https://bav.vatican.va/en/admission-in-bav/admission-criteria.html"
+        },
+        {
+          "label": "Santa Sede · cambio de denominación del Archivo Apostólico Vaticano en 2019",
+          "url": "https://press.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio-20191022_archivio-apostolico-vaticano.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2394",
+      "title": "Correspondencia diplomática en el archivo del emisor y del receptor",
+      "statement": "Frattini propone investigar en la institución que recibió una comunicación o en el fondo donde consta una respuesta. Cotejar ambos lados de una secuencia ayuda a reconstruir recepción, circulación y respuesta, y permite identificar lagunas.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [49217, 51532)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué copia fue expedida, cuál se recibió y qué anotaciones o respuestas permiten enlazarlas?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [49217, 51532)",
+          "characterRange": [
+            49217,
+            51532
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2395",
+      "title": "Apertura de los fondos de Pío XII y alcance documental de la consulta",
+      "statement": "Frattini habla de fondos indisponibles al referirse a Pío XII. Los archivos del pontificado se abrieron a consulta en marzo de 2020. A partir de ahí, una afirmación sobre un expediente concreto exige identificar fondo, fecha y condiciones de acceso, además de distinguir el pontificado de su etapa diplomática anterior.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [50707, 53995)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué series se abrieron en 2020 y cuáles son relevantes para una pregunta específica?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [50707, 53995)",
+          "characterRange": [
+            50707,
+            53995
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Vatican News · apertura de fondos del pontificado de Pío XII en marzo de 2020",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2020-03/holy-see-archives-pope-pius-xii-world-war-ii.html"
+        },
+        {
+          "label": "Archivo Apostólico Vaticano · acceso y consulta",
+          "url": "https://www.archivioapostolicovaticano.va/content/aav/en/consultazione/accesso-e-consultazione.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2396",
+      "title": "Revisión pública del caso Galileo y fecha de un acto institucional",
+      "statement": "La entrevista cita a Juan Pablo II cuando discute la revisión pública de expedientes históricos. Su intervención ante la Academia Pontificia de las Ciencias se puede fechar en octubre de 1992. El discurso sirve para comprobar qué dijo y distinguirlo de los trabajos históricos que invocó.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [53349, 54987)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirma el discurso y qué documentos permiten seguir la investigación a la que se refiere?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [53349, 54987)",
+          "characterRange": [
+            53349,
+            54987
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · discurso de Juan Pablo II ante la Pontificia Academia de las Ciencias, 31 de octubre de 1992",
+          "url": "https://www.vatican.va/content/john-paul-ii/it/speeches/1992/october/documents/hf_jp-ii_spe_19921031_accademia-scienze.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2397",
+      "title": "Documento atribuido, autenticación e inferencia sobre una muerte",
+      "statement": "El entrevistado dice haber tenido acceso a un escrito que atribuye a un médico de Juan Pablo I y relata una impugnación de su autenticidad. La controversia exige un original validable o copias independientes. Aun si el escrito fuera auténtico, su alcance dependería de lo que realmente registre.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [54520, 56884)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos de procedencia, archivo y contraste permitirían autenticarlo y evaluar su alcance?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [54520, 56884)",
+          "characterRange": [
+            54520,
+            56884
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2398",
+      "title": "Expediente de beatificación y criterio de validación documental",
+      "statement": "Los interlocutores discuten el acceso a expedientes y qué considera milagro una autoridad religiosa. Distinguir diagnóstico, evolución, criterio de la institución competente y publicidad de la documentación permite evaluar qué puede verificarse.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [57390, 58740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del expediente documenta una evolución clínica y qué parte contiene una decisión religiosa?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [57390, 58740)",
+          "characterRange": [
+            57390,
+            58740
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2399",
+      "title": "Vatileaks, sentencia pública y alcance de una selección de documentos",
+      "statement": "Frattini describe documentos que afirma haber recibido y presenta posibles motivaciones de Paolo Gabriele. El tribunal publicó una sentencia en 2012. La identidad y el contenido de cada documento recibido, su procedencia y la motivación del informante requieren acreditación propia.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [58849, 61799)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos fija la sentencia y qué documentos o versiones necesitan un contraste adicional?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [58849, 61799)",
+          "characterRange": [
+            58849,
+            61799
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tribunal vaticano · sentencia en el procedimiento contra Paolo Gabriele",
+          "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2012/10/23/0602/01365.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2400",
+      "title": "Funciones diplomáticas y atribución de un servicio de inteligencia",
+      "statement": "La entrevista afirma que existió una organización secreta de larga duración. Trabajar con información diplomática o describir un cargo administrativo permite estudiar cómo circulan informes. Acreditar un servicio específico exige pruebas de su constitución, competencias y continuidad.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [61660, 64558)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros acreditarían una entidad distinta y permitirían seguir sus cambios institucionales?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [61660, 64558)",
+          "characterRange": [
+            61660,
+            64558
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Praedicate Evangelium",
+          "url": "https://press.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2401",
+      "title": "Informes de una red institucional y prueba de transferencia a terceros",
+      "statement": "El entrevistado atribuye a informes de religiosos usos políticos internacionales. Una copia accesible permite estudiar quién informó, para qué y en qué términos. Acreditar la transferencia a otra institución exige indicios independientes de envío y recepción.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [64707, 68609)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Existe constancia en ambos archivos y qué muestran sus fechas, referencias y destinatarios?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [64707, 68609)",
+          "characterRange": [
+            64707,
+            68609
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2402",
+      "title": "Contribuciones externas y causalidad de la caída del Muro de Berlín",
+      "statement": "La entrevista atribuye un peso decisivo a varios líderes religiosos y políticos. La cronología de Europa oriental registra también movilización social, cambios en gobiernos y decisiones soviéticas. El peso de cada contribución debe vincularse a mecanismos y periodos identificados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [68450, 70755)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actos concretos pueden relacionarse con cambios de cada país y qué otras causas actuaron a la vez?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [68450, 70755)",
+          "characterRange": [
+            68450,
+            70755
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina del Historiador de Estados Unidos · caída de los gobiernos comunistas en Europa oriental",
+          "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism"
+        }
+      ]
+    },
+    {
+      "id": "idea-2403",
+      "title": "Reconocimiento diplomático y cronología de la guerra en Croacia",
+      "statement": "Frattini atribuye al reconocimiento un papel causal directo en la guerra. El conflicto armado ya se había desarrollado durante 1991. Hay que separar declaraciones de independencia, combates, reconocimientos y procesos internacionales, y examinar su efecto en etapas distintas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [70566, 73445)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos eran anteriores al reconocimiento y qué efectos posteriores se pueden vincular documentalmente a él?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [70566, 73445)",
+          "characterRange": [
+            70566,
+            73445
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ONU · informe del secretario general al Consejo de Seguridad sobre Yugoslavia, enero de 1993",
+          "url": "https://digitallibrary.un.org/record/164656/files/S_25392-EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2404",
+      "title": "Acuerdo sobre nombramientos episcopales en China y alcance del comunicado",
+      "statement": "La entrevista describe un supuesto cambio en las relaciones con China. El comunicado de octubre de 2024 documenta la prórroga por cuatro años del acuerdo provisional de 2018 sobre el nombramiento de obispos. Las cláusulas, prácticas y consecuencias que se alegan requieren una verificación propia.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [76109, 78949)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué publica el comunicado y qué nombramientos permitirían estudiar su aplicación?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [76109, 78949)",
+          "characterRange": [
+            76109,
+            78949
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · prórroga del acuerdo provisional con China sobre el nombramiento de obispos, octubre de 2024",
+          "url": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2024/10/22/221024a.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2405",
+      "title": "Intermediación diplomática y verificación de una gestión alegada",
+      "statement": "La entrevista atribuye a representantes de la Santa Sede una propuesta reservada de mediación y presenta hipótesis sobre su desenlace. Para verificarla es necesario identificar comunicaciones contemporáneas y corroboración de las partes, con fechas y términos definidos.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [78424, 81601)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros permitirían distinguir contacto diplomático, propuesta presentada y aceptación?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [78424, 81601)",
+          "characterRange": [
+            78424,
+            81601
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2406",
+      "title": "Jurisdicción penal del Vaticano y cooperación con Italia",
+      "statement": "La entrevista distingue instalaciones de detención y acuerdos con Italia. El artículo 22 de los Pactos de Letrán permite examinar bajo qué condiciones puede intervenir la justicia italiana. Para describir un caso concreto hay que comprobar custodia, competencia y decisión aplicable.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [83112, 85226)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dispone el tratado y qué autoridades actuaron en un caso documentado?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [83112, 85226)",
+          "characterRange": [
+            83112,
+            85226
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Secretaría de Estado · Pactos de Letrán",
+          "url": "https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19290211_patti-lateranensi_it.html"
+        },
+        {
+          "label": "Gobernación del Estado de la Ciudad del Vaticano · nota sobre la Ley Fundamental",
+          "url": "https://press.vatican.va/content/salastampa/en/info/2026/07/31/260731b.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2407",
+      "title": "Óbolo de San Pedro y destinos declarados en la rendición anual",
+      "statement": "El invitado propone un porcentaje uniforme para las colectas y una finalidad exclusiva de beneficencia. Los informes anuales identifican ingresos y usos, que incluyen proyectos de ayuda y apoyo a la misión de la Santa Sede. Una regla de recaudación local requiere su propia fuente normativa.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [84561, 87780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ingresos y destinos figuran en cada ejercicio y qué norma documenta el reparto de una colecta concreta?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [84561, 87780)",
+          "characterRange": [
+            84561,
+            87780
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Óbolo de San Pedro · informes anuales de ingresos y destinos",
+          "url": "https://www.obolodisanpietro.va/en/rapporti-annuali.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2408",
+      "title": "Titularidad de cuentas y verificación de controles financieros",
+      "statement": "La entrevista atribuye cuentas opacas a personas concretas y generaliza sobre su uso. Establecer titularidad y cumplimiento requiere documentos autorizados y comprobación de cada caso. MONEYVAL publica evaluaciones con un marco y fecha definidos que permiten estudiar los controles a escala institucional.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [87989, 90154)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puede verificar un informe de supervisión y qué solo puede esclarecerse con pruebas de titularidad y transacciones?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [87989, 90154)",
+          "characterRange": [
+            87989,
+            90154
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Europa, MONEYVAL · informe de seguimiento de la Santa Sede y el Estado de la Ciudad del Vaticano",
+          "url": "https://rm.coe.int/moneyval-2024-6-hs-vcs-5thround-1stenhfur/1680afcb11"
+        }
+      ]
+    },
+    {
+      "id": "idea-2409",
+      "title": "Reparación, obligación de cuidado y resolución judicial en casos de abuso",
+      "statement": "Frattini reúne pagos, obligaciones de protección y expedientes de abusos. Para comparar reparaciones hay que identificar jurisdicción, pagador, resolución o acuerdo y población incluida. El informe de Massachusetts documenta actuaciones y problemas institucionales en un ámbito preciso.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [89977, 93689)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se ordenó judicialmente, qué se acordó y qué obligaciones de protección regían antes de los hechos?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [89977, 93689)",
+          "characterRange": [
+            89977,
+            93689
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fiscalía General de Massachusetts · informe de 2003 sobre abusos en la archidiócesis de Boston",
+          "url": "https://www.votf.org/wp-content/uploads/Boston_AG_report_072303.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2410",
+      "title": "Trayectoria de Prevost y prueba de un consenso electoral",
+      "statement": "La entrevista vincula la experiencia de Robert Francis Prevost en Perú y en la Curia a su elección como León XIV. La biografía oficial documenta su trayectoria y nombramientos. Interpretar por qué distintos electores apoyaron su candidatura requiere otras fuentes.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [97206, 101158)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cargos y fechas son comprobables y qué datos permiten inferir el motivo de apoyos concretos?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [97206, 101158)",
+          "characterRange": [
+            97206,
+            101158
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · biografía de León XIV",
+          "url": "https://www.vatican.va/content/leo-xiv/es/biography/documents/biografia_leone-xiv.html"
+        },
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2411",
+      "title": "Intervención en Caritas Internationalis y diagnóstico de gobernanza",
+      "statement": "El entrevistado atribuye el cambio de gestión en Caritas Internationalis a una crisis financiera. El nombramiento público de un administrador temporal en 2022 contempla revisar la gestión. Afirmar una quiebra inminente o atribuirle una causa exige balances y conclusiones de una revisión que la sostenga.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [101118, 103294)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acredita la decisión de intervención y qué estados financieros permitirían evaluar la solvencia?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [101118, 103294)",
+          "characterRange": [
+            101118,
+            103294
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Vatican News · nombramiento de un administrador temporal de Caritas Internationalis en 2022",
+          "url": "https://www.vaticannews.va/en/pope/news/2022-11/pope-decree-administrator-caritas-internationalis-pinelli.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2412",
+      "title": "Respuestas sacramentales, bendiciones y prácticas locales",
+      "statement": "La entrevista reúne afirmaciones sobre bautismo, comunión y decisiones de conferencias episcopales. Los documentos publicados tratan asuntos específicos, como condiciones de participación en el bautismo o el sentido de determinadas bendiciones. Para atribuir una práctica concreta hay que identificar su norma, fecha y autoridad.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F70",
+        "title": "Experto en el Vaticano: archivos, Curia y Vatileaks | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [104585, 107723)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué regula cada texto y qué evidencia documenta su aplicación en una comunidad concreta?",
+      "evidence": [
+        {
+          "sourceId": "F70",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [104585, 107723)",
+          "characterRange": [
+            104585,
+            107723
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Dicasterio para la Doctrina de la Fe · respuestas sobre bautismo y matrimonio publicadas en noviembre de 2023",
+          "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_20231031-documento-mons-negri_en.html"
+        },
+        {
+          "label": "Dicasterio para la Doctrina de la Fe · declaración Fiducia supplicans sobre bendiciones",
+          "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2023/12/18/0901/01963.html"
         }
       ]
     }
@@ -133902,6 +135214,294 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La existencia de un procedimiento conocido permite formular preguntas comprobables en vez de atribuir un patrón general a partir de un rumor.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3199",
+      "from": "idea-2381",
+      "to": "idea-0032",
+      "kind": "precisa",
+      "note": "Para atribuir una función es necesario identificar primero a la institución competente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3200",
+      "from": "idea-2382",
+      "to": "idea-2381",
+      "kind": "relaciona",
+      "note": "La competencia formal de una institución y su influencia exterior se observan por vías distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3201",
+      "from": "idea-2383",
+      "to": "idea-2364",
+      "kind": "precisa",
+      "note": "La acreditación determina ciertos accesos y conviene registrar cómo se obtuvo cada observación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3202",
+      "from": "idea-2384",
+      "to": "idea-2381",
+      "kind": "precisa",
+      "note": "La estructura de la Curia y la del Estado se deben leer con las normas de cada institución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3203",
+      "from": "idea-2385",
+      "to": "idea-2384",
+      "kind": "relaciona",
+      "note": "Un cambio de autoridades o de mandato adquiere relevancia cuando puede conectarse a decisiones verificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3204",
+      "from": "idea-2386",
+      "to": "idea-0608",
+      "kind": "precisa",
+      "note": "El deber de proteger a menores se examina mediante decisiones institucionales y sus efectos registrados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3205",
+      "from": "idea-2387",
+      "to": "idea-0529",
+      "kind": "precisa",
+      "note": "Un motivo declarado contemporáneamente y una reconstrucción posterior se comparan como testimonios distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3206",
+      "from": "idea-2388",
+      "to": "idea-2385",
+      "kind": "ejemplifica",
+      "note": "Una investigación financiera puede dar lugar a actuaciones diferentes de las de auditoría interna.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3207",
+      "from": "idea-2389",
+      "to": "idea-1320",
+      "kind": "precisa",
+      "note": "La regla electoral puede verificarse aun cuando el sentido de votos concretos permanezca reservado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3208",
+      "from": "idea-2390",
+      "to": "idea-2383",
+      "kind": "relaciona",
+      "note": "El acceso limitado explica parte de la incertidumbre sin dar fundamento a cualquier interpretación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3209",
+      "from": "idea-2391",
+      "to": "idea-2382",
+      "kind": "precisa",
+      "note": "Un público numeroso y el cambio en una población afiliada son resultados diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3210",
+      "from": "idea-2392",
+      "to": "idea-2391",
+      "kind": "relaciona",
+      "note": "La visibilidad mediática se puede comparar con otros indicadores de práctica sin tratarlos como equivalentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3211",
+      "from": "idea-2393",
+      "to": "idea-0048",
+      "kind": "precisa",
+      "note": "Custodia, acceso y denominación tienen reglas diferentes y se pueden documentar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3212",
+      "from": "idea-2394",
+      "to": "idea-0371",
+      "kind": "ejemplifica",
+      "note": "Contrastar dos fondos reduce la dependencia de un documento aislado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3213",
+      "from": "idea-2395",
+      "to": "idea-2393",
+      "kind": "precisa",
+      "note": "La regla de admisión debe aplicarse a las fechas de apertura de cada fondo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3214",
+      "from": "idea-2396",
+      "to": "idea-2395",
+      "kind": "permite_contrastar",
+      "note": "Un discurso de revisión institucional y una apertura archivística tienen efectos documentales diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3215",
+      "from": "idea-2397",
+      "to": "idea-0423",
+      "kind": "ejemplifica",
+      "note": "Una firma alegada y el significado probatorio de un documento se deben comprobar por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3216",
+      "from": "idea-2398",
+      "to": "idea-1553",
+      "kind": "precisa",
+      "note": "El examen de testimonios y la atribución de una causa siguen procedimientos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3217",
+      "from": "idea-2399",
+      "to": "idea-2383",
+      "kind": "ejemplifica",
+      "note": "El acceso por una fuente y la prueba pública de un hecho pertenecen a cadenas documentales distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3218",
+      "from": "idea-2400",
+      "to": "idea-2390",
+      "kind": "precisa",
+      "note": "Un secreto alegado se examina con hechos documentables sobre miembros, mandatos y decisiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3219",
+      "from": "idea-2401",
+      "to": "idea-2394",
+      "kind": "ejemplifica",
+      "note": "La búsqueda en ambos archivos permite distinguir que un documento existe y que efectivamente circuló.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3220",
+      "from": "idea-2402",
+      "to": "idea-2401",
+      "kind": "relaciona",
+      "note": "Una cooperación demostrada es un insumo para la explicación histórica y requiere todavía demostrar sus efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3221",
+      "from": "idea-2403",
+      "to": "idea-2402",
+      "kind": "permite_contrastar",
+      "note": "La cronología limita el papel causal que se puede atribuir a una decisión posterior a una parte del conflicto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3222",
+      "from": "idea-2404",
+      "to": "idea-2381",
+      "kind": "ejemplifica",
+      "note": "El actor que concierta el acuerdo y el contenido público de la medida se pueden precisar separadamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3223",
+      "from": "idea-2405",
+      "to": "idea-2401",
+      "kind": "precisa",
+      "note": "Un intermediario identificado no basta para atribuir un acto concreto a todas las instituciones relacionadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3224",
+      "from": "idea-2406",
+      "to": "idea-2388",
+      "kind": "relaciona",
+      "note": "Competencia judicial y lugar material de los hechos, del juicio o de custodia pueden diferir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3225",
+      "from": "idea-2407",
+      "to": "idea-2385",
+      "kind": "ejemplifica",
+      "note": "Un informe verificable permite evaluar destinos declarados y buscar contrastes contables independientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3226",
+      "from": "idea-2408",
+      "to": "idea-2407",
+      "kind": "precisa",
+      "note": "Informar de ingresos agregados y demostrar quién controla fondos específicos son tareas documentales distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3227",
+      "from": "idea-2409",
+      "to": "idea-2386",
+      "kind": "precisa",
+      "note": "La cronología de denuncias puede conectarse a la reparación si los expedientes identifican deberes y respuestas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3228",
+      "from": "idea-2410",
+      "to": "idea-2389",
+      "kind": "relaciona",
+      "note": "La experiencia del elegido y las motivaciones de quienes votaron son afirmaciones de alcance diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3229",
+      "from": "idea-2411",
+      "to": "idea-2385",
+      "kind": "ejemplifica",
+      "note": "Una medida correctiva documentada no identifica por sí sola el diagnóstico financiero.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3230",
+      "from": "idea-2412",
+      "to": "idea-2384",
+      "kind": "relaciona",
+      "note": "La distribución de competencias explica qué actos pueden decidirse institucionalmente y qué pruebas necesitan las prácticas locales.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -138522,6 +140122,100 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 99.744 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se documentan casos de interés histórico, límites de atribución, consecuencias para civiles y controles institucionales. Sigue pendiente el cotejo audiovisual."
+    },
+    "F70": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "60407c05f5ff3366a6a253dae5f23ed4c7eef9e5ed63707b81db265edeff6bce",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 114045,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 13077,
+          "sha256": "50269687c93afe3a68101f60aaeb3574047a2d0c220e1a1b4fccaf56a4f0cbdc",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, presentación editorial, influencia, acreditación y documentos recibidos."
+        },
+        {
+          "start": 13077,
+          "end": 24394,
+          "sha256": "fdf62324f58e5babbba385b534ec8a1c5e961685a6875024bc0ae01ff4c94d98",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Curia, elección pontificia, continuidad administrativa, reformas y denuncias de corrupción."
+        },
+        {
+          "start": 24394,
+          "end": 37402,
+          "sha256": "39d865d71f41d5dd8f398ce9b194336c0d1d0ba01552e665f7d7203fcfaa94d4",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Respuestas a abusos, renuncia de Benedicto XVI, caso de Londres, cónclave y separación entre fe y gobierno."
+        },
+        {
+          "start": 37402,
+          "end": 49117,
+          "sha256": "1579e6b8c3f1d8879cadf60a6defc6aa6544b8470c8f5023de7f6f7d6bb0b83e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Experiencia personal, audiencia y pertenencia religiosa, comunicación digital y acceso documental."
+        },
+        {
+          "start": 49117,
+          "end": 61630,
+          "sha256": "8a155854c11a6a9b3765ce89edfd8911e3fc628532c2b70f3197edf6e17d8b57",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Archivos de terceros, Pío XII, reclasificación, controversias sobre hechos, criterios de beatificación y Vatileaks."
+        },
+        {
+          "start": 61630,
+          "end": 73445,
+          "sha256": "0fa0e60516eff2c3fe2c22a513b69ae2428a49ee51d01f17e9c86736f6ff24df",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Servicio de inteligencia alegado, redes de informes, relaciones con la CIA, Guerra Fría y Yugoslavia."
+        },
+        {
+          "start": 73445,
+          "end": 84869,
+          "sha256": "9423559f48172350bc0538cf8b35b150ac789bd16b5ef9e1dff69cec3d0e33e1",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Venezuela, acuerdo sobre obispos en China, mediación, atribuciones sobre conflictos y administración vaticana."
+        },
+        {
+          "start": 84869,
+          "end": 96790,
+          "sha256": "a6ef7886bf43d4fdae65445bd67dc158ad58a52ada8c014e639940bff6890296",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ciudadanía, financiación, óbolo, banca, reparaciones y controles frente al abuso."
+        },
+        {
+          "start": 96790,
+          "end": 107435,
+          "sha256": "c16336d8ceb964c5db63633662fecf6c9430b16e3b4a65cc9eef27f7562d6fbe",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Expectativas sobre León XIV, Cáritas, interpretación del consenso y debates doctrinales."
+        },
+        {
+          "start": 107435,
+          "end": 114045,
+          "sha256": "bbf16aac5324e72f777db09f4320f73edd551b3f9f633666fc7b02dc68426216",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cierre, relato biográfico, iniciativas solidarias, despedida y línea final de anotaciones."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 114.045 caracteres UTF-16 de la transcripción del Google Doc institucional, coincidente con la referencia archivada. Los tiempos del documento son indicativos. Las fichas contrastan afirmaciones de la entrevista con normas, catálogos y actuaciones públicas. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
