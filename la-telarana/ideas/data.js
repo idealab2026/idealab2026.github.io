@@ -68785,6 +68785,1186 @@ window.IDEALAB_IDEAS_GRAPH = {
           "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553474494"
         }
       ]
+    },
+    {
+      "id": "idea-1502",
+      "title": "Cronología de un emirato y fundación de una dinastía",
+      "statement": "Academia Play sitúa a Osmán al frente de un emirato fronterizo y señala Bafea como hito. La mención del siglo XI en el TXT entra en conflicto con la cronología de Osmán, situada por el Met entre finales del XIII e inicios del XIV.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [300, 1440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fecha corresponde a la formación del emirato, al acceso de Osmán al poder y al primer hito militar documentado?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [300, 1440)",
+          "characterRange": [
+            300,
+            1440
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología de la dinastía otomana",
+          "url": "https://www.metmuseum.org/-/media/files/learn/for%20educators/publications%20for%20educators/islamic%20teacher%20resource/unit5.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "idea-1503",
+      "title": "Conflicto fronterizo y alianza entre otomanos y bizantinos",
+      "statement": "El vídeo combina la expansión de Orhan en Anatolia occidental con un vínculo dinástico con la corte bizantina. Una frontera imperial admite pactos y confrontaciones entre las mismas casas en momentos distintos.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1450, 1940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué efectos del matrimonio se pueden identificar por separado de otros acuerdos y cambios militares?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1450, 1940)",
+          "characterRange": [
+            1450,
+            1940
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1504",
+      "title": "Consolidación en los estrechos y acceso a los Balcanes",
+      "statement": "La narración distingue los primeros enclaves otomanos en la orilla europea de la incorporación de Galípoli. Su posición permitió mantener comunicaciones y presencia a ambos lados de los Dardanelos.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1940, 2530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué enclaves y acuerdos consolidaron una presencia que al principio era reversible?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1940, 2530)",
+          "characterRange": [
+            1940,
+            2530
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1505",
+      "title": "Devşirme, coerción y servicio al sultán",
+      "statement": "El vídeo describe la captación forzosa de menores cristianos para el servicio imperial al explicar el cuerpo de jenízaros. Conviene distinguir las fechas y reglas de reclutamiento, conversión, formación y promoción.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2520, 3310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué grupos estuvieron sujetos a esta leva y cómo variaron sus posibilidades de carrera según la etapa?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2520, 3310)",
+          "characterRange": [
+            2520,
+            3310
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1506",
+      "title": "Constantinopla y transformación del centro político otomano",
+      "statement": "El vídeo toma la conquista de 1453 como fin del poder bizantino en Constantinopla y traslado del centro otomano. El papel posterior de la ciudad depende de cómo se reorganizaron instituciones, recursos y población.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3340, 4440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas imperiales surgieron con el traslado y cuáles se documentan ya en Bursa o Edirne?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3340, 4440)",
+          "characterRange": [
+            3340,
+            4440
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología de la dinastía otomana",
+          "url": "https://www.metmuseum.org/-/media/files/learn/for%20educators/publications%20for%20educators/islamic%20teacher%20resource/unit5.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "idea-1507",
+      "title": "Autonomías confesionales y cronología del término millet",
+      "statement": "Academia Play presenta las autonomías de cristianos y judíos como un sistema estable. Braude cuestiona extrapolar a los primeros siglos los arreglos administrativos formalizados mucho después.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4880, 5970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué facultades confirman los decretos y litigios de cada comunidad y en qué momento se usa millet para designarla?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4880, 5970)",
+          "characterRange": [
+            4880,
+            5970
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Benjamin Braude · revisión de la cronología y caracterización del sistema millet",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781685850753-006/html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1508",
+      "title": "Apogeo otomano según territorio, instituciones y patronazgo",
+      "statement": "La narración describe un apogeo bajo Solimán. Las fechas de su reinado corresponden al siglo XVI y el catálogo del Met extiende el periodo de fuerte actividad política, económica y artística a sus sucesores.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5970, 6560)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué series permiten comparar extensión territorial y vitalidad del comercio y de las instituciones sin fijar de antemano un único máximo?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5970, 6560)",
+          "characterRange": [
+            5970,
+            6560
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología de la dinastía otomana",
+          "url": "https://www.metmuseum.org/-/media/files/learn/for%20educators/publications%20for%20educators/islamic%20teacher%20resource/unit5.pdf#page=18"
+        },
+        {
+          "label": "Metropolitan Museum of Art · periodo de Solimán y patronazgo artístico",
+          "url": "https://www.metmuseum.org/de/essays/the-age-of-suleyman-the-magnificent-r-1520-1566"
+        }
+      ]
+    },
+    {
+      "id": "idea-1509",
+      "title": "Reglas sucesorias y prevención de guerras dinásticas",
+      "statement": "El vídeo explica la eliminación de rivales dinásticos como un mecanismo concebido para reducir disputas sucesorias. Su eficacia requiere comparar conflictos, regencias y cambios posteriores en las reglas.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6510, 6950)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ocurrió en sucesiones con restricciones diferentes y qué otros intereses intervinieron?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6510, 6950)",
+          "characterRange": [
+            6510,
+            6950
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1510",
+      "title": "Lepanto, reposición de flota y alcance de una derrota naval",
+      "statement": "El vídeo distingue la derrota de 1571 de la rápida reconstrucción naval posterior. La cronología del Met permite corregir la mención a Selim I en el TXT. El soberano de 1571 era Selim II.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7360, 8360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambiaron tras Lepanto la capacidad naval, las posiciones territoriales y la política de la Liga Santa?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7360, 8360)",
+          "characterRange": [
+            7360,
+            8360
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología de la dinastía otomana",
+          "url": "https://www.metmuseum.org/-/media/files/learn/for%20educators/publications%20for%20educators/islamic%20teacher%20resource/unit5.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "idea-1511",
+      "title": "Regencia y correspondencia en el poder de la corte otomana",
+      "statement": "Academia Play vincula la posición de Hürrem y de Kösem con formas diferentes de agencia en la corte. Consejería, diplomacia epistolar y regencia admiten verificación documental propia. Kösem fue madre de Murad IV, citado como Murad I en el TXT.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8380, 9680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué disposiciones oficiales y cartas permiten distinguir un encargo formal de una influencia atribuida a posteriori?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8380, 9680)",
+          "characterRange": [
+            8380,
+            9680
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford University Press · historia de las crisis y transformaciones del siglo XVII otomano",
+          "url": "https://academic.oup.com/book/62681/chapter-abstract/561954275"
+        },
+        {
+          "label": "Enciclopedia Ottomanica · Kösem y la regencia al comienzo del reinado de Murad IV",
+          "url": "https://www.ottomanica.org/encyclopedia/articles/3306554_koesem-the-17th-century-ottoman-queen-who-ruled-with-an-iron-fist"
+        }
+      ]
+    },
+    {
+      "id": "idea-1512",
+      "title": "Viena, Karlowitz y la hipótesis de un declive continuo",
+      "statement": "El vídeo encadena el sitio de 1683 y las pérdidas acordadas en 1699 y los interpreta como origen de una decadencia. La bibliografía distingue crisis militares, nuevas autonomías provinciales, comercio y adaptación institucional.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9720, 11531)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores cambiaron tras Karlowitz y cuáles siguieron trayectorias diferentes en los dos siglos siguientes?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9720, 11531)",
+          "characterRange": [
+            9720,
+            11531
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Wiley · Tratado de Karlowitz y guerra habsburgo-otomana",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781118885154.dipl0281"
+        },
+        {
+          "label": "Oxford University Press · historia de las crisis y transformaciones del siglo XVII otomano",
+          "url": "https://academic.oup.com/book/62681/chapter-abstract/561954275"
+        }
+      ]
+    },
+    {
+      "id": "idea-1513",
+      "title": "Tanzimat y alcance de las garantías proclamadas",
+      "statement": "La narración reúne reformas administrativas, militares y de transporte. Los textos de 1839 y 1856 dejan comparar obligaciones y garantías declaradas para poblaciones diferentes.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11840, 12660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ordenanzas y expedientes locales permiten medir la distancia entre el decreto y su aplicación?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11840, 12660)",
+          "characterRange": [
+            11840,
+            12660
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo legislativo de EE. UU. · edictos otomanos de 1839 y 1856 y contexto del Tratado de París",
+          "url": "https://www.govinfo.gov/content/pkg/SERIALSET-01943_00_00-037-0003-0000/pdf/SERIALSET-01943_00_00-037-0003-0000.pdf#page=108"
+        }
+      ]
+    },
+    {
+      "id": "idea-1514",
+      "title": "Independencia de Grecia e intervención de potencias europeas",
+      "statement": "Academia Play reúne movilización griega e intervención naval extranjera, y sitúa el reconocimiento en 1830. La autonomía comunitaria anterior es compatible con cambios posteriores de objetivos políticos.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12670, 13800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se reparten las explicaciones entre demandas internas, recursos de los contendientes y decisiones de las potencias?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12670, 13800)",
+          "characterRange": [
+            12670,
+            13800
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1515",
+      "title": "Poder de un gobernador provincial y autonomía hereditaria en Egipto",
+      "statement": "El vídeo sigue el ascenso de Muhammad Alí y el acuerdo que mantuvo a su familia al frente de Egipto. El caso distingue administración hereditaria, soberanía formal e intervención exterior.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13820, 15440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué facultades concretas conservó la corte y cuáles pasaron a la dinastía egipcia tras los acuerdos?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13820, 15440)",
+          "characterRange": [
+            13820,
+            15440
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Centre for Advanced Study Sofia · edición contextualizada del Edicto de Gülhane",
+          "url": "https://cas.bg/wp-content/uploads/2020/04/ID-Reader-vol1-Late-Enlighten.pdf#page=336"
+        }
+      ]
+    },
+    {
+      "id": "idea-1516",
+      "title": "Guerra de Crimea y equilibrio entre potencias",
+      "statement": "Academia Play interpreta la cooperación franco-británica con el imperio en función de intereses ante Rusia. La garantía diplomática de integridad territorial y los compromisos de reforma forman parte del mismo contexto de negociación.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15440, 16700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué intereses aparecen en los acuerdos y en la correspondencia de los participantes antes y después de la guerra?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15440, 16700)",
+          "characterRange": [
+            15440,
+            16700
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo legislativo de EE. UU. · edictos otomanos de 1839 y 1856 y contexto del Tratado de París",
+          "url": "https://www.govinfo.gov/content/pkg/SERIALSET-01943_00_00-037-0003-0000/pdf/SERIALSET-01943_00_00-037-0003-0000.pdf#page=108"
+        }
+      ]
+    },
+    {
+      "id": "idea-1517",
+      "title": "Constitucionalismo otomano como propuesta de cohesión",
+      "statement": "El vídeo atribuye a los Jóvenes Otomanos la expectativa de sostener una ciudadanía común con libertades y Parlamento. Distingue la promulgación de 1876 de la duración efectiva del arreglo.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [16700, 17660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué derechos, facultades y procedimientos de suspensión establecía la Constitución y cómo se aplicaron?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16700, 17660)",
+          "characterRange": [
+            16700,
+            17660
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1518",
+      "title": "San Stefano y Berlín como mapas de acuerdos sucesivos",
+      "statement": "La narración contrapone la paz de San Stefano con el arreglo revisado en Berlín. El texto de Berlín distingue, entre otras fórmulas, el estatuto de Bulgaria, la independencia de Serbia y la ocupación administrativa de Bosnia y Herzegovina.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17650, 18400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencias aparecen al separar autonomía, independencia y administración extranjera en cada tratado?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17650, 18400)",
+          "characterRange": [
+            17650,
+            18400
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad Fordham · texto del Tratado de Berlín sobre los Balcanes",
+          "url": "https://sourcebooks.web.fordham.edu/mod/1878berlin.asp"
+        }
+      ]
+    },
+    {
+      "id": "idea-1519",
+      "title": "Suspensión parlamentaria y continuidad de una constitución",
+      "statement": "El vídeo relaciona la derrota exterior y el cierre del Parlamento con el gobierno personal de Abdülhamid II. La posterior restauración permite distinguir vigencia formal, ejercicio y garantía de los derechos.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18510, 18900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actos concretos paralizaron inicialmente la actividad parlamentaria y cuáles permitieron reanudarla en 1908?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18510, 18900)",
+          "characterRange": [
+            18510,
+            18900
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Enciclopedia Internacional de la Primera Guerra Mundial · el Imperio otomano y Oriente Medio",
+          "url": "https://encyclopedia.1914-1918-online.net/article/ottoman-empiremiddle-east/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1520",
+      "title": "Suez, compra de acciones, ocupación y protectorado",
+      "statement": "Academia Play conecta la ruta de Suez con el interés británico por Egipto. La ocupación militar se inició en 1882. La declaración formal de protectorado que terminó la soberanía otomana nominal data de 1914.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18870, 19630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencias transfirió cada cambio empresarial, militar y jurídico?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18870, 19630)",
+          "characterRange": [
+            18870,
+            19630
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cambridge History of Egypt · ocupación británica desde 1882",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-egypt/british-occupation-18821922/179398E6D722904951A25256F524C963"
+        },
+        {
+          "label": "Archivo diplomático estadounidense · comunicación británica que fecha la declaración del protectorado en 1914",
+          "url": "https://history.state.gov/historicaldocuments/frus1922v02/d94"
+        }
+      ]
+    },
+    {
+      "id": "idea-1521",
+      "title": "Restauración constitucional y evolución de los Jóvenes Turcos",
+      "statement": "El vídeo vincula el movimiento de 1908 con la reapertura del Parlamento y con una trayectoria posterior de centralización. Sus distintas etapas requieren identificar a los grupos, sus objetivos y su relación con el Estado en cada fecha.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19610, 20120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medidas distinguen la coyuntura de 1908 de la toma posterior del poder por los unionistas?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19610, 20120)",
+          "characterRange": [
+            19610,
+            20120
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Enciclopedia Internacional de la Primera Guerra Mundial · el Imperio otomano y Oriente Medio",
+          "url": "https://encyclopedia.1914-1918-online.net/article/ottoman-empiremiddle-east/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1522",
+      "title": "Cooperación y rivalidad entre vencedores en los Balcanes",
+      "statement": "Academia Play contrapone una primera coalición contra los otomanos con una segunda guerra entre antiguos aliados ligada al reparto. Las cesiones y recuperaciones precisan distinguir tratados y tramos fronterizos.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [20130, 21580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué territorios cambiaron según el acuerdo y qué objetivos de las partes cambiaron entre ambas guerras?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20130, 21580)",
+          "characterRange": [
+            20130,
+            21580
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Enciclopedia Internacional de la Primera Guerra Mundial · el Imperio otomano y Oriente Medio",
+          "url": "https://encyclopedia.1914-1918-online.net/article/ottoman-empiremiddle-east/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1523",
+      "title": "Resultados por frente y capacidad de sostener una guerra",
+      "statement": "La narración reúne la defensa de los Dardanelos, pérdidas en otros frentes y problemas de abastecimiento. La comparación permite separar el resultado local de la trayectoria del conjunto del Estado.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21680, 22900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados militares, costes y cambios de disponibilidad cabe atribuir a cada etapa del conflicto?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21680, 22900)",
+          "characterRange": [
+            21680,
+            22900
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Enciclopedia Internacional de la Primera Guerra Mundial · el Imperio otomano y Oriente Medio",
+          "url": "https://encyclopedia.1914-1918-online.net/article/ottoman-empiremiddle-east/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1524",
+      "title": "Genocidio armenio y evidencia de persecución intencional",
+      "statement": "El vídeo sitúa en la guerra el genocidio armenio. El Museo del Holocausto de Estados Unidos documenta, con archivos de varios países, la selección deliberada de la población armenia por el Estado y explica el alcance de sus estimaciones.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [22880, 23830)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órdenes, registros de muertes y fuentes de población respaldan el alcance y la estimación de víctimas?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22880, 23830)",
+          "characterRange": [
+            22880,
+            23830
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "United States Holocaust Memorial Museum · documentación y cronología del genocidio armenio",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth"
+        }
+      ]
+    },
+    {
+      "id": "idea-1525",
+      "title": "Armisticio, tratado firmado y términos territoriales efectivos",
+      "statement": "El vídeo encadena Mudros, la ocupación y la firma de Sèvres. El texto de Sèvres permite examinar disposiciones propuestas y condiciones de efectividad que deben distinguirse de cómo se acordaron las fronteras después.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23920, 24830)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cláusulas llegaron a aplicarse y cuáles cambiaron tras el nuevo acuerdo con Turquía?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23920, 24830)",
+          "characterRange": [
+            23920,
+            24830
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Deutsch-Armenische Gesellschaft · reproducción del Tratado de Sèvres",
+          "url": "https://www.deutscharmenischegesellschaft.de/wp-content/uploads/2011/01/Vertrag-von-S%C3%A8vres-10.-August-1920.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "idea-1526",
+      "title": "Autoridades rivales y renegociación de la paz en Lausana",
+      "statement": "El vídeo relaciona el gobierno alternativo de Ankara con la revisión de la paz. Las actas de la Asamblea permiten seguir cómo la disputa de representación se vinculó al fin del sultanato y a la negociación.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [24860, 25575)",
+        "exactQuote": false
+      },
+      "inquiry": "¿A quién reconocieron los actores en cada fase y qué cambió en las obligaciones negociadas?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [24860, 25575)",
+          "characterRange": [
+            24860,
+            25575
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Gran Asamblea Nacional de Turquía · documentación de la abolición del sultanato",
+          "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/b6aa0899-396d-4442-9b1f-17be2445d948.pdf#page=46"
+        },
+        {
+          "label": "Ministerio de Asuntos Exteriores de Turquía · texto del Tratado de Lausana en la serie de la Sociedad de Naciones",
+          "url": "https://www.mfa.gov.tr/data/Kutuphane/MultilateralConventions/lozan-baris-antlasmasi.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "idea-1527",
+      "title": "Abolición del sultanato, República y fin del califato",
+      "statement": "Academia Play enumera varios cierres del orden otomano. La cronología institucional sitúa la abolición del sultanato en 1922, la proclamación de la República en 1923 y el fin del califato en 1924.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [25580, 26600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambió en la representación, la autoridad política y el título religioso en cada decisión?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25580, 26600)",
+          "characterRange": [
+            25580,
+            26600
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Gran Asamblea Nacional de Turquía · documentación de la abolición del sultanato",
+          "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/b6aa0899-396d-4442-9b1f-17be2445d948.pdf#page=46"
+        },
+        {
+          "label": "Cambridge History of Turkey · cronología de la transición de 1922 a 1924",
+          "url": "https://assets.cambridge.org/97805216/20963/frontmatter/9780521620963_frontmatter.pdf#page=15"
+        }
+      ]
+    },
+    {
+      "id": "idea-1528",
+      "title": "Zonas de influencia acordadas y mandatos posteriores en el Levante",
+      "statement": "El vídeo convierte Sykes-Picot en hito del reparto. El acuerdo de 1916 describe esferas previstas, mientras los mandatos posteriores tienen textos, actores y obligaciones distintos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [26600, 27275)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué zonas persistieron entre el entendimiento de guerra y los instrumentos aprobados después?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26600, 27275)",
+          "characterRange": [
+            26600,
+            27275
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Digital de las Naciones Unidas · texto y mapa del acuerdo Sykes-Picot",
+          "url": "https://digitallibrary.un.org/record/77013/files/ST_SG_SER.F_1%5EPartI%5E-EN.pdf#page=82"
+        },
+        {
+          "label": "Naciones Unidas · mandato de la Sociedad de Naciones para Palestina",
+          "url": "https://www.un.org/unispal/document/auto-insert-201057/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1529",
+      "title": "Compromisos británicos y delimitación de su alcance en Palestina",
+      "statement": "La narración vincula la correspondencia con Huseín y la Declaración Balfour con las tensiones posteriores. Los documentos distinguen formas de respaldo, poblaciones, áreas cuyo alcance se discutió y obligaciones del mandato.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [27000, 27700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué significan las exclusiones territoriales y las garantías de derechos en cada documento?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27000, 27700)",
+          "characterRange": [
+            27000,
+            27700
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · informe árabe-británico de 1939 sobre la correspondencia Huseín-McMahon",
+          "url": "https://www.un.org/unispal/document/auto-insert-199699/"
+        },
+        {
+          "label": "Naciones Unidas · mandato de la Sociedad de Naciones para Palestina",
+          "url": "https://www.un.org/unispal/document/auto-insert-201057/"
+        },
+        {
+          "label": "Israel Law Review · comparación de instrumentos diplomáticos y mandatos de 1915 a 1922",
+          "url": "https://www.cambridge.org/core/journals/israel-law-review/article/reinventing-a-region-191522-visions-of-the-middle-east-in-legal-and-diplomatic-texts-leading-to-the-palestine-mandate/82D514EAEB3D893837FC79001AD7D807"
+        }
+      ]
+    },
+    {
+      "id": "idea-1530",
+      "title": "Autonomía kurda en Sèvres y condiciones para una independencia",
+      "statement": "La narración relaciona la cuestión kurda con la reorganización imperial. Los artículos 62 a 64 de Sèvres preveían una autonomía circunscrita y un procedimiento condicional de independencia que no pasó al arreglo de Lausana.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [27770, 28430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué territorios y población cubría el procedimiento y qué condiciones quedaban pendientes?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27770, 28430)",
+          "characterRange": [
+            27770,
+            28430
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Deutsch-Armenische Gesellschaft · reproducción del Tratado de Sèvres",
+          "url": "https://www.deutscharmenischegesellschaft.de/wp-content/uploads/2011/01/Vertrag-von-S%C3%A8vres-10.-August-1920.pdf#page=13"
+        },
+        {
+          "label": "Ministerio de Asuntos Exteriores de Turquía · texto del Tratado de Lausana en la serie de la Sociedad de Naciones",
+          "url": "https://www.mfa.gov.tr/data/Kutuphane/MultilateralConventions/lozan-baris-antlasmasi.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "idea-1531",
+      "title": "Fronteras postimperiales y mecanismos de conflictos tardíos",
+      "statement": "La narración conecta fronteras y disputas posteriores en Irak, el Cáucaso y los Balcanes. Para evaluar cada caso hay que identificar decisiones intermedias, cambios de población e instituciones que se sucedieron durante décadas.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [28500, 29550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia distingue continuidad de una causa y analogía retrospectiva entre episodios?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28500, 29550)",
+          "characterRange": [
+            28500,
+            29550
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Israel Law Review · comparación de instrumentos diplomáticos y mandatos de 1915 a 1922",
+          "url": "https://www.cambridge.org/core/journals/israel-law-review/article/reinventing-a-region-191522-visions-of-the-middle-east-in-legal-and-diplomatic-texts-leading-to-the-palestine-mandate/82D514EAEB3D893837FC79001AD7D807"
+        },
+        {
+          "label": "Ministerio de Asuntos Exteriores de Turquía · texto del Tratado de Lausana en la serie de la Sociedad de Naciones",
+          "url": "https://www.mfa.gov.tr/data/Kutuphane/MultilateralConventions/lozan-baris-antlasmasi.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "idea-1532",
+      "title": "Usos políticos contemporáneos de la memoria otomana",
+      "statement": "Academia Play presenta referencias a la herencia imperial en discursos de identidad. El alcance de esa reutilización depende de identificar la fecha, el hablante, el pasado que selecciona y la decisión que intenta justificar.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F41",
+        "title": "El IMPERIO OTOMANO - Toda su HISTORIA ",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29510, 30120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué corpus permite distinguir conmemoración cultural, legitimación política y estrategia estatal?",
+      "evidence": [
+        {
+          "sourceId": "F41",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29510, 30120)",
+          "characterRange": [
+            29510,
+            30120
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -90090,6 +91270,285 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Una jerarquía general no resuelve el estatus concreto de un grupo de trabajadores.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2320",
+      "from": "idea-1502",
+      "to": "idea-1486",
+      "kind": "ejemplifica",
+      "note": "Una cronología cambia según el acontecimiento escogido para marcar su inicio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2321",
+      "from": "idea-1503",
+      "to": "idea-1502",
+      "kind": "precisa",
+      "note": "La formación del emirato exige distinguir relaciones entre actores de una simple secuencia de conquistas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2322",
+      "from": "idea-1504",
+      "to": "idea-1503",
+      "kind": "relaciona",
+      "note": "El acceso a enclaves y alianzas puede ampliar la capacidad política de un emirato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2323",
+      "from": "idea-1505",
+      "to": "idea-1501",
+      "kind": "relaciona",
+      "note": "El estatuto inicial de una persona y su posición posterior en la administración pueden ser distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2324",
+      "from": "idea-1506",
+      "to": "idea-1504",
+      "kind": "relaciona",
+      "note": "El acceso a los estrechos precede al cambio de capital.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2325",
+      "from": "idea-1507",
+      "to": "idea-1506",
+      "kind": "matiza",
+      "note": "La centralidad imperial admite arreglos locales que cambian de una época a otra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2326",
+      "from": "idea-1508",
+      "to": "idea-1486",
+      "kind": "relaciona",
+      "note": "El criterio de periodización determina el significado de apogeo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2327",
+      "from": "idea-1509",
+      "to": "idea-1508",
+      "kind": "matiza",
+      "note": "Una etapa de poder imperial puede contener fragilidad en sus transiciones de mando.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2328",
+      "from": "idea-1510",
+      "to": "idea-1508",
+      "kind": "matiza",
+      "note": "La trayectoria naval puede divergir de otros indicadores de capacidad imperial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2329",
+      "from": "idea-1511",
+      "to": "idea-1509",
+      "kind": "relaciona",
+      "note": "Las normas de sucesión y la edad del soberano pueden abrir espacios de regencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2330",
+      "from": "idea-1512",
+      "to": "idea-1510",
+      "kind": "precisa",
+      "note": "Derrota y reducción territorial necesitan escalas de análisis distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2331",
+      "from": "idea-1513",
+      "to": "idea-1507",
+      "kind": "precisa",
+      "note": "La reforma de derechos y la jurisdicción de comunidades deben fecharse separadamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2332",
+      "from": "idea-1514",
+      "to": "idea-1507",
+      "kind": "matiza",
+      "note": "El funcionamiento de las instituciones confesionales no basta para deducir las lealtades políticas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2333",
+      "from": "idea-1515",
+      "to": "idea-1513",
+      "kind": "relaciona",
+      "note": "La competencia provincial y las presiones externas condicionaron la reorganización imperial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2334",
+      "from": "idea-1516",
+      "to": "idea-1515",
+      "kind": "relaciona",
+      "note": "Potencias externas influyeron en el margen de acción otomano en ambos episodios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2335",
+      "from": "idea-1517",
+      "to": "idea-1513",
+      "kind": "precisa",
+      "note": "La reforma de la administración se distingue de la limitación constitucional del poder.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2336",
+      "from": "idea-1518",
+      "to": "idea-1516",
+      "kind": "ejemplifica",
+      "note": "El equilibrio entre potencias condiciona el contenido de los instrumentos diplomáticos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2337",
+      "from": "idea-1519",
+      "to": "idea-1517",
+      "kind": "matiza",
+      "note": "Promulgar un instrumento y mantener sus mecanismos en funcionamiento son acontecimientos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2338",
+      "from": "idea-1520",
+      "to": "idea-1515",
+      "kind": "precisa",
+      "note": "La autonomía provincial y la soberanía nominal pueden subsistir bajo regímenes de control cambiantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2339",
+      "from": "idea-1521",
+      "to": "idea-1519",
+      "kind": "precisa",
+      "note": "La restauración constitucional tiene efectos diferentes de cambios posteriores de gobierno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2340",
+      "from": "idea-1522",
+      "to": "idea-1518",
+      "kind": "ejemplifica",
+      "note": "Una frontera efectiva puede surgir tras una cadena de pactos de alcance distinto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2341",
+      "from": "idea-1523",
+      "to": "idea-1510",
+      "kind": "relaciona",
+      "note": "Un episodio en un teatro concreto tiene valor explicativo acotado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2342",
+      "from": "idea-1524",
+      "to": "idea-1523",
+      "kind": "relaciona",
+      "note": "El contexto de guerra sitúa la crisis sin explicar por sí solo la persecución ni su intención.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2343",
+      "from": "idea-1525",
+      "to": "idea-1518",
+      "kind": "relaciona",
+      "note": "Una secuencia diplomática puede sustituir el arreglo territorial inicialmente inscrito.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2344",
+      "from": "idea-1526",
+      "to": "idea-1525",
+      "kind": "precisa",
+      "note": "El resultado territorial depende de quién puede negociar y ejecutar el acuerdo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2345",
+      "from": "idea-1527",
+      "to": "idea-1526",
+      "kind": "precisa",
+      "note": "La terminación del imperio y la organización de su sucesor ocupan actos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2346",
+      "from": "idea-1528",
+      "to": "idea-1525",
+      "kind": "relaciona",
+      "note": "La vigencia y la aplicación pueden transformar un mapa negociado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2347",
+      "from": "idea-1529",
+      "to": "idea-1528",
+      "kind": "precisa",
+      "note": "Solapar documentos requiere comparar sus términos y contextos sin igualar su fuerza jurídica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2348",
+      "from": "idea-1530",
+      "to": "idea-1525",
+      "kind": "ejemplifica",
+      "note": "La firma de un instrumento no demuestra que sus propuestas produjeran efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2349",
+      "from": "idea-1531",
+      "to": "idea-1512",
+      "kind": "relaciona",
+      "note": "Un relato de larga duración debe comprobar eslabones intermedios y resultados divergentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2350",
+      "from": "idea-1532",
+      "to": "idea-1531",
+      "kind": "matiza",
+      "note": "Usar el pasado como marco en el presente es una afirmación que exige evidencia distinta de la continuidad histórica.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -92732,6 +94191,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 13.530 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan la periodización, las atribuciones y otras afirmaciones concretas del vídeo. Sigue pendiente el cotejo audiovisual."
+    },
+    "F41": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "4e6e1ddff098b7c2b67ceb585b8f3d7dec51c4a879f552dc340a2095b0c3c79b",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 31067,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 4400,
+          "sha256": "31a521cb1623259d294010d852c5a191d920835595ff5979e3031e4609256873",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Origen dinástico y cronología, frontera bizantina, estrechos, reclutamiento imperial y Constantinopla."
+        },
+        {
+          "start": 4400,
+          "end": 8800,
+          "sha256": "e0dbab8d6ca89356b845a702ffa3b9280feba477ce99f917ac15a2fd34e28d40",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Gobierno de comunidades religiosas, Solimán, sucesión, expansión y alcance de Lepanto."
+        },
+        {
+          "start": 8800,
+          "end": 13200,
+          "sha256": "78d1232f19b5532b9d7cd8072ab1a326eeaa911217097f975e35c54a13088c7d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Agencia de mujeres de la corte, sitio de Viena, Karlowitz, debates sobre declive, Tanzimat y cuestión de Oriente."
+        },
+        {
+          "start": 13200,
+          "end": 17650,
+          "sha256": "6fcf90c49b23f67ee33d99f3a64a762a99c13a31be20a07a239c41ae5f4b6a47",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Independencia griega, autonomía egipcia, guerra de Crimea y reforma constitucional."
+        },
+        {
+          "start": 17650,
+          "end": 22150,
+          "sha256": "daff48cf3a3192272e2e58ef30d162de268f9f284eb9858ed4c358e768c29523",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Congreso de Berlín, suspensión y restauración constitucional, Suez, guerras balcánicas y entrada en la Gran Guerra."
+        },
+        {
+          "start": 22150,
+          "end": 26650,
+          "sha256": "d2abf3205682c37b167a5a8224e2f6e96bed5328c78cb5141195255c9feef316",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Frentes de la Gran Guerra, genocidio armenio, armisticio, Sèvres, Lausana y disolución institucional."
+        },
+        {
+          "start": 26650,
+          "end": 31067,
+          "sha256": "1203f518815dc5b2b6304b37112ecc000997b605608272a0b389e9b7441c2847",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Compromisos de guerra, mandatos, cuestión kurda, fronteras, memoria contemporánea y promoción final."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 31.067 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan afirmaciones concretas y permiten identificar discordancias de cronología y de nombres. Sigue pendiente el cotejo audiovisual para averiguar si aparecen también en la narración."
     }
   }
 };
