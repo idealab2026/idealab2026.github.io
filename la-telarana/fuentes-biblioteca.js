@@ -1304,6 +1304,820 @@
           1006677
         ],
         "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "charles-darwin",
+        "name": "Charles Darwin",
+        "kind": "Persona",
+        "note": "Capítulo 1. Mención en la obra: La evolución humana y la posición de nuestra especie en el reino animal.",
+        "characterRange": [
+          36884,
+          36898
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "karl-marx",
+        "name": "Karl Marx",
+        "kind": "Persona",
+        "note": "Capítulo 1. Mención en la obra: Ejemplo hipotético sobre igualdad y solidaridad entre especies humanas.",
+        "characterRange": [
+          36461,
+          36470
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "albert-einstein",
+        "name": "Albert Einstein",
+        "kind": "Persona",
+        "note": "Capítulo 2. Mención en la obra: Ejemplo comparativo sobre lenguaje humano y capacidad de imitación de otras especies.",
+        "characterRange": [
+          44229,
+          44245
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "reserva-federal",
+        "name": "Reserva Federal",
+        "kind": "Institución",
+        "note": "Capítulo 2. Mención en la obra: Ejemplo de confianza colectiva e instituciones monetarias.",
+        "characterRange": [
+          77748,
+          77763
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "republica-de-weimar",
+        "name": "República de Weimar",
+        "kind": "Estado",
+        "note": "Capítulo 2. Mención en la obra: Ejemplo de sucesión de regímenes políticos durante una vida.",
+        "characterRange": [
+          75030,
+          75049
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "madagascar",
+        "name": "Madagascar",
+        "kind": "Isla",
+        "note": "Capítulo 4. Mención en la obra: Dispersión humana y barreras marítimas.",
+        "characterRange": [
+          142798,
+          142808
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "hawai",
+        "name": "Hawái",
+        "kind": "Archipiélago",
+        "note": "Capítulo 4. Mención en la obra: Colonización de islas y barreras marítimas.",
+        "characterRange": [
+          142826,
+          142831
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "nueva-guinea",
+        "name": "Nueva Guinea",
+        "kind": "Isla",
+        "note": "Capítulo 5. Mención en la obra: Domesticación de plantas y orígenes independientes de la agricultura.",
+        "characterRange": [
+          175376,
+          175388
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "thomas-jefferson",
+        "name": "Thomas Jefferson",
+        "kind": "Persona",
+        "note": "Capítulo 6. Mención en la obra: Comparación entre los fundamentos de las jerarquías y los derechos humanos.",
+        "characterRange": [
+          248459,
+          248475
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "diogenes",
+        "name": "Diógenes",
+        "kind": "Persona",
+        "note": "Capítulo 6. Mención en la obra: Anécdota filosófica sobre riqueza y deseos.",
+        "characterRange": [
+          251930,
+          251938
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "alejandro-magno",
+        "name": "Alejandro Magno",
+        "kind": "Persona",
+        "note": "Capítulo 6. Mención en la obra: Anécdota junto a Diógenes para ilustrar deseos y poder.",
+        "characterRange": [
+          252016,
+          252031
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "marie-curie",
+        "name": "Marie Curie",
+        "kind": "Persona",
+        "note": "Capítulo 6. Mención en la obra: Ejemplo de diferencia entre fenómenos físicos y creencias compartidas.",
+        "characterRange": [
+          263249,
+          263260
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "zimri-lim-de-mari",
+        "name": "Zimri-Lim de Mari",
+        "kind": "Persona",
+        "note": "Capítulo 7. Mención en la obra: Ejemplo de acumulación de registros administrativos en la antigua Mesopotamia.",
+        "characterRange": [
+          286467,
+          286484
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "decimotercera-enmienda",
+        "name": "Decimotercera Enmienda",
+        "kind": "Documento",
+        "note": "Capítulo 8. Mención en la obra: Abolición de la esclavitud y persistencia de jerarquías.",
+        "characterRange": [
+          379333,
+          379356
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "ku-klux-klan",
+        "name": "Ku Klux Klan",
+        "kind": "Organización",
+        "note": "Capítulo 8. Mención en la obra: Ejemplo histórico de supremacismo racial y violencia.",
+        "characterRange": [
+          384754,
+          384766
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "barack-obama",
+        "name": "Barack Obama",
+        "kind": "Persona",
+        "note": "Capítulo 8. Mención en la obra: Ejemplo de cambios históricos en los códigos de masculinidad.",
+        "characterRange": [
+          401163,
+          401175
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "cleopatra-vii",
+        "name": "Cleopatra VII",
+        "kind": "Persona",
+        "note": "Capítulo 8. Mención en la obra: Ejemplo de mujeres que alcanzaron el poder político.",
+        "characterRange": [
+          404886,
+          404905
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "wu-zetian",
+        "name": "Wu Zetian",
+        "kind": "Persona",
+        "note": "Capítulo 8. Mención en la obra: Ejemplo de mujeres que alcanzaron el poder político.",
+        "characterRange": [
+          404921,
+          404939
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "julio-cesar",
+        "name": "Julio César",
+        "kind": "Persona",
+        "note": "Capítulo 8. Mención en la obra: Comparación entre liderazgo político y capacidad militar.",
+        "characterRange": [
+          415371,
+          415382
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "charles-dickens",
+        "name": "Charles Dickens",
+        "kind": "Persona",
+        "note": "Capítulo 9. Mención en la obra: Ilustración literaria de la tensión entre libertad e igualdad.",
+        "characterRange": [
+          426944,
+          426959
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "alexandr-solzhenitsin",
+        "name": "Alexandr Solzhenitsin",
+        "kind": "Persona",
+        "note": "Capítulo 9. Mención en la obra: Ilustración literaria de la tensión entre igualdad y libertad.",
+        "characterRange": [
+          427283,
+          427304
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "fernando-de-magallanes",
+        "name": "Fernando de Magallanes",
+        "kind": "Persona",
+        "note": "Capítulo 9. Mención en la obra: Ejemplo de integración entre mundos previamente separados.",
+        "characterRange": [
+          435792,
+          435816
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "dante-alighieri",
+        "name": "Dante Alighieri",
+        "kind": "Persona",
+        "note": "Capítulo 9. Mención en la obra: Ejemplo del intercambio histórico de productos alimentarios.",
+        "characterRange": [
+          439024,
+          439039
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "union-sovietica",
+        "name": "Unión Soviética",
+        "kind": "País histórico",
+        "note": "Capítulo 10. Mención en la obra: Ejemplo de organización económica alternativa al intercambio monetario.",
+        "characterRange": [
+          454046,
+          454061
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "taj-mahal",
+        "name": "Taj Mahal",
+        "kind": "Edificio",
+        "note": "Capítulo 11. Mención en la obra: Ejemplo de monumento asociado a un orden imperial.",
+        "characterRange": [
+          494149,
+          494159
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "miguel-de-cervantes",
+        "name": "Miguel de Cervantes",
+        "kind": "Persona",
+        "note": "Capítulo 11. Mención en la obra: La representación literaria de Numancia.",
+        "characterRange": [
+          482308,
+          482327
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "mahatma-gandhi",
+        "name": "Mahatma Gandhi",
+        "kind": "Persona",
+        "note": "Capítulo 11. Mención en la obra: Ejemplo de discriminación y procesos de aculturación.",
+        "characterRange": [
+          509506,
+          509532
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "marco-aurelio",
+        "name": "Marco Aurelio",
+        "kind": "Persona",
+        "note": "Capítulo 11. Mención en la obra: Ejemplo de gobernantes del Imperio romano.",
+        "characterRange": [
+          511125,
+          511138
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "septimio-severo",
+        "name": "Septimio Severo",
+        "kind": "Persona",
+        "note": "Capítulo 11. Mención en la obra: Ejemplo de incorporación de élites de diferentes orígenes al Imperio romano.",
+        "characterRange": [
+          511246,
+          511262
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "giorgio-vasari",
+        "name": "Giorgio Vasari",
+        "kind": "Persona",
+        "note": "Capítulo 12. Mención en la obra: Harari le atribuye la realización de una decoración pictórica encargada por el papado sobre la matanza de San Bartolomé.",
+        "characterRange": [
+          545261,
+          545275
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "matanza-de-san-bartolome",
+        "name": "Matanza de San Bartolomé",
+        "kind": "Acontecimiento",
+        "note": "Capítulo 12. Mención en la obra: Harari utiliza la matanza de 1572 como ejemplo de enfrentamiento religioso.",
+        "characterRange": [
+          544977,
+          545009
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "jesus-de-nazaret",
+        "name": "Jesús de Nazaret",
+        "kind": "Persona",
+        "note": "Capítulo 12. Mención en la obra: Contexto del surgimiento del cristianismo y su expansión.",
+        "characterRange": [
+          547451,
+          547467
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "kublai-kan",
+        "name": "Kublai Kan",
+        "kind": "Persona",
+        "note": "Capítulo 12. Mención en la obra: Ejemplo de relación entre organización social y normas religiosas.",
+        "characterRange": [
+          526289,
+          526299
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "ahura-mazda",
+        "name": "Ahura Mazda",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Figura del dualismo religioso zoroástrico.",
+        "characterRange": [
+          556718,
+          556729
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "angra-mainyu",
+        "name": "Angra Mainyu",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Figura del dualismo religioso zoroástrico.",
+        "characterRange": [
+          556748,
+          556760
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "friedrich-engels",
+        "name": "Friedrich Engels",
+        "kind": "Persona",
+        "note": "Capítulo 12. Mención en la obra: Mención en la comparación que el autor establece entre ideologías modernas y religiones.",
+        "characterRange": [
+          572882,
+          572898
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "vladimir-lenin",
+        "name": "Vladímir Lenin",
+        "kind": "Persona",
+        "note": "Capítulo 12. Mención en la obra: Mención en la comparación entre ideologías modernas y religiones.",
+        "characterRange": [
+          572901,
+          572921
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "robert-oppenheimer",
+        "name": "Robert Oppenheimer",
+        "kind": "Persona",
+        "note": "Capítulo 13. Mención en la obra: Ejemplo de interpretación retrospectiva de consecuencias históricas.",
+        "characterRange": [
+          610530,
+          610548
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "primavera-arabe",
+        "name": "Primavera Árabe",
+        "kind": "Acontecimiento",
+        "note": "Capítulo 13. Mención en la obra: Ejemplo de la dificultad de anticipar revoluciones.",
+        "characterRange": [
+          600495,
+          600510
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "alexander-webster",
+        "name": "Alexander Webster",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Ejemplo de aplicación de estadísticas al seguro de vida.",
+        "characterRange": [
+          632902,
+          632920
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "robert-wallace",
+        "name": "Robert Wallace",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Ejemplo de aplicación de estadísticas al seguro de vida.",
+        "characterRange": [
+          632925,
+          632940
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "colin-maclaurin",
+        "name": "Colin Maclaurin",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Matemático mencionado en el desarrollo de un fondo de seguros.",
+        "characterRange": [
+          634058,
+          634073
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "jakob-bernoulli",
+        "name": "Jakob Bernoulli",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Mención de la ley de los grandes números.",
+        "characterRange": [
+          634400,
+          634415
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "thomas-malthus",
+        "name": "Thomas Malthus",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Mención en el contexto de la demografía y la teoría evolutiva.",
+        "characterRange": [
+          637821,
+          637835
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "dwight-eisenhower",
+        "name": "Dwight Eisenhower",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Mención de su advertencia sobre el complejo militar-industrial.",
+        "characterRange": [
+          644539,
+          644557
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "simone-de-beauvoir",
+        "name": "Simone de Beauvoir",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Ejemplo comparativo de pensamiento político y social.",
+        "characterRange": [
+          668943,
+          668961
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "galileo-galilei",
+        "name": "Galileo Galilei",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Ejemplo de descubrimientos científicos en un contexto institucional.",
+        "characterRange": [
+          670951,
+          670966
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "alfred-russel-wallace",
+        "name": "Alfred Russel Wallace",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Mención de la formulación independiente de la selección natural.",
+        "characterRange": [
+          671321,
+          671342
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "cristobal-colon",
+        "name": "Cristóbal Colón",
+        "kind": "Persona",
+        "note": "Capítulo 15. Mención en la obra: Ejemplo de vinculación entre exploración y expansión imperial.",
+        "characterRange": [
+          700676,
+          700691
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "americo-vespucio",
+        "name": "Américo Vespucio",
+        "kind": "Persona",
+        "note": "Capítulo 15. Mención en la obra: Mención de la identificación de América como una masa continental distinta.",
+        "characterRange": [
+          707868,
+          707884
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "royal-society",
+        "name": "Royal Society",
+        "kind": "Institución",
+        "note": "Capítulo 15. Mención en la obra: Mención de la organización de una expedición científica.",
+        "characterRange": [
+          680175,
+          680188
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "charles-green",
+        "name": "Charles Green",
+        "kind": "Persona",
+        "note": "Capítulo 15. Mención en la obra: Astrónomo mencionado en la expedición científica a Tahití.",
+        "characterRange": [
+          680435,
+          680448
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "daniel-solander",
+        "name": "Daniel Solander",
+        "kind": "Persona",
+        "note": "Capítulo 15. Mención en la obra: Botánico mencionado en la expedición de Cook.",
+        "characterRange": [
+          680767,
+          680782
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "james-lind",
+        "name": "James Lind",
+        "kind": "Persona",
+        "note": "Capítulo 15. Mención en la obra: Ejemplo de experimentación médica sobre el escorbuto.",
+        "characterRange": [
+          682748,
+          682759
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "neil-armstrong",
+        "name": "Neil Armstrong",
+        "kind": "Persona",
+        "note": "Capítulo 15. Mención en la obra: Mención de la exploración lunar.",
+        "characterRange": [
+          702683,
+          702697
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "buzz-aldrin",
+        "name": "Buzz Aldrin",
+        "kind": "Persona",
+        "note": "Capítulo 15. Mención en la obra: Mención de la exploración lunar.",
+        "characterRange": [
+          702700,
+          702711
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "compania-del-mississippi",
+        "name": "Compañía del Mississippi",
+        "kind": "Empresa",
+        "note": "Capítulo 16. Mención en la obra: Ejemplo histórico de empresa por acciones y expansión colonial.",
+        "characterRange": [
+          790776,
+          790800
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "barclays-bank",
+        "name": "Barclays Bank",
+        "kind": "Empresa",
+        "note": "Capítulo 16. Mención en la obra: Ejemplo del funcionamiento del crédito bancario.",
+        "characterRange": [
+          752227,
+          752240
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "deutsche-bank",
+        "name": "Deutsche Bank",
+        "kind": "Empresa",
+        "note": "Capítulo 16. Mención en la obra: Ejemplo del funcionamiento del crédito bancario.",
+        "characterRange": [
+          752394,
+          752407
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "fritz-haber",
+        "name": "Fritz Haber",
+        "kind": "Persona",
+        "note": "Capítulo 17. Mención en la obra: Mención del proceso de síntesis de amoníaco.",
+        "characterRange": [
+          836130,
+          836141
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "toyota",
+        "name": "Toyota",
+        "kind": "Empresa",
+        "note": "Capítulo 17. Mención en la obra: Ejemplo de transformación de la producción industrial.",
+        "characterRange": [
+          820119,
+          820125
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "boeing",
+        "name": "Boeing",
+        "kind": "Empresa",
+        "note": "Capítulo 17. Mención en la obra: Ejemplo de transformación de la producción industrial.",
+        "characterRange": [
+          820130,
+          820136
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "silicon-valley",
+        "name": "Silicon Valley",
+        "kind": "Lugar",
+        "note": "Capítulo 18. Mención en la obra: Ejemplo de la importancia económica de la innovación tecnológica.",
+        "characterRange": [
+          911438,
+          911452
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "union-europea",
+        "name": "Unión Europea",
+        "kind": "Organización",
+        "note": "Capítulo 18. Mención en la obra: Ejemplo de integración política regional.",
+        "characterRange": [
+          886619,
+          886632
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "martin-luther-king",
+        "name": "Martin Luther King",
+        "kind": "Persona",
+        "note": "Capítulo 18. Mención en la obra: Ejemplo comparativo de movilización civil no violenta.",
+        "characterRange": [
+          903638,
+          903656
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "pacto-de-varsovia",
+        "name": "Pacto de Varsovia",
+        "kind": "Organización",
+        "note": "Capítulo 18. Mención en la obra: Contexto de la transformación de la Unión Soviética.",
+        "characterRange": [
+          903876,
+          903893
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "george-orwell",
+        "name": "George Orwell",
+        "kind": "Persona",
+        "note": "Capítulo 19. Mención en la obra: Comparación entre las distopías literarias de Orwell y Huxley.",
+        "characterRange": [
+          953055,
+          953068
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "gran-depresion",
+        "name": "Gran Depresión",
+        "kind": "Crisis",
+        "note": "Capítulo 19. Mención en la obra: Contexto histórico de la publicación de Un mundo feliz.",
+        "characterRange": [
+          952457,
+          952471
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "jean-jacques-rousseau",
+        "name": "Jean-Jacques Rousseau",
+        "kind": "Persona",
+        "note": "Capítulo 19. Mención en la obra: Mención de una concepción subjetiva de lo bueno.",
+        "characterRange": [
+          960098,
+          960119
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "sigmund-freud",
+        "name": "Sigmund Freud",
+        "kind": "Persona",
+        "note": "Capítulo 19. Mención en la obra: Mención hipotética de su postura sobre el autoconocimiento.",
+        "characterRange": [
+          961039,
+          961044
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "george-church",
+        "name": "George Church",
+        "kind": "Persona",
+        "note": "Capítulo 20. Mención en la obra: Mención de posibilidades y escenarios de investigación genética.",
+        "characterRange": [
+          983908,
+          983921
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "universidad-de-harvard",
+        "name": "Universidad de Harvard",
+        "kind": "Institución",
+        "note": "Capítulo 20. Mención en la obra: Afiliación académica mencionada en el capítulo.",
+        "characterRange": [
+          983929,
+          983951
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "proyecto-del-genoma-neandertal",
+        "name": "Proyecto del Genoma Neandertal",
+        "kind": "Proyecto",
+        "note": "Capítulo 20. Mención en la obra: Mención de la secuenciación genética y escenarios de biotecnología.",
+        "characterRange": [
+          984002,
+          984032
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "declaracion-universal-de-los-derechos-humanos",
+        "name": "Declaración Universal de los Derechos Humanos",
+        "kind": "Documento",
+        "note": "Capítulo 20. Mención en la obra: Referencia a los límites éticos y políticos de transformaciones tecnológicas.",
+        "characterRange": [
+          1003226,
+          1003271
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
       }
     ],
     "canonicalDriveReview": {
