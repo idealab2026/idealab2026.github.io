@@ -63898,6 +63898,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Vivas plantea explicaciones simbólicas y contextuales para figuras que otros participantes comparan con artefactos modernos."
+        },
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11150, 11490)",
+          "characterRange": [
+            11150,
+            11490
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo incluye figuras divinas con cuerpo humano y cabeza de otros animales dentro de su descripción del panteón."
         }
       ]
     },
@@ -63962,6 +63975,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5870, 6930)",
+          "characterRange": [
+            5870,
+            6930
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La síntesis relaciona la promoción de Atón, el traslado a Ajetatón y la posterior restauración del culto a Amón."
         }
       ],
       "documentaryReferences": [
@@ -65372,6 +65398,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8880, 9350)",
+          "characterRange": [
+            8880,
+            9350
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La exposición relaciona la pirámide funeraria con la continuidad del rey y el ascenso al cielo."
         }
       ]
     },
@@ -65404,6 +65443,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9090, 9660)",
+          "characterRange": [
+            9090,
+            9660
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Academia Play presenta la evolución de mastaba a pirámide escalonada y de ahí a pirámides con caras lisas."
         }
       ],
       "documentaryReferences": [
@@ -67189,6 +67241,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3385, 3790)",
+          "characterRange": [
+            3385,
+            3790
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Este vídeo reproduce la atribución de los tres monumentos de Guiza a Keops, Kefrén y Micerino."
         }
       ],
       "documentaryReferences": [
@@ -67601,6 +67666,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6890, 7260)",
+          "characterRange": [
+            6890,
+            7260
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La narración relaciona la fama de Tutankamón con el hallazgo de la tumba en 1922."
         }
       ],
       "documentaryReferences": [
@@ -68091,6 +68169,620 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "David Lightbody · revisión de la hipótesis del entierro de Nefertiti en KV62",
           "url": "https://web.ujaen.es/investiga/egiptologia/journalarchitecture/downloads/JAEA5/JAEA5_Lightbody.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1486",
+      "title": "Periodización del Egipto antiguo y fechas de transición",
+      "statement": "Academia Play organiza la historia de Egipto en reinos y periodos intermedios. Las divisiones permiten ordenar el relato y sus fechas dependen de la cronología y de qué transición política se tome como corte.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [278, 1390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencias aparecen al comparar las fechas del vídeo con las del Metropolitan Museum y qué criterio usa cada cronología?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [278, 1390)",
+          "characterRange": [
+            278,
+            1390
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología dinástica y periodización",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Hatshepsut_From_Queen_to_Pharaoh.pdf#page=23"
+        }
+      ]
+    },
+    {
+      "id": "idea-1487",
+      "title": "Inundación anual del Nilo, fertilidad y gestión del agua",
+      "statement": "El vídeo vincula el depósito aluvial y los ciclos de cosecha con la productividad. El efecto depende de cuándo y dónde llega el agua y de cómo se gestiona mediante diques y canales.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1410, 2315)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentación histórica permite distinguir un elemento agrícola compartido de una obra hidráulica de época y lugar determinados?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1410, 2315)",
+          "characterRange": [
+            1410,
+            2315
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · agricultura e inundación del Nilo",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/An_Egyptian_Bestiary_The_Metropolitan_Museum_of_Art_Bulletin_v_52_no_4_Spring_1995.pdf#page=40"
+        },
+        {
+          "label": "Katary · registros de tierras y el sistema de riego en el Egipto medio",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783839436158-001/html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1488",
+      "title": "Corredor fluvial y circulación de producción en Egipto",
+      "statement": "Academia Play presenta el Nilo como vía comercial además de base agrícola. El diario de Merer aporta un caso acotado de logística fluvial, útil para distinguir mercancías, orígenes, itinerarios y agentes.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2320, 2600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tipo de tráfico está documentado directamente y qué se sabe de su escala en periodos distintos?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2320, 2600)",
+          "characterRange": [
+            2320,
+            2600
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Francés de Arqueología Oriental · excavaciones de Uadi el-Jarf y diario de Merer",
+          "url": "https://www.ifao.egnet.net/recherche/archeologie/ouadi-el-jarf/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1489",
+      "title": "Paleta de Narmer y una unificación política gradual",
+      "statement": "El vídeo combina el Menes de la tradición con el Narmer de la evidencia dinástica. La paleta es un testimonio del poder regio y el Ministerio de Antigüedades sitúa la integración en un proceso gradual.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2690, 3090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten fechar la integración política sin presuponer la identidad exacta de Menes?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2690, 3090)",
+          "characterRange": [
+            2690,
+            3090
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · periodo arcaico y unificación gradual",
+          "url": "https://egymonuments.gov.eg/en/historical-periods/early-dynastic-period"
+        },
+        {
+          "label": "Museo Arqueológico Nacional de Grecia · Narmer, Aha y la identificación con Menes",
+          "url": "https://www.namuseum.gr/en/collection/prodynastiki-protodynastiki-periodos/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1490",
+      "title": "Reunificación bajo Mentuhotep II y movilidad de la capital",
+      "statement": "El vídeo sitúa en la reunificación de Mentuhotep II el inicio del Reino Medio. La cronología del Met documenta Tebas como primer centro y el traslado posterior a Itytawy, que matiza una capital única para todo el periodo.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3710, 4680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué residencias y centros administrativos pueden documentarse por reinado?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3710, 4680)",
+          "characterRange": [
+            3710,
+            4680
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · reunificación y traslado de la capital durante el Reino Medio",
+          "url": "https://www.metmuseum.org/ko/essays/egypt-in-the-middle-kingdom-2030-1640-b-c"
+        }
+      ]
+    },
+    {
+      "id": "idea-1491",
+      "title": "Origen de la dinastía hicsa y evidencia de movilidad anterior",
+      "statement": "El vídeo presenta la llegada hicsa como una invasión. El estudio isotópico de Tell el-Dab’a encontró movilidad ya en fases anteriores a su gobierno y pide distinguir origen de individuos, dinámica migratoria y cambio político.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4650, 5190)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencias permiten decidir entre un reemplazo brusco del poder y el ascenso de grupos asentados con anterioridad?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4650, 5190)",
+          "characterRange": [
+            4650,
+            5190
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stantis y colaboradores · movilidad y análisis isotópico en Tell el-Dab’a",
+          "url": "https://doi.org/10.1371/journal.pone.0235414"
+        }
+      ]
+    },
+    {
+      "id": "idea-1492",
+      "title": "Tecnología y continuidad al pasar del dominio hicso al Reino Nuevo",
+      "statement": "La narración relaciona el uso de carros y otros equipos con el paso al Reino Nuevo. Para identificar una transferencia deben documentarse cronología, vías de adopción y cambios en la organización militar.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5050, 5830)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fechas tienen las primeras evidencias de cada tecnología en el delta y en el Alto Egipto?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5050, 5830)",
+          "characterRange": [
+            5050,
+            5830
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología dinástica y periodización",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Hatshepsut_From_Queen_to_Pharaoh.pdf#page=23"
+        }
+      ]
+    },
+    {
+      "id": "idea-1493",
+      "title": "Dos templos de Abu Simbel y sus dedicaciones",
+      "statement": "El vídeo menciona Abu Simbel al tratar el programa monumental de Ramsés II. El Ministerio egipcio distingue el Gran Templo del templo pequeño, dedicado a Hathor y a Nefertari.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7200, 7660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inscripciones y figuras permiten distinguir el papel del rey y el de Nefertari en los dos recintos?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7200, 7660)",
+          "characterRange": [
+            7200,
+            7660
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · los dos templos de Abu Simbel",
+          "url": "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel"
+        }
+      ]
+    },
+    {
+      "id": "idea-1494",
+      "title": "Cadés, representación regia y acuerdo diplomático posterior",
+      "statement": "Academia Play señala la diferencia entre el relato de victoria de Ramsés II y la falta de una resolución decisiva en Cadés. El tratado posterior con Hattusili III cuenta con testimonios egipcio y acadio que permiten estudiar los compromisos de ambas partes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7620, 8115)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirma cada versión del tratado y cómo cambia su propósito respecto al relato de la batalla?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7620, 8115)",
+          "characterRange": [
+            7620,
+            8115
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Digital de las Naciones Unidas · testimonios egipcio y acadio del tratado",
+          "url": "https://digitallibrary.un.org/record/3813098/files/HQ_245_Rev_1.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "idea-1495",
+      "title": "Fragmentación dinástica y persistencia de instituciones egipcias",
+      "statement": "La narración resume siglos de cambios políticos bajo una valoración de decadencia, aunque reconoce la adopción de costumbres egipcias por gobernantes extranjeros. La continuidad de lenguas, personal e instituciones puede medirse caso por caso.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8100, 8540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores permiten comparar continuidad institucional, autonomía política y cambios en las élites?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8100, 8540)",
+          "characterRange": [
+            8100,
+            8540
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología dinástica y periodización",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Hatshepsut_From_Queen_to_Pharaoh.pdf#page=23"
+        },
+        {
+          "label": "Metropolitan Museum of Art · retratos funerarios del Egipto romano",
+          "url": "https://www.metmuseum.org/de/press-releases/ancient-faces-mummy-portraits-from-roman-egypt-2000-exhibitions"
+        }
+      ]
+    },
+    {
+      "id": "idea-1496",
+      "title": "Batalla de Accio y anexión romana en años distintos",
+      "statement": "El vídeo usa la derrota de Marco Antonio y Cleopatra en Accio como hito final. La periodización del Metropolitan Museum fecha la batalla en 31 a. C. y sitúa el inicio del gobierno romano directo en 30 a. C.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8540, 8900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos separan las consecuencias de la batalla de la toma efectiva del poder romano?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8540, 8900)",
+          "characterRange": [
+            8540,
+            8900
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · Accio y cronología del inicio del gobierno romano",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Year_One_Art_of_the_Ancient_World_East_and_West.pdf#page=94"
+        }
+      ]
+    },
+    {
+      "id": "idea-1497",
+      "title": "Preservación corporal y ajuar como partes de una práctica funeraria",
+      "statement": "Academia Play vincula momificación, ajuar y expectativas sobre el más allá. Los conjuntos funerarios permiten examinar cómo varían esas prácticas según el periodo, la posición social y el sitio.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9870, 10615)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué objetos e inscripciones permiten reconocer finalidades funerarias sin extrapolar toda una práctica a partir de las tumbas reales?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9870, 10615)",
+          "characterRange": [
+            9870,
+            10615
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · papiro funerario y juicio de Osiris",
+          "url": "https://www.metmuseum.org/art/collection/search/557657"
+        }
+      ]
+    },
+    {
+      "id": "idea-1498",
+      "title": "Cultos locales y parentescos en el panteón egipcio",
+      "statement": "El vídeo presenta diferencias de culto entre ciudades y organiza algunos ejemplos mediante tríadas. Los cultos, genealogías y atributos pueden variar en el tiempo y deben asignarse a un contexto ceremonial concreto.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10770, 11312)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dedicatorias e inscripciones documentan qué tríada aparece en un santuario y cuándo?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10770, 11312)",
+          "characterRange": [
+            10770,
+            11312
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1499",
+      "title": "Piedra de Rosetta y comparación entre escrituras",
+      "statement": "Academia Play usa la piedra de Rosetta para explicar el desciframiento. El British Museum documenta versiones en escritura jeroglífica, demótica y griego. Comparar nombres y patrones permitió someter a prueba valores de signos egipcios.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11515, 12100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué coincidencias hacen posible reconocer un valor fonético y dónde dejan de ser literales los paralelos entre textos?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11515, 12100)",
+          "characterRange": [
+            11515,
+            12100
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "British Museum · la piedra de Rosetta y sus tres escrituras",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22"
+        }
+      ]
+    },
+    {
+      "id": "idea-1500",
+      "title": "Valor fonético y valor semántico de los jeroglíficos",
+      "statement": "El vídeo explica que un mismo repertorio incluye signos que representan consonantes o palabras. Para entender su inventario por época hay que distinguir signos, usos, variantes gráficas y corpus conocidos.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12102, 12634)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué criterio contabiliza un signo como distinto y qué contexto permite establecer su función en un texto?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12102, 12634)",
+          "characterRange": [
+            12102,
+            12634
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "British Museum · guía para el desciframiento de jeroglíficos",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=25"
+        }
+      ]
+    },
+    {
+      "id": "idea-1501",
+      "title": "Representación piramidal de la sociedad y categorías laborales",
+      "statement": "El vídeo ordena grupos sociales en una jerarquía didáctica. Las competencias de sacerdotes y escribas cambian según el caso y la documentación sobre Egipto distingue distintas restricciones y obligaciones laborales.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F40",
+        "title": "El Antiguo Egipto en 13 minutos",
+        "author": "Academia Play",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12635, 13530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estatutos y obligaciones aparecen en documentos fechados y cuáles quedan comprimidos por el esquema?",
+      "evidence": [
+        {
+          "sourceId": "F40",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12635, 13530)",
+          "characterRange": [
+            12635,
+            13530
+          ],
+          "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Research Encyclopedia · esclavitud y formas de coerción laboral en Egipto faraónico y helenístico",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553474494"
         }
       ]
     }
@@ -89254,6 +89946,150 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Un proyecto falsable aclara cómo registrar la evidencia incluso cuando falla el resultado previsto.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2304",
+      "from": "idea-1486",
+      "to": "idea-1366",
+      "kind": "relaciona",
+      "note": "La periodización explicita el criterio usado para ordenar cambios regionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2305",
+      "from": "idea-1487",
+      "to": "idea-1392",
+      "kind": "precisa",
+      "note": "Las estaciones y el calendario organizan actividades vinculadas al ciclo del agua.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2306",
+      "from": "idea-1488",
+      "to": "idea-1411",
+      "kind": "relaciona",
+      "note": "El suministro a Guiza es un caso documentado dentro de un sistema más amplio de circulación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2307",
+      "from": "idea-1489",
+      "to": "idea-1486",
+      "kind": "ejemplifica",
+      "note": "Un inicio convencional puede condensar un proceso de más larga duración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2308",
+      "from": "idea-1490",
+      "to": "idea-1486",
+      "kind": "precisa",
+      "note": "Un periodo político puede contener cambios en la localización del poder.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2309",
+      "from": "idea-1491",
+      "to": "idea-1489",
+      "kind": "relaciona",
+      "note": "Los cambios políticos requieren distinguir un episodio narrado de un proceso documentado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2310",
+      "from": "idea-1492",
+      "to": "idea-1491",
+      "kind": "matiza",
+      "note": "El intercambio material y la sustitución de una dinastía siguen cronologías que pueden solaparse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2311",
+      "from": "idea-1493",
+      "to": "idea-1480",
+      "kind": "relaciona",
+      "note": "El conjunto incluye dos recintos y la interpretación solar debe especificar cuál se mide.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2312",
+      "from": "idea-1494",
+      "to": "idea-1463",
+      "kind": "relaciona",
+      "note": "Las inscripciones reales adquieren sentido al distinguir su función de documentos independientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2313",
+      "from": "idea-1495",
+      "to": "idea-1490",
+      "kind": "matiza",
+      "note": "La estabilidad política de un reino y la continuidad cultural no son una misma variable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2314",
+      "from": "idea-1496",
+      "to": "idea-1486",
+      "kind": "ejemplifica",
+      "note": "La fecha del final de un periodo depende del acontecimiento que se usa como referencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2315",
+      "from": "idea-1497",
+      "to": "idea-1484",
+      "kind": "relaciona",
+      "note": "El ajuar y los textos permiten estudiar distintas dimensiones de la continuidad del difunto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2316",
+      "from": "idea-1498",
+      "to": "idea-1398",
+      "kind": "relaciona",
+      "note": "La distribución local de cultos ayuda a identificar cómo una institución articulaba su autoridad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2317",
+      "from": "idea-1499",
+      "to": "idea-1494",
+      "kind": "relaciona",
+      "note": "Dos tradiciones de escritura permiten comprobar la correspondencia documental.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2318",
+      "from": "idea-1500",
+      "to": "idea-1499",
+      "kind": "precisa",
+      "note": "El desciframiento exige decidir qué función cumple cada signo en su contexto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2319",
+      "from": "idea-1501",
+      "to": "idea-1437",
+      "kind": "matiza",
+      "note": "Una jerarquía general no resuelve el estatus concreto de un grupo de trabajadores.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -91842,6 +92678,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 249.150 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y los rangos comienzan en el inicio del archivo. Las fichas atribuyen las interpretaciones a los interlocutores y enlazan referencias documentales para los contrastes indicados. Sigue pendiente el cotejo audiovisual."
+    },
+    "F40": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "cd491d21c6003b281a0242056115ed5626ed4e22086201a3c47affa3b8555368",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 13530,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 2700,
+          "sha256": "8e2e24c68f8b49ba2ac4963291abfe5cec2543cb48440164acf755f9a47f21df",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Presentación del esquema, Alto y Bajo Egipto, periodización, crecidas, agricultura y circulación fluvial."
+        },
+        {
+          "start": 2700,
+          "end": 5400,
+          "sha256": "4c79e8265495531a6b6ebf59140a5c49a5fd878842954a7424388ea492f0a6c7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Periodo arcaico, Narmer, Reino Antiguo, descentralización, reunificación y ascenso hicso."
+        },
+        {
+          "start": 5400,
+          "end": 8100,
+          "sha256": "e5bdb63b3cea93dbf0def7cd021435ade1c97a1fe63b0d293695533bbbea777e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Reino Nuevo, reformas de Amarna, Tutankamón, monumentos ramésidas, batalla y tratado de Cadés."
+        },
+        {
+          "start": 8100,
+          "end": 10800,
+          "sha256": "2f148f98ff9ba7e78c56f378621774c1caa8af3c671654cd2b37a8afb1bbf17b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Dinastías tardías, Accio y anexión, culto funerario, arquitectura piramidal y momificación."
+        },
+        {
+          "start": 10800,
+          "end": 13530,
+          "sha256": "783f78b12ca2c90464e3dab86e10e66a1ae3471c1520edb14416597bbe5199fb",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Panteón, cultos locales, desciframiento, valores de signos y esquema social."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 13.530 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan la periodización, las atribuciones y otras afirmaciones concretas del vídeo. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
