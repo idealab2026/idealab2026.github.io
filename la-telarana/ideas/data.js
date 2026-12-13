@@ -31642,6 +31642,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15350, 17750)",
+          "characterRange": [
+            15350,
+            17750
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo discute la relación que el narrador atribuye a la historia de un asentamiento y a los derechos territoriales actuales."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -33413,6 +33426,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        },
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [82150, 84800)",
+          "characterRange": [
+            82150,
+            84800
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión mezcla reconocimiento internacional, gobernanza territorial y juicios sobre actores que las fichas separan."
         }
       ],
       "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -70600,6 +70626,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [72960, 74710)",
+          "characterRange": [
+            72960,
+            74710
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo alude a compromisos de Gran Bretaña sobre el futuro político regional que se contrastan con los documentos del periodo."
         }
       ],
       "documentaryReferences": [
@@ -90345,6 +90384,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [49820, 51990)",
+          "characterRange": [
+            49820,
+            51990
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje destaca el papel de tradiciones y variación lingüística al describir la diáspora judía."
         }
       ]
     },
@@ -91467,6 +91519,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29600, 30800)",
+          "characterRange": [
+            29600,
+            30800
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El narrador contrasta la tradición del Éxodo y la expulsión documentada de los hicsos, vinculándolas de forma hipotética."
         }
       ],
       "documentaryReferences": [
@@ -91781,6 +91846,1520 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Jan Assmann · From Akhenaten to Moses: Ancient Egypt and Religious Change",
           "url": "https://academic.oup.com/cairo-scholarship-online/book/13404"
+        }
+      ]
+    },
+    {
+      "id": "idea-2078",
+      "title": "Alcance de antisemitismo frente a una categoría lingüística",
+      "statement": "El narrador razona sobre la palabra a partir de las lenguas semíticas. En su uso histórico, antisemitismo designa el prejuicio y la hostilidad contra los judíos. La clasificación lingüística de una lengua describe otro fenómeno.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1870, 2440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentan la historia del término y los usos institucionales en relación con el sentido que le da el vídeo?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1870, 2440)",
+          "characterRange": [
+            1870,
+            2440
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · antisemitismo y su historia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism"
+        }
+      ]
+    },
+    {
+      "id": "idea-2079",
+      "title": "Estatus de Palestina en la ONU y administración de Gaza",
+      "statement": "La apertura usa un argumento sobre quién gobierna Gaza para negar la existencia de Palestina. En 2012 la Asamblea General le otorgó la condición de Estado observador no miembro. Estatus internacional, control sobre el terreno y representación política son variables diferentes.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2430, 2850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condición fija cada resolución y qué actores realizan funciones de gobierno en un lugar y periodo concretos?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2430, 2850)",
+          "characterRange": [
+            2430,
+            2850
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Asamblea General de la ONU · resolución 67/19 sobre la condición de Palestina en Naciones Unidas",
+          "url": "https://mandates.un.org/mandate/A/RES/67/19"
+        },
+        {
+          "label": "Naciones Unidas · cronología de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2080",
+      "title": "Variación genética y uso de categorías raciales",
+      "statement": "El narrador cuestiona una división biológica de la humanidad en razas y usa una cifra general de similitud. Los marcos de investigación genómica distinguen variación, ascendencia, autodefinición y categorías sociales, cuya utilidad depende de la pregunta.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2820, 4950)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué clase de variación se mide y para qué fines sirve un descriptor de población específico?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2820, 4950)",
+          "characterRange": [
+            2820,
+            4950
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National Human Genome Research Institute · uso de descriptores de población en genómica",
+          "url": "https://www.genome.gov/about-genomics/policy-issues/population-descriptors-in-genomics"
+        }
+      ]
+    },
+    {
+      "id": "idea-2081",
+      "title": "Lengua compartida y criterios políticos de nacionalidad",
+      "statement": "El vídeo sostiene que la lengua se aprende y describe nacionalismos que la usaron como criterio de unión. El paso de compartir una lengua a formar una nación depende de instituciones y opciones históricas cuyo examen debe ser regional.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5020, 6810)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué políticas escolares, de ciudadanía y de estandarización lingüística respaldan la interpretación para casos concretos?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5020, 6810)",
+          "characterRange": [
+            5020,
+            6810
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2082",
+      "title": "Relatos compartidos e identificación a distancia",
+      "statement": "El narrador recurre a prácticas rituales y lecturas para explicar continuidad colectiva en comunidades dispersas. El mantenimiento de lazos admite diferencias de lengua, práctica y coyuntura de asentamiento.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8580, 10350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas conservan vínculos comunes y cuáles se documentan solo en ciertas comunidades o épocas?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8580, 10350)",
+          "characterRange": [
+            8580,
+            10350
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cambridge History of Judaism · diáspora judía en el periodo romano anterior a 70 d. C.",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/diaspora-in-the-roman-period-before-ce-70/AD1E5333322627A5BD5063DB966A0813"
+        }
+      ]
+    },
+    {
+      "id": "idea-2083",
+      "title": "Distinción colectiva y construcción de antagonismo",
+      "statement": "El narrador interpreta el antagonismo como parte de la consolidación de algunas identidades nacionales o religiosas y luego generaliza esa lectura. Distinguir autodefinición, contraste y hostilidad permite comparar cuándo un relato convierte a otra comunidad en enemigo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9790, 12150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué casos de pertenencia se sostienen con prácticas compartidas y cuáles recurren a una narrativa de hostilidad?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9790, 12150)",
+          "characterRange": [
+            9790,
+            12150
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2084",
+      "title": "Responsabilidad individual y encuadre mediático comparado",
+      "statement": "El vídeo contrasta tratamientos mediáticos que atribuyen violencia a una persona o a una religión. Evaluar ese contraste exige un corpus, criterios constantes sobre motivación y una comparación de casos con fuentes equivalentes.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12400, 14180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Con qué frecuencia se identifica la motivación política o religiosa y cómo varía con la fuente y el contexto?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12400, 14180)",
+          "characterRange": [
+            12400,
+            14180
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2085",
+      "title": "Movilidad histórica y categorías contemporáneas de derechos",
+      "statement": "El vídeo apela a migraciones antiguas para negar la categoría de pueblos indígenas y cualquier derecho histórico. Los marcos de la ONU tratan la condición indígena mediante autoidentificación y contextos históricos y políticos. Titularidad jurídica y antigüedad de un asentamiento son preguntas diferentes.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15280, 17490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué normas y hechos se utilizan para evaluar un derecho concreto, y qué función puede tener en esa evaluación la historia del territorio?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15280, 17490)",
+          "characterRange": [
+            15280,
+            17490
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Asamblea General de la ONU · Declaración sobre los Derechos de los Pueblos Indígenas",
+          "url": "https://mandates.un.org/mandate/A/RES/61/295"
+        }
+      ]
+    },
+    {
+      "id": "idea-2086",
+      "title": "Valor del corredor levantino y prueba de una decisión estatal",
+      "statement": "El narrador enfatiza las rutas y recursos de Oriente Medio y los usa para explicar decisiones de potencias en etapas muy distintas. Una misma posición geográfica ofrece incentivos, pero las decisiones requieren identificar actores, agenda, archivos y alternativas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18970, 21430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos separan intereses comerciales, seguridad y presión política en cada caso fechado?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18970, 21430)",
+          "characterRange": [
+            18970,
+            21430
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · texto del Mandato de la Sociedad de Naciones para Palestina",
+          "url": "https://www.un.org/unispal/document/auto-insert-176218/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2087",
+      "title": "Abraham como patriarca y consistencia del dato textual",
+      "statement": "La pieza atribuye a Abraham una edad de novecientos años para ilustrar el carácter simbólico de las genealogías. Génesis 25 le atribuye 175. El contraste separa el dato textual, su interpretación y la posibilidad de ubicar un personaje.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21860, 23750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué edad y procedencia da cada pasaje y qué permitiría contrastar de forma independiente su contexto?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21860, 23750)",
+          "characterRange": [
+            21860,
+            23750
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Génesis 25",
+          "url": "https://www.sefaria.org/Genesis.25"
+        }
+      ]
+    },
+    {
+      "id": "idea-2088",
+      "title": "Isaac e Ismael en tradiciones de parentesco religioso",
+      "statement": "El vídeo contrasta interpretaciones vinculadas a la identidad de un hijo en el sacrificio. Génesis 22 identifica a Isaac; el pasaje coránico de la prueba no nombra expresamente al hijo. Las genealogías religiosas operan con un alcance distinto al de un censo de descendencia.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [24130, 26800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué nombres da cada texto y cuándo aparecen identificaciones concretas en sus tradiciones interpretativas?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [24130, 26800)",
+          "characterRange": [
+            24130,
+            26800
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Génesis 22",
+          "url": "https://www.sefaria.org/Genesis.22"
+        },
+        {
+          "label": "Corán 37.102 · texto árabe y traducciones",
+          "url": "https://quran.com/37/102"
+        }
+      ]
+    },
+    {
+      "id": "idea-2089",
+      "title": "Hicsos, relatos de liberación y cronología bíblica",
+      "statement": "El vídeo asocia el Éxodo a la expulsión documentada de los hicsos y propone fechas de partida para poblaciones diferentes. Excavar Avaris y documentar el poder hicso permite comprobar ese proceso; la relación con versiones del Éxodo requiere otro tipo de evidencia.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29310, 31720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conexión documental permitiría pasar de paralelo entre episodios a una hipótesis de transmisión verificable?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29310, 31720)",
+          "characterRange": [
+            29310,
+            31720
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Arqueológico Austriaco · Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        }
+      ]
+    },
+    {
+      "id": "idea-2090",
+      "title": "Categorías lingüísticas, gentilicios y pueblos identificados",
+      "statement": "El vídeo distingue lenguas semíticas, gentilicio de Judá y pertenencia vinculada a Israel. Mezcla después esas distinciones con generalizaciones sobre ascendencia actual. Los términos deben fecharse según quién los usa y el grupo o región que designan.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31910, 33820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué expresiones aparecen en inscripciones, textos posteriores y usos actuales y cuáles se refieren a idioma o a pertenencia?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31910, 33820)",
+          "characterRange": [
+            31910,
+            33820
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2091",
+      "title": "Control egipcio de partes de Canaán y escala de la reconstrucción",
+      "statement": "El narrador objeta que salir hacia Canaán no habría supuesto escapar automáticamente del poder egipcio. Los testimonios de dominación imperial describen grados distintos de control según lugares y periodos y no resuelven por sí solos la interpretación del Éxodo.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [34400, 36850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué zonas y fechas documentan las cartas y campañas y cuál era la capacidad de control fuera de los centros principales?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [34400, 36850)",
+          "characterRange": [
+            34400,
+            36850
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · las cartas de Amarna",
+          "url": "https://www.metmuseum.org/essays/the-amarna-letters"
+        }
+      ]
+    },
+    {
+      "id": "idea-2092",
+      "title": "Filisteos de Ascalón y alcance geográfico del ADN antiguo",
+      "statement": "El narrador identifica a los filisteos con una ola indoeuropea uniforme. Un estudio de restos de Ascalón encuentra al comienzo de la Edad del Hierro una señal de ascendencia vinculada al sur de Europa que se diluye en muestras posteriores. El hallazgo tiene una resolución distinta de una identificación lingüística o nacional contemporánea.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [37900, 40080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestran los diez individuos estudiados y qué nuevas muestras permitirían evaluar otras ciudades y periodos?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [37900, 40080)",
+          "characterRange": [
+            37900,
+            40080
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Feldman y colaboradores · ADN antiguo en Ascalón al inicio de la Edad del Hierro",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6609216/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2093",
+      "title": "Reinos de Israel y Judá y resolución de la cronología política",
+      "statement": "El vídeo narra una monarquía unida y su división con fechas precisas procedentes de una reconstrucción de textos. Inscripciones, registros asirios y estratigrafía permiten contrastar algunos hitos y dejan abierto el alcance de la monarquía que la tradición atribuye a David y Salomón.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [40340, 42690)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prueba independiente sostiene la existencia de cada reino y qué información queda ligada a la interpretación del texto?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [40340, 42690)",
+          "characterRange": [
+            40340,
+            42690
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología del Mediterráneo oriental y Siria entre 1000 a. C. y 1 d. C.",
+          "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/04/wae.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2094",
+      "title": "Monoteísmo, influencia persa y posibilidad de transmisión",
+      "statement": "El narrador propone que el contacto con Persia consolidó creencias judías e influyó en figuras como los ángeles o el mesías. Para identificar una transferencia se requieren corpus fechados, contactos documentados y distinción entre prácticas y doctrinas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [41700, 45200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos permiten datar primero las creencias en cada contexto y qué paralelos siguen siendo compatibles con desarrollo independiente?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41700, 45200)",
+          "characterRange": [
+            41700,
+            45200
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2095",
+      "title": "Conquistas asiria y babilónica y retorno bajo dominio persa",
+      "statement": "El vídeo encadena la caída de Samaria, la conquista de Jerusalén y las políticas persas posteriores. Samaria cae a fines del siglo VIII a. C., Jerusalén en 587 o 586 a. C., y Ciro toma Babilonia en 539 a. C. Estos cambios no tienen el mismo alcance para cada población deportada.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [42680, 44400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentación identifica deportados, poblaciones que permanecieron y decisiones sobre retorno o culto?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [42680, 44400)",
+          "characterRange": [
+            42680,
+            44400
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología del Mediterráneo oriental y Siria entre 1000 a. C. y 1 d. C.",
+          "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/04/wae.html"
+        },
+        {
+          "label": "Metropolitan Museum of Art · Ciro y la diáspora de Judea",
+          "url": "https://www.metmuseum.org/es/perspectives/cyrus-and-the-judean-diaspora"
+        }
+      ]
+    },
+    {
+      "id": "idea-2096",
+      "title": "Revuelta macabea, memoria litúrgica y dinastía asmonea",
+      "statement": "La narración relaciona medidas de Antíoco IV, la revuelta y Janucá con el establecimiento de poder asmoneo. La rededicación del templo y la consolidación política son hitos que se deben fechar por separado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [46370, 48020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué episodio conmemora la fiesta y qué pruebas permiten fechar la autonomía asmonea posterior?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [46370, 48020)",
+          "characterRange": [
+            46370,
+            48020
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Primer libro de los Macabeos, capítulo 4 · texto y notas",
+          "url": "https://bible.usccb.org/bible/1maccabees/4"
+        }
+      ]
+    },
+    {
+      "id": "idea-2097",
+      "title": "Dominio romano en Judea y secuencia de cambios institucionales",
+      "statement": "El relato aproxima la entrada en la órbita romana al principado de Augusto y al comienzo de las guerras. La intervención de Pompeyo en 63 a. C., la provincialización de Judea en 6 d. C. y la revuelta que comienza en 66 d. C. son momentos distintos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [47700, 50100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia en atribuciones y administración en cada transición y qué recuerda la tradición del periodo posterior?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [47700, 50100)",
+          "characterRange": [
+            47700,
+            50100
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Israel Museum · arqueología de Israel y periodos de su colección",
+          "url": "https://www.imj.org.il/en/node/130"
+        },
+        {
+          "label": "Jodi Magness, Cambridge University Press · Jerusalén bajo Adriano",
+          "url": "https://www.cambridge.org/core/books/archaeology-of-the-holy-land/aelia-capitolina-hadrianic-jerusalem-135-to-ca-300-ce/05246FF68BBC47061F8F81F7BAADD4D8"
+        }
+      ]
+    },
+    {
+      "id": "idea-2098",
+      "title": "Diáspora judía anterior al año 70 y desplazamientos posteriores",
+      "statement": "El vídeo concentra la diáspora en la caída de Jerusalén. Hay comunidades judías documentadas fuera de Judea antes de 70 d. C. y desplazamientos posteriores a los conflictos. La destrucción del templo es un hito de consecuencias propias.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [49560, 52560)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comunidades se documentan antes de las guerras y qué cambios se pueden atribuir a la derrota de los años 70 o 135?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [49560, 52560)",
+          "characterRange": [
+            49560,
+            52560
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cambridge History of Judaism · diáspora judía en el periodo romano anterior a 70 d. C.",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/diaspora-in-the-roman-period-before-ce-70/AD1E5333322627A5BD5063DB966A0813"
+        },
+        {
+          "label": "Jodi Magness, Cambridge University Press · Jerusalén bajo Adriano",
+          "url": "https://www.cambridge.org/core/books/archaeology-of-the-holy-land/aelia-capitolina-hadrianic-jerusalem-135-to-ca-300-ce/05246FF68BBC47061F8F81F7BAADD4D8"
+        }
+      ]
+    },
+    {
+      "id": "idea-2099",
+      "title": "Aelia Capitolina, Siria Palestina y testimonios anteriores de un topónimo",
+      "statement": "El narrador atribuye al año 70 el cambio de nombre urbano y provincial. Aelia Capitolina pertenece a la reorganización bajo Adriano en el siglo II, y el topónimo de Palestina ya aparece en Heródoto. La motivación del nombre provincial requiere pruebas adicionales.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [52120, 54450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fecha respalda cada nombre, qué área designa y quién atribuye un propósito a su uso administrativo?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [52120, 54450)",
+          "characterRange": [
+            52120,
+            54450
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Jodi Magness, Cambridge University Press · Jerusalén bajo Adriano",
+          "url": "https://www.cambridge.org/core/books/archaeology-of-the-holy-land/aelia-capitolina-hadrianic-jerusalem-135-to-ca-300-ce/05246FF68BBC47061F8F81F7BAADD4D8"
+        },
+        {
+          "label": "Ad Fontes Library · Heródoto, Historias, III.5",
+          "url": "https://adfonteslibrary.org/work-herodotus-histories-3-9"
+        }
+      ]
+    },
+    {
+      "id": "idea-2100",
+      "title": "Primer Templo y recintos del Segundo Templo",
+      "statement": "La charla atribuye al templo de Salomón configuraciones y usos de periodos posteriores. Las fuentes sobre el santuario herodiano y sus recintos pertenecen al Segundo Templo; las tradiciones sobre Salomón y su arquitectura son de otra clase.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [54750, 56600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estructuras y usos pueden asociarse a cada fase y qué fuente los describe?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [54750, 56600)",
+          "characterRange": [
+            54750,
+            56600
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Jodi Magness, Cambridge University Press · Jerusalén bajo Adriano",
+          "url": "https://www.cambridge.org/core/books/archaeology-of-the-holy-land/aelia-capitolina-hadrianic-jerusalem-135-to-ca-300-ce/05246FF68BBC47061F8F81F7BAADD4D8"
+        }
+      ]
+    },
+    {
+      "id": "idea-2101",
+      "title": "Identidad palestina y métodos para seguir su formación histórica",
+      "statement": "El narrador califica de invención reciente la identidad palestina. La investigación de Rashid Khalidi estudia formación de identidades locales y nacionales con fuentes del periodo otomano tardío y del Mandato. La fecha en que se articula políticamente una identidad no determina la existencia de las personas que la adoptan.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [57320, 59240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestran periódicos, asociaciones y documentos regionales sobre nombres y formas de pertenencia en cada década?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [57320, 59240)",
+          "characterRange": [
+            57320,
+            59240
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Rashid Khalidi, Columbia University Press · Palestinian Identity",
+          "url": "https://cup.columbia.edu/book/palestinian-identity/9780231150750/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2102",
+      "title": "Conquista islámica y cambio gradual de lengua y religión",
+      "statement": "El vídeo trata la conquista de la región y el paso al islam como un proceso casi inmediato y uniforme. Distinguir conquista, administración, adopción del árabe y conversiones permite seguir cronologías y continuidades comunitarias.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [60120, 63190)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios documentan la moneda, las inscripciones y los textos administrativos y cuáles se observan durante varias generaciones?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [60120, 63190)",
+          "characterRange": [
+            60120,
+            63190
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "British Academy Scholarship Online · crisis y transición de Jerusalén bajo Roma, Bizancio, el islam y las cruzadas",
+          "url": "https://academic.oup.com/british-academy-scholarship-online/book/37146/chapter-abstract/323589209"
+        }
+      ]
+    },
+    {
+      "id": "idea-2103",
+      "title": "Ciudad Vieja de Jerusalén y estratos urbanos diferenciados",
+      "statement": "El vídeo atribuye la ciudad visible a construcciones árabes posteriores a la conquista. En la ciudad se conservan estratos y monumentos de épocas diferentes, y sus murallas actuales tienen una fase otomana.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [62970, 64740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes identifican la fecha de cada edificio, recinto y reconfiguración urbana?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [62970, 64740)",
+          "characterRange": [
+            62970,
+            64740
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Ciudad Vieja de Jerusalén y sus murallas",
+          "url": "https://whc.unesco.org/en/list/148"
+        },
+        {
+          "label": "British Academy Scholarship Online · crisis y transición de Jerusalén bajo Roma, Bizancio, el islam y las cruzadas",
+          "url": "https://academic.oup.com/british-academy-scholarship-online/book/37146/chapter-abstract/323589209"
+        }
+      ]
+    },
+    {
+      "id": "idea-2104",
+      "title": "Conquista de Constantinopla y comienzo del dominio otomano en Palestina",
+      "statement": "La pieza cuenta cinco siglos de gobierno regional a partir de 1453. Constantinopla fue tomada en 1453, mientras la incorporación otomana de Palestina se produjo en las campañas de 1516–1517.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [64720, 67000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué campañas, documentos de administración o monedas fechan la transición en los distintos territorios?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [64720, 67000)",
+          "characterRange": [
+            64720,
+            67000
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Institute for Palestine Studies · cronología de Palestina bajo dominio otomano",
+          "url": "https://www.palquest.org/en/overallchronology?nid=31097&synopses%5B0%5D=31097"
+        }
+      ]
+    },
+    {
+      "id": "idea-2105",
+      "title": "Estimaciones de población y comparabilidad territorial antes del Mandato",
+      "statement": "El vídeo reconoce que ofrece estimaciones de 1914. Antes de sumarlas conviene comprobar si las unidades se solapan, como Polonia y el Imperio ruso en parte del periodo, y qué se contabiliza como pertenencia religiosa y residencia.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [66710, 69040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué censos y divisiones territoriales permiten comparar población y pertenencia con un denominador estable?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [66710, 69040)",
+          "characterRange": [
+            66710,
+            69040
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Informe británico de 1922 a la Sociedad de Naciones · reproducción de la Universidad de Emory",
+          "url": "https://ismi.emory.edu/resources/primary-source-docs/1922report.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "idea-2106",
+      "title": "Continuidad imperial y alcance de la afirmación de estabilidad",
+      "statement": "El narrador presenta el dominio otomano como un periodo sin conflictos y explica los posteriores por el reparto imperial. Los cambios administrativos y conflictos documentados durante ese dominio permiten evaluar la generalización antes de comparar periodos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [70750, 72350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué desórdenes locales, reformas o intervenciones extranjeras deben contar al evaluar estabilidad en un periodo largo?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70750, 72350)",
+          "characterRange": [
+            70750,
+            72350
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Institute for Palestine Studies · cronología de Palestina bajo dominio otomano",
+          "url": "https://www.palquest.org/en/overallchronology?nid=31097&synopses%5B0%5D=31097"
+        }
+      ]
+    },
+    {
+      "id": "idea-2107",
+      "title": "Compromisos británicos y pluralidad de proyectos en el Levante",
+      "statement": "El narrador relaciona negociaciones con dirigentes árabes, planes de reparto y apoyo británico al sionismo. La correspondencia, los acuerdos de guerra y el Mandato tienen firmantes, fechas y alcances territoriales diferentes.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [72860, 76380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ofrece cada documento, a quién y con qué salvedades territoriales?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [72860, 76380)",
+          "characterRange": [
+            72860,
+            76380
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · texto del Mandato de la Sociedad de Naciones para Palestina",
+          "url": "https://www.un.org/unispal/document/auto-insert-176218/"
+        },
+        {
+          "label": "Naciones Unidas · cronología de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2108",
+      "title": "Vigencia del Mandato y secuencia entre partición y guerra",
+      "statement": "La narración da fechas distintas para el final del Mandato. La historia de la ONU distingue aprobación por la Sociedad de Naciones en 1922, recomendación de partición en 1947 y fin del Mandato en mayo de 1948.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [76800, 78990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué territorio regulaba cada instrumento y qué ocurrió entre su aprobación formal y su aplicación?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [76800, 78990)",
+          "characterRange": [
+            76800,
+            78990
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · cronología de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        },
+        {
+          "label": "Naciones Unidas · anexos y mapas del comité especial de 1947",
+          "url": "https://www.un.org/unispal/document/auto-insert-186346/"
+        },
+        {
+          "label": "Naciones Unidas · texto del Mandato de la Sociedad de Naciones para Palestina",
+          "url": "https://www.un.org/unispal/document/auto-insert-176218/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2109",
+      "title": "Desplazamiento palestino en 1948 y categorías de recuento",
+      "statement": "La pieza emplea una cifra única de desplazados y un relato abreviado de guerra y expulsión. Los expedientes históricos distinguen fechas, lugares de origen y medios de desplazamiento, y distintas instituciones usan fechas de corte y cifras distintas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [78700, 81310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué territorios, periodos y categorías de refugiado usa cada registro y dónde sitúa los desplazamientos?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [78700, 81310)",
+          "characterRange": [
+            78700,
+            81310
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · cronología de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        },
+        {
+          "label": "Naciones Unidas · cronología de refugiados palestinos",
+          "url": "https://www.un.org/unispal/document/auto-insert-199544/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2110",
+      "title": "Retorno de refugiados y formulación de la resolución 194",
+      "statement": "El narrador alude de manera general al derecho de retorno. La resolución 194 aborda el retorno en determinadas condiciones y la compensación, con un texto que permite distinguir lo expresamente recomendado de las interpretaciones jurídicas posteriores.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [79800, 80980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dispone el párrafo 11 y qué decisiones posteriores permiten seguir su aplicación y sus interpretaciones?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [79800, 80980)",
+          "characterRange": [
+            79800,
+            80980
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión de Conciliación de la ONU · texto e implicaciones del párrafo 11 de la resolución 194",
+          "url": "https://www.un.org/unispal/document/auto-insert-211863/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2111",
+      "title": "Posición común de la Unión Europea y decisiones nacionales de reconocimiento",
+      "statement": "El narrador interpreta Lisboa como obligación de reconocimiento uniforme. El Parlamento Europeo ha tratado el reconocimiento como decisión de los Estados miembros, y los actos diplomáticos nacionales permiten observar fechas diferentes.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [81280, 82370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué materias regula el Tratado y qué efectos atribuye la documentación parlamentaria a una decisión de reconocimiento?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [81280, 82370)",
+          "characterRange": [
+            81280,
+            82370
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parlamento Europeo · resolución sobre el reconocimiento de Palestina de 17 de diciembre de 2014",
+          "url": "https://www.europarl.europa.eu/cmsdata/121961/Resolution%20of%2017%20December%202014%20%28EN%29.pdf#page=1"
+        },
+        {
+          "label": "Ministerio francés de Asuntos Exteriores · reconocimiento del Estado de Palestina",
+          "url": "https://www.diplomatie.gouv.fr/en/the-ministry-in-action/action-for-peace-and-respect-for-human-rights/security-disarmament-and-non-proliferation/crises-and-conflicts/understanding-france-s-recognition-of-the-state-of-palestine"
+        }
+      ]
+    },
+    {
+      "id": "idea-2112",
+      "title": "Proclamación de 1988, condición de observador y reconocimiento francés",
+      "statement": "La pieza pregunta quién ha proclamado un Estado palestino y presenta el reconocimiento francés como futuro. La Asamblea General tomó nota de la proclamación de 1988; el reconocimiento francés de septiembre de 2025 y el estatus otorgado en 2012 son actos diferentes.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [81610, 82650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué efecto tiene cada acto y qué autoridad lo adoptó en cada fecha?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [81610, 82650)",
+          "characterRange": [
+            81610,
+            82650
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Asamblea General de la ONU · resolución 43/177 de 1988",
+          "url": "https://digitallibrary.un.org/record/53922?ln=en"
+        },
+        {
+          "label": "Asamblea General de la ONU · resolución 67/19 sobre la condición de Palestina en Naciones Unidas",
+          "url": "https://mandates.un.org/mandate/A/RES/67/19"
+        },
+        {
+          "label": "Ministerio francés de Asuntos Exteriores · reconocimiento del Estado de Palestina",
+          "url": "https://www.diplomatie.gouv.fr/en/the-ministry-in-action/action-for-peace-and-respect-for-human-rights/security-disarmament-and-non-proliferation/crises-and-conflicts/understanding-france-s-recognition-of-the-state-of-palestine"
+        }
+      ]
+    },
+    {
+      "id": "idea-2113",
+      "title": "Reconocimiento del Estado palestino y trato jurídico de Hamás",
+      "statement": "La entrevista identifica reconocimiento de Palestina con reconocimiento de Hamás a partir del control de facto que ejercía en Gaza. Francia distingue su reconocimiento de las condiciones de gobernanza y la Unión Europea mantiene un régimen de medidas contra acciones violentas de Hamás.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [82620, 84970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actores identifican los distintos actos y qué competencia o medida regula cada uno?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [82620, 84970)",
+          "characterRange": [
+            82620,
+            84970
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio francés de Asuntos Exteriores · reconocimiento del Estado de Palestina",
+          "url": "https://www.diplomatie.gouv.fr/en/the-ministry-in-action/action-for-peace-and-respect-for-human-rights/security-disarmament-and-non-proliferation/crises-and-conflicts/understanding-france-s-recognition-of-the-state-of-palestine"
+        },
+        {
+          "label": "Consejo de la Unión Europea · decisión 2024/385 sobre medidas relativas a Hamás y la Yihad Islámica Palestina",
+          "url": "https://eur-lex.europa.eu/eli/dec/2024/385"
+        }
+      ]
+    },
+    {
+      "id": "idea-2114",
+      "title": "Calificación jurídica de hechos en Gaza y fases de un procedimiento",
+      "statement": "El narrador utiliza una calificación de genocidio como conclusión propia. El expediente de la Corte Internacional de Justicia permite distinguir alegaciones, providencias sobre medidas provisionales y eventuales decisiones sobre el fondo de la Convención.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [83520, 85010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pregunta resolvió cada providencia, en qué fecha y qué cuestiones quedaron para otras fases?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [83520, 85010)",
+          "characterRange": [
+            83520,
+            85010
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Corte Internacional de Justicia · expediente 192 sobre la Convención contra el Genocidio en la Franja de Gaza",
+          "url": "https://www.icj-cij.org/case/192"
+        }
+      ]
+    },
+    {
+      "id": "idea-2115",
+      "title": "Mapas de 1947, territorios ocupados y administración posterior",
+      "statement": "El vídeo discute mapas que muestran superficies a lo largo del tiempo como si midieran la misma cosa. La recomendación de partición de 1947, el trazado de líneas de armisticio y la ocupación desde 1967 representan situaciones jurídicas e históricas distintas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [85260, 87380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fecha, autoridad, fronteras y categorías espacializa la leyenda de cada mapa?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [85260, 87380)",
+          "characterRange": [
+            85260,
+            87380
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · anexos y mapas del comité especial de 1947",
+          "url": "https://www.un.org/unispal/document/auto-insert-186346/"
+        },
+        {
+          "label": "Naciones Unidas · cronología de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        },
+        {
+          "label": "Corte Internacional de Justicia · opinión consultiva sobre el territorio palestino ocupado",
+          "url": "https://www.icj-cij.org/case/186"
+        }
+      ]
+    },
+    {
+      "id": "idea-2116",
+      "title": "Derechos de civiles y atribuciones colectivas de conflicto",
+      "statement": "El cierre pide evitar la deshumanización de judíos y palestinos. El argumento sobre dignidad civil puede distinguirse de generalizaciones sobre opiniones de la población, la educación recibida o la voluntad política de cada persona.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F56",
+        "title": "Judíos y Palestinos: raíces de un conflicto eterno",
+        "author": "Juan Miguel Zunzunegui",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [87400, 89320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonios permiten describir actitudes de grupos concretos sin perder de vista deberes hacia civiles?",
+      "evidence": [
+        {
+          "sourceId": "F56",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [87400, 89320)",
+          "characterRange": [
+            87400,
+            89320
+          ],
+          "speaker": "Juan Miguel Zunzunegui",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -118272,6 +119851,357 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Para comparar tradiciones hace falta conservar la cronología y el contexto del cambio de culto egipcio.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2896",
+      "from": "idea-2078",
+      "to": "idea-2048",
+      "kind": "precisa",
+      "note": "Para interpretar un término se debe comprobar su uso histórico y a quién se aplica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2897",
+      "from": "idea-2079",
+      "to": "idea-0531",
+      "kind": "precisa",
+      "note": "Reconocer una entidad y evaluar a quienes ejercen funciones de gobierno son cuestiones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2898",
+      "from": "idea-2080",
+      "to": "idea-2032",
+      "kind": "permite_contrastar",
+      "note": "Un descriptor de ascendencia y una identidad social responden a definiciones y métodos de medida distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2899",
+      "from": "idea-2081",
+      "to": "idea-2080",
+      "kind": "precisa",
+      "note": "La lengua aprendida, la ascendencia biológica y la pertenencia jurídica son categorías distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2900",
+      "from": "idea-2082",
+      "to": "idea-2039",
+      "kind": "precisa",
+      "note": "La diáspora permite observar vínculos compartidos y variantes de procedencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2901",
+      "from": "idea-2083",
+      "to": "idea-2082",
+      "kind": "permite_contrastar",
+      "note": "Los relatos de continuidad y los relatos de antagonismo pueden tener funciones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2902",
+      "from": "idea-2084",
+      "to": "idea-2046",
+      "kind": "ejemplifica",
+      "note": "Un acto individual no aporta por sí solo evidencia de coordinación o responsabilidad colectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2903",
+      "from": "idea-2085",
+      "to": "idea-0486",
+      "kind": "precisa",
+      "note": "Una historia de asentamiento no fija por sí sola el régimen jurídico de un territorio actual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2904",
+      "from": "idea-2086",
+      "to": "idea-1529",
+      "kind": "precisa",
+      "note": "La motivación imperial debe cotejarse con el alcance literal y los destinatarios de compromisos concretos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2905",
+      "from": "idea-2087",
+      "to": "idea-2054",
+      "kind": "relaciona",
+      "note": "La caracterización de un personaje fundacional requiere distinguir el texto de un testimonio biográfico independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2906",
+      "from": "idea-2088",
+      "to": "idea-2087",
+      "kind": "precisa",
+      "note": "Un mismo conjunto de figuras fundacionales se puede examinar por oposición entre testimonios fechados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2907",
+      "from": "idea-2089",
+      "to": "idea-2069",
+      "kind": "permite_contrastar",
+      "note": "La vinculación de la expulsión con un motivo bíblico requiere justificar los pasos intermedios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2908",
+      "from": "idea-2090",
+      "to": "idea-2080",
+      "kind": "precisa",
+      "note": "No se puede proyectar una familia de lenguas como si definiera una ascendencia individual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2909",
+      "from": "idea-2091",
+      "to": "idea-2059",
+      "kind": "relaciona",
+      "note": "En Canaán se documentan relaciones con Egipto cuya escala debe localizarse en tiempo y lugar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2910",
+      "from": "idea-2092",
+      "to": "idea-2090",
+      "kind": "precisa",
+      "note": "Datos de ascendencia de un yacimiento y clasificación de una lengua tienen bases diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2911",
+      "from": "idea-2093",
+      "to": "idea-2059",
+      "kind": "precisa",
+      "note": "Una mención temprana de Israel no acredita por sí sola el alcance de una monarquía posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2912",
+      "from": "idea-2094",
+      "to": "idea-1378",
+      "kind": "ejemplifica",
+      "note": "Una comparación religiosa requiere evidencias adicionales antes de establecer influencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2913",
+      "from": "idea-2095",
+      "to": "idea-2093",
+      "kind": "precisa",
+      "note": "La cronología de dos reinos mejora al distinguir las conquistas y sus efectos por territorio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2914",
+      "from": "idea-2096",
+      "to": "idea-2095",
+      "kind": "relaciona",
+      "note": "Reconstrucción del culto y cambio de soberanía pueden seguir calendarios distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2915",
+      "from": "idea-2097",
+      "to": "idea-1610",
+      "kind": "permite_contrastar",
+      "note": "La cronología del principado en Roma no coincide por sí sola con la de cada provincia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2916",
+      "from": "idea-2098",
+      "to": "idea-2082",
+      "kind": "precisa",
+      "note": "Los lazos de comunidades dispersas deben situarse en historias de asentamiento que comenzaron en fechas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2917",
+      "from": "idea-2099",
+      "to": "idea-2098",
+      "kind": "precisa",
+      "note": "El año 70 y las medidas bajo Adriano corresponden a episodios romanos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2918",
+      "from": "idea-2100",
+      "to": "idea-2096",
+      "kind": "precisa",
+      "note": "La memoria de un templo y la documentación sobre cada fase constructiva tienen cronologías distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2919",
+      "from": "idea-2101",
+      "to": "idea-2083",
+      "kind": "ejemplifica",
+      "note": "Para examinar un relato de nacionalización conviene identificar agentes, testimonios y fechas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2920",
+      "from": "idea-2102",
+      "to": "idea-2081",
+      "kind": "relaciona",
+      "note": "La difusión de una lengua de administración no fija el momento de una conversión religiosa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2921",
+      "from": "idea-2103",
+      "to": "idea-2099",
+      "kind": "precisa",
+      "note": "La continuidad urbana y la transformación de nombres no sitúan todos los edificios en una sola fase.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2922",
+      "from": "idea-2104",
+      "to": "idea-2103",
+      "kind": "precisa",
+      "note": "Situar el periodo otomano ayuda a fechar reformas en el espacio urbano.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2923",
+      "from": "idea-2105",
+      "to": "idea-2043",
+      "kind": "relaciona",
+      "note": "Los recuentos se vuelven inconsistentes si se mezclan fronteras y categorías sin especificarlas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2924",
+      "from": "idea-2106",
+      "to": "idea-2104",
+      "kind": "precisa",
+      "note": "Para comparar conflictos bajo dos regímenes hay que fechar primero su duración y delimitar el territorio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2925",
+      "from": "idea-2107",
+      "to": "idea-1529",
+      "kind": "precisa",
+      "note": "Las promesas simultáneas requieren comparar texto, destinatario y aplicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2926",
+      "from": "idea-2108",
+      "to": "idea-2107",
+      "kind": "precisa",
+      "note": "La documentación distingue compromisos diplomáticos de poderes efectivos de un mandato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2927",
+      "from": "idea-2109",
+      "to": "idea-2108",
+      "kind": "relaciona",
+      "note": "El fin del Mandato y la guerra delimitan distintos momentos para leer las cifras de desplazamiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2928",
+      "from": "idea-2110",
+      "to": "idea-2109",
+      "kind": "precisa",
+      "note": "Conocer el desplazamiento y conocer las disposiciones sobre retorno son preguntas relacionadas con fuentes distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2929",
+      "from": "idea-2111",
+      "to": "idea-2112",
+      "kind": "precisa",
+      "note": "Reconocer a un Estado y adoptar una política europea común son actos de autoridades diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2930",
+      "from": "idea-2112",
+      "to": "idea-2079",
+      "kind": "precisa",
+      "note": "Una proclamación, una regla de participación en la ONU y un reconocimiento diplomático se documentan por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2931",
+      "from": "idea-2113",
+      "to": "idea-2112",
+      "kind": "precisa",
+      "note": "La identidad del Estado reconocido se debe separar de las organizaciones sancionadas y la autoridad efectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2932",
+      "from": "idea-2114",
+      "to": "idea-0531",
+      "kind": "precisa",
+      "note": "Una posición diplomática no sustituye la determinación jurídica sobre la conducta de los Estados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2933",
+      "from": "idea-2115",
+      "to": "idea-2108",
+      "kind": "precisa",
+      "note": "La propuesta de partición debe identificarse antes de compararla con fronteras o control posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2934",
+      "from": "idea-2116",
+      "to": "idea-2084",
+      "kind": "precisa",
+      "note": "Evitar imputación colectiva ayuda a conservar la individualidad de quienes sufren el conflicto.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -122054,6 +123984,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 52.575 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se distingue el relato del Éxodo, los contextos materiales de Egipto y Canaán y las hipótesis de transmisión. Sigue pendiente el cotejo audiovisual."
+    },
+    "F56": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "eed2c5f83e55fa02e7100f42e09dd4e14ed9189a91a380745133b53694960869",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 89321,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 14100,
+          "sha256": "99935ab7fca704eaeca1874824170b060236047a44df18ba72af2b9511ee60b4",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, marcos de identidad, variación humana, lengua, diáspora y atribuciones colectivas."
+        },
+        {
+          "start": 14100,
+          "end": 27100,
+          "sha256": "4cf7d178eaeebd6c0db54bd96c2182f5fbb9bec11062c61db4cdab24ab490def",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Disputa territorial, narración geopolítica, Abraham y genealogías religiosas."
+        },
+        {
+          "start": 27100,
+          "end": 40700,
+          "sha256": "82b3ce58866498304c80f66d753e9ca0bca813b42ff6442fe1465b6236a70dfc",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "José, Éxodo, lenguas semíticas, Canaán y filisteos."
+        },
+        {
+          "start": 40700,
+          "end": 53300,
+          "sha256": "e57a6ec9150238040d3933f682bcd10da9b9d8e0770af7bd98a2d25b5efce84a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Israel y Judá, cautiverio, Ciro, asmoneos, dominio romano y desplazamientos."
+        },
+        {
+          "start": 53300,
+          "end": 66800,
+          "sha256": "150c448e0a452e3a87c1215876d424e1f7a24b3fd49b2cae347d0bfdd74766d2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Topónimos, formación de identidades, conquista islámica, cambios urbanos y gobierno otomano."
+        },
+        {
+          "start": 66800,
+          "end": 78400,
+          "sha256": "fc2292ba135ea83c37814ee5c9c7be6587646d7c85630f2a8390a80b4954868a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Estimaciones de población, evolución imperial, proyectos nacionales y Mandato."
+        },
+        {
+          "start": 78400,
+          "end": 89321,
+          "sha256": "f4f988c3cc11368c4b98674b84a7a18d10abfc54eba374e685238085ce6507d1",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Guerra y desplazamiento, reconocimiento internacional, Gaza, lectura de mapas y reflexión final sobre civiles."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 89.321 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Las fichas atribuyen al narrador sus interpretaciones y enlazan estudios históricos, documentos de la ONU y actos de reconocimiento fechados. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
