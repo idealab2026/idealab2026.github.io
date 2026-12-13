@@ -347,6 +347,8 @@ jobs:
           test -s dist/la-telarana/ideas/index.html
           test -s dist/la-telarana/ideas/data.js
           node --check dist/la-telarana/ideas/data.js
+          cp la-telarana/ideas/data-f84-review.js dist/la-telarana/ideas/data-f84-review.js
+          node --check dist/la-telarana/ideas/data-f84-review.js
           cp la-telarana/one-note-seed.js dist/la-telarana/one-note-seed.js
           cp la-telarana/podcast-vaquero-150.js dist/la-telarana/podcast-vaquero-150.js
           cp la-telarana/investigacion-frattini-contexto.js dist/la-telarana/investigacion-frattini-contexto.js

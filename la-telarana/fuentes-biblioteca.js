@@ -1628,7 +1628,7 @@
         "id": "giorgio-vasari",
         "name": "Giorgio Vasari",
         "kind": "Persona",
-        "note": "Capítulo 12. Mención en la obra: Harari le atribuye la realización de una decoración pictórica encargada por el papado sobre la matanza de San Bartolomé.",
+        "note": "Capítulo 12. Mención en la obra: Harari le atribuye la realización de una decoración pictórica encargada por el papado sobre la matanza de San Bartolomé. Contraste independiente: la biografía institucional italiana lo identifica como pintor, arquitecto y escritor (Arezzo, 1511–Florencia, 1574); los frescos de la Sala Regia se documentan también en el inventario de los Museos Vaticanos.",
         "characterRange": [
           545261,
           545275
@@ -2463,6 +2463,34 @@
         "type": "Autoría documentada",
         "source": "https://english.web.ox.ac.uk/node/1278201",
         "note": "Oxford documenta la autoría de Mary Shelley y conserva una versión manuscrita temprana en la Bodleian Library."
+      },
+      {
+        "a": "giorgio-vasari",
+        "b": "matanza-de-san-bartolome",
+        "type": "Representación artística",
+        "source": "https://openbibart.fr/vibad/index.php?action=getRecordDetail&idt=oba_1184067",
+        "note": "La bibliografía de historia del arte registra tres frescos de Vasari de 1572–1573 en la Sala Regia dedicados a la matanza de San Bartolomé. La relación es de representación artística, no de participación en el acontecimiento."
+      },
+      {
+        "a": "charles-darwin",
+        "b": "alfred-russel-wallace",
+        "type": "Formulación independiente de la selección natural",
+        "source": "https://darwinproject.ac.uk/view/letters/DCP-LETT-2299",
+        "note": "La carta de Hooker y Lyell a la Linnean Society de 30 de junio de 1858 documenta las contribuciones independientes de Darwin y Wallace a la misma teoría."
+      },
+      {
+        "a": "thomas-jefferson",
+        "b": "declaracion-eeuu",
+        "type": "Redacción del borrador",
+        "source": "https://www.archives.gov/historical-docs/declaration",
+        "note": "Los National Archives identifican a Jefferson como redactor del borrador de la Declaración en junio de 1776, revisado y adoptado por el Congreso."
+      },
+      {
+        "a": "neil-armstrong",
+        "b": "buzz-aldrin",
+        "type": "Tripulación y exploración lunar compartidas",
+        "source": "https://www.nasa.gov/mission/apollo-11/",
+        "note": "NASA documenta la participación conjunta de Armstrong y Aldrin en Apollo 11 y su exploración de la superficie lunar en julio de 1969."
       }
     ]
   },

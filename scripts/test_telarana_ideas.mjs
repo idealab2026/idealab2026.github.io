@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 const home = fs.readFileSync("la-telarana/index.html","utf8");
 const ideas = fs.readFileSync("la-telarana/ideas/index.html","utf8");
-const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8");
+const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8");
 const pages = fs.readFileSync(".github/workflows/pages.yml","utf8");
 
 assert(home.includes('id="telarana-redes"'),"Selector principal ausente");
@@ -44,6 +44,10 @@ const bookIds=new Set(books.map(b=>b.id));
 const isSource=id=>/^F\d{2,}$/.test(id)||bookIds.has(id);
 const graph=context.window.IDEALAB_IDEAS_GRAPH;
 assert.equal(graph.schemaVersion,1);
+assert(ideas.includes('src="./data-f84-review.js'),"Falta módulo de revisión conceptual F84");
+assert(graph.nodes.some(n=>n.id==="idea-f84-qa-disonancia"&&n.kind==="concepto"&&n.evidence.some(e=>e.sourceId==="libro-sapiens")),"Falta disonancia cognitiva F84");
+assert(graph.nodes.some(n=>n.id==="idea-f84-qa-disonancia-cultura"&&n.status==="sin_contrastar"),"Falta tesis atribuida de Harari");
+assert(graph.edges.some(e=>e.from==="idea-f84-qa-disonancia"&&e.to==="idea-f84-qa-disonancia-cultura"),"Falta vínculo conceptual");
 assert(graph.nodes.length>=1&&graph.edges.length>=1);
 const nodeIDs=graph.nodes.map(n=>n.id),edgeIDs=graph.edges.map(e=>e.id);
 assert.equal(new Set(nodeIDs).size,nodeIDs.length,"Ideas duplicadas");

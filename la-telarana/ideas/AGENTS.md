@@ -33,3 +33,7 @@
 - Completar F01 antes de empezar F02, y así sucesivamente por orden canónico. Al continuar, retomar el último índice end auditado, verificar el hash y el total del original; no repetir lotes ni avanzar sin lectura efectiva. Si cambia el original, reconciliar antes de proseguir. El cierre del texto no equivale a contraste audiovisual o factual.
 - Las referencias de ideas y relaciones incluyen sourceId, anchor, segmentRange o characterRange, readAt, role, description, verifiedFromCanonical y, si está identificado, speaker. La atribución textual no valida la tesis; los ejemplos discursivos tampoco acreditan intención. No publicar la transcripción ni los identificadores privados.
 - Primer lote auditado: F01 [0,302) de 4146 segmentos, 7,28 % (hasta 00:10:46), 8 ideas nuevas y 14 relaciones conceptuales. Siguiente índice: 302. El grafo de entidades y su progreso no se modifican.
+
+## Módulo de correcciones F84 (13-12-2026)
+- `data.js` sigue siendo el modelo base. `data-f84-review.js` añade los nodos y enlaces de la auditoría retrospectiva de Sapiens al mismo grafo, después de cargar el base. Sus IDs estables usan el prefijo `idea-f84-qa-` / `r-f84-qa-` para evitar colisiones con la secuencia numérica. El módulo se incluye en la web y en las mismas pruebas de integridad; no crea una tercera red ni modifica cobertura. Revisar ambos archivos al deduplicar ideas o consolidar datos.
+- Distinguir cobertura textual de QA de extracción: la primera puede ser 100 % mientras la segunda permanece abierta. No certificar exhaustividad por el número de nodos.

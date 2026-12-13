@@ -85,3 +85,9 @@ La cobertura del texto canónico permanece en el 100 %. Esta pasada de control i
 | 20 | Declaración Universal de los Derechos Humanos | 1003226–1003271 |
 
 Pendiente: segunda lectura semántica completa, variantes de nombres, conceptos en el grafo de ideas, relaciones, cronología y contrastes independientes. No equiparar cobertura textual y exhaustividad editorial.
+
+## Segunda pasada focalizada
+
+- 4 relaciones directas contrastadas añadidas (Vasari y su representación artística; Darwin y Wallace; Jefferson y la Declaración; Armstrong y Aldrin).
+- 8 ideas y 8 relaciones conceptuales añadidas en los capítulos 9 y 12, incluidos el concepto de disonancia cognitiva y la tesis cultural de Harari como nodos distintos.
+- La revisión semántica exhaustiva de los 21 apartados y la cronología siguen abiertas; los porcentajes textuales no cambian.

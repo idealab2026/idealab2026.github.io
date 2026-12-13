@@ -10711,7 +10711,7 @@ window.IDEA_TELARANA_THEME_REVIEW = {
  ],
  "libro-sapiens-barack-obama": [
   "global",
-  "diplomacia"
+  "diplomacia: Se mantiene el tema canónico de Barack Obama, presidente de Estados Unidos y actor de política exterior, ya revisado en F21"
  ],
  "libro-sapiens-barclays-bank": [
   "finanzas",
@@ -11279,7 +11279,7 @@ window.IDEA_TELARANA_THEME_REVIEW = {
  ],
  "libro-sapiens-union-europea": [
   "global",
-  "diplomacia"
+  "cooperacion: Se conserva el tema canónico de la Unión Europea por su integración institucional y cooperación internacional, ya revisado en F21"
  ],
  "libro-sapiens-union-sovietica": [
   "historia",
