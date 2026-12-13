@@ -49810,6 +49810,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista relaciona el precio y la facturación de hidrocarburos con el papel internacional del dólar."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [116650, 117490)",
+          "characterRange": [
+            116650,
+            117490
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Baños interpreta la eventual facturación de petróleo en otras divisas como una fuente de presión económica."
         }
       ]
     },
@@ -55324,6 +55337,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31940, 33189)",
+          "characterRange": [
+            31940,
+            33189
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación alude a Crimea y a otras regiones al discutir las posiciones negociadoras. Control, consulta y reconocimiento se comprueban por separado."
         }
       ],
       "documentaryReferences": [
@@ -55636,6 +55662,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La conversación examina el daño civil y el acceso a recursos básicos en Gaza."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12470, 13925)",
+          "characterRange": [
+            12470,
+            13925
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Las pérdidas humanas y la reconstrucción futura aparecen como razones para buscar un acuerdo."
         }
       ]
     },
@@ -55966,6 +56005,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70900, 73910)",
+          "characterRange": [
+            70900,
+            73910
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado examina cómo las fechas de entrada en vigor de sanciones y los suministros alternativos afectan a los sectores de terceros países."
         }
       ]
     },
@@ -56170,6 +56222,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41680, 45065)",
+          "characterRange": [
+            41680,
+            45065
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista distingue la posibilidad de una escalada de la predicción de qué respuestas adoptarían los gobiernos y expresa incertidumbre."
         }
       ]
     },
@@ -56234,6 +56299,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [159820, 161228)",
+          "characterRange": [
+            159820,
+            161228
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación vincula las compras y la actividad en plataformas con la inferencia de preferencias individuales."
         }
       ],
       "documentaryReferences": [
@@ -56518,6 +56596,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [87800, 89924)",
+          "characterRange": [
+            87800,
+            89924
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio toma los perfiles técnicos, publicaciones y citas como señales distintas de la capacidad tecnológica china."
         }
       ]
     },
@@ -57034,6 +57125,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [118920, 120050)",
+          "characterRange": [
+            118920,
+            120050
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio cita una estimación de reservas de crudo venezolano. La proporción requiere definir el tipo de crudo y contrastar el denominador con una fuente fechada."
         }
       ],
       "documentaryReferences": [
@@ -57420,6 +57524,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27858, 28757)",
+          "characterRange": [
+            27858,
+            28757
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Baños contrapone las declaraciones favorables a una guerra con la disposición de personas concretas a participar."
         }
       ]
     },
@@ -57490,6 +57607,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [73610, 74735)",
+          "characterRange": [
+            73610,
+            74735
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los interlocutores discuten hipótesis sobre Nord Stream y distinguen la constatación del daño de su atribución."
         }
       ]
     },
@@ -57668,6 +57798,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22160, 24290)",
+          "characterRange": [
+            22160,
+            24290
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Baños compara las menciones a Rusia y China en la estrategia estadounidense de octubre de 2022. El recuento debe contrastarse con el contexto y alcance de las categorías."
         }
       ],
       "documentaryReferences": [
@@ -58032,6 +58175,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [151596, 152851)",
+          "characterRange": [
+            151596,
+            152851
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio vuelve sobre el tratamiento tributario de empresas y la capacidad de financiar objetivos sociales."
         }
       ]
     },
@@ -58134,6 +58290,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [128560, 129440)",
+          "characterRange": [
+            128560,
+            129440
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado cuestiona la sustitución del debate parlamentario por ataques personales y propone estudiar la calidad de la deliberación."
         }
       ]
     },
@@ -58300,6 +58469,1642 @@ window.IDEALAB_IDEAS_GRAPH = {
           "segmentRange": [
             6025,
             6090
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1235",
+      "title": "Participación cívica juvenil y expectativas de futuro",
+      "statement": "En la presentación de su libro, Baños vincula la disposición de los jóvenes a participar con las oportunidades que creen tener y la capacidad de intervenir por vías pacíficas. Es una hipótesis sobre participación que admite comparaciones entre cohortes.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4290, 7040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué oportunidades observables predicen participación y cuáles cambian solamente su percepción?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4290, 7040)",
+          "characterRange": [
+            4290,
+            7040
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1236",
+      "title": "Revisión pública de un pronóstico geopolítico fallido",
+      "statement": "El presentador recuerda que la entrevista previa subestimó la posibilidad de una invasión rusa a gran escala y Baños retoma su pronóstico. El contraste recoge qué alternativa esperaba antes de febrero de 2022, qué ocurrió y qué explicación apareció después.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7840, 9360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información era accesible antes del pronóstico anterior y qué parte de la explicación surgió después de la invasión?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7840, 9360)",
+          "characterRange": [
+            7840,
+            9360
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Resolución ES-11/1 sobre la agresión contra Ucrania",
+          "url": "https://digitallibrary.un.org/record/3965290"
+        }
+      ]
+    },
+    {
+      "id": "idea-1237",
+      "title": "Escenarios de corto plazo con condiciones y fecha de corte",
+      "statement": "La entrevista de finales de 2022 presenta una negociación temprana y una continuación de la guerra como escenarios distintos. Evaluarlos exige fijar qué se esperaba observar, el horizonte y qué nueva evidencia justificaría una revisión.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11485, 12315)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué señal y fecha habrían permitido decidir si se cumplió cada escenario?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11485, 12315)",
+          "characterRange": [
+            11485,
+            12315
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1238",
+      "title": "Comunicado corregido y cambio de definición de bajas",
+      "statement": "El episodio interpreta una cifra atribuida a la Comisión Europea como fallecimientos y deriva de ella un total mayor. La afirmación debe seguirse por versiones del comunicado y por definición de fallecidos, heridos y otras bajas antes de reutilizar la cifra.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12315, 13350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿La cifra original correspondía a fallecidos o a un conjunto más amplio y cómo lo aclara la fuente?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12315, 13350)",
+          "characterRange": [
+            12315,
+            13350
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1239",
+      "title": "Explicación posterior de la invasión y prueba de intención previa",
+      "statement": "El episodio propone varias motivaciones y expectativas que pudieron influir en la decisión rusa de invadir. Una explicación elaborada después puede compararse con actos y documentos fechados antes de la decisión y con las hipótesis rivales.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [14510, 18130)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia previa a la invasión discrimina entre las motivaciones sugeridas?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14510, 18130)",
+          "characterRange": [
+            14510,
+            18130
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Resolución ES-11/1 sobre la agresión contra Ucrania",
+          "url": "https://digitallibrary.un.org/record/3965290"
+        }
+      ]
+    },
+    {
+      "id": "idea-1240",
+      "title": "Fin de las hostilidades locales y persistencia de rivalidades internacionales",
+      "statement": "Baños plantea que un acuerdo entre Rusia y Ucrania podría reducir el daño humano sin resolver las rivalidades entre potencias que describe. Para evaluar el argumento se pueden observar por separado el cumplimiento local y la continuidad de disputas comerciales y diplomáticas.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19470, 20470)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores permitirían distinguir un arreglo local de una mejora sostenida en las relaciones internacionales?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19470, 20470)",
+          "characterRange": [
+            19470,
+            20470
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1241",
+      "title": "De la cooperación con Rusia a la amenaza directa en la OTAN",
+      "statement": "El episodio compara los conceptos estratégicos de 2010 y 2022. El de Lisboa contemplaba asociación estratégica con Rusia. El adoptado en Madrid la describe como amenaza directa y presenta las políticas chinas como un desafío para sus intereses, seguridad y valores.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [20470, 21700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué categoría asigna cada documento a cada Estado y qué canales de diálogo prevé mantener?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20470, 21700)",
+          "characterRange": [
+            20470,
+            21700
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · Concepto Estratégico de 2010",
+          "url": "https://www.nato.int/nato_static_fl2014/assets/pdf/pdf_publications/20120203_strategic-concept-2010-eng.pdf"
+        },
+        {
+          "label": "OTAN · Concepto Estratégico de 2022",
+          "url": "https://www.nato.int/nato_static_fl2014/assets/pdf/2022/6/pdf/290622-strategic-concept.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1242",
+      "title": "Canales diplomáticos discretos y acuerdos parciales verificables",
+      "statement": "Baños interpreta contactos discretos y conversaciones sobre intercambios de prisioneros como señales de negociación. Un contacto, un acuerdo humanitario alcanzado y un pacto político son resultados verificables por vías distintas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29610, 31550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes confirman cada encuentro y qué resultado puede atribuirse a él sin extrapolar su alcance?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29610, 31550)",
+          "characterRange": [
+            29610,
+            31550
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1243",
+      "title": "Balance de una guerra y presentación del resultado a la población",
+      "statement": "El invitado sostiene que el resultado de una negociación se valora también por cómo se presenta ante la opinión pública. El contraste puede comparar términos aceptados, mensajes de cada gobierno y datos sobre sus respectivas audiencias.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31710, 33170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia puede observarse entre los compromisos escritos y los resultados comunicados a cada público?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31710, 33170)",
+          "characterRange": [
+            31710,
+            33170
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1244",
+      "title": "Ayuda exterior y capacidad de influir sobre una negociación",
+      "statement": "Baños atribuye a Estados Unidos influencia por la ayuda a Ucrania. Para contrastar su alcance se pueden comparar compromisos y desembolsos, condiciones publicadas, decisiones ucranianas y alternativas disponibles en cada momento.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33690, 35100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condición documentada cambió alguna decisión negociadora y qué margen de elección mantuvo Ucrania?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33690, 35100)",
+          "characterRange": [
+            33690,
+            35100
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1245",
+      "title": "Alcance de un tratado de control de armas y reducción de riesgos",
+      "statement": "La conversación menciona la incertidumbre sobre la continuidad de acuerdos de control. El New START permite identificar qué sistemas estratégicos incluía y qué mecanismos de verificación establecía. Otras categorías requieren sus propios instrumentos y una fecha de referencia.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [42300, 43120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obligaciones y procedimientos de verificación correspondían al tratado en el momento de la entrevista?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [42300, 43120)",
+          "characterRange": [
+            42300,
+            43120
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento de Estado de Estados Unidos · tratado New START",
+          "url": "https://2021-2025.state.gov/new-start/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1246",
+      "title": "Rumores sobre salud de dirigentes como evidencia insuficiente",
+      "statement": "El episodio comenta rumores sobre la salud de Putin en el contexto de la propaganda de guerra. Apariciones aisladas e interpretaciones de imágenes tienen una capacidad limitada para establecer una condición clínica o atribuirle una decisión política.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [45150, 46970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia pública, fechada y atribuible respaldaría una afirmación que vincula salud y decisiones?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [45150, 46970)",
+          "characterRange": [
+            45150,
+            46970
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1247",
+      "title": "Inmovilización de activos, incautación y cambio de titularidad",
+      "statement": "Baños reúne distintas medidas contra bienes y cuentas en su explicación de la reacción rusa. El reglamento europeo permite comprobar qué significa inmovilizar fondos o recursos económicos. Una incautación o un cambio de titularidad exige identificar su acto jurídico propio.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [49710, 50690)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida se aplicó, a quién y con qué consecuencia sobre el uso o titularidad del bien?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [49710, 50690)",
+          "characterRange": [
+            49710,
+            50690
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento (UE) 269/2014, definición de inmovilización",
+          "url": "https://eur-lex.europa.eu/eli/reg/2014/269/oj"
+        }
+      ]
+    },
+    {
+      "id": "idea-1248",
+      "title": "Alianza entre gobiernos y prueba de autoría de un hecho aislado",
+      "statement": "Al discutir Bielorrusia, la conversación reúne vínculos con Rusia y rumores sobre un fallecimiento. La cooperación económica o institucional ofrece contexto para la relación bilateral. Una atribución causal sobre el fallecimiento exige fuentes y pruebas independientes del contexto.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [52980, 54870)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Hay registros cuyo contenido permita atribuir el hecho por separado de la relación entre gobiernos?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [52980, 54870)",
+          "characterRange": [
+            52980,
+            54870
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1249",
+      "title": "Presencia de un grupo extremista y caracterización de un Estado",
+      "statement": "La entrevista discute el uso de símbolos y la presencia de grupos extremistas en Ucrania junto con la justificación rusa de la invasión. Para evaluar el alcance de esas observaciones se necesita medir sus funciones, influencia institucional y escala, además de distinguirlo de una justificación jurídica.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [55430, 57910)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia permite estimar la influencia nacional de los grupos concretos en la fecha señalada?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [55430, 57910)",
+          "characterRange": [
+            55430,
+            57910
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Resolución ES-11/1 sobre la agresión contra Ucrania",
+          "url": "https://digitallibrary.un.org/record/3965290"
+        }
+      ]
+    },
+    {
+      "id": "idea-1250",
+      "title": "Participación extranjera en un conflicto y criterios de clasificación",
+      "statement": "La conversación utiliza varias denominaciones para participantes procedentes de terceros países. La clasificación requiere comprobar nacionalidad, incorporación formal, vínculo contractual y los criterios del instrumento jurídico pertinente para cada caso.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [58640, 60550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elemento documenta la situación jurídica de una persona en el conflicto y en qué fecha?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [58640, 60550)",
+          "characterRange": [
+            58640,
+            60550
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1251",
+      "title": "Hipótesis inicial de investigación y resultado judicial posterior",
+      "statement": "El episodio se grabó mientras se investigaban los envíos violentos en España y registra hipótesis preliminares sobre su autoría. En julio de 2024, la Audiencia Nacional condenó en primera instancia a un autor individual por esos hechos. Hay que fechar por separado las conjeturas iniciales y los resultados judiciales.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [61080, 67900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estableció el fallo de primera instancia y qué conclusiones se apoyaban solamente en información contemporánea a la entrevista?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [61080, 67900)",
+          "characterRange": [
+            61080,
+            67900
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "RTVE · fallo de la Audiencia Nacional de julio de 2024",
+          "url": "https://www.rtve.es/noticias/20240723/condenan-18-anos-carcel-hombre-mando-cartas-explosivos-moncloa-embajada-ucrania/16195748.shtml"
+        }
+      ]
+    },
+    {
+      "id": "idea-1252",
+      "title": "Equilibrio de poder británico como comparación histórica",
+      "statement": "Baños interpreta intervenciones británicas en épocas distintas como intentos de equilibrar el poder en Europa. Para evaluar la analogía se necesitan decisiones de cada periodo y comparaciones entre intereses comerciales, obligaciones de alianza y otros motivos documentados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [68550, 70830)",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué momento se formuló cada objetivo y qué decisión o registro demuestra su influencia?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [68550, 70830)",
+          "characterRange": [
+            68550,
+            70830
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1253",
+      "title": "Iniciativa de los Tres Mares y proyectos regionales comprobables",
+      "statement": "El invitado atribuye una función de contrapeso regional a la Iniciativa de los Tres Mares. Sus documentos describen cooperación en transporte, energía e infraestructura digital. Para evaluar la interpretación es posible seguir proyectos, financiación y participación efectiva.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [70215, 71970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proyectos se financiaron y qué evidencia conecta sus decisiones con un objetivo político más amplio?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70215, 71970)",
+          "characterRange": [
+            70215,
+            71970
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Asuntos Exteriores de Polonia · Iniciativa de los Tres Mares",
+          "url": "https://www.gov.pl/web/diplomacy/three-seas-initiative2"
+        }
+      ]
+    },
+    {
+      "id": "idea-1254",
+      "title": "Reorientación de compras de gas y continuidad del suministro",
+      "statement": "El episodio vincula el cambio de suministros alemanes al GNL y a contratos alternativos tras el corte de gasoductos. Para comparar alternativas hay que fechar el contrato, cuantificar la capacidad de regasificación y observar los flujos efectivamente recibidos.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [72500, 74580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué fecha entraron en funcionamiento las instalaciones y qué parte del suministro se materializó en entregas?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [72500, 74580)",
+          "characterRange": [
+            72500,
+            74580
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1255",
+      "title": "Alivio de sanciones y reapertura de relaciones comerciales con Irán",
+      "statement": "El invitado utiliza Irán como ejemplo de reapertura comercial tras un acuerdo diplomático. El Servicio Europeo de Acción Exterior documenta el acuerdo de 2015, el alivio asociado y la retirada estadounidense anunciada en mayo de 2018. Los negocios esperados se pueden contrastar después por contratos y entregas.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [75180, 76890)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué restricciones cambiaron en cada fecha y qué operaciones comerciales se realizaron durante ese periodo?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [75180, 76890)",
+          "characterRange": [
+            75180,
+            76890
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Servicio Europeo de Acción Exterior · cronología del acuerdo con Irán",
+          "url": "https://www.eeas.europa.eu/eeas/nuclear-agreement-%E2%80%93-jcpoa_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-1256",
+      "title": "Comercio a través del estrecho y preferencias políticas en Taiwán",
+      "statement": "El episodio vincula lazos empresariales, resultados en elecciones locales y escenarios sobre la relación entre Taiwán y China continental. La inversión y el comercio pueden medirse mediante flujos. Para inferir preferencias políticas hacen falta preguntas, programas y elecciones que midan esa cuestión.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [80490, 86800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué preferencia política se midió de forma directa y en qué se distingue del indicador comercial o municipal?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80490, 86800)",
+          "characterRange": [
+            80490,
+            86800
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1257",
+      "title": "Cabeceras hidrográficas y dependencia aguas abajo",
+      "statement": "El episodio identifica la gestión del agua como una dimensión estratégica de la meseta tibetana. Para estudiar esa relación hay que identificar cuencas, caudales estacionales, usos, infraestructuras de la cuenca y mecanismos de cooperación antes de inferir sus efectos.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [82620, 84090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cuenca conecta a las poblaciones analizadas y qué decisión cambia un caudal medido aguas abajo?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [82620, 84090)",
+          "characterRange": [
+            82620,
+            84090
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1258",
+      "title": "Centros tecnológicos concentrados y redes territoriales de investigación",
+      "statement": "Baños propone concentrar determinados recursos científicos en centros de escala nacional. Se puede evaluar su efecto sobre equipos, costes y transferencia comparando centros concentrados con redes capaces de compartir infraestructuras.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [89300, 91300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mejoras en producción, acceso o transferencia justificarían concentrar cada capacidad?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [89300, 91300)",
+          "characterRange": [
+            89300,
+            91300
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1259",
+      "title": "Participación en una terminal de Hamburgo y delimitación del activo",
+      "statement": "El episodio atribuye a una empresa china una participación en el puerto de Hamburgo. HHLA documentó que el acuerdo firmado en junio de 2023 se refería a una participación minoritaria del 24,99 % en la operadora de la terminal Tollerort. La unidad económica que se adquiere determina el alcance del vínculo.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [94070, 95505)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué sociedad se incluyó en la transacción y qué facultades corresponden a su participación?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [94070, 95505)",
+          "characterRange": [
+            94070,
+            95505
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "HHLA · alcance de la participación en la terminal Tollerort",
+          "url": "https://hhla.de/en/investment-cosco-fact-check"
+        }
+      ]
+    },
+    {
+      "id": "idea-1260",
+      "title": "Límites al mandato presidencial y cargos de partido en China",
+      "statement": "El episodio relaciona el cambio constitucional de 2018 con la continuidad política de Xi Jinping tras el XX Congreso del Partido Comunista. Conviene identificar qué cargo se designa en el Congreso, cuál corresponde al Estado y qué decisión modificó sus reglas.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [97005, 99500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órgano selecciona cada cargo y en qué fecha se aplicó el cambio que se menciona?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [97005, 99500)",
+          "characterRange": [
+            97005,
+            99500
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1261",
+      "title": "Continuidad de un gobierno y capacidad para responder a una crisis",
+      "statement": "Baños atribuye una ventaja de coordinación a los gobiernos sin alternancia. Se puede contrastar comparando rapidez, capacidad de detectar errores, información disponible, efectos y revisión posterior de decisiones en crisis parecidas.",
+      "kind": "tesis",
+      "domain": "Instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [99740, 101600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿La mayor velocidad inicial se acompaña de mejores resultados y mayor capacidad de corregir errores?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [99740, 101600)",
+          "characterRange": [
+            99740,
+            101600
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1262",
+      "title": "Protestas y cambio de una política pública en China en 2022",
+      "statement": "La conversación de finales de 2022 valora las protestas contra las restricciones y proyecta su evolución. La OMS documentó el diálogo con las autoridades chinas sobre la situación y la evolución de su estrategia el 30 de diciembre de 2022. La secuencia de decisiones y protestas requiere contrastar sus fechas por separado.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [103210, 107560)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medidas cambiaron, cuándo y qué documentos permiten atribuir el cambio a cada factor?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [103210, 107560)",
+          "characterRange": [
+            103210,
+            107560
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Organización Mundial de la Salud · reunión con China de 30 de diciembre de 2022",
+          "url": "https://www.who.int/news/item/30-12-2022-who-meets-with-chinese-officials-on-current-covid-19-situation"
+        }
+      ]
+    },
+    {
+      "id": "idea-1263",
+      "title": "Servicios tecnológicos a distancia e inserción laboral internacional",
+      "statement": "Al hablar de India, el episodio utiliza servicios profesionales prestados a distancia como ejemplo de integración tecnológica. Para comprobar la escala cuentan las exportaciones de servicios, empleo, cualificaciones, naturaleza de los contratos y organización de las empresas.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [108000, 109810)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actividades se prestan desde otro país y qué cambio se observa en empleo o valor añadido?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [108000, 109810)",
+          "characterRange": [
+            108000,
+            109810
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1264",
+      "title": "Participación de India en formatos de cooperación simultáneos",
+      "statement": "Baños interpreta los vínculos indios con Rusia como un cambio de alineamiento. El acta de la reunión del Quad de mayo de 2022 identifica a Japón, Australia, India y Estados Unidos. Los acuerdos de cada foro y los flujos de comercio permiten medir compromisos paralelos por ámbito.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [111090, 114497)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromiso asumió India en cada marco y cómo se relaciona con sus acuerdos y compras por separado?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [111090, 114497)",
+          "characterRange": [
+            111090,
+            114497
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Asuntos Exteriores de Japón · reunión del Quad de mayo de 2022",
+          "url": "https://www.mofa.go.jp/fp/nsp/page1e_000402.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1265",
+      "title": "Pertenencia a un foro y denominador de su peso demográfico",
+      "statement": "El episodio compara la población del G7 y los BRICS. Para reproducir la comparación hay que fijar año y membresía efectiva, distinguir candidaturas o invitaciones y aplicar una única fuente demográfica a ambos conjuntos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [115120, 116420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuál es el peso de cada grupo si se usa la membresía efectiva y la misma edición de población?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [115120, 116420)",
+          "characterRange": [
+            115120,
+            116420
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · World Population Prospects 2024",
+          "url": "https://population.un.org/wpp"
+        }
+      ]
+    },
+    {
+      "id": "idea-1266",
+      "title": "Lengua compartida y capacidad de cooperación iberoamericana",
+      "statement": "Baños propone aprovechar la lengua común y las complementariedades productivas para una mayor cooperación regional. La hipótesis se puede examinar con acuerdos, proyectos financiados y resultados compartidos además de la afinidad cultural.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [121050, 124200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué programa concreto se benefició de la lengua compartida y qué inversión o resultado se puede rastrear?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [121050, 124200)",
+          "characterRange": [
+            121050,
+            124200
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1267",
+      "title": "Listas electorales y capacidad de identificar responsabilidades",
+      "statement": "El invitado propone una representación con un vínculo más directo entre elector y elegido. La ley electoral española permite identificar las reglas del voto por listas en las elecciones al Congreso. El efecto de un diseño debe evaluarse con participación, representación y capacidad de atribuir decisiones.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [125930, 127160)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué relación entre voto y elección permite el diseño vigente y qué efecto verificable tendría la reforma propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [125930, 127160)",
+          "characterRange": [
+            125930,
+            127160
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Boletín Oficial del Estado · Ley Orgánica del Régimen Electoral General",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a96"
+        }
+      ]
+    },
+    {
+      "id": "idea-1268",
+      "title": "Competencia europea, margen nacional y trazabilidad de una decisión",
+      "statement": "La entrevista cuestiona afirmaciones genéricas según las cuales una medida se debe a Bruselas. Se puede examinar cada caso identificando institución, norma, voto, aplicación nacional y margen de ejecución sin tratar a la Unión como un único decisor.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [127035, 129190)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué institución aprobó la medida, qué Estado participó en su decisión y qué margen quedaba en la ejecución?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [127035, 129190)",
+          "characterRange": [
+            127035,
+            129190
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1269",
+      "title": "Acceso educativo, redes profesionales y oportunidades al graduarse",
+      "statement": "El invitado vincula ciertas instituciones educativas con acceso privilegiado a redes de empleo. Para medir ese mecanismo hay que distinguir formación, selección previa, renta familiar, contactos y oportunidades laborales después de graduarse.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [132640, 134280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuánto cambia la inserción laboral al comparar estudiantes con preparación e ingresos familiares semejantes?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [132640, 134280)",
+          "characterRange": [
+            132640,
+            134280
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1270",
+      "title": "Becas según necesidad y resultados a largo plazo",
+      "statement": "Baños propone priorizar la necesidad económica y la preparación del estudiante al asignar becas. Su objetivo declarado es ampliar el acceso con beneficio social posterior. El seguimiento puede medir admisión, permanencia, graduación y resultados laborales.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [133920, 135120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicador muestra un beneficio atribuible a la beca, incluido para quienes estaban justo por debajo del umbral?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [133920, 135120)",
+          "characterRange": [
+            133920,
+            135120
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1271",
+      "title": "Formación profesional y correspondencia con el empleo industrial",
+      "statement": "Baños destaca la formación profesional como vía para elevar la cualificación y apoyar el tejido industrial. Sus resultados se pueden evaluar mediante acceso, permanencia, inserción, salario y correspondencia entre formación y ocupación.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [137430, 139220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué itinerarios producen inserción estable en ocupaciones relacionadas y con qué condiciones de acceso?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [137430, 139220)",
+          "characterRange": [
+            137430,
+            139220
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Education at a Glance 2025, indicadores de formación y empleo",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/09/education-at-a-glance-2025_c58fc9ae/1c0d9c79-en.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1272",
+      "title": "Horizonte electoral e incentivos del responsable público",
+      "statement": "El invitado contrapone proyectos de largo plazo a incentivos para obtener resultados electorales inmediatos. El mecanismo requiere observar calendarios de aprobación, cambios presupuestarios, continuidad de proyectos entre mandatos y efectos medidos.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [136170, 137450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones cambian alrededor de las elecciones y qué explicación alternativa se puede comprobar?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [136170, 137450)",
+          "characterRange": [
+            136170,
+            137450
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1273",
+      "title": "Selección de gestores públicos y control de resultados",
+      "statement": "El episodio propone elegir responsables públicos con preparación y experiencia vinculadas al cargo. Se pueden evaluar por separado los requisitos de acceso, la capacidad de gestión, la transparencia de las decisiones y las vías de control democrático.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [139630, 142330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué requisito predice resultados medidos y qué salvaguarda mantiene la rendición de cuentas?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [139630, 142330)",
+          "characterRange": [
+            139630,
+            142330
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1274",
+      "title": "Contrafactual de liderazgo ante una crisis internacional",
+      "statement": "Baños plantea que la continuidad de Angela Merkel habría cambiado la evolución de la crisis de Ucrania. Un contrafactual debe identificar qué decisión habría sido distinta, qué apoyos podía movilizar y si ese mecanismo concuerda con casos observados.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [145890, 147010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión viable habría cambiado el desenlace en el plazo indicado y qué evidencia lo hace plausible?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [145890, 147010)",
+          "characterRange": [
+            145890,
+            147010
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1275",
+      "title": "Metas del Milenio y diferencia entre avance y cumplimiento completo",
+      "statement": "El episodio caracteriza el balance de 2015 como insuficiente. Naciones Unidas registró que la meta de reducir a la mitad la tasa de pobreza extrema se alcanzó, junto con otros resultados desiguales. Conviene comparar meta por meta antes de resumir el desempeño de la agenda.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [149332, 150800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué umbral fijaba cada meta y qué parte del resultado era avance parcial o cumplimiento?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [149332, 150800)",
+          "characterRange": [
+            149332,
+            150800
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · balance de la Meta 1 de los Objetivos de Desarrollo del Milenio",
+          "url": "https://www.un.org/millenniumgoals/poverty.shtml"
+        },
+        {
+          "label": "Naciones Unidas · texto de la Agenda 2030",
+          "url": "https://sdgs.un.org/2030agenda"
+        }
+      ]
+    },
+    {
+      "id": "idea-1276",
+      "title": "Agenda multilateral y prueba de una transferencia de autoridad",
+      "statement": "Baños atribuye a la Agenda 2030 la intención de crear una autoridad mundial. El texto aprobado establece metas, revisión y respuestas nacionales. Para acreditar una transferencia de autoridad se necesitaría identificar un instrumento que conceda competencias y describa quién y cómo las puede ejercer.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [150340, 154320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué disposición crea la autoridad que se alega y qué poder jurídico le otorga?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [150340, 154320)",
+          "characterRange": [
+            150340,
+            154320
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · texto de la Agenda 2030",
+          "url": "https://sdgs.un.org/2030agenda"
+        }
+      ]
+    },
+    {
+      "id": "idea-1277",
+      "title": "Euro digital, pagos condicionados y restricciones de uso del dinero",
+      "statement": "La entrevista prevé que el dinero digital de banco central limite plazos o bienes que se pueden comprar. El informe del BCE de abril de 2023 y la propuesta europea de junio separan pagos condicionados voluntarios de dinero con restricciones intrínsecas de gasto y excluyen este último en el diseño descrito.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [155530, 158600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué facultades permite el documento aprobado en cada jurisdicción y quién establece las condiciones de cada pago?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [155530, 158600)",
+          "characterRange": [
+            155530,
+            158600
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco Central Europeo · tercer informe de investigación sobre el euro digital",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/shared/pdf/ecb.degov230424_progress.en.pdf"
+        },
+        {
+          "label": "EUR-Lex · propuesta de reglamento sobre el euro digital de 2023",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52023PC0369"
+        }
+      ]
+    },
+    {
+      "id": "idea-1278",
+      "title": "Decodificación de una tarea y alcance de una interfaz cerebral",
+      "statement": "Baños plantea riesgos para la privacidad mental al hablar de interfaces cerebro-computadora. Como contraste, un estudio de 2023 publicó el reconocimiento de señales durante el intento de hablar de una persona participante. Para evaluar el alcance hay que precisar tarea, condiciones, consentimiento y error.",
+      "kind": "objecion",
+      "domain": "Tecnología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [158900, 159995)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actividad intentó realizar la persona y con qué resultados se registró frente a tareas diferentes?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [158900, 159995)",
+          "characterRange": [
+            158900,
+            159995
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Nature · estudio de Willett y colaboradores sobre una neuroprótesis del habla",
+          "url": "https://www.nature.com/articles/s41586-023-06377-x"
+        }
+      ]
+    },
+    {
+      "id": "idea-1279",
+      "title": "Precisión de una predicción electoral y efecto causal de un anuncio",
+      "statement": "El episodio atribuye a los perfiles digitales capacidad para anticipar la elección y modificarla. Una prueba necesita evaluar por separado la predicción fuera de muestra y el cambio de comportamiento entre grupos comparables que reciben o no una exposición.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [160900, 161570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué precisión se reproduce fuera de muestra y qué medida cuantifica el efecto atribuible a la exposición?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [160900, 161570)",
+          "characterRange": [
+            160900,
+            161570
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1280",
+      "title": "Proyecciones demográficas y supuestos de un escenario a largo plazo",
+      "statement": "El presentador pide pronósticos a diez y cincuenta años, y el invitado vincula demografía, migración y peso político. Naciones Unidas publica proyecciones demográficas con varios resultados plausibles. Para contrastar esas inferencias hay que especificar horizonte, variante, composición territorial y mecanismo económico o institucional.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [161555, 164300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comparación se obtiene para el mismo año y variante y qué resultado requiere supuestos ajenos a la demografía?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [161555, 164300)",
+          "characterRange": [
+            161555,
+            164300
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · World Population Prospects 2024",
+          "url": "https://population.un.org/wpp"
+        }
+      ]
+    },
+    {
+      "id": "idea-1281",
+      "title": "Pluralidad de medios y posibilidad de cuestionar una versión oficial",
+      "statement": "El cierre defiende el papel de medios accesibles para ampliar el debate público. Para evaluar ese papel se pueden seguir diversidad de voces, transparencia de las fuentes, capacidad de rectificación, acceso a información y libertad de expresión.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F32",
+        "title": "The Wild Project 173 ft Pedro Baños | El mundo está al borde del conflicto, Cartas Bomba, Xi Jinping",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [165890, 169570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas del medio permiten verificar o corregir una versión ante su audiencia?",
+      "evidence": [
+        {
+          "sourceId": "F32",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [165890, 169570)",
+          "characterRange": [
+            165890,
+            169570
           ],
           "speaker": "Pedro Baños y Jordi Wild",
           "role": "atribucion_textual",
@@ -77210,6 +79015,429 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La preparación civil y la desescalada examinan cómo reducir el riesgo para la población.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2053",
+      "from": "idea-1235",
+      "to": "idea-1228",
+      "kind": "relaciona",
+      "note": "Las expectativas materiales y la confianza se pueden contrastar con formas concretas de participación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2054",
+      "from": "idea-1236",
+      "to": "idea-1157",
+      "kind": "permite_contrastar",
+      "note": "La discusión retrospectiva se puede cotejar con el pronóstico original y con el hecho documentado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2055",
+      "from": "idea-1237",
+      "to": "idea-1156",
+      "kind": "ejemplifica",
+      "note": "Un pronóstico de corto plazo requiere plazo, resultado y evidencia disponibles al emitirlo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2056",
+      "from": "idea-1238",
+      "to": "idea-1213",
+      "kind": "precisa",
+      "note": "Una cifra cambia de significado si se cambia el universo sin identificar la revisión del comunicado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2057",
+      "from": "idea-1239",
+      "to": "idea-1180",
+      "kind": "ejemplifica",
+      "note": "Las explicaciones sobre intenciones necesitan evidencia que pueda confrontarse con opciones alternativas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2058",
+      "from": "idea-1240",
+      "to": "idea-1217",
+      "kind": "precisa",
+      "note": "Cada tipo de acuerdo tiene un horizonte y unas consecuencias diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2059",
+      "from": "idea-1241",
+      "to": "idea-1216",
+      "kind": "ejemplifica",
+      "note": "Comparar la redacción en su contexto aporta más información que un total de menciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2060",
+      "from": "idea-1242",
+      "to": "idea-1199",
+      "kind": "precisa",
+      "note": "Una gestión verificable en un ámbito acotado precede a veces a otros acuerdos, cuyo estado se comprueba por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2061",
+      "from": "idea-1243",
+      "to": "idea-1161",
+      "kind": "ejemplifica",
+      "note": "Un mensaje sobre el mismo acuerdo puede cumplir funciones distintas ante cada audiencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2062",
+      "from": "idea-1244",
+      "to": "idea-1196",
+      "kind": "ejemplifica",
+      "note": "Para examinar la influencia de un socio hace falta identificar decisiones de ambas partes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2063",
+      "from": "idea-1245",
+      "to": "idea-1173",
+      "kind": "relaciona",
+      "note": "Los instrumentos de verificación y comunicación forman parte de la reducción de los riesgos de escalada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2064",
+      "from": "idea-1246",
+      "to": "idea-1220",
+      "kind": "precisa",
+      "note": "El pronóstico sobre continuidad política requiere evidencia distinta de un rumor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2065",
+      "from": "idea-1247",
+      "to": "idea-1167",
+      "kind": "precisa",
+      "note": "Para estimar los efectos de una sanción hay que determinar el instrumento concreto y a quién alcanza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2066",
+      "from": "idea-1248",
+      "to": "idea-1211",
+      "kind": "ejemplifica",
+      "note": "Una hipótesis sobre autoría requiere evidencia identificable además de un posible motivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2067",
+      "from": "idea-1249",
+      "to": "idea-1239",
+      "kind": "precisa",
+      "note": "La justificación pública de una decisión se estudia al margen de la extensión real de los hechos invocados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2068",
+      "from": "idea-1250",
+      "to": "idea-1213",
+      "kind": "relaciona",
+      "note": "Los datos sobre una guerra dependen de la definición de la población que se cuenta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2069",
+      "from": "idea-1251",
+      "to": "idea-1211",
+      "kind": "ejemplifica",
+      "note": "El resultado judicial posterior permite contrastar una atribución preliminar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2070",
+      "from": "idea-1252",
+      "to": "idea-1146",
+      "kind": "relaciona",
+      "note": "El equilibrio que se describe cambia con la capacidad y el periodo elegidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2071",
+      "from": "idea-1253",
+      "to": "idea-1181",
+      "kind": "ejemplifica",
+      "note": "La coordinación regional se observa mediante mandatos y proyectos además de declaraciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2072",
+      "from": "idea-1254",
+      "to": "idea-1153",
+      "kind": "ejemplifica",
+      "note": "Las alternativas de gas incluyen infraestructuras, contratos y costes propios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2073",
+      "from": "idea-1255",
+      "to": "idea-0927",
+      "kind": "ejemplifica",
+      "note": "La apertura regulatoria, un anuncio de exportación y una venta ejecutada son hitos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2074",
+      "from": "idea-1256",
+      "to": "idea-1188",
+      "kind": "precisa",
+      "note": "Los intercambios económicos y la posición política se reflejan en documentos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2075",
+      "from": "idea-1257",
+      "to": "idea-1147",
+      "kind": "ejemplifica",
+      "note": "El valor de una dotación natural depende del acceso y de la capacidad de gestionarla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2076",
+      "from": "idea-1258",
+      "to": "idea-1185",
+      "kind": "relaciona",
+      "note": "La organización de los centros modifica dónde y cómo se incorpora el talento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2077",
+      "from": "idea-1259",
+      "to": "idea-1189",
+      "kind": "ejemplifica",
+      "note": "Una participación en una terminal tiene un perímetro societario concreto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2078",
+      "from": "idea-1260",
+      "to": "idea-1220",
+      "kind": "precisa",
+      "note": "Examinar un relevo o continuidad política requiere identificar por separado cargos y procedimientos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2079",
+      "from": "idea-1261",
+      "to": "idea-1168",
+      "kind": "matiza",
+      "note": "Evaluar el desempeño institucional también exige considerar transparencia y revisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2080",
+      "from": "idea-1262",
+      "to": "idea-1261",
+      "kind": "ejemplifica",
+      "note": "La capacidad de modificar una política durante una crisis se contrasta mediante decisiones fechadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2081",
+      "from": "idea-1263",
+      "to": "idea-1185",
+      "kind": "precisa",
+      "note": "El lugar de formación, de contratación y de prestación del servicio puede ser diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2082",
+      "from": "idea-1264",
+      "to": "idea-0905",
+      "kind": "ejemplifica",
+      "note": "Los acuerdos selectivos pueden coexistir con relaciones económicas diferentes en otros ámbitos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2083",
+      "from": "idea-1265",
+      "to": "idea-1146",
+      "kind": "precisa",
+      "note": "La medida del peso de una coalición cambia con su perímetro y el indicador elegido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2084",
+      "from": "idea-1266",
+      "to": "idea-1181",
+      "kind": "ejemplifica",
+      "note": "La coordinación efectiva se puede observar en decisiones y resultados conjuntos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2085",
+      "from": "idea-1267",
+      "to": "idea-1231",
+      "kind": "relaciona",
+      "note": "El acceso a candidaturas visibles y la forma de elegirlas son elementos distintos de un sistema electoral.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2086",
+      "from": "idea-1268",
+      "to": "idea-1166",
+      "kind": "precisa",
+      "note": "La atribución institucional exige seguir los actos comunes y nacionales por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2087",
+      "from": "idea-1269",
+      "to": "idea-1204",
+      "kind": "ejemplifica",
+      "note": "El acceso a redes profesionales es una vía que se puede estudiar para medir movilidad social.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2088",
+      "from": "idea-1270",
+      "to": "idea-1269",
+      "kind": "relaciona",
+      "note": "Una beca puede modificar el acceso y deja resultados observables durante y después de la formación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2089",
+      "from": "idea-1271",
+      "to": "idea-1270",
+      "kind": "relaciona",
+      "note": "La evaluación de un programa formativo puede seguir resultados educativos y laborales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2090",
+      "from": "idea-1272",
+      "to": "idea-1267",
+      "kind": "relaciona",
+      "note": "Las reglas de elección y supervisión influyen en los incentivos de los cargos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2091",
+      "from": "idea-1273",
+      "to": "idea-1267",
+      "kind": "precisa",
+      "note": "La forma de acceder a un cargo y la evaluación de cómo se desempeña requieren mecanismos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2092",
+      "from": "idea-1274",
+      "to": "idea-1239",
+      "kind": "relaciona",
+      "note": "Tanto los motivos atribuidos como los escenarios alternativos necesitan un mecanismo comprobable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2093",
+      "from": "idea-1275",
+      "to": "idea-1225",
+      "kind": "permite_contrastar",
+      "note": "El antecedente de los Objetivos de Desarrollo Sostenible permite comprobar resultados con indicadores y líneas de base.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2094",
+      "from": "idea-1276",
+      "to": "idea-1225",
+      "kind": "precisa",
+      "note": "Las metas y los procedimientos de revisión declarados permiten contrastar atribuciones sobre el poder institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2095",
+      "from": "idea-1277",
+      "to": "idea-0899",
+      "kind": "precisa",
+      "note": "El emisor, el medio de pago y las condiciones del instrumento deben examinarse por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2096",
+      "from": "idea-1278",
+      "to": "idea-1171",
+      "kind": "ejemplifica",
+      "note": "El rendimiento en condiciones experimentales delimita qué puede atribuirse a una tecnología.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2097",
+      "from": "idea-1279",
+      "to": "idea-1175",
+      "kind": "precisa",
+      "note": "La calidad de un perfil inferido y la influencia sobre una decisión son resultados diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2098",
+      "from": "idea-1280",
+      "to": "idea-1156",
+      "kind": "ejemplifica",
+      "note": "El horizonte y la definición del resultado son necesarios para evaluar un escenario futuro.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2099",
+      "from": "idea-1281",
+      "to": "idea-1076",
+      "kind": "relaciona",
+      "note": "La posibilidad de acceder al fundamento de cada afirmación es parte de la calidad del debate.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -79228,6 +81456,100 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 6.104 segmentos hasta 03:19:44. Las fichas sitúan la entrevista a finales de 2025 y precisan qué hipótesis, cifras o instrumentos tienen contraste documental. Sigue pendiente el cotejo audiovisual."
+    },
+    "F32": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "f8d8c38b272060f3c740652bf348379690403f0e3f68ceb1b9ac7e4fc75117ed",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 169597,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 17000,
+          "sha256": "de82b3311cc6a484ca741ab06eddb682f09696b60e138a69fb97200eb90a8d7f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Introducción, juventud, participación, revisión del pronóstico previo a la invasión de Ucrania y primeras estimaciones."
+        },
+        {
+          "start": 17000,
+          "end": 33500,
+          "sha256": "74492f6fe0ba1c714e1e8a36cd64d7cabcf3027b588f19c78e0d9118748bb2b7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cooperación exterior, prioridades de la OTAN y de Estados Unidos, escenarios, comunicación y contactos diplomáticos."
+        },
+        {
+          "start": 33500,
+          "end": 50000,
+          "sha256": "f829073da2c61ee60378a8fd88687fb9cc3dce4d306d5ddd1fecdbafb434dcbe",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ayuda, negociación, riesgos de escalada, tratados, propaganda y continuidad política."
+        },
+        {
+          "start": 50000,
+          "end": 67500,
+          "sha256": "0105cc61eccf6f46ed6860061f34e94e3a67e93edb227d2b90598112aa45843a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Sanciones, sucesión, Bielorrusia, atribuciones sobre el conflicto e hipótesis iniciales de la investigación española."
+        },
+        {
+          "start": 67500,
+          "end": 82000,
+          "sha256": "576e5c1b220a6afb319ebb0ad3ac2e42d4daa8a6846eae0d8d8374c658ec8ad8",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Investigación, equilibrios europeos, cooperación regional, suministro energético, Irán y atribución del sabotaje."
+        },
+        {
+          "start": 82000,
+          "end": 99500,
+          "sha256": "c82edaee795bc649793666fde5d6ec85dc75347c28c659ece33287ab6c5875f0",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Taiwán, recursos hídricos, innovación, concentración de infraestructura, participación societaria y gobierno chino."
+        },
+        {
+          "start": 99500,
+          "end": 117000,
+          "sha256": "067d98e09a3f04779ffa1c9c001b75aa5758d45f30b3062dfb5e52952a5c3561",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Instituciones políticas, protestas, respuestas a crisis, tecnología india, cooperación internacional y peso demográfico."
+        },
+        {
+          "start": 117000,
+          "end": 134500,
+          "sha256": "346e6bf596ecdf9b6160874a6b73f9a31b732d7a2c04394b504f733b496d333b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Divisas, capacidad potencial de América Latina, cooperación iberoamericana, representación, responsabilidades y educación."
+        },
+        {
+          "start": 134500,
+          "end": 151500,
+          "sha256": "02fbaba187ca21939660ec0db77809114aad2ead5ad5ee024fbf518f26825557",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Becas, formación profesional, gestión pública, liderazgo, revisiones contrafactuales y objetivos internacionales."
+        },
+        {
+          "start": 151500,
+          "end": 169597,
+          "sha256": "27d39d3518b6990cc2c1b77dc64625bac7a26407010f8f3f5af0a40c9ca24aee",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Fiscalidad, Agenda 2030, euro digital, interfaces, perfiles, pronósticos demográficos, medios y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 169.597 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. Los contrastes posteriores se fechan aparte del episodio de 2022. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
