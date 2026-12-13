@@ -1673,6 +1673,182 @@
         "name": "Naomi Klein",
         "kind": "Persona",
         "note": "El autor invoca la doctrina del shock de Naomi Klein para formular su propia interpretación del miedo social."
+      },
+      {
+        "id": "ley-organica-1-2004",
+        "name": "Ley Orgánica 1/2004",
+        "kind": "Documento",
+        "note": "Introducción. Es la norma en torno a la cual el ensayo plantea preguntas sobre la protección y el funcionamiento del sistema judicial.",
+        "characterRange": [
+          7208,
+          7258
+        ],
+        "archiveSha256": "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688"
+      },
+      {
+        "id": "cgpj",
+        "name": "Consejo General del Poder Judicial",
+        "kind": "Institución",
+        "note": "Introducción. El autor alude a los informes judiciales al plantear cómo se registra la violencia de género.",
+        "characterRange": [
+          17941,
+          17989
+        ],
+        "archiveSha256": "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688"
+      },
+      {
+        "id": "clara-campoamor",
+        "name": "Clara Campoamor",
+        "kind": "Persona",
+        "note": "I. La narrativa de género · Parte I. El capítulo examina su defensa del sufragio femenino. El Congreso documenta el debate del 1 de octubre de 1931.",
+        "characterRange": [
+          39909,
+          39950
+        ],
+        "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"
+      },
+      {
+        "id": "victoria-kent",
+        "name": "Victoria Kent",
+        "kind": "Persona",
+        "note": "I. La narrativa de género · Parte I. El Congreso documenta su intervención sobre el momento para conceder el sufragio femenino.",
+        "characterRange": [
+          39801,
+          39843
+        ],
+        "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"
+      },
+      {
+        "id": "pauline-harmange",
+        "name": "Pauline Harmange",
+        "kind": "Persona",
+        "note": "I. La narrativa de género · Parte I. Se presenta como autora de una obra que Soto Ivars discute al analizar la retórica mediática.",
+        "characterRange": [
+          20670,
+          20692
+        ],
+        "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"
+      },
+      {
+        "id": "hombres-los-odio",
+        "name": "Hombres, los odio",
+        "kind": "Obra",
+        "note": "I. La narrativa de género · Parte I. El ensayo de Pauline Harmange figura como un ejemplo elegido por Soto Ivars para su análisis del discurso.",
+        "characterRange": [
+          20735,
+          20761
+        ],
+        "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"
+      },
+      {
+        "id": "almudena-hernando",
+        "name": "Almudena Hernando",
+        "kind": "Persona",
+        "note": "I. La narrativa de género · Parte I. Se recoge su interpretación de la relación entre desigualdad, especialización e individualidad.",
+        "characterRange": [
+          22281,
+          22318
+        ],
+        "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"
+      },
+      {
+        "id": "constitucion-espanola",
+        "name": "Constitución española",
+        "kind": "Documento",
+        "note": "I. La narrativa de género · Parte I. El ensayo analiza la reforma de 2024 del artículo 49 al tratar medidas de protección y discapacidad.",
+        "characterRange": [
+          42518,
+          42551
+        ],
+        "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"
+      },
+      {
+        "id": "claudia-goldin",
+        "name": "Claudia Goldin",
+        "kind": "Persona",
+        "note": "I. La narrativa de género · Parte I. Se cita su investigación sobre la evolución de la brecha salarial y el efecto que puede tener el nacimiento del primer hijo.",
+        "characterRange": [
+          56149,
+          56190
+        ],
+        "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"
+      },
+      {
+        "id": "convenio-estambul",
+        "name": "Convenio de Estambul",
+        "kind": "Documento",
+        "note": "I. La narrativa de género · Parte I. El capítulo utiliza el convenio del Consejo de Europa para discutir el alcance de las categorías de violencia contra la mujer y violencia doméstica.",
+        "characterRange": [
+          72564,
+          72606
+        ],
+        "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"
+      },
+      {
+        "id": "macroencuesta-2019",
+        "name": "Macroencuesta de Violencia contra la Mujer 2019",
+        "kind": "Estudio",
+        "note": "I. La narrativa de género · Parte I. Los módulos y la población de referencia se pueden consultar en la publicación y el cuestionario oficiales.",
+        "characterRange": [
+          68670,
+          68697
+        ],
+        "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"
+      },
+      {
+        "id": "nicholas-shackel",
+        "name": "Nicholas Shackel",
+        "kind": "Persona",
+        "note": "I. La narrativa de género · Parte II. El autor utiliza una distinción retórica analizada por Shackel para examinar el cambio entre tesis de distinto alcance en el debate público.",
+        "characterRange": [
+          21086,
+          21131
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "montserrat-comas",
+        "name": "Montserrat Comas",
+        "kind": "Persona",
+        "note": "I. La narrativa de género · Parte II. Figura en el relato del acto por el vigésimo aniversario de la ley, documentado por el Ministerio de Igualdad.",
+        "characterRange": [
+          4115,
+          4153
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "defensor-del-pueblo",
+        "name": "Defensor del Pueblo",
+        "kind": "Institución",
+        "note": "I. La narrativa de género · Parte II. Soto Ivars examina la procedencia de cifras de un informe monográfico de la institución publicado en 1998.",
+        "characterRange": [
+          58210,
+          58246
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "ministerio-interior-es",
+        "name": "Ministerio del Interior",
+        "kind": "Institución",
+        "note": "I. La narrativa de género · Parte II. El capítulo estudia el trabajo del ministerio sobre homicidios en la pareja y compara cifras de distintas publicaciones.",
+        "characterRange": [
+          47350,
+          47405
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "plan-violencia-domestica-1998",
+        "name": "Plan de Acción contra la Violencia Doméstica de 1998",
+        "kind": "Documento",
+        "note": "I. La narrativa de género · Parte II. El Consejo de Ministros aprobó el plan en abril de 1998. Soto Ivars lo consulta al rastrear una cifra histórica.",
+        "characterRange": [
+          58562,
+          58632
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
       }
     ],
     "canonicalDriveReview": {
@@ -1691,10 +1867,67 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Primera extracción de entidades y atribuciones del pasaje: Capítulo I, parte II, «La doctrina del shock»."
+        },
+        {
+          "start": 2050,
+          "end": 63303,
+          "sha256": "21174c776edc33a65644757c0f94fccfa423519e83c7b40a1bb5adb513f3e0c3",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Nicholas Shackel, Montserrat Comas, el Defensor del Pueblo, el Ministerio del Interior, el INE y el plan de 1998."
         }
-      ]
+      ],
+      "appendices": {
+        "introduccion": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "unit": "characters",
+          "totalUnits": 24391,
+          "sha256": "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688",
+          "readbackVerified": true,
+          "batches": [
+            {
+              "start": 0,
+              "end": 24391,
+              "sha256": "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El OCR presenta cortes y errores de reconocimiento.",
+              "findings": "Referencia a la Ley Orgánica 1/2004 y al Consejo General del Poder Judicial."
+            }
+          ]
+        },
+        "capitulo-i-parte-i": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "unit": "characters",
+          "totalUnits": 76444,
+          "sha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readbackVerified": true,
+          "batches": [
+            {
+              "start": 0,
+              "end": 76444,
+              "sha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El OCR presenta cortes y errores de reconocimiento. Se coteja el solapamiento con la copia del texto principal para evitar contarlo dos veces.",
+              "findings": "Campoamor, Kent, Goldin, Harmange, la Constitución, el Convenio de Estambul, la obra de Hernando y la Macroencuesta."
+            }
+          ]
+        }
+      }
     },
-    "supplementalSections": 2
+    "supplementalSections": 0,
+    "relationships": [
+      {
+        "a": "pauline-harmange",
+        "b": "hombres-los-odio",
+        "type": "Autoría documentada",
+        "source": "https://www.planetadelibros.com/libro-hombres-los-odio/324498",
+        "note": "La editorial atribuye el ensayo Hombres, los odio a Pauline Harmange."
+      }
+    ]
   },
   {
     "slug": "libertad-igualdad",

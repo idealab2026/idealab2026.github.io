@@ -155,17 +155,17 @@
    ["25 - libro de goldstein", 587650, 653264]
   ]},
   "esto-no-existe": {sha256: "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb", sections: [
-   ["Introducción", 0, 24391, "introduccion", "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688"],
-   ["I. La narrativa de género · Parte I", 0, 76444, "capitulo-i-parte-i", "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"],
-   ["I - la narrativa de género parte ii", 39, 63303],
-   ["Ii - la ley que lo cambió todo parte i", 63347, 120877],
-   ["Ii - la ley que lo cambió todo parte ii", 120922, 171184],
-   ["Iii - lo que no existe", 171212, 259958],
-   ["Iv - la denuncia como un arma - parte i", 260003, 340164],
-   ["Iv - la denuncia como un arma - parte ii", 340210, 435239],
-   ["V - los hijos - parte i", 435268, 517049],
-   ["V - los hijos - parte ii", 517079, 585975],
-   ["Vi - la reacción", 585997, 629729]
+   ["Introducción", 2073, 24391, "introduccion", "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688"],
+   ["I. La narrativa de género · Parte I", 0, 74801, "capitulo-i-parte-i", "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"],
+   ["I. La narrativa de género · Parte II", 39, 63303],
+   ["II. La ley que lo cambió todo · Parte I", 63347, 120877],
+   ["II. La ley que lo cambió todo · Parte II", 120922, 171184],
+   ["III. Lo que no existe", 171212, 259958],
+   ["IV. La denuncia como un arma · Parte I", 260003, 340164],
+   ["IV. La denuncia como un arma · Parte II", 340210, 435239],
+   ["V. Los hijos · Parte I", 435268, 517049],
+   ["V. Los hijos · Parte II", 517079, 585975],
+   ["VI. La reacción", 585997, 629729]
   ]},
   "libertad-igualdad": {sha256: "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d", sections: [
    ["1. cómo hemos llegado hasta aquí", 36, 85177],
