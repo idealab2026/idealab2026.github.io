@@ -63505,6 +63505,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se discute qué clase de evidencia permite pasar de una lectura de Platón a la identificación de una sociedad y un lugar."
+        },
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [228965, 234530)",
+          "characterRange": [
+            228965,
+            234530
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas examina el uso de la Atlántida como relato filosófico y explica qué necesitaría una identificación arqueológica separada."
         }
       ]
     },
@@ -63987,6 +64000,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [170460, 172020)",
+          "characterRange": [
+            170460,
+            172020
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas distingue los rasgos del canon artístico de Amarna de una modificación corporal, que requiere evidencia osteológica."
         }
       ],
       "documentaryReferences": [
@@ -64542,6 +64568,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16550, 20140)",
+          "characterRange": [
+            16550,
+            20140
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio trata los acontecimientos del horizonte y la astronomía útil para organizar actividades, y propone examinar su relación con el paisaje."
         }
       ]
     },
@@ -64944,6 +64983,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [73230, 74630)",
+          "characterRange": [
+            73230,
+            74630
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas propone interpretar la composición y los motivos animales de los geoglifos dentro de su cultura y critica la lectura como pistas."
         }
       ],
       "documentaryReferences": [
@@ -65062,6 +65114,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [168850, 170420)",
+          "characterRange": [
+            168850,
+            170420
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista contrasta prácticas andinas de modificación craneal con lecturas modernas que proyectan siluetas de la cultura popular."
         }
       ],
       "documentaryReferences": [
@@ -65138,6 +65203,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [42670, 44140)",
+          "characterRange": [
+            42670,
+            44140
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas recurre al diario de Merer para anclar una fase del suministro de piedra durante el reinado de Keops."
         }
       ],
       "documentaryReferences": [
@@ -65476,6 +65554,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [231020, 231910)",
+          "characterRange": [
+            231020,
+            231910
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas presenta la autenticación histórica de Altamira como un caso en que se revisó una interpretación previa."
         }
       ],
       "documentaryReferences": [
@@ -65630,6 +65721,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [129340, 136020)",
+          "characterRange": [
+            129340,
+            136020
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas discute las fases aún por aclarar de Göbekli Tepe y la evidencia que haría falta para asignarlo a una civilización anterior."
         }
       ],
       "documentaryReferences": [
@@ -65820,12 +65924,2173 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [102650, 105100)",
+          "characterRange": [
+            102650,
+            105100
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación distingue la posibilidad de vida en el universo de la evidencia necesaria para atribuir un monumento a una intervención externa."
         }
       ],
       "documentaryReferences": [
         {
           "label": "NASA · preguntas sobre fenómenos anómalos y evidencia disponible",
           "url": "https://science.nasa.gov/uap/faqs/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1428",
+      "title": "Función, acceso y material al clasificar monumentos piramidales",
+      "statement": "Vivas propone comparar el acceso a cámaras, el uso de plataformas y el material antes de agrupar bajo un mismo nombre los monumentos de Egipto, Mesoamérica, China y el sudeste asiático.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3430, 6000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos coinciden entre los edificios y cuáles responden a usos distintos?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3430, 6000)",
+          "characterRange": [
+            3430,
+            6000
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1429",
+      "title": "Estabilidad geométrica y convergencia arquitectónica",
+      "statement": "Vivas explica que una base ancha y el estrechamiento gradual ofrecen una solución estructural que sociedades distintas pudieron alcanzar por separado.",
+      "kind": "mecanismo",
+      "domain": "Arqueología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5850, 9010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué alternativas explica la forma por sí sola y qué vestigios ayudarían a identificar una transmisión?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5850, 9010)",
+          "characterRange": [
+            5850,
+            9010
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1430",
+      "title": "Reconstrucción técnica y disponibilidad de organizar una obra",
+      "statement": "Vivas distingue la posibilidad de reproducir una pieza con herramientas disponibles de estimar el coste, la coordinación y la escala de la obra completa.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [14500, 16050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué materiales, tiempos de trabajo y pérdidas mediría una reconstrucción escalada?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14500, 16050)",
+          "characterRange": [
+            14500,
+            16050
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1431",
+      "title": "Altura construida y cota de base al comparar pirámides",
+      "statement": "La conversación distingue la altura de un edificio sobre su base de la cota de su vértice sobre la meseta. Un diseño común exigiría además esclarecer las fases de obra.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [25300, 27110)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resulta de comparar las alturas originales con la topografía y las fechas de construcción?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25300, 27110)",
+          "characterRange": [
+            25300,
+            27110
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1432",
+      "title": "Rampas documentadas y recorrido específico de la obra",
+      "statement": "Vivas reúne rastros de rampas, trineos y transporte. Las piezas apoyan familias de soluciones, con incertidumbre sobre la geometría y la secuencia usadas en la Gran Pirámide.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [27220, 30100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué trazados permiten explicar la transición entre fases y dejan huellas diferenciables?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27220, 30100)",
+          "characterRange": [
+            27220,
+            30100
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Francés de Arqueología Oriental · excavaciones de Uadi el-Jarf y diario de Merer",
+          "url": "https://www.ifao.egnet.net/recherche/archeologie/ouadi-el-jarf/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1433",
+      "title": "Títulos administrativos y atribución de un diseño",
+      "statement": "Vivas alude a Hemiunu al discutir quién pudo supervisar la obra de Keops. Un título de alto rango ayuda a reconstruir funciones y deja abierta la autoría de decisiones precisas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [30350, 31280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inscripciones vinculan un cargo, su titular y un encargo concreto?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [30350, 31280)",
+          "characterRange": [
+            30350,
+            31280
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1434",
+      "title": "Capacidad de alojamiento y efectivos simultáneos",
+      "statement": "Vivas examina cómo estimar la mano de obra a partir de edificios, turnos y oficios. La capacidad del asentamiento depende de qué población se incluya y de si el trabajo era estacional.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [40350, 41680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuántos pobladores simultáneos eran trabajadores directos, personal auxiliar o residentes?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [40350, 41680)",
+          "characterRange": [
+            40350,
+            41680
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ancient Egypt Research Associates · excavaciones de Heit el-Ghurab",
+          "url": "https://aeraweb.org/projects/lost-city/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1435",
+      "title": "Datación de una entrega y duración total de un proyecto",
+      "statement": "Vivas contrapone el registro logístico contemporáneo de Merer a la estimación retrospectiva transmitida por Heródoto. La fecha de una entrega fija una fase del proyecto.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [41680, 44290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fechas de inicio, abastecimiento y finalización pueden establecerse independientemente?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41680, 44290)",
+          "characterRange": [
+            41680,
+            44290
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Francés de Arqueología Oriental · excavaciones de Uadi el-Jarf y diario de Merer",
+          "url": "https://www.ifao.egnet.net/recherche/archeologie/ouadi-el-jarf/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1436",
+      "title": "Registros de asistencia y distancia entre centros de trabajo",
+      "statement": "Vivas menciona registros de ausencias de trabajadores. El ostracón del British Museum pertenece al Reino Nuevo y documenta otro contexto laboral, posterior al de Guiza.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44300, 48000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencias de la IV dinastía permiten averiguar las condiciones laborales en Guiza?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44300, 48000)",
+          "characterRange": [
+            44300,
+            48000
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Hamburgo · registro de ausencias de Deir el-Medina",
+          "url": "https://www.csmc.uni-hamburg.de/publications/aom/mom/54-en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1437",
+      "title": "Abastecimiento de trabajadores y estatus laboral",
+      "statement": "Vivas interpreta el alojamiento, la dieta y la organización del trabajo como señales de una población especializada. Esas huellas por sí mismas dejan abiertas las obligaciones y condiciones de cada grupo.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [48000, 51350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué combinación de registros administrativos, restos y entierros permitiría distinguir categorías de trabajo?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48000, 51350)",
+          "characterRange": [
+            48000,
+            51350
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ancient Egypt Research Associates · excavaciones de Heit el-Ghurab",
+          "url": "https://aeraweb.org/projects/lost-city/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1438",
+      "title": "Mampostería, desplazamiento y resistencia de una pirámide",
+      "statement": "Vivas atribuye parte de la resistencia a la forma de la base y a diferencias de altura y ajuste entre piezas. Atribuir a los constructores una finalidad sísmica requeriría huellas adicionales de diseño.",
+      "kind": "mecanismo",
+      "domain": "Arqueología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [51355, 55200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mediciones distinguen el beneficio estructural de la intención de los constructores?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [51355, 55200)",
+          "characterRange": [
+            51355,
+            55200
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1439",
+      "title": "Microvibraciones y extrapolación a terremotos intensos",
+      "statement": "Vivas recuerda que el tráfico y otras vibraciones corrientes permiten ensayar un modelo en un rango pequeño. Las predicciones para un terremoto fuerte dependen de sus supuestos fuera del rango observado.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [55200, 56970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se valida un modelo cuando la respuesta de los materiales puede cambiar bajo cargas mayores?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [55200, 56970)",
+          "characterRange": [
+            55200,
+            56970
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1440",
+      "title": "Acabar una pirámide y construir otra como prueba entre hipótesis",
+      "statement": "Vivas pregunta qué explican la terminación de la Pirámide Acodada y la construcción separada de la Roja. La ficha del ministerio presenta una corrección de diseño. La finalidad exacta exige cotejar las fases de ambos complejos.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [57500, 61310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones favorecerían una revisión estructural, un nuevo programa ritual o una combinación?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [57500, 61310)",
+          "characterRange": [
+            57500,
+            61310
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Pirámide Acodada de Dahshur",
+          "url": "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Pirámide Roja y su revestimiento",
+          "url": "https://egymonuments.gov.eg/monuments/the-red-pyramid"
+        }
+      ]
+    },
+    {
+      "id": "idea-1441",
+      "title": "Pendiente constructiva y medición de un acontecimiento solar",
+      "statement": "Vivas propone asociar las pendientes de Dahshur con ortos y el calendario. La prueba necesita especificar si compara inclinación del terreno, altura, azimut o trayectoria aparente y calcular el horizonte histórico.",
+      "kind": "objecion",
+      "domain": "Arqueoastronomía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [61390, 64540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ángulo predice cada fecha, desde qué punto, y con qué tolerancia?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [61390, 64540)",
+          "characterRange": [
+            61390,
+            64540
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Pirámide Acodada de Dahshur",
+          "url": "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1442",
+      "title": "Dos complejos y lectura de la doble realeza de Esnofru",
+      "statement": "Vivas interpreta las pirámides de Dahshur a partir de la dualidad entre Alto y Bajo Egipto y propone una función de cenotafio. El color actual de la Roja también se relaciona con la pérdida de su revestimiento calizo.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [64600, 67700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonios establecen la función de cada complejo y su apariencia en el Reino Antiguo?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [64600, 67700)",
+          "characterRange": [
+            64600,
+            67700
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Pirámide Acodada de Dahshur",
+          "url": "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Pirámide Roja y su revestimiento",
+          "url": "https://egymonuments.gov.eg/monuments/the-red-pyramid"
+        }
+      ]
+    },
+    {
+      "id": "idea-1443",
+      "title": "Eje visual de Guiza hacia Heliópolis y fases dinásticas",
+      "statement": "Vivas relaciona aristas, calzadas y la visual hacia Heliópolis con un programa astronómico. Una propuesta publicada interpreta alineaciones dinásticas entre construcciones sucesivas, compatible con decisiones tomadas por separado.",
+      "kind": "tesis",
+      "domain": "Arqueoastronomía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [67840, 69900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puntos, horizonte y fechas son necesarios para distinguir una planificación conjunta de una alineación sucesiva?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [67840, 69900)",
+          "characterRange": [
+            67840,
+            69900
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Giulio Magli · topografía y alineaciones de los complejos piramidales del Reino Antiguo",
+          "url": "https://arxiv.org/abs/0903.1416"
+        },
+        {
+          "label": "Universidad de Harvard · Digital Giza, personas y lugares",
+          "url": "https://giza.fas.harvard.edu/commontopics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1444",
+      "title": "Identidad de iniciado y receptividad a explicaciones simples",
+      "statement": "Vivas propone que ciertos relatos de revelación ganan atractivo al ofrecer pertenencia y una explicación compacta. El episodio plantea un mecanismo editorial y psicológico sin medir su frecuencia en la audiencia.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [70400, 73900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué experimentos o comparaciones separarían la búsqueda de pertenencia de la curiosidad y los conocimientos previos?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70400, 73900)",
+          "characterRange": [
+            70400,
+            73900
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1445",
+      "title": "Pluralidad de interpretaciones y reglas de conservación",
+      "statement": "Vivas admite vivencias y lecturas personales en un yacimiento y defiende normas comunes para evitar el deterioro de relieves y esculturas.",
+      "kind": "tesis",
+      "domain": "Patrimonio",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [80500, 83300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medidas de visita protegen elementos frágiles y permiten experiencias distintas?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80500, 83300)",
+          "characterRange": [
+            80500,
+            83300
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1446",
+      "title": "Oferta divulgativa y mercado de los relatos de misterio",
+      "statement": "Vivas sostiene que la disponibilidad desigual de divulgación especializada contribuyó a que algunos relatos dominaran la oferta para un público general. Es una interpretación expresada en la entrevista.",
+      "kind": "tesis",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [83350, 88900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se podría comparar el acceso, la distribución y la audiencia de distintos formatos en varias décadas?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [83350, 88900)",
+          "characterRange": [
+            83350,
+            88900
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1447",
+      "title": "Equilibrio de voces y comprobación periodística",
+      "statement": "Vivas cuestiona los debates que asignan espacios iguales a dos propuestas y dejan una afirmación comprobable sin investigar. La tarea periodística incluye comprobar qué predice y acredita cada propuesta.",
+      "kind": "objecion",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [88920, 91600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones pueden hacerse antes de emitir un debate y qué fuentes quedarían pendientes?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [88920, 91600)",
+          "characterRange": [
+            88920,
+            91600
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1448",
+      "title": "Pregunta retórica convertida en premisa de un documental",
+      "statement": "Vivas describe secuencias en que una pregunta abierta introduce una conjetura y el montaje posterior actúa como si esa conjetura estuviera confirmada.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [91700, 93700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué marcas de guion o edición permiten rastrear el salto entre posibilidad, evidencia e inferencia?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [91700, 93700)",
+          "characterRange": [
+            91700,
+            93700
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1449",
+      "title": "Experiencia anómala y repertorio aprendido de interpretaciones",
+      "statement": "Vivas reconoce experiencias que le cuesta explicar y analiza cómo el cine y las convenciones del género ofrecen etiquetas causales. Incluso varios recuerdos requieren verificar qué observó cada persona y cuándo.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [95700, 100710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros independientes permitirían comparar la experiencia con las explicaciones físicas y culturales?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [95700, 100710)",
+          "characterRange": [
+            95700,
+            100710
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1450",
+      "title": "Afloramiento submarino y señales de una modificación humana",
+      "statement": "Vivas toma Yonaguni como ejemplo para distinguir forma geométrica, formación natural y posible retoque. Herramientas, huellas de trabajo o una asociación estratigráfica aumentarían la capacidad de discriminar hipótesis.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [107560, 111450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones podrían refutar los modelos geológico y arqueológico en un sector concreto?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [107560, 111450)",
+          "characterRange": [
+            107560,
+            111450
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1451",
+      "title": "Anomalía geofísica, interpretación y comprobación arqueológica",
+      "statement": "Al hablar de Gunung Padang, la entrevista distingue detectar un contraste físico de identificar una cámara. Litología, humedad y geometría pueden producir respuestas distintas y deben evaluarse antes de asignarles un uso.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [112950, 115360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué perfiles o pruebas independientes descartarían diferencias naturales del subsuelo?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [112950, 115360)",
+          "characterRange": [
+            112950,
+            115360
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1452",
+      "title": "Edad de una muestra y fecha de construcción en Gunung Padang",
+      "statement": "Vivas cuestiona equiparar la edad de una muestra de suelo con la de una construcción. El aviso editorial confirma que las muestras sometidas a radiocarbono carecían de asociación fiable con vestigios de fabricación humana.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [115500, 119070)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué contexto sellado vincularía una fecha medida con una acción constructiva?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [115500, 119070)",
+          "characterRange": [
+            115500,
+            119070
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archaeological Prospection · retractación y motivo de la revisión de Gunung Padang",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/arp.1932"
+        }
+      ]
+    },
+    {
+      "id": "idea-1453",
+      "title": "Retractación editorial y trazabilidad de una afirmación",
+      "statement": "Publicar tras revisión por pares permite que otros examinen métodos y muestras. La retractación de Gunung Padang conserva una referencia comprobable a la conclusión que perdió respaldo y explica el motivo.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [119110, 120820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de una hipótesis siguen abiertas cuando se invalida su estimación cronológica principal?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [119110, 120820)",
+          "characterRange": [
+            119110,
+            120820
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archaeological Prospection · retractación y motivo de la revisión de Gunung Padang",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/arp.1932"
+        }
+      ]
+    },
+    {
+      "id": "idea-1454",
+      "title": "Conjunto ceremonial e identificación de una función de templo",
+      "statement": "Vivas prefiere describir Göbekli Tepe como lugar de encuentro ceremonial. La función requiere distinguir culto, usos domésticos y reuniones colectivas, y considerar el conjunto de yacimientos regionales.",
+      "kind": "concepto",
+      "domain": "Arqueología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [120900, 125600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué huellas permitirían atribuir usos específicos a recintos distintos en un mismo asentamiento?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [120900, 125600)",
+          "characterRange": [
+            120900,
+            125600
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO e ICOMOS · evaluación arqueológica de Göbekli Tepe",
+          "url": "https://whc.unesco.org/archive/2018/whc18-42com-inf8B1-en.pdf#page=322"
+        }
+      ]
+    },
+    {
+      "id": "idea-1455",
+      "title": "Monumentalidad y orden de la sedentarización en Anatolia",
+      "statement": "Vivas propone revisar una secuencia lineal entre agricultura, residencia y construcción ritual. La comparación con Çatalhöyük y Karahantepe pone en juego la contemporaneidad de espacios, prácticas y evidencias de subsistencia.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [126310, 130420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué secuencias de ocupación y restos de plantas y animales permitirían estimar si los procesos se solaparon?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [126310, 130420)",
+          "characterRange": [
+            126310,
+            130420
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO e ICOMOS · evaluación arqueológica de Göbekli Tepe",
+          "url": "https://whc.unesco.org/archive/2018/whc18-42com-inf8B1-en.pdf#page=322"
+        }
+      ]
+    },
+    {
+      "id": "idea-1456",
+      "title": "Sincronía climática y evidencia de continuidad cultural",
+      "statement": "Vivas separa la presencia del Dryas Reciente, sus causas en discusión y la atribución de monumentos de Anatolia a supervivientes de una civilización hipotética. Cada inferencia necesita un registro propio.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [132100, 136180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué secuencia arqueológica demostraría continuidad o transferencia a través de la transición climática?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [132100, 136180)",
+          "characterRange": [
+            132100,
+            136180
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cheng y colaboradores · estructura temporal y dinámica climática del Dryas Reciente",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7519346/"
+        },
+        {
+          "label": "Holliday y colaboradores · revisión crítica de la hipótesis de impacto",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0012825223001915"
+        },
+        {
+          "label": "Kennett y colaboradores · respuesta a la revisión sobre la hipótesis de impacto",
+          "url": "https://doi.org/10.1016/j.earscirev.2024.104960"
+        }
+      ]
+    },
+    {
+      "id": "idea-1457",
+      "title": "Viaje experimental y ruta utilizada en la historia",
+      "statement": "Vivas confronta el cruce experimental de la Kon-Tiki con la pregunta del origen de la población rapanui. Una travesía exitosa demuestra viabilidad bajo ciertas condiciones y deja abiertas la frecuencia, la dirección y la época de los contactos.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [137500, 138690)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros cronológicos, biológicos y materiales permitirían orientar la ruta?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [137500, 138690)",
+          "characterRange": [
+            137500,
+            138690
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1458",
+      "title": "Ascendencia de Rapa Nui y contacto preeuropeo con América",
+      "statement": "La entrevista distingue el poblamiento polinesio de Rapa Nui de posibles contactos americanos. Los genomas antiguos analizados en 2024 respaldan una contribución americana anterior al contacto europeo y dejan aspectos de la navegación sin resolver.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [138700, 140250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué otros registros podrían establecer quién viajó, en qué dirección y si hubo varios contactos?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [138700, 140250)",
+          "characterRange": [
+            138700,
+            140250
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Moreno-Mayar y colaboradores · genomas antiguos de Rapa Nui y contacto preeuropeo",
+          "url": "https://www.nature.com/articles/s41586-024-07881-4"
+        }
+      ]
+    },
+    {
+      "id": "idea-1459",
+      "title": "Propiedad geofísica de un lugar e intención ceremonial",
+      "statement": "Vivas propone examinar si alguna condición del subsuelo influyó en la elección de lugares rituales. Medir un campo o una anomalía, vincularlo a una percepción y demostrar su uso antiguo son pruebas diferentes y siguen abiertas en los ejemplos discutidos.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [140900, 145700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comparación ciega, controles geológicos y evidencia arqueológica requiere cada hipótesis?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [140900, 145700)",
+          "characterRange": [
+            140900,
+            145700
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1460",
+      "title": "Hueco, grieta y cámara atribuida a la Esfinge",
+      "statement": "Vivas distingue cavidades y anomalías de la propuesta de una sala documental bajo la Esfinge. Dimensiones, estratigrafía, acceso e indicios de talla son variables para evaluar cada rasgo.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [149800, 151240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cartografía y medidas independientes permiten caracterizar los rasgos observados?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [149800, 151240)",
+          "characterRange": [
+            149800,
+            151240
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Gran Esfinge, atribución y Estela del Sueño",
+          "url": "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1461",
+      "title": "Puesta solar en Guiza y lectura del signo del horizonte",
+      "statement": "Vivas vincula una puesta solar entre las pirámides con el signo egipcio del horizonte. La lectura iconográfica pide reconstruir el punto de observación y las fases de obra para sostener una acción de diseño.",
+      "kind": "tesis",
+      "domain": "Arqueoastronomía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [151300, 153030)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Desde qué posición y durante qué intervalo aparece la silueta y qué documentos permiten asociarla al proyecto?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [151300, 153030)",
+          "characterRange": [
+            151300,
+            153030
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Giulio Magli · topografía y alineaciones de los complejos piramidales del Reino Antiguo",
+          "url": "https://arxiv.org/abs/0903.1416"
+        },
+        {
+          "label": "Universidad de Harvard · Digital Giza, personas y lugares",
+          "url": "https://giza.fas.harvard.edu/commontopics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1462",
+      "title": "Atribución de las pirámides de Guiza y revisión de su secuencia",
+      "statement": "Vivas plantea un diseño de Keops para todo el conjunto y posibles reutilizaciones por sus sucesores. El catálogo de Harvard atribuye los tres grandes complejos a Keops, Kefrén y Micerino. La hipótesis de reutilización necesita una estratigrafía de obras y epigrafía compatibles.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [153360, 156000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencias permitirían datar el inicio y las reformas de cada complejo?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [153360, 156000)",
+          "characterRange": [
+            153360,
+            156000
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Harvard · Digital Giza, personas y lugares",
+          "url": "https://giza.fas.harvard.edu/commontopics/"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Gran Esfinge, atribución y Estela del Sueño",
+          "url": "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1463",
+      "title": "Estela del Sueño y recepción esotérica de un monumento",
+      "statement": "Vivas distingue el relato de legitimación de Tutmosis IV en la estela de una interpretación moderna que proyecta una sala atlante bajo la Esfinge. El monumento no constituye evidencia independiente de esa lectura posterior.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [158690, 161240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dice la estela, qué función tiene su composición visual y cuándo aparece la lectura del archivo atlante?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [158690, 161240)",
+          "characterRange": [
+            158690,
+            161240
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Gran Esfinge, atribución y Estela del Sueño",
+          "url": "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1464",
+      "title": "Hipótesis de una segunda Esfinge y verificación independiente",
+      "statement": "La entrevista revisa propuestas de emplazamiento basadas en simetría o detección remota. Su comprobación exige datos abiertos a examen, objetivos definidos y corroboración de campo.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [161480, 165790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Pueden equipos independientes reproducir la observación, distinguir el fondo y confirmar una forma tallada?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [161480, 165790)",
+          "characterRange": [
+            161480,
+            165790
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1465",
+      "title": "Cabezas no humanas y gramática visual funeraria",
+      "statement": "Vivas examina figuras del Valle de los Reyes en el contexto de guardianes y umbrales del inframundo. La misma iconografía combina animales, cuerpos humanos y atributos cuyo significado puede variar.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [165880, 169000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasaje, mano y posición del guardián se repiten en versiones comparables de una escena?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [165880, 169000)",
+          "characterRange": [
+            165880,
+            169000
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1466",
+      "title": "Papiro Tulli y verificación de una cadena de transmisión",
+      "statement": "Vivas observa que el relato atribuido al papiro Tulli circula por transcripciones y traducciones sin el supuesto original. La autenticidad y las lecturas astronómicas dependen de la procedencia y la filología.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [172010, 174700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué historia de custodia y qué testimonios independientes permitirían fechar el texto y comprobar su lectura?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [172010, 174700)",
+          "characterRange": [
+            172010,
+            174700
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1467",
+      "title": "Relieves de Dendera y lectura conjunta de inscripción e imagen",
+      "statement": "Vivas relaciona con Harsomtus la figura de una serpiente que emerge de un loto. El análisis epigráfico de escenas de Dendera proporciona una comparación contextual para la lectura moderna como bombilla.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [174820, 178930)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué corresponden a nombres, fórmulas y atributos en relieves completos de la misma tradición?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [174820, 178930)",
+          "characterRange": [
+            174820,
+            178930
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Francés de Arqueología Oriental · análisis epigráfico del loto y Harsomtus",
+          "url": "https://www.ifao.egnet.net/bifao/082/10/#page=5"
+        }
+      ]
+    },
+    {
+      "id": "idea-1468",
+      "title": "Jeroglíficos superpuestos y pareidolia en Abidos",
+      "statement": "Vivas describe una superposición de titulaturas de Seti I y Ramsés II y la pérdida parcial de la capa que las separaba. Comparar signos vecinos y reconstruir ambas series permite poner a prueba el origen de las siluetas modernas.",
+      "kind": "mecanismo",
+      "domain": "Arqueología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [179010, 184080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué trazos se leen en cada fase y dónde se mantiene intacta la fórmula compartida?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [179010, 184080)",
+          "characterRange": [
+            179010,
+            184080
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "José Miguel Parra · reescritura de las inscripciones en el templo de Seti I",
+          "url": "https://elpais.com/elviajero/viajes/2025-08-07/jose-miguel-parra-especialista-en-el-mundo-faraonico-para-mi-es-un-error-ir-solamente-a-egipto-para-hacerse-las-fotos-con-las-piramides.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1469",
+      "title": "Inscripción atribuida a Tutankamón y origen de un titular",
+      "statement": "La entrevista diferencia las fórmulas funerarias de protección de la frase atribuida en prensa a la tumba. El archivo de la excavación y las crónicas contemporáneas permiten contrastar procedencia y cronología.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [184110, 186180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué inventario y objeto se documenta cada fórmula y cuándo se publicó por primera vez la atribución?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [184110, 186180)",
+          "characterRange": [
+            184110,
+            186180
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Griffith de la Universidad de Oxford · archivo de la excavación de Tutankamón",
+          "url": "https://tutankhamun.griffith.ox.ac.uk/history_of_the_archive"
+        },
+        {
+          "label": "Instituto Griffith de la Universidad de Oxford · cobertura de prensa y relato de la maldición",
+          "url": "https://www.griffith.ox.ac.uk/learning/learn/discovering-tutankhamun-education-resources.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "id": "idea-1470",
+      "title": "Conservación material y categoría contractual de tumba intacta",
+      "statement": "Vivas distingue señales de antiguas intrusiones de la preservación del enterramiento real y plantea cómo las reglas de reparto alteraron la disputa. Las notas de Carter permiten examinar la evidencia material; el efecto jurídico requiere revisar el permiso y la correspondencia.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [186210, 189020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos se usaron para definir el estatuto de la tumba en cada etapa de la negociación?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [186210, 189020)",
+          "characterRange": [
+            186210,
+            189020
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Griffith de la Universidad de Oxford · archivo de la excavación de Tutankamón",
+          "url": "https://tutankhamun.griffith.ox.ac.uk/history_of_the_archive"
+        },
+        {
+          "label": "Instituto Griffith de la Universidad de Oxford · índice de las notas sobre intrusiones",
+          "url": "https://www-griffith.ames.ox.ac.uk/gri/4elres.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1471",
+      "title": "Exclusiva periodística e incentivos para difundir una maldición",
+      "statement": "Vivas relaciona la exclusiva de The Times con el incentivo de los competidores por ofrecer noticias propias tras la muerte de Carnarvon. La difusión puede comprobarse por fechas y países.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [189040, 193580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medios publicaron primero las versiones y cuáles tenían acceso directo al archivo de excavación?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [189040, 193580)",
+          "characterRange": [
+            189040,
+            193580
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Griffith de la Universidad de Oxford · cobertura de prensa y relato de la maldición",
+          "url": "https://www.griffith.ox.ac.uk/learning/learn/discovering-tutankhamun-education-resources.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "id": "idea-1472",
+      "title": "Definición previa de exposición al evaluar una maldición",
+      "statement": "La entrevista describe cómo los relatos ampliaban el grupo de afectados después de cada muerte. Una cohorte histórica definió exposición y supervivencia con registros y no halló una asociación estadísticamente significativa; su tamaño limita la precisión.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [192250, 193775)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Con qué definición de exposición cambia la estimación y qué incertidumbre conserva la muestra?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [192250, 193775)",
+          "characterRange": [
+            192250,
+            193775
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Mark R. Nelson · estudio histórico de cohorte sobre la maldición de la momia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1473",
+      "title": "Fama póstuma y conservación diferencial del ajuar de un rey",
+      "statement": "Vivas atribuye parte de la fama de Tutankamón a la excepcional conservación de sus objetos funerarios y a la cobertura. La visibilidad arqueológica y posterior ofrece una medida distinta de la importancia política del reinado.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [196610, 198720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes contemporáneas permiten comparar reinados sin usar la cantidad de piezas que sobrevivieron como indicador?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [196610, 198720)",
+          "characterRange": [
+            196610,
+            198720
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Griffith de la Universidad de Oxford · archivo de la excavación de Tutankamón",
+          "url": "https://tutankhamun.griffith.ox.ac.uk/history_of_the_archive"
+        }
+      ]
+    },
+    {
+      "id": "idea-1474",
+      "title": "Cielo representado en el techo de Senenmut",
+      "statement": "La conversación vincula el estudio del techo de la tumba TT353 con la astronomía cultural. Un esquema de astros permite estudiar clasificaciones y vínculos rituales con el cielo junto a su soporte funerario.",
+      "kind": "concepto",
+      "domain": "Arqueoastronomía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [198750, 201760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes del techo pueden asociarse a astros o ciclos y cuáles se mantienen en discusión?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [198750, 201760)",
+          "characterRange": [
+            198750,
+            201760
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Metropolitano de Arte · reproducción del techo astronómico de la tumba de Senenmut",
+          "url": "https://www.metmuseum.org/art/collection/search/544566"
+        },
+        {
+          "label": "ICOMOS y Unión Astronómica Internacional · estudio temático sobre arqueoastronomía",
+          "url": "https://whc.unesco.org/document/104639"
+        }
+      ]
+    },
+    {
+      "id": "idea-1475",
+      "title": "Fecha elegida para ajustar una semejanza con Orión",
+      "statement": "Vivas cuestiona retroceder la fecha y transformar un mapa del cinturón hasta acercarlo a las pirámides. Con más grados de libertad aumenta el número de parecidos posibles, que deben contrastarse con la cronología independiente.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [201910, 205050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué semejanza se obtiene con fecha, orientación, escala y márgenes fijados antes de mirar el resultado?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [201910, 205050)",
+          "characterRange": [
+            201910,
+            205050
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Harvard · Digital Giza, personas y lugares",
+          "url": "https://giza.fas.harvard.edu/commontopics/"
+        },
+        {
+          "label": "Instituto Francés de Arqueología Oriental · excavaciones de Uadi el-Jarf y diario de Merer",
+          "url": "https://www.ifao.egnet.net/recherche/archeologie/ouadi-el-jarf/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1476",
+      "title": "Erosión de la Esfinge y equifinalidad del desgaste",
+      "statement": "Vivas sostiene que un surco vertical no identifica por sí solo un mecanismo ni fecha el tallado. Se requiere contrastar litología, agentes de meteorización, cronología y comparaciones locales.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [205150, 212230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué distribución de surcos y muestras permitirían pesar procesos diferentes en un mismo recinto?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [205150, 212230)",
+          "characterRange": [
+            205150,
+            212230
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1477",
+      "title": "Latitud, culminación de las estrellas y serdab de Zoser",
+      "statement": "Vivas propone vincular la orientación del serdab de Saqqara con el paso bajo de las estrellas circumpolares y con tradiciones de Abidos. La hipótesis exige reconstruir altura y azimut con la latitud, la época y el horizonte precisos.",
+      "kind": "tesis",
+      "domain": "Arqueoastronomía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [212750, 217800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué trayectorias y líneas de visión se pueden medir en los dos conjuntos?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [212750, 217800)",
+          "characterRange": [
+            212750,
+            217800
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · complejo de la pirámide escalonada de Zoser",
+          "url": "https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser/"
+        },
+        {
+          "label": "ICOMOS y Unión Astronómica Internacional · estudio temático sobre arqueoastronomía",
+          "url": "https://whc.unesco.org/document/104639"
+        }
+      ]
+    },
+    {
+      "id": "idea-1478",
+      "title": "Conductos de la Gran Pirámide y selección de blancos celestes",
+      "statement": "Vivas interpreta los conductos como proyecciones funerarias hacia estrellas del norte y del sur y propone continuidad con el serdab. Geometría, obstrucciones, fechas y textos deben sostener cualquier blanco preciso.",
+      "kind": "tesis",
+      "domain": "Arqueoastronomía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [218000, 220780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué objetos celestes ofrecen una correspondencia única con márgenes definidos antes del cálculo?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [218000, 220780)",
+          "characterRange": [
+            218000,
+            220780
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ICOMOS y Unión Astronómica Internacional · estudio temático sobre arqueoastronomía",
+          "url": "https://whc.unesco.org/document/104639"
+        },
+        {
+          "label": "Universidad de Harvard · Digital Giza, personas y lugares",
+          "url": "https://giza.fas.harvard.edu/commontopics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1479",
+      "title": "Deriva de un calendario de 365 días y cronología dinástica",
+      "statement": "Vivas explica que un calendario sin bisiestos se desplaza respecto al cielo. Su asociación exacta con Esnofru y Ramsés II necesita contrastar el ciclo idealizado con las fechas históricas y las condiciones locales del orto de Sirio.",
+      "kind": "metodo",
+      "domain": "Arqueoastronomía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [220990, 222930)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fechas de reinado y qué observaciones independientes sostienen la sincronización propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [220990, 222930)",
+          "characterRange": [
+            220990,
+            222930
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · cronología del Reino Antiguo",
+          "url": "https://egymonuments.gov.eg/historical-periods/old-kingdom/"
+        },
+        {
+          "label": "Servicio de Información de Egipto · iluminación del santuario de Abu Simbel",
+          "url": "https://sis.gov.eg/en/media-center/news/ramses-ii-temple-to-see-twice-yearly-solar-alignment-on-thursday/"
+        },
+        {
+          "label": "Juan Antonio Belmonte · calendarios de finales de la Edad del Bronce e hipótesis estacional de Abu Simbel",
+          "url": "https://doi.org/10.21001/rap.2025.35.6"
+        },
+        {
+          "label": "Cambridge Ancient History · origen del calendario civil y límites de la cronología sotíaca",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/chronology/9C8F12AA4AA98BA069D7F298600AA4C8"
+        }
+      ]
+    },
+    {
+      "id": "idea-1480",
+      "title": "Iluminación de Abu Simbel e hipótesis del marcador estacional",
+      "statement": "Vivas interpreta la iluminación del santuario como marcador de estaciones. El fenómeno se observa dos veces al año y Belmonte discute la interpretación estacional; la fecha celebrada hoy y el motivo original exigen distinguir calendarios y el traslado del templo.",
+      "kind": "tesis",
+      "domain": "Arqueoastronomía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [223030, 225460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué reconstrucción de fechas, acimut y horizonte permite confrontar las interpretaciones?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [223030, 225460)",
+          "characterRange": [
+            223030,
+            225460
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Servicio de Información de Egipto · iluminación del santuario de Abu Simbel",
+          "url": "https://sis.gov.eg/en/media-center/news/ramses-ii-temple-to-see-twice-yearly-solar-alignment-on-thursday/"
+        },
+        {
+          "label": "Juan Antonio Belmonte · calendarios de finales de la Edad del Bronce e hipótesis estacional de Abu Simbel",
+          "url": "https://doi.org/10.21001/rap.2025.35.6"
+        }
+      ]
+    },
+    {
+      "id": "idea-1481",
+      "title": "Copias distribuidas y pérdida documental en Alejandría",
+      "statement": "Vivas explica la supervivencia de obras por copias conservadas fuera de una biblioteca y propone una desaparición gradual de materiales y de las instituciones que los custodiaban. La magnitud de la pérdida queda abierta.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [226250, 228850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tradiciones manuscritas y cambios institucionales documentan pérdidas en lugares y épocas diferentes?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [226250, 228850)",
+          "characterRange": [
+            226250,
+            228850
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1482",
+      "title": "Relato como pista de búsqueda y atribución de un hallazgo",
+      "statement": "Vivas compara la Atlántida literaria con las identificaciones de Schliemann en Troya y Micenas. Una pista textual puede guiar la búsqueda y el registro material debe sostener por separado el nombre, fecha y naturaleza de lo encontrado.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [229400, 233620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué huellas corroborarían un vínculo entre un relato y un lugar, y cuáles corresponden a un estrato diferente?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [229400, 233620)",
+          "characterRange": [
+            229400,
+            233620
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Platón · Timeo, edición de Perseus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Museo Nacional y Centro de Investigación de Altamira · estudio del reconocimiento de las pinturas",
+          "url": "https://www.cultura.gob.es/mnaltamira/dam/jcr%3Ad3056d2d-a0cb-4045-a080-2e5ce0514b41/fatas-2011-simbolo-identidad-marca-2.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "idea-1483",
+      "title": "Tabla de eclipses y diferencia entre alineación y predicción",
+      "statement": "Vivas compara el Códice de Dresde con las hipótesis lunares sobre Stonehenge. Una tabla de ventanas de eclipse proporciona registros distintos de una alineación; un alineamiento lunar tampoco demuestra por sí solo predicción de eclipses.",
+      "kind": "objecion",
+      "domain": "Arqueoastronomía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [234680, 237410)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se podría predecir para fechas nuevas a partir de cada método y con qué tasa de acierto?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [234680, 237410)",
+          "characterRange": [
+            234680,
+            237410
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Estatal y Universitaria de Dresde · tablas del Códice de Dresde",
+          "url": "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/content"
+        },
+        {
+          "label": "English Heritage · investigación sobre el lunasticio mayor en Stonehenge",
+          "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/major-lunar-standstill/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1484",
+      "title": "Maat y continuidad ética en un programa funerario",
+      "statement": "Vivas entiende la preparación funeraria como una búsqueda de continuidad y orden ético. El pesaje del corazón representado en papiros ofrece un ejemplo en que el destino del difunto se asocia a sus actos.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [238050, 241790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fórmulas y escenas enlazan los actos en vida con el juicio funerario y la continuidad posterior?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [238050, 241790)",
+          "characterRange": [
+            238050,
+            241790
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Metropolitano de Arte · papiro con el pesaje del corazón y representación de Maat",
+          "url": "https://www.metmuseum.org/art/collection/search/557657"
+        }
+      ]
+    },
+    {
+      "id": "idea-1485",
+      "title": "Búsqueda de una tumba concreta y exploración abierta de un sitio",
+      "statement": "La entrevista distingue proyectos motivados por la predicción de un hallazgo y estudios diseñados para documentar cualquier evidencia que aparezca. El caso de la propuesta de una cámara adyacente a KV62 ilustra la necesidad de criterios explícitos de revisión.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F39",
+        "title": "Egiptólogo destroza los mitos de Egipto: Pirámides, Aliens, Maldiciones, la Atlántida y la Esfinge",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [243270, 247450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observación haría revisar el lugar propuesto y qué hallazgos indirectos conservarían su valor?",
+      "evidence": [
+        {
+          "sourceId": "F39",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [243270, 247450)",
+          "characterRange": [
+            243270,
+            247450
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "David Lightbody · revisión de la hipótesis del entierro de Nefertiti en KV62",
+          "url": "https://web.ujaen.es/investiga/egiptologia/journalarchitecture/downloads/JAEA5/JAEA5_Lightbody.pdf"
         }
       ]
     }
@@ -86467,6 +88732,528 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La misma regla probatoria se aplica a una causa externa formulada para un caso histórico concreto.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2246",
+      "from": "idea-1428",
+      "to": "idea-1415",
+      "kind": "precisa",
+      "note": "La taxonomía por uso y técnica complementa la comparación cronológica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2247",
+      "from": "idea-1429",
+      "to": "idea-1428",
+      "kind": "relaciona",
+      "note": "La semejanza de perfiles se evalúa junto con funciones y técnicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2248",
+      "from": "idea-1430",
+      "to": "idea-1416",
+      "kind": "precisa",
+      "note": "La especialización debe poder sostenerse a la escala del monumento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2249",
+      "from": "idea-1431",
+      "to": "idea-1410",
+      "kind": "matiza",
+      "note": "Las proporciones dependen de la magnitud y el punto de referencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2250",
+      "from": "idea-1432",
+      "to": "idea-1411",
+      "kind": "matiza",
+      "note": "La llegada de un bloque al pie de obra deja por reconstruir su elevación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2251",
+      "from": "idea-1433",
+      "to": "idea-1412",
+      "kind": "precisa",
+      "note": "La jerarquía del asentamiento requiere identificar atribuciones documentadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2252",
+      "from": "idea-1434",
+      "to": "idea-1412",
+      "kind": "precisa",
+      "note": "El tamaño del asentamiento exige un denominador para la estimación demográfica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2253",
+      "from": "idea-1435",
+      "to": "idea-1409",
+      "kind": "precisa",
+      "note": "El alcance temporal del diario es menor que el de la obra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2254",
+      "from": "idea-1436",
+      "to": "idea-1412",
+      "kind": "matiza",
+      "note": "Una analogía institucional de otro periodo requiere corroboración contemporánea.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2255",
+      "from": "idea-1437",
+      "to": "idea-1412",
+      "kind": "matiza",
+      "note": "La logística informa sobre la organización y solo presta indicios parciales sobre el estatus.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2256",
+      "from": "idea-1438",
+      "to": "idea-1429",
+      "kind": "precisa",
+      "note": "La interconexión de las piezas se suma a la geometría general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2257",
+      "from": "idea-1439",
+      "to": "idea-1438",
+      "kind": "requiere_prueba",
+      "note": "La resistencia atribuida requiere separar medición, simulación y extrapolación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2258",
+      "from": "idea-1440",
+      "to": "idea-1414",
+      "kind": "precisa",
+      "note": "Un programa interpretativo debe explicar por qué ambas obras llegaron a terminarse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2259",
+      "from": "idea-1441",
+      "to": "idea-1440",
+      "kind": "requiere_prueba",
+      "note": "La explicación por el calendario debe establecer magnitudes y observables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2260",
+      "from": "idea-1442",
+      "to": "idea-1440",
+      "kind": "precisa",
+      "note": "La hipótesis ritual exige conocer la superficie original y los usos de cada complejo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2261",
+      "from": "idea-1443",
+      "to": "idea-1431",
+      "kind": "requiere_prueba",
+      "note": "La alineación visible debe contrastarse con la historia de construcción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2262",
+      "from": "idea-1444",
+      "to": "idea-1419",
+      "kind": "precisa",
+      "note": "Además de difusión, un relato puede ofrecer identidad a su público.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2263",
+      "from": "idea-1445",
+      "to": "idea-1391",
+      "kind": "matiza",
+      "note": "La curiosidad y el acceso deben compaginarse con el cuidado material.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2264",
+      "from": "idea-1446",
+      "to": "idea-1419",
+      "kind": "precisa",
+      "note": "La disponibilidad de alternativas afecta al éxito de un relato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2265",
+      "from": "idea-1447",
+      "to": "idea-1388",
+      "kind": "precisa",
+      "note": "La carga de prueba informa el peso que merece cada afirmación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2266",
+      "from": "idea-1448",
+      "to": "idea-1447",
+      "kind": "ejemplifica",
+      "note": "Una pregunta persuasiva puede ocupar el lugar de una comprobación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2267",
+      "from": "idea-1449",
+      "to": "idea-1397",
+      "kind": "precisa",
+      "note": "El testimonio, su descripción y la categoría empleada pueden evaluarse en pasos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2268",
+      "from": "idea-1450",
+      "to": "idea-1424",
+      "kind": "ejemplifica",
+      "note": "La posibilidad de preservación submarina requiere pruebas localizadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2269",
+      "from": "idea-1451",
+      "to": "idea-1426",
+      "kind": "precisa",
+      "note": "La incertidumbre existe primero sobre la estructura y luego sobre su función.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2270",
+      "from": "idea-1452",
+      "to": "idea-1406",
+      "kind": "ejemplifica",
+      "note": "El vínculo contextual entre muestra y actividad limita la inferencia temporal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2271",
+      "from": "idea-1453",
+      "to": "idea-1452",
+      "kind": "precisa",
+      "note": "El registro editorial documenta la consecuencia del problema de asociación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2272",
+      "from": "idea-1454",
+      "to": "idea-1366",
+      "kind": "precisa",
+      "note": "La monumentalidad no determina por sí sola quién usaba los recintos ni para qué.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2273",
+      "from": "idea-1455",
+      "to": "idea-1454",
+      "kind": "relaciona",
+      "note": "La clasificación de los recintos afecta a la reconstrucción de la trayectoria regional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2274",
+      "from": "idea-1456",
+      "to": "idea-1421",
+      "kind": "matiza",
+      "note": "Decidir entre mecanismos climáticos no identifica la población que construyó los recintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2275",
+      "from": "idea-1457",
+      "to": "idea-1430",
+      "kind": "ejemplifica",
+      "note": "La viabilidad experimental tiene un alcance menor que la constatación histórica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2276",
+      "from": "idea-1458",
+      "to": "idea-1457",
+      "kind": "permite_contrastar",
+      "note": "El análisis genético pone a prueba una parte de la hipótesis histórica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2277",
+      "from": "idea-1459",
+      "to": "idea-1449",
+      "kind": "precisa",
+      "note": "Las sensaciones requieren controles distintos de la atribución de un emplazamiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2278",
+      "from": "idea-1460",
+      "to": "idea-1451",
+      "kind": "ejemplifica",
+      "note": "La respuesta instrumental puede corresponder a rasgos distintos de la cámara propuesta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2279",
+      "from": "idea-1461",
+      "to": "idea-1443",
+      "kind": "precisa",
+      "note": "La visual al horizonte constituye una hipótesis distinta de la alineación hacia Heliópolis.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2280",
+      "from": "idea-1462",
+      "to": "idea-1443",
+      "kind": "requiere_prueba",
+      "note": "Un patrón visual admite secuencias constructivas alternativas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2281",
+      "from": "idea-1463",
+      "to": "idea-1398",
+      "kind": "ejemplifica",
+      "note": "El mismo monumento puede recibir lecturas políticas y esotéricas en épocas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2282",
+      "from": "idea-1464",
+      "to": "idea-1425",
+      "kind": "ejemplifica",
+      "note": "La divulgación de un resultado no permite examinar por sí sola las señales ni su interpretación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2283",
+      "from": "idea-1465",
+      "to": "idea-1374",
+      "kind": "precisa",
+      "note": "El papel de la figura puede reconstruirse con el programa funerario y su texto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2284",
+      "from": "idea-1466",
+      "to": "idea-1388",
+      "kind": "ejemplifica",
+      "note": "Una atribución extraordinaria requiere una fuente cotejable y un contexto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2285",
+      "from": "idea-1467",
+      "to": "idea-1403",
+      "kind": "ejemplifica",
+      "note": "El contexto y las variantes de una escena permiten poner a prueba la selección de una silueta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2286",
+      "from": "idea-1468",
+      "to": "idea-1467",
+      "kind": "relaciona",
+      "note": "La lectura de lo que rodea la imagen es una prueba en ambos casos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2287",
+      "from": "idea-1469",
+      "to": "idea-1466",
+      "kind": "ejemplifica",
+      "note": "La primera publicación de un relato puede distinguirse de su supuesto origen antiguo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2288",
+      "from": "idea-1470",
+      "to": "idea-1469",
+      "kind": "relaciona",
+      "note": "La documentación contemporánea sirve para evaluar reclamos jurídicos y periodísticos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2289",
+      "from": "idea-1471",
+      "to": "idea-1446",
+      "kind": "ejemplifica",
+      "note": "La distribución desigual del acceso puede cambiar los incentivos editoriales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2290",
+      "from": "idea-1472",
+      "to": "idea-1471",
+      "kind": "permite_contrastar",
+      "note": "Una cohorte permite examinar una asociación que las anécdotas por sí solas dejan abierta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2291",
+      "from": "idea-1473",
+      "to": "idea-1373",
+      "kind": "ejemplifica",
+      "note": "La transmisión material no conserva en la misma proporción todas las trayectorias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2292",
+      "from": "idea-1474",
+      "to": "idea-1392",
+      "kind": "precisa",
+      "note": "Una representación funeraria permite contrastar prácticas de clasificación celeste.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2293",
+      "from": "idea-1475",
+      "to": "idea-1462",
+      "kind": "requiere_prueba",
+      "note": "Un ajuste geométrico no reemplaza la datación de cada complejo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2294",
+      "from": "idea-1476",
+      "to": "idea-1450",
+      "kind": "relaciona",
+      "note": "En ambos casos se pide discriminar procesos detrás de formas parecidas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2295",
+      "from": "idea-1477",
+      "to": "idea-1413",
+      "kind": "precisa",
+      "note": "Una orientación funeraria propuesta debe corresponder a una época y un lugar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2296",
+      "from": "idea-1478",
+      "to": "idea-1477",
+      "kind": "requiere_prueba",
+      "note": "La continuidad ritual exige verificar cambios técnicos y observacionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2297",
+      "from": "idea-1479",
+      "to": "idea-1392",
+      "kind": "precisa",
+      "note": "La deriva puede calcularse sin dar por demostrada una atribución a un fundador.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2298",
+      "from": "idea-1480",
+      "to": "idea-1479",
+      "kind": "precisa",
+      "note": "El marcador tiene una periodicidad observable y una atribución histórica que pide evidencia separada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2299",
+      "from": "idea-1481",
+      "to": "idea-1373",
+      "kind": "ejemplifica",
+      "note": "La supervivencia de una copia depende también de cuántas instituciones la conservan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2300",
+      "from": "idea-1482",
+      "to": "idea-1365",
+      "kind": "precisa",
+      "note": "La identificación de un yacimiento y la atribución de sus piezas son inferencias con pruebas propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2301",
+      "from": "idea-1483",
+      "to": "idea-1390",
+      "kind": "matiza",
+      "note": "El eje conocido y las propuestas lunares tienen distinto alcance documental.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2302",
+      "from": "idea-1484",
+      "to": "idea-1413",
+      "kind": "relaciona",
+      "note": "La arquitectura y las imágenes funerarias expresan aspectos distintos de una concepción del más allá.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2303",
+      "from": "idea-1485",
+      "to": "idea-1453",
+      "kind": "relaciona",
+      "note": "Un proyecto falsable aclara cómo registrar la evidencia incluso cuando falla el resultado previsto.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -88913,6 +91700,148 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 201.884 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. Cada hipótesis del debate se examina según la evidencia que correspondería a su alcance. Las referencias documentan contrastes concretos. Sigue pendiente el cotejo audiovisual."
+    },
+    "F39": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "cc70ea2206c8aab45444ce9ec37308d0f7cd3bf35c7d2b61ff955188555181da",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 249150,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 15750,
+          "sha256": "343f351c464d2a2a4cc1c4ac542ce3fe61fc35f46295b8b7d4fe7056180c2fb1",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Presentación, formas monumentales, criterios de comparación, convergencia y arqueología experimental."
+        },
+        {
+          "start": 15750,
+          "end": 31900,
+          "sha256": "2a62f69df5f3eb8d28fc0964117952ace1103f458d32302a907304b94186cab9",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Simbolismo, paisaje, medición de alturas, hipótesis de diseño, canteras, transporte y atribuciones administrativas."
+        },
+        {
+          "start": 31900,
+          "end": 48000,
+          "sha256": "b2054ec6958f5f88d13288e12685ff1ca93763718bc269a4c94370c8c3cb424b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Asentamiento, estimaciones laborales, testimonios retrospectivos, diario de Merer y registros de asistencia."
+        },
+        {
+          "start": 48000,
+          "end": 64200,
+          "sha256": "178ea8117a9858f2ca794f9aa27e142da664f7c0e22b4087a1ec800041156b9a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Trabajo y abastecimiento, resistencia estructural, incertidumbre sísmica y alternativas para Dahshur."
+        },
+        {
+          "start": 64200,
+          "end": 80400,
+          "sha256": "8cd72ee85fe8cc2eb9a26105641e1cde69090c6eab67925024a92e7477e62216",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Doble realeza, alineaciones, Guiza, interpretación de Nazca y motivaciones del estudio de culturas antiguas."
+        },
+        {
+          "start": 80400,
+          "end": 96600,
+          "sha256": "f1e0b21aca1cb1ddf507d7d11e77170534b1dc9a2a949bafb071c3a03ca31fe0",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Conservación, divulgación, incentivos, evidencia periodística, narrativas de misterio y experiencias personales."
+        },
+        {
+          "start": 96600,
+          "end": 112800,
+          "sha256": "18bdf852777126389fd5aba9045a78f509cea96aaa0f6e2ad3d7b93489747f29",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Experiencia anómala, evidencia de contacto, arqueología submarina y comienzo del examen de Gunung Padang."
+        },
+        {
+          "start": 112800,
+          "end": 129000,
+          "sha256": "b527429ed09dfdf765306a725a0ea2b93ab8592a57388246ade79f2a1cc9f13f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Anomalías, asociación radiocarbónica, retractación, Göbekli Tepe y secuencia de sedentarización."
+        },
+        {
+          "start": 129000,
+          "end": 145200,
+          "sha256": "2402ebb6a0763fa7e3967e70c24357c3587067acf5f51ead8b121645bf1e4b02",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Anatolia, Dryas Reciente, contacto transpacífico y propuestas sobre geología y emplazamientos rituales."
+        },
+        {
+          "start": 145200,
+          "end": 161400,
+          "sha256": "7910ba8b47b732df1c81ba1d46c8a359ececaa7a971a940fbf6a208cbf027605",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Percepción del lugar, cavidades, observaciones solares, secuencia de Guiza y Estela del Sueño."
+        },
+        {
+          "start": 161400,
+          "end": 177600,
+          "sha256": "20fb39ee8caef626723c34dd1d9db00d24308c701e191d42dd228b38bf070ff3",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Segunda Esfinge, verificabilidad, iconografía funeraria, Amarna, papiro Tulli y relieves de Dendera."
+        },
+        {
+          "start": 177600,
+          "end": 193800,
+          "sha256": "e2494cef0fbfeaeb6de77f0ae7264eefa2f9ab96078d881c76edcc377894c03d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Estratos epigráficos de Abidos, atribución de la maldición, exclusividad de prensa y reparto."
+        },
+        {
+          "start": 193800,
+          "end": 210000,
+          "sha256": "44903f2f65fff8c9eaed738ac39e22c59e5b48e0994ac4458560f235a119984e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Estado de la tumba, archivo de la excavación, techo de Senenmut, Orión y erosión."
+        },
+        {
+          "start": 210000,
+          "end": 226200,
+          "sha256": "861d8acb6a263f777d830542fb6570c3b6cbae5c4e66017c1f4ceb9d25784714",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Erosión, estrellas circumpolares, serdab, conductos, calendario y Abu Simbel."
+        },
+        {
+          "start": 226200,
+          "end": 242400,
+          "sha256": "8368e42b33fe0b39b454900fbabdbe4596b56e5ad30e5d781463e4e6d2501ba5",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Alejandría, Atlántida, Troya, códices mayas, Stonehenge y equilibrio ético funerario."
+        },
+        {
+          "start": 242400,
+          "end": 249150,
+          "sha256": "5029991baa766bc40d16ee6862574ebbe104b00f29177964c0fa64c130cfa109",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Divulgación, hipótesis de localización, modos de financiar y plantear una excavación y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 249.150 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y los rangos comienzan en el inicio del archivo. Las fichas atribuyen las interpretaciones a los interlocutores y enlazan referencias documentales para los contrastes indicados. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
