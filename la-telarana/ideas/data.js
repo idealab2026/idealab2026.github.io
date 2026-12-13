@@ -31655,6 +31655,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El vídeo discute la relación que el narrador atribuye a la historia de un asentamiento y a los derechos territoriales actuales."
+        },
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1270, 1920)",
+          "characterRange": [
+            1270,
+            1920
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La narración distingue los relatos de origen de las cuestiones actuales de población y pertenencia."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -93293,6 +93306,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5650, 6520)",
+          "characterRange": [
+            5650,
+            6520
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La narración distingue el carácter recomendatorio del plan y la declaración de independencia."
         }
       ],
       "documentaryReferences": [
@@ -93339,6 +93365,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7070, 7900)",
+          "characterRange": [
+            7070,
+            7900
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El resumen ofrece una estimación atribuida a Naciones Unidas para los desplazados de 1948 y la sitúa tras la guerra."
         }
       ],
       "documentaryReferences": [
@@ -94597,6 +94636,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1880, 3110)",
+          "characterRange": [
+            1880,
+            3110
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo sitúa el sionismo entre nacionalismos modernos y menciona alternativas para el proyecto territorial."
         }
       ],
       "documentaryReferences": [
@@ -94933,6 +94985,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La charla vuelve a comparar Husein–McMahon, Balfour y Sykes–Picot al describir la descomposición imperial."
+        },
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3730, 4330)",
+          "characterRange": [
+            3730,
+            4330
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El resumen menciona la Declaración Balfour y su lugar en el tránsito hacia el Mandato."
         }
       ],
       "documentaryReferences": [
@@ -95229,6 +95294,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El entrevistado explica el control de Egipto y Jordania tras la guerra de 1948 y el armisticio."
+        },
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6980, 7530)",
+          "characterRange": [
+            6980,
+            7530
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo diferencia la administración egipcia de Gaza y jordana de Cisjordania después de la guerra."
         }
       ],
       "documentaryReferences": [
@@ -95322,6 +95400,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12400, 13340)",
+          "characterRange": [
+            12400,
+            13340
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El material destaca el impacto de restricciones a la ayuda y desplazamientos durante la campaña de Gaza."
         }
       ],
       "documentaryReferences": [
@@ -95373,6 +95464,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista cita la retirada unilateral de Gaza dentro de su comparación de precedentes."
+        },
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10430, 11300)",
+          "characterRange": [
+            10430,
+            11300
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La narración fecha la retirada de Gaza en 2005 y la toma de control interno de Hamás en 2007."
         }
       ],
       "documentaryReferences": [
@@ -98360,6 +98464,528 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Los Angeles Times · salida de Melissa Barrera de Scream VII",
           "url": "https://www.latimes.com/delos/story/2023-11-21/melissa-barrera-dropped-from-scream-vii"
+        }
+      ]
+    },
+    {
+      "id": "idea-2234",
+      "title": "Recuento de reconocimientos y fecha de corte",
+      "statement": "El narrador distingue el estatus de observador no miembro de la cantidad de reconocimientos bilaterales e indica que el recuento puede cambiar. Un informe de la ONU registra 147 reconocimientos al 31 de julio de 2025; otros actos ocurrieron después.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [695, 1410)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actos cuenta cada serie y en qué fecha se cerró el recuento?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [695, 1410)",
+          "characterRange": [
+            695,
+            1410
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · informe A/80/365 con recuento fechado a julio de 2025",
+          "url": "https://digitallibrary.un.org/record/4089970/files/A_80_365-EN.pdf#page=22"
+        }
+      ]
+    },
+    {
+      "id": "idea-2235",
+      "title": "Olas migratorias y comparabilidad de cambios demográficos",
+      "statement": "La pieza periodiza aliyas con cifras y proporciones. Para contrastarlas se necesitan recuentos con límites geográficos, fechas y unidades coherentes, y separar residentes, entradas y salidas. Las estimaciones otomanas y los censos bajo el Mandato requieren una revisión de cobertura antes de compararse.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3020, 5040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes sostienen las cifras y qué cambios persisten al mantener constantes sus denominadores?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3020, 5040)",
+          "characterRange": [
+            3020,
+            5040
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · historia de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2236",
+      "title": "Salida británica y atribución causal a un episodio violento",
+      "statement": "El vídeo destaca el atentado del hotel Rey David como detonante de la decisión británica de trasladar la cuestión a Naciones Unidas. Para valorar el peso de ese hecho hay que comparar documentos sobre violencia, recursos, negociaciones y política británica de posguerra.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5230, 6200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué motivos constan en la secuencia de decisiones británicas y en qué orden aparecieron?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5230, 6200)",
+          "characterRange": [
+            5230,
+            6200
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · historia de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2237",
+      "title": "Proclamación, guerra de 1948 y delimitación de los cambios territoriales",
+      "statement": "La pieza presenta la proclamación y el cambio en la superficie controlada por Israel. La declaración de independencia, el plan recomendado y el mapa de armisticios se refieren a actos y momentos diferentes; un porcentaje debe precisar qué superficie se toma como denominador.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6410, 7610)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué límite se asigna a cada Estado propuesto y qué líneas se fijaron para el armisticio?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6410, 7610)",
+          "characterRange": [
+            6410,
+            7610
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · resolución 181 sobre el futuro de Palestina",
+          "url": "https://digitallibrary.un.org/record/210008"
+        },
+        {
+          "label": "Naciones Unidas · acuerdo de armisticio general entre Egipto e Israel de 1949",
+          "url": "https://www.un.org/unispal/en/document/auto-insert-187865"
+        }
+      ]
+    },
+    {
+      "id": "idea-2238",
+      "title": "Crisis de Suez, nacionalización y retirada tras la intervención tripartita",
+      "statement": "El vídeo presenta la invasión de Sinaí como respuesta a la decisión egipcia sobre el canal. La crisis de 1956 incluyó acciones de Israel, el Reino Unido y Francia, retirada bajo presión internacional y despliegue de una fuerza de emergencia de Naciones Unidas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7630, 8330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué papel y fechas documentan las fuentes para nacionalización, intervención y retirada?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7630, 8330)",
+          "characterRange": [
+            7630,
+            8330
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Office of the Historian, Departamento de Estado de Estados Unidos · crisis de Suez de 1956",
+          "url": "https://history.state.gov/milestones/1953-1960/suez"
+        }
+      ]
+    },
+    {
+      "id": "idea-2239",
+      "title": "Guerras de 1967 y 1973 y secuencia de apertura",
+      "statement": "El resumen presenta a Israel como atacado al inicio de 1967. Los documentos contemporáneos sitúan el primer ataque aéreo israelí el 5 de junio tras una crisis regional; la guerra de 1973 comenzó con ataques de Egipto y Siria. Fechar la primera acción no resuelve por sí solo sus antecedentes ni su evaluación jurídica.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8180, 8940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos documentados preceden a la apertura de cada guerra y qué resultados se asentaron en acuerdos posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8180, 8940)",
+          "characterRange": [
+            8180,
+            8940
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Office of the Historian, Departamento de Estado de Estados Unidos · documentación sobre la crisis de 1967",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v19/summary"
+        },
+        {
+          "label": "Office of the Historian, Departamento de Estado de Estados Unidos · guerra árabe-israelí de octubre de 1973",
+          "url": "https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973"
+        }
+      ]
+    },
+    {
+      "id": "idea-2240",
+      "title": "Primera Intifada y diferencia entre detonante inmediato y condiciones previas",
+      "statement": "El vídeo presenta como asesinato la muerte de cuatro palestinos al comenzar la Primera Intifada. Los informes describen un incidente vial en diciembre de 1987 y versiones sobre su intencionalidad. Su relación con las protestas debe distinguirse de restricciones y causas anteriores.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8900, 9730)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se documentó del incidente y qué datos muestran las condiciones previas de movilización?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8900, 9730)",
+          "characterRange": [
+            8900,
+            9730
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · información presentada al Comité Especial sobre el territorio ocupado",
+          "url": "https://unispal.un.org/pdfs/9216F6A5267BA65C052566190057021E.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2241",
+      "title": "Cartas de reconocimiento de 1993 y naturaleza del acuerdo interino",
+      "statement": "El vídeo explica el reconocimiento por la OLP del derecho de Israel a existir y el reconocimiento israelí de la OLP como representante. Las cartas y la Declaración de Principios permiten distinguir compromisos recíprocos de las atribuciones interinas de autogobierno.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9600, 10400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fórmulas contiene cada carta y qué materias quedaron para una negociación posterior?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9600, 10400)",
+          "characterRange": [
+            9600,
+            10400
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · intercambio de cartas entre Rabin y Arafat en 1993",
+          "url": "https://www.un.org/unispal/document/auto-insert-205528/"
+        },
+        {
+          "label": "Naciones Unidas · Declaración de Principios de Oslo de 1993",
+          "url": "https://peacemaker.un.org/en/node/9432"
+        }
+      ]
+    },
+    {
+      "id": "idea-2242",
+      "title": "Elecciones, ruptura palestina y comienzo de una fase de bloqueo",
+      "statement": "La pieza pasa de la retirada de 2005 al control de Hamás en Gaza en 2007. Las elecciones legislativas de 2006 y el conflicto entre facciones son pasos intermedios que ayudan a explicar el arreglo posterior, sin confundir retirada, gobierno interno y control de cruces.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10640, 11330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué autoridades tenían competencias en cada fase y qué disposiciones cambiaron en accesos y circulación?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10640, 11330)",
+          "characterRange": [
+            10640,
+            11330
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Corte Internacional de Justicia · opinión consultiva sobre el territorio palestino ocupado",
+          "url": "https://www.icj-cij.org/case/186"
+        },
+        {
+          "label": "Human Rights Watch · antecedentes de la ruptura política de 2007 en Gaza y Cisjordania",
+          "url": "https://www.hrw.org/reports/2008/iopt0708/3.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2243",
+      "title": "Acuerdos de Abraham y aplicación diferente por país",
+      "statement": "El vídeo agrupa la normalización con Emiratos, Baréin, Marruecos y Sudán. Los actos publicados tienen fechas, contenidos y grados de aplicación distintos, por lo que un solo anuncio no equivale a todas las relaciones bilaterales mencionadas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11340, 12190)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué firmó cada país y qué pasos diplomáticos, económicos o jurídicos se pueden verificar después?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11340, 12190)",
+          "characterRange": [
+            11340,
+            12190
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento de Estado de Estados Unidos · textos de los Acuerdos de Abraham",
+          "url": "https://2017-2021.state.gov/the-abraham-accords"
+        }
+      ]
+    },
+    {
+      "id": "idea-2244",
+      "title": "Recuentos de víctimas y procedencia de cifras durante la guerra",
+      "statement": "La narración combina cifras de muertos y personas secuestradas el 7 de octubre con fallecidos durante la ofensiva posterior. Cada serie necesita fecha de corte, fuente, categoría de víctima y aclaración de si registra casos identificados o totales comunicados.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12060, 13300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información ofrecen por separado los informes sobre víctimas, rehenes, desplazados y provisión de ayuda?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12060, 13300)",
+          "characterRange": [
+            12060,
+            13300
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · conclusiones de la comisión de investigación de 12 de junio de 2024",
+          "url": "https://www.un.org/unispal/document/coi-war-crimes-isreal-hamas-gaza-12jun24/"
+        },
+        {
+          "label": "OCHA · impacto comunicado en Gaza a 24 de septiembre de 2025",
+          "url": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-24-september-2025"
+        }
+      ]
+    },
+    {
+      "id": "idea-2245",
+      "title": "Conflictos regionales y diferencia entre alianza y enfrentamiento directo",
+      "statement": "El narrador describe la reacción de organizaciones aliadas de Irán y episodios de enfrentamiento directo entre gobiernos. Las fuentes permiten fechar acontecimientos diplomáticos y valorar consecuencias sin convertir todas las decisiones en un único mando.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13000, 14850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actos y declaraciones permiten atribuir una decisión a un gobierno, una organización vinculada o un mediador?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13000, 14850)",
+          "characterRange": [
+            13000,
+            14850
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Organismo Internacional de Energía Atómica · informe de 2025 sobre el acuerdo de salvaguardias de Irán",
+          "url": "https://www.iaea.org/sites/default/files/documents/gov2025-50.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2246",
+      "title": "Informes de la ONU y procesos judiciales internacionales sobre Gaza",
+      "statement": "El vídeo menciona informes de la ONU y órdenes de detención de la CPI. El informe de la comisión del 16 de septiembre de 2025 expresa su propia conclusión sobre el genocidio en Gaza; los procesos ante la CIJ y la CPI tienen mandatos, partes y actos de otra naturaleza.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F62",
+        "title": "✅ El conflicto de ISRAEL y PALESTINA en 13 minutos | Resumen FÁCIL y RÁPIDO",
+        "author": "Narración del vídeo",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [14760, 16060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué periodo, estándar y objeto cubre cada informe, providencia u orden?",
+      "evidence": [
+        {
+          "sourceId": "F62",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14760, 16060)",
+          "characterRange": [
+            14760,
+            16060
+          ],
+          "speaker": "Narración del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Internacional Independiente de Investigación de la ONU · informe A/HRC/60/CRP.3",
+          "url": "https://www.un.org/unispal/wp-content/uploads/2025/09/a-hrc-60-crp-3.pdf"
+        },
+        {
+          "label": "Corte Internacional de Justicia · expediente 192 sobre la Convención contra el Genocidio",
+          "url": "https://www.icj-cij.org/case/192"
+        },
+        {
+          "label": "Corte Penal Internacional · comunicado de la Sala de Cuestiones Preliminares de 21 de noviembre de 2024",
+          "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges"
         }
       ]
     }
@@ -126255,6 +126881,123 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Los casos con instituciones identificadas permiten un nivel de corroboración que depende de los testimonios públicos conservados.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3052",
+      "from": "idea-2234",
+      "to": "idea-2112",
+      "kind": "precisa",
+      "note": "Un recuento diplomático requiere identificar su corte además de distinguirlo del estatus en la ONU.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3053",
+      "from": "idea-2235",
+      "to": "idea-2105",
+      "kind": "precisa",
+      "note": "La clasificación y territorio del recuento afectan cualquier comparación entre periodos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3054",
+      "from": "idea-2236",
+      "to": "idea-2108",
+      "kind": "relaciona",
+      "note": "La retirada británica debe situarse dentro de la transición entre propuesta de partición y fin del Mandato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3055",
+      "from": "idea-2237",
+      "to": "idea-2115",
+      "kind": "precisa",
+      "note": "Para comparar mapas es necesario identificar el acto y la clase de límite que muestra cada uno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3056",
+      "from": "idea-2238",
+      "to": "idea-1520",
+      "kind": "precisa",
+      "note": "La propiedad y operación del canal tienen una historia distinta de cada intervención militar que lo afectó.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3057",
+      "from": "idea-2239",
+      "to": "idea-2238",
+      "kind": "permite_contrastar",
+      "note": "El Sinaí aparece en guerras con antecedentes, cronología y desenlaces diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3058",
+      "from": "idea-2240",
+      "to": "idea-2148",
+      "kind": "precisa",
+      "note": "Una cronología de violencia permite distinguir la descripción del hecho inicial de una explicación general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3059",
+      "from": "idea-2241",
+      "to": "idea-2112",
+      "kind": "permite_contrastar",
+      "note": "Reconocer a un Estado, reconocer una organización como representante y acordar un régimen administrativo son actos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3060",
+      "from": "idea-2242",
+      "to": "idea-2156",
+      "kind": "precisa",
+      "note": "Para evaluar cambios de control conviene distinguir elecciones, ruptura institucional y medidas externas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3061",
+      "from": "idea-2243",
+      "to": "idea-2111",
+      "kind": "permite_contrastar",
+      "note": "Una declaración regional y cada decisión bilateral tienen actores y efectos propios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3062",
+      "from": "idea-2244",
+      "to": "idea-2212",
+      "kind": "precisa",
+      "note": "La atribución de responsabilidades y la contabilización de víctimas necesitan procedimientos documentales diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3063",
+      "from": "idea-2245",
+      "to": "idea-0796",
+      "kind": "precisa",
+      "note": "Intereses compartidos y relaciones de influencia requieren evidencia diferenciada para establecer una decisión concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3064",
+      "from": "idea-2246",
+      "to": "idea-2114",
+      "kind": "precisa",
+      "note": "La calificación de una comisión de investigación y las actuaciones de dos tribunales diferentes deben atribuirse por separado.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -130409,6 +131152,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 10.523 caracteres UTF-16 disponibles en el archivo canónico de subtítulos sin minutaje, con la cabecera interna. El fragmento termina a mitad de una frase. Se atribuyen el testimonio laboral y las interpretaciones a quienes las expresan y se contrasta la generalización del título. Sigue pendiente el cotejo audiovisual para comprobar el final del corte."
+    },
+    "F62": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "7aefd344f7d8a912fcdbb58b76dca40e68bf2a77be5dee5629e5b2337de77890",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 16335,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 5220,
+          "sha256": "05634dc2d2ad8239f1af8fad90597031f36ed3a45723c00dab7441a84c63dc86",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, reconocimientos, proyecto sionista, migraciones y Mandato."
+        },
+        {
+          "start": 5220,
+          "end": 9600,
+          "sha256": "5d60db90c9ac56e1d9073383e8e2e42e870f63058757558f4453e0de11cbc552",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Fin del Mandato, partición, guerra de 1948, desplazamientos, guerras posteriores y Primera Intifada."
+        },
+        {
+          "start": 9600,
+          "end": 12160,
+          "sha256": "ebdb1cb2a135ea168625fb4add08a709ea2eae7e00cd5f0d83f70b70588a8a5e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Proclamación de 1988, Oslo, Segunda Intifada, Gaza, bloqueo y acuerdos regionales."
+        },
+        {
+          "start": 12160,
+          "end": 16335,
+          "sha256": "ac758c06f9eae377e7daae17b058be286c09c5921a98d501b2d82bef90b28799",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ataques contra civiles, guerra en Gaza, extensión regional, documentos y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 16.335 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se fechan los recuentos citados y se contrastan cronología, instrumentos diplomáticos y atribución de informes institucionales. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
