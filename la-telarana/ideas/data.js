@@ -56122,6 +56122,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El invitado examina cómo las fechas de entrada en vigor de sanciones y los suministros alternativos afectan a los sectores de terceros países."
+        },
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16980, 18290)",
+          "characterRange": [
+            16980,
+            18290
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo menciona sanciones, inversión y conflictos junto con la depreciación del rial y el deterioro del poder adquisitivo. Su contribución se mide por canales."
         }
       ]
     },
@@ -56579,6 +56592,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10210, 11130)",
+          "characterRange": [
+            10210,
+            11130
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El narrador vincula la disrupción del mar Rojo con cambios de rutas comerciales que requieren series de tráfico y costes."
         }
       ]
     },
@@ -57293,6 +57319,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16900, 17530)",
+          "characterRange": [
+            16900,
+            17530
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo sitúa un alto el fuego después de la guerra de doce días. Su alcance y cumplimiento se verifican por partes y fechas."
         }
       ],
       "documentaryReferences": [
@@ -58049,6 +58088,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11030, 13270)",
+          "characterRange": [
+            11030,
+            13270
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La pieza describe el peligro de que un incidente se amplíe a toda la región y atribuye intenciones de contención que necesitan evidencia adicional."
         }
       ]
     },
@@ -59355,6 +59407,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6890, 7850)",
+          "characterRange": [
+            6890,
+            7850
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio repasa el acuerdo nuclear de 2015, el alivio de sanciones y la retirada estadounidense en 2018."
         }
       ],
       "documentaryReferences": [
@@ -62431,6 +62496,668 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1341",
+      "title": "Nacionalización del petróleo iraní y cronología del cambio de gobierno de 1953",
+      "statement": "El vídeo relaciona la nacionalización de la industria petrolera en 1951 y el derrocamiento de Mosaddeq en agosto de 1953. La colección diplomática estadounidense permite fechar ambos procesos. Para atribuir responsabilidades conviene distinguir el cargo previo del sah, el cambio de gobierno y las decisiones de actores iraníes y extranjeros.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [795, 1505)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos fechan la nacionalización, los apoyos externos y las decisiones internas en momentos distintos?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [795, 1505)",
+          "characterRange": [
+            795,
+            1505
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina del Historiador del Departamento de Estado · procedencia de la colección documental sobre Irán de 1951 a 1954",
+          "url": "https://history.state.gov/historicaldocuments/frus1951-54IranEd2/sources"
+        }
+      ]
+    },
+    {
+      "id": "idea-1342",
+      "title": "Revolución política y ruptura de relaciones exteriores",
+      "statement": "El narrador vincula la revolución de 1979 con cambios en las relaciones de Irán con Estados Unidos e Israel. El cambio de régimen, la posición pública y las decisiones diplomáticas se pueden reconstruir mediante actos fechados antes y después de la revolución.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1530, 3100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto cambió cada relación y qué parte de la nueva orientación quedó plasmada en decisiones formales?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1530, 3100)",
+          "characterRange": [
+            1530,
+            3100
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1343",
+      "title": "Duración documentada de la crisis de los rehenes de Teherán",
+      "statement": "La transcripción recuperada registra 44 días. La Oficina del Historiador de Estados Unidos documenta una retención de 444 días desde la ocupación de la embajada el 4 de noviembre de 1979. La diferencia se identifica como discrepancia textual hasta el cotejo audiovisual.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3170, 4320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué intervalo confirman las fechas de inicio y liberación y cómo se consignó en el texto recuperado?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3170, 4320)",
+          "characterRange": [
+            3170,
+            4320
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina del Historiador del Departamento de Estado · cronología de la crisis de los rehenes",
+          "url": "https://history.state.gov/departmenthistory/short-history/iraniancrises"
+        }
+      ]
+    },
+    {
+      "id": "idea-1344",
+      "title": "Memoria diplomática y persistencia de la desconfianza entre Estados",
+      "statement": "El vídeo plantea que la crisis de los rehenes ayudó a consolidar percepciones de amenaza incompatibles entre Washington y Teherán. Esa persistencia puede estudiarse en documentos posteriores que mencionen la crisis y expliquen decisiones concretas.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3690, 4660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión posterior se justifica expresamente por esa crisis y cuándo aparece esa conexión?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3690, 4660)",
+          "characterRange": [
+            3690,
+            4660
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1345",
+      "title": "Efectos de la guerra Irán-Irak y formación de vínculos regionales",
+      "statement": "El vídeo interpreta la guerra de 1980 a 1988 como antecedente de la política regional iraní. La resolución 598 registra la iniciativa de alto el fuego y supervisión. Las formas de apoyo de terceros Estados y el cambio posterior de alianzas requieren sus propios registros.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4660, 6080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué señales conectan la experiencia del conflicto con compromisos regionales específicos establecidos después?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4660, 6080)",
+          "characterRange": [
+            4660,
+            6080
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Seguridad de Naciones Unidas · Resolución 598 sobre Irán e Irak",
+          "url": "https://digitallibrary.un.org/record/137345"
+        }
+      ]
+    },
+    {
+      "id": "idea-1346",
+      "title": "Programa nuclear civil, salvaguardias y alcance de una conclusión internacional",
+      "statement": "El vídeo contrapone el propósito civil declarado por Irán a las preocupaciones internacionales. El marco de salvaguardias exige comprobar declaraciones, acceso e información disponible. Una conclusión sobre lo que se pudo verificar y una atribución de intención corresponden a preguntas distintas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6040, 6970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obligación de salvaguardias se examinó y qué conclusión permite el documento público disponible?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6040, 6970)",
+          "characterRange": [
+            6040,
+            6970
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OIEA · informe GOV/2025/50 sobre aplicación de salvaguardias en Irán",
+          "url": "https://www.iaea.org/sites/default/files/documents/gov2025-50.pdf"
+        },
+        {
+          "label": "Consejo de Seguridad de Naciones Unidas · Resolución 2231 y cronología del acuerdo nuclear",
+          "url": "https://main.un.org/securitycouncil/en/content/2231/background"
+        }
+      ]
+    },
+    {
+      "id": "idea-1347",
+      "title": "Condiciones de un acuerdo y confianza en el cumplimiento posterior",
+      "statement": "El vídeo vincula el acuerdo nuclear de 2015 y la retirada estadounidense de 2018 con la credibilidad de acuerdos futuros. El texto y la cronología oficial permiten seguir compromisos, verificación y sanciones. La influencia de ese precedente sobre decisiones posteriores requiere evidencia adicional.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6900, 7960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obligación cambió tras la retirada y qué evidencia muestra cómo afectó a otra ronda de negociación?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6900, 7960)",
+          "characterRange": [
+            6900,
+            7960
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Seguridad de Naciones Unidas · Resolución 2231 y cronología del acuerdo nuclear",
+          "url": "https://main.un.org/securitycouncil/en/content/2231/background"
+        },
+        {
+          "label": "Servicio Europeo de Acción Exterior · cronología del acuerdo con Irán",
+          "url": "https://www.eeas.europa.eu/eeas/nuclear-agreement-%E2%80%93-jcpoa_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-1348",
+      "title": "Atribución de intención en una respuesta entre gobiernos",
+      "statement": "El narrador presenta hechos de enero de 2020 como un paso hacia el enfrentamiento directo y atribuye una intención de acotar la escalada. Para probarla hace falta separar comunicados, hechos documentados, consecuencias para personas y decisiones de las autoridades.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7980, 9540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elemento independiente permite atribuir una intención al gobierno en ese momento?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7980, 9540)",
+          "characterRange": [
+            7980,
+            9540
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1349",
+      "title": "Apoyo a una organización y atribución de una acción concreta",
+      "statement": "El vídeo describe vínculos de Irán con grupos de la región al comentar la expansión del conflicto desde octubre de 2023. Financiamiento o coordinación general y autorización de un acto determinado requieren grados y clases de evidencia diferentes.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9635, 10760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento establece un vínculo general y qué evidencia sería necesaria para atribuir un acto concreto?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9635, 10760)",
+          "characterRange": [
+            9635,
+            10760
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1350",
+      "title": "Disrupción del mar Rojo y transmisión a costes del transporte",
+      "statement": "El vídeo vincula las tensiones regionales al tráfico comercial. UNCTAD documenta desvíos y cambios de disponibilidad y tarifas. Para estimar el efecto hay que separar el tiempo adicional, el coste del transporte y otras variaciones de la demanda mundial.",
+      "kind": "mecanismo",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10270, 10980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio de recorrido y tarifa se observa antes y después de la disrupción para un itinerario comparable?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10270, 10980)",
+          "characterRange": [
+            10270,
+            10980
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNCTAD · Informe sobre el transporte marítimo 2025, costes y fletes",
+          "url": "https://unctad.org/system/files/official-document/rmt2025ch3_en.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1351",
+      "title": "Intercambio directo de abril de 2024 y registro de posiciones ante la ONU",
+      "statement": "El vídeo presenta abril de 2024 como un cambio de fase en la rivalidad entre Irán e Israel. El Consejo de Seguridad recogió las posiciones de ambos Estados y el llamamiento de Naciones Unidas a la desescalada. Sus efectos políticos requieren seguimiento posterior.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11010, 13245)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos quedaron documentados en la sesión y qué interpretaciones corresponden a cada parte?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11010, 13245)",
+          "characterRange": [
+            11010,
+            13245
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · intervención del secretario general ante el Consejo de Seguridad de 14 de abril de 2024",
+          "url": "https://www.un.org/sg/en/content/sg/statements/2024-04-14/secretary-generals-remarks-the-security-council-the-situation-the-middle-east-delivered"
+        }
+      ]
+    },
+    {
+      "id": "idea-1352",
+      "title": "Pérdida de dirigentes y continuidad institucional de una organización",
+      "statement": "El narrador atribuye efectos diferentes a la pérdida de dirigentes de grupos aliados de Irán en 2024. Las hipótesis sobre continuidad pueden contrastarse con el funcionamiento de los órganos, la sustitución de cargos y la permanencia de actividades de cada organización.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13210, 15410)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué funciones continuaron y qué evidencia permite medir el cambio más allá del impacto público inmediato?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13210, 15410)",
+          "characterRange": [
+            13210,
+            15410
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1353",
+      "title": "Separación entre daño físico y pérdida de capacidad de verificación",
+      "statement": "El relato de junio de 2025 reúne ataques, estimaciones sobre el programa nuclear y negociaciones. El OIEA informó de la interrupción de actividades de verificación sobre el terreno. El estado físico de una instalación, la continuidad de inspecciones y las conclusiones de salvaguardias se comprueban por separado.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15400, 17360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pudo comprobar el OIEA antes y después de la interrupción y qué quedó indeterminado?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15400, 17360)",
+          "characterRange": [
+            15400,
+            17360
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OIEA · informe GOV/2025/50 sobre aplicación de salvaguardias en Irán",
+          "url": "https://www.iaea.org/sites/default/files/documents/gov2025-50.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1354",
+      "title": "Alto el fuego de junio de 2025 y alcance del compromiso",
+      "statement": "El vídeo presenta un acuerdo de cese de hostilidades después de la guerra de doce días. El 24 de junio, el secretario general de Naciones Unidas acogió el anuncio de alto el fuego entre Israel e Irán. Para establecer su alcance hay que examinar partes, garantías, aplicación y vigencia.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [16910, 17535)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes están comprendidas en el anuncio y qué periodos de cumplimiento se documentan?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16910, 17535)",
+          "characterRange": [
+            16910,
+            17535
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · comunicación del 24 de junio de 2025 sobre el alto el fuego",
+          "url": "https://www.un.org/sg/en/content/highlight/2025-06-24.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1355",
+      "title": "Depreciación, inflación y poder adquisitivo durante una guerra",
+      "statement": "El vídeo relaciona la depreciación del rial y la inflación con el deterioro del poder adquisitivo. Se pueden contrastar su cronología y los mecanismos propuestos mediante una serie fechada del tipo de cambio, otra de precios y datos de ingresos.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17300, 18310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué precios e ingresos explican la pérdida de poder adquisitivo de los hogares en el periodo?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17300, 18310)",
+          "characterRange": [
+            17300,
+            18310
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fondo Monetario Internacional · series macroeconómicas de Irán",
+          "url": "https://www.imf.org/external/datamapper/profile/IRN/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1356",
+      "title": "Protesta por condiciones económicas y expansión de demandas",
+      "statement": "El vídeo fecha una ola de protestas desde el 28 de diciembre de 2025 y describe su ampliación. La relatoría de Naciones Unidas sitúa su inicio en un contexto de deterioro económico y recoge denuncias de represalias. Las cifras de víctimas y las demandas requieren fuentes fechadas con su cobertura.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17705, 18695)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué reivindicaciones se registraron en cada fase y qué limitaciones tenía la documentación disponible?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17705, 18695)",
+          "characterRange": [
+            17705,
+            18695
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · comunicación de la relatoría especial de 9 de enero de 2026",
+          "url": "https://spcommreports.ohchr.org/LatestReports/SummaryPrint?id=30690"
+        }
+      ]
+    },
+    {
+      "id": "idea-1357",
+      "title": "Agenda de negociación y posiciones atribuidas a las partes",
+      "statement": "El vídeo menciona un conjunto amplio de exigencias en conversaciones entre Irán y Estados Unidos. Conviene distinguir términos presentados oficialmente, versiones de terceros y motivaciones que el narrador atribuye. Naciones Unidas documenta el papel mediador de Omán en las conversaciones previas a febrero de 2026.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18630, 19580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué exigencia figura en un documento oficial y cuáles permanecen como versiones sobre los términos discutidos?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18630, 19580)",
+          "characterRange": [
+            18630,
+            19580
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Seguridad de Naciones Unidas · intervención del secretario general del 28 de febrero de 2026",
+          "url": "https://digitallibrary.un.org/record/4103823"
+        }
+      ]
+    },
+    {
+      "id": "idea-1358",
+      "title": "Reanudación de hostilidades en febrero de 2026 y fecha de corte",
+      "statement": "La pieza llega a los ataques de Estados Unidos e Israel contra Irán y la respuesta iraní del 28 de febrero de 2026. La sesión del Consejo de Seguridad de esa fecha documenta el riesgo de ampliación regional y peticiones de desescalada. El episodio se interpreta como una reconstrucción fechada.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F35",
+        "title": "✅ El CONFLICTO entre EE.UU. e IRÁN resumido en 15 minutos | ¿Qué está pasando?",
+        "author": "Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19430, 20260)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos pudo confirmar el registro del 28 de febrero y qué evolución requiere fuentes posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F35",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19430, 20260)",
+          "characterRange": [
+            19430,
+            20260
+          ],
+          "speaker": "Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Seguridad de Naciones Unidas · intervención del secretario general del 28 de febrero de 2026",
+          "url": "https://digitallibrary.un.org/record/4103823"
         }
       ]
     }
@@ -82289,6 +83016,168 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El contenido, la moderación y las decisiones de difusión deben atribuirse por separado.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2159",
+      "from": "idea-1341",
+      "to": "idea-1149",
+      "kind": "ejemplifica",
+      "note": "Una secuencia documentada permite estudiar decisiones nacionales y exteriores por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2160",
+      "from": "idea-1342",
+      "to": "idea-1206",
+      "kind": "relaciona",
+      "note": "La relación entre Estados tiene componentes documentables por separado del discurso político.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2161",
+      "from": "idea-1343",
+      "to": "idea-1076",
+      "kind": "ejemplifica",
+      "note": "Las fechas de hechos observados permiten comprobar un número consignado en un resumen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2162",
+      "from": "idea-1344",
+      "to": "idea-1161",
+      "kind": "relaciona",
+      "note": "Revisar el público y la fecha de cada justificación distingue memoria política de causalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2163",
+      "from": "idea-1345",
+      "to": "idea-0905",
+      "kind": "ejemplifica",
+      "note": "La cooperación selectiva evoluciona con el contexto regional y las decisiones de cada socio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2164",
+      "from": "idea-1346",
+      "to": "idea-1345",
+      "kind": "relaciona",
+      "note": "Los desacuerdos de seguridad pueden analizarse con instrumentos multilaterales que delimitan hechos y obligaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2165",
+      "from": "idea-1347",
+      "to": "idea-1255",
+      "kind": "precisa",
+      "note": "La reversibilidad de las medidas de alivio cambia las expectativas de quienes negocian.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2166",
+      "from": "idea-1348",
+      "to": "idea-1219",
+      "kind": "ejemplifica",
+      "note": "La escalada y su contención se estudian mediante decisiones observables y comunicaciones atribuibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2167",
+      "from": "idea-1349",
+      "to": "idea-1207",
+      "kind": "ejemplifica",
+      "note": "La afinidad entre actores tiene un alcance probatorio diferente de una relación con una decisión específica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2168",
+      "from": "idea-1350",
+      "to": "idea-1179",
+      "kind": "ejemplifica",
+      "note": "Una ruta alternativa cambia distancia, costes y condiciones de continuidad del servicio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2169",
+      "from": "idea-1351",
+      "to": "idea-1348",
+      "kind": "permite_contrastar",
+      "note": "Un registro diplomático fechado permite identificar respuestas y separar versiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2170",
+      "from": "idea-1352",
+      "to": "idea-1220",
+      "kind": "ejemplifica",
+      "note": "Los efectos de una sucesión se analizan a partir de reglas, cargos y resultados observados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2171",
+      "from": "idea-1353",
+      "to": "idea-1346",
+      "kind": "precisa",
+      "note": "La conclusión de salvaguardias depende también del acceso efectivo para verificar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2172",
+      "from": "idea-1354",
+      "to": "idea-1199",
+      "kind": "ejemplifica",
+      "note": "El anuncio de un alto el fuego se diferencia de su cumplimiento y de un acuerdo de paz.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2173",
+      "from": "idea-1355",
+      "to": "idea-1145",
+      "kind": "ejemplifica",
+      "note": "Una crisis exterior puede transmitirse a los hogares mediante precios e ingresos observables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2174",
+      "from": "idea-1356",
+      "to": "idea-1204",
+      "kind": "ejemplifica",
+      "note": "La relación entre condiciones materiales y movilización se puede estudiar mediante secuencias e indicadores explícitos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2175",
+      "from": "idea-1357",
+      "to": "idea-1214",
+      "kind": "ejemplifica",
+      "note": "Para interpretar una negociación debe identificarse qué términos y mandatos quedan documentados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2176",
+      "from": "idea-1358",
+      "to": "idea-1354",
+      "kind": "matiza",
+      "note": "El inicio de otra fase muestra la necesidad de fechar el cumplimiento y duración del alto el fuego anterior.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -84533,6 +85422,44 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 135.278 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. La entrevista de abril de 2025 se contrasta con documentos sobre el pontificado y la elección posterior. Sigue pendiente el cotejo audiovisual."
+    },
+    "F35": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "87080ecc61fa177bd04402382d566ac07451349e01abe3ed6091db31ab425a81",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 20732,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 6900,
+          "sha256": "51824dee097261a7e3faaf70db6155ad34899dd8463635b5d6a650ab8bcfe747",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Contexto inicial, petróleo, giro de 1979, rehenes, guerra Irán-Irak y surgimiento de la controversia nuclear."
+        },
+        {
+          "start": 6900,
+          "end": 13300,
+          "sha256": "3735d69a597af3f7052edc3230dbf44222a7ac74ae98fbd6e7b6abc248c77cea",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Acuerdo nuclear, retirada de 2018, escalada de 2020, redes regionales, mar Rojo e intercambio de abril de 2024."
+        },
+        {
+          "start": 13300,
+          "end": 20732,
+          "sha256": "1153e9bac035492b86a132d8a53cc924080ab1ef28eea0f2f56b703f454a45ff",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Evolución regional, junio de 2025, salvaguardias, situación económica, protestas, negociaciones y fecha de cierre de la narración."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 20.732 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. La cronología del vídeo culmina en el 28 de febrero de 2026 y se indica la fecha y el alcance de cada contraste. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
