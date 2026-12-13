@@ -70639,6 +70639,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El vídeo alude a compromisos de Gran Bretaña sobre el futuro político regional que se contrastan con los documentos del periodo."
+        },
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [94090, 97650)",
+          "characterRange": [
+            94090,
+            97650
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La charla relaciona documentos de guerra con interpretaciones sobre promesas contradictorias."
         }
       ],
       "documentaryReferences": [
@@ -89544,6 +89557,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [77010, 78300)",
+          "characterRange": [
+            77010,
+            78300
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado declara ilustrativos sus porcentajes al advertir contra confundir la visibilidad de ricos con lo representativo."
         }
       ],
       "documentaryReferences": [
@@ -90116,6 +90142,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3300, 6250)",
+          "characterRange": [
+            3300,
+            6250
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Garín plantea una pertenencia cultural que puede seguir presente con prácticas religiosas heterogéneas."
         }
       ],
       "documentaryReferences": [
@@ -91840,6 +91879,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [34950, 36770)",
+          "characterRange": [
+            34950,
+            36770
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista propone comparar el culto de Atón con la tradición de Moisés con una cronología incierta."
         }
       ],
       "documentaryReferences": [
@@ -92206,6 +92258,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17100, 18950)",
+          "characterRange": [
+            17100,
+            18950
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado presenta la figura de Abraham como problema de interpretación de un texto religioso."
         }
       ],
       "documentaryReferences": [
@@ -92624,6 +92689,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [46900, 48750)",
+          "characterRange": [
+            46900,
+            48750
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo limita la hipótesis de expulsión general y destaca la permanencia de comunidades."
         }
       ],
       "documentaryReferences": [
@@ -93314,6 +93392,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [112700, 115800)",
+          "characterRange": [
+            112700,
+            115800
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Garín diferencia el armisticio de 1949, el control egipcio y jordano y las conquistas de 1967."
         }
       ],
       "documentaryReferences": [
@@ -93360,6 +93451,1692 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2117",
+      "title": "Identidad cultural, creencia y práctica religiosa",
+      "statement": "Alberto Garín emplea el calendario y las fiestas para distinguir una pertenencia cultural de la observancia religiosa. El ejemplo de España funciona como analogía y no establece que todas las personas judías o españolas se identifiquen por los mismos rasgos.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3320, 6250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas continúan entre personas de distinta religiosidad y qué identificación les atribuyen ellas mismas?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3320, 6250)",
+          "characterRange": [
+            3320,
+            6250
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · pertenencia cultural, familiar y religiosa",
+          "url": "https://www.pewresearch.org/religion/2025/02/26/identifying-with-a-religion-because-of-culture-ethnicity-or-family-background/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2118",
+      "title": "Revitalización del hebreo antes y después de la creación de Israel",
+      "statement": "La entrevista asigna al Estado un papel en la difusión del hebreo como lengua común. La Academia de la Lengua Hebrea documenta esfuerzos por reintroducirlo en la conversación, la educación y la prensa desde antes de 1948.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6540, 8150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué efectos se pueden atribuir a redes de escuelas y hablantes anteriores y cuáles a decisiones estatales posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6540, 8150)",
+          "characterRange": [
+            6540,
+            8150
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Academia de la Lengua Hebrea · Eliezer Ben-Yehuda y revitalización del hebreo",
+          "url": "https://eng.hebrew-academy.org.il/overview-of-hebrew/eliezer-ben-yehuda/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2119",
+      "title": "Calendario festivo y coordinación de una cultura",
+      "statement": "El invitado describe festividades y días de descanso como formas de sincronizar actividades familiares y públicas. Las prácticas pueden hacer reconocible un calendario colectivo con independencia del grado de adhesión religiosa individual.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10000, 11620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué horarios, rituales familiares y decisiones públicas sostienen esa coordinación en lugares diferentes?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10000, 11620)",
+          "characterRange": [
+            10000,
+            11620
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2120",
+      "title": "Henoteísmo y monoteísmo como categorías de análisis histórico",
+      "statement": "La entrevista atribuye etapas diferenciadas de creencia a Abraham y Moisés. Distinguir culto preferente, exclusividad de culto y afirmación de un dios único ayuda a comparar textos sin convertir su secuencia narrativa en cronología de personas históricas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12110, 13310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué formula cada texto y qué fecha se puede defender para esa forma de creencia?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12110, 13310)",
+          "characterRange": [
+            12110,
+            13310
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Génesis 12",
+          "url": "https://www.sefaria.org/Genesis.12"
+        },
+        {
+          "label": "Biblioteca Sefaria · Éxodo 20",
+          "url": "https://www.sefaria.org/Exodus.20"
+        }
+      ]
+    },
+    {
+      "id": "idea-2121",
+      "title": "Tradición samaritana y pluralidad de recepciones del Pentateuco",
+      "statement": "Garín presenta a los samaritanos como una comunidad diferenciada que observa una tradición mosaica. Su Pentateuco constituye un testimonio textual propio; las afinidades con el judaísmo y los elementos distintivos se pueden documentar por separado.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13420, 15150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencias atestiguan comunidad, versión del Pentateuco y lugar de culto?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13420, 15150)",
+          "characterRange": [
+            13420,
+            15150
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Cambridge · edición del Pentateuco samaritano con traducción",
+          "url": "https://api-thoth-arch.lib.cam.ac.uk/server/api/core/bitstreams/dd991427-8e4c-4cda-9c1d-555b68046989/content#page=30"
+        }
+      ]
+    },
+    {
+      "id": "idea-2122",
+      "title": "Uso de ioudaios antes y durante la época romana",
+      "statement": "El invitado atribuye a los romanos una generalización del nombre judío a poblaciones diversas. La investigación léxica permite comprobar usos previos y examinar cuándo ioudaios refiere origen geográfico, pertenencia de grupo u observancia, y con qué matices.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [14300, 17660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué corpus permiten fechar cada sentido y qué traducción es más precisa en cada pasaje?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14300, 17660)",
+          "characterRange": [
+            14300,
+            17660
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Bolonia · léxico histórico del término Ioudaios",
+          "url": "https://lares-lexicon.unibo.it/en/documents/lexicon_Ioudaios.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2123",
+      "title": "Topografía reconocible y prueba de una escena narrada",
+      "statement": "Garín compara el paisaje de Belén con el entorno pastoril de la historia de David. Un texto puede reflejar conocimiento de un lugar aunque la prueba de un enfrentamiento, su fecha y sus protagonistas requiera otro testimonio.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18560, 21100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información del paisaje podría fecharse y a qué parte de la trama aporta evidencia?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18560, 21100)",
+          "characterRange": [
+            18560,
+            21100
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2124",
+      "title": "Cronología de los hicsos y límites de la semejanza de nombres",
+      "statement": "El invitado menciona los apelativos apiru o habiru y aproxima la entrada de poblaciones al primer periodo intermedio. El poder hicso en Avaris corresponde al segundo periodo intermedio. Cada denominación exige comprobar su uso documental antes de asociarla a hebreos o a una dinastía.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21100, 24030)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuente llama así a cada grupo y qué fecha tienen sus contextos arqueológicos?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21100, 24030)",
+          "characterRange": [
+            21100,
+            24030
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Arqueológico Austriaco · excavaciones de Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        },
+        {
+          "label": "Stantis y colaboradores · movilidad y estroncio en el Egipto del Segundo Periodo Intermedio",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0235414"
+        }
+      ]
+    },
+    {
+      "id": "idea-2125",
+      "title": "Movilidad desde Arabia y prueba de causas ambientales",
+      "statement": "Garín interpreta desplazamientos de varios siglos a partir de periodos de bonanza y escasez. La hipótesis exige cronologías de clima, poblamiento y rutas para cada población y no se valida únicamente por su semejanza con un ciclo general.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [24300, 27800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio ambiental precede a cada desplazamiento y qué indicios permiten descartar mecanismos alternativos?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [24300, 27800)",
+          "characterRange": [
+            24300,
+            27800
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2126",
+      "title": "Contactos egipcio-egeos y alcance de una analogía naval moderna",
+      "statement": "La entrevista compara naves de Creta vinculadas al comercio egipcio con registros marítimos actuales. Los objetos y pinturas que documentan contactos antiguos no permiten trasladar automáticamente bandera, fiscalidad o registro moderno a esos intercambios.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [28000, 30850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué objetos, procedencias y registros contemporáneos permiten atribuir control de un viaje, nave o transacción?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28000, 30850)",
+          "characterRange": [
+            28000,
+            30850
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Arqueológico Austriaco · excavaciones de Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        }
+      ]
+    },
+    {
+      "id": "idea-2127",
+      "title": "Memoria babilónica de Abraham y modelos de composición del Génesis",
+      "statement": "El invitado plantea si la tradición mesopotámica precedía al destierro de la élite de Judá o se reelaboró durante o después de él. El texto y los estudios de composición permiten distinguir circulación de motivos, escritura y redacción de la versión conservada.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31000, 34150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué paralelos, testimonios manuscritos y capas se pueden fechar de forma independiente?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31000, 34150)",
+          "characterRange": [
+            31000,
+            34150
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Génesis 12",
+          "url": "https://www.sefaria.org/Genesis.12"
+        },
+        {
+          "label": "Konrad Schmid · estudios sobre las fuentes del Pentateuco",
+          "url": "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/126776/Schmid_199.pdf?isAllowed=y&sequence=1"
+        }
+      ]
+    },
+    {
+      "id": "idea-2128",
+      "title": "Código normativo como hipótesis de continuidad comunitaria",
+      "statement": "Garín atribuye a la transmisión de prácticas y normas la continuidad de comunidades bajo regímenes distintos. El paralelo con el derecho romano ayuda a plantear cómo se transmiten reglas, aunque el código de las Doce Tablas se sitúa tradicionalmente a mediados del siglo V a. C.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [35000, 37980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué combinación de observancia, textos, escuelas y comunidades sostuvo la transmisión en cada contexto?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [35000, 37980)",
+          "characterRange": [
+            35000,
+            37980
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Éxodo 20",
+          "url": "https://www.sefaria.org/Exodus.20"
+        },
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2129",
+      "title": "Reinado cliente de Herodes y patronazgo monumental",
+      "statement": "El invitado interpreta la actuación de Herodes como una combinación de apoyo romano, margen de gobierno y construcción de monumentos. La ampliación herodiana pertenece al complejo del Segundo Templo, que ya tenía una historia anterior.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38980, 41690)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencias se pueden atribuir a Herodes y qué prueba fecha cada fase de los conjuntos que se le asignan?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38980, 41690)",
+          "characterRange": [
+            38980,
+            41690
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Masada",
+          "url": "https://whc.unesco.org/en/list/1040/"
+        },
+        {
+          "label": "Jodi Magness, Cambridge University Press · Jerusalén bajo Adriano",
+          "url": "https://www.cambridge.org/core/books/archaeology-of-the-holy-land/aelia-capitolina-hadrianic-jerusalem-135-to-ca-300-ce/05246FF68BBC47061F8F81F7BAADD4D8"
+        }
+      ]
+    },
+    {
+      "id": "idea-2130",
+      "title": "Recinto de Hebrón, enterramientos y atribución patriarcal",
+      "statement": "La entrevista distingue el monumento visible sobre la cueva y la tradición de los patriarcas. Fechar un recinto o una restauración no fecha por sí solo todos sus restos ni demuestra la identidad de personas enterradas.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [41880, 43750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fases documenta la arqueología y qué fuentes asocian el lugar a personajes concretos?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41880, 43750)",
+          "characterRange": [
+            41880,
+            43750
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · casco antiguo de Hebrón / Al-Jalil",
+          "url": "https://whc.unesco.org/en/list/1565/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2131",
+      "title": "Desplazamientos tras guerras romanas y persistencia de comunidades",
+      "statement": "Garín matiza la idea de una expulsión total y compara desplazamientos antiguos con ejemplos posteriores. Para estimar movimientos es preciso combinar indicios de continuidad local con testimonios de llegadas a otros lugares y diferenciar medidas posteriores a las revueltas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44100, 48370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué presencia se puede localizar antes y después de cada conflicto y qué poblaciones quedan fuera de los registros?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44100, 48370)",
+          "characterRange": [
+            44100,
+            48370
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cambridge History of Judaism · diáspora judía en el periodo romano anterior a 70 d. C.",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/diaspora-in-the-roman-period-before-ce-70/AD1E5333322627A5BD5063DB966A0813"
+        },
+        {
+          "label": "Jodi Magness, Cambridge University Press · Jerusalén bajo Adriano",
+          "url": "https://www.cambridge.org/core/books/archaeology-of-the-holy-land/aelia-capitolina-hadrianic-jerusalem-135-to-ca-300-ce/05246FF68BBC47061F8F81F7BAADD4D8"
+        }
+      ]
+    },
+    {
+      "id": "idea-2132",
+      "title": "Identificación de espacios de culto en Dura Europos",
+      "statement": "Garín recurre a Dura Europos para ilustrar la proximidad de espacios de culto. El yacimiento está en la actual Siria y la lectura de la sinagoga y del edificio cristiano usa inscripciones, pinturas y disposición de salas; conviene reconocer qué elementos sustentan cada interpretación.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [49000, 51620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos permiten identificar la función de distintas habitaciones y qué debate subsiste sobre la evolución de los edificios?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [49000, 51620)",
+          "characterRange": [
+            49000,
+            51620
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Yale University Art Gallery · edificio cristiano de Dura Europos",
+          "url": "https://duraeuropos.artgallery.yale.edu/christian-building"
+        },
+        {
+          "label": "Yale University Art Gallery · sinagoga de Dura Europos",
+          "url": "https://duraeuropos.artgallery.yale.edu/Synagogue"
+        }
+      ]
+    },
+    {
+      "id": "idea-2133",
+      "title": "Separación gradual de comunidades y formación de tradiciones textuales",
+      "statement": "Garín describe desacuerdos cristianos tempranos sobre la circuncisión y los compara con la transmisión coránica. Una discusión, la datación de un manuscrito y la consolidación normativa de un corpus tienen cronologías independientes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [50840, 53600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué manuscritos, cartas y repertorios permiten fechar un testimonio y cuáles permiten estimar su recepción posterior?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [50840, 53600)",
+          "characterRange": [
+            50840,
+            53600
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Hechos de los Apóstoles, capítulo 15",
+          "url": "https://bible.usccb.org/bible/acts/15"
+        },
+        {
+          "label": "Universidad de Birmingham · manuscrito coránico de la colección Mingana",
+          "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran"
+        }
+      ]
+    },
+    {
+      "id": "idea-2134",
+      "title": "Minorías judías bajo gobiernos musulmanes y diversidad de periodos",
+      "statement": "El invitado enfatiza continuidades y oportunidades en sociedades islámicas medievales. La comparación debe incluir estatutos de protección, límites, expulsiones y cambios de régimen, como el contexto almohade del exilio de Maimónides.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [55010, 57550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones variaron entre regiones y gobernantes y qué documentos permiten comprobarlas?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [55010, 57550)",
+          "characterRange": [
+            55010,
+            57550
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Nacional de Israel · Maimónides",
+          "url": "https://www.nli.org.il/en/discover/judaism/figures/maimonides"
+        }
+      ]
+    },
+    {
+      "id": "idea-2135",
+      "title": "Expulsiones medievales y elección de la unidad de análisis",
+      "statement": "La entrevista enumera expulsiones de territorios europeos para ilustrar persecución. El edicto inglés de 1290 está documentado. Para comparar con Francia y la península ibérica deben distinguirse decretos, sus límites territoriales, episodios de regreso y estatus posteriores.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [55920, 57300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué autoridad emitió cada medida, qué personas afectó y qué registros documentan su aplicación?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [55920, 57300)",
+          "characterRange": [
+            55920,
+            57300
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivos Nacionales del Reino Unido · judíos en Inglaterra en 1290",
+          "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/jews-in-england-in-1290/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2136",
+      "title": "Diferencia visible y construcción política de un chivo expiatorio",
+      "statement": "El entrevistado propone que una diferencia cotidiana como el descanso semanal facilita que se marque a un grupo en momentos de crisis. La persecución exige considerar quién convierte esa diferencia en una acusación, la difunde y la convierte en ley o violencia.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [58100, 61250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencias permiten distinguir una marca social de una decisión organizada de perseguir?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [58100, 61250)",
+          "characterRange": [
+            58100,
+            61250
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · historia del antisemitismo",
+          "url": "https://www.ushmm.org/antisemitism/what-is-antisemitism/why-the-jews-history-of-antisemitism"
+        }
+      ]
+    },
+    {
+      "id": "idea-2137",
+      "title": "Migración judía hacia América y concurrencia de factores de salida",
+      "statement": "Garín separa los pogromos de la guerra civil rusa y la gran emigración en busca de oportunidades. Los registros de migración permiten examinar cómo persecución, desarrollo económico, redes de parentesco y oportunidades pudieron concurrir y variar según el lugar de origen.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [59940, 64000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes identifican motivos en vez de asignarlos solo por destino o fecha?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [59940, 64000)",
+          "characterRange": [
+            59940,
+            64000
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "YIVO · guerra civil rusa y persecuciones",
+          "url": "https://encyclopedia.yivo.org/article/72"
+        },
+        {
+          "label": "Biblioteca del Congreso de Estados Unidos · un siglo de inmigración, 1820–1924",
+          "url": "https://www.loc.gov/exhibits/haventohome/haven-century.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2138",
+      "title": "Montefiore, fuentes demográficas y expansión extramuros de Jerusalén",
+      "statement": "Garín cita los viajes de Montefiore y su papel en un barrio extramuros para ilustrar comunidades judías anteriores a las grandes migraciones. Los registros de viaje, la fundación de Mishkenot Sha'ananim y la historia de Yemin Moshe permiten distinguir actuaciones y fechas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [64910, 66900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentación sostiene cada intervención y qué censos permiten estudiar proporciones locales con un límite urbano definido?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [64910, 66900)",
+          "characterRange": [
+            64910,
+            66900
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Nacional de Israel · fuente primaria sobre Mishkenot Sha'ananim",
+          "url": "https://www.nli.org.il/en/education/teaching-resources/primary-sources/nnl_edu997013134933105171"
+        }
+      ]
+    },
+    {
+      "id": "idea-2139",
+      "title": "Caso Dreyfus y cronología del sionismo político",
+      "statement": "El invitado vincula el caso Dreyfus con la reflexión política de Herzl. Comparar textos de Herzl, el proceso de Dreyfus y los congresos del movimiento ayuda a distinguir episodios de movilización de la explicación de un origen único.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [67400, 69000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué momento documenta Herzl sus motivos y qué organizaciones o propuestas le antecedían?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [67400, 69000)",
+          "characterRange": [
+            67400,
+            69000
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · Alfred Dreyfus y el caso Dreyfus",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/alfred-dreyfus-and-the-dreyfus-affair"
+        },
+        {
+          "label": "YIVO · sionismo y partidos sionistas",
+          "url": "https://encyclopedia.yivo.org/article.aspx/Zionism_and_Zionist_Parties"
+        }
+      ]
+    },
+    {
+      "id": "idea-2140",
+      "title": "Compraventa de tierras y migración levantina como series independientes",
+      "statement": "La entrevista relaciona salidas hacia América con compras de tierras por migrantes judíos y usa historias familiares como ejemplos. Cada transacción requiere distinguir propietario, residentes o arrendatarios, fecha y motivo de venta; una genealogía de destino no demuestra los términos de una compra.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [70120, 74120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué contratos, catastros y registros migratorios permiten vincular un lugar de origen y una operación concreta?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70120, 74120)",
+          "characterRange": [
+            70120,
+            74120
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Informe Hope Simpson · inmigración, tierras y desarrollo",
+          "url": "https://www.un.org/unispal/document/auto-insert-194707/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2141",
+      "title": "Visibilidad de fortunas y prueba de una proporción económica",
+      "statement": "Garín destaca que ver a profesionales ricos no informa sobre todos los hogares y usa porcentajes declaradamente ilustrativos. Para comparar proporciones hacen falta definiciones, muestras y denominadores de cada población.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [75370, 77940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten estimar la distribución sin convertir un ejemplo numérico en resultado medido?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [75370, 77940)",
+          "characterRange": [
+            75370,
+            77940
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2142",
+      "title": "Prohibición de la usura y evidencia de crédito eclesiástico",
+      "statement": "El entrevistado separa las normas sobre usura de las prácticas de préstamo y propone un ejemplo colonial. Los estudios de censos y crédito eclesiástico permiten contrastar figuras contractuales, contrapartes y garantías con alcance propio de cada jurisdicción.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [78220, 80920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento acredita el principal, la contraprestación y las obligaciones reales de las partes?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [78220, 80920)",
+          "characterRange": [
+            78220,
+            80920
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNAM · El crédito eclesiástico en la Nueva España, siglo XVIII",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/credito/eclesiastico.html"
+        },
+        {
+          "label": "Asociación para el Fomento de los Estudios Históricos en Centroamérica · censos y crédito en el Reino de Guatemala",
+          "url": "https://www.afehc-historia-centroamericana.org/action_fi_aff_id_2110.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2143",
+      "title": "Antisemitismo económico, religioso y racial en contextos distintos",
+      "statement": "Garín atribuye peso variable a la acusación religiosa, al estereotipo financiero y a la crisis. La historia del antisemitismo permite distinguir esas justificaciones y el racismo nazi; su eficacia requiere atender a instituciones, medios y conflictos concretos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [81100, 84050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué propaganda y legislación muestra cómo se usó cada argumento en un lugar y periodo?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [81100, 84050)",
+          "characterRange": [
+            81100,
+            84050
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · historia del antisemitismo",
+          "url": "https://www.ushmm.org/antisemitism/what-is-antisemitism/why-the-jews-history-of-antisemitism"
+        }
+      ]
+    },
+    {
+      "id": "idea-2144",
+      "title": "Radio, control mediático y difusión de propaganda nazi",
+      "statement": "La conversación menciona la radio y la atribución de culpa tras la crisis económica. Los archivos documentan la apropiación de canales e instituciones por el régimen. La difusión, la recepción y la participación en persecuciones necesitan evidencias diferentes.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [84410, 88300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué alcance tenían los canales y qué testimonios permiten seguir la recepción de mensajes por distintas audiencias?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [84410, 88300)",
+          "characterRange": [
+            84410,
+            88300
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · propaganda nazi",
+          "url": "https://www.ushmm.org/learn/holocaust/holocaust-explainer-videos/nazi-propaganda-explainer"
+        }
+      ]
+    },
+    {
+      "id": "idea-2145",
+      "title": "Expropiación antisemita y financiación del rearme alemán",
+      "statement": "La entrevista menciona despojo de patrimonio y deuda de rearme. Los expedientes de arianización y las emisiones que documenta el Bundesbank deben estudiarse por separado antes de atribuirles un peso en producción, empleo o presupuesto.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [88200, 90280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué series permiten cuantificar cada proceso y evaluar su cronología respecto de cambios en producción y gasto?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [88200, 90280)",
+          "characterRange": [
+            88200,
+            90280
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · arianización de bienes",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/aryanization"
+        },
+        {
+          "label": "Deutsche Bundesbank · del Reichsbank al Bundesbank",
+          "url": "https://www.bundesbank.de/resource/blob/927730/25fef541e4458e82d064ac532464646f/mL/von-der-reichsbank-zur-bundesbank-data.pdf#page=28"
+        }
+      ]
+    },
+    {
+      "id": "idea-2146",
+      "title": "Crítica al Estado y atribución de hostilidad a una comunidad",
+      "statement": "La entrevista pasa entre crítica política a Israel y hostilidad a los judíos. Para analizar un mensaje conviene identificar su destinatario, la acción impugnada y si usa un prejuicio contra personas por ser judías. Las opiniones sobre una política también varían dentro de Israel.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [90460, 93080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirma el texto concreto y qué prueba sostiene que atribuye responsabilidad por pertenencia colectiva?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [90460, 93080)",
+          "characterRange": [
+            90460,
+            93080
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · historia del antisemitismo",
+          "url": "https://www.ushmm.org/antisemitism/what-is-antisemitism/why-the-jews-history-of-antisemitism"
+        }
+      ]
+    },
+    {
+      "id": "idea-2147",
+      "title": "Promesas británicas a actores distintos y cronología de Sykes–Picot",
+      "statement": "Garín relaciona la correspondencia Husein–McMahon, la declaración Balfour y Sykes–Picot. El acuerdo de reparto es de 1916 y la carta de Balfour de 1917 se dirigió a Lord Rothschild. Sus diferencias de destinatario y alcance permiten contrastar la caracterización del invitado.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [93400, 97130)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué territorios, compromisos y salvedades especifica cada documento y con qué efecto posterior?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [93400, 97130)",
+          "characterRange": [
+            93400,
+            97130
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · carta original de Arthur Balfour de 1917",
+          "url": "https://www.un.org/unispal/document/auto-insert-193242/"
+        },
+        {
+          "label": "Naciones Unidas · historia de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2148",
+      "title": "Violencia bajo el Mandato y secuencia de episodios históricos",
+      "statement": "La entrevista menciona violencia en Hebrón, levantamientos contra la administración y ataques contra comunidades durante el Mandato. Distinguir actores, víctimas y circunstancias evita reducir todo el periodo a una sola disputa entre dos poblaciones.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [98490, 101050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué episodios documenta cada informe y cuáles tienen un marco local o administrativo distinto?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [98490, 101050)",
+          "characterRange": [
+            98490,
+            101050
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · historia de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2149",
+      "title": "Uso del árabe y condición en la legislación israelí",
+      "statement": "El entrevistado describe servicios accesibles en árabe y lo denomina lengua oficial. La ley básica de 2018 declara al hebreo lengua del Estado, asigna al árabe un estatus especial y contiene una cláusula sobre la situación anterior. El uso cotidiano requiere evidencia distinta.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [101210, 102230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué regula el artículo 4 y qué permiten comprobar documentos de oficinas y encuestas a hablantes?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [101210, 102230)",
+          "characterRange": [
+            101210,
+            102230
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Knesset · texto de la ley básica sobre Israel como Estado-nación del pueblo judío",
+          "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/Pr13978_pg.aspx"
+        }
+      ]
+    },
+    {
+      "id": "idea-2150",
+      "title": "Independencias posteriores a la guerra y papel de Naciones Unidas",
+      "statement": "Garín agrupa actos de descolonización, reconocimiento y partición bajo una misma capacidad de crear Estados. La resolución 181 fue una recomendación de partición, mientras el fin del Mandato y la proclamación de Israel ocurrieron después.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [103060, 106520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué autoridad adoptó cada acto en los casos citados y qué efectos tenía su texto?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [103060, 106520)",
+          "characterRange": [
+            103060,
+            106520
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · historia de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        },
+        {
+          "label": "Naciones Unidas · anexos y mapas del comité especial de 1947",
+          "url": "https://www.un.org/unispal/document/auto-insert-186346/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2151",
+      "title": "Particiones y desplazamientos de posguerra bajo autoridades distintas",
+      "statement": "El invitado atribuye a Naciones Unidas decisiones territoriales en la India británica, Europa central y Palestina. La ley británica de independencia india, el protocolo aliado de Potsdam y la resolución 181 proceden de autoridades diferentes y se aplicaron en contextos distintos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [106200, 109650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órgano intervino, qué norma se aplicó a cada territorio y qué fuentes documentan desplazamientos?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [106200, 109650)",
+          "characterRange": [
+            106200,
+            109650
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Centro de Estudios Europeos de la Universidad de Luxemburgo · protocolo de Potsdam de 1945",
+          "url": "https://www.cvce.eu/content/publication/1999/1/1/a602127f-c124-4053-8db6-cf62ab16846a/publishable_en.pdf"
+        },
+        {
+          "label": "Archivos Nacionales del Reino Unido · Indian Independence Act de 1947, sección 1",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/section/1/enacted"
+        },
+        {
+          "label": "Naciones Unidas · anexos y mapas del comité especial de 1947",
+          "url": "https://www.un.org/unispal/document/auto-insert-186346/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2152",
+      "title": "Desplazamiento de judíos de países árabes y diferencias entre países",
+      "statement": "Garín compara la salida de numerosas comunidades judías de países árabes con el desplazamiento de palestinos. Los motivos, políticas, fechas, destinos y resultados deben documentarse para cada país antes de sumar cifras o equiparar experiencias.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [108620, 111340)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte de las salidas se puede atribuir a medidas oficiales, persecución, redes migratorias y decisiones personales?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [108620, 111340)",
+          "characterRange": [
+            108620,
+            111340
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Journal of Israeli History · perspectivas sobre la emigración de judíos de países islámicos",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/13531042.2024.2388403"
+        }
+      ]
+    },
+    {
+      "id": "idea-2153",
+      "title": "Armisticios de 1949 y administración de Gaza y Cisjordania",
+      "statement": "El invitado vincula los acuerdos de 1949 con el control egipcio de Gaza y el jordano de Cisjordania. El acuerdo egipcio-israelí distingue una línea de demarcación militar de una frontera territorial definitiva. La historia de cada territorio requiere identificar régimen de administración y actos posteriores.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [112620, 115230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué atribuciones se establecieron en cada armisticio y qué cambió en 1967?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [112620, 115230)",
+          "characterRange": [
+            112620,
+            115230
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · acuerdo de armisticio general entre Egipto e Israel de 1949",
+          "url": "https://www.un.org/unispal/en/document/auto-insert-187865"
+        },
+        {
+          "label": "Naciones Unidas · historia de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2154",
+      "title": "Creación de la OLP y relaciones con gobiernos vecinos",
+      "statement": "Garín señala que la OLP fue creada en 1964, antes de la guerra de 1967, y usa el dato para atribuir un adversario inicial principal. La cronología no basta para decidir qué objetivos priorizaba la organización ni para explicar por sí sola crisis posteriores en Jordania o Líbano.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [114240, 116180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué objetivos documentan los textos fundacionales y qué cambia entre ellos y las alianzas posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [114240, 116180)",
+          "characterRange": [
+            114240,
+            116180
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · historia de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2155",
+      "title": "Acceso humanitario y registros fechados de los pasos hacia Gaza",
+      "statement": "El invitado afirma que Rafah permanece cerrado. Los partes de OCHA registran aperturas, cierres y categorías de tránsito para fechas concretas. Evaluar ayuda, evacuaciones o mercancías requiere identificar el paso, el periodo y la unidad contada.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [116060, 117470)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasó por cada cruce, en qué intervalo y qué restricciones documentaron las fuentes?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [116060, 117470)",
+          "characterRange": [
+            116060,
+            117470
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina de Coordinación de Asuntos Humanitarios de la ONU · seguimiento de cruces de Gaza",
+          "url": "https://container.ochaopt.org/crossings"
+        }
+      ]
+    },
+    {
+      "id": "idea-2156",
+      "title": "Retirada de 2005, gobierno de facto y control efectivo de Gaza",
+      "statement": "Garín sitúa la retirada israelí y el control posterior de Hamás en una secuencia imprecisa y la interpreta como independencia. La retirada de asentamientos y fuerzas permanentes se produjo en 2005, y Hamás tomó el control interno en 2007. La Corte Internacional de Justicia distingue retirada y elementos de control efectivo.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [117330, 119670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencias, accesos y límites documenta cada fuente antes y después de esos cambios?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [117330, 119670)",
+          "characterRange": [
+            117330,
+            119670
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Corte Internacional de Justicia · opinión consultiva sobre el territorio palestino ocupado",
+          "url": "https://www.icj-cij.org/case/186"
+        },
+        {
+          "label": "Human Rights Watch · antecedentes de la ruptura política de 2007 en Gaza y Cisjordania",
+          "url": "https://www.hrw.org/reports/2008/iopt0708/3.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2157",
+      "title": "Reconciliación franco-alemana y límites de un precedente",
+      "statement": "Garín usa el acercamiento entre Francia y Alemania para plantear la posibilidad de cooperación posterior a una guerra. La declaración Schuman de 1950 documenta un instrumento institucional concreto; que sea comparable con otra disputa depende de sus condiciones.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [121580, 123850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actores, garantías y decisiones sostuvieron esa cooperación y cuáles están presentes en el caso comparado?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [121580, 123850)",
+          "characterRange": [
+            121580,
+            123850
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Unión Europea · Declaración Schuman de mayo de 1950",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-2158",
+      "title": "Dos Estados y condiciones sobre asentamientos y desplazados",
+      "statement": "El invitado defiende dos Estados y propone cambios en asentamientos y campos de refugiados. La propuesta requiere explicitar qué autoridad puede negociar, qué estatuto tienen las poblaciones afectadas y qué condiciones harían aplicables los acuerdos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [123800, 125010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué opciones y derechos recogen los instrumentos pertinentes para las poblaciones que se verían afectadas?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [123800, 125010)",
+          "characterRange": [
+            123800,
+            125010
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Corte Internacional de Justicia · opinión consultiva sobre el territorio palestino ocupado",
+          "url": "https://www.icj-cij.org/case/186"
+        },
+        {
+          "label": "Naciones Unidas · historia de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2159",
+      "title": "Integración europea, autonomías y escala de una comparación institucional",
+      "statement": "El cierre usa la moneda común y una discusión sobre Castilla y León para proponer una alternancia de unificación y separación. La comparación exige distinguir periodos históricos y decisiones distintas, como adoptar una moneda, fijar un marco autonómico y atribuir soberanía.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F57",
+        "title": "La Historia del Pueblo Judío: Desde Abraham hasta la Actualidad - #290",
+        "author": "Alberto Garín y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [125440, 128940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué instituciones y acontecimientos están fechados en cada ejemplo y qué semejanzas se mantienen al compararlos?",
+      "evidence": [
+        {
+          "sourceId": "F57",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [125440, 128940)",
+          "characterRange": [
+            125440,
+            128940
+          ],
+          "speaker": "Alberto Garín y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Tratado de la Unión Europea",
+          "url": "https://eur-lex.europa.eu/EN/legal-content/summary/treaty-on-european-union.html"
         }
       ]
     }
@@ -120202,6 +121979,393 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Evitar imputación colectiva ayuda a conservar la individualidad de quienes sufren el conflicto.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2935",
+      "from": "idea-2117",
+      "to": "idea-2032",
+      "kind": "precisa",
+      "note": "Una identidad familiar o cultural puede persistir fuera de una afiliación religiosa regular.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2936",
+      "from": "idea-2118",
+      "to": "idea-2117",
+      "kind": "relaciona",
+      "note": "La lengua y la práctica religiosa son componentes de pertenencia que siguen trayectorias diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2937",
+      "from": "idea-2119",
+      "to": "idea-2117",
+      "kind": "precisa",
+      "note": "El calendario es un mecanismo concreto por el que una práctica de origen religioso adquiere alcance social.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2938",
+      "from": "idea-2120",
+      "to": "idea-2094",
+      "kind": "precisa",
+      "note": "Una propuesta sobre influencias religiosas requiere especificar primero qué creencia se compara.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2939",
+      "from": "idea-2121",
+      "to": "idea-2039",
+      "kind": "precisa",
+      "note": "La filiación religiosa no queda agotada por un origen geográfico o una denominación general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2940",
+      "from": "idea-2122",
+      "to": "idea-2090",
+      "kind": "precisa",
+      "note": "Los usos de un gentilicio deben verificarse antes de atribuir su extensión a una autoridad concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2941",
+      "from": "idea-2123",
+      "to": "idea-2054",
+      "kind": "ejemplifica",
+      "note": "Un relato puede contener datos comprobables de contexto sin acreditar una biografía íntegra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2942",
+      "from": "idea-2124",
+      "to": "idea-2062",
+      "kind": "precisa",
+      "note": "La movilidad anterior a una dinastía debe distinguirse de su reinado y de los nombres empleados por terceros.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2943",
+      "from": "idea-2125",
+      "to": "idea-1992",
+      "kind": "ejemplifica",
+      "note": "Comparar crisis históricas requiere demostrar que el mecanismo opera en los casos seleccionados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2944",
+      "from": "idea-2126",
+      "to": "idea-2064",
+      "kind": "matiza",
+      "note": "La circulación de estilos egeos acredita contacto, cuyo mecanismo comercial necesita otras pruebas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2945",
+      "from": "idea-2127",
+      "to": "idea-2070",
+      "kind": "relaciona",
+      "note": "El problema de datación del Génesis se puede comparar con la composición del Éxodo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2946",
+      "from": "idea-2128",
+      "to": "idea-1948",
+      "kind": "permite_contrastar",
+      "note": "Un código puede transmitirse con cambios de uso, género y alcance.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2947",
+      "from": "idea-2129",
+      "to": "idea-2100",
+      "kind": "precisa",
+      "note": "La obra de Herodes debe situarse dentro de la historia del Segundo Templo y distinguirse del primero.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2948",
+      "from": "idea-2130",
+      "to": "idea-2076",
+      "kind": "permite_contrastar",
+      "note": "El uso religioso de un sitio y la prueba de la procedencia de un objeto requieren documentos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2949",
+      "from": "idea-2131",
+      "to": "idea-2098",
+      "kind": "precisa",
+      "note": "La continuidad local se añade a la evidencia de diásporas anteriores a la destrucción del templo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2950",
+      "from": "idea-2132",
+      "to": "idea-2123",
+      "kind": "precisa",
+      "note": "Un espacio reconocible requiere evidencia específica para identificar sus funciones más allá de la forma.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2951",
+      "from": "idea-2133",
+      "to": "idea-2132",
+      "kind": "relaciona",
+      "note": "Los textos permiten contrastar interpretaciones que la arquitectura por sí sola puede dejar abiertas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2952",
+      "from": "idea-2134",
+      "to": "idea-2102",
+      "kind": "precisa",
+      "note": "Los cambios políticos y religiosos bajo varios gobiernos requieren cronologías regionales distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2953",
+      "from": "idea-2135",
+      "to": "idea-2134",
+      "kind": "permite_contrastar",
+      "note": "Las reglas sobre minorías variaron entre autoridades y con el tiempo en ambos marcos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2954",
+      "from": "idea-2136",
+      "to": "idea-2044",
+      "kind": "relaciona",
+      "note": "La circulación de falsedades hostiles puede activar mecanismos de exclusión además de hacer visible una diferencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2955",
+      "from": "idea-2137",
+      "to": "idea-2039",
+      "kind": "precisa",
+      "note": "Las comunidades de diáspora registran cohortes cuyos trayectos y motivos fueron diversos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2956",
+      "from": "idea-2138",
+      "to": "idea-2105",
+      "kind": "precisa",
+      "note": "La escala de ciudad requiere fuentes distintas de una estimación mundial de población.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2957",
+      "from": "idea-2139",
+      "to": "idea-2101",
+      "kind": "permite_contrastar",
+      "note": "Para explicar un proyecto nacional conviene identificar redes, fechas y repertorios anteriores a su formalización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2958",
+      "from": "idea-2140",
+      "to": "idea-2137",
+      "kind": "relaciona",
+      "note": "Conocer un desplazamiento no identifica el trato patrimonial que pudo precederlo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2959",
+      "from": "idea-2141",
+      "to": "idea-2016",
+      "kind": "precisa",
+      "note": "Una muestra de casos conocidos y una conjetura numérica no permiten estimar una distribución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2960",
+      "from": "idea-2142",
+      "to": "idea-2141",
+      "kind": "precisa",
+      "note": "Conocer la presencia de prestamistas de perfiles diversos exige documentos y series con denominador.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2961",
+      "from": "idea-2143",
+      "to": "idea-2136",
+      "kind": "precisa",
+      "note": "Un prejuicio puede cambiar de vocabulario sin dejar de servir a decisiones de exclusión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2962",
+      "from": "idea-2144",
+      "to": "idea-0108",
+      "kind": "ejemplifica",
+      "note": "La repetición de falsedades en un aparato estatal permite estudiar la producción de obediencia y exclusión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2963",
+      "from": "idea-2145",
+      "to": "idea-2144",
+      "kind": "relaciona",
+      "note": "La propaganda económica y las fuentes de financiación del régimen permiten hacer comprobaciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2964",
+      "from": "idea-2146",
+      "to": "idea-2084",
+      "kind": "precisa",
+      "note": "El contraste requiere identificar qué conducta se atribuye y a quién, antes de generalizar sobre un grupo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2965",
+      "from": "idea-2147",
+      "to": "idea-1529",
+      "kind": "precisa",
+      "note": "Un compromiso tiene efectos interpretables cuando se conserva su fecha, destinatario y formulación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2966",
+      "from": "idea-2148",
+      "to": "idea-2108",
+      "kind": "relaciona",
+      "note": "Los episodios de violencia se deben situar dentro de la cronología de la administración y su terminación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2967",
+      "from": "idea-2149",
+      "to": "idea-2118",
+      "kind": "precisa",
+      "note": "El estatuto jurídico actual y la historia de una revitalización lingüística pueden estudiarse de manera independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2968",
+      "from": "idea-2150",
+      "to": "idea-2108",
+      "kind": "precisa",
+      "note": "Una recomendación de partición, una declaración y la admisión en la ONU tienen efectos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2969",
+      "from": "idea-2151",
+      "to": "idea-2150",
+      "kind": "permite_contrastar",
+      "note": "Las comparaciones de posguerra requieren identificar la autoridad jurídica en cada caso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2970",
+      "from": "idea-2152",
+      "to": "idea-2151",
+      "kind": "precisa",
+      "note": "Comparar desplazamientos exige examinar datos y políticas locales además del periodo general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2971",
+      "from": "idea-2153",
+      "to": "idea-2115",
+      "kind": "precisa",
+      "note": "Control administrativo, armisticio y frontera deben aparecer como categorías separadas en los mapas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2972",
+      "from": "idea-2154",
+      "to": "idea-2153",
+      "kind": "precisa",
+      "note": "La fundación de una organización debe distinguirse del régimen de administración de los territorios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2973",
+      "from": "idea-2155",
+      "to": "idea-2153",
+      "kind": "relaciona",
+      "note": "El control de líneas y pasos necesita una observación temporal concreta y se distingue de la soberanía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2974",
+      "from": "idea-2156",
+      "to": "idea-2113",
+      "kind": "precisa",
+      "note": "El control territorial efectivo, la autoridad de facto y el reconocimiento internacional son cuestiones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2975",
+      "from": "idea-2157",
+      "to": "idea-0134",
+      "kind": "permite_contrastar",
+      "note": "Un relevo generacional no explica por sí solo cambios institucionales y políticos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2976",
+      "from": "idea-2158",
+      "to": "idea-2110",
+      "kind": "relaciona",
+      "note": "Una solución territorial no resuelve por sí sola las cuestiones de retorno y compensación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2977",
+      "from": "idea-2159",
+      "to": "idea-0484",
+      "kind": "precisa",
+      "note": "Compartir instituciones europeas y construir una pertenencia política son dimensiones que varían con las decisiones.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -124054,6 +126218,84 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 89.321 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Las fichas atribuyen al narrador sus interpretaciones y enlazan estudios históricos, documentos de la ONU y actos de reconocimiento fechados. Sigue pendiente el cotejo audiovisual."
+    },
+    "F57": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "9cb89ef6d1bf13412bfbe116df83c031dde41ef0a4797d9a25c4046b775644be",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 129129,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 17200,
+          "sha256": "470296f7649473fe78e7461cbb1af41fb2a31f94658bed1383912ac79e14f691",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, pertenencia cultural, hebreo, calendario, samaritanos y terminología romana."
+        },
+        {
+          "start": 17200,
+          "end": 34800,
+          "sha256": "1fcdd520452e3d41aff23a46267d6b48746a82a79f64b0794590ca74ee73dab8",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Abraham, topografía bíblica, movilidad, hicsos, comercio y composición de tradiciones."
+        },
+        {
+          "start": 34800,
+          "end": 49100,
+          "sha256": "1e73502ae74c7e308ed52d177a743988e092a6f4708e7265040df94fabe98726",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Norma mosaica, periodos antiguos, Herodes, Hebrón, guerras romanas y diáspora."
+        },
+        {
+          "start": 49100,
+          "end": 66200,
+          "sha256": "05aca21e95eaf7326eff1450eeb5b52fd635f7d1f7df0abf91754b4ef86f432a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Dura Europos, transmisión religiosa, minorías, persecución, emigración y Montefiore."
+        },
+        {
+          "start": 66200,
+          "end": 83400,
+          "sha256": "f11001108a8caf8dd82f1fd5adf7f885222706459b66a3d048d37e857cc06bfc",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Dreyfus, sionismo, transacciones de tierras, estereotipos, crédito y prejuicio."
+        },
+        {
+          "start": 83400,
+          "end": 101500,
+          "sha256": "7bea1a4f86637cebe9687f830b4e49b4384583d33ce940f6e5c2428c733c399a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Propaganda nazi, financiación, nacionalismo, compromisos británicos y violencia en el Mandato."
+        },
+        {
+          "start": 101500,
+          "end": 116000,
+          "sha256": "95c58e35a61002815b910e2968fc22fab32ebe4dbd9f71cecec63114613f75ed",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Lenguas, independencias, particiones, desplazamientos, armisticio y OLP."
+        },
+        {
+          "start": 116000,
+          "end": 129129,
+          "sha256": "8ed10481e712f648ddfba3778092741f958d55c0a773438ae41a5eba132817cb",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ayuda humanitaria, control en Gaza, negociación, comparación con Europa y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 129.129 caracteres UTF-16 de los subtítulos recuperados sin minutaje, incluida su cabecera interna. Se atribuyen al entrevistado sus explicaciones y se enlazan testimonios históricos, arqueológicos y jurídicos fechados. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
