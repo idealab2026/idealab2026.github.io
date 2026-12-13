@@ -68658,6 +68658,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [63000, 63800)",
+          "characterRange": [
+            63000,
+            63800
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista vuelve sobre la derrota de Marco Antonio y Cleopatra en Accio y la conversión posterior de Egipto en una provincia romana."
         }
       ],
       "documentaryReferences": [
@@ -70118,6 +70131,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [77400, 78730)",
+          "characterRange": [
+            77400,
+            78730
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Al tratar a Jesús en las fuentes sobre Roma, Martín señala la escasez de menciones y distingue menciones literarias de documentación directa."
         }
       ],
       "documentaryReferences": [
@@ -71524,6 +71550,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [84620, 86150)",
+          "characterRange": [
+            84620,
+            86150
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Martín distingue el fin de la corte imperial occidental de la continuidad del poder romano oriental con sede en Constantinopla."
         }
       ],
       "documentaryReferences": [
@@ -71916,6 +71955,1902 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Murat Çizakça · el gobierno otomano y la reclamación de continuidad imperial",
           "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-turkey/ottoman-government-and-economic-life/EA20595803D8682BA3821F4FF0C4427F"
+        }
+      ]
+    },
+    {
+      "id": "idea-1582",
+      "title": "Cronología escolar y explicación de procesos históricos",
+      "statement": "Martín y los entrevistadores cuestionan enseñar historia como una sucesión de nombres y fechas aislados. Una cronología puede servir para relacionar procesos cuando se explican el alcance de sus cortes y las evidencias disponibles.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2980, 3880)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aprende una persona al ordenar fechas y qué inferencias puede comprobar al enlazarlas con procesos?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2980, 3880)",
+          "characterRange": [
+            2980,
+            3880
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1583",
+      "title": "Relato año a año y problemas de simultaneidad",
+      "statement": "Martín describe el propósito de Roma Aeterna de seguir la historia en orden anual. La secuencia permite organizar procesos que afectan al mismo tiempo a regiones distintas y debe hacer visible la cobertura irregular de las fuentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4670, 6240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué episodios dejan solapamientos perceptibles y qué años están representados por fuentes escasas?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4670, 6240)",
+          "characterRange": [
+            4670,
+            6240
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1584",
+      "title": "Rómulo y las sabinas como relato de fundación",
+      "statement": "Martín atribuye a la tradición la fecha de 753 a. C., el conflicto entre hermanos y el relato del rapto de las sabinas. Las fuentes permiten estudiar las ideas de incorporación y violencia que Roma proyectó sobre sus orígenes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7450, 9380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia del poblamiento temprano es independiente y qué elementos aparecen por primera vez en relatos tardíos?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7450, 9380)",
+          "characterRange": [
+            7450,
+            9380
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tito Livio · Historia de Roma, libros I–X",
+          "url": "https://adfonteslibrary.org/work-livy-history-1-10"
+        }
+      ]
+    },
+    {
+      "id": "idea-1585",
+      "title": "Datación por magistrados y conversión a una era común",
+      "statement": "Martín menciona la datación romana por consulados, distinta del cómputo cristiano posterior. Traducir un año de una época a nuestra cronología requiere sincronizar listas, calendarios y convenciones.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9440, 10900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué listas e inscripciones permiten fechar a partir de dos cónsules y con qué margen de error?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9440, 10900)",
+          "characterRange": [
+            9440,
+            10900
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1586",
+      "title": "Saqueo galo y función ejemplar de una anécdota romana",
+      "statement": "Martín reconstruye el episodio de Breno y el rescate con un relato de resistencia romana. La crónica de Tito Livio permite examinar qué función tienen el dicho atribuido a Breno y la intervención de Camilo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11260, 13570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos se repiten en testimonios independientes y qué papel moral les da cada historiador?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11260, 13570)",
+          "characterRange": [
+            11260,
+            13570
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tito Livio · Historia de Roma, libros I–X",
+          "url": "https://adfonteslibrary.org/work-livy-history-1-10"
+        }
+      ]
+    },
+    {
+      "id": "idea-1587",
+      "title": "Colonias romanas y transmisión desigual de prácticas",
+      "statement": "Martín propone que establecer colonias favoreció la difusión de instituciones, bienes y prácticas. La investigación arqueológica también examina la agencia local y la variación de esos cambios entre territorios.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13660, 14740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos distinguen un asentamiento colonial, su área de influencia y la adopción voluntaria, selectiva o coaccionada de prácticas?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13660, 14740)",
+          "characterRange": [
+            13660,
+            14740
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Greg Woolf · Beyond Romans and Natives y revisión del concepto de romanización",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/00438243.1997.9980352"
+        },
+        {
+          "label": "British Academy · transformaciones culturales en Hispania entre la Edad del Hierro y Roma",
+          "url": "https://www.thebritishacademy.ac.uk/documents/3972/86p291.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1588",
+      "title": "Máxima extensión y grados de dominio provincial",
+      "statement": "Martín sitúa el mayor alcance territorial al final de Trajano y pregunta por su gobernabilidad. Un mapa de máxima extensión agrupa fronteras, dependencias y posesiones que deben fecharse según su alcance efectivo y duración.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [14740, 16580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestran los registros administrativos y de ocupación sobre cuánto duró el control en los extremos del mapa?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14740, 16580)",
+          "characterRange": [
+            14740,
+            16580
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · periodización imperial y extensión territorial",
+          "url": "https://www.metmuseum.org/de/essays/the-roman-empire-27-b-c-393-a-d"
+        }
+      ]
+    },
+    {
+      "id": "idea-1589",
+      "title": "Beneficios provinciales y competencia entre familias republicanas",
+      "statement": "Martín propone que el acceso a ingresos, recursos y prestigio de los mandos provinciales contribuyó a cambiar los incentivos de la competencia. Su papel requiere variar épocas y distinguir tesoro público y beneficio privado.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15760, 17470)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros de ingresos, litigios y asignaciones de mando permiten examinar la hipótesis?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15760, 17470)",
+          "characterRange": [
+            15760,
+            17470
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Scholarship Online · finanzas estatales y contratos de recaudación en Asia",
+          "url": "https://academic.oup.com/book/2823/chapter-abstract/143378424"
+        }
+      ]
+    },
+    {
+      "id": "idea-1590",
+      "title": "Intervención en Iberia y permanencia romana tras la guerra",
+      "statement": "Martín distingue el contexto de la Segunda Guerra Púnica de la continuidad posterior del dominio. La guerra con Cartago, la ampliación territorial y los cambios culturales tienen duraciones y agentes distintos.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18750, 22240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas y cronologías muestran rutas diferentes de incorporación entre costa e interior?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18750, 22240)",
+          "characterRange": [
+            18750,
+            22240
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "British Academy · transformaciones culturales en Hispania entre la Edad del Hierro y Roma",
+          "url": "https://www.thebritishacademy.ac.uk/documents/3972/86p291.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1591",
+      "title": "Función de las vías y variación de la infraestructura urbana",
+      "statement": "Martín usa vías, abastecimiento de agua y trazados para caracterizar redes urbanas. La Vía Apia y el acueducto de Segovia documentan dos funciones y escalas diferentes de una infraestructura pública.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [22790, 24590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué vestigios permiten comprobar la función inicial y cambios de uso posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22790, 24590)",
+          "characterRange": [
+            22790,
+            24590
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Vía Apia y funciones históricas de su infraestructura",
+          "url": "https://whc.unesco.org/en/decisions/8614/"
+        },
+        {
+          "label": "UNESCO · acueducto romano y casco antiguo de Segovia",
+          "url": "https://whc.unesco.org/en/list/311"
+        }
+      ]
+    },
+    {
+      "id": "idea-1592",
+      "title": "Tárraco y superposición de espacios de culto",
+      "statement": "Martín alude a un templo romano bajo la catedral. La excavación permite contrastar la secuencia del recinto de culto imperial y distinguir restos antiguos, reutilización y atribuciones posteriores.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [24700, 25360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aporta cada fase del subsuelo a la identificación y qué permanece como propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [24700, 25360)",
+          "characterRange": [
+            24700,
+            25360
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Catalán de Arqueología Clásica · excavaciones de la catedral y templo de culto imperial",
+          "url": "https://icac.cat/en/dissemination/knowledge-transfer/tarragona-cathedral-temple-of-augustus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1593",
+      "title": "Publicani y contratación de la recaudación provincial",
+      "statement": "Martín compara los publicani con empresas contratistas modernas. Los contratos documentan relaciones entre magistrados, recaudadores e ingresos y su alcance varió según el periodo y la provincia.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [25370, 26650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué función asignaba cada contrato y cómo se distribuían los riesgos de recaudación?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25370, 26650)",
+          "characterRange": [
+            25370,
+            26650
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Scholarship Online · finanzas estatales y contratos de recaudación en Asia",
+          "url": "https://academic.oup.com/book/2823/chapter-abstract/143378424"
+        }
+      ]
+    },
+    {
+      "id": "idea-1594",
+      "title": "Acceso a la educación y estatuto de quienes enseñaban",
+      "statement": "Martín atribuye un papel a la riqueza familiar y a la circulación de especialistas griegos. La condición social de la familia y la de su preceptor son variables separadas para interpretar quién accedía a la educación.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [26670, 27790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inscripciones y textos permiten identificar alumnos, preceptores y estatus en lugares distintos?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26670, 27790)",
+          "characterRange": [
+            26670,
+            27790
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1595",
+      "title": "Lucrecia y la función de un relato de transición republicana",
+      "statement": "Martín introduce la tradición de Lucrecia al fechar el cambio de la monarquía a la República. El relato tardío de Livio puede contrastarse con el registro de magistraturas y leerse también como argumentación contra el poder regio.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [28180, 30210)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes datan la aparición de magistraturas y qué motivos responden a la narración moral?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28180, 30210)",
+          "characterRange": [
+            28180,
+            30210
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tito Livio · Historia de Roma, libros I–X",
+          "url": "https://adfonteslibrary.org/work-livy-history-1-10"
+        },
+        {
+          "label": "Metropolitan Museum of Art · República romana y transición al Principado",
+          "url": "https://www.metmuseum.org/de/essays/the-roman-republic"
+        }
+      ]
+    },
+    {
+      "id": "idea-1596",
+      "title": "Magistraturas, duración del mandato y representación plebeya",
+      "statement": "Martín vincula la limitación temporal y la colegialidad con el propósito de repartir autoridad, y la historia tradicional de la secesión plebeya con la creación de otra representación. Sus detalles tienen cronologías y fuentes diferentes.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29220, 31660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué facultades podía ejercer cada magistratura y con qué contrapesos efectivos?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29220, 31660)",
+          "characterRange": [
+            29220,
+            31660
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tito Livio · Historia de Roma, libros I–X",
+          "url": "https://adfonteslibrary.org/work-livy-history-1-10"
+        },
+        {
+          "label": "Polibio · Historias, libro VI, descripción de las instituciones romanas",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6%2A.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1597",
+      "title": "Origen familiar, patrimonio y acceso al poder republicano",
+      "statement": "Martín distingue entre pertenecer a la plebe y carecer de recursos. En su interpretación, los intereses de plebeyos con patrimonio y los de sectores empobrecidos podían divergir.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31530, 34480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentan las trayectorias de distintos grupos sobre elegibilidad, riqueza y derechos?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31530, 34480)",
+          "characterRange": [
+            31530,
+            34480
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Polibio · Historias, libro VI, descripción de las instituciones romanas",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6%2A.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1598",
+      "title": "Vías de esclavización y diversidad de ocupaciones romanas",
+      "statement": "Martín relaciona la guerra con la oferta de mano de obra esclavizada y distingue el trabajo doméstico, rural y público. El lugar de trabajo o la posición en una casa no elimina la dependencia jurídica.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [35340, 37540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos permiten identificar de forma separada origen de la esclavización, trabajo, estatus y manumisión?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [35340, 37540)",
+          "characterRange": [
+            35340,
+            37540
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1599",
+      "title": "Sufragio romano y desigualdad entre unidades de voto",
+      "statement": "Martín distingue la existencia de comicios de un acceso igual a las decisiones. Para evaluar poder político hay que separar si una persona votaba, cómo se agrupaban los votos y cuándo se podía cerrar la votación.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [37640, 39000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué asambleas se organizaban por riqueza y cómo cambiaba el peso efectivo según las reglas de cada una?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [37640, 39000)",
+          "characterRange": [
+            37640,
+            39000
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Polibio · Historias, libro VI, descripción de las instituciones romanas",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6%2A.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1600",
+      "title": "Nexum, deuda y formas de dependencia personal",
+      "statement": "Martín explica la deuda como fuente de dependencia en la República arcaica. Los textos transmiten categorías distintas de obligación y ejecución, y no toda situación de trabajador dependiente equivale sin más a la misma condición jurídica.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38930, 41020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué consecuencias preveía cada figura para un deudor y qué modificación introdujo la ley Poetelia?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38930, 41020)",
+          "characterRange": [
+            38930,
+            41020
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius · historia del término jurídico nexum y testimonios antiguos",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA%2A/Nexum.html"
+        },
+        {
+          "label": "Tito Livio · Historia de Roma, libros I–X",
+          "url": "https://adfonteslibrary.org/work-livy-history-1-10"
+        }
+      ]
+    },
+    {
+      "id": "idea-1601",
+      "title": "Mandos prolongados, incentivos y lealtades republicanas",
+      "statement": "Martín relaciona el acceso a botín, tierras y recompensas con lealtades personales. Salustio registra un reclutamiento de Mario; atribuirle una reforma única exige estudiar cambios y precedentes en otras campañas.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [41720, 44980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambió en reclutamiento, duración y licenciamiento y cuándo se observa un vínculo personal persistente?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41720, 44980)",
+          "characterRange": [
+            41720,
+            44980
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Salustio · Guerra de Yugurta, capítulo 86, en la edición de LacusCurtius",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Sallust/Bellum_Jugurthinum/3%2A.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1602",
+      "title": "Acuerdo de campaña y ratificación en Roma",
+      "statement": "Martín usa el acuerdo con Numancia para mostrar que el arreglo hecho por representantes sobre el terreno podía ser rechazado en Roma. Los relatos permiten estudiar competencia jurídica y distancia entre intereses.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44690, 45900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién negoció, qué podía comprometer y qué fuentes sustentan las cifras y las razones del rechazo?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44690, 45900)",
+          "characterRange": [
+            44690,
+            45900
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1603",
+      "title": "César como resultado y acelerador de la crisis republicana",
+      "statement": "Martín presenta la trayectoria de César como parte de una transformación anterior de la competencia política y militar. La tesis exige distinguir condiciones de larga duración y decisiones propias de César.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [46400, 48970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mecanismos estaban activos antes de su ascenso y qué cambió después de sus decisiones?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [46400, 48970)",
+          "characterRange": [
+            46400,
+            48970
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · República romana y transición al Principado",
+          "url": "https://www.metmuseum.org/de/essays/the-roman-republic"
+        }
+      ]
+    },
+    {
+      "id": "idea-1604",
+      "title": "Alianza entre Pompeyo, Craso y César y tipos de recursos políticos",
+      "statement": "La conversación caracteriza el acuerdo entre estos dirigentes como una combinación de recursos económicos, militares y políticos. La cronología debe separar formación de la alianza, primer consulado de César en 59 a. C. y campaña provincial posterior.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [48950, 51420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromisos están documentados y qué intercambios se infieren de actuaciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48950, 51420)",
+          "characterRange": [
+            48950,
+            51420
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cambridge University Press · primer consulado de César en 59 a. C.",
+          "url": "https://www.cambridge.org/core/books/abs/julius-caesar/first-consulship-59-bc/26C3BB2003E3849AC9F2F5B5BE21ECE0"
+        }
+      ]
+    },
+    {
+      "id": "idea-1605",
+      "title": "Comentarios de César y autolegitimación en la guerra de las Galias",
+      "statement": "Martín recuerda que una fuente de la campaña es su participante principal. El primer libro de los Comentarios presenta la migración de los helvecios y las decisiones desde la perspectiva de César.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [50880, 54040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué episodios están corroborados independientemente y qué términos justifican la intervención ante el lector romano?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [50880, 54040)",
+          "characterRange": [
+            50880,
+            54040
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Julio César · Comentarios sobre la guerra de las Galias, libro I",
+          "url": "https://classics.andrewgadsden.com/library/caesar/de-bello-gallico/1"
+        }
+      ]
+    },
+    {
+      "id": "idea-1606",
+      "title": "Fin de un mando provincial y cambio de condición política",
+      "statement": "Martín utiliza el Rubicón para explicar la diferencia entre autoridad otorgada a un magistrado y actuación contra las autoridades de Roma. El alcance del conflicto depende de competencias, plazos y disputas entre instituciones.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [52010, 53600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resoluciones y prerrogativas invocaron los distintos actores para justificar su actuación?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [52010, 53600)",
+          "characterRange": [
+            52010,
+            53600
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · República romana y transición al Principado",
+          "url": "https://www.metmuseum.org/de/essays/the-roman-republic"
+        }
+      ]
+    },
+    {
+      "id": "idea-1607",
+      "title": "Últimas palabras de César y transmisión de una frase teatral",
+      "statement": "Martín distingue la frase popularizada por Shakespeare de versiones antiguas incompatibles. Suetonio transmite una variante griega y un relato en que César no pronuncia palabras.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [56100, 58960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aparece en la primera fuente localizada de cada versión y cómo cambió entre traducción y adaptación?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56100, 58960)",
+          "characterRange": [
+            56100,
+            58960
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Antichthon · tradiciones sobre las últimas palabras de César",
+          "url": "https://www.cambridge.org/core/journals/antichthon/article/famous-last-words-caesars-prophecy-on-the-ides-of-march/7FF70D923E8416A20D303429C292AF5E"
+        }
+      ]
+    },
+    {
+      "id": "idea-1608",
+      "title": "Cleopatra, propaganda adversaria y autorrepresentación monetaria",
+      "statement": "Martín interpreta parte de la reputación de Cleopatra a partir de la rivalidad con Octavio y su recepción posterior. Las monedas de Cleopatra y Marco Antonio permiten observar mensajes políticos de ellos mismos junto a testimonios contrarios.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [59080, 61510)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué títulos y atributos aparecen en esas monedas y cuáles surgen de relatos posteriores a la derrota?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [59080, 61510)",
+          "characterRange": [
+            59080,
+            61510
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Romanitas · autorrepresentación de Marco Antonio y Cleopatra a través de monedas",
+          "url": "https://www.periodicos.ufes.br/romanitas/en/article/view/9202"
+        }
+      ]
+    },
+    {
+      "id": "idea-1609",
+      "title": "Categorías contemporáneas y lectura de la sexualidad romana",
+      "statement": "Martín insiste en que estatus y roles sociales son necesarios para interpretar discursos romanos sobre sexualidad. Generalizar desde textos satíricos, literarios o normativos requiere atender a sus públicos y fines.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [61520, 63020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencias hay entre categorías morales de las fuentes, prácticas y etiquetas usadas en la actualidad?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [61520, 63020)",
+          "characterRange": [
+            61520,
+            63020
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1610",
+      "title": "Augusto y continuidad formal de instituciones republicanas",
+      "statement": "Martín describe la conservación de formas republicanas bajo Augusto junto con la concentración de autoridad. El testimonio de las Res Gestae permite comparar la presentación pública de su poder con las competencias efectivas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [63700, 65340)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué poderes provenían de cargos formales y cómo se distribuyeron las decisiones entre Augusto y el Senado?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [63700, 65340)",
+          "characterRange": [
+            63700,
+            65340
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "The Emperor Augustus and Narratives of Legal Origin · autoridad y potestad en las Res Gestae",
+          "url": "https://doi.org/10.1080/1535685X.2022.2143080"
+        },
+        {
+          "label": "Metropolitan Museum of Art · periodización imperial y extensión territorial",
+          "url": "https://www.metmuseum.org/de/essays/the-roman-empire-27-b-c-393-a-d"
+        }
+      ]
+    },
+    {
+      "id": "idea-1611",
+      "title": "Posición de los cronistas de la corte y reputación imperial",
+      "statement": "Martín atribuye parte de la mala fama de Calígula y otros emperadores a conflictos con élites que escribían historia. Esa hipótesis se puede examinar por autor, fecha, fuentes y registro no literario.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [65050, 66210)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirmaciones comparten relatos independientes y cuáles se concentran en una tradición política?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [65050, 66210)",
+          "characterRange": [
+            65050,
+            66210
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1612",
+      "title": "Incendio del año 64, respuesta estatal y atribución a Nerón",
+      "statement": "Martín distingue incendio, socorro, acusaciones y construcción de la Domus Aurea. Tácito recoge versiones discrepantes sobre el origen y la arqueología sitúa la construcción del nuevo complejo después del incendio.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [66210, 68910)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonios establecen las fechas y qué paso adicional se necesita para vincular beneficio posterior y responsabilidad inicial?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [66210, 68910)",
+          "characterRange": [
+            66210,
+            68910
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tácito · Anales, libro XV, incendio y versiones de su origen",
+          "url": "https://dcc.dickinson.edu/tacitus-annals/15-38"
+        },
+        {
+          "label": "Parque Arqueológico del Coliseo · incendio y construcción de la Domus Aurea",
+          "url": "https://colosseo.it/area/domus-aurea/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1613",
+      "title": "Estoicismo de Marco Aurelio y deber hacia la comunidad",
+      "statement": "Martín vincula la autodisciplina con el ejercicio de responsabilidades. Las Meditaciones presentan consideraciones sobre la conducta individual, los roles sociales y la ciudadanía en un mundo compartido.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [69500, 70730)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasajes enlazan la acción individual con obligaciones hacia otras personas?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [69500, 70730)",
+          "characterRange": [
+            69500,
+            70730
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · Marco Aurelio y la dimensión social de su ética",
+          "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1614",
+      "title": "Saturnales, Lupercales y cautelas de la comparación festiva",
+      "statement": "El pasaje vincula festividades romanas con diciembre y la Navidad. Diciembre corresponde a las Saturnales y febrero a las Lupercales. La semejanza de fechas o prácticas necesita evidencia de transmisión para establecer un vínculo.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [73400, 74560)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fiesta menciona cada autor y qué documentos conectan sus prácticas con otras celebraciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [73400, 74560)",
+          "characterRange": [
+            73400,
+            74560
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "St Mary’s University · cronología de fiestas y ocio romano",
+          "url": "https://research.stmarys.ac.uk/id/eprint/5933/3/Leisure%20Ressurected%20PhD%20Thesis%202023%20.pdf#page=118"
+        }
+      ]
+    },
+    {
+      "id": "idea-1615",
+      "title": "Copia manuscrita y supervivencia selectiva de textos romanos",
+      "statement": "Martín señala que la repetición de copias preserva obras y puede introducir variantes. Para comprender un relato hay que identificar la tradición manuscrita conservada y reconocer temas para los que desaparecieron voces enteras.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [75200, 76700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué copias descienden de un mismo testimonio y cuáles permiten reconstruir variantes anteriores?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [75200, 76700)",
+          "characterRange": [
+            75200,
+            76700
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1616",
+      "title": "Cambio de atribución y conservación de la estatua ecuestre",
+      "statement": "Martín recuerda la atribución medieval a Constantino de la estatua ecuestre de Marco Aurelio. La ficha de los Museos Capitolinos relaciona esa identificación con su preservación.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [76500, 77400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentación fecha la atribución antigua y qué evidencia permitió identificar de nuevo a Marco Aurelio?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [76500, 77400)",
+          "characterRange": [
+            76500,
+            77400
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museos Capitolinos · estatua ecuestre de Marco Aurelio y atribución a Constantino",
+          "url": "https://capitolini.info/scu03247/?lang=en"
+        }
+      ]
+    },
+    {
+      "id": "idea-1617",
+      "title": "Protección imperial y régimen jurídico del cristianismo romano",
+      "statement": "Martín presenta una transición entre el patronazgo de Constantino y las disposiciones de época de Teodosio. Los documentos distinguen tolerancia, declaración doctrinal y medidas posteriores.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [79100, 81510)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambió jurídicamente con cada disposición y qué prácticas continuaron después?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [79100, 81510)",
+          "characterRange": [
+            79100,
+            81510
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología de la península itálica, siglos I–V",
+          "url": "https://www.metmuseum.org/it/toah/ht/05/eust"
+        },
+        {
+          "label": "Universidad de Trieste · análisis de Cunctos populos y el estatuto de la religión nicena",
+          "url": "https://arts.units.it/retrieve/e2913fde-fa2f-f688-e053-3705fe0a67e0/2904649_Il%20Giurista%20e%20l%27eretico-PostPrint.pdf#page=91"
+        }
+      ]
+    },
+    {
+      "id": "idea-1618",
+      "title": "Cristianización y explicaciones del cambio político romano",
+      "statement": "Martín discute que la religión por sí sola explique la caída occidental y propone un efecto de cohesión. La explicación debe compararse con otros procesos y con la continuidad del poder romano oriental.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [81760, 84520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué predicciones diferentes implican las hipótesis de debilitamiento y cohesión y cómo pueden contrastarse en Oriente y Occidente?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [81760, 84520)",
+          "characterRange": [
+            81760,
+            84520
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · continuidad de Bizancio entre la Antigüedad tardía y 1453",
+          "url": "https://www.metmuseum.org/fr/essays/byzantium-ca-330-1453"
+        }
+      ]
+    },
+    {
+      "id": "idea-1619",
+      "title": "Depósito de insignias y significado institucional del año 476",
+      "statement": "Martín separa la sustitución del emperador occidental del fin de todas las instituciones romanas. La deposición de Rómulo Augústulo bajo Odoacro es un hito de Italia, mientras que la corte imperial oriental siguió activa.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [83620, 86270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué continuidades documentan las titulaturas, la administración y la correspondencia después de 476?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [83620, 86270)",
+          "characterRange": [
+            83620,
+            86270
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · cronología de la península itálica, siglos I–V",
+          "url": "https://www.metmuseum.org/it/toah/ht/05/eust"
+        },
+        {
+          "label": "Metropolitan Museum of Art · continuidad de Bizancio entre la Antigüedad tardía y 1453",
+          "url": "https://www.metmuseum.org/fr/essays/byzantium-ca-330-1453"
+        }
+      ]
+    },
+    {
+      "id": "idea-1620",
+      "title": "Recetarios y residuos de salsas de pescado en el mundo romano",
+      "statement": "Martín usa recetas y garum para hablar de alimentación. Los residuos de contextos productivos proporcionan una comprobación distinta de lo que aparece en recetarios selectivos.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [86620, 88340)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ingredientes y usos aparecen en cada registro y qué hogares pudieron acceder a ellos?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [86620, 88340)",
+          "characterRange": [
+            86620,
+            88340
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Cádiz · arqueología de las salsas de pescado en Baelo Claudia",
+          "url": "https://labap.uca.es/wp-content/uploads/2021/01/Arqueologia_del_Garum.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1621",
+      "title": "Fresco de Pompeya y genealogía de una comida moderna",
+      "statement": "Martín comenta un motivo de pan plano en Pompeya al hablar de pizza. La interpretación oficial de la naturaleza muerta propone un posible antecedente formal, cuya conexión con una receta posterior necesita una secuencia histórica.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [87920, 89120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ingredientes o prácticas sostiene el fresco y qué evidencias demostrarían una continuidad culinaria?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [87920, 89120)",
+          "characterRange": [
+            87920,
+            89120
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Cultura de Italia · análisis inicial de una naturaleza muerta de Pompeya",
+          "url": "https://cultura.gov.it/comunicato/24859"
+        }
+      ]
+    },
+    {
+      "id": "idea-1622",
+      "title": "Esperanza de vida al nacer y supervivencia hasta la edad adulta",
+      "statement": "Martín menciona promedios históricos y edades de muerte más altas. La comparación demográfica distingue la media al nacer, afectada por muertes infantiles, de la esperanza condicionada a alcanzar cierta edad.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [89420, 91090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué edades y poblaciones recoge la muestra y qué modelo permite estimar supervivencia por cohorte?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [89420, 91090)",
+          "characterRange": [
+            89420,
+            91090
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Walter Scheidel · evidencia y modelos de la estructura por edades romana",
+          "url": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/abs/roman-age-structure-evidence-and-models/52EFE9D5B7405EC76C7FE1ECB33BB236"
+        }
+      ]
+    },
+    {
+      "id": "idea-1623",
+      "title": "Ingresos de Diocles y comparación económica entre épocas",
+      "statement": "Martín compara los premios de un auriga romano con ingresos de deportistas actuales. La inscripción y la investigación permiten estimar premios de carrera, pero la comparación moderna depende de la unidad elegida y de distinguir ingresos, riqueza y poder adquisitivo.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [90910, 93620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado cambia al usar años de salario, recursos disponibles o precios relativos como unidad?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [90910, 93620)",
+          "characterRange": [
+            90910,
+            93620
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Sinclair W. Bell · carreras de carros, espectáculos urbanos y premios de Diocles",
+          "url": "https://doi.org/10.1080/09523367.2020.1782385"
+        }
+      ]
+    },
+    {
+      "id": "idea-1624",
+      "title": "Entrenamiento de gladiadores y economía del espectáculo",
+      "statement": "Martín relaciona la formación y el mantenimiento de gladiadores con los incentivos de quienes organizaban los espectáculos. La diversidad de contratos y resultados exige documentación más allá de la ficción cinematográfica.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [94530, 95980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros permiten estimar costes, compensaciones y frecuencia de distintos desenlaces?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [94530, 95980)",
+          "characterRange": [
+            94530,
+            95980
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1625",
+      "title": "Un saludo documentado en una naumaquia y su generalización posterior",
+      "statement": "Martín sitúa el saludo que se atribuye a gladiadores en el relato de Suetonio sobre una exhibición naval bajo Claudio. El contexto del pasaje delimita el alcance de la fórmula registrada.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [95985, 96960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Existe evidencia independiente de que el saludo fuera convencional en otros espectáculos?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [95985, 96960)",
+          "characterRange": [
+            95985,
+            96960
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Suetonio · Vida de Claudio, capítulo 21, edición de LacusCurtius",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius%2A.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1626",
+      "title": "Gladiadores esclavizados y participantes que entraban voluntariamente",
+      "statement": "Martín diferencia vías de incorporación que la cultura popular agrupa en un solo origen. La fama previa o posterior es independiente de las condiciones jurídicas de servicio y de salida.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [97000, 98450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inscripciones y contratos indican origen, recompensas o manumisión?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [97000, 98450)",
+          "characterRange": [
+            97000,
+            98450
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1627",
+      "title": "Pollice verso y fijación moderna del gesto del pulgar",
+      "statement": "Martín identifica el papel del cuadro de Gérôme en la difusión de una lectura del gesto. El Phoenix Art Museum distingue la convención moderna de la evidencia antigua insuficiente sobre la dirección exacta del pulgar.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [98600, 101070)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestran las descripciones y representaciones antiguas, y cuándo aparece el gesto tal como lo emplea el cine?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [98600, 101070)",
+          "characterRange": [
+            98600,
+            101070
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Phoenix Art Museum · Pollice Verso y la recepción moderna del gesto",
+          "url": "https://phxart.org/blog/pollice-verso/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1628",
+      "title": "Gladiadoras documentadas y frecuencia de su participación",
+      "statement": "Martín cita representaciones de mujeres en la arena. El relieve de Halicarnaso registra a dos participantes identificadas, y otros testimonios permiten estudiar condiciones y restricciones sin deducir su frecuencia de un solo ejemplar.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [102960, 103530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia hay entre los testimonios de participación, los de restricciones y la prevalencia efectiva?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [102960, 103530)",
+          "characterRange": [
+            102960,
+            103530
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "British Museum · relieve de mármol con las gladiadoras de Halicarnaso",
+          "url": "https://artsandculture.google.com/asset/marble-relief-with-female-gladiators/oQGiI3PcNzYi9A?hl=en"
+        }
+      ]
+    },
+    {
+      "id": "idea-1629",
+      "title": "Fases del hipogeo del Coliseo y compatibilidad de usos",
+      "statement": "Martín distingue la inauguración de época de Tito y la transformación de las dependencias subterráneas bajo Domiciano. La cronología de esas obras condiciona qué espectáculos son compatibles con cada fase.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [103150, 104720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencias permiten fechar el hipogeo y qué fuentes identifican la ubicación de las exhibiciones acuáticas?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [103150, 104720)",
+          "characterRange": [
+            103150,
+            104720
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parque Arqueológico del Coliseo · fases de sus niveles subterráneos",
+          "url": "https://colosseo.it/en/marvels/the-underground-levels-of-the-colosseum/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1630",
+      "title": "Normas públicas y experiencias de las mujeres en Roma",
+      "statement": "Martín distingue relatos sobre normas morales, casos de mujeres con poder y prácticas familiares. Los textos normativos exigen separar lo que prescriben de la aplicación a mujeres de distintos estatus y épocas.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [104380, 106550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué casos judiciales, inscripciones domésticas y registros de propiedad permiten comprobar la aplicación?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [104380, 106550)",
+          "characterRange": [
+            104380,
+            106550
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1631",
+      "title": "Infraestructura hidráulica reutilizada y relato monumental en Roma",
+      "statement": "Martín une la Fontana de Trevi y el Aqua Virgo para leer la continuidad de un servicio a través de cambios de diseño y de interpretación. La conservación de tramos antiguos permite seguir una historia distinta de la decoración monumental.",
+      "kind": "concepto",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [106750, 108300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tramos e intervenciones de épocas diferentes mantienen la conducción y qué afirma la iconografía de la fuente?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [106750, 108300)",
+          "characterRange": [
+            106750,
+            108300
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Turismo de Roma · historia e iconografía de la Fontana de Trevi",
+          "url": "https://turismoroma.it/en/node/1286"
+        }
+      ]
+    },
+    {
+      "id": "idea-1632",
+      "title": "Verosimilitud urbana y exactitud de una dramatización histórica",
+      "statement": "Martín valora el ambiente cotidiano que recrea una serie sobre Roma y señala licencias y personajes omitidos. La evaluación separa la ambientación de la fidelidad de acontecimientos y cronologías.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F44",
+        "title": "La Historia Completa del Imperio Romano: Gladiadores, Emperadores: 17 Secretos que No Sabías",
+        "author": "Iban Martín, Sergio Beguería y Juan Domínguez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [113050, 114040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos de urbanismo y vida diaria tienen apoyo arqueológico y qué cambios introduce la adaptación?",
+      "evidence": [
+        {
+          "sourceId": "F44",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [113050, 114040)",
+          "characterRange": [
+            113050,
+            114040
+          ],
+          "speaker": "Iban Martín, Sergio Beguería y Juan Domínguez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -93943,6 +95878,465 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Un título reivindicado permite estudiar la continuidad política que se quiso construir.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2400",
+      "from": "idea-1582",
+      "to": "idea-1486",
+      "kind": "relaciona",
+      "note": "La clasificación cronológica es una herramienta para organizar preguntas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2401",
+      "from": "idea-1583",
+      "to": "idea-1582",
+      "kind": "precisa",
+      "note": "Una cronología explicativa debe mostrar las escalas que combina.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2402",
+      "from": "idea-1584",
+      "to": "idea-1365",
+      "kind": "ejemplifica",
+      "note": "Un relato fundador puede examinarse junto con el registro del asentamiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2403",
+      "from": "idea-1585",
+      "to": "idea-1583",
+      "kind": "precisa",
+      "note": "El relato año a año depende de que las fechas de origen sean comparables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2404",
+      "from": "idea-1586",
+      "to": "idea-1584",
+      "kind": "relaciona",
+      "note": "Las anécdotas políticas pueden pasar a formar parte de la memoria identitaria de una ciudad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2405",
+      "from": "idea-1587",
+      "to": "idea-1586",
+      "kind": "relaciona",
+      "note": "La expansión pasa por relaciones políticas y también por asentamientos duraderos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2406",
+      "from": "idea-1588",
+      "to": "idea-1587",
+      "kind": "matiza",
+      "note": "El mapa de un imperio incluye relaciones distintas de la presencia de colonias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2407",
+      "from": "idea-1589",
+      "to": "idea-1588",
+      "kind": "precisa",
+      "note": "Ampliar el territorio puede transformar la distribución de recursos dentro de la República.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2408",
+      "from": "idea-1590",
+      "to": "idea-1587",
+      "kind": "matiza",
+      "note": "El establecimiento romano no tuvo un trayecto uniforme en todas las regiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2409",
+      "from": "idea-1591",
+      "to": "idea-1587",
+      "kind": "precisa",
+      "note": "Infraestructuras concretas documentan formas distintas de integración de territorios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2410",
+      "from": "idea-1592",
+      "to": "idea-1576",
+      "kind": "relaciona",
+      "note": "Un espacio puede conservar partes de un monumento tras cambios institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2411",
+      "from": "idea-1593",
+      "to": "idea-1589",
+      "kind": "precisa",
+      "note": "La contratación tributaria permite distinguir ingresos públicos y privados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2412",
+      "from": "idea-1594",
+      "to": "idea-1501",
+      "kind": "relaciona",
+      "note": "Una jerarquía de estatus no determina de manera única las ocupaciones y los saberes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2413",
+      "from": "idea-1595",
+      "to": "idea-1584",
+      "kind": "ejemplifica",
+      "note": "Un acto narrativo de origen puede proponer valores políticos y exigir corroboración histórica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2414",
+      "from": "idea-1596",
+      "to": "idea-1595",
+      "kind": "precisa",
+      "note": "La historia de una transición política incluye la evolución de órganos en momentos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2415",
+      "from": "idea-1597",
+      "to": "idea-1596",
+      "kind": "matiza",
+      "note": "La representación formal de un grupo puede coexistir con intereses internos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2416",
+      "from": "idea-1598",
+      "to": "idea-1501",
+      "kind": "ejemplifica",
+      "note": "Las categorías laborales requieren distinguir situaciones incluso bajo una misma condición jurídica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2417",
+      "from": "idea-1599",
+      "to": "idea-1596",
+      "kind": "matiza",
+      "note": "La elección de magistrados no identifica por sí sola el poder de cada grupo electoral.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2418",
+      "from": "idea-1600",
+      "to": "idea-1598",
+      "kind": "precisa",
+      "note": "El estudio del estatus debe distinguir la ruta jurídica y sus efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2419",
+      "from": "idea-1601",
+      "to": "idea-1589",
+      "kind": "relaciona",
+      "note": "El acceso a recompensas puede alterar incentivos dentro y fuera de Roma.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2420",
+      "from": "idea-1602",
+      "to": "idea-1518",
+      "kind": "relaciona",
+      "note": "Una negociación y su aprobación por la autoridad pertinente son etapas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2421",
+      "from": "idea-1603",
+      "to": "idea-1601",
+      "kind": "precisa",
+      "note": "La personalización de mandos ofrece una hipótesis que se puede seguir antes de César.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2422",
+      "from": "idea-1604",
+      "to": "idea-1603",
+      "kind": "relaciona",
+      "note": "Las redes de cooperación ayudan a explicar el acceso a magistraturas y mandos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2423",
+      "from": "idea-1605",
+      "to": "idea-1604",
+      "kind": "precisa",
+      "note": "Un relato interesado aporta evidencia de la justificación que buscaba hacer valer su autor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2424",
+      "from": "idea-1606",
+      "to": "idea-1596",
+      "kind": "relaciona",
+      "note": "La duración y el ámbito de una magistratura condicionan la legitimidad de sus actos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2425",
+      "from": "idea-1607",
+      "to": "idea-1605",
+      "kind": "precisa",
+      "note": "La fuente más conocida de un episodio puede responder a una finalidad diferente de documentarlo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2426",
+      "from": "idea-1608",
+      "to": "idea-1605",
+      "kind": "relaciona",
+      "note": "La posición y el soporte de una fuente condicionan qué imagen de un gobernante transmite.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2427",
+      "from": "idea-1609",
+      "to": "idea-1594",
+      "kind": "relaciona",
+      "note": "La interpretación social exige distinguir categorías de estatus, prácticas y vocabulario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2428",
+      "from": "idea-1610",
+      "to": "idea-1596",
+      "kind": "matiza",
+      "note": "Las mismas instituciones pueden conservar nombres y cambiar de peso político.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2429",
+      "from": "idea-1611",
+      "to": "idea-1608",
+      "kind": "relaciona",
+      "note": "El conflicto político afecta al corpus de testimonios y puede contrastarse con otros soportes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2430",
+      "from": "idea-1612",
+      "to": "idea-1611",
+      "kind": "ejemplifica",
+      "note": "La reputación del emperador debe examinarse por afirmación y grupo de fuentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2431",
+      "from": "idea-1613",
+      "to": "idea-1484",
+      "kind": "relaciona",
+      "note": "Dos contextos históricos relacionan conducta individual y orden colectivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2432",
+      "from": "idea-1614",
+      "to": "idea-1392",
+      "kind": "precisa",
+      "note": "Los ciclos rituales exigen identificar el calendario y la tradición de cada práctica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2433",
+      "from": "idea-1615",
+      "to": "idea-1481",
+      "kind": "ejemplifica",
+      "note": "La transmisión depende del número, localización y relación de las copias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2434",
+      "from": "idea-1616",
+      "to": "idea-1373",
+      "kind": "ejemplifica",
+      "note": "Una atribución modificó las condiciones de conservación de un objeto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2435",
+      "from": "idea-1617",
+      "to": "idea-1610",
+      "kind": "relaciona",
+      "note": "La conservación o transformación institucional requiere seguir competencias y normas por etapa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2436",
+      "from": "idea-1618",
+      "to": "idea-1617",
+      "kind": "matiza",
+      "note": "La existencia de una política religiosa no determina de antemano sus consecuencias políticas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2437",
+      "from": "idea-1619",
+      "to": "idea-1571",
+      "kind": "relaciona",
+      "note": "Una fecha de transición depende de qué sede y continuidad política se esté siguiendo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2438",
+      "from": "idea-1620",
+      "to": "idea-1487",
+      "kind": "relaciona",
+      "note": "Los registros de producción y uso ayudan a separar disponibilidad y dieta efectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2439",
+      "from": "idea-1621",
+      "to": "idea-1620",
+      "kind": "matiza",
+      "note": "Reconocer un alimento en una escena tiene un alcance distinto de identificar una receta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2440",
+      "from": "idea-1622",
+      "to": "idea-1472",
+      "kind": "relaciona",
+      "note": "La definición de población, exposición y desenlace cambia el significado de una estimación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2441",
+      "from": "idea-1623",
+      "to": "idea-1622",
+      "kind": "relaciona",
+      "note": "Los promedios y comparaciones dependen de la población, la unidad y el periodo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2442",
+      "from": "idea-1624",
+      "to": "idea-1623",
+      "kind": "relaciona",
+      "note": "Las reglas de una actividad determinan qué ingresos y riesgos afrontan sus participantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2443",
+      "from": "idea-1625",
+      "to": "idea-1607",
+      "kind": "ejemplifica",
+      "note": "La repetición de una frase puede apartarla del contexto de su primer registro.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2444",
+      "from": "idea-1626",
+      "to": "idea-1598",
+      "kind": "ejemplifica",
+      "note": "Un oficio admite trayectorias de ingreso y condiciones jurídicas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2445",
+      "from": "idea-1627",
+      "to": "idea-1625",
+      "kind": "relaciona",
+      "note": "La recepción moderna puede convertir una lectura específica en una convención general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2446",
+      "from": "idea-1628",
+      "to": "idea-1626",
+      "kind": "precisa",
+      "note": "Las vías de acceso a los espectáculos y la visibilidad documental varían por grupo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2447",
+      "from": "idea-1629",
+      "to": "idea-1591",
+      "kind": "relaciona",
+      "note": "El estado de una infraestructura en cada fecha determina qué funciones pueden atribuirse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2448",
+      "from": "idea-1630",
+      "to": "idea-1597",
+      "kind": "relaciona",
+      "note": "Una categoría social amplia no describe por sí sola todas las trayectorias y competencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2449",
+      "from": "idea-1631",
+      "to": "idea-1591",
+      "kind": "ejemplifica",
+      "note": "Una infraestructura puede adquirir funciones y significados nuevos con el tiempo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2450",
+      "from": "idea-1632",
+      "to": "idea-1627",
+      "kind": "relaciona",
+      "note": "Una obra cultural puede influir en la imagen de una época y requerir verificación por detalle.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -96787,6 +99181,84 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 13.502 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan afirmaciones concretas mediante testimonios e historiografía identificables. Sigue pendiente el cotejo audiovisual."
+    },
+    "F44": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "a69923e9b111b25c820b98a5ec90622dbf8c3fea7c0e196a444d2aec7c75573d",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 118303,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 15750,
+          "sha256": "ae32e3c0a054f714a91278abc891cf33728e660e378862bc21cd2cf14fb3d599",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Presentación, enseñanza de la historia, organización cronológica, tradiciones fundacionales, expansión y colonias."
+        },
+        {
+          "start": 15750,
+          "end": 31500,
+          "sha256": "528a7182cfbdf61b017c98501f103061713af231414f338be7a014c7c9306616",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Provincias, Cartago e Iberia, infraestructura de ciudades, contratación, educación, República y magistraturas."
+        },
+        {
+          "start": 31500,
+          "end": 47500,
+          "sha256": "c4d19060471e190da0e156cfe562ee1f67c0877a97d09a891adafdbde09e08ba",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Conflicto social, estatus y ocupaciones, comicios, deuda, lealtades políticas y quiebra republicana."
+        },
+        {
+          "start": 47500,
+          "end": 63600,
+          "sha256": "c811ec84c6511ef77036da9f90a3eeaa38a788f6e6b53f0d59181440fc4b0f3e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "César, alianzas, campaña y fuentes, concentración de autoridad, versiones de los idus y Cleopatra."
+        },
+        {
+          "start": 63600,
+          "end": 79700,
+          "sha256": "300dd5228fb9db850f8971bb8944b02e069c0705651db30a1b01a003f0dbb9f5",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Augusto, cronistas imperiales, Nerón, estoicismo, transmisión manuscrita y cristianismo temprano."
+        },
+        {
+          "start": 79700,
+          "end": 95800,
+          "sha256": "fa11297159df9d2e977b8608ea74cf7b7d2c25f639b2b7c2a332741b4212de33",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Política religiosa, transición occidental, alimentación, demografía, carreras y economía de los espectáculos."
+        },
+        {
+          "start": 95800,
+          "end": 112000,
+          "sha256": "420aabf5b3c40853bd9e93582777ab9539d5d5976e7fd94fd2ea83cee92f99d0",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Estatutos, imágenes y fórmulas gladiatorias, etapas del Coliseo, normas de género, monumentos e itinerarios."
+        },
+        {
+          "start": 112000,
+          "end": 118303,
+          "sha256": "97b0569fd7eb61c957e0de58e2c3fa5ef4048b7a3d99fa17197b1c71131cceb7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Restauración y lectura urbana, dramatización, proyectos de divulgación y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 118.303 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan afirmaciones concretas mediante documentos, piezas y estudios identificables. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
