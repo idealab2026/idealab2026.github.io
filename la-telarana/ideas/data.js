@@ -45796,6 +45796,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista vuelve sobre la medida de la presencia internacional del dólar en pagos, reservas y comercio de energía."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "03:14:48–03:16:55",
+          "segmentRange": [
+            5960,
+            6021
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El cierre conecta redes de pagos, facturación internacional y posición del dólar. Cada canal requiere su propia medida de adopción."
         }
       ]
     },
@@ -47027,6 +47040,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "00:54:36–00:57:35",
+          "segmentRange": [
+            1620,
+            1709
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Las cifras de inversión y compras esperadas se presentan oralmente como parte de negociaciones comerciales. La ejecución requiere evidencia adicional."
         }
       ],
       "documentaryReferences": [
@@ -49880,6 +49906,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "03:14:48–03:16:24",
+          "segmentRange": [
+            5960,
+            6008
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación vuelve sobre una eventual moneda alternativa y la facturación de intercambios en moneda local, magnitudes distintas de las reservas oficiales."
         }
       ],
       "documentaryReferences": [
@@ -49918,6 +49957,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "00:45:18–00:46:47",
+          "segmentRange": [
+            1333,
+            1375
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio menciona tenencias y ventas de bonos de Estados Unidos como señal de la posición china. Su contraste requiere series, fechas y un mecanismo causal."
         }
       ],
       "documentaryReferences": [
@@ -50339,6 +50391,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El episodio vuelve a plantear una sustitución de capacidad en semiconductores y su efecto más amplio."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "00:15:01–00:19:36",
+          "segmentRange": [
+            418,
+            551
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación vuelve sobre las diferencias entre restricciones de acceso a tecnología, fabricación propia y producción a escala en semiconductores."
         }
       ],
       "documentaryReferences": [
@@ -51064,6 +51129,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "00:45:49–00:47:21",
+          "segmentRange": [
+            1348,
+            1393
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista vuelve sobre la relación dólar-oro de Bretton Woods y la suspensión de convertibilidad de 1971."
         }
       ],
       "documentaryReferences": [
@@ -52669,6 +52747,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El cierre contrapone confiar en titulares e investigar el origen y alcance de las afirmaciones sobre Ucrania."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "01:46:29–01:49:10",
+          "segmentRange": [
+            3244,
+            3327
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado recurre a su experiencia para defender su criterio. El episodio permite aplicar a esas afirmaciones la misma verificación que a las de otros divulgadores."
         }
       ]
     },
@@ -54437,6 +54528,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "En el episodio se sostiene que los grupos influyentes también compiten entre ellos y pueden cooperar en determinados temas."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "03:07:36–03:09:48",
+          "segmentRange": [
+            5730,
+            5797
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado plantea que los grupos influyentes tienen intereses distintos y compiten por capacidad de decisión."
         }
       ]
     },
@@ -55366,6 +55470,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "02:32:21–02:34:03",
+          "segmentRange": [
+            4640,
+            4691
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Baños vuelve sobre diferencias de lengua, religión y entorno rural o urbano en Ucrania. La lengua de uso requiere medición independiente de la identidad política."
         }
       ]
     },
@@ -55506,6 +55623,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "01:37:00–01:39:38",
+          "segmentRange": [
+            2948,
+            3029
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación examina el daño civil y el acceso a recursos básicos en Gaza."
         }
       ]
     },
@@ -55612,6 +55742,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "01:25:54–01:27:21",
+          "segmentRange": [
+            2602,
+            2649
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Baños interpreta los mensajes cambiantes de Trump como una forma de mantener la atención de públicos diversos."
         }
       ]
     },
@@ -55708,6 +55851,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F31",
+          "anchor": "00:47:19–00:49:25",
+          "segmentRange": [
+            1393,
+            1458
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado enumera sistemas de comunicación y pago alternativos y anticipa su expansión. La existencia de una red y su uso efectivo requieren datos diferentes."
         }
       ]
     },
@@ -56254,6 +56410,1896 @@ window.IDEALAB_IDEAS_GRAPH = {
           "segmentRange": [
             4280,
             4372
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1181",
+      "title": "Capacidad europea y coordinación entre gobiernos",
+      "statement": "Baños distingue el peso agregado de Europa de la capacidad de convertirlo en una decisión conjunta. Las divergencias entre gobiernos afectan el mandato, el calendario y la ejecución de una política exterior común.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:03:17–00:06:08",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones conjuntas se adoptaron y cuáles siguieron dependiendo de acuerdos nacionales?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:03:17–00:06:08",
+          "segmentRange": [
+            85,
+            164
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1182",
+      "title": "Prioridades de seguridad declaradas y decisiones ejecutadas",
+      "statement": "La estrategia estadounidense de 2025 permite identificar las prioridades declaradas para América y otras regiones. Es un documento de política del Ejecutivo. Para establecer qué se ejecutó hacen falta decisiones, presupuestos y registros posteriores.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:09:09–00:11:17",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prioridad del documento se tradujo en un acto verificable y en qué fecha?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:09:09–00:11:17",
+          "segmentRange": [
+            252,
+            310
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Casa Blanca · Estrategia de Seguridad Nacional de Estados Unidos de 2025",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1183",
+      "title": "Comparación de liderazgo en tecnologías emergentes",
+      "statement": "El episodio emplea una clasificación de tecnologías para hablar de liderazgo chino. La comparación cambia según se cuenten publicaciones, patentes, fabricación, rendimiento técnico o uso comercial. El periodo y el indicador deben acompañar cada clasificación.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:12:06–00:13:41",
+        "exactQuote": false
+      },
+      "inquiry": "¿Se mide capacidad científica, fabricación, ventas o adopción efectiva en cada tecnología?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:12:06–00:13:41",
+          "segmentRange": [
+            335,
+            377
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1184",
+      "title": "Propuesta europea de automoción y etapa legislativa",
+      "statement": "La entrevista comenta la revisión anunciada para los objetivos de emisiones de automóviles en 2035. El paquete del 16 de diciembre de 2025 permite localizar la propuesta de la Comisión y situarla en el procedimiento legislativo a esa fecha.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:13:50–00:14:45",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué requisitos habían sido promulgados y cuáles seguían como propuesta al publicarse el episodio?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:13:50–00:14:45",
+          "segmentRange": [
+            382,
+            409
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · paquete de automoción de 16 de diciembre de 2025",
+          "url": "https://commission.europa.eu/news-and-media/news/taking-action-clean-and-competitive-automotive-sector-2025-12-16_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-1185",
+      "title": "Formación técnica, retención y capacidad de innovación",
+      "statement": "Baños vincula la formación científica dentro y fuera de China con la capacidad de crear empresas tecnológicas. Para medir ese mecanismo hay que seguir cohortes, trayectorias laborales y la contribución de equipos e instituciones durante varios años.",
+      "kind": "mecanismo",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:16:10–00:18:23",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proporción de las cohortes pasa de los estudios a equipos de investigación o producción y dónde se incorpora?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:16:10–00:18:23",
+          "segmentRange": [
+            453,
+            517
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1186",
+      "title": "Concentración del refino y disponibilidad comercial de tierras raras",
+      "statement": "El episodio presenta la concentración de tierras raras como una dependencia exterior. Los depósitos, la minería, la separación, el refino y la fabricación de imanes se miden por separado. La AIE publica estimaciones por etapas y advierte sobre posibles cuellos de botella.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:20:18–00:22:34",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué etapa presenta mayor concentración para el material y periodo que se discuten?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:20:18–00:22:34",
+          "segmentRange": [
+            577,
+            644
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Agencia Internacional de la Energía · perspectivas de minerales críticos 2025",
+          "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary"
+        }
+      ]
+    },
+    {
+      "id": "idea-1187",
+      "title": "Minerales de batería con cadenas de suministro diferentes",
+      "statement": "La entrevista agrupa varios minerales estratégicos. Litio, cobalto y tierras raras cumplen funciones distintas y tienen proveedores, etapas y posibilidades de sustitución diferentes. La criticidad se evalúa para un uso industrial definido.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:22:42–00:24:00",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mineral necesita el componente analizado y qué producción serviría para sustituir al proveedor?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:22:42–00:24:00",
+          "segmentRange": [
+            649,
+            686
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Agencia Internacional de la Energía · perspectivas de minerales críticos 2025",
+          "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary"
+        }
+      ]
+    },
+    {
+      "id": "idea-1188",
+      "title": "Comunicados de apoyo y compromisos formales respecto de Taiwán",
+      "statement": "El episodio interpreta declaraciones de distintos gobiernos como señales sobre Taiwán. La fuerza de cada señal depende de su redacción, de quién la emite, del supuesto concreto y de si existe un compromiso formal aplicable.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:24:33–00:26:50",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué escenario contempla cada comunicado y qué obligación figura en los documentos que cita?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:24:33–00:26:50",
+          "segmentRange": [
+            704,
+            771
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1189",
+      "title": "Presencia en terminales, concesión portuaria y autoridad pública",
+      "statement": "Baños vincula la presencia de empresas chinas en terminales con el alcance de su red comercial. Conviene identificar en cada puerto la participación societaria, el contrato de operación, la autoridad que regula y los servicios que se prestan.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:32:16–00:34:31",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué derechos da el contrato de una terminal concreta y quién conserva las competencias públicas?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:32:16–00:34:31",
+          "segmentRange": [
+            935,
+            1000
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1190",
+      "title": "Aranceles agrícolas por producto y vigencia",
+      "statement": "En el ejemplo de las compras y gravámenes de porcino, una tasa requiere identificar país de origen, partida, tipo de medida, fecha de entrada y producto. El comercio observado permite examinar si cambió el proveedor o el valor importado.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:39:45–00:43:51",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partida registra el cambio y cuándo se aplica la tasa que se menciona?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:39:45–00:43:51",
+          "segmentRange": [
+            1162,
+            1286
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1191",
+      "title": "Riesgo de crédito de hogares y financiación del Estado",
+      "statement": "La entrevista conecta el uso cotidiano de crédito en Estados Unidos con la situación fiscal. Los hogares y el Estado tienen acreedores, flujos y criterios de solvencia diferentes. Los agregados pueden relacionarse mediante ingresos, tipos y demanda si se identifica el canal.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:48:41–00:50:30",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué serie corresponde a los hogares y cuál a la financiación federal en cada argumento?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:48:41–00:50:30",
+          "segmentRange": [
+            1434,
+            1492
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1192",
+      "title": "Protección industrial e incidencia de un arancel",
+      "statement": "Baños atribuye a los aranceles un objetivo de relocalización. El resultado depende de la respuesta de precios, la capacidad doméstica, el acceso a insumos y la sustitución de proveedores. Los empleos prometidos deben seguirse junto con el precio al consumidor.",
+      "kind": "mecanismo",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:50:26–00:52:41",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué señal distinguiría una inversión industrial adicional de un simple cambio de proveedor externo?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:50:26–00:52:41",
+          "segmentRange": [
+            1491,
+            1560
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1193",
+      "title": "Declaración comercial, intención de compra y ejecución",
+      "statement": "Al comentar el marco comercial entre la UE y Estados Unidos, el episodio mezcla aranceles, compras energéticas e inversión comprometida. El texto conjunto de agosto de 2025 permite distinguir condiciones anunciadas, previsiones de compra, decisiones empresariales y pagos.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:56:16–00:58:31",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuáles de las magnitudes citadas son intenciones y cuáles pueden rastrearse a contratos ejecutados?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "00:56:16–00:58:31",
+          "segmentRange": [
+            1670,
+            1735
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea y Estados Unidos · declaración comercial de 21 de agosto de 2025",
+          "url": "https://policy.trade.ec.europa.eu/news/joint-statement-united-states-european-union-framework-agreement-reciprocal-fair-and-balanced-trade-2025-08-21_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-1194",
+      "title": "Infraestructura ferroviaria comparada por servicio efectivo",
+      "statement": "El episodio usa la alta velocidad china como señal de capacidad de inversión. Para contrastarla hay que separar kilómetros en operación, servicios y demanda, velocidades comerciales frente a las de diseño y costes de construcción y explotación.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:02:28–01:04:11",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicador sostiene la comparación cuando se normaliza por demanda y longitud en servicio?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:02:28–01:04:11",
+          "segmentRange": [
+            1872,
+            1931
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1195",
+      "title": "Chancay operativo y corredor bioceánico como proyecto",
+      "statement": "Baños reúne la terminal de Chancay y un futuro corredor con Brasil en una misma expectativa de cambio logístico. Perú documenta la licencia de operación comercial de la terminal en 2025. El corredor requiere su propia evidencia de financiación, construcción y servicio.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:08:11–01:10:13",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tramos de la conexión proyectada tienen permisos, obra terminada y tráfico comprobable?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:08:11–01:10:13",
+          "segmentRange": [
+            2059,
+            2120
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Transportes y Comunicaciones del Perú · licencia de operaciones de Chancay",
+          "url": "https://www.gob.pe/institucion/mtc/noticias/1182446-mtc-otorga-al-terminal-portuario-de-chancay-la-licencia-para-el-inicio-oficial-de-sus-operaciones"
+        }
+      ]
+    },
+    {
+      "id": "idea-1196",
+      "title": "Cooperación con una potencia y autonomía del país anfitrión",
+      "statement": "El invitado interpreta los vínculos comerciales y políticos de varios países americanos como competencia entre potencias. Para evaluar su alcance pueden seguirse acuerdos, asignaciones presupuestarias y votaciones que muestren también decisiones de los gobiernos anfitriones.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:10:31–01:13:22",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué decisión se observa que una relación exterior cambió la opción elegida por el gobierno local?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:10:31–01:13:22",
+          "segmentRange": [
+            2130,
+            2220
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1197",
+      "title": "Motivos declarados e hipótesis económicas sobre Venezuela",
+      "statement": "Baños atribuye la política estadounidense hacia Venezuela a una combinación de competencia con China y acceso a recursos. Es una interpretación formulada al final de 2025. Su contraste requiere distinguir justificaciones oficiales, actos observables y explicaciones alternativas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:13:39–01:16:31",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado permitiría discriminar entre los motivos económicos, políticos y de seguridad que se plantean?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:13:39–01:16:31",
+          "segmentRange": [
+            2230,
+            2315
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Casa Blanca · Estrategia de Seguridad Nacional de Estados Unidos de 2025",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1198",
+      "title": "Reservas probadas y producción efectiva de crudo venezolano",
+      "statement": "La estimación porcentual ofrecida en la entrevista se puede contrastar con la EIA. Para 2023, la agencia estima cerca del 17 % de las reservas probadas mundiales y el 0,8 % de la producción mundial de crudo. La gran diferencia requiere estudiar la calidad del crudo, la tecnología y las inversiones.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:16:26–01:17:46",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué limita la conversión de reservas probadas en producción y exportación en el periodo elegido?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:16:26–01:17:46",
+          "segmentRange": [
+            2314,
+            2352
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Administración de Información Energética de Estados Unidos · análisis petrolero de Venezuela",
+          "url": "https://www.eia.gov/international/analysis/country/VEN"
+        }
+      ]
+    },
+    {
+      "id": "idea-1199",
+      "title": "Anuncio de mediación, alto el fuego y paz duradera",
+      "statement": "El episodio examina cómo se cuentan los conflictos que una administración se atribuye haber cerrado. Cada caso requiere precisar si el resultado fue una mediación, una declaración, un alto el fuego observado o un acuerdo aplicado. Las fechas y el cumplimiento cambian el recuento.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:20:23–01:22:13",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué instrumento se adoptó en cada caso y durante cuánto tiempo se observó su cumplimiento?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:20:23–01:22:13",
+          "segmentRange": [
+            2431,
+            2486
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Casa Blanca · Estrategia de Seguridad Nacional de Estados Unidos de 2025",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1200",
+      "title": "Continuidad administrativa e instituciones de una transición política",
+      "statement": "Al hablar de Venezuela, la entrevista utiliza Irak para plantear el problema de preservar servicios públicos y garantizar gobernanza en una transición. El argumento requiere estudiar qué funciones continuaron, quién asumió la autoridad y qué procedimientos de rendición de cuentas se establecieron.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:24:29–01:25:45",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué servicios quedaron interrumpidos en el precedente y qué medidas institucionales preservaron su continuidad?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:24:29–01:25:45",
+          "segmentRange": [
+            2557,
+            2596
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1201",
+      "title": "Atención mediática y poder de fijar la agenda",
+      "statement": "La entrevista interpreta las declaraciones cambiantes de Trump como una forma de mantener la atención. Se puede medir frecuencia de cobertura, temas desplazados y correspondencia temporal entre mensajes y decisiones. La intencionalidad requiere evidencia aparte.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:25:45–01:27:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿La cobertura prioriza sistemáticamente los mensajes y qué temas pierden espacio en esas fechas?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:25:45–01:27:21",
+          "segmentRange": [
+            2597,
+            2649
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1202",
+      "title": "Designación interna y base jurídica de una actuación exterior",
+      "statement": "La entrevista discute el uso de una designación de terrorismo para justificar actuaciones estadounidenses en el exterior. Una clasificación en el derecho interno y las bases jurídicas internacionales cumplen funciones diferentes. El análisis debe identificar la jurisdicción, el consentimiento aplicable y la justificación formal invocada.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:27:40–01:30:32",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué base jurídica declara la autoridad y qué instrumento permite examinarla?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:27:40–01:30:32",
+          "segmentRange": [
+            2660,
+            2743
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Carta de las Naciones Unidas",
+          "url": "https://www.un.org/es/about-us/un-charter/full-text"
+        }
+      ]
+    },
+    {
+      "id": "idea-1203",
+      "title": "Desplazamiento venezolano y alcance de la cifra citada",
+      "statement": "La entrevista menciona un éxodo de más de diez millones. ACNUR informaba en diciembre de 2025 de cerca de 7,9 millones de personas refugiadas y migrantes venezolanas en el mundo según datos de gobiernos. La comparación requiere precisar fecha, retornos y población cubierta.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:33:05–01:34:17",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué universo y fecha emplea cada estimación del desplazamiento?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:33:05–01:34:17",
+          "segmentRange": [
+            2822,
+            2858
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ACNUR · situación de Venezuela, balance de diciembre de 2025",
+          "url": "https://www.unhcr.org/Venezuela-emergency.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1204",
+      "title": "Movilidad social y confianza democrática en contextos desiguales",
+      "statement": "Baños vincula la desigualdad visible y la falta de movilidad a la receptividad a candidaturas que prometen romper con el orden existente. El mecanismo es una hipótesis que se puede estudiar junto con empleo, violencia, servicios, partidos e instituciones en cada lugar.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:34:21–01:36:48",
+        "exactQuote": false
+      },
+      "inquiry": "¿La movilidad observada predice la confianza en instituciones al comparar periodos o territorios comparables?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:34:21–01:36:48",
+          "segmentRange": [
+            2862,
+            2940
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1205",
+      "title": "Protección civil en Gaza y atribución jurídica de responsabilidades",
+      "statement": "Baños distingue su juicio sobre el daño civil de una determinación jurídica de genocidio. El IV Convenio de Ginebra establece la prohibición de castigos colectivos. Las providencias y la decisión sobre el fondo en un litigio entre Estados ante la CIJ son actos distintos. La CPI examina responsabilidades penales individuales.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:36:54–01:39:12",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órgano conoce cada procedimiento y qué acto concreto emitió en la fecha citada?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:36:54–01:39:12",
+          "segmentRange": [
+            2945,
+            3017
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Corte Internacional de Justicia · providencia de 26 de enero de 2024",
+          "url": "https://www.icj-cij.org/sites/default/files/case-related/192/192-20240126-ord-01-00-en.pdf"
+        },
+        {
+          "label": "CICR · IV Convenio de Ginebra, artículo 33",
+          "url": "https://ihl-databases.icrc.org/en/ihl-treaties/gciv-1949/article-33"
+        }
+      ]
+    },
+    {
+      "id": "idea-1206",
+      "title": "Normalización diplomática y arreglo territorial pendiente",
+      "statement": "La entrevista discute los Acuerdos de Abraham y la situación de Gaza y Cisjordania. El reconocimiento bilateral y la apertura de relaciones comerciales pueden documentarse por país. Las negociaciones sobre fronteras, gobernanza y derechos se evalúan en sus propios documentos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:39:21–01:41:39",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué países suscribieron un acuerdo y qué cuestiones territoriales figuraban en su texto?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:39:21–01:41:39",
+          "segmentRange": [
+            3022,
+            3092
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1207",
+      "title": "Coincidencia argumental y evidencia de un vínculo institucional",
+      "statement": "El entrevistador plantea una supuesta vinculación formal con Rusia y Baños la niega. La coincidencia entre opiniones públicas sirve para comparar argumentos. Para atribuir una relación institucional o financiera hacen falta registros, actos o intercambios identificables.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:47:16–01:49:42",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia independiente permitiría examinar la relación alegada con criterios iguales para todos los participantes?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:47:16–01:49:42",
+          "segmentRange": [
+            3270,
+            3344
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1208",
+      "title": "Alcance de una publicación y decisiones de plataformas",
+      "statement": "La entrevista reúne desmonetización, moderación, financiación y pérdida de visibilidad. Cada mecanismo deja señales distintas. El contraste requiere reglas aplicadas, avisos, datos de distribución y comparaciones temporales pertinentes antes de atribuir una causa.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:52:05–01:54:57",
+        "exactQuote": false
+      },
+      "inquiry": "¿Existe una decisión documentada para el caso o se está infiriendo de una caída de audiencia?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:52:05–01:54:57",
+          "segmentRange": [
+            3419,
+            3506
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1209",
+      "title": "Opinión sobre defensa y disposición personal a participar",
+      "statement": "La entrevista atribuye a jóvenes respuestas diferentes según se pregunte por la política de defensa o por su disposición personal a intervenir. Para comparar encuestas se requiere redacción exacta, universo, fecha y opciones de respuesta.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:55:45–01:57:20",
+        "exactQuote": false
+      },
+      "inquiry": "¿Los porcentajes se midieron en la misma muestra y ante formulaciones comparables?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:55:45–01:57:20",
+          "segmentRange": [
+            3530,
+            3579
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1210",
+      "title": "Asistencia colectiva y elección de medidas por cada aliado",
+      "statement": "El episodio examina las consecuencias de ser parte de la OTAN. El artículo 5 establece el deber de asistir al aliado atacado y describe que cada Estado toma la acción que juzgue necesaria, que puede incluir la fuerza armada. El supuesto del tratado importa al comparar casos.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:59:55–02:01:18",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromiso corresponde al Estado afectado y qué alcance tiene la obligación de asistencia?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "01:59:55–02:01:18",
+          "segmentRange": [
+            3661,
+            3700
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · Tratado del Atlántico Norte, artículo 5",
+          "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty"
+        }
+      ]
+    },
+    {
+      "id": "idea-1211",
+      "title": "Interés económico inferido y atribución de un sabotaje",
+      "statement": "Al discutir el daño a Nord Stream, la conversación utiliza posibles intereses económicos para descartar o favorecer autorías. Dichos intereses pueden orientar hipótesis. Una atribución sólida requiere además indicios físicos, cronología y actuaciones judiciales verificables.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:02:31–02:03:48",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hallazgo distinguiría entre las hipótesis compatibles con los incentivos que se alegan?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:02:31–02:03:48",
+          "segmentRange": [
+            3737,
+            3775
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1212",
+      "title": "Metas de gasto aliado y procedencia de las compras",
+      "statement": "El episodio sostiene que elevar el gasto europeo puede beneficiar a proveedores estadounidenses. La declaración de La Haya fija para 2035 un compromiso del 5 % del PIB con categorías diferentes, al menos 3,5 % para defensa básica y hasta 1,5 % para partidas relacionadas. Para estimar el efecto industrial hacen falta contratos por proveedor.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:05:22–02:08:35",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del cambio aparece en contratos firmados y quién recibe los pedidos?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:05:22–02:08:35",
+          "segmentRange": [
+            3825,
+            3916
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · declaración de la Cumbre de La Haya de 25 de junio de 2025",
+          "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+        }
+      ]
+    },
+    {
+      "id": "idea-1213",
+      "title": "Estimaciones de bajas y cobertura verificable de una guerra",
+      "statement": "Baños da una estimación oral de las muertes en Ucrania y reconoce la dificultad de obtener datos fiables. La comparación exige fecha, geografía, definición de bajas y método. Los recuentos civiles verificados y las estimaciones militares emplean universos y procesos distintos.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:10:50–02:12:32",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cada serie identifica a quién cuenta, qué reconoce como verificado y qué parte queda sin observar?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:10:50–02:12:32",
+          "segmentRange": [
+            3980,
+            4027
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · informe sobre protección de civiles en Ucrania de diciembre de 2025",
+          "url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-December%202025"
+        }
+      ]
+    },
+    {
+      "id": "idea-1214",
+      "title": "Borradores de negociación y causalidad de su interrupción",
+      "statement": "El invitado atribuye a una intervención exterior el fracaso de las conversaciones de 2022 entre Rusia y Ucrania. La hipótesis debe confrontarse con versiones fechadas del borrador, facultades de los negociadores, propuestas de garantías y decisiones documentadas de cada parte.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:12:35–02:14:30",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué términos figuraban en el último borrador y qué registro establece por qué se interrumpió la negociación?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:12:35–02:14:30",
+          "segmentRange": [
+            4030,
+            4093
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1215",
+      "title": "Fondo para reconstrucción y derechos sobre recursos de Ucrania",
+      "statement": "El invitado interpreta el acuerdo con Estados Unidos como acceso a recursos ucranianos. El anuncio oficial identifica un fondo de inversión para la reconstrucción. Para determinar los derechos que surgen hay que comprobar por separado aportes, licencias, gobierno del fondo y propiedad de activos.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:14:30–02:16:56",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cláusula regula cada facultad y qué proyectos cuentan ya con aportes o derechos efectivos?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:14:30–02:16:56",
+          "segmentRange": [
+            4094,
+            4166
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tesoro de Estados Unidos · acuerdo para un fondo de reconstrucción de Ucrania",
+          "url": "https://home.treasury.gov/news/press-releases/sb0126"
+        }
+      ]
+    },
+    {
+      "id": "idea-1216",
+      "title": "Menciones en documentos estratégicos y cambios de prioridad",
+      "statement": "La entrevista contrasta la atención prestada a Rusia y China en distintas estrategias estadounidenses. Un recuento reproducible necesita seleccionar ediciones comparables y buscar tanto menciones directas como disposiciones que definen prioridades, objetivos y recursos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:18:04–02:20:32",
+        "exactQuote": false
+      },
+      "inquiry": "¿El cambio en número de menciones coincide con cambios en compromisos o asignaciones comprobables?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:18:04–02:20:32",
+          "segmentRange": [
+            4205,
+            4282
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Casa Blanca · Estrategia de Seguridad Nacional de Estados Unidos de 2025",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1217",
+      "title": "Calendario de negociación, alto el fuego y resolución del conflicto",
+      "statement": "Baños sitúa una posible negociación sobre Ucrania en 2026 y contempla que se prolongue hasta 2027. El pronóstico distingue mal varios desenlaces posibles. Para evaluarlo conviene registrar cada horizonte y definir si se espera una reunión, un alto el fuego o un acuerdo aplicado.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:21:09–02:23:08",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado se había pronosticado para cada horizonte en el momento de la entrevista?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:21:09–02:23:08",
+          "segmentRange": [
+            4301,
+            4362
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1218",
+      "title": "Condiciones de adhesión y competencia sectorial en la UE",
+      "statement": "La entrevista plantea efectos para agricultores europeos si Ucrania ingresara en la UE. Deben distinguirse las reglas comerciales vigentes, las condiciones de la negociación de adhesión y los efectos sobre precios y productores en mercados específicos.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:23:29–02:24:44",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio de acceso se aplicó ya y qué cambio dependería de un acuerdo futuro?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:23:29–02:24:44",
+          "segmentRange": [
+            4372,
+            4407
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de la Unión Europea · procedimiento y situación de Ucrania",
+          "url": "https://www.consilium.europa.eu/en/policies/ukraine/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1219",
+      "title": "Prevención de incidentes y decisiones de desescalada",
+      "statement": "Baños plantea que un incidente puede agravar una situación de tensión sostenida. El análisis civil examina qué canales de comunicación, procedimientos de investigación y opciones diplomáticas permiten contener el efecto de un incidente.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:24:44–02:26:27",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mecanismos estaban disponibles para comunicar, investigar y resolver el incidente antes de elevar la respuesta?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:24:44–02:26:27",
+          "segmentRange": [
+            4408,
+            4461
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1220",
+      "title": "Sucesión política y preferencias atribuidas a posibles dirigentes",
+      "statement": "Ante la pregunta por una eventual sucesión en Rusia, el invitado menciona alternativas y proyecta orientaciones diferentes. Para contrastar escenarios se requieren reglas de sucesión, cargos efectivos, declaraciones públicas y evidencia de apoyos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:28:03–02:29:59",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué paso institucional determina una sucesión y qué evidencia pública respalda cada escenario?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:28:03–02:29:59",
+          "segmentRange": [
+            4510,
+            4569
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1221",
+      "title": "Independencia de una investigación y origen de su financiación",
+      "statement": "El invitado atribuye investigaciones anticorrupción ucranianas a una estrategia de presión exterior. Conviene contrastar la ley de creación, las reglas de nombramiento, los controles de autonomía y las actuaciones de cada expediente antes de inferir quién decidió iniciarlo.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:33:53–02:36:26",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento formal vincularía una decisión investigadora concreta con un actor exterior?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:33:53–02:36:26",
+          "segmentRange": [
+            4687,
+            4766
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1222",
+      "title": "Rutas árticas, temporada efectiva y costes logísticos",
+      "statement": "Baños proyecta ahorro de distancia al comparar pasos árticos con rutas convencionales. La viabilidad comercial requiere datos de tránsito por tipo de buque, meses operativos, fiabilidad y costes ambientales y de seguro. El Código Polar de la OMI define requisitos aplicables en esas aguas.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:37:33–02:39:25",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ahorro subsiste después de incorporar retrasos, certificación y temporada efectiva?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:37:33–02:39:25",
+          "segmentRange": [
+            4801,
+            4860
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Organización Marítima Internacional · Código Polar",
+          "url": "https://www.imo.org/en/ourwork/safety/pages/polar-code.aspx"
+        },
+        {
+          "label": "Consejo Ártico · informes sobre tráfico marítimo",
+          "url": "https://arctic-council.org/projects/arctic-shipping-status-reports/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1223",
+      "title": "Plataforma continental, recursos del subsuelo y navegación",
+      "statement": "Baños presenta el Ártico como un espacio por repartir. Los artículos 76 a 78 de la Convención del Mar distinguen los derechos sobre los recursos del lecho y el subsuelo del régimen de las aguas suprayacentes. Las delimitaciones se documentan caso por caso.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:39:20–02:42:00",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué recurso o actividad regula cada zona marítima y con qué instrumento?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:39:20–02:42:00",
+          "segmentRange": [
+            4858,
+            4938
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Convención sobre el Derecho del Mar, artículos 76 a 78",
+          "url": "https://www.un.org/Depts/los/convention_agreements/texts/unclos/part6.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-1224",
+      "title": "Comparación entre los regímenes del Ártico y de la Antártida",
+      "statement": "La entrevista aproxima las dos regiones polares por la presencia de potencias y los recursos. Para comprobar la analogía hay que separar el régimen del continente antártico del aplicable al océano Ártico, identificar las instituciones y definir los actos que se comparan.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:42:03–02:44:07",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actividades están reguladas por cada régimen y qué decisión requeriría acuerdos adicionales?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:42:03–02:44:07",
+          "segmentRange": [
+            4941,
+            5008
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Secretaría del Tratado Antártico · Tratado Antártico",
+          "url": "https://www.ats.aq/e/antarctictreaty.html"
+        },
+        {
+          "label": "Naciones Unidas · Convención sobre el Derecho del Mar, artículos 76 a 78",
+          "url": "https://www.un.org/Depts/los/convention_agreements/texts/unclos/part6.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-1225",
+      "title": "Metas de la Agenda 2030, implementación nacional y resultados",
+      "statement": "Baños distingue objetivos generales y medidas que se intentan aplicar. El texto aprobado por Naciones Unidas contiene 17 objetivos y 169 metas y prevé respuestas nacionales y seguimiento. Para contrastar el avance se requieren indicadores por meta, fecha y país.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:47:59–02:50:57",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida nacional está ligada a qué meta y qué cambio registra su indicador?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:47:59–02:50:57",
+          "segmentRange": [
+            5131,
+            5219
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · texto de la Agenda 2030 y sus metas",
+          "url": "https://sdgs.un.org/2030agenda"
+        }
+      ]
+    },
+    {
+      "id": "idea-1226",
+      "title": "Justicia tributaria y localización de beneficios",
+      "statement": "La entrevista vincula la financiación de metas sociales con el tratamiento fiscal de grandes empresas. El contraste requiere distinguir domicilio registral, actividad real, beneficios declarados, tipo nominal y tipo efectivo en cada jurisdicción.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:49:50–02:51:27",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida permite saber dónde se genera el beneficio y dónde se grava?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:49:50–02:51:27",
+          "segmentRange": [
+            5188,
+            5233
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1227",
+      "title": "Emisiones del vehículo, partículas de desgaste y congestión",
+      "statement": "La conversación distingue las emisiones del escape de las partículas de frenos y neumáticos y del espacio ocupado en la vía. Euro 7 incluye criterios de frenos y neumáticos. Los efectos sobre congestión requieren datos de tráfico y ocupación propios.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:52:04–02:54:27",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida reduce emisiones locales y qué indicador refleja un cambio en el uso del espacio viario?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:52:04–02:54:27",
+          "segmentRange": [
+            5252,
+            5321
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento (UE) 2024/1257, Euro 7",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1257/oj"
+        }
+      ]
+    },
+    {
+      "id": "idea-1228",
+      "title": "Acceso a la vivienda y expectativas democráticas de la juventud",
+      "statement": "Baños propone que el acceso más costoso a la vivienda y el empleo inestable erosionan la confianza de los jóvenes en que su esfuerzo mejorará sus condiciones. Los ejemplos de alquiler y porcentajes de encuesta necesitan series comparables y preguntas publicadas.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:58:27–03:01:54",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cambian las respuestas según la carga efectiva del alquiler, la edad y la situación laboral?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "02:58:27–03:01:54",
+          "segmentRange": [
+            5450,
+            5550
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1229",
+      "title": "Formatos de redes sociales y oratoria parlamentaria",
+      "statement": "El presentador vincula frases breves e incisivas en política con los formatos de redes. Puede compararse en un corpus fechado la extensión de las intervenciones, la frecuencia de ataques y la diferencia entre vídeos recortados y discursos completos.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "03:02:44–03:04:27",
+        "exactQuote": false
+      },
+      "inquiry": "¿El cambio se observa en el pleno, en los fragmentos publicados o en ambos?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "03:02:44–03:04:27",
+          "segmentRange": [
+            5580,
+            5631
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1230",
+      "title": "Residencia de los tenedores y autonomía presupuestaria",
+      "statement": "El invitado vincula la deuda en manos extranjeras con menor margen político de España. El Tesoro publica la distribución por residencia para distintos instrumentos. Para evaluar la hipótesis se requieren además vencimientos, tipos y restricciones normativas, sin equiparar residencia con capacidad de decidir.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "03:05:15–03:06:30",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué porcentaje se obtiene para el instrumento y fecha citados y cómo se transmitiría una restricción presupuestaria?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "03:05:15–03:06:30",
+          "segmentRange": [
+            5659,
+            5695
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tesoro Público de España · estadísticas mensuales de tenedores",
+          "url": "https://www.tesoro.es/es/deuda-publica/estad%C3%ADsticas-mensuales"
+        }
+      ]
+    },
+    {
+      "id": "idea-1231",
+      "title": "Acceso a candidaturas visibles y financiación de la comunicación",
+      "statement": "Baños atribuye a los recursos financieros una ventaja en conseguir cobertura y visibilidad electoral. La hipótesis se puede comprobar con gastos declarados, anuncios identificados como pagados, criterios editoriales y recepción de candidaturas con tamaños distintos.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "03:06:32–03:08:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte de la visibilidad está vinculada a un gasto declarado y cómo se compara con la cobertura editorial?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "03:06:32–03:08:21",
+          "segmentRange": [
+            5697,
+            5755
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1232",
+      "title": "Diseño de envases y trazabilidad de una obligación europea",
+      "statement": "El episodio usa los tapones unidos al envase como ejemplo de una obligación que afecta la vida cotidiana. El artículo 6 de la Directiva 2019/904 define la exigencia y el anexo determina los envases a los que se aplica. El origen y el resultado ambiental pueden estudiarse con documentación de tramitación y residuos.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "03:09:35–03:10:55",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué productos cubre el requisito y qué datos permiten comprobar su efecto previsto sobre los residuos?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "03:09:35–03:10:55",
+          "segmentRange": [
+            5790,
+            5830
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Directiva (UE) 2019/904, artículo 6 y anexo",
+          "url": "https://eur-lex.europa.eu/eli/dir/2019/904/oj"
+        }
+      ]
+    },
+    {
+      "id": "idea-1233",
+      "title": "Requisitos migratorios y mercado de talento tecnológico",
+      "statement": "La entrevista vincula el debate sobre visados estadounidenses de trabajo cualificado con la disponibilidad de personal especializado. Para analizar efectos hay que identificar la medida vigente a la fecha, sus excepciones, las plazas afectadas y las alternativas de contratación y formación.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "03:12:27–03:14:15",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué empleadores y solicitantes quedaron sujetos a la medida y qué cambio registraron las contrataciones?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "03:12:27–03:14:15",
+          "segmentRange": [
+            5883,
+            5940
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1234",
+      "title": "Defensa territorial, control democrático y prevención de la guerra",
+      "statement": "En el cierre, Baños presenta la preparación defensiva y la protección civil como compatibles con una política orientada a evitar la guerra. El vínculo se puede evaluar a través de mandatos, supervisión democrática, protección de servicios y vías de desescalada.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F31",
+        "title": "The Wild Project #354 - Pedro Baños | Las Élites que controlan el mundo, Vinculación con Rusia",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "03:17:00–03:19:16",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medidas tienen un objetivo defensivo definido y qué supervisión institucional se aplica?",
+      "evidence": [
+        {
+          "sourceId": "F31",
+          "anchor": "03:17:00–03:19:16",
+          "segmentRange": [
+            6025,
+            6090
           ],
           "speaker": "Pedro Baños y Jordi Wild",
           "role": "atribucion_textual",
@@ -74678,6 +76724,492 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La creencia del testigo y el respaldo disponible para la explicación son cuestiones distintas.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1999",
+      "from": "idea-1181",
+      "to": "idea-1166",
+      "kind": "precisa",
+      "note": "La capacidad conjunta depende de cómo se articulan las decisiones europeas y bilaterales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2000",
+      "from": "idea-1182",
+      "to": "idea-1161",
+      "kind": "precisa",
+      "note": "Publicar una estrategia envía señales a varias audiencias y permite comprobar las prioridades que se declaran.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2001",
+      "from": "idea-1183",
+      "to": "idea-1171",
+      "kind": "precisa",
+      "note": "Una posición en investigación y una posición en fabricación a escala proceden de cuentas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2002",
+      "from": "idea-1184",
+      "to": "idea-1182",
+      "kind": "ejemplifica",
+      "note": "Una propuesta fechada permite distinguir la orientación anunciada del acto definitivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2003",
+      "from": "idea-1185",
+      "to": "idea-1171",
+      "kind": "relaciona",
+      "note": "La circulación de talento puede facilitar la transición entre investigación y despliegue.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2004",
+      "from": "idea-1186",
+      "to": "idea-0978",
+      "kind": "precisa",
+      "note": "Las tierras raras ilustran cómo el riesgo cambia según la etapa de transformación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2005",
+      "from": "idea-1187",
+      "to": "idea-1186",
+      "kind": "matiza",
+      "note": "El mismo método de análisis se aplica por mineral y por uso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2006",
+      "from": "idea-1188",
+      "to": "idea-1159",
+      "kind": "ejemplifica",
+      "note": "El alcance de una garantía se examina a partir de su texto y del supuesto que la activa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2007",
+      "from": "idea-1189",
+      "to": "idea-1178",
+      "kind": "precisa",
+      "note": "Operar un activo confiere derechos definidos por contrato dentro de una jurisdicción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2008",
+      "from": "idea-1190",
+      "to": "idea-1167",
+      "kind": "ejemplifica",
+      "note": "Los efectos de medidas comerciales pueden seguirse para un sector delimitado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2009",
+      "from": "idea-1191",
+      "to": "idea-1004",
+      "kind": "precisa",
+      "note": "El riesgo financiero depende de quién emite y de cómo se mide la obligación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2010",
+      "from": "idea-1192",
+      "to": "idea-1190",
+      "kind": "relaciona",
+      "note": "La incidencia solo puede estimarse a partir de la medida concreta aplicada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2011",
+      "from": "idea-1193",
+      "to": "idea-0927",
+      "kind": "ejemplifica",
+      "note": "Un marco comercial y una inversión materializada tienen clases de evidencia diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2012",
+      "from": "idea-1194",
+      "to": "idea-1183",
+      "kind": "ejemplifica",
+      "note": "La percepción del liderazgo depende de la métrica que se usa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2013",
+      "from": "idea-1195",
+      "to": "idea-1179",
+      "kind": "ejemplifica",
+      "note": "Hace falta verificar los enlaces terrestres además del puerto para estimar la competencia entre rutas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2014",
+      "from": "idea-1196",
+      "to": "idea-1182",
+      "kind": "relaciona",
+      "note": "Las prioridades declaradas por una potencia son una pieza de la evidencia sobre la política de otros Estados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2015",
+      "from": "idea-1197",
+      "to": "idea-1182",
+      "kind": "requiere_prueba",
+      "note": "La prioridad regional declarada por una estrategia habilita hipótesis que se contrastan con decisiones concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2016",
+      "from": "idea-1198",
+      "to": "idea-1147",
+      "kind": "ejemplifica",
+      "note": "La diferencia entre reservas y producción muestra el coste de convertir una dotación potencial en flujo económico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2017",
+      "from": "idea-1199",
+      "to": "idea-1182",
+      "kind": "precisa",
+      "note": "El propio documento estratégico permite comprobar lo que se reivindica y remite a la verificación de cada acuerdo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2018",
+      "from": "idea-1200",
+      "to": "idea-1158",
+      "kind": "relaciona",
+      "note": "La continuidad institucional se puede observar a través de la prestación de servicios esenciales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2019",
+      "from": "idea-1201",
+      "to": "idea-1161",
+      "kind": "relaciona",
+      "note": "Los mensajes políticos pueden dirigirse a prensa, públicos internos y gobiernos extranjeros a la vez.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2020",
+      "from": "idea-1202",
+      "to": "idea-1182",
+      "kind": "matiza",
+      "note": "El anuncio de una estrategia no resuelve la legalidad de los actos que se invoquen para aplicarla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2021",
+      "from": "idea-1203",
+      "to": "idea-1197",
+      "kind": "permite_contrastar",
+      "note": "El balance sobre Venezuela requiere una medida de sus consecuencias humanas independiente de los motivos atribuidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2022",
+      "from": "idea-1204",
+      "to": "idea-1168",
+      "kind": "relaciona",
+      "note": "La confianza democrática se puede estudiar junto con resultados materiales y mecanismos institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2023",
+      "from": "idea-1205",
+      "to": "idea-1158",
+      "kind": "precisa",
+      "note": "La evaluación de daños civiles y la determinación jurídica requieren evidencia y procedimientos definidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2024",
+      "from": "idea-1206",
+      "to": "idea-0905",
+      "kind": "precisa",
+      "note": "El acuerdo en una dimensión diplomática puede coexistir con conflictos abiertos en otras.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2025",
+      "from": "idea-1207",
+      "to": "idea-1132",
+      "kind": "precisa",
+      "note": "Un vínculo político específico requiere pruebas de relación además de proximidad pública.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2026",
+      "from": "idea-1208",
+      "to": "idea-1174",
+      "kind": "precisa",
+      "note": "La distinción entre decisiones de distribución y medidas legales también importa para publicaciones digitales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2027",
+      "from": "idea-1209",
+      "to": "idea-1163",
+      "kind": "precisa",
+      "note": "La pregunta y la población muestreada determinan lo que mide una encuesta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2028",
+      "from": "idea-1210",
+      "to": "idea-1159",
+      "kind": "precisa",
+      "note": "El texto del tratado permite distinguir el deber colectivo de la forma de asistencia en un caso determinado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2029",
+      "from": "idea-1211",
+      "to": "idea-1180",
+      "kind": "precisa",
+      "note": "Una explicación causal exige evidencia que distinga entre versiones posibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2030",
+      "from": "idea-1212",
+      "to": "idea-0927",
+      "kind": "ejemplifica",
+      "note": "Una meta agregada, una adjudicación y un pago representan fases distintas del gasto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2031",
+      "from": "idea-1213",
+      "to": "idea-1203",
+      "kind": "relaciona",
+      "note": "Las mediciones de consecuencias humanas deben declarar su población y cobertura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2032",
+      "from": "idea-1214",
+      "to": "idea-1151",
+      "kind": "precisa",
+      "note": "Los textos, las fechas y las obligaciones permiten estudiar el estado real de una negociación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2033",
+      "from": "idea-1215",
+      "to": "idea-1155",
+      "kind": "precisa",
+      "note": "La financiación exterior, la explotación de recursos y la titularidad son relaciones jurídicas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2034",
+      "from": "idea-1216",
+      "to": "idea-1182",
+      "kind": "precisa",
+      "note": "La jerarquía declarada se interpreta mediante el contexto de cada mención y las decisiones que siguen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2035",
+      "from": "idea-1217",
+      "to": "idea-1156",
+      "kind": "ejemplifica",
+      "note": "Un pronóstico de negociación necesita fecha de corte y resultado verificable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2036",
+      "from": "idea-1218",
+      "to": "idea-1160",
+      "kind": "precisa",
+      "note": "El acceso a un mercado puede cambiar antes de una eventual adhesión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2037",
+      "from": "idea-1219",
+      "to": "idea-1173",
+      "kind": "relaciona",
+      "note": "La prevención de errores de interpretación importa cuando el coste humano de una escalada es alto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2038",
+      "from": "idea-1220",
+      "to": "idea-1180",
+      "kind": "precisa",
+      "note": "Inferir las decisiones futuras de una persona exige señales documentables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2039",
+      "from": "idea-1221",
+      "to": "idea-1132",
+      "kind": "precisa",
+      "note": "El apoyo institucional o financiero y la orden de una actuación son hechos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2040",
+      "from": "idea-1222",
+      "to": "idea-1179",
+      "kind": "ejemplifica",
+      "note": "El desplazamiento de tráfico entre rutas exige comparar costes y fiabilidad observados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2041",
+      "from": "idea-1223",
+      "to": "idea-1222",
+      "kind": "precisa",
+      "note": "El estatuto jurídico de un fondo marino se examina por separado del paso comercial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2042",
+      "from": "idea-1224",
+      "to": "idea-1223",
+      "kind": "matiza",
+      "note": "Los dos polos tienen marcos jurídicos e institucionales propios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2043",
+      "from": "idea-1225",
+      "to": "idea-1182",
+      "kind": "relaciona",
+      "note": "Un programa formal permite verificar sus metas antes de atribuir la implementación o los resultados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2044",
+      "from": "idea-1226",
+      "to": "idea-1225",
+      "kind": "relaciona",
+      "note": "La capacidad tributaria condiciona la ejecución de compromisos nacionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2045",
+      "from": "idea-1227",
+      "to": "idea-1184",
+      "kind": "precisa",
+      "note": "Las normas sobre emisiones de vehículos regulan resultados diferentes de los objetivos de movilidad urbana.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2046",
+      "from": "idea-1228",
+      "to": "idea-1204",
+      "kind": "precisa",
+      "note": "La vivienda y la estabilidad laboral permiten medir mecanismos concretos de movilidad social.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2047",
+      "from": "idea-1229",
+      "to": "idea-1201",
+      "kind": "relaciona",
+      "note": "Los incentivos de atención pueden influir en los formatos de comunicación, un efecto que se puede medir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2048",
+      "from": "idea-1230",
+      "to": "idea-1004",
+      "kind": "ejemplifica",
+      "note": "Las tenencias registradas requieren un denominador, una fecha y un canal antes de inferir sus efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2049",
+      "from": "idea-1231",
+      "to": "idea-1201",
+      "kind": "precisa",
+      "note": "El acceso a la atención puede estudiarse con indicadores de coste y de exposición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2050",
+      "from": "idea-1232",
+      "to": "idea-1225",
+      "kind": "ejemplifica",
+      "note": "Una obligación jurídica concreta se localiza por su norma, alcance y fecha.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2051",
+      "from": "idea-1233",
+      "to": "idea-1185",
+      "kind": "relaciona",
+      "note": "Las trayectorias de formación y empleo dependen también del acceso a un mercado laboral.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2052",
+      "from": "idea-1234",
+      "to": "idea-1219",
+      "kind": "relaciona",
+      "note": "La preparación civil y la desescalada examinan cómo reducir el riesgo para la población.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -76602,6 +79134,100 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 4.462 segmentos del TXT canónico hasta 02:40:01. La entrevista registra pronósticos sobre Ucrania anteriores al 24 de febrero de 2022. El análisis conserva la perspectiva original y documenta el contraste posterior cuando procede. Sigue pendiente el cotejo audiovisual."
+    },
+    "F31": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "5e3d44d61ce34c8d52aa8dddc3d4634fe9089711c6a47106369c5f7293490ce8",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 6104,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 640,
+          "sha256": "ab0b741fc2e64ad971b6dbeec6c0f118f2521627358d262f8347b3bf9c93c4be",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Contexto europeo, prioridades exteriores, tecnología, formación, semiconductores y tierras raras."
+        },
+        {
+          "start": 640,
+          "end": 1330,
+          "sha256": "1b64797191767a33eb1d92c77c668b7da129f517e886e18233d83814b90611aa",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Minerales para baterías, Taiwán, redes portuarias y comerciales, proveedores y aranceles."
+        },
+        {
+          "start": 1330,
+          "end": 1980,
+          "sha256": "7bb467f2813ed1086f68332003fd1710cb64f3e746c7a0b11615f9ca35a4ec2a",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Bonos, historia monetaria, pagos, financiación, política comercial, configuración industrial e infraestructuras."
+        },
+        {
+          "start": 1980,
+          "end": 2620,
+          "sha256": "34277d46d5063d41bff07fb9d78dcc4bb40d606b681d32cc6ca6dbdf7ca2fb91",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Estrategia estadounidense, presencia económica en América, Venezuela, escenarios fechados y transición política."
+        },
+        {
+          "start": 2620,
+          "end": 3240,
+          "sha256": "384258588f519ad373cc44163c38012975be187c53a40839cd3cee2ac6e7830b",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Atención mediática, marco jurídico, desplazamiento, desigualdad, protección civil, normalización y conflictos."
+        },
+        {
+          "start": 3240,
+          "end": 3880,
+          "sha256": "3720946e3fa742633886efdcd83fe0bfafa69e8a1021413477b76a815118d077",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Alegaciones de vinculación, neutralidad, opinión pública, compromisos colectivos, energía y gasto."
+        },
+        {
+          "start": 3880,
+          "end": 4510,
+          "sha256": "1fa6281c7a86cd714a8b6041c8773e11b6c798fbf8c65743a0a0dc55b88a85be",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Contratación, daños humanos en Ucrania, negociaciones, fondo de reconstrucción, ampliación de la UE y desescalada."
+        },
+        {
+          "start": 4510,
+          "end": 5150,
+          "sha256": "05b0b40a0678ab1acb527663846da0211e2a9e90350bc565ac4869e1c59ed787",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Sucesión, diversidad regional, investigaciones anticorrupción, rutas árticas, jurisdicción marítima y pausas."
+        },
+        {
+          "start": 5150,
+          "end": 5720,
+          "sha256": "3d26c725b29e4b01f5df3a26387fe4e101a84186b8985e859a8ddd4bea1fafde",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Agenda 2030, fiscalidad, emisiones, movilidad, vivienda, confianza democrática y acceso a los medios."
+        },
+        {
+          "start": 5720,
+          "end": 6104,
+          "sha256": "49f65ea99913401fd5cbde4f5d0f63b37d3f35cdea4883186ada81e312ceecdb",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Competencia entre grupos influyentes, envases, talento tecnológico, pagos, defensa territorial y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 6.104 segmentos hasta 03:19:44. Las fichas sitúan la entrevista a finales de 2025 y precisan qué hipótesis, cifras o instrumentos tienen contraste documental. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
