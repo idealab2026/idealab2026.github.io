@@ -64422,6 +64422,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "En la discusión sobre tecnología de detección se distingue la posibilidad de registrarla de publicar y reproducir datos y funcionamiento."
+        },
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [139370, 140000)",
+          "characterRange": [
+            139370,
+            140000
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio menciona una patente sobre el uso de una forma piramidal. La existencia de una patente no sustituye una comprobación experimental."
         }
       ],
       "documentaryReferences": [
@@ -64562,6 +64575,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [146780, 148100)",
+          "characterRange": [
+            146780,
+            148100
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ambos interlocutores tratan si el asombro y el conocimiento pueden formar parte de la misma experiencia de un monumento."
         }
       ]
     },
@@ -66091,6 +66117,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [125830, 130290)",
+          "characterRange": [
+            125830,
+            130290
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista distingue la posibilidad técnica de construir una pirámide de los recursos y motivos que harían viable emprender la obra."
         }
       ]
     },
@@ -66765,6 +66804,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [148640, 155760)",
+          "characterRange": [
+            148640,
+            155760
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas ilustra con el cine y con una vivencia en Luxor la separación entre lo experimentado y las categorías con que se relata."
         }
       ]
     },
@@ -67129,6 +67181,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [102650, 107185)",
+          "characterRange": [
+            102650,
+            107185
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas retoma la hipótesis de que propiedades geofísicas de un lugar pudieron influir en su uso ritual y deja abierto el caso de Glastonbury."
         }
       ]
     },
@@ -69959,6 +70024,1406 @@ window.IDEALAB_IDEAS_GRAPH = {
             30120
           ],
           "speaker": "Academia Play",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1533",
+      "title": "Personaje histórico, interpretación y práctica de fe",
+      "statement": "Vivas propone examinar por separado los indicios sobre Jesús, el desarrollo de los relatos y el significado que les dan las comunidades religiosas. Cada pregunta usa evidencia y métodos distintos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3950, 6820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirmaciones admiten un contraste histórico y qué documentos permiten reconocer su elaboración religiosa?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3950, 6820)",
+          "characterRange": [
+            3950,
+            6820
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1534",
+      "title": "Ambientación históricamente plausible y atribución personal",
+      "statement": "Vivas considera que el contexto arqueológico hace plausible la existencia histórica de Jesús y reconoce el alcance indirecto de los indicios. Un lugar o un cargo comprobados no identifican por sí mismos a todas las personas y acciones del relato.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7310, 9110)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonios son independientes, qué datación tienen y qué afirman específicamente sobre Jesús?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7310, 9110)",
+          "characterRange": [
+            7310,
+            9110
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tácito · Anales 15.44, edición comentada de Dickinson College",
+          "url": "https://dcc.dickinson.edu/it/tacitus-annals/15-44"
+        },
+        {
+          "label": "Museo de Israel · inscripción de Poncio Pilato y contexto de hallazgo",
+          "url": "https://www.imj.org.il/en/node/6580989"
+        }
+      ]
+    },
+    {
+      "id": "idea-1535",
+      "title": "Itinerario devocional y muestreo del contexto arqueológico",
+      "statement": "Vivas compara un recorrido organizado en torno a sitios de culto con el examen de ciudades y aldeas próximas. Incorporar lugares ausentes del itinerario tradicional reduce la dependencia de la selección de los textos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11290, 13570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información sobre población, administración o comercio añade cada yacimiento y qué preguntas deja abiertas?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11290, 13570)",
+          "characterRange": [
+            11290,
+            13570
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Autoridad de Parques y Naturaleza de Israel · el yacimiento de Séforis",
+          "url": "https://en.parks.org.il/reserve-park/tzipori-national-park/"
+        },
+        {
+          "label": "UNESCO · Betania más allá del Jordán y tradición del bautismo",
+          "url": "https://whc.unesco.org/en/decisions/6360"
+        }
+      ]
+    },
+    {
+      "id": "idea-1536",
+      "title": "Belén, Nazaret y función narrativa de un lugar de nacimiento",
+      "statement": "Vivas considera más probable un origen en Nazaret e interpreta Belén en clave davídica. Mateo y Lucas narran el nacimiento en Belén y difieren en el marco argumental. La vinculación con Nazaret y la profecía de Miqueas plantean preguntas distintas del lugar de nacimiento efectivo.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13910, 18490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos especifican nacimiento, residencia o procedencia y qué testimonios podrían corroborarlos de forma independiente?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13910, 18490)",
+          "characterRange": [
+            13910,
+            18490
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Evangelio de Mateo · capítulo 2, nacimiento y motivos proféticos",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        },
+        {
+          "label": "Evangelio de Lucas · capítulo 2, narración del nacimiento y de la infancia",
+          "url": "https://bible.usccb.org/bible/luke/2"
+        },
+        {
+          "label": "Biblioteca Digital de los Rollos del Mar Muerto · fragmento antiguo de la profecía de Miqueas",
+          "url": "https://www.deadseascrolls.org.il/featured-scrolls/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1537",
+      "title": "Katalyma y límites de la reconstrucción de un alojamiento",
+      "statement": "Vivas examina el sentido de la palabra traducida como posada y la diferencia entre un pesebre y un establo. El término griego también admite el sentido de alojamiento o habitación de huéspedes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19280, 22550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué variantes traductoras encajan con los usos del término en Lucas y qué detalles materiales añade la tradición posterior?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19280, 22550)",
+          "characterRange": [
+            19280,
+            22550
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Evangelio de Lucas · capítulo 2, narración del nacimiento y de la infancia",
+          "url": "https://bible.usccb.org/bible/luke/2"
+        },
+        {
+          "label": "The Way · comentario sobre las opciones de traducción de katalyma",
+          "url": "https://www.theway.org.uk/websubs/603.pdf#page=105"
+        }
+      ]
+    },
+    {
+      "id": "idea-1538",
+      "title": "Vivienda parcialmente excavada en roca y acontecimientos atribuidos",
+      "statement": "Vivas usa la arquitectura doméstica de Nazaret como analogía para leer la narración del nacimiento. El estudio de Ken Dark documenta una vivienda del siglo I parcialmente excavada en roca. El hallazgo aporta contexto doméstico y su interpretación no identifica ocupantes de la escena.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [22250, 25180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comparación de viviendas en Galilea y Judea permitiría evaluar cuán específica es la analogía?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22250, 25180)",
+          "characterRange": [
+            22250,
+            25180
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ken Dark · excavación y reevaluación de la fase doméstica de época romana en Nazaret",
+          "url": "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/early-romanperiod-nazareth-and-the-sisters-of-nazareth-convent/CC6D566B2F905B663540434FC495A37B"
+        }
+      ]
+    },
+    {
+      "id": "idea-1539",
+      "title": "Infancia narrada y reconstrucción del trabajo familiar",
+      "statement": "Vivas advierte que empleo y aprendizaje infantiles requieren reconstruir el contexto histórico y familiar. La identidad y edad del aprendiz en Nazaret quedan abiertas aun cuando la analogía social sea razonable.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [25190, 27300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos acreditan prácticas familiares y cuáles corresponden a una selección narrativa sobre un niño concreto?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25190, 27300)",
+          "characterRange": [
+            25190,
+            27300
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1540",
+      "title": "Repertorios de lengua según vida cotidiana, culto y oficio",
+      "statement": "Vivas propone que arameo, hebreo y griego pudieron tener usos diferentes según hogar, religión e intercambio en Galilea y sus proximidades. La atribución de fluidez a Jesús requiere testimonio específico.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [27110, 30850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inscripciones y textos se conservan para cada práctica y qué sabemos de comprensión oral y uso escrito?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27110, 30850)",
+          "characterRange": [
+            27110,
+            30850
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1541",
+      "title": "Téktōn y alcance de la traducción de un oficio antiguo",
+      "statement": "La entrevista examina qué se puede inferir de téktōn aplicado a José o a Jesús según el evangelio. Un término ocupacional amplio y la disponibilidad local de piedra y madera dejan abiertas las tareas efectivas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [30700, 33700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué usos del término en textos comparables permiten distinguir un artesano, un constructor o una especialización en madera?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [30700, 33700)",
+          "characterRange": [
+            30700,
+            33700
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Evangelio de Marcos · capítulo 6, atribución del oficio",
+          "url": "https://bible.usccb.org/bible/mark/6"
+        },
+        {
+          "label": "Evangelio de Mateo · capítulo 13, mención del oficio del padre",
+          "url": "https://bible.usccb.org/bible/matthew/13"
+        }
+      ]
+    },
+    {
+      "id": "idea-1542",
+      "title": "Séforis y distinción entre cercanía, oportunidad y visita",
+      "statement": "Vivas usa la cercanía de Séforis para pensar en mercados de trabajo próximos a Nazaret y en el contraste con intereses de los evangelios. La posibilidad de trabajar o predicar en una ciudad requiere evidencia distinta de la distancia entre los sitios.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33000, 36020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estratos de la ciudad son contemporáneos y qué permitiría documentar un desplazamiento individual?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33000, 36020)",
+          "characterRange": [
+            33000,
+            36020
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Autoridad de Parques y Naturaleza de Israel · el yacimiento de Séforis",
+          "url": "https://en.parks.org.il/reserve-park/tzipori-national-park/"
+        },
+        {
+          "label": "Ken Dark · excavación y reevaluación de la fase doméstica de época romana en Nazaret",
+          "url": "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/early-romanperiod-nazareth-and-the-sisters-of-nazareth-convent/CC6D566B2F905B663540434FC495A37B"
+        }
+      ]
+    },
+    {
+      "id": "idea-1543",
+      "title": "Género evangélico y años sin narración biográfica",
+      "statement": "Vivas sostiene que el propósito de los evangelios ayuda a explicar la concentración en el ministerio y los episodios de infancia de algunos relatos. La ausencia narrativa abre una pregunta sobre la selección del autor antes que sobre un viaje omitido.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [36290, 41090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué periodos narran cada texto y qué justifica el inicio de su relato?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [36290, 41090)",
+          "characterRange": [
+            36290,
+            41090
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Evangelio de Marcos · capítulo 1, apertura del relato",
+          "url": "https://bible.usccb.org/bible/mark/1"
+        },
+        {
+          "label": "Evangelio de Lucas · capítulo 2, narración del nacimiento y de la infancia",
+          "url": "https://bible.usccb.org/bible/luke/2"
+        },
+        {
+          "label": "Evangelio de Mateo · capítulo 2, nacimiento y motivos proféticos",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        }
+      ]
+    },
+    {
+      "id": "idea-1544",
+      "title": "Inscripción de Pilato y contexto de reutilización en Cesarea",
+      "statement": "La inscripción acredita nombre y cargo de Poncio Pilato. El catálogo del Museo de Israel registra su hallazgo reutilizado en el teatro y plantea un uso original distinto, relacionado con Tiberio. La pieza no documenta el proceso contra Jesús.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [42400, 45320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se conserva en la pieza y qué reconstrucciones dependen de su emplazamiento secundario?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [42400, 45320)",
+          "characterRange": [
+            42400,
+            45320
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo de Israel · inscripción de Poncio Pilato y contexto de hallazgo",
+          "url": "https://www.imj.org.il/en/node/6580989"
+        },
+        {
+          "label": "Tácito · Anales 15.44, edición comentada de Dickinson College",
+          "url": "https://dcc.dickinson.edu/it/tacitus-annals/15-44"
+        }
+      ]
+    },
+    {
+      "id": "idea-1545",
+      "title": "Qumrán y atribución de un vínculo personal a una comunidad",
+      "statement": "La entrevista compara grupos religiosos y prácticas de purificación. Los manuscritos documentan diversidad textual y normas de comunidades, mientras la adscripción concreta de Juan o Jesús necesita testimonios específicos.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [46050, 50800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos se comparten y qué observaciones distinguirían contacto, pertenencia o práctica paralela?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [46050, 50800)",
+          "characterRange": [
+            46050,
+            50800
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Autoridad de Antigüedades de Israel · manuscritos del Mar Muerto y debate sobre su procedencia comunitaria",
+          "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction?locale=en_US"
+        },
+        {
+          "label": "Museo de Israel · manuscrito de la Regla de la Comunidad",
+          "url": "https://www.imj.org.il/en/node/6594062"
+        }
+      ]
+    },
+    {
+      "id": "idea-1546",
+      "title": "Osario de Santiago, fecha de la inscripción e identificación",
+      "statement": "Vivas separa la edad del cofre, la antigüedad de su inscripción y la identificación de los nombres. Una inscripción contemporánea todavía necesita procedencia o datos suficientes para distinguir personas homónimas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [51120, 53880)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué combinaciones de contexto de excavación, análisis de superficie y prosopografía permiten comprobar cada atribución?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [51120, 53880)",
+          "characterRange": [
+            51120,
+            53880
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ayalon y colaboradores · examen de la pátina de la inscripción del osario atribuido a Santiago",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0305440304000305"
+        }
+      ]
+    },
+    {
+      "id": "idea-1547",
+      "title": "Geografía del Jordán y jurisdicciones en tiempos de Jesús",
+      "statement": "Vivas propone interpretar la ubicación del bautismo y otros desplazamientos por la proximidad de territorios con autoridades distintas. La adscripción patrimonial de Betania documenta una tradición y estudiar las jurisdicciones exige cartografía y fechas independientes.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [53900, 56690)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué autoridad tenía competencias en cada orilla en el periodo pertinente y qué testimonios sostienen un motivo personal?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [53900, 56690)",
+          "characterRange": [
+            53900,
+            56690
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Betania más allá del Jordán y tradición del bautismo",
+          "url": "https://whc.unesco.org/en/decisions/6360"
+        }
+      ]
+    },
+    {
+      "id": "idea-1548",
+      "title": "Casa de Cafarnaún y sucesión de espacios de culto",
+      "statement": "Vivas examina la secuencia de un edificio doméstico y de construcciones cristianas posteriores que sostienen la tradición de la casa de Pedro. La superposición documenta cuándo se señalaba un lugar sin identificar de forma directa a sus habitantes iniciales.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [56690, 58270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estratos y grafitos se pueden datar y desde cuándo es comprobable la dedicación?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56690, 58270)",
+          "characterRange": [
+            56690,
+            58270
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Custodia de Tierra Santa · estratos de Cafarnaún y columna con la inscripción de Alfeo",
+          "url": "https://www.custodia.org/en/sanctuaries/capernaum/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1549",
+      "title": "Inscripción de Zebedeo y desfase de la sinagoga conservada",
+      "statement": "El nombre Zebedeo aparece en la columna donada por Alfeo. El catálogo de la Custodia la presenta en su descripción de un edificio del siglo V, por lo que su presencia no documenta a una familia de discípulos del siglo I.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [58260, 59570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fecha y soporte corresponden al donante y qué permitiría enlazar nombres repetidos a través del tiempo?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [58260, 59570)",
+          "characterRange": [
+            58260,
+            59570
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Custodia de Tierra Santa · estratos de Cafarnaún y columna con la inscripción de Alfeo",
+          "url": "https://www.custodia.org/en/sanctuaries/capernaum/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1550",
+      "title": "Barco de Guinosar, datación y atribución de uso",
+      "statement": "Vivas presenta la embarcación hallada con el descenso del agua como evidencia del contexto de navegación. El museo fecha su descubrimiento en 1986 y la pieza informa sobre tecnología local sin acreditar un usuario conocido.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [59700, 61820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información conservan las maderas, las reparaciones y la posición del objeto sobre navegación, uso y abandono?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [59700, 61820)",
+          "characterRange": [
+            59700,
+            61820
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo del Centro Yigal Allon · embarcación encontrada en 1986 y conservación",
+          "url": "https://yigal-allon-centre.org.il/en/the-museum/the-ancient-boat/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1551",
+      "title": "Enterramiento de Yehohanan y límites de una analogía histórica",
+      "statement": "La entrevista cita un hallazgo osteológico de época romana para evaluar interpretaciones sobre la muerte de Jesús. Un caso material acredita una práctica en su contexto. Los detalles de otro episodio y las causas médicas propuestas dependen de evidencia adicional.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [63520, 67870)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué generalizaciones permite un estudio de caso y qué parte depende de fuentes literarias?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [63520, 67870)",
+          "characterRange": [
+            63520,
+            67870
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1552",
+      "title": "Santo Sepulcro, cantera y secuencia del edículo",
+      "statement": "Vivas explica por qué la topografía y los vestigios son compatibles con algunas descripciones antiguas. La excavación y los morteros documentan usos y fases constructivas, incluido material del siglo IV. La identificación del ocupante sigue siendo una pregunta separada.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [67630, 70910)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datan los morteros y los cortes de la roca, y qué parte de la identificación procede de testimonios de culto?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [67630, 70910)",
+          "characterRange": [
+            67630,
+            70910
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Autoridad de Antigüedades de Israel · excavación y fases del Santo Sepulcro",
+          "url": "https://hadashot.iaa.org.il/Report_Detail_Eng.aspx?id=26542"
+        },
+        {
+          "label": "Moropoulou y colaboradores · fases de construcción del edículo por datación de morteros",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2352409X17307149"
+        }
+      ]
+    },
+    {
+      "id": "idea-1553",
+      "title": "Contexto de un milagro y alcance de su verificación histórica",
+      "statement": "Vivas propone estudiar pobreza, enfermedad, usos del lugar y transmisión de los relatos de milagros sin derivar una comprobación del acontecimiento a partir del escenario.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [71000, 73515)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos de contexto se verifican y qué hechos particulares requieren otro tipo de evidencia?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [71000, 73515)",
+          "characterRange": [
+            71000,
+            73515
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1554",
+      "title": "Transformación oral de una escena y necesidad de versiones intermedias",
+      "statement": "La entrevista imagina cómo una predicación desde un barco podría transformarse en un relato de caminar sobre el agua. Vivas reconoce que es una hipótesis sin prueba de la cadena de transmisión.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [73520, 75340)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonios cronológicamente intermedios permitirían distinguir esa transformación de otras explicaciones narrativas?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [73520, 75340)",
+          "characterRange": [
+            73520,
+            75340
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo del Centro Yigal Allon · embarcación encontrada en 1986 y conservación",
+          "url": "https://yigal-allon-centre.org.il/en/the-museum/the-ancient-boat/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1555",
+      "title": "Piscina de Betesda y límites de la corroboración topográfica",
+      "statement": "La entrevista usa Betesda para examinar cómo un lugar identificado se incorpora a una narración de curación. El registro del conjunto permite contrastar su descripción arquitectónica y deja abierta la historia de la transmisión y del acontecimiento atribuido.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [77080, 78540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos del conjunto se datan, cuándo se describen y qué evidencia faltaría para establecer la acción de la escena?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [77080, 78540)",
+          "characterRange": [
+            77080,
+            78540
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "George van Kooten · descripción del conjunto de Betesda y discusión de la datación de Juan",
+          "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/pre70-ce-dating-of-the-gospel-of-john-there-is-in-jerusalem-a-pool-which-has-five-porticoes-52/6EB521B72901E535E1BB31A1A1473C94"
+        }
+      ]
+    },
+    {
+      "id": "idea-1556",
+      "title": "Cenáculo, arquitectura conservada y memoria de una cena",
+      "statement": "Vivas compara una ubicación tradicional con un espacio transformado en épocas posteriores. La congruencia de un lugar con un trazado urbano no establece por sí sola el edificio ni el acontecimiento concreto.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [78500, 81960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos fechados permiten seguir la identificación del lugar y qué elementos materiales corresponden a cada etapa?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [78500, 81960)",
+          "characterRange": [
+            78500,
+            81960
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1557",
+      "title": "Motivación de Judas y límites de una reconstrucción narrativa",
+      "statement": "Vivas propone lecturas alternativas de las motivaciones de Judas y reconoce que pertenecen a una reconstrucción especulativa. Una motivación puede dar coherencia a una narración sin convertirse por ello en un hecho establecido.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [84230, 86600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos atribuyen un motivo explícito y qué rasgos de la escena son inferencias de lectores posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [84230, 86600)",
+          "characterRange": [
+            84230,
+            86600
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1558",
+      "title": "Tradiciones rivales y localización de la Anunciación en Nazaret",
+      "statement": "Vivas compara la memoria de una casa y la de un manantial dentro de tradiciones diferentes. Dos ubicaciones conservan versiones de un relato y permiten estudiar su recepción y su institucionalización.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [87220, 90380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentación permite fechar cada lugar de culto y relacionarlo con el texto que invoca?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [87220, 90380)",
+          "characterRange": [
+            87220,
+            90380
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1559",
+      "title": "Grial literario y posterior identificación con un cáliz",
+      "statement": "Vivas distingue el objeto narrativo de Chrétien de Troyes de su lectura posterior como reliquia cristiana. La cronología de las obras permite rastrear cómo cambian su nombre, su función y su historia.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [91650, 94400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos aparecen en los textos más antiguos y cuáles cambian en los ciclos posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [91650, 94400)",
+          "characterRange": [
+            91650,
+            94400
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cambridge University Press · historia de los textos medievales del Grial",
+          "url": "https://www.cambridge.org/core/books/abs/grail-legend-in-modern-literature/medieval-texts/678C1880FA60776FF7A0173D7DCCBE47"
+        }
+      ]
+    },
+    {
+      "id": "idea-1560",
+      "title": "Edad de un cáliz y procedencia continuada de su uso",
+      "statement": "Vivas compara Valencia y León como candidatos tradicionales. La datación o tipología del cuenco, los añadidos medievales y la procedencia documentada informan fases distintas. La semejanza de las piezas no atribuye a ninguna el uso en una cena concreta.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [94220, 98240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué eslabones documentales cubre la historia material de cada objeto y cuáles descansan en tradición?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [94220, 98240)",
+          "characterRange": [
+            94220,
+            98240
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad Complutense de Madrid · estudio del Cáliz de doña Urraca",
+          "url": "https://www.ucm.es/tesoros/caliz-urraca"
+        },
+        {
+          "label": "Ayuntamiento de València · historia y exposición del Santo Cáliz",
+          "url": "https://www.valencia.es/es/-/centro-de-interpretaci%C3%B3n-santo-c%C3%A1liz"
+        }
+      ]
+    },
+    {
+      "id": "idea-1561",
+      "title": "Peregrinación, reliquias y competencia entre destinos",
+      "statement": "Vivas propone que las tradiciones sobre reliquias y figuras fundadoras pudieron ayudar a atraer peregrinos a centros occidentales. La datación de cada ruta y su documentación permiten confrontar ese mecanismo con otras explicaciones.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [98550, 101220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué secuencia muestran fundación, donaciones y relato de la reliquia, y cómo cambia después la afluencia?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [98550, 101220)",
+          "characterRange": [
+            98550,
+            101220
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Reading · revisión del archivo de excavaciones de Glastonbury",
+          "url": "https://www.reading.ac.uk/research/impact/highlights/glastonbury-abbey-revealed"
+        }
+      ]
+    },
+    {
+      "id": "idea-1562",
+      "title": "Visión atribuida y prueba independiente de una predicción arqueológica",
+      "statement": "La entrevista menciona excavadores que vincularon intuiciones a hallazgos posteriores. La historia de Glastonbury ofrece un archivo para contrastar búsquedas, resultados y las interpretaciones disponibles antes de excavar.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [101070, 102640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué predicción quedó registrada antes del hallazgo y qué información previa y resultados negativos deben incluirse?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [101070, 102640)",
+          "characterRange": [
+            101070,
+            102640
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Reading · revisión del archivo de excavaciones de Glastonbury",
+          "url": "https://www.reading.ac.uk/research/impact/highlights/glastonbury-abbey-revealed"
+        }
+      ]
+    },
+    {
+      "id": "idea-1563",
+      "title": "Sudario de Turín, fecha publicada y representatividad del muestreo",
+      "statement": "Vivas alude a tres laboratorios. El estudio de 1989 publicó un intervalo de 1260–1390 para el lino medido y tomó porciones de una misma zona. Una revisión de los datos cuestiona la homogeneidad estadística de las mediciones.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [107620, 109200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué alcance tiene la datación de una zona y qué diseño de muestreo permitiría contrastar representatividad?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [107620, 109200)",
+          "characterRange": [
+            107620,
+            109200
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Damon y colaboradores · datación por radiocarbono del Sudario de Turín",
+          "url": "https://www.nature.com/articles/337611a0"
+        },
+        {
+          "label": "Casabianca y colaboradores · revisión de las mediciones de radiocarbono",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/arcm.12467"
+        }
+      ]
+    },
+    {
+      "id": "idea-1564",
+      "title": "Indicios materiales e iconográficos sobre una reliquia",
+      "statement": "La entrevista combina documentación, datación e iconografía del Sudario de Turín. Una hipótesis sobre restauraciones o sobre cómo se produjo la imagen requiere evidencia material propia, y la historia figurativa puede aportar una comprobación diferente.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [109200, 114030)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué predicciones independientes distinguen la fabricación, el envejecimiento y las intervenciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [109200, 114030)",
+          "characterRange": [
+            109200,
+            114030
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Damon y colaboradores · datación por radiocarbono del Sudario de Turín",
+          "url": "https://www.nature.com/articles/337611a0"
+        },
+        {
+          "label": "Casabianca y colaboradores · revisión de las mediciones de radiocarbono",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/arcm.12467"
+        }
+      ]
+    },
+    {
+      "id": "idea-1565",
+      "title": "Pablo de Tarso y ampliación del movimiento a los gentiles",
+      "statement": "Vivas concede un papel decisivo a Pablo en la propagación del cristianismo y emplea una analogía con la comunicación moderna. Sus cartas dan testimonio de debates sobre gentiles y autoridades anteriores a él. El alcance del papel de Pablo requiere compararlo con otras redes y dirigentes.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [114700, 117160)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas y decisiones atribuyen las cartas a Pablo y qué desacuerdos registran con otros referentes?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [114700, 117160)",
+          "characterRange": [
+            114700,
+            117160
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pablo de Tarso · Gálatas 2, traducción NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+2&version=NRSVUE"
+        }
+      ]
+    },
+    {
+      "id": "idea-1566",
+      "title": "Contexto tecnológico y repertorio del relato de antiguos astronautas",
+      "statement": "Vivas relaciona parte de la popularidad moderna de antiguos astronautas con la imaginación de la era espacial. La relación propuesta necesita fechar ejemplos y distinguir géneros, circulación y traducciones.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [117170, 121900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué motivos anteceden a la carrera espacial y qué cambios aparecen durante su difusión?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [117170, 121900)",
+          "characterRange": [
+            117170,
+            121900
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1567",
+      "title": "Procedencia de la piedra y ruta de transporte en Stonehenge",
+      "statement": "La entrevista usa las piedras de Stonehenge para hablar de capacidad logística. Los estudios mineralógicos proponen un origen en el noreste de Escocia para la Piedra del Altar en particular. El análisis del origen tiene un alcance distinto del itinerario.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [126000, 128450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué restos intermedios o modelos de transporte permiten comparar rutas con el mismo origen y destino?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [126000, 128450)",
+          "characterRange": [
+            126000,
+            128450
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Clarke y colaboradores · procedencia escocesa de la Piedra del Altar de Stonehenge",
+          "url": "https://www.nature.com/articles/s41586-024-07652-1"
+        }
+      ]
+    },
+    {
+      "id": "idea-1568",
+      "title": "Difusión de una hipótesis después de perderse su atribución",
+      "statement": "Vivas señala que algunas explicaciones circulan separadas de su autor y del contexto de aparición. Rastrear primeras formulaciones y cambios de interpretación permite comprobar cómo se fijó una afirmación.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [137300, 141810)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ediciones, grabaciones y copias documentan el paso de una hipótesis citada a una certeza repetida?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [137300, 141810)",
+          "characterRange": [
+            137300,
+            141810
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1569",
+      "title": "Audiencia observada y demanda de divulgación arqueológica",
+      "statement": "La conversación cuestiona inferir preferencias estables de una audiencia cuando la oferta de formatos y su difusión son desiguales. Un ejemplo viral informa del alcance de una publicación y no cuantifica por sí solo el interés del público.",
+      "kind": "objecion",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F42",
+        "title": "El Misterio de Jesús: ¿era un hombre común… o un elegido? Arqueólogo responde | Con Tito Vivas",
+        "author": "Tito Vivas y Eli Romero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [142600, 145160)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia la audiencia cuando se compara distribución, formato y exposición con temas equivalentes?",
+      "evidence": [
+        {
+          "sourceId": "F42",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [142600, 145160)",
+          "characterRange": [
+            142600,
+            145160
+          ],
+          "speaker": "Tito Vivas y Eli Romero",
           "role": "atribucion_textual",
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
@@ -91549,6 +93014,339 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Usar el pasado como marco en el presente es una afirmación que exige evidencia distinta de la continuidad histórica.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2351",
+      "from": "idea-1533",
+      "to": "idea-1365",
+      "kind": "relaciona",
+      "note": "La literatura sirve como evidencia contemporánea de su narración con un alcance distinto del registro material.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2352",
+      "from": "idea-1534",
+      "to": "idea-1533",
+      "kind": "precisa",
+      "note": "La afirmación personal requiere un grado de evidencia diferente del contexto compartido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2353",
+      "from": "idea-1535",
+      "to": "idea-1403",
+      "kind": "ejemplifica",
+      "note": "Una selección explícita de lugares permite contrastar los ejemplos ya conocidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2354",
+      "from": "idea-1536",
+      "to": "idea-1534",
+      "kind": "precisa",
+      "note": "La coherencia cultural y textual ofrece indicios a escalas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2355",
+      "from": "idea-1537",
+      "to": "idea-1536",
+      "kind": "precisa",
+      "note": "La traducción puede cambiar la reconstrucción de una escena sin resolver su geografía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2356",
+      "from": "idea-1538",
+      "to": "idea-1537",
+      "kind": "ejemplifica",
+      "note": "Un término traducido y un tipo de casa conservado contextualizan aspectos distintos de la escena.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2357",
+      "from": "idea-1539",
+      "to": "idea-1538",
+      "kind": "matiza",
+      "note": "Un contexto doméstico posible deja abiertas las experiencias personales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2358",
+      "from": "idea-1540",
+      "to": "idea-1499",
+      "kind": "relaciona",
+      "note": "La presencia de escrituras distintas permite estudiar funciones de uso y públicos separados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2359",
+      "from": "idea-1541",
+      "to": "idea-1537",
+      "kind": "ejemplifica",
+      "note": "El vocabulario y las condiciones materiales son pruebas complementarias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2360",
+      "from": "idea-1542",
+      "to": "idea-1535",
+      "kind": "ejemplifica",
+      "note": "Un lugar fuera de los itinerarios narrados documenta el contexto a una escala diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2361",
+      "from": "idea-1543",
+      "to": "idea-1533",
+      "kind": "precisa",
+      "note": "El género y la finalidad condicionan la información que cabe extraer.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2362",
+      "from": "idea-1544",
+      "to": "idea-1534",
+      "kind": "ejemplifica",
+      "note": "Una inscripción puede corroborar un cargo sin acreditar una acción narrada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2363",
+      "from": "idea-1545",
+      "to": "idea-1534",
+      "kind": "ejemplifica",
+      "note": "Existencia de una comunidad y participación individual son proposiciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2364",
+      "from": "idea-1546",
+      "to": "idea-1452",
+      "kind": "precisa",
+      "note": "La fecha del soporte y la de la actividad que se atribuye al objeto requieren pruebas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2365",
+      "from": "idea-1547",
+      "to": "idea-1542",
+      "kind": "precisa",
+      "note": "Compatibilidad espacial, control político y motivo de una visita son inferencias sucesivas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2366",
+      "from": "idea-1548",
+      "to": "idea-1538",
+      "kind": "relaciona",
+      "note": "Una capa de culto posterior puede conservar o reconfigurar una memoria doméstica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2367",
+      "from": "idea-1549",
+      "to": "idea-1546",
+      "kind": "ejemplifica",
+      "note": "La homonimia necesita contexto cronológico antes de identificar a una familia conocida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2368",
+      "from": "idea-1550",
+      "to": "idea-1548",
+      "kind": "relaciona",
+      "note": "Los objetos locales documentan prácticas y dejan abierta su atribución a una persona.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2369",
+      "from": "idea-1551",
+      "to": "idea-1544",
+      "kind": "ejemplifica",
+      "note": "Una evidencia externa puede establecer un marco histórico sin acreditar todos los pormenores de otro caso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2370",
+      "from": "idea-1552",
+      "to": "idea-1548",
+      "kind": "ejemplifica",
+      "note": "Una secuencia conservada permite fechar una intervención cultual sin atribuir automáticamente al ocupante original.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2371",
+      "from": "idea-1553",
+      "to": "idea-1533",
+      "kind": "precisa",
+      "note": "Documentar el contexto permite delimitar la afirmación que sí admite prueba histórica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2372",
+      "from": "idea-1554",
+      "to": "idea-1372",
+      "kind": "ejemplifica",
+      "note": "La posibilidad de un cambio oral exige huellas de variantes entre fechas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2373",
+      "from": "idea-1555",
+      "to": "idea-1553",
+      "kind": "ejemplifica",
+      "note": "Un yacimiento puede corroborar un elemento del contexto de un relato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2374",
+      "from": "idea-1556",
+      "to": "idea-1552",
+      "kind": "relaciona",
+      "note": "La etapa de monumentalización y la supuesta escena de origen exigen dataciones propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2375",
+      "from": "idea-1557",
+      "to": "idea-1543",
+      "kind": "ejemplifica",
+      "note": "El género y los objetivos de un relato limitan el acceso a la motivación del personaje.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2376",
+      "from": "idea-1558",
+      "to": "idea-1556",
+      "kind": "precisa",
+      "note": "Estudiar la localización de una memoria exige identificar quién la transmitió y cuándo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2377",
+      "from": "idea-1559",
+      "to": "idea-1536",
+      "kind": "relaciona",
+      "note": "Las variantes textuales permiten fechar la incorporación de motivos nuevos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2378",
+      "from": "idea-1560",
+      "to": "idea-1546",
+      "kind": "relaciona",
+      "note": "La antigüedad de una pieza deja abierta su asociación con una persona o un episodio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2379",
+      "from": "idea-1561",
+      "to": "idea-1559",
+      "kind": "relaciona",
+      "note": "La circulación literaria de motivos puede influir en la construcción de tradiciones de culto regionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2380",
+      "from": "idea-1562",
+      "to": "idea-1485",
+      "kind": "precisa",
+      "note": "Una hipótesis de búsqueda requiere registrar su alcance antes de observar el terreno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2381",
+      "from": "idea-1563",
+      "to": "idea-1452",
+      "kind": "precisa",
+      "note": "La edad medida depende de cómo se obtuvo la muestra y de qué pretende representar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2382",
+      "from": "idea-1564",
+      "to": "idea-1563",
+      "kind": "matiza",
+      "note": "El debate sobre muestras cubre una parte de las preguntas sobre el objeto y su imagen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2383",
+      "from": "idea-1565",
+      "to": "idea-1533",
+      "kind": "precisa",
+      "note": "La evolución de una tradición puede estudiarse con textos distintos de los relatos sobre su figura inicial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2384",
+      "from": "idea-1566",
+      "to": "idea-1402",
+      "kind": "relaciona",
+      "note": "Un relato posterior puede adoptar convenciones visuales y tecnológicas de su propia época.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2385",
+      "from": "idea-1567",
+      "to": "idea-1411",
+      "kind": "relaciona",
+      "note": "Identificar una cantera y reconstruir la cadena de transporte son problemas relacionados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2386",
+      "from": "idea-1568",
+      "to": "idea-1419",
+      "kind": "precisa",
+      "note": "La pérdida de atribución dificulta recuperar las condiciones de la hipótesis.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2387",
+      "from": "idea-1569",
+      "to": "idea-1446",
+      "kind": "precisa",
+      "note": "La oferta y la distribución modifican la exposición antes de medir la demanda.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -94261,6 +96059,100 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 31.067 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan afirmaciones concretas y permiten identificar discordancias de cronología y de nombres. Sigue pendiente el cotejo audiovisual para averiguar si aparecen también en la narración."
+    },
+    "F42": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "c2b3c30e97fa1708730c0d403834c07f82090729f95ea2d049e1fd4efcda7997",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 160477,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 15750,
+          "sha256": "48a4d64709135d5084f21392ed953a25e6aa6498481868a03188c0c9aad4b334",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Presentación, historia de la religión, contexto personal, itinerarios devocionales y cuestión del nacimiento."
+        },
+        {
+          "start": 15750,
+          "end": 31500,
+          "sha256": "c0e96aadd47234501e43734a4a3a96d9655ca23b730ea6396576e1c7f2a5ff59",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Belén y Nazaret, tradiciones y variación textual, traducción, vivienda, infancia y repertorios lingüísticos."
+        },
+        {
+          "start": 31500,
+          "end": 47500,
+          "sha256": "1581fece22b68bbc8801a9351827a0349e8f72b26b092a2deca4b46cc8eb5eaf",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Oficios y ciudades de Galilea, selección narrativa, Cesarea, inscripción de Pilato y contexto de comunidades."
+        },
+        {
+          "start": 47500,
+          "end": 63600,
+          "sha256": "fcc10b42d9b231b59e5fbdf9a5ad2350dfd3ec3dd8e60ec2ddc6b5d79d9d9228",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Qumrán, purificación, osarios, zonas de predicación, Cafarnaún y embarcación de Guinosar."
+        },
+        {
+          "start": 63600,
+          "end": 79700,
+          "sha256": "d0eb56607887fe87b1480f1b79fcd87a2481b09dfedb196ba5780622444ffb5c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Analogía osteológica, Santo Sepulcro, contexto y transmisión de milagros, Betesda y comienzo del examen del Cenáculo."
+        },
+        {
+          "start": 79700,
+          "end": 95800,
+          "sha256": "cbae9e60f80fe18c6a7ae599ad0a2ced4ecd24f4e99400a7658239dc287388ad",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Topografía de Jerusalén, reconstrucción narrativa, memoria de lugares, Grial literario y tradiciones materiales."
+        },
+        {
+          "start": 95800,
+          "end": 111900,
+          "sha256": "f7df31ce46832c6c234bf2088a9c0a15d57ec96f955962e7a960c88ef60ec9c0",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cálices, procedencia documental, peregrinación, Glastonbury, hipótesis geofísicas y muestreo del Sudario de Turín."
+        },
+        {
+          "start": 111900,
+          "end": 128000,
+          "sha256": "7ae1f4d16b68fbd89df7362ac69ca59d69be9a4e5f05d23c31d91dd0bba8de4b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Iconografía del sudario, Pablo de Tarso, difusión de creencias, presentismo y logística monumental."
+        },
+        {
+          "start": 128000,
+          "end": 144100,
+          "sha256": "e43beedca566d9a921153420c57d1697281ecc2dcf0c25d09b87795989e2c88a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Finalidad de las obras, asombro, geometría sagrada, difusión de hipótesis y comunicación arqueológica."
+        },
+        {
+          "start": 144100,
+          "end": 160477,
+          "sha256": "3abfaf9e29ef1b26466a9a3566fdc3583568757c342209db5cc18e43f0212179",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Audiencias, experiencias difíciles de atribuir, esquemas culturales, conocimiento y cierre de la entrevista."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 160.477 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan afirmaciones concretas y registran el alcance de cada testimonio. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
