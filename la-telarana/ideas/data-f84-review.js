@@ -267,6 +267,534 @@
         "speaker": "Yuval Noah Harari"
       }
     ]
+  },
+  {
+    "id": "idea-f84-qa-entrecruzamiento",
+    "title": "Teoría del entrecruzamiento",
+    "statement": "Hipótesis histórica de mezcla entre poblaciones humanas arcaicas y sapiens. Harari expone una versión de fusión poblacional; el flujo genético documentado no exige una fusión completa.",
+    "kind": "concepto",
+    "domain": "Evolución y genética",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · UN ANIMAL SIN IMPORTANCIA",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué proporción, cronología y distribución del flujo génico respaldan los datos genómicos?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · UN ANIMAL SIN IMPORTANCIA",
+        "characterRange": [
+          27845,
+          28482
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-sustitucion",
+    "title": "Teoría de la sustitución",
+    "statement": "Hipótesis histórica de reemplazo de poblaciones arcaicas sin mezcla reproductiva, presentada por Harari como alternativa extrema. La evidencia de introgresión contradice una sustitución absolutamente carente de mezcla.",
+    "kind": "concepto",
+    "domain": "Evolución y genética",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · UN ANIMAL SIN IMPORTANCIA",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué procesos de reemplazo, mestizaje y supervivencia local explican conjuntamente los datos?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · UN ANIMAL SIN IMPORTANCIA",
+        "characterRange": [
+          28380,
+          29014
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-chismorreo",
+    "title": "Teoría del chismorreo",
+    "statement": "Hipótesis de que la comunicación sobre la reputación de terceros favorece la cooperación al identificar aliados y comportamientos oportunistas. No implica que sea el único origen del lenguaje humano.",
+    "kind": "concepto",
+    "domain": "Cognición y cooperación",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 2 · EL ÁRBOL DEL SABER",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia distingue esta hipótesis de otras explicaciones de la evolución del lenguaje?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · EL ÁRBOL DEL SABER",
+        "characterRange": [
+          46940,
+          47571
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-trampa-lujo",
+    "title": "Trampa del lujo",
+    "statement": "Una innovación inicialmente ventajosa puede crear nuevas necesidades, compromisos y costes de reversión. Harari lo usa para interpretar la transición agrícola, no como una ley causal universal.",
+    "kind": "mecanismo",
+    "domain": "Economía y cultura",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo los costes de salida y la dependencia de trayectoria superan las mejoras de bienestar?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+        "characterRange": [
+          200533,
+          201158
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-orden-imaginado",
+    "title": "Orden imaginado",
+    "statement": "Orden normativo mantenido mediante creencias compartidas y plasmado en instituciones y en el entorno material. Su carácter intersubjetivo no significa que carezca de consecuencias reales.",
+    "kind": "concepto",
+    "domain": "Cultura y cooperación",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se distingue la legitimidad social de una institución de su eficacia y de la coerción?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+        "characterRange": [
+          254994,
+          255634
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-escritura-parcial",
+    "title": "Escritura parcial",
+    "statement": "Harari distingue sistemas de signos especializados en ciertos dominios de información, como la contabilidad, de sistemas capaces de registrar el lenguaje general. La distinción no implica inferioridad funcional en todos los usos.",
+    "kind": "concepto",
+    "domain": "Información y administración",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué tipos de datos puede representar cada sistema?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+        "characterRange": [
+          279331,
+          279958
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-escritura-completa",
+    "title": "Escritura completa",
+    "statement": "Sistemas que representan de manera amplia el lenguaje hablado, frente a sistemas especializados en datos restringidos. La cobertura expresiva y la eficiencia administrativa son propiedades diferentes.",
+    "kind": "concepto",
+    "domain": "Información y administración",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se comparan las capacidades lingüísticas de distintos sistemas de notación?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+        "characterRange": [
+          279381,
+          280009
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-caos-nivel-dos",
+    "title": "Caos de nivel dos",
+    "statement": "Término utilizado por Harari para sistemas en los que las previsiones publicadas pueden alterar el comportamiento que se pretende anticipar. No equivale necesariamente al caos determinista matemático.",
+    "kind": "concepto",
+    "domain": "Predicción y sistemas complejos",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo una predicción es autorrealizadora, autodestructiva o no altera el sistema?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "characterRange": [
+          599273,
+          599900
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-memetica",
+    "title": "Memética",
+    "statement": "Enfoque que modeliza la difusión cultural mediante replicación de unidades de información. Harari lo presenta como analogía evolutiva; su capacidad explicativa depende de cómo se definan, midan y transmitan las unidades.",
+    "kind": "concepto",
+    "domain": "Evolución cultural",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué predicciones comprobables separan la memética de otras teorías de transmisión cultural?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "characterRange": [
+          605485,
+          606103
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-posmodernismo-discurso",
+    "title": "Discursos y reproducción cultural en la lectura del posmodernismo",
+    "statement": "Harari aproxima la interpretación de la cultura como difusión de discursos a la memética. Es una comparación del autor y no una definición exhaustiva de todas las corrientes posmodernas.",
+    "kind": "concepto",
+    "domain": "Evolución cultural",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencias metodológicas existen entre el análisis de discursos y los modelos de selección cultural?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "characterRange": [
+          606184,
+          606807
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-suma-cero",
+    "title": "Juego de suma cero",
+    "statement": "Marco en el que las ganancias de unas partes se compensan con las pérdidas de otras. Harari lo utiliza para contrastar expectativas de riqueza fija con crecimiento económico agregado; esa caracterización histórica requiere matices.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 16 · EL CREDO CAPITALISTA",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo existe creación de valor agregado y cuándo mera transferencia de riqueza?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 16 · EL CREDO CAPITALISTA",
+        "characterRange": [
+          756601,
+          757229
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-consumismo",
+    "title": "Consumismo",
+    "statement": "Harari interpreta el aumento del consumo y la transformación de las normas de austeridad como elementos complementarios de la producción industrial. Conviene distinguir normas culturales, demanda efectiva y capacidad adquisitiva.",
+    "kind": "concepto",
+    "domain": "Economía y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo interactúan producción, demanda, publicidad, crédito e ingresos?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+        "characterRange": [
+          849257,
+          849877
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-comunidades-imaginadas",
+    "title": "Comunidades imaginadas",
+    "statement": "Colectivos cuyos miembros se reconocen como parte del mismo grupo pese a no conocerse personalmente. Harari analiza su papel en Estados y mercados; la identidad compartida no exige homogeneidad.",
+    "kind": "concepto",
+    "domain": "Identidad y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué mecanismos de comunicación, símbolos e instituciones sostienen pertenencias a gran escala?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+        "characterRange": [
+          884580,
+          885212
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-expectativas-bienestar",
+    "title": "Bienestar y expectativas subjetivas",
+    "statement": "Harari presenta la satisfacción como dependiente de la relación entre condiciones experimentadas y expectativas. Es una hipótesis sobre una dimensión del bienestar, no una explicación suficiente de todas sus causas.",
+    "kind": "tesis",
+    "domain": "Psicología y bienestar",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué medidas distinguen adaptación hedónica, expectativas, condiciones objetivas y bienestar afectivo?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "characterRange": [
+          934406,
+          935039
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-gen-egoista",
+    "title": "Teoría del gen egoísta",
+    "statement": "Perspectiva centrada en la selección de variantes genéticas que el autor utiliza para distinguir éxito reproductivo de bienestar individual. La expresión egoísta es una metáfora evolutiva, no una atribución de intención a los genes.",
+    "kind": "concepto",
+    "domain": "Evolución y bienestar",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo divergen la aptitud biológica, la conducta cooperativa y el bienestar individual?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "characterRange": [
+          962003,
+          962635
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-diseno-biologico",
+    "title": "Diseño inteligente como intervención deliberada sobre organismos",
+    "statement": "Harari emplea esta expresión para referirse a la modificación deliberada de organismos por agentes humanos. No se debe confundir con la doctrina creacionista homónima ni interpretar como desaparición de la selección natural.",
+    "kind": "concepto",
+    "domain": "Biotecnología y evolución",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo interactúan edición genética, selección y otros procesos evolutivos en organismos modificados?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "characterRange": [
+          971071,
+          971699
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
   }
 ];
  const edges=[
@@ -449,6 +977,374 @@
         "readAt": "2026-12-13",
         "role": "atribucion_textual",
         "description": "El cierre del capítulo plantea una tensión entre las ciencias de la vida y los fundamentos de las instituciones jurídicas y políticas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-9",
+    "from": "idea-f84-qa-entrecruzamiento",
+    "to": "idea-2764",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · UN ANIMAL SIN IMPORTANCIA",
+        "characterRange": [
+          27845,
+          28482
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-10",
+    "from": "idea-f84-qa-sustitucion",
+    "to": "idea-2764",
+    "kind": "cuestiona",
+    "note": "Delimita los supuestos o alcance de las formulaciones; no demuestra una incompatibilidad universal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · UN ANIMAL SIN IMPORTANCIA",
+        "characterRange": [
+          28380,
+          29014
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-11",
+    "from": "idea-f84-qa-chismorreo",
+    "to": "idea-2767",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · EL ÁRBOL DEL SABER",
+        "characterRange": [
+          46940,
+          47571
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-12",
+    "from": "idea-f84-qa-trampa-lujo",
+    "to": "idea-2791",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+        "characterRange": [
+          200533,
+          201158
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-13",
+    "from": "idea-f84-qa-orden-imaginado",
+    "to": "idea-2797",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+        "characterRange": [
+          254994,
+          255634
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-14",
+    "from": "idea-f84-qa-escritura-parcial",
+    "to": "idea-2798",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+        "characterRange": [
+          279331,
+          279958
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-15",
+    "from": "idea-f84-qa-escritura-completa",
+    "to": "idea-f84-qa-escritura-parcial",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+        "characterRange": [
+          279381,
+          280009
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-16",
+    "from": "idea-f84-qa-caos-nivel-dos",
+    "to": "idea-2828",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "characterRange": [
+          599273,
+          599900
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-17",
+    "from": "idea-f84-qa-memetica",
+    "to": "idea-2829",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "characterRange": [
+          605485,
+          606103
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-18",
+    "from": "idea-f84-qa-posmodernismo-discurso",
+    "to": "idea-f84-qa-memetica",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "characterRange": [
+          606184,
+          606807
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-19",
+    "from": "idea-f84-qa-suma-cero",
+    "to": "idea-2843",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 16 · EL CREDO CAPITALISTA",
+        "characterRange": [
+          756601,
+          757229
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-20",
+    "from": "idea-f84-qa-consumismo",
+    "to": "idea-2851",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+        "characterRange": [
+          849257,
+          849877
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-21",
+    "from": "idea-f84-qa-comunidades-imaginadas",
+    "to": "idea-2855",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+        "characterRange": [
+          884580,
+          885212
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-22",
+    "from": "idea-f84-qa-expectativas-bienestar",
+    "to": "idea-2858",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "characterRange": [
+          934406,
+          935039
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-23",
+    "from": "idea-f84-qa-gen-egoista",
+    "to": "idea-2862",
+    "kind": "cuestiona",
+    "note": "Delimita los supuestos o alcance de las formulaciones; no demuestra una incompatibilidad universal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "characterRange": [
+          962003,
+          962635
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-24",
+    "from": "idea-f84-qa-diseno-biologico",
+    "to": "idea-2864",
+    "kind": "precisa",
+    "note": "Explicita un término o mecanismo del argumento. La conexión es conceptual y no una prueba empírica.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "characterRange": [
+          971071,
+          971699
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
         "verifiedFromCanonical": true,
         "speaker": "Yuval Noah Harari"
       }

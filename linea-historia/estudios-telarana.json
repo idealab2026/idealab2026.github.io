@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-13",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -19622,7 +19622,7 @@
     },
     {
       "id": "study-libro-sapiens-automoviles-peugeot",
-      "y": 1896.0,
+      "y": 1896,
       "t": "Creación de la Société Anonyme des Automobiles Peugeot",
       "c": "Acontecimientos",
       "d": "La historia corporativa de Peugeot remonta la creación de la sociedad automovilística a 1896, con participación de Armand Peugeot. El capítulo 2 usa la empresa para explicar la personalidad jurídica.",
@@ -21953,7 +21953,7 @@
     },
     {
       "id": "study-libro-libertad-igualdad-incorporacion-grecia-zona-euro",
-      "y": 2001.0,
+      "y": 2001,
       "t": "Grecia se incorpora a la zona del euro",
       "c": "Acontecimientos",
       "d": "Grecia adoptó el euro el 1 de enero de 2001 y se convirtió en el duodécimo miembro de la zona monetaria. El Banco de Grecia pasó a formar parte del Eurosistema.",
@@ -23860,6 +23860,171 @@
         ],
         "bookSourceId": "libro-la-ola-que-viene",
         "methodologicalLimits": "El evento usa precisión anual. Los documentos distinguen la figura mítica de Ned Ludd de los participantes históricos."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-san-bartolome-1572",
+      "y": 1572,
+      "t": "Matanza de San Bartolomé",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "En 1572 se produjo una matanza de protestantes en el contexto de las guerras de religión francesas. Los archivos nacionales franceses documentan el acontecimiento y su contexto. Harari lo emplea como ejemplo de conflicto dentro de una tradición religiosa.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "FRA"
+      ],
+      "canonicalEventId": "h-QJ21",
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1572",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Archives nationales de France · La Saint-Barthélemy",
+          "url": "https://www.archives-nationales.culture.gouv.fr/archives-la-loupe/la-saint-barthelemy-une-nuit-de-violence-racontee-par-les-archives"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-matanza-de-san-bartolome",
+          "libro-sapiens-giorgio-vasari"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se concilia con el registro histórico previo; el año es suficiente para la referencia. La representación artística de Vasari es posterior al acontecimiento y no implica participación en él."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-fondo-viudas-escocia-1744",
+      "y": 1744,
+      "t": "Establecimiento del fondo escocés de previsión de viudas e hijos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "En 1744 se estableció un fondo para familias de ministros escoceses y profesores universitarios. Los cálculos de contribuciones y prestaciones constituyen un episodio documentado de la historia actuarial.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "GBR"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1744",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "J. B. Dow · Transactions of the Faculty of Actuaries",
+          "url": "https://doi.org/10.1017/S0071368600005206"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-fondo-viudas-escocia",
+          "libro-sapiens-alexander-webster",
+          "libro-sapiens-robert-wallace",
+          "libro-sapiens-colin-maclaurin"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde al establecimiento del fondo, no al origen de la probabilidad ni de todos los seguros de vida. No se adopta sin revisión cada cifra económica del relato."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-burbuja-mississippi-1720",
+      "y": 1720,
+      "t": "Colapso de la burbuja del Mississippi",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "En 1720 se deterioró el sistema financiero asociado a John Law y descendió el valor de las acciones de la Compañía del Mississippi. El episodio se documenta como una crisis de financiación, confianza y valoración.",
+      "g": [
+        "Europa",
+        "América"
+      ],
+      "p": [
+        "FRA",
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1720",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Mississippi Department of Archives and History · John Law and the Mississippi Bubble",
+          "url": "https://www.mshistorynow.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-burbuja-mississippi",
+          "libro-sapiens-john-law",
+          "libro-sapiens-compania-del-mississippi"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El hito usa precisión anual porque el deterioro se produjo en varias fases. No se deduce una causalidad económica única ni se reproducen cifras controvertidas sin contrastarlas."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-nankin-1842",
+      "y": 1842,
+      "t": "Tratado de Nankín y cesión de la isla de Hong Kong",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "El Tratado de Nankín puso fin a la primera guerra del Opio en 1842 y transfirió la isla de Hong Kong a Gran Bretaña. El acuerdo estableció además obligaciones comerciales y económicas para China.",
+      "g": [
+        "Asia",
+        "Europa"
+      ],
+      "p": [
+        "CHN",
+        "GBR"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1842",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "The National Archives · Hong Kong and the Opium Wars",
+          "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/hong-kong-and-the-opium-wars/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-primera-guerra-opio",
+          "libro-sapiens-hong-kong"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha el acuerdo de 1842. No se confunde la cesión inicial de la isla con las ampliaciones territoriales posteriores."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-hong-kong-1997",
+      "y": 1997.495890410959,
+      "t": "Devolución de Hong Kong a la soberanía china",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "El 1 de julio de 1997 se produjo la transferencia de soberanía de Hong Kong del Reino Unido a China, al término del período de arrendamiento de los Nuevos Territorios. Los archivos británicos documentan la transferencia.",
+      "g": [
+        "Asia",
+        "Europa"
+      ],
+      "p": [
+        "CHN",
+        "GBR"
+      ],
+      "canonicalEventId": "a-10-13",
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1997-07-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "The National Archives · Hong Kong and the Opium Wars",
+          "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/hong-kong-and-the-opium-wars/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-hong-kong"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se enriquece el registro histórico de julio de 1997 sin duplicar la ficha. Las condiciones jurídicas del traspaso son distintas de las posteriores controversias políticas."
       }
     }
   ]

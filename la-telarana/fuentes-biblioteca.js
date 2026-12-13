@@ -2118,6 +2118,424 @@
           1003271
         ],
         "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "guillermo-ii",
+        "name": "Guillermo II",
+        "kind": "Persona",
+        "note": "Capítulo 2. Mención en la obra: Ejemplo de sucesión de regímenes alemanes.",
+        "characterRange": [
+          74972,
+          74984
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "hohenzollern",
+        "name": "Casa de Hohenzollern",
+        "kind": "Dinastía",
+        "note": "Capítulo 2. Mención en la obra: Dinastía del ejemplo de cambio de régimen.",
+        "characterRange": [
+          74993,
+          75005
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "tercer-reich",
+        "name": "Tercer Reich",
+        "kind": "Estado histórico",
+        "note": "Capítulo 2. Mención en la obra: Régimen citado en la trayectoria política alemana.",
+        "characterRange": [
+          75054,
+          75066
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "anu",
+        "name": "Anu",
+        "kind": "Deidad",
+        "note": "Capítulo 6. Mención en la obra: Divinidad citada al tratar la legitimación religiosa del Código de Hammurabi.",
+        "characterRange": [
+          237127,
+          237130
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "enlil",
+        "name": "Enlil",
+        "kind": "Deidad",
+        "note": "Capítulo 6. Mención en la obra: Divinidad citada al tratar el Código de Hammurabi.",
+        "characterRange": [
+          237132,
+          237137
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "marduk",
+        "name": "Marduk",
+        "kind": "Deidad",
+        "note": "Capítulo 6. Mención en la obra: Divinidad citada al tratar el Código de Hammurabi.",
+        "characterRange": [
+          237140,
+          237146
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "george-bernard-shaw",
+        "name": "George Bernard Shaw",
+        "kind": "Persona",
+        "note": "Capítulo 8. Mención en la obra: Autor de la obra utilizada para ilustrar la clasificación social mediante el habla.",
+        "characterRange": [
+          367851,
+          367863
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "pigmalion",
+        "name": "Pigmalión",
+        "kind": "Obra",
+        "note": "Capítulo 8. Mención en la obra: Obra teatral usada como ejemplo literario de clasificación social.",
+        "characterRange": [
+          367835,
+          367845
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "henry-higgins",
+        "name": "Henry Higgins",
+        "kind": "Personaje ficticio",
+        "note": "Capítulo 8. Mención en la obra: Personaje de Pigmalión; ejemplo literario de clasificación social.",
+        "characterRange": [
+          367885,
+          367898
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "eliza-doolittle",
+        "name": "Eliza Doolittle",
+        "kind": "Personaje ficticio",
+        "note": "Capítulo 8. Mención en la obra: Personaje de Pigmalión citado en el ejemplo sobre clase social.",
+        "characterRange": [
+          367938,
+          367954
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "universidad-mississippi",
+        "name": "Universidad de Mississippi",
+        "kind": "Universidad",
+        "note": "Capítulo 8. Mención en la obra: Institución a la que solicitó ingreso Clennon King.",
+        "characterRange": [
+          384142,
+          384168
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "olimpia-macedonia",
+        "name": "Olimpia de Macedonia",
+        "kind": "Persona",
+        "note": "Capítulo 8. Mención en la obra: Reina citada al discutir roles de género; las atribuciones controvertidas requieren contraste.",
+        "characterRange": [
+          393477,
+          393499
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "valente",
+        "name": "Valente (emperador romano)",
+        "kind": "Persona",
+        "note": "Capítulo 9. Mención en la obra: Emperador romano citado en la comparación entre episodios de Eurasia y Mesoamérica.",
+        "characterRange": [
+          433299,
+          433306
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "chak-tok-ichaak",
+        "name": "Chak Tok Ich’aak",
+        "kind": "Persona",
+        "note": "Capítulo 9. Mención en la obra: Gobernante de Tikal; la naturaleza de la intervención vinculada a Teotihuacán requiere cautela.",
+        "characterRange": [
+          433396,
+          433412
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "bolsa-nueva-york",
+        "name": "Bolsa de Nueva York",
+        "kind": "Institución",
+        "note": "Capítulo 9. Mención en la obra: Ejemplo de interconexión de comunidades y actividades económicas.",
+        "characterRange": [
+          437273,
+          437292
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "sargon-acad",
+        "name": "Sargón de Acad",
+        "kind": "Persona",
+        "note": "Capítulo 11. Mención en la obra: Primer rey de la dinastía acadia según el Met; la datación de Harari no se usa como fecha definitiva.",
+        "characterRange": [
+          496272,
+          496288
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "imperio-acadio",
+        "name": "Imperio acadio",
+        "kind": "Imperio",
+        "note": "Capítulo 11. Mención en la obra: Ejemplo de organización imperial temprana.",
+        "characterRange": [
+          496254,
+          496268
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "antonino-pio",
+        "name": "Antonino Pío",
+        "kind": "Persona",
+        "note": "Capítulo 11. Mención en la obra: Emperador citado al tratar las élites imperiales romanas.",
+        "characterRange": [
+          511110,
+          511122
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "filipo-arabe",
+        "name": "Filipo el Árabe",
+        "kind": "Persona",
+        "note": "Capítulo 11. Mención en la obra: Emperador citado al tratar diversidad de origen de las élites imperiales.",
+        "characterRange": [
+          511426,
+          511441
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "heliogabalo",
+        "name": "Heliogábalo",
+        "kind": "Persona",
+        "note": "Capítulo 11. Mención en la obra: Emperador citado al tratar diversidad de procedencia en Roma.",
+        "characterRange": [
+          511330,
+          511341
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "osiris",
+        "name": "Osiris",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Divinidad egipcia citada como ejemplo de culto politeísta.",
+        "characterRange": [
+          541383,
+          541389
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "huitzilopochtli",
+        "name": "Huitzilopochtli",
+        "kind": "Deidad",
+        "note": "Capítulo 12. Mención en la obra: Divinidad azteca citada en la discusión sobre cultos locales.",
+        "characterRange": [
+          541401,
+          541416
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "revolucion-octubre",
+        "name": "Revolución de Octubre",
+        "kind": "Acontecimiento",
+        "note": "Capítulo 12. Mención en la obra: Efeméride citada en la comparación de rituales políticos y religiosos.",
+        "characterRange": [
+          573278,
+          573299
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "william-shakespeare",
+        "name": "William Shakespeare",
+        "kind": "Persona",
+        "note": "Capítulo 12. Mención en la obra: Referencia literaria en la discusión sobre cambios históricos de valores.",
+        "characterRange": [
+          578675,
+          578686
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "moliere",
+        "name": "Molière",
+        "kind": "Persona",
+        "note": "Capítulo 12. Mención en la obra: Referencia literaria en la discusión sobre cambios históricos de valores.",
+        "characterRange": [
+          578689,
+          578696
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "heinrich-schliemann",
+        "name": "Heinrich Schliemann",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Arqueólogo citado al tratar el conocimiento revisable.",
+        "characterRange": [
+          629774,
+          629793
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "max-weber",
+        "name": "Max Weber",
+        "kind": "Persona",
+        "note": "Capítulo 14. Mención en la obra: Pensador citado en el ejemplo de superación del conocimiento heredado.",
+        "characterRange": [
+          629796,
+          629805
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "universidad-edimburgo",
+        "name": "Universidad de Edimburgo",
+        "kind": "Universidad",
+        "note": "Capítulo 14. Mención en la obra: Institución de Colin Maclaurin, en el ejemplo actuarial.",
+        "characterRange": [
+          634032,
+          634056
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "iglesia-escocia",
+        "name": "Iglesia de Escocia",
+        "kind": "Institución",
+        "note": "Capítulo 14. Mención en la obra: Institución de los ministros cuyas familias motivaron el fondo.",
+        "characterRange": [
+          636850,
+          636868
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "fondo-viudas-escocia",
+        "name": "Fondo de previsión para viudas e hijos de ministros de la Iglesia de Escocia",
+        "kind": "Institución",
+        "note": "Capítulo 14. Mención en la obra: Fondo actuarial descrito para explicar el uso institucional de probabilidades.",
+        "characterRange": [
+          636780,
+          636868
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "nurhaci",
+        "name": "Nurhaci",
+        "kind": "Persona",
+        "note": "Capítulo 16. Mención en la obra: Gobernante citado al comparar financiación de la expansión imperial.",
+        "characterRange": [
+          772962,
+          772969
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "nader-shah",
+        "name": "Nader Shah",
+        "kind": "Persona",
+        "note": "Capítulo 16. Mención en la obra: Gobernante citado al comparar mecanismos de financiación imperial.",
+        "characterRange": [
+          772972,
+          772981
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "burbuja-mississippi",
+        "name": "Burbuja del Mississippi",
+        "kind": "Acontecimiento",
+        "note": "Capítulo 16. Mención en la obra: Crisis financiera estudiada como ejemplo de crédito y especulación.",
+        "characterRange": [
+          790591,
+          790614
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "primera-guerra-opio",
+        "name": "Primera guerra del Opio",
+        "kind": "Acontecimiento",
+        "note": "Capítulo 16. Mención en la obra: Conflicto citado al examinar intereses mercantiles y poder estatal.",
+        "characterRange": [
+          797221,
+          797244
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "hong-kong",
+        "name": "Hong Kong",
+        "kind": "Lugar",
+        "note": "Capítulo 16. Mención en la obra: Territorio mencionado al explicar las consecuencias de la guerra del Opio.",
+        "characterRange": [
+          798660,
+          798669
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "richard-dawkins",
+        "name": "Richard Dawkins",
+        "kind": "Persona",
+        "note": "Capítulo 19. Mención en la obra: Autor citado en la comparación de selección natural y bienestar.",
+        "characterRange": [
+          962097,
+          962104
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "universidad-duke",
+        "name": "Universidad Duke",
+        "kind": "Universidad",
+        "note": "Capítulo 20. Mención en la obra: Institución citada en experimentos de interfaces cerebro-máquina.",
+        "characterRange": [
+          993042,
+          993058
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "retina-implant",
+        "name": "Retina Implant",
+        "kind": "Empresa",
+        "note": "Capítulo 20. Mención en la obra: Empresa citada en el contexto de prótesis retinianas; no se afirma su situación actual.",
+        "characterRange": [
+          990459,
+          990474
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
       }
     ],
     "canonicalDriveReview": {
@@ -2491,6 +2909,76 @@
         "type": "Tripulación y exploración lunar compartidas",
         "source": "https://www.nasa.gov/mission/apollo-11/",
         "note": "NASA documenta la participación conjunta de Armstrong y Aldrin en Apollo 11 y su exploración de la superficie lunar en julio de 1969."
+      },
+      {
+        "a": "sargon-acad",
+        "b": "imperio-acadio",
+        "type": "Expansión y fundación dinástica",
+        "source": "https://www.metmuseum.org/de/essays/the-akkadian-period-ca-2350-2150-b-c",
+        "note": "El Met identifica a Sargón como primer rey de la dinastía acadia y documenta sus conquistas; su cronología es aproximada."
+      },
+      {
+        "a": "george-bernard-shaw",
+        "b": "pigmalion",
+        "type": "Autoría documentada",
+        "source": "https://searcharchives.bl.uk/catalog/040-002084258",
+        "note": "La British Library conserva materiales autógrafos de la obra teatral de Shaw."
+      },
+      {
+        "a": "colin-maclaurin",
+        "b": "universidad-edimburgo",
+        "type": "Cátedra de matemáticas",
+        "source": "https://ourhistory.is.ed.ac.uk/index.php/Mathematics",
+        "note": "La Universidad documenta su trayectoria docente y acceso a la cátedra en 1742."
+      },
+      {
+        "a": "alexander-webster",
+        "b": "fondo-viudas-escocia",
+        "type": "Organización del fondo actuarial",
+        "source": "https://doi.org/10.1017/S0071368600005206",
+        "note": "J. B. Dow identifica a Webster entre los responsables del fondo establecido en 1744."
+      },
+      {
+        "a": "robert-wallace",
+        "b": "fondo-viudas-escocia",
+        "type": "Diseño del fondo actuarial",
+        "source": "https://doi.org/10.1017/S0071368600005206",
+        "note": "Dow identifica a Wallace entre los responsables del establecimiento y de sus cálculos."
+      },
+      {
+        "a": "colin-maclaurin",
+        "b": "fondo-viudas-escocia",
+        "type": "Asesoramiento matemático",
+        "source": "https://doi.org/10.1017/S0071368600005206",
+        "note": "Dow documenta la intervención de Maclaurin en los cálculos actuariales."
+      },
+      {
+        "a": "iglesia-escocia",
+        "b": "fondo-viudas-escocia",
+        "type": "Beneficiarios institucionales",
+        "source": "https://doi.org/10.1017/S0071368600005206",
+        "note": "El fondo se estableció para familias de ministros y profesores universitarios escoceses."
+      },
+      {
+        "a": "john-law",
+        "b": "compania-del-mississippi",
+        "type": "Dirección y reorganización financiera",
+        "source": "https://www.loc.gov/item/2021667017/",
+        "note": "La Library of Congress documenta su papel en la empresa colonial y el sistema de crédito francés."
+      },
+      {
+        "a": "compania-del-mississippi",
+        "b": "burbuja-mississippi",
+        "type": "Crisis de valoración y financiación",
+        "source": "https://www.mshistorynow.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720",
+        "note": "El Department of Archives and History de Mississippi documenta el auge y derrumbe de las acciones."
+      },
+      {
+        "a": "primera-guerra-opio",
+        "b": "hong-kong",
+        "type": "Cesión de la isla en el acuerdo de 1842",
+        "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/hong-kong-and-the-opium-wars/",
+        "note": "The National Archives documenta la cesión de la isla de Hong Kong en 1842; las ampliaciones territoriales posteriores fueron otros actos."
       }
     ]
   },

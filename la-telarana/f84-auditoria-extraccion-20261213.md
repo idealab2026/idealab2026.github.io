@@ -91,3 +91,18 @@ Pendiente: segunda lectura semántica completa, variantes de nombres, conceptos 
 - 4 relaciones directas contrastadas añadidas (Vasari y su representación artística; Darwin y Wallace; Jefferson y la Declaración; Armstrong y Aldrin).
 - 8 ideas y 8 relaciones conceptuales añadidas en los capítulos 9 y 12, incluidos el concepto de disonancia cognitiva y la tesis cultural de Harari como nodos distintos.
 - La revisión semántica exhaustiva de los 21 apartados y la cronología siguen abiertas; los porcentajes textuales no cambian.
+
+
+## Tercera pasada: inventario nominal, conceptos explícitos y cronología (13-12-2026)
+
+- Edición cotejada: TXT institucional con SHA-256 `ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed`, 1.015.975 caracteres brutos, 21 encabezados. Se confirmó una copia redundante del capítulo 8 dentro del bloque anterior; el índice publicado ya excluía ese tramo y los nuevos localizadores se asignan al capítulo correcto. Se conserva el original.
+- Recorrido automatizado de candidatos nominales y términos explícitos por los 21 apartados, con revisión individual de los pasajes seleccionados y cotejo con las fichas anteriores. No equivale a certificar una relectura semántica de cada párrafo.
+- 38 registros adicionales de entidades: de 187 a 225. No todos representan altas netas globales por la deduplicación del grafo. Cada entrada tiene localizador y tema editorial.
+- 10 relaciones sustantivas adicionales con referencia externa: Sargón–Akkad; Shaw–Pigmalión; Maclaurin–Universidad de Edimburgo; Webster, Wallace, Maclaurin e Iglesia de Escocia–fondo de previsión; Law–Compañía del Mississippi; compañía–burbuja; primera guerra del Opio–Hong Kong.
+- 16 ideas y 16 enlaces conceptuales adicionales. Se distingue el concepto nombrado de la tesis que lo emplea, y la atribución textual de la comprobación empírica.
+- Cinco estudios cronológicos: San Bartolomé (1572, conciliado con h-QJ21), fondo escocés (1744), burbuja del Mississippi (1720), Tratado de Nankín (1842) y devolución de Hong Kong (1997, conciliado con a-10-13). No se modifica la importación histórica original.
+
+### Nuevos conceptos explícitos
+Teorías del entrecruzamiento y de la sustitución; teoría del chismorreo; trampa del lujo; orden imaginado; escritura parcial y completa; caos de nivel dos; memética; comparación del posmodernismo con la difusión cultural; juego de suma cero; consumismo; comunidades imaginadas; bienestar y expectativas; teoría del gen egoísta; diseño deliberado de organismos.
+
+**Estado:** QA semántica abierta. Los nuevos registros están localizados en los módulos públicos correspondientes. No se altera el 100 % de cobertura textual ni se utiliza como certificación de exhaustividad. Quedan la lectura semántica integral, el cotejo de variantes nominales, las demás relaciones relevantes y el inventario histórico completo.
