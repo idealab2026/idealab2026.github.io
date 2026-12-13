@@ -169,7 +169,7 @@ function mount(opts){
  function isActive(id){return selected===null||selected.has(id)}
  function renderList(){
   var sources=engine.entries(),text=norm(search.value),filtered=sources.filter(function(s){
-   return !text||norm([s.book?"Libro Biblioteca de Montecristo":s.order?"f"+s.order:"",s.title,s.creator].join(" ")).includes(text)
+   return !text||norm([s.order?"F"+String(s.order).padStart(2,"0"):"",s.title,s.creator,s.book?"Libro Biblioteca de Montecristo":""].join(" ")).includes(text)
   });
   var loaded=available(),chosen=selected===null?loaded.length:loaded.filter(function(s){return selected.has(s.id)}).length;
   button.textContent=selected===null?"Fuentes · todas":"Fuentes · "+chosen+"/"+loaded.length;
@@ -181,7 +181,8 @@ function mount(opts){
    var label=document.createElement("label");label.className="source-filter-row"+(source.available?"":" unavailable");
    var checkbox=document.createElement("input");checkbox.type="checkbox";checkbox.value=source.id;
    checkbox.checked=source.available&&isActive(source.id);checkbox.disabled=!source.available;
-   checkbox.setAttribute("aria-label",(source.book?"Libro":source.order?"Fuente "+source.order:"Contexto")+": "+source.title);
+   var number=source.order?"F"+String(source.order).padStart(2,"0"):"";
+   checkbox.setAttribute("aria-label",(number||"Contexto")+": "+source.title);
    checkbox.addEventListener("change",function(){
     if(selected===null)selected=new Set(available().map(function(x){return x.id}));
     if(this.checked)selected.add(source.id);else selected.delete(source.id);
@@ -191,7 +192,7 @@ function mount(opts){
    });
    var caption=document.createElement("span");caption.className="source-filter-description";
    var titleLine=document.createElement("div");titleLine.className="source-filter-title-line";
-   var title=document.createElement("strong");title.textContent=(source.book?"Libro · ":source.order?"F"+String(source.order).padStart(2,"0")+" · ":"")+source.title;
+   var title=document.createElement("strong");title.textContent=(number?number+" · ":"")+source.title;
    var percent=document.createElement("span");percent.className="source-filter-percent";
    percent.textContent=Number.isFinite(source.progress?.textCoverage)?source.progress.textCoverage+" % analizado":"Sin medir";
    percent.title="Cobertura textual medida. No indica veracidad ni cierre audiovisual.";

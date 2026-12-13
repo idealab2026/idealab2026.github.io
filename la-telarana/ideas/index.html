@@ -712,7 +712,7 @@ body.graph-expanded{overflow:hidden}
 <script src="../local-relations-2d.js?v=20261208-ideas-local"></script>
 <script src="../source-catalog-public.js"></script>
 <script src="../biblioteca-capitulos.js?v=2"></script>
-<script src="../fuentes-biblioteca.js?v=5"></script>
+<script src="../fuentes-biblioteca.js?v=6"></script>
 <script src="./data.js?v=20261213-sapiens-21"></script>
 <script>
 (function(){
@@ -730,8 +730,8 @@ var representationLabels={orb:"Mapa conceptual 3D",cloud:"Nube conceptual 3D",ga
 var search=document.getElementById("search"),kind=document.getElementById("kind"),focus=document.getElementById("focus"),list=document.getElementById("gallery");
 var state={selected:null,search:"",kind:"all",source:"all",theme:"all",focus:false};
 var catalog=(window.IDEA_TELARANA_PUBLIC_SOURCES||[]).concat(bibliography),progress=data.sourceProgress||{},sourceFilter=document.getElementById("source-filter");
-var sourceId=function(s){return s.book?s.id:"F"+String(s.order).padStart(2,"0")};
-var sourceLabel=function(s){return s.book?"Libro":sourceId(s)};
+var sourceLabel=function(s){return "F"+String(s.order).padStart(2,"0")};
+var sourceId=function(s){return s.book?s.id:sourceLabel(s)};
 var canonicalId=function(s){return s.duplicateOf?"F"+String(s.duplicateOf).padStart(2,"0"):sourceId(s)};
 var sourceById=new Map(catalog.map(function(s){return[sourceId(s),s]}));
 var NS="http://www.w3.org/2000/svg";

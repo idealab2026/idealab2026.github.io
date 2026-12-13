@@ -3,7 +3,7 @@
 "use strict";
 function norm(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
 function score(s){var v=s.progress?.textCoverage;return Number.isFinite(v)&&v>=0&&v<=100?v:null}
-function label(s){return s.book?"Libro":"F"+String(s.order).padStart(2,"0")}
+function label(s){return "F"+String(s.order).padStart(2,"0")}
 function rowsFor(sources,search,type,sort){
  var query=norm(search),shown=(sources||[]).filter(function(s){
   if(!s||s.extra)return false;

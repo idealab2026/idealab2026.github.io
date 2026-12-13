@@ -83,6 +83,9 @@ vm.runInNewContext(fs.readFileSync(root+"biblioteca-capitulos.js","utf8"),contex
 vm.runInNewContext(fs.readFileSync(root+"fuentes-biblioteca.js","utf8"),context);
 const books=context.window.IdeaLabBibliography;
 const withBooks=context.window.IdeaLabSourceFilters.createTracker(catalog,books);
+assert.deepEqual(Array.from(books,b=>b.order),[83,84,85,86,87,88,89,90,91]);
+const allNumbers=[...catalog,...books].map(source=>source.order);
+assert.equal(new Set(allNumbers).size,allNumbers.length,"La numeración es compartida y única");
 for(const book of books){
  const graph=book.entityGraph;
  withBooks.register(book.id,book.title,graph,[],[],graph.nodes,graph.edges);
@@ -110,7 +113,10 @@ const booksType=new Elem("select");
 booksType.value="Libro";
 table.mount({engine:withBooks,details:new Elem("details"),body:booksBody,search:new Elem("input"),
  type:booksType,sort:new Elem("select"),count:new Elem("p")});
-const bookDisclosure=booksBody.children.find(row=>row.children[1].children[0].children[0].textContent===sapiens.title).children[1].children[0];
+assert.deepEqual(booksBody.children.map(row=>row.children[0].textContent),["F83","F84","F85","F86","F87","F88","F89","F90","F91"]);
+assert(booksBody.children.every(row=>row.children[3].textContent==="Libro"));
+assert.equal(table.rowsFor(withBooks.entries(),"F84","todas","order-asc")[0].id,sapiens.id);
+const bookDisclosure=booksBody.children.find(row=>row.children[0].textContent==="F84").children[1].children[0];
 assert.equal(bookDisclosure.tagName,"details");
 assert.equal(bookDisclosure.children[0].tagName,"summary");
 assert.equal(bookDisclosure.children[1].children[0].children[1].textContent,"100 %");
