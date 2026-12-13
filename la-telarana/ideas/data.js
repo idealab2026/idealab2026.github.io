@@ -39400,6 +39400,1176 @@ window.IDEALAB_IDEAS_GRAPH = {
           "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
         }
       ]
+    },
+    {
+      "id": "idea-0711",
+      "title": "Encuadre inicial de un incidente y umbral para atribuir una operación",
+      "statement": "El programa caracteriza lo ocurrido en Ceuta como resultado de una operación organizada. El encuadre del presentador es una hipótesis sobre hechos que exige distinguir incidentes observados, decisiones acreditadas y responsabilidades atribuidas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños",
+        "location": "00:03:57–00:05:21",
+        "exactQuote": false
+      },
+      "inquiry": "Definir el hecho concreto, reconstruir su cronología y exigir pruebas independientes de planificación antes de atribuirla.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:03:57–00:05:21",
+          "segmentRange": [
+            76,
+            114
+          ],
+          "speaker": "Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0712",
+      "title": "Cooperación para un centro y sede de un mando internacional",
+      "statement": "El programa vincula el centro AMTEC con una supuesta centralización del mando de AFRICOM. El comunicado institucional documenta el memorando entre Marruecos y el mando estadounidense para desarrollar el centro, firmado en la sede de AFRICOM en Stuttgart.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:06:48–00:09:18",
+        "exactQuote": false
+      },
+      "inquiry": "Separar en la documentación firmantes, sede del mando, funciones del centro y alcance de cualquier participación de terceros.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:06:48–00:09:18",
+          "segmentRange": [
+            156,
+            220
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "AFRICOM · memorando para desarrollar el centro AMTEC",
+          "url": "https://www.africom.mil/pressrelease/36748/morocco-and-africom-seek-to-establish-the-africa-multidomain-training-and-experimentation"
+        }
+      ]
+    },
+    {
+      "id": "idea-0713",
+      "title": "Presencia externa y margen negociador de un socio anfitrión",
+      "statement": "Los interlocutores interpretan la competencia entre potencias en África como fuente de poder negociador para un Estado anfitrión. La hipótesis de que esa negociación incluya concesiones sobre terceros exige documentos que conecten las dos decisiones.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:09:26–00:10:32",
+        "exactQuote": false
+      },
+      "inquiry": "Buscar acuerdos, condiciones explícitas y mecanismos de aplicación y comprobar quién tenía competencia para conceder cada término.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:09:26–00:10:32",
+          "segmentRange": [
+            225,
+            253
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0714",
+      "title": "Corredores energéticos rivales y estado de cada proyecto",
+      "statement": "La conversación compara proyectos de transporte de gas desde Nigeria. La CEDEAO describe el proyecto atlántico Nigeria–Marruecos y una posible extensión a Europa. Un proyecto anunciado, su financiación y su entrada en servicio son etapas con evidencias propias.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:10:49–00:13:29",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar promotores, acuerdos, permisos, financiación y estado de ejecución de cada corredor.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:10:49–00:13:29",
+          "segmentRange": [
+            263,
+            330
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CEDEAO · proyecto de gasoducto atlántico africano",
+          "url": "https://www.ecowas.int/joint-meeting-of-the-energy-and-hydrocarbons-ministers-of-the-ecowas-member-states-extended-to-include-morocco-and-mauritania-on-the-nigeria-morocco-african-atlantic-gas-pipeline-project/"
+        }
+      ]
+    },
+    {
+      "id": "idea-0715",
+      "title": "Interés económico regional y prueba de un nexo causal",
+      "statement": "Los interlocutores conectan varios intereses energéticos con su interpretación de las tensiones de Ceuta. La coincidencia regional permite formular la hipótesis, que requiere documentos que relacionen actores, actos y plazos.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:13:24–00:14:22",
+        "exactQuote": false
+      },
+      "inquiry": "Construir cronologías por separado y buscar correspondencia u órdenes contemporáneas que establezcan un vínculo verificable.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:13:24–00:14:22",
+          "segmentRange": [
+            329,
+            353
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0716",
+      "title": "Analogías entre aliados y predicciones de ruptura",
+      "statement": "El programa utiliza casos históricos seleccionados para anticipar la ruptura de una relación futura. Una analogía permite definir hipótesis si se exponen diferencias y se incluyen casos en que la relación se mantuvo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:14:35–00:17:30",
+        "exactQuote": false
+      },
+      "inquiry": "Registrar una predicción con plazo, umbral y ejemplos de contraste escogidos con el mismo criterio.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:14:35–00:17:30",
+          "segmentRange": [
+            360,
+            437
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0717",
+      "title": "Comparación cuantitativa entre potencias y criterios de inclusión",
+      "statement": "Los participantes discuten recuentos de intervenciones atribuidas a distintas potencias y cambian el periodo de comparación. Cifras de universos diferentes pueden producir una comparación engañosa.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:18:20–00:19:42",
+        "exactQuote": false
+      },
+      "inquiry": "Usar periodos equivalentes, una definición explícita de intervención y registros comparables que incluyan casos dudosos.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:18:20–00:19:42",
+          "segmentRange": [
+            460,
+            493
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0718",
+      "title": "Reivindicación territorial, terminología mediática y prueba documental",
+      "statement": "El programa combina palabras atribuidas a medios, declaraciones de dirigentes y explicaciones históricas. Conviene documentar cada nivel por separado, con emisores, pasajes y fecha.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:19:39–00:21:53",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar declaraciones completas, instrucciones editoriales si existen y documentos jurídicos e históricos pertinentes.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:19:39–00:21:53",
+          "segmentRange": [
+            493,
+            557
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0719",
+      "title": "Representación parlamentaria y opinión pública medida",
+      "statement": "El invitado sostiene que el conflicto que percibe en el debate parlamentario no expresa las preferencias de la población. La distancia entre posiciones de representantes y ciudadanos se puede convertir en una pregunta medible.",
+      "kind": "tesis",
+      "domain": "Instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:21:47–00:23:24",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar votaciones, programas y encuestas representativas con preguntas y periodos equivalentes.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:21:47–00:23:24",
+          "segmentRange": [
+            555,
+            597
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0720",
+      "title": "Vínculos empresariales y evidencia de influencia en decisiones públicas",
+      "statement": "El invitado presenta intereses empresariales como posible explicación de decisiones públicas. Para valorar esa hipótesis hacen falta registros diferenciados de intereses, comunicaciones, competencias y decisiones.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:24:03–00:25:31",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar declaraciones de intereses, documentos mercantiles y decisiones oficiales y exigir evidencia adicional antes de atribuir una conducta ilícita.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:24:03–00:25:31",
+          "segmentRange": [
+            612,
+            648
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0721",
+      "title": "Alertas, recuentos y atribución sin estigmatizar a una población",
+      "statement": "El programa mezcla avisos sobre movilizaciones, pronósticos y cifras sobre movimientos de personas. El análisis necesita fuentes fechadas y unidades comparables y debe distinguir decisiones de autoridades de las conductas e intenciones de personas migrantes.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:29:37–00:31:38",
+        "exactQuote": false
+      },
+      "inquiry": "Definir el hecho anunciado, el ámbito del recuento y el plazo, y contrastar con observaciones independientes.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:29:37–00:31:38",
+          "segmentRange": [
+            750,
+            801
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0722",
+      "title": "Ausencia en una reunión y capacidad diplomática",
+      "statement": "El episodio interpreta una invitación a una cumbre como indicio de influencia internacional. Para evaluar el significado de una ausencia hacen falta las reglas de participación y un conjunto de interacciones observadas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:32:11–00:34:20",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar si se trata de membresía, invitación formal o participación en una cita específica y comparar otros resultados diplomáticos.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:32:11–00:34:20",
+          "segmentRange": [
+            817,
+            878
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0723",
+      "title": "Continuidad de política y prueba de una coacción individual",
+      "statement": "Los interlocutores sugieren que decisiones similares bajo distintos líderes reflejan coacción. Una pauta de continuidad puede obedecer también a compromisos previos, preferencias compartidas o restricciones institucionales.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:34:27–00:37:03",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar esas explicaciones con registros contemporáneos y exigir evidencia directa antes de identificar a responsables o atribuir chantaje.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:34:27–00:37:03",
+          "segmentRange": [
+            882,
+            950
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0724",
+      "title": "Recuento de operaciones financieras y prueba de un conflicto de interés",
+      "statement": "El programa infiere conductas ilícitas a partir de cifras de operaciones atribuidas a un cargo público. Los registros de transacciones permiten estudiar frecuencia y fechas, y cualquier atribución de intención requiere criterios y documentos adicionales.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:38:04–00:40:45",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar el periodo, la titularidad, la naturaleza de los registros y la cronología de anuncios y transacciones.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:38:04–00:40:45",
+          "segmentRange": [
+            978,
+            1053
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0725",
+      "title": "Integración económica y cambios en la composición industrial",
+      "statement": "Los interlocutores vinculan la integración europea con el cambio de propiedad o peso de determinados sectores españoles. La coincidencia de procesos requiere comparaciones sectoriales y atención a otros cambios económicos y tecnológicos.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:43:35–00:45:56",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar series de producción y empleo, acuerdos de adhesión e historiales empresariales y contrastar sectores comparables.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:43:35–00:45:56",
+          "segmentRange": [
+            1138,
+            1198
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0726",
+      "title": "Paro registrado, afiliación y evaluación del modelo turístico",
+      "statement": "La conversación combina turismo, afiliación y variación mensual de paro registrado. Para evaluar el efecto del sector sobre el empleo se necesitan series compatibles y corrección de estacionalidad antes de atribuir cambios a un grupo.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:45:54–00:47:11",
+        "exactQuote": false
+      },
+      "inquiry": "Reconciliar definiciones y series mensuales y comparar resultados desestacionalizados por actividad.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:45:54–00:47:11",
+          "segmentRange": [
+            1198,
+            1236
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0727",
+      "title": "Interpretación de daños en imágenes satelitales",
+      "statement": "Los interlocutores comentan imágenes de Gaza durante la retransmisión. Una imagen permite identificar cambios visibles si se conoce fecha y resolución, y las atribuciones causales requieren documentación adicional.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:47:00–00:49:02",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar fechas de captura y resolución, comparar imágenes previas y posteriores y revisar evaluaciones independientes.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:47:00–00:49:02",
+          "segmentRange": [
+            1231,
+            1288
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0728",
+      "title": "Atribución de decisiones de gobierno y diversidad interna de comunidades",
+      "statement": "El programa distingue en este pasaje las críticas a decisiones gubernamentales de las atribuciones a una comunidad religiosa o nacional. Para evaluar el discurso debe observarse si identifica una decisión concreta y quién es responsable de ella.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:48:57–00:51:13",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar autoridad, actos y documentos por separado y observar cuándo el discurso salta de individuos u organismos a un colectivo.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:48:57–00:51:13",
+          "segmentRange": [
+            1286,
+            1346
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0729",
+      "title": "Estado procesal y alegaciones sobre abuso de procedimientos",
+      "statement": "Los interlocutores comentan denuncias y atribuyen intenciones a quienes las presentan. Una denuncia, su admisión y una resolución acreditan momentos distintos. La intención indebida requiere una evaluación propia.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:51:09–00:53:41",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar resoluciones públicas y separar la alegación, sus fundamentos y la decisión judicial.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:51:09–00:53:41",
+          "segmentRange": [
+            1345,
+            1416
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0730",
+      "title": "Mandato provisional y alcance de compromisos a largo plazo",
+      "statement": "La conversación cuestiona la firma de un compromiso energético de largo alcance por un gobierno que describe como provisional. La competencia formal, el procedimiento y la duración contractual son preguntas distintas.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:54:55–00:57:10",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar texto del acuerdo, autoridad firmante, requisitos de aprobación y condiciones de terminación o revisión.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:54:55–00:57:10",
+          "segmentRange": [
+            1450,
+            1512
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0731",
+      "title": "Denominaciones geográficas, anuncios y decisiones con efecto administrativo",
+      "statement": "Los participantes agrupan varias denominaciones y anuncios políticos. El grado de implementación se puede seguir por separado en actos administrativos, cartografía y prácticas de plataformas y de otras autoridades.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "00:57:26–00:59:27",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar documentos y fechas, y distinguir anuncios, órdenes vigentes y usos registrados.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "00:57:26–00:59:27",
+          "segmentRange": [
+            1520,
+            1573
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0732",
+      "title": "Nuevas instituciones y prueba de capacidad desplegada",
+      "statement": "El episodio interpreta el anuncio de una institución como señal sobre prioridades de largo plazo. Su creación puede ser un dato de planificación y la capacidad que llegue a producir depende de mandatos, financiación y resultados posteriores.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:00:00–01:02:14",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar anuncio, autorización, presupuesto, ejecución y auditorías de desempeño.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:00:00–01:02:14",
+          "segmentRange": [
+            1590,
+            1649
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0733",
+      "title": "Ausencia de imágenes públicas y prueba de ausencia de un incidente",
+      "statement": "Los interlocutores argumentan a partir de la falta de imágenes accesibles de varios incidentes. La fuerza de una evidencia negativa depende de qué observaciones cabría esperar y de qué parte de ellas podría hacerse pública.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:06:11–01:09:11",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar registros esperados, sus custodios, los límites de acceso y la existencia de verificaciones competentes.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:06:11–01:09:11",
+          "segmentRange": [
+            1758,
+            1838
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0734",
+      "title": "PIB agregado y composición sectorial del crecimiento",
+      "statement": "El programa contrapone series sectoriales a una variación agregada del PIB y formula juicios sobre su rentabilidad. Para interpretarlos hacen falta series oficiales, pesos relativos y medidas del valor añadido que puedan compararse.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:09:55–01:12:40",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar series en periodos equivalentes, distinguir índices de producción y gasto, y estimar contribuciones con sus ponderaciones.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:09:55–01:12:40",
+          "segmentRange": [
+            1858,
+            1930
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0735",
+      "title": "Declaración diplomática y cambio de posición negociadora",
+      "statement": "El invitado interpreta una frase atribuida a un dirigente como señal de un cambio de estrategia. La lectura depende de la cita completa, su traducción, el foro y su consistencia con otras declaraciones y propuestas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:13:27–01:15:31",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar texto íntegro, fecha y cambios observables en las posiciones presentadas a los interlocutores.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:13:27–01:15:31",
+          "segmentRange": [
+            1950,
+            2004
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0736",
+      "title": "Gasto de defensa y coste de oportunidad presupuestario",
+      "statement": "Los participantes sostienen que un aumento de gasto militar reduce recursos para servicios públicos. El efecto depende de incrementos de ingresos, reasignaciones, endeudamiento y decisiones de varios niveles administrativos.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:15:51–01:17:34",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar presupuestos aprobados y ejecutados por partidas y verificar el origen de la financiación y los cambios de servicio.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:15:51–01:17:34",
+          "segmentRange": [
+            2015,
+            2060
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0737",
+      "title": "Encuestas sobre problemas públicos y pronósticos de liderazgo",
+      "statement": "La conversación pasa del resultado que atribuye a una encuesta a un pronóstico sobre continuidad política. La prioridad declarada de un problema, la aprobación de un dirigente y una eventual decisión de sucesión requieren evidencias diferentes.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:17:31–01:19:46",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar cuestionario y muestra, comparar series y separar rumores de anuncios y actos oficiales.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:17:31–01:19:46",
+          "segmentRange": [
+            2060,
+            2122
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0738",
+      "title": "Anuncio político, evidencia de ejecución y calificación jurídica",
+      "statement": "El programa salta de declaraciones y contenidos mediáticos a calificaciones sobre hechos graves. El análisis debe identificar el texto original, medidas ejecutadas y pronunciamientos de autoridades competentes, evitando que el lenguaje del episodio se convierta en conclusión jurídica.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:19:33–01:21:57",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar documentos originales y distinguir propuesta, ejecución, medidas provisionales y resolución sobre el fondo.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:19:33–01:21:57",
+          "segmentRange": [
+            2114,
+            2176
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0739",
+      "title": "Contratos de comunicación y medición de sus efectos",
+      "statement": "El episodio atribuye efectos informativos a una campaña. Un expediente público FARA registra un encargo de servicios de comunicación que incluye presencia en búsquedas y conversaciones de IA. El efecto de ese encargo es una pregunta empírica distinta.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:23:18–01:24:53",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar contrato, prestaciones verificables y resultados con medidas independientes y controles de comparación.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:23:18–01:24:53",
+          "segmentRange": [
+            2214,
+            2256
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Registro FARA · contrato y alcance de los servicios",
+          "url": "https://efile.fara.gov/docs/7649-Exhibit-AB-20251226-3.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-0740",
+      "title": "Cooperación en defensa y atribución de intenciones ofensivas",
+      "statement": "El programa interpreta acuerdos bilaterales como señal de participación en una futura confrontación. La existencia de una compra o de una relación bilateral requiere un nexo independiente para sustentar esa conclusión.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:24:50–01:27:17",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar naturaleza jurídica, destinatarios y compromisos documentados de cada acuerdo y exigir evidencia directa para atribuir planes.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:24:50–01:27:17",
+          "segmentRange": [
+            2255,
+            2318
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0741",
+      "title": "Producción de contenido y evaluación del sesgo en respuestas automatizadas",
+      "statement": "El episodio atribuye un propósito a una campaña de contenidos y extrapola de ahí un efecto sobre sistemas de IA. La exposición de una fuente y la modificación medible de respuestas requieren evidencias diferentes.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:28:12–01:30:53",
+        "exactQuote": false
+      },
+      "inquiry": "Usar preguntas equivalentes, repetir consultas con controles y registrar versiones, fuentes citadas y variabilidad de resultados.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:28:12–01:30:53",
+          "segmentRange": [
+            2343,
+            2411
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0742",
+      "title": "Derecho de réplica frente a generalizaciones sobre una comunidad",
+      "statement": "El presentador relata una solicitud de réplica tras una generalización sobre una comunidad religiosa. Registrar la respuesta y la afirmación que corrige ayuda a evaluar diversidad interna sin tratar a una voz como representante de todas.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:32:51–01:36:42",
+        "exactQuote": false
+      },
+      "inquiry": "Conservar la afirmación inicial, comprobar el alcance de la corrección y facilitar al lector acceso a ambas versiones.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:32:51–01:36:42",
+          "segmentRange": [
+            2475,
+            2558
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0743",
+      "title": "Traducción simultánea y preservación de la atribución",
+      "statement": "El presentador relata una sesión con traducción automatizada multilingüe y valora su precisión. Para citar un tramo traducido conviene identificar el audio original, distinguir intervenciones y revisar términos que cambien el sentido.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:37:28–01:38:31",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar una muestra del original con la traducción, incluyendo nombres, negaciones y matices de atribución.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:37:28–01:38:31",
+          "segmentRange": [
+            2580,
+            2612
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0744",
+      "title": "Autopresentación editorial y medición de su efecto electoral",
+      "statement": "Los interlocutores interpretan una campaña atribuida a medios públicos y conjeturan su efecto sobre un partido. Para evaluar ese efecto hay que establecer qué se emitió, a qué audiencia y en qué condiciones.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:39:19–01:41:24",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar materiales originales, medir exposición y comparar cambios de intención de voto con factores concurrentes.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:39:19–01:41:24",
+          "segmentRange": [
+            2637,
+            2698
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0745",
+      "title": "Finalidad declarada de un sistema y usos efectivos de vigilancia",
+      "statement": "La discusión extrapola de declaraciones públicas sobre cámaras y datos a una finalidad general de la inversión en IA. Se puede evaluar cada sistema por funciones autorizadas, usos observados, límites y supervisión.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:42:46–01:46:29",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar contratos, normas de retención y auditorías que permitan comprobar desvíos de finalidad, con definiciones específicas de cada sistema.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:42:46–01:46:29",
+          "segmentRange": [
+            2740,
+            2840
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0746",
+      "title": "Retención editorial de una noticia sin confirmación suficiente",
+      "statement": "En el cierre, el presentador decide dejar fuera una noticia que afirma no haber confirmado. La decisión permite formular un criterio operativo para contenidos en directo con evidencia incompleta.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F16",
+        "title": "Ceuta ya es un punto sin retorno",
+        "author": "Pedro Baños y Alberto Iturralde",
+        "location": "01:46:48–01:47:43",
+        "exactQuote": false
+      },
+      "inquiry": "Dejar trazabilidad del estado de comprobación y actualizar la información cuando aparezca una fuente identificable.",
+      "evidence": [
+        {
+          "sourceId": "F16",
+          "anchor": "01:46:48–01:47:43",
+          "segmentRange": [
+            2850,
+            2873
+          ],
+          "speaker": "Pedro Baños y Alberto Iturralde",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -53586,6 +54756,330 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La combinación de financiación y acceso comercial permite evaluar condiciones y resultados en países concretos.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1529",
+      "from": "idea-0711",
+      "to": "idea-0631",
+      "kind": "relaciona",
+      "note": "Una interpretación inicial puede volverse dominante antes de que haya datos para distinguir hipótesis.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1530",
+      "from": "idea-0712",
+      "to": "idea-0711",
+      "kind": "ejemplifica",
+      "note": "Una afirmación de alcance mayor requiere comprobar qué institución adoptó qué decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1531",
+      "from": "idea-0713",
+      "to": "idea-0705",
+      "kind": "relaciona",
+      "note": "La competencia por socios puede afectar el poder de negociación de ambas partes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1532",
+      "from": "idea-0714",
+      "to": "idea-0693",
+      "kind": "precisa",
+      "note": "Para medir el efecto en la exposición a insumos importa qué ruta está disponible y con qué capacidad comercial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1533",
+      "from": "idea-0715",
+      "to": "idea-0661",
+      "kind": "ejemplifica",
+      "note": "El beneficio que alguien podría obtener de una crisis no acredita su intervención en ella.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1534",
+      "from": "idea-0716",
+      "to": "idea-0561",
+      "kind": "matiza",
+      "note": "Evaluar credibilidad de un compromiso exige más que una selección de rupturas anteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1535",
+      "from": "idea-0717",
+      "to": "idea-0007",
+      "kind": "precisa",
+      "note": "Cada cifra requiere un conjunto de casos y criterios que otra persona pueda revisar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1536",
+      "from": "idea-0718",
+      "to": "idea-0660",
+      "kind": "relaciona",
+      "note": "Comparar versiones y fuentes permite distinguir un titular de la declaración que lo originó.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1537",
+      "from": "idea-0719",
+      "to": "idea-0624",
+      "kind": "relaciona",
+      "note": "Los registros más visibles de un grupo no necesariamente describen a la población que se le asocia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1538",
+      "from": "idea-0720",
+      "to": "idea-0668",
+      "kind": "relaciona",
+      "note": "Un vínculo económico observado no acredita conocimiento ni intervención en una decisión concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1539",
+      "from": "idea-0721",
+      "to": "idea-0688",
+      "kind": "precisa",
+      "note": "Los diagnósticos sobre movilidad requieren separar mecanismos y unidades antes de atribuir causalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1540",
+      "from": "idea-0722",
+      "to": "idea-0562",
+      "kind": "relaciona",
+      "note": "Las apariencias de pertenencia o exclusión requieren comprobar categorías formales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1541",
+      "from": "idea-0723",
+      "to": "idea-0652",
+      "kind": "relaciona",
+      "note": "Una conducta observada y el motivo que se le atribuye tienen distintos umbrales de prueba.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1542",
+      "from": "idea-0724",
+      "to": "idea-0665",
+      "kind": "relaciona",
+      "note": "Las operaciones aparentemente atípicas admiten explicaciones alternativas que requieren datos de los operadores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1543",
+      "from": "idea-0725",
+      "to": "idea-0663",
+      "kind": "relaciona",
+      "note": "La secuencia documentada de decisiones permite distinguir continuidad, coincidencia y causalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1544",
+      "from": "idea-0726",
+      "to": "idea-0583",
+      "kind": "relaciona",
+      "note": "Los agregados pueden ocultar cambios de composición en los grupos medidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1545",
+      "from": "idea-0727",
+      "to": "idea-0605",
+      "kind": "relaciona",
+      "note": "Una imagen situada en el espacio requiere controles sobre procedencia y cambios observados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1546",
+      "from": "idea-0728",
+      "to": "idea-0609",
+      "kind": "relaciona",
+      "note": "La responsabilidad de quienes deciden se establece por evidencia sobre actuaciones concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1547",
+      "from": "idea-0729",
+      "to": "idea-0361",
+      "kind": "relaciona",
+      "note": "La instancia y el estado procesal condicionan lo que un expediente permite afirmar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1548",
+      "from": "idea-0730",
+      "to": "idea-0564",
+      "kind": "relaciona",
+      "note": "El acceso a una autoridad formal y la extensión de su mandato requieren comprobaciones independientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1549",
+      "from": "idea-0731",
+      "to": "idea-0718",
+      "kind": "relaciona",
+      "note": "Los términos que se atribuyen al discurso público se verifican identificando quién los empleó y dónde.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1550",
+      "from": "idea-0732",
+      "to": "idea-0581",
+      "kind": "relaciona",
+      "note": "La capacidad institucional y la capacidad productiva requieren indicadores que vayan más allá de un anuncio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1551",
+      "from": "idea-0733",
+      "to": "idea-0656",
+      "kind": "precisa",
+      "note": "Carecer de acceso público no resuelve por sí solo si un registro existe.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1552",
+      "from": "idea-0734",
+      "to": "idea-0686",
+      "kind": "relaciona",
+      "note": "El crecimiento agregado puede coexistir con cambios distributivos y sectoriales diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1553",
+      "from": "idea-0735",
+      "to": "idea-0708",
+      "kind": "precisa",
+      "note": "Antes de inferir un cambio en el curso de las negociaciones conviene separar declaraciones y compromisos efectivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1554",
+      "from": "idea-0736",
+      "to": "idea-0690",
+      "kind": "matiza",
+      "note": "El reparto de responsabilidades de defensa tiene efectos presupuestarios que deben medirse en cada país.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1555",
+      "from": "idea-0737",
+      "to": "idea-0719",
+      "kind": "precisa",
+      "note": "La opinión pública debe medirse con preguntas específicas, sin sustituirla por la conducta de los representantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1556",
+      "from": "idea-0738",
+      "to": "idea-0729",
+      "kind": "relaciona",
+      "note": "Una calificación sostenida requiere definir el tipo y el estado de la evidencia institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1557",
+      "from": "idea-0739",
+      "to": "idea-0720",
+      "kind": "ejemplifica",
+      "note": "Un contrato documenta alcance y contraprestaciones, y sus efectos deben comprobarse por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1558",
+      "from": "idea-0740",
+      "to": "idea-0715",
+      "kind": "relaciona",
+      "note": "Interés material y coincidencia regional no resuelven una imputación causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1559",
+      "from": "idea-0741",
+      "to": "idea-0739",
+      "kind": "precisa",
+      "note": "El volumen de contenido contratado no permite por sí solo cuantificar su influencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1560",
+      "from": "idea-0742",
+      "to": "idea-0310",
+      "kind": "ejemplifica",
+      "note": "La réplica ofrece una vía para corregir atribuciones colectivas imprecisas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1561",
+      "from": "idea-0743",
+      "to": "idea-0629",
+      "kind": "relaciona",
+      "note": "Una transcripción o traducción requiere cotejo para separar el error técnico de la afirmación del hablante.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1562",
+      "from": "idea-0744",
+      "to": "idea-0739",
+      "kind": "relaciona",
+      "note": "La existencia de una campaña y su eficacia son preguntas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1563",
+      "from": "idea-0745",
+      "to": "idea-0670",
+      "kind": "precisa",
+      "note": "La percepción de vigilancia y las funciones efectivamente desplegadas requieren evidencias separadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1564",
+      "from": "idea-0746",
+      "to": "idea-0660",
+      "kind": "precisa",
+      "note": "Las declaraciones tempranas pueden mantenerse aparte de las confirmaciones que se incorporen después.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -54644,6 +56138,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual completa del texto canónico: 67.320 caracteres UTF-16, 33 páginas físicas. Se documenta la estrategia declarada en noviembre de 2025. La ejecución y los resultados de cada medida requieren comprobación propia."
+    },
+    "F16": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "e366c146edcf95194d3a853f8d95f7c25d210da224bb89a14266c48717a8f454",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 2902,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "005117ff6ac5c72fc3dca1d8026649616930ff6f7a766539860fb1eb1a9548d7",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Apertura, encuadre del debate sobre Ceuta, cooperación internacional, corredores energéticos, analogías entre aliados y atribución de declaraciones."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "46d9757f06f482b8f6c86339ee2c57f71fe7d3602196a4d00d8ab9c267ab5679",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Financiación e influencia, recuentos y pronósticos sobre movilidad, pertenencia a foros, atribuciones de coacción, declaraciones financieras y composición industrial."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "7cee4d2666ddba5736afef2aaaa8d70f30e1c3e9b24e3a550f1cc9c3f519e6cb",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Datos laborales, interpretación de imágenes satelitales, responsabilidad individual, estado procesal, mandatos, anuncios políticos e indicios públicos de incidentes."
+        },
+        {
+          "start": 1800,
+          "end": 2400,
+          "sha256": "e077afef916cac353b6e57b19606b28211d53569fd5f02a7cdce6d9b004b5df7",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Evidencia negativa, composición sectorial del PIB, negociaciones, gasto público, encuestas, anuncios y documentos sobre comunicación política."
+        },
+        {
+          "start": 2400,
+          "end": 2902,
+          "sha256": "5b869c9393eb4fe1d0404272e8f6a0a9efc582b094e27dfb100d6c3f61d061cf",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Pluralidad de perspectivas, derecho de réplica, traducción automatizada, medición de campañas y vigilancia, y decisión de no difundir una noticia no confirmada."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 2902 de 2902 segmentos hasta 01:48:56. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
