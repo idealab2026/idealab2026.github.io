@@ -72,7 +72,8 @@ function mount(opts){
    if(s.duplicateOf)tr.className="sources-is-duplicate";
    tr.appendChild(el("td","sources-id",label(s)));
    var name=el("td","sources-title-cell");
-   var title=el("strong",null,s.title);name.appendChild(title);
+   if(s.book&&s.progress?.sections&&window.IdeaLabBookChapters)name.appendChild(window.IdeaLabBookChapters.render(s.title,s.progress,s.sourceUrl));
+   else name.appendChild(el("strong",null,s.title));
    if(s.duplicateOf)name.appendChild(el("small","sources-duplicate","Duplicada de F"+String(s.duplicateOf).padStart(2,"0")));
    tr.appendChild(name);
    var coverage=el("td","sources-coverage");

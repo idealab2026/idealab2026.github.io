@@ -494,6 +494,12 @@ body.graph-expanded{overflow:hidden}
 .sources-none{text-align:center;color:#b3c7d8!important;padding:28px!important}
 .sources-entity-list{margin:0;padding-inline-start:1.15em}
 .sources-entity-list li+li{margin-top:3px}
+.book-chapters summary{cursor:pointer;color:inherit;font-weight:750}
+.book-chapters summary:hover,.book-chapters summary:focus-visible{color:var(--warm)}
+.book-chapter-list{list-style:none;margin:8px 0;padding:0;max-height:15rem;overflow:auto;overscroll-behavior:contain}
+.book-chapter-list li{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:8px;padding:5px 3px;border-top:1px solid #405365}
+.book-chapter-list strong{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--warm)}
+.book-chapters .idea-source-button{display:block;margin-top:8px;text-decoration:underline}
 .sources-entity-details{margin-top:5px}
 .sources-entity-details summary{width:fit-content;color:#abd7f1;cursor:pointer;font-weight:650}
 .sources-entity-details summary:hover{text-decoration:underline;text-underline-offset:3px}
@@ -759,7 +765,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-37-contrastes-20261124.js?v=20261124-1"></script>
 <script src="./layout-seed-v2.js?v=20261109-1"></script>
 <script src="./graph-3d.js?v=20261208-espana-casos-pp1"></script>
-<script src="./source-filter.js?v=20261213-libros"></script>
+<script src="./source-filter.js?v=20261213-capitulos"></script>
 <script src="./local-relations-2d.js?v=20261208-tipos15"></script>
 <script src="./fuente-76-mario-opazo.js?v=20261206-f76-temas1"></script>
 <script src="./fuente-77-frattini-sabat.js?v=20261207-f77-2"></script>
@@ -770,8 +776,9 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-81-sanchez-jordi.js?v=20261208-electoral-f81"></script>
 <script src="./fuente-82-colau-jordi.js?v=20261208-electoral-f82"></script>
 <script src="./source-catalog-public.js?v=20261208-f78-f79"></script>
-<script src="./source-directory.js?v=20261213-libros"></script>
-<script src="./fuentes-biblioteca.js?v=1"></script>
+<script src="./source-directory.js?v=20261213-capitulos"></script>
+<script src="./biblioteca-capitulos.js?v=1"></script>
+<script src="./fuentes-biblioteca.js?v=2"></script>
 <script src="./rankings.js?v=20261113-rankings-1"></script>
 <script>
 (function(){
@@ -1664,7 +1671,7 @@ async function hydrateTimelineConnections(){
   if(!response.ok)return;
   var doc=await response.json();
   var historical=Array.isArray(doc.items)?doc.items.filter(function(e){
-   return e&&/^study-(?:v\d+|vf\d+|f\d+|twp253)-[a-z0-9-]+$/.test(e.id||"")&&
+   return e&&/^study-(?:v\d+|vf\d+|f\d+|twp253|libro)-[a-z0-9-]+$/.test(e.id||"")&&
     e.investigation&&(e.investigation.status==="hecho_documentado"||(e.investigation.status==="hecho_documentado_por_prensa"&&e.investigation.sourceOrder===6))&&
     Array.isArray(e.investigation.relatedTelarana);
   }):[];

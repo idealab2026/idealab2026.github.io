@@ -463,6 +463,7 @@ jobs:
           cp la-telarana/source-filter.js dist/la-telarana/source-filter.js
           cp la-telarana/source-directory.js dist/la-telarana/source-directory.js
           cp la-telarana/fuentes-biblioteca.js dist/la-telarana/fuentes-biblioteca.js
+          cp la-telarana/biblioteca-capitulos.js dist/la-telarana/biblioteca-capitulos.js
           test -s dist/la-telarana/fuentes-biblioteca.js
           cp la-telarana/rankings.js dist/la-telarana/rankings.js
           cp biblioteca-montecristo/app.js biblioteca-montecristo/central-infographics.js biblioteca-montecristo/central-metadata.js biblioteca-montecristo/styles.css biblioteca-montecristo/catalogo.json dist/biblioteca-montecristo/

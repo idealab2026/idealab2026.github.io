@@ -19536,6 +19536,117 @@
         ],
         "methodologicalLimits": "Hito contrastado por una fuente documental independiente. No avala juicios políticos, predicciones ni acusaciones del podcast."
       }
+    },
+    {
+      "id": "study-libro-sapiens-genoma-neandertal",
+      "y": 2010.345205479452,
+      "t": "Publicación del borrador del genoma neandertal",
+      "c": "Acontecimientos",
+      "d": "Science publicó el borrador que comparó el genoma neandertal con los de humanos actuales y aportó evidencia de flujo genético. El trabajo figura en el capítulo 1.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2010-05-07",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Green et al. · Science, 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20448178/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-neandertales"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde a la publicación científica. El intercambio genético ocurrió en la prehistoria."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-genoma-denisova",
+      "y": 2010.972602739726,
+      "t": "Publicación del estudio genómico de Denisova",
+      "c": "Acontecimientos",
+      "d": "Nature publicó el análisis de ADN extraído de una falange de la cueva de Denisova. El estudio identificó un linaje arcaico y halló ascendencia denisovana en las poblaciones de Melanesia examinadas.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2010-12-22",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Reich et al. · Nature, 2010",
+          "url": "https://www.nature.com/articles/nature09710"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-denisovanos",
+          "libro-sapiens-denisova"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde al artículo. La ascendencia se estimó para las muestras de ese estudio."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-revision-flores",
+      "y": 2016.2431693989072,
+      "t": "Revisión de la cronología de Homo floresiensis",
+      "c": "Acontecimientos",
+      "d": "Sutikna y sus colaboradores publicaron la revisión estratigráfica de Liang Bua. Situaron los restos óseos entre hace aproximadamente 100.000 y 60.000 años, y los útiles atribuidos entre aproximadamente 190.000 y 50.000 años.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2016-03-30",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Sutikna et al. · Nature, 2016",
+          "url": "https://www.nature.com/articles/nature17179"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-floresiensis",
+          "libro-sapiens-flores"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Es un contraste posterior a la edición original. La datación del yacimiento no fija la fecha de extinción."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-automoviles-peugeot",
+      "y": 1896.0,
+      "t": "Creación de la Société Anonyme des Automobiles Peugeot",
+      "c": "Acontecimientos",
+      "d": "La historia corporativa de Peugeot remonta la creación de la sociedad automovilística a 1896, con participación de Armand Peugeot. El capítulo 2 usa la empresa para explicar la personalidad jurídica.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1896",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Historia de Peugeot · Archivo de la marca",
+          "url": "https://www.peugeot.fr/marque/aventure-familiale.html"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-armand-peugeot",
+          "libro-sapiens-peugeot"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La ficha documenta la creación de la sociedad de 1896. La analogía institucional es una interpretación del libro."
+      }
     }
   ]
 }

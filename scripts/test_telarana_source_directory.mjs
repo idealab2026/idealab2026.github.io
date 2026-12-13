@@ -79,6 +79,7 @@ const dp=dynamic.entries()[0].progress;assert.equal(dp.references,2);assert.equa
 dynamic.register("f67","test",{nodes:[n1,n2],edges:[e1]},["n1","n2"],["e1"],[n1,n2],[e1]);
 assert.equal(dynamic.entries()[0].progress.score,dp.score);
 assert.equal(rows.length,82);
+vm.runInNewContext(fs.readFileSync(root+"biblioteca-capitulos.js","utf8"),context);
 vm.runInNewContext(fs.readFileSync(root+"fuentes-biblioteca.js","utf8"),context);
 const books=context.window.IdeaLabBibliography;
 const withBooks=context.window.IdeaLabSourceFilters.createTracker(catalog,books);
@@ -89,6 +90,27 @@ for(const book of books){
  assert(entry.available&&!entry.extra&&entry.book&&entry.progress.textCoverage>0);
  assert(withBooks.filter(graph.nodes,graph.edges,new Set([book.id])).edges.some(e=>e.type==="Autoría"));
 }
+const chapters=context.window.IdeaLabBookChapters;
+const sapiens=books.find(book=>book.slug==="sapiens");
+assert.equal(books.reduce((count,book)=>count+book.progress.sections.length,0),220);
+assert(books.every(book=>new Set(book.progress.sections.map(section=>section.title)).size===book.progress.sections.length));
+assert.equal(sapiens.progress.sections.length,21);
+assert.deepEqual(Array.from(sapiens.progress.sections.slice(0,3),chapter=>chapter.percent),[100,100,0]);
+assert.equal(sapiens.progress.reviewedUnits,sapiens.progress.sections[0].total+sapiens.progress.sections[1].total);
+const firstBatch={...sapiens.canonicalDriveReview,batches:sapiens.canonicalDriveReview.batches.slice(0,1)};
+assert.equal(chapters.measure(sapiens.slug,firstBatch).sections[1].percent,0);
+assert.equal(chapters.measure(sapiens.slug,{...firstBatch,sha256:"different edition"}),null);
+assert.equal(books.reduce((count,book)=>count+book.progress.supplementalSections,0),3);
+const booksBody=new Elem("tbody");
+const booksType=new Elem("select");
+booksType.value="Libro";
+table.mount({engine:withBooks,details:new Elem("details"),body:booksBody,search:new Elem("input"),
+ type:booksType,sort:new Elem("select"),count:new Elem("p")});
+const bookDisclosure=booksBody.children.find(row=>row.children[1].children[0].children[0].textContent===sapiens.title).children[1].children[0];
+assert.equal(bookDisclosure.tagName,"details");
+assert.equal(bookDisclosure.children[0].tagName,"summary");
+assert.equal(bookDisclosure.children[1].children[0].children[1].textContent,"100 %");
+assert.equal(bookDisclosure.children[2].href,sapiens.sourceUrl);
 assert.equal(table.rowsFor(withBooks.entries(),"Biblioteca de Montecristo","Libro","order-asc").length,9);
 assert.equal(table.rowsFor(rows,"","","order-asc").length,82);
 assert.equal(table.rowsFor(rows,"Frattini","todas","order-asc").some(s=>s.order===69),true);

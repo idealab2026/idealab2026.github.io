@@ -70,6 +70,166 @@
         "name": "Homo sapiens",
         "kind": "Especie",
         "note": "Harari presenta la formación de culturas como parte de su relato sobre la especie."
+      },
+      {
+        "id": "genero-homo",
+        "name": "Género Homo",
+        "kind": "Género biológico",
+        "note": "Capítulo 1 · Un animal sin importancia. Agrupa las especies humanas que Harari distingue de la especie Homo sapiens.",
+        "characterRange": [
+          10601,
+          10684
+        ]
+      },
+      {
+        "id": "australopithecus",
+        "name": "Australopithecus",
+        "kind": "Género biológico",
+        "note": "Capítulo 1 · Un animal sin importancia. El autor lo sitúa antes de la emergencia de Homo, sin identificar un ancestro individual de todas las ramas.",
+        "characterRange": [
+          6833,
+          7624
+        ]
+      },
+      {
+        "id": "neandertales",
+        "name": "Homo neanderthalensis",
+        "kind": "Especie",
+        "note": "Capítulo 1 · Un animal sin importancia. Harari presenta a los neandertales como una población humana arcaica de Eurasia occidental.",
+        "characterRange": [
+          7601,
+          7719
+        ]
+      },
+      {
+        "id": "erectus",
+        "name": "Homo erectus",
+        "kind": "Especie",
+        "note": "Capítulo 1 · Un animal sin importancia. El capítulo lo presenta como un ejemplo de expansión y persistencia de una rama humana en Asia.",
+        "characterRange": [
+          7849,
+          8369
+        ]
+      },
+      {
+        "id": "floresiensis",
+        "name": "Homo floresiensis",
+        "kind": "Especie",
+        "note": "Capítulo 1 · Un animal sin importancia. El capítulo describe su pequeño tamaño corporal. La fecha de desaparición que usa requiere revisión a la luz de la nueva estratigrafía.",
+        "characterRange": [
+          9136,
+          9582
+        ]
+      },
+      {
+        "id": "flores",
+        "name": "Isla de Flores",
+        "kind": "Isla",
+        "note": "Capítulo 1 · Un animal sin importancia. Harari usa el caso de Flores para ilustrar la evolución en ambientes insulares.",
+        "characterRange": [
+          8438,
+          9582
+        ]
+      },
+      {
+        "id": "denisovanos",
+        "name": "Denisovanos",
+        "kind": "Población humana arcaica",
+        "note": "Capítulo 1 · Un animal sin importancia. Harari recoge la identificación genética de esta población y la evidencia de ascendencia denisovana en poblaciones modernas.",
+        "characterRange": [
+          31751,
+          32052
+        ]
+      },
+      {
+        "id": "denisova",
+        "name": "Cueva de Denisova",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 1 · Un animal sin importancia. El capítulo menciona la procedencia de la falange usada para identificar el linaje denisovano.",
+        "characterRange": [
+          9584,
+          10029
+        ]
+      },
+      {
+        "id": "uso-del-fuego",
+        "name": "Uso controlado del fuego",
+        "kind": "Técnica",
+        "note": "Capítulo 1 · Un animal sin importancia. Harari distingue el uso ocasional del uso habitual y propone la cocción como una de sus consecuencias.",
+        "characterRange": [
+          21978,
+          22956
+        ]
+      },
+      {
+        "id": "hombre-leon",
+        "name": "Hombre león de Stadel",
+        "kind": "Artefacto",
+        "note": "Capítulo 2 · El árbol del saber. Escultura de marfil con rasgos humanos y felinos. La interpretación del objeto como religioso se formula como posibilidad.",
+        "characterRange": [
+          41869,
+          42241
+        ]
+      },
+      {
+        "id": "stadel",
+        "name": "Cueva de Stadel",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 2 · El árbol del saber. Harari sitúa en esta cueva el hallazgo de la escultura de marfil.",
+        "characterRange": [
+          41957,
+          42241
+        ]
+      },
+      {
+        "id": "armand-peugeot",
+        "name": "Armand Peugeot",
+        "kind": "Persona",
+        "note": "Capítulo 2 · El árbol del saber. Su papel en la constitución de la automovilística sirve de ejemplo para la personalidad jurídica.",
+        "characterRange": [
+          67460,
+          67917
+        ]
+      },
+      {
+        "id": "peugeot",
+        "name": "Peugeot",
+        "kind": "Empresa",
+        "note": "Capítulo 2 · El árbol del saber. La empresa sirve de ejemplo de una persona jurídica que se distingue de sus empleados y de su patrimonio físico.",
+        "characterRange": [
+          60515,
+          60606
+        ]
+      },
+      {
+        "id": "nueva-irlanda",
+        "name": "Nueva Irlanda",
+        "kind": "Isla",
+        "note": "Capítulo 2 · El árbol del saber. El autor menciona el uso de obsidiana en la isla para discutir el transporte interinsular.",
+        "characterRange": [
+          77730,
+          78308
+        ]
+      },
+      {
+        "id": "nueva-bretana",
+        "name": "Nueva Bretaña",
+        "kind": "Isla",
+        "note": "Capítulo 2 · El árbol del saber. El capítulo presenta yacimientos de esta isla como procedencia de obsidiana hallada en Nueva Irlanda.",
+        "characterRange": [
+          78085,
+          78308
+        ]
+      },
+      {
+        "id": "obsidiana",
+        "name": "Obsidiana",
+        "kind": "Material",
+        "note": "Capítulo 2 · El árbol del saber. Harari distingue de forma implícita el origen geológico del material de la interpretación del traslado como comercio.",
+        "characterRange": [
+          77800,
+          78308
+        ]
       }
     ],
     "canonicalDriveReview": {
@@ -88,9 +248,69 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Primera extracción de entidades y atribuciones del pasaje: Capítulo 1, «Un animal sin importancia»."
+        },
+        {
+          "start": 2050,
+          "end": 39070,
+          "sha256": "3a02382ed8d6771857c48cb1be51897b3ae9b60be0df68b131ade364dd86228d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
+          "findings": "Taxonomía y coexistencia de especies, yacimientos, contraste de fechas y procedencia paleogenómica."
+        },
+        {
+          "start": 39070,
+          "end": 87703,
+          "sha256": "1e60ae53550bf7db2c7974ff49d369852fbd93398d01441427b68b85e1fe114d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
+          "findings": "Entidades arqueológicas y empresariales, menciones y relaciones verificadas."
         }
       ]
-    }
+    },
+    "relationships": [
+      {
+        "a": "neandertales",
+        "b": "homo-sapiens",
+        "type": "Flujo genético",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/20448178/",
+        "note": "El borrador genómico publicado en 2010 aportó evidencia de intercambio genético entre neandertales y ancestros de poblaciones humanas modernas. Los porcentajes dependen de la muestra y del método."
+      },
+      {
+        "a": "denisovanos",
+        "b": "homo-sapiens",
+        "type": "Flujo genético",
+        "source": "https://www.nature.com/articles/nature09710",
+        "note": "La comparación paleogenómica encontró ascendencia denisovana en las muestras modernas de Melanesia examinadas. El resultado documenta intercambio genético con antepasados de esas poblaciones."
+      },
+      {
+        "a": "denisovanos",
+        "b": "denisova",
+        "type": "Procedencia del hallazgo",
+        "source": "https://www.nature.com/articles/nature09710",
+        "note": "La identificación del linaje se basó en una falange procedente de la Cueva de Denisova."
+      },
+      {
+        "a": "floresiensis",
+        "b": "flores",
+        "type": "Restos fósiles documentados",
+        "source": "https://www.nature.com/articles/nature17179",
+        "note": "La revisión de Liang Bua situó los restos esqueléticos de Homo floresiensis entre hace aproximadamente 100.000 y 60.000 años. Los útiles atribuidos llegan aproximadamente a 50.000 años y no fijan por sí solos el momento de extinción."
+      },
+      {
+        "a": "hombre-leon",
+        "b": "stadel",
+        "type": "Lugar del hallazgo",
+        "source": "https://www.urmu.de/welterbe/fundstellen/hohlenstein",
+        "note": "El museo de prehistoria de Blaubeuren documenta el hallazgo de la escultura en Stadel y sitúa su talla hace unos 40.000 años. Su función o interpretación ritual sigue abierta."
+      },
+      {
+        "a": "armand-peugeot",
+        "b": "peugeot",
+        "type": "Constitución empresarial",
+        "source": "https://www.peugeot.fr/marque/aventure-familiale.html",
+        "note": "La historia oficial de la marca sitúa en 1896 la creación de la Société Anonyme des Automobiles et Cycles Peugeot con participación de Armand Peugeot."
+      }
+    ]
   },
   {
     "slug": "esto-no-existe",
@@ -186,7 +406,9 @@
       "date": "1516-12",
       "precision": "mes",
       "canonicalEventId": "l-39",
-      "duplicateEventIds": ["h-QA26"],
+      "duplicateEventIds": [
+        "h-QA26"
+      ],
       "label": "KU Leuven Bibliotheken",
       "url": "https://bib.kuleuven.be/bijzondere-collecties/tentoonstellingen/utopia-more",
       "countries": [
@@ -417,7 +639,7 @@
   const sourceUrl = base + "/biblioteca-montecristo/?libro=" + slug;
   const authorId = "autor-" + slug;
   const reviewedUnits = review.batches.at(-1).end;
-  const progress = {
+  const progress = global.IdeaLabBookChapters?.measure(slug, review) || {
    reviewedUnits, totalUnits: review.totalUnits,
    textCoverage: Math.round(10000 * reviewedUnits / review.totalUnits) / 100,
    supplementalSections: book.supplementalSections||0
@@ -438,6 +660,9 @@
     }, ...mentions.map((entity) => ({
      id: entity.id + "-mencion", a: id, b: entity.id, type: "Mención en la obra", confidence: "documentado",
      note: entity.note, source: sourceUrl, claimStatus: "mencion_en_obra"
+    })), ...(book.relationships||[]).map((relation) => ({
+     ...relation, id: id + "-" + relation.a + "-" + relation.b, a: id + "-" + relation.a, b: id + "-" + relation.b,
+     confidence: "documentado", claimStatus: "hecho_verificado_independiente"
     }))]
    },
    timeline: {
