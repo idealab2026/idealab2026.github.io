@@ -22286,6 +22286,116 @@
         "bookSourceId": "libro-libertad-igualdad",
         "methodologicalLimits": "El hito identifica la entrada en vigor del tratado. Los resultados de las contribuciones nacionales se examinan por separado."
       }
+    },
+    {
+      "id": "study-libro-utopia-blackheath",
+      "y": 1497.4575342465753,
+      "t": "Derrota de la rebelión de Cornualles en Blackheath",
+      "c": "Acontecimientos",
+      "d": "Las fuerzas de Enrique VII derrotaron a los rebeldes de Cornualles en Blackheath, al sureste de Londres. La referencia a Cornualles en el libro primero introduce la discusión sobre los veteranos y la pérdida de sustento.",
+      "s": "Biblioteca de Montecristo · Utopía · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1497-06-17",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=utopia",
+        "confirmedBy": {
+          "label": "Historical Association · The Cornish Rising of 1497",
+          "url": "https://www.history.org.uk/files/download/498/1204285703/1497_cornwall.pdf"
+        },
+        "relatedTelarana": [
+          "libro-utopia",
+          "libro-utopia-cornualles"
+        ],
+        "bookSourceId": "libro-utopia",
+        "methodologicalLimits": "La fecha corresponde a la batalla real. El banquete y la intervención de Hitlodeo forman parte de un diálogo literario."
+      }
+    },
+    {
+      "id": "study-libro-utopia-cosmographiae-introductio",
+      "y": 1507,
+      "t": "Se imprime la Cosmographiae introductio con cuatro viajes atribuidos a Vespucio",
+      "c": "Acontecimientos",
+      "d": "La Cosmographiae introductio, impresa en 1507, contiene el relato en latín de cuatro viajes atribuidos a Américo Vespucio. Utopía incorpora ese horizonte editorial al construir el itinerario de su viajero ficticio.",
+      "s": "Biblioteca de Montecristo · Utopía · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1507",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=utopia",
+        "confirmedBy": {
+          "label": "Library of Congress · Cosmographiae introductio, edición de 1507",
+          "url": "https://www.loc.gov/resource/rbc0001.2025kislak65059195cp2/?st=pdf"
+        },
+        "relatedTelarana": [
+          "libro-utopia",
+          "libro-utopia-americo-vespucio"
+        ],
+        "bookSourceId": "libro-utopia",
+        "methodologicalLimits": "El impreso documenta la circulación del relato. La historicidad de cada viaje atribuido requiere fuentes adicionales."
+      }
+    },
+    {
+      "id": "study-libro-utopia-mision-paises-bajos",
+      "y": 1515,
+      "t": "Tomás Moro participa en una misión comercial a los Países Bajos",
+      "c": "Acontecimientos",
+      "d": "Moro formó parte de la delegación inglesa que negoció en los Países Bajos asuntos comerciales relativos a la lana y los paños. Su estancia y su trato con Pieter Gillis dan contexto al marco narrativo del libro primero.",
+      "s": "Biblioteca de Montecristo · Utopía · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1515",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=utopia",
+        "confirmedBy": {
+          "label": "Sheffield Hallam University · Early Modern Literary Studies",
+          "url": "https://extra.shu.ac.uk/emls/iemls/work/chapters/utop-chp"
+        },
+        "relatedTelarana": [
+          "libro-utopia",
+          "libro-utopia-cuthbert-tunstall",
+          "libro-utopia-brujas",
+          "libro-utopia-amberes",
+          "libro-utopia-pedro-gilles"
+        ],
+        "bookSourceId": "libro-utopia",
+        "methodologicalLimits": "La misión y los contactos son históricos. El encuentro con Rafael Hitlodeo pertenece a la trama inventada."
+      }
+    },
+    {
+      "id": "study-libro-utopia-comision-cercamientos",
+      "y": 1517,
+      "t": "Una comisión real investiga cercamientos y despoblación en Inglaterra",
+      "c": "Acontecimientos",
+      "d": "La investigación de 1517 produjo retornos sobre cercamientos y despoblación rural. La documentación permite contextualizar la crítica a la conversión de tierras de cultivo en pastos que formula Hitlodeo.",
+      "s": "Biblioteca de Montecristo · Utopía · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1517",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=utopia",
+        "confirmedBy": {
+          "label": "Royal Historical Society · The Inquisitions of Depopulation in 1517",
+          "url": "https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/abs/inquisitions-of-depopulation-in-1517-and-the-domesday-of-inclosures/A23246A42DFC300FDDDCBF80DF3493C1"
+        },
+        "relatedTelarana": [
+          "libro-utopia"
+        ],
+        "bookSourceId": "libro-utopia",
+        "methodologicalLimits": "La existencia de la comisión acredita la investigación. Su cobertura y la de los retornos conservados condicionan cualquier generalización."
+      }
     }
   ]
 }

@@ -3649,6 +3649,149 @@
         "name": "Pedro Gilles",
         "kind": "Persona",
         "note": "Figura histórica que aparece como interlocutor en el marco literario de la obra."
+      },
+      {
+        "id": "enrique-viii",
+        "name": "Enrique VIII",
+        "kind": "Persona",
+        "note": "Libro primero. El narrador encuadra la embajada en las negociaciones del monarca con el príncipe Carlos.",
+        "characterRange": [
+          274,
+          313
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "carlos-habsburgo",
+        "name": "Carlos de Habsburgo",
+        "kind": "Persona",
+        "note": "Libro primero. El futuro Carlos V aparece en el marco diplomático. El personaje de Moro refiere reuniones con sus enviados en Brujas.",
+        "characterRange": [
+          358,
+          397
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "cuthbert-tunstall",
+        "name": "Cuthbert Tunstall",
+        "kind": "Persona",
+        "note": "Libro primero. El narrador lo presenta como compañero de delegación y elogia su trayectoria.",
+        "characterRange": [
+          515,
+          570
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "amberes",
+        "name": "Amberes",
+        "kind": "Ciudad",
+        "note": "Libro primero. Ciudad real que sirve de escenario al encuentro ficticio con Hitlodeo.",
+        "characterRange": [
+          1952,
+          1984
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "brujas",
+        "name": "Brujas",
+        "kind": "Ciudad",
+        "note": "Libro primero. La narración la sitúa como sede de las conversaciones de la embajada.",
+        "characterRange": [
+          1027,
+          1087
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "juan-morton",
+        "name": "Juan Morton",
+        "kind": "Persona",
+        "note": "Libro primero. El canciller histórico aparece en el relato enmarcado de un banquete, donde abre la discusión sobre alternativas penales.",
+        "characterRange": [
+          14591,
+          14636
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "americo-vespucio",
+        "name": "Américo Vespucio",
+        "kind": "Persona",
+        "note": "Libro primero. La obra vincula a su viajero inventado con relatos de navegación asociados al explorador histórico.",
+        "characterRange": [
+          4417,
+          4452
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "platon",
+        "name": "Platón",
+        "kind": "Persona",
+        "note": "Libro primero. Los interlocutores recurren al filósofo para examinar el consejo al poder y la comunidad de bienes.",
+        "characterRange": [
+          46045,
+          46101
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "polileritas",
+        "name": "Polileritas",
+        "kind": "Pueblo ficticio",
+        "note": "Libro primero. Pueblo imaginario situado por Hitlodeo en Persia. Sirve de ejemplo comparativo en el debate sobre penas y restitución.",
+        "characterRange": [
+          33027,
+          33077
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "acorianos",
+        "name": "Acorianos",
+        "kind": "Pueblo ficticio",
+        "note": "Libro primero. Pueblo imaginario cuyo ejemplo discute los costes políticos de conservar un territorio conquistado.",
+        "characterRange": [
+          49419,
+          49456
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "macarianos",
+        "name": "Macarianos",
+        "kind": "Pueblo ficticio",
+        "note": "Libro primero. Sociedad imaginaria cuya ley limita la acumulación de tesoro por el rey.",
+        "characterRange": [
+          57678,
+          57730
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "dionisio-siracusa",
+        "name": "Dionisio de Siracusa",
+        "kind": "Persona",
+        "note": "Libro primero. Hitlodeo evoca la experiencia de Platón en Siracusa para ilustrar la resistencia del gobernante al consejo filosófico.",
+        "characterRange": [
+          46724,
+          46757
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "cornualles",
+        "name": "Cornualles",
+        "kind": "Región",
+        "note": "Libro primero. La evocación de la rebelión introduce la situación de los veteranos que han perdido su capacidad de trabajo.",
+        "characterRange": [
+          17673,
+          17733
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
       }
     ],
     "canonicalDriveReview": {
@@ -3667,9 +3810,26 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Primera extracción de entidades y atribuciones del pasaje: Libro primero, encuentro con Rafael Hitlodeo."
+        },
+        {
+          "start": 4100,
+          "end": 73121,
+          "sha256": "3a29cdd376c648443d9e86b39af5c7e0c1b7f5931bcc92ebb0a6d04f7b13759c",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Marco literario de Amberes, embajada de Moro, interlocutores, ejemplos ficticios, debate penal, cercamientos, consejos de corte y propiedad."
         }
       ]
-    }
+    },
+    "relationships": [
+      {
+        "a": "pedro-gilles",
+        "b": "amberes",
+        "type": "Cargo municipal",
+        "source": "https://bib.kuleuven.be/bijzondere-collecties/tentoonstellingen/utopia-more",
+        "note": "La Biblioteca de Lovaina identifica al humanista Pieter Gillis como secretario municipal de Amberes."
+      }
+    ]
   },
   {
     "slug": "la-ola-que-viene",
