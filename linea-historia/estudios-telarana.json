@@ -22610,6 +22610,360 @@
         "bookSourceId": "libro-la-ola-que-viene",
         "methodologicalLimits": "El testimonio institucional confirma el año y los fundadores. Las metas sobre capacidades futuras se recogen como programa de investigación."
       }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-patente-benz",
+      "y": 1886.0767123287671,
+      "t": "Carl Benz solicita la patente del Motorwagen",
+      "c": "Acontecimientos",
+      "d": "Carl Benz solicitó la patente de su vehículo a motor el 29 de enero de 1886. El hito corresponde a uno de los vehículos de combustión que el ensayo utiliza para ilustrar el paso del prototipo a la movilidad de masas.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1886-01-29",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Mercedes-Benz Group · archivo histórico del Patent-Motorwagen",
+          "url": "https://group.mercedes-benz.com/company/tradition/founders-pioneers/bertha-benz.html"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-carl-benz",
+          "libro-la-ola-que-viene-motorwagen"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Se fecha la solicitud de patente. La demostración pública, el viaje de Bertha Benz y la producción a gran escala fueron episodios posteriores."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-viaje-bertha-benz",
+      "y": 1888.5819672131147,
+      "t": "Bertha Benz realiza su viaje en el Motorwagen",
+      "c": "Acontecimientos",
+      "d": "Bertha Benz recorrió la ruta de Mannheim a Pforzheim con sus hijos en agosto de 1888. El archivo histórico documenta el viaje como demostración de la utilidad práctica del automóvil.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1888-08",
+        "datePrecision": "mes",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Mercedes-Benz Group · archivo histórico del Patent-Motorwagen",
+          "url": "https://group.mercedes-benz.com/company/tradition/founders-pioneers/bertha-benz.html"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-bertha-benz",
+          "libro-la-ola-que-viene-motorwagen"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El mes está documentado. La prueba de uso no establece por sí sola el volumen ni los motivos de las ventas posteriores."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-modelo-t",
+      "y": 1908.7486338797814,
+      "t": "Ford presenta el Modelo T",
+      "c": "Acontecimientos",
+      "d": "La cronología de Ford identifica el 1 de octubre de 1908 como fecha de presentación del Modelo T. El vehículo ampliaría el mercado del automóvil en combinación con cambios productivos posteriores.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1908-10-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "The Henry Ford · cronología de Ford Motor Company",
+          "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-motor-co-chronology-1903-2003"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-ford-modelo-t",
+          "libro-la-ola-que-viene-henry-ford"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Se fecha la presentación del modelo. La cadena móvil de Highland Park se desarrolló años después, en 1913."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-cadena-ford",
+      "y": 1913,
+      "t": "Ford desarrolla la cadena móvil del Modelo T en Highland Park",
+      "c": "Acontecimientos",
+      "d": "Durante 1913 Ford ensayó la producción en cadena de componentes y extendió el método al chasis del Modelo T en Highland Park. La innovación de proceso es distinta de la presentación del vehículo de 1908.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1913",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "The Henry Ford · cronología de Ford Motor Company",
+          "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-motor-co-chronology-1903-2003"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-ford-modelo-t",
+          "libro-la-ola-que-viene-henry-ford"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Hubo ensayos sucesivos y transiciones entre líneas. El año identifica el proceso general, sin fijar una única fecha para todos los talleres."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-colossus-lorenz",
+      "y": 1944.0846994535518,
+      "t": "Colossus entra en servicio en Bletchley Park",
+      "c": "Acontecimientos",
+      "d": "La primera máquina Colossus ya operaba a comienzos de febrero de 1944. Se destinó al descifrado de mensajes Lorenz, código conocido como Tunny, en la Segunda Guerra Mundial.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1944-02",
+        "datePrecision": "mes",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "The National Museum of Computing · Colossus",
+          "url": "https://www.tnmoc.org/colossus"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-bletchley-park"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El mes identifica la puesta en uso en Bletchley. La construcción, prueba y entrega de la máquina ocurrieron con anterioridad."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-primer-transistor",
+      "y": 1947.9561643835616,
+      "t": "Bell Labs logra el primer transistor de contacto puntual funcional",
+      "c": "Acontecimientos",
+      "d": "En diciembre de 1947 los experimentos de John Bardeen y Walter Brattain en Bell Labs produjeron una amplificación semiconductora funcional. La cronología del Computer History Museum fecha el comportamiento logrado el día 16.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1947-12-16",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Computer History Museum · Invención del transistor de contacto puntual",
+          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-bell-labs"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Se registra un resultado experimental. El anuncio público y la adopción general de transistores fueron etapas posteriores."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-ley-moore",
+      "y": 1965.295890410959,
+      "t": "Gordon Moore publica su proyección sobre circuitos integrados",
+      "c": "Acontecimientos",
+      "d": "La revista Electronics publicó el artículo de Moore sobre el crecimiento del número de componentes de un circuito con menor coste por componente. Proyectaba un ritmo anual que el autor revisaría en 1975.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1965-04-19",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Computer History Museum · El artículo de Moore de 1965 y su revisión de 1975",
+          "url": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-gordon-moore"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La cifra prevista depende de la métrica de componentes al coste mínimo. La formulación bienal corresponde a la revisión posterior."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-licencia-imprenta-otomana",
+      "y": 1727,
+      "t": "Se autoriza la imprenta otomana de İbrahim Müteferrika",
+      "c": "Acontecimientos",
+      "d": "İbrahim Müteferrika obtuvo autorización para instalar una imprenta en Constantinopla en 1727. La primera edición de su diccionario Vankulu se completó después, en 1729.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1727",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Ministerio de Cultura y Turismo de Türkiye · Historia de la imprenta",
+          "url": "https://ekitap.ktb.gov.tr/TR-80289/el-yazmasi-kitaptan-matbaaya.html"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-imperio-otomano"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La autorización concierne a un taller otomano concreto. Comunidades del imperio ya practicaban la imprenta en otros alfabetos."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-propuesta-baruch",
+      "y": 1946.4493150684932,
+      "t": "Bernard Baruch presenta a la ONU un plan de control atómico internacional",
+      "c": "Acontecimientos",
+      "d": "El representante estadounidense propuso una autoridad internacional de desarrollo atómico ante la comisión de la ONU. La iniciativa tomó como punto de partida el informe Acheson-Lilienthal.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1946-06-14",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Office of the Historian · propuesta del 14 de junio de 1946",
+          "url": "https://history.state.gov/milestones/1945-1952/baruch-plans"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-informe-acheson-lilienthal"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Se fecha la presentación de una propuesta. La autoridad en los términos propuestos no llegó a establecerse."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-articulo-kennan",
+      "y": 1947.495890410959,
+      "t": "Se publica el artículo de Kennan sobre la contención",
+      "c": "Acontecimientos",
+      "d": "Foreign Affairs publicó de modo anónimo el artículo de George F. Kennan The Sources of Soviet Conduct. El ensayo lo utiliza como antecedente histórico del término contención.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1947-07",
+        "datePrecision": "mes",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Office of the Historian · Kennan y la contención",
+          "url": "https://history.state.gov/milestones/1945-1952/kennan"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-george-kennan"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La doctrina se desarrolló a través de otros documentos y decisiones. El hito identifica la primera publicación del artículo."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-tratado-ensayos-parcial",
+      "y": 1963.5917808219178,
+      "t": "Se firma el Tratado de Prohibición Parcial de Ensayos Nucleares",
+      "c": "Acontecimientos",
+      "d": "Estados Unidos, la Unión Soviética y el Reino Unido firmaron en Moscú el tratado que limitaba los ensayos nucleares en la atmósfera, el espacio y bajo el agua.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1963-08-05",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "National Archives · tratado de prohibición parcial de ensayos",
+          "url": "https://www.archives.gov/milestone-documents/test-ban-treaty"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Se registra la firma del instrumento. Su entrada en vigor fue en octubre y su alcance era parcial."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-apertura-tnp",
+      "y": 1968.4972677595629,
+      "t": "Se abre a firma el Tratado de No Proliferación Nuclear",
+      "c": "Acontecimientos",
+      "d": "El Tratado sobre la No Proliferación de las Armas Nucleares se abrió a firma en Londres, Moscú y Washington. Su entrada en vigor se produjo el 5 de marzo de 1970.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1968-07-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Naciones Unidas · registro del Tratado de No Proliferación",
+          "url": "https://treaties.un.org/pages/showDetails.aspx?objid=08000002801d56c5"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-tnp"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la apertura a firma. Las adhesiones y la aplicación de salvaguardias se desplegaron en momentos posteriores."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-protocolo-montreal",
+      "y": 1987.7068493150684,
+      "t": "Se adopta el Protocolo de Montreal sobre la capa de ozono",
+      "c": "Acontecimientos",
+      "d": "Los gobiernos adoptaron el Protocolo de Montreal para controlar las sustancias que agotan la capa de ozono. El instrumento entró en vigor el 1 de enero de 1989 y fue ampliado posteriormente.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1987-09-16",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Secretaría del Ozono del PNUMA · cronología oficial",
+          "url": "https://ozone.unep.org/ozone-timeline"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-protocolo-montreal"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Se fecha la adopción. Los calendarios de retirada y los efectos sobre el ozono se observan en periodos posteriores."
+      }
     }
   ]
 }

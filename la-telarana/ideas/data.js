@@ -134322,6 +134322,870 @@ window.IDEALAB_IDEAS_GRAPH = {
         "location": "1. La contención no es vIAble",
         "exactQuote": false
       }
+    },
+    {
+      "id": "idea-3127",
+      "title": "La demanda, la escala y el precio se refuerzan",
+      "statement": "El capítulo relaciona el aumento de la demanda con la competencia, la producción a mayor escala y la reducción del coste unitario. El acceso más barato puede a su vez ampliar la demanda.",
+      "domain": "Historia de la tecnología",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué mercados cuentan con complementariedades de escala y cuáles mantienen costes marginales altos?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            60013,
+            60063
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo relaciona el aumento de la demanda con la competencia, la producción a mayor escala y la reducción del coste unitario. El acceso más barato puede a su vez ampliar la demanda.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3128",
+      "title": "Una tecnología de uso general habilita innovaciones en otros sectores",
+      "statement": "El ensayo reconoce tecnologías de uso general por el alcance de sus aplicaciones derivadas y su combinación con otros avances. La infraestructura y los complementos sostienen la transformación de sectores distintos.",
+      "domain": "Historia de la tecnología",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores distinguen una aplicación extendida de una tecnología que reorganiza muchos sectores?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            46174,
+            46232
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo reconoce tecnologías de uso general por el alcance de sus aplicaciones derivadas y su combinación con otros avances. La infraestructura y los complementos sostienen la transformación de sectores distintos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3129",
+      "title": "El automóvil de masas depende de una red de infraestructuras complementarias",
+      "statement": "La difusión del coche se relaciona con carreteras, suministro y nuevas formas urbanas. La adaptación del territorio ayuda a sostener una tecnología que ya ha alterado el territorio.",
+      "domain": "Historia de la tecnología",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la adopción se explica por la reducción del precio y qué parte por la infraestructura?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            41722,
+            41775
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La difusión del coche se relaciona con carreteras, suministro y nuevas formas urbanas. La adaptación del territorio ayuda a sostener una tecnología que ya ha alterado el territorio.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3130",
+      "title": "Una demostración visible puede ayudar a legitimar una innovación",
+      "statement": "El pasaje de Bertha Benz presenta una prueba práctica en un contexto donde la patente y la propuesta inicial generaban escepticismo.",
+      "domain": "Historia de la tecnología",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia histórica distingue la percepción pública, ventas y mejoras posteriores a la demostración?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            41211,
+            41277
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El pasaje de Bertha Benz presenta una prueba práctica en un contexto donde la patente y la propuesta inicial generaban escepticismo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Mercedes-Benz Group · archivo histórico del Patent-Motorwagen",
+          "url": "https://group.mercedes-benz.com/company/tradition/founders-pioneers/bertha-benz.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-3131",
+      "title": "El Modelo T y la cadena de montaje móvil corresponden a hitos distintos",
+      "statement": "El pasaje reúne la presentación del automóvil y la técnica de fabricación. La cronología de Ford sitúa el Modelo T en 1908 y el desarrollo de la cadena móvil en 1913.",
+      "domain": "Historia de la tecnología",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambia la explicación de precios y volúmenes al separar introducción del producto e innovación del proceso?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            42116,
+            42147
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El pasaje reúne la presentación del automóvil y la técnica de fabricación. La cronología de Ford sitúa el Modelo T en 1908 y el desarrollo de la cadena móvil en 1913.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "The Henry Ford · cronología de Ford Motor Company",
+          "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-motor-co-chronology-1903-2003"
+        }
+      ]
+    },
+    {
+      "id": "idea-3132",
+      "title": "La población conectada y la innovación pueden formar un bucle",
+      "statement": "El libro plantea que una población mayor y más conectada dispone de más ensayos y especialización. Las innovaciones pueden a su vez sostener concentraciones mayores de población.",
+      "domain": "Historia de la tecnología",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se aislaría el efecto de la conectividad frente a recursos, educación e instituciones?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            50192,
+            50262
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro plantea que una población mayor y más conectada dispone de más ensayos y especialización. Las innovaciones pueden a su vez sostener concentraciones mayores de población.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3133",
+      "title": "La caída del precio de los libros exige comprobar la unidad de medida",
+      "statement": "El TXT presenta una rebaja porcentual superior al 100 %. Una caída relativa ordinaria de un precio positivo no puede alcanzar esa magnitud. La investigación de Dittmar sitúa la caída entre 1450 y 1500 en torno a dos tercios.",
+      "domain": "Historia de la tecnología",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué índice, periodo y conjunto de títulos se usaron para estimar la caída del precio?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            58179,
+            58206
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El TXT presenta una rebaja porcentual superior al 100 %. Una caída relativa ordinaria de un precio positivo no puede alcanzar esa magnitud. La investigación de Dittmar sitúa la caída entre 1450 y 1500 en torno a dos tercios.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Jeremiah E. Dittmar · The Quarterly Journal of Economics",
+          "url": "https://doi.org/10.1093/qje/qjr035"
+        }
+      ]
+    },
+    {
+      "id": "idea-3134",
+      "title": "Colossus se utilizó contra cifrados Lorenz",
+      "statement": "La asociación del pasaje entre una computadora de Bletchley y Enigma reúne líneas de trabajo distintas. La documentación museística identifica los cifrados Lorenz como el cometido de Colossus.",
+      "domain": "Historia de la tecnología",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuál era el objeto de cada proyecto y qué máquina se empleó para cada uno?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            62263,
+            62316
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La asociación del pasaje entre una computadora de Bletchley y Enigma reúne líneas de trabajo distintas. La documentación museística identifica los cifrados Lorenz como el cometido de Colossus.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "The National Museum of Computing · Colossus",
+          "url": "https://www.tnmoc.org/colossus"
+        }
+      ]
+    },
+    {
+      "id": "idea-3135",
+      "title": "Moore revisó el intervalo de duplicación al cambiar la evidencia",
+      "statement": "La proyección publicada en 1965 estimaba una duplicación anual del número de componentes por circuito a coste mínimo. La revisión de 1975 pasó a aproximadamente dos años.",
+      "domain": "Historia de la tecnología",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo afecta el cambio de métrica y de combinación de productos a las comparaciones entre décadas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            64488,
+            64535
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La proyección publicada en 1965 estimaba una duplicación anual del número de componentes por circuito a coste mínimo. La revisión de 1975 pasó a aproximadamente dos años.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Computer History Museum · El artículo de Moore de 1965 y su revisión de 1975",
+          "url": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3136",
+      "title": "Cada capa tecnológica posibilita nuevos servicios y dependencias",
+      "statement": "La secuencia que une servicios móviles, posicionamiento y comunicaciones muestra que la innovación usa componentes previos. Los beneficios y los fallos potenciales pueden propagarse por la cadena.",
+      "domain": "Historia de la tecnología",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué complementos son sustituibles y cuáles pueden convertirse en dependencias críticas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            60689,
+            60748
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La secuencia que une servicios móviles, posicionamiento y comunicaciones muestra que la innovación usa componentes previos. Los beneficios y los fallos potenciales pueden propagarse por la cadena.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3137",
+      "title": "La imitación puede aumentar la competencia y reducir costes",
+      "statement": "El capítulo presenta la copia y la adaptación como mecanismos de expansión de tecnologías útiles, junto con la investigación original y la financiación.",
+      "domain": "Historia de la tecnología",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué casos la imitación abarata el producto y en cuáles desplaza incentivos para mejorarlo?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            61286,
+            61324
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo presenta la copia y la adaptación como mecanismos de expansión de tecnologías útiles, junto con la investigación original y la financiación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3138",
+      "title": "La difusión digital multiplica los datos que permiten nuevos servicios",
+      "statement": "El libro vincula el crecimiento de dispositivos conectados con la producción de datos. Estos datos pueden impulsar más aplicaciones y hacer que el ecosistema digital penetre en nuevas actividades.",
+      "domain": "Historia de la tecnología",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de los datos generados se convierte en insumo productivo y qué costes de privacidad conlleva?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "2. La proliferación infinita",
+          "characterRange": [
+            66272,
+            66332
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro vincula el crecimiento de dispositivos conectados con la producción de datos. Estos datos pueden impulsar más aplicaciones y hacer que el ecosistema digital penetre en nuevas actividades.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "2. La proliferación infinita",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3139",
+      "title": "Una consecuencia emergente puede contrariar el propósito inicial",
+      "statement": "El autor agrupa daños indirectos que se vuelven notorios después de adoptar una tecnología. La difusión, la retroalimentación y el contexto pueden alterar el balance de beneficios y daños.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué consecuencias entran dentro de la predicción razonable en el momento del diseño?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            71911,
+            71944
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor agrupa daños indirectos que se vuelven notorios después de adoptar una tecnología. La difusión, la retroalimentación y el contexto pueden alterar el balance de beneficios y daños.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3140",
+      "title": "Las decisiones iniciales conservan valor ante consecuencias inciertas",
+      "statement": "La imposibilidad de prever todos los usos no elimina la responsabilidad de quienes desarrollan o gobiernan la tecnología. El texto subraya que las decisiones tomadas al inicio pueden cambiar su trayectoria.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué intervenciones tempranas son reversibles y qué incentivos harían que perduraran?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            74437,
+            74510
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La imposibilidad de prever todos los usos no elimina la responsabilidad de quienes desarrollan o gobiernan la tecnología. El texto subraya que las decisiones tomadas al inicio pueden cambiar su trayectoria.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3141",
+      "title": "La contención tecnológica adapta una idea geopolítica a otro problema",
+      "statement": "El texto toma de Kennan la paciencia y el control sostenido. Su objetivo se desplaza a la relación entre instituciones y herramientas utilizadas en la propia sociedad.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué partes de la analogía conservan sentido cuando se controla una capacidad distribuida en varias jurisdicciones?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            75207,
+            75251
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto toma de Kennan la paciencia y el control sostenido. Su objetivo se desplaza a la relación entre instituciones y herramientas utilizadas en la propia sociedad.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Office of the Historian · Kennan y la contención",
+          "url": "https://history.state.gov/milestones/1945-1952/kennan"
+        }
+      ]
+    },
+    {
+      "id": "idea-3142",
+      "title": "La licencia de 1727 documenta una adopción selectiva de la imprenta",
+      "statement": "La autorización a Müteferrika se refiere a una imprenta otomana en caracteres árabes. Esa fecha es compatible con la existencia anterior de imprentas de otras comunidades, incluida la hebrea documentada en Constantinopla desde finales del siglo XV.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte del retraso responde a licencias, lengua, costes o demanda?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            79246,
+            79301
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La autorización a Müteferrika se refiere a una imprenta otomana en caracteres árabes. Esa fecha es compatible con la existencia anterior de imprentas de otras comunidades, incluida la hebrea documentada en Constantinopla desde finales del siglo XV.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Cultura y Turismo de Türkiye · Historia de la imprenta",
+          "url": "https://ekitap.ktb.gov.tr/TR-80289/el-yazmasi-kitaptan-matbaaya.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-3143",
+      "title": "Los costes de adopción y los intereses existentes pueden frenarla",
+      "statement": "El capítulo reconoce que la expansión tecnológica puede ser lenta, disputada y costosa. Distingue la persistencia histórica de muchas olas de sus trayectorias locales concretas.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué barreras retrasan la expansión y cuáles pueden limitarla de manera duradera?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            80714,
+            80751
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo reconoce que la expansión tecnológica puede ser lenta, disputada y costosa. Distingue la persistencia histórica de muchas olas de sus trayectorias locales concretas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3144",
+      "title": "El servicio puede difundirse aunque se abandone una tecnología concreta",
+      "statement": "El autor contrasta soportes o máquinas sustituidos con el crecimiento de las funciones que prestaban. Ejemplifica la diferencia con la música grabada, la movilidad y la iluminación.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores muestran aumento del servicio y qué indicadores solo cuentan una implementación?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            84072,
+            84148
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor contrasta soportes o máquinas sustituidos con el crecimiento de las funciones que prestaban. Ejemplifica la diferencia con la música grabada, la movilidad y la iluminación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3145",
+      "title": "La no proliferación nuclear constituye una excepción parcial",
+      "statement": "El autor atribuye el freno a la difusión a costes, complejidad, cooperación multilateral y fuerte percepción del peligro. El historial de riesgos residuales limita la posibilidad de generalizar este modelo.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué efectos se pueden atribuir al tratado, a las barreras materiales o a otras coyunturas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            97329,
+            97407
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor atribuye el freno a la difusión a costes, complejidad, cooperación multilateral y fuerte percepción del peligro. El historial de riesgos residuales limita la posibilidad de generalizar este modelo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · registro del Tratado de No Proliferación",
+          "url": "https://treaties.un.org/pages/showDetails.aspx?objid=08000002801d56c5"
+        }
+      ]
+    },
+    {
+      "id": "idea-3146",
+      "title": "El Tratado de No Proliferación establece obligaciones diferenciadas",
+      "statement": "El texto jurídico distingue deberes de los Estados poseedores y no poseedores, preserva fines pacíficos bajo sus condiciones y prevé negociaciones de desarme. La apertura a firma fue en 1968 y la entrada en vigor en 1970.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte del avance verificable corresponde a adhesión, salvaguardias o desarme?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            91103,
+            91188
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto jurídico distingue deberes de los Estados poseedores y no poseedores, preserva fines pacíficos bajo sus condiciones y prevé negociaciones de desarme. La apertura a firma fue en 1968 y la entrada en vigor en 1970.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · registro del Tratado de No Proliferación",
+          "url": "https://treaties.un.org/pages/showDetails.aspx?objid=08000002801d56c5"
+        }
+      ]
+    },
+    {
+      "id": "idea-3147",
+      "title": "La existencia de sustitutos facilita retirar sustancias de uso extendido",
+      "statement": "El ensayo usa Montreal para examinar cómo la disponibilidad de alternativas ayuda a una regulación con objetivos acotados. El caso aporta un contraste con tecnologías de uso general de sustitución difícil.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué incentivos contribuyeron a desarrollar sustitutos y qué calidad tenían al adoptarse el acuerdo?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            99952,
+            100011
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo usa Montreal para examinar cómo la disponibilidad de alternativas ayuda a una regulación con objetivos acotados. El caso aporta un contraste con tecnologías de uso general de sustitución difícil.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Secretaría del Ozono del PNUMA · cronología oficial",
+          "url": "https://ozone.unep.org/ozone-timeline"
+        }
+      ]
+    },
+    {
+      "id": "idea-3148",
+      "title": "La UE somete los OMG para alimentos y piensos a autorización",
+      "statement": "El texto generaliza como prohibición lo que la Comisión Europea documenta como un marco de evaluación y autorización. Las condiciones varían entre categorías y usos.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué usos, productos y territorios cubre cada procedimiento de autorización?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            99607,
+            99704
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto generaliza como prohibición lo que la Comisión Europea documenta como un marco de evaluación y autorización. Las condiciones varían entre categorías y usos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · autorizaciones de OMG para alimentos y piensos",
+          "url": "https://food.ec.europa.eu/food-safety/genetically-modified-organisms/gmo-authorisation/gmo-authorisations-food-and-feed_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-3149",
+      "title": "El objetivo térmico de París combina un límite y un esfuerzo adicional",
+      "statement": "El tratado busca mantener el calentamiento muy por debajo de dos grados y proseguir los esfuerzos para limitarlo a un grado y medio respecto a niveles preindustriales. El objetivo acordado y el desempeño observado son cuestiones distintas.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué métricas permiten evaluar la contribución efectiva de las políticas de cada país?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            98866,
+            98918
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El tratado busca mantener el calentamiento muy por debajo de dos grados y proseguir los esfuerzos para limitarlo a un grado y medio respecto a niveles preindustriales. El objetivo acordado y el desempeño observado son cuestiones distintas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Convención Marco de las Naciones Unidas sobre el Cambio Climático · artículo 2",
+          "url": "https://unfccc.int/sites/default/files/resource/parisagreement_publication.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-3150",
+      "title": "La trayectoria concreta es contingente aunque la difusión se repita",
+      "statement": "El cierre distingue las condiciones locales del patrón agregado de expansión. Diferentes sociedades pueden adoptar, restringir o modificar el mismo invento en momentos distintos.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué escala de observación permite examinar difusión general y diferencias institucionales a la vez?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "3. El problema de la contención",
+          "characterRange": [
+            102513,
+            102549
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El cierre distingue las condiciones locales del patrón agregado de expansión. Diferentes sociedades pueden adoptar, restringir o modificar el mismo invento en momentos distintos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "3. El problema de la contención",
+        "exactQuote": false
+      }
     }
   ],
   "edges": [
@@ -168387,6 +169251,86 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3126",
       "to": "idea-3117"
+    },
+    {
+      "id": "r-3759",
+      "kind": "derivacion",
+      "note": "El capítulo especifica un ciclo de demanda, competencia y escala detrás del abaratamiento.",
+      "evidence": [],
+      "from": "idea-3127",
+      "to": "idea-2755"
+    },
+    {
+      "id": "r-3760",
+      "kind": "ejemplo",
+      "note": "La red vial y de servicios muestra cómo un invento de transporte reorganiza sectores complementarios.",
+      "evidence": [],
+      "from": "idea-3129",
+      "to": "idea-3128"
+    },
+    {
+      "id": "r-3761",
+      "kind": "apoyo",
+      "note": "La reutilización de componentes explica cómo una capacidad se extiende a múltiples aplicaciones.",
+      "evidence": [],
+      "from": "idea-3136",
+      "to": "idea-3128"
+    },
+    {
+      "id": "r-3762",
+      "kind": "ejemplo",
+      "note": "Los datos generados por aplicaciones existentes se convierten en materia prima para innovaciones posteriores.",
+      "evidence": [],
+      "from": "idea-3138",
+      "to": "idea-3136"
+    },
+    {
+      "id": "r-3763",
+      "kind": "ejemplo",
+      "note": "Las consecuencias inesperadas materializan el fallo social descrito en la introducción.",
+      "evidence": [],
+      "from": "idea-3139",
+      "to": "idea-3126"
+    },
+    {
+      "id": "r-3764",
+      "kind": "apoyo",
+      "note": "La decisión temprana mantiene opciones de control antes de que aumenten las dependencias.",
+      "evidence": [],
+      "from": "idea-3140",
+      "to": "idea-3124"
+    },
+    {
+      "id": "r-3765",
+      "kind": "objecion",
+      "note": "La demanda y los costes compiten con instituciones e intereses que pueden atrasar o desviar la adopción.",
+      "evidence": [],
+      "from": "idea-3143",
+      "to": "idea-2755"
+    },
+    {
+      "id": "r-3766",
+      "kind": "ejemplo",
+      "note": "El caso otomano muestra cómo cambia la trayectoria según lengua, licencia y comunidad.",
+      "evidence": [],
+      "from": "idea-3142",
+      "to": "idea-3150"
+    },
+    {
+      "id": "r-3767",
+      "kind": "ejemplo",
+      "note": "El caso nuclear identifica circunstancias que permiten límites parciales a la difusión.",
+      "evidence": [],
+      "from": "idea-3145",
+      "to": "idea-3124"
+    },
+    {
+      "id": "r-3768",
+      "kind": "objecion",
+      "note": "Las condiciones de sustitución y aplicación acotada dan un mecanismo de regulación diferente al caso nuclear.",
+      "evidence": [],
+      "from": "idea-3147",
+      "to": "idea-3145"
     }
   ],
   "sourceProgress": {
@@ -174663,6 +175607,22 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Capítulo 1 completo. Difusión, optimismo defensivo, dilema entre catástrofe y vigilancia, transformación del trabajo y contención como arquitectura de gobernanza."
+        },
+        {
+          "start": 38566,
+          "end": 69481,
+          "sha256": "80602c290127155f3b7220fd441a377166244b7dd38453f70fb6e2385f3ffd63",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 2. Círculo de demanda, costes y adopción, tecnologías de uso general, aprendizaje acumulativo y límites de las comparaciones de precios y cronologías."
+        },
+        {
+          "start": 69481,
+          "end": 104969,
+          "sha256": "369bcc03c38acbd37bad7929a2339c3ba4f2570ce9002661dcb88ef7a009d0a4",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 3. Efectos indirectos, límites del control tecnológico, excepciones parciales, comparación de jurisdicciones y contraste documental de tratados."
         }
       ]
     },

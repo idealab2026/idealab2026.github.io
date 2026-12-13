@@ -4247,6 +4247,226 @@
           26129
         ],
         "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "bertha-benz",
+        "name": "Bertha Benz",
+        "kind": "Persona",
+        "note": "2. La proliferación infinita. El viaje que hizo en 1888 se usa como ejemplo de cómo una demostración pública puede modificar la percepción de un invento.",
+        "characterRange": [
+          41165,
+          41209
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "carl-benz",
+        "name": "Carl Benz",
+        "kind": "Persona",
+        "note": "2. La proliferación infinita. El autor presenta su patente del Motorwagen como un paso hacia el automóvil comercial.",
+        "characterRange": [
+          40858,
+          40894
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "nicolaus-otto",
+        "name": "Nicolaus August Otto",
+        "kind": "Persona",
+        "note": "2. La proliferación infinita. Su motor de uso industrial muestra la trayectoria de una tecnología que encontró nuevas aplicaciones en el transporte.",
+        "characterRange": [
+          40308,
+          40340
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "motorwagen",
+        "name": "Benz Patent-Motorwagen",
+        "kind": "Vehículo",
+        "note": "2. La proliferación infinita. Vehículo cuya patente y primeras demostraciones aparecen en el relato de difusión del automóvil.",
+        "characterRange": [
+          40978,
+          40997
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "henry-ford",
+        "name": "Henry Ford",
+        "kind": "Persona",
+        "note": "2. La proliferación infinita. El ensayo asocia el aumento de escala del automóvil con el modelo T, la cadena móvil y la reducción del precio.",
+        "characterRange": [
+          41994,
+          42024
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "ford-modelo-t",
+        "name": "Ford Modelo T",
+        "kind": "Vehículo",
+        "note": "2. La proliferación infinita. Vehículo presentado en 1908 y producido después en cadena móvil en Highland Park.",
+        "characterRange": [
+          41968,
+          42002
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "gordon-moore",
+        "name": "Gordon Moore",
+        "kind": "Persona",
+        "note": "2. La proliferación infinita. Autor de una proyección sobre la densidad de componentes de circuitos integrados, revisada más adelante.",
+        "characterRange": [
+          64378,
+          64414
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "bell-labs",
+        "name": "Bell Labs",
+        "kind": "Organización",
+        "note": "2. La proliferación infinita. Laboratorio asociado en el texto al desarrollo del transistor en la década de 1940.",
+        "characterRange": [
+          62763,
+          62815
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "bletchley-park",
+        "name": "Bletchley Park",
+        "kind": "Institución",
+        "note": "2. La proliferación infinita. El texto remite al centro británico como entorno de desarrollo temprano de máquinas de cálculo. La documentación distingue los proyectos de descifrado que allí coexistieron.",
+        "characterRange": [
+          62125,
+          62168
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "eniac",
+        "name": "ENIAC",
+        "kind": "Computadora",
+        "note": "2. La proliferación infinita. Computadora electrónica de la Universidad de Pensilvania que el libro contrasta con dispositivos digitales posteriores, más pequeños y extendidos.",
+        "characterRange": [
+          62520,
+          62613
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "carlota-perez",
+        "name": "Carlota Pérez",
+        "kind": "Persona",
+        "note": "2. La proliferación infinita. El autor cita su enfoque de los paradigmas tecnoeconómicos como antecedente de la lectura de la historia por olas.",
+        "characterRange": [
+          55495,
+          55531
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "joseph-schumpeter",
+        "name": "Joseph Schumpeter",
+        "kind": "Persona",
+        "note": "2. La proliferación infinita. Referencia económica sobre el papel de la innovación y la destrucción creativa.",
+        "characterRange": [
+          55169,
+          55217
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "george-kennan",
+        "name": "George F. Kennan",
+        "kind": "Persona",
+        "note": "3. El problema de la contención. El ensayo usa la política de contención de la Guerra Fría para introducir un concepto diferente de control social de la tecnología.",
+        "characterRange": [
+          75273,
+          75304
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "imperio-otomano",
+        "name": "Imperio otomano",
+        "kind": "Estado",
+        "note": "3. El problema de la contención. Caso histórico que el ensayo utiliza para explorar el retraso y la adopción selectiva de la imprenta.",
+        "characterRange": [
+          79414,
+          79461
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "john-kay",
+        "name": "John Kay",
+        "kind": "Persona",
+        "note": "3. El problema de la contención. El ensayo lo menciona como figura de la innovación textil y de la resistencia organizada al cambio industrial.",
+        "characterRange": [
+          81667,
+          81712
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "shogunato-tokugawa",
+        "name": "Shogunato Tokugawa",
+        "kind": "Estado",
+        "note": "3. El problema de la contención. El libro lo presenta como un ejemplo de restricción de intercambios. Se recoge como analogía del autor.",
+        "characterRange": [
+          82301,
+          82345
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "informe-acheson-lilienthal",
+        "name": "Informe Acheson-Lilienthal",
+        "kind": "Documento",
+        "note": "3. El problema de la contención. Propuesta de 1946 para organizar el control internacional de la energía atómica citada en el capítulo.",
+        "characterRange": [
+          90422,
+          90461
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "tnp",
+        "name": "Tratado sobre la No Proliferación de las Armas Nucleares",
+        "kind": "Tratado",
+        "note": "3. El problema de la contención. Instrumento internacional distinguido en la revisión de las propuestas previas y de otros tratados sobre ensayos.",
+        "characterRange": [
+          91002,
+          91060
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "protocolo-montreal",
+        "name": "Protocolo de Montreal",
+        "kind": "Tratado",
+        "note": "3. El problema de la contención. Acuerdo sobre sustancias que agotan la capa de ozono. El libro lo examina como un caso de retirada regulada.",
+        "characterRange": [
+          98410,
+          98439
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "acuerdo-paris",
+        "name": "Acuerdo de París",
+        "kind": "Tratado",
+        "note": "3. El problema de la contención. El autor lo usa para plantear la dificultad de descarbonizar una infraestructura tecnológica arraigada.",
+        "characterRange": [
+          98815,
+          98862
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
       }
     ],
     "canonicalDriveReview": {
@@ -4273,6 +4493,22 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Relatos del diluvio, fundación de DeepMind, difusión tecnológica y planteamiento de los riesgos sociales y políticos. Se distinguen las anécdotas y los escenarios de los hechos documentados."
+        },
+        {
+          "start": 38566,
+          "end": 69481,
+          "sha256": "80602c290127155f3b7220fd441a377166244b7dd38453f70fb6e2385f3ffd63",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Motor de combustión, industrialización, imprenta, electrificación e informática. Se contrastan las fechas y se identifican cortes en la transcripción."
+        },
+        {
+          "start": 69481,
+          "end": 104969,
+          "sha256": "369bcc03c38acbd37bad7929a2339c3ba4f2570ce9002661dcb88ef7a009d0a4",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Imprenta otomana, resistencia a la industrialización, contención geopolítica, tratados y medidas ambientales. Los casos con riesgos de seguridad se tratan en términos institucionales."
         }
       ]
     },
@@ -4290,6 +4526,20 @@
         "type": "Cofundación",
         "source": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/",
         "note": "El testimonio de Hassabis identifica a Shane Legg como cofundador."
+      },
+      {
+        "a": "carl-benz",
+        "b": "motorwagen",
+        "type": "Patente",
+        "source": "https://group.mercedes-benz.com/company/tradition/founders-pioneers/bertha-benz.html",
+        "note": "El archivo histórico vincula a Carl Benz con la solicitud de patente de enero de 1886."
+      },
+      {
+        "a": "bertha-benz",
+        "b": "motorwagen",
+        "type": "Demostración",
+        "source": "https://group.mercedes-benz.com/company/tradition/founders-pioneers/bertha-benz.html",
+        "note": "El archivo histórico documenta el viaje de Bertha Benz en una versión del vehículo en 1888."
       }
     ]
   },
