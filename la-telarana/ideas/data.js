@@ -51040,6 +51040,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15830, 18080)",
+          "characterRange": [
+            15830,
+            18080
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo describe acuerdos internos, sucesión y reparto de actividades entre casas de distintas ciudades, elementos que pueden cotejarse con procedimientos formales."
         }
       ]
     },
@@ -53035,6 +53048,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22500, 23350)",
+          "characterRange": [
+            22500,
+            23350
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La estimación del vídeo mezcla activos gestionados y riqueza familiar, magnitudes que requieren fuentes y perímetros diferentes."
         }
       ],
       "documentaryReferences": [
@@ -54733,6 +54759,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Baños describe fundaciones y posiciones públicas al discutir su posible influencia política. Es necesario seguir los actos específicos que se atribuyen a ellas."
+        },
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23520, 24430)",
+          "characterRange": [
+            23520,
+            24430
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión sobre imágenes de un acto privado vuelve sobre la necesidad de probar las decisiones que se atribuyen a quienes aparecen en ellas."
         }
       ]
     },
@@ -56430,6 +56469,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19580, 20380)",
+          "characterRange": [
+            19580,
+            20380
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La narración vincula inversión privada en infraestructura con influencia económica. Para determinar competencias públicas hacen falta las concesiones y normas aplicables."
         }
       ]
     },
@@ -60111,6 +60163,780 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1282",
+      "title": "Pluralidad monetaria y servicios de cambio entre jurisdicciones",
+      "statement": "El vídeo describe la coexistencia de monedas y unidades de cuenta en los territorios del Sacro Imperio. La comparación de cotizaciones y el cambio entre plazas podían constituir un servicio especializado con costes y riesgos propios.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1080, 1785)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué moneda y unidad contractual se utilizaban en cada plaza y qué comisión documenta la operación?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1080, 1785)",
+          "characterRange": [
+            1080,
+            1785
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1283",
+      "title": "Intermediación de deuda y destino del riesgo de crédito",
+      "statement": "El vídeo explica cómo un banquero podía colocar deuda de un soberano entre inversores y cobrar por emitir o distribuir los títulos. El contrato permite comprobar quién adelantó fondos, quién recibió la comisión y quién asumió el riesgo de impago.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1740, 2715)",
+        "exactQuote": false
+      },
+      "inquiry": "¿El intermediario retenía el riesgo, garantizaba la colocación o cobraba por distribuir la emisión?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1740, 2715)",
+          "characterRange": [
+            1740,
+            2715
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1284",
+      "title": "Red profesional y entrada en un negocio financiero",
+      "statement": "El vídeo vincula el aprendizaje de Mayer Amschel Rothschild en banca y comercio de monedas con su acceso posterior a clientes. Para comprobar qué contactos facilitaron su entrada hacen falta registros de negocios y relaciones fechadas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2670, 3815)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento establece el inicio de una relación comercial y qué servicio se prestó al cliente?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2670, 3815)",
+          "characterRange": [
+            2670,
+            3815
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Judío de Fráncfort · libro de cuentas de la comunidad y contexto de la Judengasse",
+          "url": "https://www.juedischesmuseum.de/en/collection/manuscripts-and-prints/detail/accounts-book-of-the-israelite-community-in-frankfurt-1810-1831"
+        }
+      ]
+    },
+    {
+      "id": "idea-1285",
+      "title": "Valor histórico de una fortuna según la medida de equivalencia",
+      "statement": "El vídeo convierte florines históricos a libras y aplica una estimación de inflación para estimar una fortuna en euros. Un índice de precios, la relación con ingresos típicos y la proporción del producto responden preguntas diferentes. Los tipos de cambio también requieren fechas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4000, 4830)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Se quiere comparar capacidad de compra, ingresos relativos o peso económico, y qué serie corresponde a esa pregunta?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4000, 4830)",
+          "characterRange": [
+            4000,
+            4830
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Inglaterra · metodología y límites de la conversión por inflación",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator"
+        }
+      ]
+    },
+    {
+      "id": "idea-1286",
+      "title": "Restricciones de residencia y acceso al mercado de propiedad",
+      "statement": "La narración relaciona las restricciones impuestas a los judíos de Fráncfort y la concentración en la Judengasse con el precio de los inmuebles accesibles a esa población. Los registros de derechos y compraventas permiten examinar el mecanismo sin generalizar a otros lugares.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5480, 6185)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué reglas limitaban el acceso a inmuebles y qué comparación sería válida entre propiedades del mismo periodo?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5480, 6185)",
+          "characterRange": [
+            5480,
+            6185
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Judío de Fráncfort · libro de cuentas de la comunidad y contexto de la Judengasse",
+          "url": "https://www.juedischesmuseum.de/en/collection/manuscripts-and-prints/detail/accounts-book-of-the-israelite-community-in-frankfurt-1810-1831"
+        }
+      ]
+    },
+    {
+      "id": "idea-1287",
+      "title": "Paso de la compraventa de monedas a los servicios de banca",
+      "statement": "El vídeo describe cómo el comercio de monedas, los anticipos y la aceptación de depósitos ampliaron el negocio inicial. Para reconstruir esa transición se pueden seguir sus ingresos, obligaciones con depositantes y cartera de créditos por fecha.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6185, 6755)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué libro contable permite identificar cuándo los depósitos y préstamos se volvieron actividades regulares?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6185, 6755)",
+          "characterRange": [
+            6185,
+            6755
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1288",
+      "title": "Relato de reputación comercial y conservación efectiva de activos",
+      "statement": "La narración distingue la historia del banquero que habría enterrado el tesoro de su cliente de otras explicaciones. El contraste requiere identificar los bienes, registros de custodia y fuentes contemporáneas, además de examinar quién difundió cada versión.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9930, 10915)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inventario o correspondencia contemporánea permite seguir el destino de los activos?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9930, 10915)",
+          "characterRange": [
+            9930,
+            10915
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1289",
+      "title": "Segmentación financiera inducida por un bloqueo comercial",
+      "statement": "El vídeo vincula el bloqueo napoleónico a diferencias de valor para instrumentos de cambio en Londres y París. El mecanismo requiere comprobar comparabilidad, costes, riesgo, incumplimientos y accesibilidad efectiva para interpretar un margen aparente.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11155, 12180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿La diferencia de valoración persiste al comparar instrumentos equivalentes y contabilizar costes y riesgos?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11155, 12180)",
+          "characterRange": [
+            11155,
+            12180
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1290",
+      "title": "Contrato financiero de guerra y medición de comisiones",
+      "statement": "Bajo el encargo británico para financiar sus tropas, el vídeo estima volumen transferido y comisiones. El archivo documenta el contrato para suministrar moneda en 1814 y 1815. Medir su rentabilidad requiere distinguir efectivo movilizado, costes, ingresos por comisiones y beneficio final.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12205, 13280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del volumen se puede reconciliar con la contabilidad y qué margen queda tras los costes?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12205, 13280)",
+          "characterRange": [
+            12205,
+            13280
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo Rothschild · contrato británico y abastecimiento financiero de 1814 y 1815",
+          "url": "https://www.rothschildarchive.org/business/n_m_rothschild_and_sons_london/nathan_mayer_rothschild_and_the_waterloo_commission"
+        }
+      ]
+    },
+    {
+      "id": "idea-1291",
+      "title": "Noticias de Waterloo y evidencia de una operación bursátil",
+      "statement": "El vídeo contrasta distintas versiones del relato sobre Waterloo. Los estudios del archivo de la familia examinan el momento de llegada de la noticia y la historia de una supuesta maniobra bursátil. Una ventaja informativa y una operación financiera son afirmaciones con pruebas diferentes.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13200, 14830)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro fecha la recepción de la noticia, qué operaciones constan y cuándo aparece el relato posterior?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13200, 14830)",
+          "characterRange": [
+            13200,
+            14830
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo Rothschild · estudio de Brian Cathcart sobre Nathan Rothschild y Waterloo",
+          "url": "https://www.rothschildarchive.org/materials/nathan_and_waterloo.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1292",
+      "title": "Prejuicio antisemita y construcción de mitos sobre las finanzas",
+      "statement": "El vídeo identifica motivos antisemitas en diversas versiones de Waterloo. Los registros empresariales permiten evaluar actos e intereses de personas y sociedades concretas. El Museo del Holocausto documenta cómo los mitos de poder judío generalizado se alimentaron de falsificaciones y prejuicios.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13860, 14740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte de la versión se apoya en un documento contemporáneo y en qué punto empieza la atribución colectiva?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13860, 14740)",
+          "characterRange": [
+            13860,
+            14740
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo del Holocausto de Estados Unidos · genealogía de una falsificación antisemita",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion"
+        }
+      ]
+    },
+    {
+      "id": "idea-1293",
+      "title": "Derechos civiles y ampliación jurídica del acceso a la propiedad",
+      "statement": "La narración vincula cambios normativos de comienzos del siglo XIX con la posibilidad de que residentes judíos adquirieran inmuebles y ejercieran más actividades fuera de áreas restringidas. La fecha y el alcance se pueden contrastar con disposiciones locales y escrituras.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15240, 16170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué disposición amplió los derechos y cuándo se observa la primera aplicación documentada?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15240, 16170)",
+          "characterRange": [
+            15240,
+            16170
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Judío de Fráncfort · libro de cuentas de la comunidad y contexto de la Judengasse",
+          "url": "https://www.juedischesmuseum.de/en/collection/manuscripts-and-prints/detail/accounts-book-of-the-israelite-community-in-frankfurt-1810-1831"
+        }
+      ]
+    },
+    {
+      "id": "idea-1294",
+      "title": "Pactos familiares, sucesión y acceso al gobierno de una firma",
+      "statement": "El vídeo atribuye al patriarca restricciones sobre control familiar y participación en la dirección. El acuerdo de sociedad publicado por el archivo permite distinguir estatutos, reparto de facultades y reglas de sucesión. Cada disposición atribuida debe cotejarse con el testamento o pacto correspondiente.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15915, 17315)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué regla de gobierno aparece en qué documento y a quién se aplicó en la práctica?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15915, 17315)",
+          "characterRange": [
+            15915,
+            17315
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo Rothschild · acuerdo de sociedad del 27 de septiembre de 1810",
+          "url": "https://www.rothschildarchive.org/business/origins_of_the_business/family_partnership"
+        }
+      ]
+    },
+    {
+      "id": "idea-1295",
+      "title": "Red de casas bancarias, precios locales y liquidez recíproca",
+      "statement": "La narración atribuye a las casas conectadas ventajas de información y la posibilidad de apoyarse cuando una sede enfrentaba escasez de liquidez. La estructura en varias ciudades está documentada. Cada operación de apoyo o arbitraje requiere evidencia de cuentas y correspondencia.",
+      "kind": "mecanismo",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17470, 18820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué transferencia o registro muestra coordinación entre sedes y qué problema ayudó a resolver?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17470, 18820)",
+          "characterRange": [
+            17470,
+            18820
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo Rothschild · historia de las casas bancarias",
+          "url": "https://www.rothschildarchive.org/business/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1296",
+      "title": "Préstamo prusiano de 1818 y colocación en varias plazas europeas",
+      "statement": "El vídeo presenta la colocación internacional de deuda como innovación de la red. El libro de suscripción prusiano de 1818 documenta una emisión en libras y su distribución en varias ciudades. El caso permite seguir mercado de emisión, moneda de pago y riesgo de cambio.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18800, 19575)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones compartían las plazas de colocación y cuáles seguían dependiendo de su mercado?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18800, 19575)",
+          "characterRange": [
+            18800,
+            19575
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo Rothschild · libro de suscripción del préstamo prusiano de 1818",
+          "url": "https://www.rothschildarchive.org/collections/archivists_choice/march_2018_subscription_ledger_for_the_prussian_government_loan_1818"
+        }
+      ]
+    },
+    {
+      "id": "idea-1297",
+      "title": "Concesiones, crédito e inversión industrial en la expansión bancaria",
+      "statement": "El vídeo enumera inversiones de las ramas bancarias en minería, metalurgia y ferrocarriles. La investigación de López-Morell sobre España permite distinguir créditos, concesiones, participación societaria y control de cada empresa.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19510, 20450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué derecho documenta cada operación y qué papel desempeñó en la expansión del proyecto?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19510, 20450)",
+          "characterRange": [
+            19510,
+            20450
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Investigaciones de Historia Económica · reseña del estudio histórico de Miguel Ángel López-Morell",
+          "url": "https://recyt.fecyt.es/index.php/IHE/article/download/70168/42405/218977"
+        }
+      ]
+    },
+    {
+      "id": "idea-1298",
+      "title": "Confiscación nazi, propiedad forzada y restitución documentada",
+      "statement": "El vídeo describe persecución y pérdida de bienes de la rama austríaca. El archivo documenta la administración forzosa del banco y la confiscación de documentos. El marco austríaco de restitución permite examinar de manera individual procedencia, transmisión y devolución de bienes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [20390, 21710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cadena de registros muestra la confiscación, la transferencia posterior y el procedimiento de restitución?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20390, 21710)",
+          "characterRange": [
+            20390,
+            21710
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo Rothschild · registros austríacos, confiscación y devolución",
+          "url": "https://www.rothschildarchive.org/materials/ar2002_austrian_archive.pdf"
+        },
+        {
+          "label": "Ministerio de Asuntos Exteriores de Austria · restitución de bienes culturales",
+          "url": "https://www.bmeia.gv.at/en/austrian-embassy-london/bilateral-relations/restitution-measures-for-victims-of-national-socialism/restitution-of-looted-arts"
+        }
+      ]
+    },
+    {
+      "id": "idea-1299",
+      "title": "Activos gestionados, patrimonio propio y perímetro de cada grupo financiero",
+      "statement": "El vídeo combina cifras de Rothschild & Co y Edmond de Rothschild para sugerir una estimación patrimonial. Las cuentas consolidadas y la información societaria identifican grupos y magnitudes diferentes. Los activos de clientes administrados, el patrimonio de cada sociedad y la riqueza personal de sus accionistas se calculan por separado.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [22525, 23370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué titular y qué perímetro corresponden a cada cifra y qué documento permite compararlas?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22525, 23370)",
+          "characterRange": [
+            22525,
+            23370
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Rothschild & Co · cuentas consolidadas a 31 de diciembre de 2025",
+          "url": "https://www.rothschildandco.com/siteassets/publications/rothschild_and_co/2025/full_year_results/en_consolidated_accounts_december_2025.pdf"
+        },
+        {
+          "label": "Edmond de Rothschild · identidad, propiedad y dimensión del grupo",
+          "url": "https://www.edmond-de-rothschild.com/en/who-we-are"
+        }
+      ]
+    },
+    {
+      "id": "idea-1300",
+      "title": "Imágenes sociales y prueba de una decisión privada",
+      "statement": "El vídeo presenta fotografías de una fiesta y discute interpretaciones posteriores de la iconografía. Las imágenes pueden documentar una escena. Para atribuir decisiones o actuaciones hace falta evidencia independiente de que se tomaron y de quién intervino.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23400, 24520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puede datarse e identificarse en las imágenes y qué atribución necesitaría un registro adicional?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23400, 24520)",
+          "characterRange": [
+            23400,
+            24520
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1301",
+      "title": "Financiación privada de asentamientos y secuencia política posterior",
+      "statement": "El vídeo alude al apoyo de Edmond de Rothschild a la adquisición de terrenos y a asentamientos judíos en Palestina varias décadas antes de la creación del Estado de Israel. El archivo familiar documenta aportes a finales del siglo XIX. La secuencia exige fechar entidades, compras y acontecimientos políticos por separado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21860, 22465)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué operaciones constan, qué organización las realizó y cuándo se produjeron respecto de los cambios políticos posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21860, 22465)",
+          "characterRange": [
+            21860,
+            22465
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo Rothschild · documentación sobre aportaciones de la familia",
+          "url": "https://www.rothschildarchive.org/family/philanthropy/jewish_causes"
+        }
+      ]
+    },
+    {
+      "id": "idea-1302",
+      "title": "Reorganización bancaria y distinción entre grupos con un mismo apellido",
+      "statement": "El vídeo presenta la unificación de 2003 como unión de Rothschild & Co y Edmond de Rothschild. La cronología de Rothschild & Co la describe como unificación de sus negocios británico y francés, mientras que Edmond de Rothschild publica información como grupo independiente.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F33",
+        "title": "¿DOMINAN EL MUNDO LOS ROTHSCHILD? La historia de la familia más rica",
+        "author": "Lord Draugr",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [22345, 22760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué sociedades participaron en la unificación y qué documentos delimitan cada grupo en los años siguientes?",
+      "evidence": [
+        {
+          "sourceId": "F33",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22345, 22760)",
+          "characterRange": [
+            22345,
+            22760
+          ],
+          "speaker": "Lord Draugr",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Rothschild & Co · cronología de las ramas británica y francesa",
+          "url": "https://www.rothschildandco.com/en-ch/about-us/"
+        },
+        {
+          "label": "Edmond de Rothschild · identidad, propiedad y dimensión del grupo",
+          "url": "https://www.edmond-de-rothschild.com/en/who-we-are"
         }
       ]
     }
@@ -79438,6 +80264,195 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La posibilidad de acceder al fundamento de cada afirmación es parte de la calidad del debate.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2100",
+      "from": "idea-1282",
+      "to": "idea-0899",
+      "kind": "ejemplifica",
+      "note": "La interoperabilidad monetaria depende de instrumentos y servicios que conecten mercados distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2101",
+      "from": "idea-1283",
+      "to": "idea-1004",
+      "kind": "precisa",
+      "note": "Emitir, intermediar y poseer un título son papeles distintos dentro de una operación de deuda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2102",
+      "from": "idea-1284",
+      "to": "idea-1283",
+      "kind": "relaciona",
+      "note": "La intermediación requiere acceso tanto a emisores como a inversores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2103",
+      "from": "idea-1285",
+      "to": "idea-1165",
+      "kind": "precisa",
+      "note": "La unidad elegida determina qué se compara cuando se traducen magnitudes monetarias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2104",
+      "from": "idea-1286",
+      "to": "idea-1204",
+      "kind": "ejemplifica",
+      "note": "Las restricciones institucionales al acceso a activos afectan las oportunidades de movilidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2105",
+      "from": "idea-1287",
+      "to": "idea-1020",
+      "kind": "ejemplifica",
+      "note": "La transformación del negocio se puede seguir por las obligaciones que surgen al recibir fondos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2106",
+      "from": "idea-1288",
+      "to": "idea-1076",
+      "kind": "ejemplifica",
+      "note": "Una narración memorable se verifica por su procedencia y por los registros que deja el hecho.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2107",
+      "from": "idea-1289",
+      "to": "idea-1167",
+      "kind": "ejemplifica",
+      "note": "Una restricción comercial puede tener efectos distintos en las plazas que siguen conectadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2108",
+      "from": "idea-1290",
+      "to": "idea-1283",
+      "kind": "ejemplifica",
+      "note": "Un mandato de intermediación permite medir la diferencia entre el volumen movido y el ingreso del intermediario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2109",
+      "from": "idea-1291",
+      "to": "idea-1288",
+      "kind": "precisa",
+      "note": "Las versiones que se difunden después pueden cotejarse con registros contemporáneos separados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2110",
+      "from": "idea-1292",
+      "to": "idea-1291",
+      "kind": "relaciona",
+      "note": "Estudiar la circulación del relato permite identificar fuentes, distorsiones y motivos de propaganda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2111",
+      "from": "idea-1293",
+      "to": "idea-1286",
+      "kind": "precisa",
+      "note": "El cambio de derechos puede verificarse comparando las reglas y compraventas de ambos periodos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2112",
+      "from": "idea-1294",
+      "to": "idea-1032",
+      "kind": "precisa",
+      "note": "La continuidad del patrimonio depende de reglas comprobables para coordinaciones y relevos concretos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2113",
+      "from": "idea-1295",
+      "to": "idea-1127",
+      "kind": "ejemplifica",
+      "note": "La coordinación puede probarse para decisiones específicas entre unidades con intereses y riesgos propios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2114",
+      "from": "idea-1296",
+      "to": "idea-1283",
+      "kind": "ejemplifica",
+      "note": "Un préstamo fechado ofrece evidencia de los papeles de emisor, intermediario y suscriptor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2115",
+      "from": "idea-1297",
+      "to": "idea-1178",
+      "kind": "ejemplifica",
+      "note": "El alcance de una inversión se determina por los derechos concretos vinculados al contrato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2116",
+      "from": "idea-1298",
+      "to": "idea-0016",
+      "kind": "ejemplifica",
+      "note": "Un inventario permite reconstruir la cadena de custodia de un bien y documentar sus cambios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2117",
+      "from": "idea-1299",
+      "to": "idea-1084",
+      "kind": "precisa",
+      "note": "La titularidad de la empresa gestora y la propiedad del patrimonio administrado son relaciones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2118",
+      "from": "idea-1300",
+      "to": "idea-1132",
+      "kind": "ejemplifica",
+      "note": "La presencia en un lugar o un acto no establece por sí sola el contenido de una supuesta decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2119",
+      "from": "idea-1301",
+      "to": "idea-1297",
+      "kind": "relaciona",
+      "note": "La contribución financiera concreta se estudia mediante fechas, beneficiarios y facultades identificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2120",
+      "from": "idea-1302",
+      "to": "idea-1299",
+      "kind": "precisa",
+      "note": "Para interpretar una cifra consolidada hay que identificar primero qué sociedades forman el grupo.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -81550,6 +82565,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 169.597 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. Los contrastes posteriores se fechan aparte del episodio de 2022. Sigue pendiente el cotejo audiovisual."
+    },
+    "F33": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "3a9ce6214a74544fae84e6d498cfb2ce27a08f4114a6ebe1b358557840348b44",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 24879,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 6400,
+          "sha256": "f4b28385e417b754bc3311ec95566881fd870b350d9e464ea6b6e643380b02ac",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Presentación, formación bancaria, diversidad monetaria, deuda, patronazgo, comparación de fortunas y restricciones residenciales."
+        },
+        {
+          "start": 6400,
+          "end": 12400,
+          "sha256": "a9923f2050ccd05367eb1c81ae3fe9683a712b3dcdeb19d0e6e5a3f217618e40",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Transición a la banca, pausa publicitaria, contexto napoleónico, relatos de reputación y fragmentación de los mercados financieros."
+        },
+        {
+          "start": 12400,
+          "end": 19000,
+          "sha256": "9ed3fc4fb199b69feb3a38ba5e75b56f07fb6a994a622986bb98532877eb6cac",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Financiación británica, atribuciones sobre Waterloo, antisemitismo, emancipación, gobierno familiar y coordinación entre sedes."
+        },
+        {
+          "start": 19000,
+          "end": 24879,
+          "sha256": "154f8112e6120871da76ed04df8e8cb8d0625a09fa902906086d5e2585b37d19",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Bonos transfronterizos, inversiones, persecución y restitución, financiación privada, perímetros societarios y conclusiones del vídeo."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 24.879 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. El análisis contextualiza los mitos antisemitas y contrasta afirmaciones históricas y financieras con documentación identificable. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
