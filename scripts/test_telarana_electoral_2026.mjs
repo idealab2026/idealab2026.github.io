@@ -7,7 +7,7 @@ const history=JSON.parse(fs.readFileSync("linea-historia/estudios-telarana.json"
 const html=fs.readFileSync(root+"index.html","utf8");
 const manifest=fs.readFileSync(".github/workflows/pages.yml","utf8");
 const files=[{"n":80,"file":"fuente-80-feijoo-jordi.js","video":"1YlGArMx_N4"},{"n":81,"file":"fuente-81-sanchez-jordi.js","video":"mStOFBvToUI"},{"n":82,"file":"fuente-82-colau-jordi.js","video":"-ESmAhdixfo"}];
-assert.equal(reg.total,82);assert.equal(reg.sourceCatalog.entries.length,82);
+assert.equal(reg.total,83);assert.equal(reg.sourceCatalog.entries.length,83);
 assert.equal(reg.timeline.committedVerifiedEvents,history.items.length);
 for(const d of files){
  const ctx={window:{}};vm.runInNewContext(fs.readFileSync(root+d.file,"utf8"),ctx);

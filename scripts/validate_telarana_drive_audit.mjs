@@ -18,6 +18,13 @@ function validate(row){
   assert(Number.isSafeInteger(b.start)&&Number.isSafeInteger(b.end)&&b.start===end&&b.end>b.start&&b.end<=a.totalUnits&&hex(b.sha256)&&/^\d{4}-\d{2}-\d{2}$/.test(b.readAt||'')&&b.method?.length>10&&b.findings?.length>10,'F'+row.order+': lote sin evidencia o rango discontinuo');
   end=b.end;
  }
+ if(a.unit==='caption_segments'&&!s&&end===0){
+  const check=a.ingestionCheck;
+  assert(check&&hex(check.sha256)&&/^\d{4}-\d{2}-\d{2}$/.test(check.checkedAt||'')&&check.method?.length>10&&check.result?.length>10,'F'+row.order+': falta comprobación de ingestión');
+  assert(row.tracking?.transcriptContentImported===true&&row.tracking?.timecodedTranscriptSegments===a.totalUnits&&row.tracking?.timecodedTranscriptSha256===a.sha256,'F'+row.order+': transcripción recuperada sin trazabilidad');
+  assert(row.analysisCoverage?.percent===0&&!row.analysisCoverage?.timedTextAudit&&!row.analysisCoverage?.textAudit,'F'+row.order+': análisis declarado sin lotes auditados');
+  return 0;
+ }
  if(a.unit==='caption_segments'){
   assert(s&&s.sha256===a.sha256&&row.tracking?.timecodedTranscriptSha256===a.sha256&&s.totalSegments===a.totalUnits&&row.tracking.timecodedTranscriptSegments===a.totalUnits&&s.reviewedSegments===end&&s.textCoverage===Math.round(10000*end/a.totalUnits)/100,'F'+row.order+': cobertura estricta distinta de lectura canónica');
   assert.deepEqual(s.reviewedRanges,a.batches.map(b=>[b.start,b.end]));

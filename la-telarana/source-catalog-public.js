@@ -1,4 +1,4 @@
-/* Catálogo público F01–F82: enlaces, participantes y cobertura textual auditada cuando existe; sin transcripciones ni documentos privados. */
+/* Catálogo público F01–F82 y F92: enlaces, participantes y cobertura textual auditada cuando existe; F83–F91 son libros. Sin transcripciones ni documentos privados. */
 window.IDEA_TELARANA_PUBLIC_SOURCES = [
   {
     "order": 1,
@@ -2419,6 +2419,34 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
         "totalSegments": 1149,
         "complete": false
       }
+    }
+  },
+  {
+    "order": 92,
+    "title": "LO QUE VIENE CON TRUMP CAMBIARÁ el MUNDO: ESTOS SON SUS PLANES | César Vidal #169",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=gfoj5hBq-Rs",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "Vaquero Podcast",
+    "participants": [
+      "Roberto Vaquero",
+      "César Vidal"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 14,
+      "targetStatements": 24,
+      "targetReferences": 8,
+      "textCoverage": null,
+      "textBasis": null,
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false
     }
   }
 ];
