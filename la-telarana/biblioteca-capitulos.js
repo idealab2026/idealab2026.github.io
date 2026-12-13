@@ -168,19 +168,19 @@
    ["VI. La reacción", 585997, 629729]
   ]},
   "libertad-igualdad": {sha256: "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d", sections: [
-   ["1. cómo hemos llegado hasta aquí", 36, 85177],
-   ["2. la definición de capitalismo social", 85221, 107849],
-   ["3. hacia una economía colaborativa", 107889, 136256],
+   ["1. Cómo hemos llegado hasta aquí", 36, 85177],
+   ["2. La definición de capitalismo social", 85221, 107849],
+   ["3. Hacia una economía colaborativa", 107889, 136256],
    ["4. Parecía una gran idea en su momento", 0, 57409, "capitulo-4", "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6"],
-   ["5. las soluciones mágicas no funcionan ", 136301, 189589],
-   ["6. proteccionismo, una falsa protección que nos perjudica más", 189656, 226906],
-   ["7. la solución es el capitalismo social, no la igualdad", 226967, 263553],
-   ["8. capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar", 263658, 291500],
-   ["9. el funcionamiento del capitalismo social", 291549, 341750],
-   ["10. el presupuesto del capitalismo social", 341797, 373965],
-   ["11. los resultados, la libertad es mejor que la igualdad forzosa", 374035, 410939],
+   ["5. Las soluciones mágicas no funcionan", 136301, 189589],
+   ["6. Proteccionismo, una falsa protección que nos perjudica más", 189656, 226906],
+   ["7. La solución es el capitalismo social, no la igualdad", 226967, 263553],
+   ["8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar", 263658, 291500],
+   ["9. El funcionamiento del capitalismo social", 291549, 341750],
+   ["10. El presupuesto del capitalismo social", 341797, 373965],
+   ["11. Los resultados, la libertad es mejor que la igualdad forzosa", 374035, 410939],
    ["12. Nuestros hijos y nietos vivirán mejor que nosotros", 410999, 428074],
-   ["Epílogo, una nueva mentalidad", 428109, 467322]
+   ["Epílogo. Una nueva mentalidad", 428109, 467322]
   ]},
   "utopia": {sha256: "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802", sections: [
    ["0. libro primero", 20, 73121],

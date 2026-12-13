@@ -2499,6 +2499,182 @@
         "name": "Friedrich Hayek",
         "kind": "Persona",
         "note": "El capítulo comienza con una cita atribuida a Hayek que distingue igualdad de trato e igualdad impuesta."
+      },
+      {
+        "id": "tomas-aquino",
+        "name": "Tomás de Aquino",
+        "kind": "Persona",
+        "note": "1. Cómo hemos llegado hasta aquí. El capítulo recurre a su discusión del juicio y el libre albedrío para introducir una defensa normativa de la libertad individual.",
+        "characterRange": [
+          6509,
+          6557
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "anthony-burgess",
+        "name": "Anthony Burgess",
+        "kind": "Persona",
+        "note": "1. Cómo hemos llegado hasta aquí. El ensayo se apoya en el prólogo de La naranja mecánica para discutir la libertad de elección y la responsabilidad moral.",
+        "characterRange": [
+          7280,
+          7307
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "naranja-mecanica",
+        "name": "La naranja mecánica",
+        "kind": "Documento",
+        "note": "1. Cómo hemos llegado hasta aquí. La novela sirve de referencia literaria para la discusión sobre decisiones impuestas y responsabilidad.",
+        "characterRange": [
+          7237,
+          7269
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "cs-lewis",
+        "name": "C. S. Lewis",
+        "kind": "Persona",
+        "note": "1. Cómo hemos llegado hasta aquí. El ensayo cita la reflexión de Lewis sobre las consecuencias morales del libre albedrío.",
+        "characterRange": [
+          8285,
+          8326
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "john-stuart-mill",
+        "name": "John Stuart Mill",
+        "kind": "Persona",
+        "note": "1. Cómo hemos llegado hasta aquí. El capítulo cita a Mill al defender el desarrollo del talento y la iniciativa en libertad.",
+        "characterRange": [
+          8859,
+          8907
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "sobre-la-libertad",
+        "name": "Sobre la libertad",
+        "kind": "Documento",
+        "note": "1. Cómo hemos llegado hasta aquí. El ensayo de Mill aparece como referencia para discutir el valor de la autonomía individual.",
+        "characterRange": [
+          8890,
+          8916
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "camino-servidumbre",
+        "name": "Camino de servidumbre",
+        "kind": "Documento",
+        "note": "1. Cómo hemos llegado hasta aquí. Lacalle cita la obra de Hayek al plantear una crítica al control estatal de las decisiones económicas.",
+        "characterRange": [
+          28001,
+          28058
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "frederic-bastiat",
+        "name": "Frédéric Bastiat",
+        "kind": "Persona",
+        "note": "1. Cómo hemos llegado hasta aquí. El capítulo recurre al ensayista francés al presentar los servicios públicos y privados y el respeto por la ley.",
+        "characterRange": [
+          26893,
+          26935
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "banco-mundial",
+        "name": "Banco Mundial",
+        "kind": "Institución",
+        "note": "1. Cómo hemos llegado hasta aquí. El capítulo recurre a cifras de pobreza y desigualdad publicadas por el Banco Mundial para discutir la evolución del bienestar.",
+        "characterRange": [
+          3272,
+          3320
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "ine",
+        "name": "Instituto Nacional de Estadística",
+        "kind": "Institución",
+        "note": "1. Cómo hemos llegado hasta aquí. El libro cita la encuesta del INE al hablar del coeficiente de Gini en España.",
+        "characterRange": [
+          3616,
+          3710
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "encuesta-condiciones-vida",
+        "name": "Encuesta de Condiciones de Vida",
+        "kind": "Documento",
+        "note": "1. Cómo hemos llegado hasta aquí. La encuesta del INE aporta medidas de distribución de renta y de riesgo de pobreza con años de referencia identificables.",
+        "characterRange": [
+          3601,
+          3659
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "ocde",
+        "name": "Organización para la Cooperación y el Desarrollo Económicos",
+        "kind": "Institución",
+        "note": "1. Cómo hemos llegado hasta aquí. El autor se apoya en comparaciones de renta, fiscalidad y prestaciones en las economías de la OCDE.",
+        "characterRange": [
+          38942,
+          39008
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "walter-korpi",
+        "name": "Walter Korpi",
+        "kind": "Persona",
+        "note": "1. Cómo hemos llegado hasta aquí. El capítulo cita su investigación conjunta sobre instituciones de protección social y efectos distributivos.",
+        "characterRange": [
+          51256,
+          51283
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "joakim-palme",
+        "name": "Joakim Palme",
+        "kind": "Persona",
+        "note": "1. Cómo hemos llegado hasta aquí. El capítulo cita su investigación conjunta sobre cobertura, focalización y redistribución.",
+        "characterRange": [
+          51271,
+          51315
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "angus-deaton",
+        "name": "Angus Deaton",
+        "kind": "Persona",
+        "note": "1. Cómo hemos llegado hasta aquí. Lacalle cita su discusión sobre la incidencia distributiva de los impuestos y transferencias.",
+        "characterRange": [
+          55384,
+          55429
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "jesse-bricker",
+        "name": "Jesse Bricker",
+        "kind": "Persona",
+        "note": "1. Cómo hemos llegado hasta aquí. El libro cita al coautor de un estudio que combina fuentes administrativas y encuestas para estimar la distribución de recursos.",
+        "characterRange": [
+          61849,
+          61882
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
       }
     ],
     "canonicalDriveReview": {
@@ -2517,10 +2693,42 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Primera extracción de entidades y atribuciones del pasaje: Capítulo 1, «Cómo hemos llegado hasta aquí»."
+        },
+        {
+          "start": 2050,
+          "end": 85177,
+          "sha256": "919064d1da996d38e34d12bf23e7695afbafcbe8a1a67e1f868e8a49615d5895",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Autores y obras sobre libertad individual, organismos estadísticos e investigaciones sobre renta y riqueza."
         }
-      ]
+      ],
+      "appendices": {}
     },
-    "supplementalSections": 1
+    "supplementalSections": 1,
+    "relationships": [
+      {
+        "a": "john-stuart-mill",
+        "b": "sobre-la-libertad",
+        "type": "Autoría",
+        "source": "https://www.gutenberg.org/ebooks/34901",
+        "note": "La edición digital identifica a Mill como autor del ensayo."
+      },
+      {
+        "a": "friedrich-hayek",
+        "b": "camino-servidumbre",
+        "type": "Autoría",
+        "source": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo4138549.html",
+        "note": "La editorial atribuye The Road to Serfdom a Friedrich A. Hayek."
+      },
+      {
+        "a": "ine",
+        "b": "encuesta-condiciones-vida",
+        "type": "Publicación estadística",
+        "source": "https://www.ine.es/prensa/ecv_2018.pdf",
+        "note": "El INE publica los resultados de la Encuesta de Condiciones de Vida."
+      }
+    ]
   },
   {
     "slug": "utopia",
