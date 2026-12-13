@@ -72636,6 +72636,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16300, 17650)",
+          "characterRange": [
+            16300,
+            17650
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista describe el rapto y la incorporación de las sabinas en la tradición de fundación."
         }
       ],
       "documentaryReferences": [
@@ -72706,6 +72719,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [55000, 59000)",
+          "characterRange": [
+            55000,
+            59000
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado narra el saqueo y atribuye a sus protagonistas comportamientos ejemplares."
         }
       ],
       "documentaryReferences": [
@@ -72862,6 +72888,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [84000, 85380)",
+          "characterRange": [
+            84000,
+            85380
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado conecta las operaciones de Escipión con la permanencia de Roma en Hispania."
         }
       ],
       "documentaryReferences": [
@@ -73172,6 +73211,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [101350, 104200)",
+          "characterRange": [
+            101350,
+            104200
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación enumera ocupaciones domésticas, públicas, agrícolas y profesionales entre personas esclavizadas."
         }
       ]
     },
@@ -73204,6 +73256,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48700, 50320)",
+          "characterRange": [
+            48700,
+            50320
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo explica que el resultado se computaba por centurias y que los grupos más ricos votaban primero."
         }
       ],
       "documentaryReferences": [
@@ -73405,6 +73470,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se menciona la distinción entre cesarismo, dictaduras y alianza de César, Pompeyo y Craso."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [157850, 159600)",
+          "characterRange": [
+            157850,
+            159600
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Martín relaciona capital, respaldo militar y acceso a la política en el pacto informal entre los tres dirigentes."
         }
       ],
       "documentaryReferences": [
@@ -73545,6 +73623,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El diálogo considera discutida la autenticidad de las palabras finales que se atribuyen a César."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [188880, 189690)",
+          "characterRange": [
+            188880,
+            189690
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo distingue una variante griega transmitida de la posibilidad de que César no dijera nada a Bruto."
         }
       ],
       "documentaryReferences": [
@@ -73666,6 +73757,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [196950, 198530)",
+          "characterRange": [
+            196950,
+            198530
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Martín contrapone las fórmulas republicanas de Augusto y la concentración efectiva de poder."
         }
       ],
       "documentaryReferences": [
@@ -73753,6 +73857,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista diferencia el incendio del año 64, su atribución a Nerón y las imágenes populares posteriores."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [213900, 215500)",
+          "characterRange": [
+            213900,
+            215500
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista separa el incendio de Roma, las respuestas de Nerón y el rumor de que lo causó."
         }
       ],
       "documentaryReferences": [
@@ -74228,6 +74345,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se explica la necesidad de considerar formación y coste de los gladiadores al evaluar cómo se organizaba el espectáculo."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [106580, 108080)",
+          "characterRange": [
+            106580,
+            108080
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado atribuye al coste de formación y mantenimiento un incentivo a conservar a gladiadores entrenados."
         }
       ]
     },
@@ -74260,6 +74390,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [118690, 119750)",
+          "characterRange": [
+            118690,
+            119750
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista atribuye a una naumaquia ante Claudio el saludo que se ha generalizado luego a los gladiadores."
         }
       ],
       "documentaryReferences": [
@@ -74311,6 +74454,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se distinguen procedencias sociales y condiciones diferentes de los participantes en la arena."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [105400, 107250)",
+          "characterRange": [
+            105400,
+            107250
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Martín distingue participantes voluntarios, esclavizados y condenados al hablar del acceso a la arena."
         }
       ]
     },
@@ -76632,6 +76788,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La conversación discute cómo se proyectan sobre Cleopatra motivos personales y caracterizaciones cinematográficas."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [193280, 194950)",
+          "characterRange": [
+            193280,
+            194950
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado presenta su lectura sobre la relación personal y política de Cleopatra con Antonio como una interpretación."
         }
       ]
     },
@@ -82511,6 +82680,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [114580, 115900)",
+          "characterRange": [
+            114580,
+            115900
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista separa el gesto popularizado por la pintura de la certeza sobre las señas en la arena."
         }
       ],
       "documentaryReferences": [
@@ -85503,6 +85685,2764 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1919",
+      "title": "Resolución narrativa según la densidad de fuentes",
+      "statement": "Iban Martín cuenta que organiza parte de su relato por años y adapta la unidad a los reinados cuando cambia el tipo de información. Sitúa los recursos de ambientación en el plano narrativo.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3000, 6710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué señales permiten distinguir una fecha transmitida, una reconstrucción y una escena recreada?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3000, 6710)",
+          "characterRange": [
+            3000,
+            6710
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1920",
+      "title": "Diferentes hitos para periodizar el poder romano",
+      "statement": "El invitado contrapone fechas fundacionales convencionales, el arreglo augusteo de 27 a. C. y la ley conservada de Vespasiano. Cada hito se refiere a un cambio distinto y la ley flavia sigue a un largo ejercicio previo del poder imperial.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7770, 9760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio se quiere fechar al marcar un inicio: una tradición fundacional, un arreglo de poderes o un documento conservado?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7770, 9760)",
+          "characterRange": [
+            7770,
+            9760
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1921",
+      "title": "Versiones de Tarpeya y explicación de un topónimo",
+      "statement": "La conversación compara motivaciones que se atribuyen a Tarpeya en distintas versiones. La asociación con una roca y con la traición conserva una memoria local cuya coherencia narrativa no permite decidir qué sucedió.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17380, 18810)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia al leer la versión de un autor frente a la del otro y qué permanece asociado al lugar?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17380, 18810)",
+          "characterRange": [
+            17380,
+            18810
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1922",
+      "title": "Apoteosis de Rómulo y legitimación de un fundador",
+      "statement": "El diálogo contrasta la desaparición de Rómulo y su elevación a Quirino con la sospecha de intervención senatorial. El contraste permite ver cómo un final divino y una lectura política pueden surgir de un mismo vacío narrativo.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19030, 20520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo enmarca cada relato el papel de los senadores y de quien anuncia la apoteosis?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19030, 20520)",
+          "characterRange": [
+            19030,
+            20520
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1923",
+      "title": "Transformación del Foro y cronología de una obra de drenaje",
+      "statement": "La conversación vincula el espacio del Foro con el drenaje de una depresión. La trayectoria de la Cloaca Máxima comprende fases y reutilización, por lo que un edificio visible no permite atribuir acabada la obra a un único rey.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21500, 24350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué relación hay entre la estratigrafía del valle, las fases del conducto y la tradición de los Tarquinios?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21500, 24350)",
+          "characterRange": [
+            21500,
+            24350
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1924",
+      "title": "Combate de los Horacios y uso de un episodio ejemplar",
+      "statement": "Martín narra el duelo romano-albano y la muerte de Horacia como parte de una tradición que encadena guerra, parentesco y deber. El tratamiento de Livio permite examinar estas normas y sus tensiones.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [25180, 28240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia el sentido del duelo al leer también el luto y el juicio que lo siguen?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25180, 28240)",
+          "characterRange": [
+            25180,
+            28240
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1925",
+      "title": "Servio Tulio en la tradición latina y en la memoria etrusca",
+      "statement": "El pasaje pone en relación la tradición latina de Servio Tulio con el Mastarna del discurso de Claudio y la escena etrusca de la tumba François. Coincidencias en nombres y figuras permiten comparar tradiciones con contextos diferentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29340, 31980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del relato comparten la inscripción y la imagen y qué parte depende de identificaciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29340, 31980)",
+          "characterRange": [
+            29340,
+            31980
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Lugdunum Musée et théâtres romains · Tabla claudiana",
+          "url": "https://lugdunum.grandlyon.com/Highlighted-work/1209-The-Claudian-Table"
+        },
+        {
+          "label": "Studi Classici e Orientali · tradición etrusca sobre Servio Tulio",
+          "url": "https://sco-pisa.it/index.php/sco/article/view/164"
+        },
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1926",
+      "title": "Interregno y representación de la selección del rey",
+      "statement": "La entrevista distingue influencia de las familias, deliberación senatorial y participación del pueblo en la tradición de sucesión. El caso de Numa obliga a distinguir quién propone, quién autoriza y quién ratifica según las fuentes.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [32900, 35420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué funciones atribuye cada relato a los senadores y a las asambleas durante el interregno?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [32900, 35420)",
+          "characterRange": [
+            32900,
+            35420
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1927",
+      "title": "Lucrecia como relato de ruptura política",
+      "statement": "El episodio de Lucrecia vincula coerción y abuso de la familia real con la expulsión de los Tarquinios. Su lugar en la narración republicana ayuda a examinar cómo se dota de causa moral a un cambio de régimen.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [35820, 38670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos reaparecen en el episodio de Virginia y qué circunstancias institucionales son diferentes?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [35820, 38670)",
+          "characterRange": [
+            35820,
+            38670
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1928",
+      "title": "Secesión plebeya y negociación de representación",
+      "statement": "El invitado presenta el retiro de parte de la población como una forma de retirar cooperación militar y política y negociar protección. Las tradiciones de secesión relacionan la dependencia de esos efectivos con la aparición del tribunado.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [39570, 40450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué reclamaciones concretas variaron entre secesiones según los testimonios?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [39570, 40450)",
+          "characterRange": [
+            39570,
+            40450
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1929",
+      "title": "Anualidad, reparto de mando y responsabilidad consular",
+      "statement": "El episodio contrapone el mando vitalicio de la monarquía al consulado ordinario de dos titulares y duración limitada. Las atribuciones compartidas y las comisiones concretas creaban límites junto con problemas de coordinación.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [40480, 42050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se repartía el mando cuando los titulares estaban juntos o dirigían operaciones distintas?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [40480, 42050)",
+          "characterRange": [
+            40480,
+            42050
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1930",
+      "title": "Denuncia de Vindicio y recompensa en el relato republicano",
+      "statement": "La entrevista atribuye a personas esclavizadas la denuncia de un complot para restaurar a los Tarquinios. Livio identifica a Vindicio y presenta su libertad como recompensa excepcional.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [43845, 44640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dice Livio sobre su cambio de condición y cómo presenta la etimología asociada?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [43845, 44640)",
+          "characterRange": [
+            43845,
+            44640
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1931",
+      "title": "Dictadura republicana como comisión extraordinaria",
+      "statement": "La conversación introduce la dictadura en el contexto de la movilización y las crisis internas o externas. La comparación con la dictadura perpetua de César exige atender al encargo, la duración y la forma de terminación del poder.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [47090, 48840)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se documenta la duración de cada comisión y qué justificaciones ofrece el autor que la cuenta?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [47090, 48840)",
+          "characterRange": [
+            47090,
+            48840
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1932",
+      "title": "Porsena y el lenguaje de la derrota romana",
+      "statement": "El invitado menciona testimonios discrepantes sobre la toma o rendición de Roma ante Porsena. El vocabulario de sometimiento y las elecciones narrativas permiten estudiar cómo se representa una derrota dentro de relatos patrióticos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [51600, 53390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actos concretos señalan sometimiento en cada versión y cuál es la fecha del testimonio que los cuenta?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [51600, 53390)",
+          "characterRange": [
+            51600,
+            53390
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1933",
+      "title": "Rescate de Roma y validez de la rendición en el relato de Camilo",
+      "statement": "En la secuencia contada por Martín, el regreso de Camilo como dictador permite impugnar el rescate pactado con los galos. La historia enlaza un revés con la restauración de la autoridad romana.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [58390, 60620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se narra el desenlace en autores distintos y qué añade cada uno a la imagen de Camilo?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [58390, 60620)",
+          "characterRange": [
+            58390,
+            60620
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1934",
+      "title": "Traslado de un culto y apropiación de protección divina",
+      "statement": "La historia del traslado de Juno desde Veyes vincula la conquista con la incorporación de un culto. Martín lo interpreta desde creencias romanas sobre protección cívica, también presentes cuando habla del nombre secreto y los banquetes rituales.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [60400, 62990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puede contrastarse sobre el traslado de un culto y a qué tradición pertenece la voz atribuida a la estatua?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [60400, 62990)",
+          "characterRange": [
+            60400,
+            62990
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1935",
+      "title": "Deuda y legitimidad política en el relato de Manlio Capitolino",
+      "statement": "El episodio del veterano endeudado presenta la ayuda material como fuente de autoridad pública. La entrevista aplica la expresión esclavitud por deudas, cuyo alcance conviene distinguir de otras formas de esclavización y su terminología jurídica.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [64000, 66610)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obligaciones y formas de coerción designa cada testimonio y cómo se pasa de la ayuda privada a la organización colectiva?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [64000, 66610)",
+          "characterRange": [
+            64000,
+            66610
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1936",
+      "title": "Topografía y memoria en el juicio de Manlio",
+      "statement": "El diálogo recoge la tradición de trasladar el juicio a un punto desde el que el Capitolio no quedara a la vista. El papel que el edificio cumple en la escena muestra cómo el relato vincula memoria del servicio y juicio político.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [66810, 67730)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo explica Livio el traslado y qué dicen los testimonios paralelos?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [66810, 67730)",
+          "characterRange": [
+            66810,
+            67730
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1937",
+      "title": "Estatus ritual y repertorios punitivos romanos",
+      "statement": "La entrevista contrasta castigos asociados a delitos, condición personal y cargos religiosos, entre ellos el trato que describen las fuentes cuando acusan a una vestal de quebrantar sus votos. Los reportes tienen fechas y propósitos diferentes.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [69050, 71780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de cada caso se conocen por legislación, práctica documentada o convenciones del relato?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [69050, 71780)",
+          "characterRange": [
+            69050,
+            71780
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1938",
+      "title": "Atribución de crueldad al rival cartaginés",
+      "statement": "Martín advierte que fuentes romanas presentan adversarios cartagineses mediante estereotipos de deslealtad y crueldad. Las atribuciones de origen de un castigo necesitan comparación independiente con prácticas documentadas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [71880, 72930)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos del retrato sobreviven al comparar relatos de distintos autores con pruebas materiales?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [71880, 72930)",
+          "characterRange": [
+            71880,
+            72930
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1939",
+      "title": "Escalas sucesivas de la expansión republicana",
+      "statement": "La entrevista pasa de enfrentamientos con vecinos a la intervención en el sur de Italia y a la guerra con Cartago. Distinguir extracción de recursos, alianza, ocupación y administración estable permite examinar si hubo continuidad en sus objetivos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [73350, 75280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios en tributación, guarniciones o estatutos políticos distinguirían cada escala?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [73350, 75280)",
+          "characterRange": [
+            73350,
+            75280
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1940",
+      "title": "Adaptación marítima y financiación de la primera guerra púnica",
+      "statement": "El invitado señala que Roma tuvo que sostener una flota para disputar Sicilia, incluidas aportaciones privadas según el relato antiguo. Cartago tenía su centro en el actual Túnez. Capacidad marítima y capacidad fiscal evolucionaron juntas.",
+      "kind": "mecanismo",
+      "domain": "Economía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [74920, 76680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aporta Polibio sobre el coste de recomponer la flota y qué decisiones siguieron a esas pérdidas?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [74920, 76680)",
+          "characterRange": [
+            74920,
+            76680
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Polibio, Historias",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/home.html"
+        },
+        {
+          "label": "UNESCO · yacimiento arqueológico de Cartago",
+          "url": "https://whc.unesco.org/en/list/37"
+        }
+      ]
+    },
+    {
+      "id": "idea-1941",
+      "title": "Hispania cartaginesa y combinación de conquista y pactos",
+      "statement": "La conversación vincula la derrota de Cartago, la crisis de sus soldados y la expansión en la península ibérica. Presenta alianzas, coerción y contactos comerciales como mecanismos con papeles distintos.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [76830, 79600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pruebas permiten separar control militar, relaciones clientelares y actividad comercial en cada región?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [76830, 79600)",
+          "characterRange": [
+            76830,
+            79600
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Polibio, Historias",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/home.html"
+        },
+        {
+          "label": "UNESCO · yacimiento arqueológico de Cartago",
+          "url": "https://whc.unesco.org/en/list/37"
+        }
+      ]
+    },
+    {
+      "id": "idea-1942",
+      "title": "Fuerza de Aníbal y cifras en fases distintas del viaje",
+      "statement": "La entrevista enumera contingentes de procedencias diversas e introduce estimaciones de efectivos. La fuerza al salir, la que cruza los Alpes y la que se reorganiza en Italia son magnitudes diferentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [80220, 82670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué momento y a qué contingentes se refiere cada cifra transmitida?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80220, 82670)",
+          "characterRange": [
+            80220,
+            82670
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Polibio, Historias",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/home.html"
+        },
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1943",
+      "title": "Victorias de Aníbal y disputa por las alianzas itálicas",
+      "statement": "El diálogo interpreta victorias como Cannas en relación con los intentos de provocar defecciones entre aliados de Roma. Ganar una batalla, deshacer la red romana y sostener la ocupación suponían capacidades distintas.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [82480, 84630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comunidades se pasaron a Aníbal, en qué momento y cuáles siguieron ligadas a Roma?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [82480, 84630)",
+          "characterRange": [
+            82480,
+            84630
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Polibio, Historias",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/home.html"
+        },
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1944",
+      "title": "Cambios de apoyo númida y desenlace en Zama",
+      "statement": "La conversación conecta la reducción de los apoyos de Aníbal con la victoria de Escipión en Zama. Distinguir entre alianzas de jefes númidas, movimientos de contingentes y contactos diplomáticos permite comprobar la cronología de esos cambios.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [84800, 87380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué papel asignan los relatos a Masinisa frente a otros actores de Numidia y qué se sabe del encuentro entre generales?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [84800, 87380)",
+          "characterRange": [
+            84800,
+            87380
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Polibio, Historias",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/home.html"
+        },
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1945",
+      "title": "Destrucción de Cartago y difusión del motivo de la sal",
+      "statement": "El invitado separa la destrucción al final de la tercera guerra púnica de la versión tardía de haber salado el suelo. La arqueología identifica además una ciudad romana posterior en el lugar y la revisión de Ridley rastrea la transmisión moderna del motivo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [88300, 89450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuándo aparece la historia de la sal y qué fuentes se citan al repetirla?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [88300, 89450)",
+          "characterRange": [
+            88300,
+            89450
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "R. T. Ridley, Classical Philology · estudio sobre la sal y la destrucción de Cartago",
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/366973"
+        },
+        {
+          "label": "UNESCO · yacimiento arqueológico de Cartago",
+          "url": "https://whc.unesco.org/en/list/37"
+        }
+      ]
+    },
+    {
+      "id": "idea-1946",
+      "title": "Publicación del derecho y concentración provisional de facultades",
+      "statement": "Según la entrevista, la comisión decenviral recibió poderes excepcionales para redactar leyes y su prolongación se convirtió en foco de oposición. La tradición de consultar modelos griegos forma parte del relato transmitido.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [89470, 92000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonios permiten separar la escritura de las tablas, la tradición del viaje y las medidas contra la renovación de poderes?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [89470, 92000)",
+          "characterRange": [
+            89470,
+            92000
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1947",
+      "title": "Virginia y conflicto de interés en la justicia decenviral",
+      "statement": "La tradición de Virginia, vinculada a un pleito sobre su condición jurídica, presenta un uso privado del poder de juzgar. La narración usa la violencia que sufre para explicar la rebelión y el final del decenvirato.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [93120, 97770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué paralelos y diferencias construye Livio respecto a Lucrecia y qué papel asigna a quienes impugnan el tribunal?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [93120, 97770)",
+          "characterRange": [
+            93120,
+            97770
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1948",
+      "title": "Reconstrucción de las Doce Tablas a partir de citas",
+      "statement": "La entrevista distingue la exposición pública que describen los relatos de los fragmentos conservados mediante citas posteriores. Para reconstruir el derecho debe saberse quién cita cada disposición y con qué propósito.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [97800, 99290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué disposiciones tienen varios testimonios y cuáles dependen de una restitución moderna?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [97800, 99290)",
+          "characterRange": [
+            97800,
+            99290
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1949",
+      "title": "Diferenciación de tareas y jerarquías dentro de la esclavitud",
+      "statement": "Martín distingue trabajo rural, doméstico, público, profesional y de administración. La diversidad de tareas y la cercanía al amo creaban jerarquías entre personas sometidas a una misma relación de dependencia jurídica.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [101530, 103700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permiten atribuir a cada grupo las inscripciones, las cuentas y los testimonios literarios?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [101530, 103700)",
+          "characterRange": [
+            101530,
+            103700
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1950",
+      "title": "Hostio Cuadra y valor testimonial de una anécdota moral",
+      "statement": "Séneca convierte la muerte del personaje y la reacción de Augusto en parte de una exposición moral sobre excesos y artificios. Su género y su propósito afectan a qué se puede inferir sobre decisiones jurídicas generales.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [103710, 105360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué sostiene Séneca y a qué se limita el caso narrado en comparación con otros testimonios sobre represalias colectivas?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [103710, 105360)",
+          "characterRange": [
+            103710,
+            105360
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Fordham · Séneca, Cuestiones naturales 1.16",
+          "url": "https://sourcebooks.fordham.edu/pwh/seneca-nq1-16.asp"
+        }
+      ]
+    },
+    {
+      "id": "idea-1951",
+      "title": "Manumisión y continuidad de vínculos con antiguos amos",
+      "statement": "La entrevista menciona que la manumisión podía acompañarse de vínculos de nombre, patrimonio o patronazgo. El cambio de condición admite trayectorias diferentes y se puede contrastar con inscripciones de libertos.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [104670, 105430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia al pasar a ser liberto y qué obligaciones podían continuar?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [104670, 105430)",
+          "characterRange": [
+            104670,
+            105430
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1952",
+      "title": "Del espectáculo funerario a la programación de anfiteatro",
+      "statement": "El invitado distingue los combates vinculados a funerales, la ampliación de los programas públicos y las cacerías. Cada práctica tenía participantes y funciones diferenciadas, aunque compartiera el recinto.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [107230, 110860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes identifican la función de una jornada y cuáles describen otros usos del mismo anfiteatro?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [107230, 110860)",
+          "characterRange": [
+            107230,
+            110860
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1953",
+      "title": "Relieve de Halicarnaso y evidencia sobre combatientes femeninas",
+      "statement": "La entrevista señala relieves como testimonios de participación femenina. La ficha del British Museum identifica a dos combatientes, Amazon y Achilia, y relaciona la pieza con la missio; el objeto documenta un caso sin fijar horarios o frecuencia.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [112250, 114050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puede leerse de los nombres y la inscripción y qué exigiría una serie más amplia de datos?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [112250, 114050)",
+          "characterRange": [
+            112250,
+            114050
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "British Museum · relieve con dos combatientes de Halicarnaso",
+          "url": "https://artsandculture.google.com/asset/marble-relief-with-female-gladiators/oQGiI3PcNzYi9A?hl=en"
+        }
+      ]
+    },
+    {
+      "id": "idea-1954",
+      "title": "Rendición en la arena y papel de árbitros y organizadores",
+      "statement": "Martín vincula representaciones de árbitros y gestos de rendición con la decisión de terminar un combate. Distinguir el gesto del combatiente, el papel arbitral y la decisión del organizador separa indicios de clases distintas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [113780, 115400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué figuras identifica un mosaico y qué indicios adicionales permitirían conocer quién decidía?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [113780, 115400)",
+          "characterRange": [
+            113780,
+            115400
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1955",
+      "title": "Fases del Coliseo y alcance de los relatos de espectáculos acuáticos",
+      "statement": "La entrevista vincula la apertura bajo Tito y los subterráneos posteriores con posibilidades diferentes de inundación. Los relatos de naumaquias deben contrastarse con el recinto referido, las fases constructivas y las posibilidades hidráulicas de cada fase.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [116390, 118500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué espectáculo pudo ocurrir en el propio anfiteatro y cuáles se documentan en recintos preparados para ello?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [116390, 118500)",
+          "characterRange": [
+            116390,
+            118500
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parco archeologico del Colosseo · niveles subterráneos del Coliseo",
+          "url": "https://colosseo.it/en/marvels/the-underground-levels-of-the-colosseum/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1956",
+      "title": "Anfiteatro de Pompeya y dos registros de un disturbio",
+      "statement": "El podcast recuerda la pelea entre gente de Pompeya y Nuceria. La pintura mural y el relato de Tácito aportan registros distintos que se pueden contrastar sobre el lugar, los grupos y las consecuencias públicas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [120880, 122230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué detalles aparecen en ambos testimonios y qué añade cada uno a la identificación de los participantes?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [120880, 122230)",
+          "characterRange": [
+            120880,
+            122230
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Pisa · investigaciones en el cuadrante sudoriental de Pompeya",
+          "url": "https://arpi.unipi.it/bitstream/11568/1169387/1/ANGUISSOLA_PRAEDIA.%20Edizione%20degli%20scavi%20nei%20Praedia.pdf#page=53"
+        }
+      ]
+    },
+    {
+      "id": "idea-1957",
+      "title": "Distribución de grano y sospecha de poder privado",
+      "statement": "En el caso de Espurio Melio, Martín contrapone ayuda ante una escasez y capital político fuera del cauce senatorial. La tradición contiene acusaciones de aspirar a la monarquía cuya base se puede examinar por separado.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [126950, 131160)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué está atestiguado sobre el reparto y qué procede de quienes atribuyen un propósito de usurpación?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [126950, 131160)",
+          "characterRange": [
+            126950,
+            131160
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1958",
+      "title": "Denario de Bruto como testimonio de memoria republicana",
+      "statement": "Martín conecta la tradición de Ahala con la asociación de su figura a la de Lucio Junio Bruto en moneda republicana. La identificación numismática acredita una presentación pública de parentesco y precedentes, con un alcance distinto al de corroborar un hecho antiguo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [131100, 132800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué nombres y caras muestra el denario, quién lo emitió y a qué contexto político pertenece?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [131100, 132800)",
+          "characterRange": [
+            131100,
+            132800
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Friburgo · denario de Marco Junio Bruto con Ahala",
+          "url": "https://ikmk.uni-freiburg.de/object?id=ID2684"
+        }
+      ]
+    },
+    {
+      "id": "idea-1959",
+      "title": "Acceso plebeyo y figura del tribuno militar con potestad consular",
+      "statement": "La entrevista presenta el tribunado consular como respuesta intermedia a la disputa por el acceso a magistraturas. Los cambios de título y competencias permiten distinguir apertura efectiva y preservación de prerrogativas.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [133100, 135050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dicen las listas de magistrados sobre elegibilidad y participación real en distintos años?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [133100, 135050)",
+          "characterRange": [
+            133100,
+            135050
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1960",
+      "title": "Lenguaje senatorial y atribución de intenciones a la plebe",
+      "statement": "Martín observa que autores de élite pueden presentar como ambición personal la búsqueda de apoyo popular. Comparar usos posteriores de estas figuras con el relato de cada caso ayuda a separar vocabulario, posición política y evidencia de actos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [135050, 137280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién usa cada calificativo, ante qué audiencia y qué conducta cita para justificarlo?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [135050, 137280)",
+          "characterRange": [
+            135050,
+            137280
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1961",
+      "title": "Identificación de tropas con mandos en la República tardía",
+      "statement": "El invitado describe un desplazamiento hacia relaciones más personales entre soldados y generales. Las marchas de Sila sobre Roma ilustran cómo atribuciones militares reguladas podían entrar en conflicto con órdenes civiles.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [138090, 142000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué lealtades, expectativas de recompensa e instrumentos legales se documentan para los distintos mandos?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [138090, 142000)",
+          "characterRange": [
+            138090,
+            142000
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1962",
+      "title": "Optimates y populares como vocabulario de la rivalidad política",
+      "statement": "La entrevista usa esas categorías para explicar redes de la República tardía. Sus contenidos se entienden por prácticas concretas, acceso al Senado, asambleas y tribunos, y cambian con las alianzas.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [141070, 143460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medidas y apoyos respaldan cada clasificación para un actor en un momento determinado?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [141070, 143460)",
+          "characterRange": [
+            141070,
+            143460
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1963",
+      "title": "Coalición de Sertorio y educación de hijos de élites hispanas",
+      "statement": "En la vida de Sertorio, Plutarco combina resistencia a los rivales romanos, apoyos de dirigentes locales y educación en Osca. Su relato plantea un doble papel para esa educación como vínculo cultural y medio de retener lealtades.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [143360, 146750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué función asigna Plutarco a la escuela de Osca y qué permiten contrastar las fuentes locales?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [143360, 146750)",
+          "characterRange": [
+            143360,
+            146750
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de Sertorio",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Sertorius*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1964",
+      "title": "Cierva de Sertorio y función de un relato de autoridad",
+      "statement": "La entrevista recoge la cierva blanca como parte de la imagen de Sertorio. En Plutarco se vincula a la comunicación de señales divinas, un encuadre que permite estudiar autoridad ante sus seguidores.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [144420, 146290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién afirma que recibía avisos y en qué ocasiones interviene la cierva en el relato?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [144420, 146290)",
+          "characterRange": [
+            144420,
+            146290
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de Sertorio",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Sertorius*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1965",
+      "title": "Itálica y gradación entre tradición fundacional y vínculo imperial",
+      "statement": "El invitado enlaza la fundación atribuida a Escipión con los vínculos posteriores de Trajano y Adriano. Diferenciar asentamiento de veteranos, desarrollo urbano y procedencia familiar permite comparar periodos muy alejados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [147270, 149080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cronologías apoyan la fundación, las fases de la ciudad y cada vínculo imperial?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [147270, 149080)",
+          "characterRange": [
+            147270,
+            149080
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Junta de Andalucía · Conjunto Arqueológico de Itálica",
+          "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2588.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1966",
+      "title": "Guerra de los aliados y extensión de la ciudadanía",
+      "statement": "La entrevista aclara el sentido de guerra social al referirlo a los socios itálicos. Describe una disputa sobre la ciudadanía de comunidades que aportaban hombres y recursos al sistema romano.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [150050, 151450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué leyes, plazos y criterios de inclusión siguieron a la disputa y qué derechos efectivos cambiaron?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [150050, 151450)",
+          "characterRange": [
+            150050,
+            151450
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1967",
+      "title": "César y los piratas en la construcción del carácter biográfico",
+      "statement": "La anécdota del cautiverio de César organiza la narración alrededor de su seguridad personal y de una amenaza cumplida. Comparar a Plutarco y Suetonio ayuda a distinguir lo que narran del perfil moral que construyen.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [153670, 155580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos comparten las biografías y qué detalles aparecen en una versión concreta?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [153670, 155580)",
+          "characterRange": [
+            153670,
+            155580
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1968",
+      "title": "Genealogía de Venus y memoria de Mario en la carrera de César",
+      "statement": "La entrevista reúne la ascendencia divina alegada por los Julios y la reivindicación pública de Mario. Los relatos biográficos sitúan estos gestos en contextos que deben distinguirse, como el funeral de Julia y la posterior restitución de honores marianos.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [155950, 157550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonio sitúa cada símbolo y ante qué audiencia aparece?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [155950, 157550)",
+          "characterRange": [
+            155950,
+            157550
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1969",
+      "title": "Pacto privado de César y constitución legal del segundo triunvirato",
+      "statement": "Martín distingue el acuerdo entre Pompeyo, Craso y César del poder conferido después a Octaviano, Antonio y Lépido. La diferencia afecta a quién podía conferir el mando, su duración y su relación con magistraturas ordinarias.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [158130, 159950)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes describen cada arreglo y qué poderes fijó la ley del segundo?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [158130, 159950)",
+          "characterRange": [
+            158130,
+            159950
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html"
+        },
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Dión Casio, Historia romana",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1970",
+      "title": "Agencia gala y discurso de intervención de César",
+      "statement": "El caso de los helvecios y la posterior coalición de Vercingétorix permiten distinguir actores galos, alianzas y argumentos romanos para intervenir. La entrevista recurre al relato de César y advierte que los pueblos galos tenían estructuras propias.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [162770, 166850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información sobre los aliados de Roma y los pueblos enfrentados puede contrastarse con testimonios ajenos a César?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [162770, 166850)",
+          "characterRange": [
+            162770,
+            166850
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Julius Caesar · De bello Gallico, texto latino",
+          "url": "https://ancientlibrary.net/gallic-war/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1971",
+      "title": "Desgaste de una alianza tras perder mediadores y recursos",
+      "statement": "La conversación relaciona la ruptura entre César y Pompeyo con la muerte de Julia y la campaña en que murió Craso, junto con el acercamiento de Pompeyo a senadores enfrentados a César. Explica la ruptura mediante factores diferentes que convergen.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [167450, 169760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio político está documentado después de cada muerte y qué tensiones antecedían a ambas?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [167450, 169760)",
+          "characterRange": [
+            167450,
+            169760
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1972",
+      "title": "Rubicón y variación de una frase de ruptura",
+      "statement": "El podcast presenta el paso de la frontera y trata las variantes del dicho de los dados. La tradición literaria atribuye distintas formas a una decisión que tuvo consecuencias públicas con independencia del tenor verbal.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [170410, 171740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué transmite Suetonio y qué cambia en Plutarco acerca de las palabras atribuidas a César?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [170410, 171740)",
+          "characterRange": [
+            170410,
+            171740
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html"
+        },
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Suetonio, Julio César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1973",
+      "title": "Ericto en la Farsalia como testimonio literario de lo sobrenatural",
+      "statement": "La entrevista recurre a la escena de Lucano sobre el hijo de Pompeyo y Ericto. Es un episodio de poesía épica sobre la guerra civil que permite examinar nociones de profecía y desorden, con un alcance diferente al de un relato documental.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [171950, 173240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué función cumple la escena en el libro VI y qué fuente independiente acreditaría una práctica concreta?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [171950, 173240)",
+          "characterRange": [
+            171950,
+            173240
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Lucano · Farsalia, libro VI, texto latino",
+          "url": "https://www.ancienttexts.org/library/latinlibrary/lucan6.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1974",
+      "title": "Clemencia de César y obligaciones políticas duraderas",
+      "statement": "Martín interpreta el perdón a antiguos rivales como una vía para cerrar la guerra y legitimar el mando. El debate sobre la suerte que habría corrido Pompeyo es contrafactual, mientras otros perdones cuentan con testimonios.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [177530, 178720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué casos de perdón se pueden atribuir y qué relaciones políticas dejaron después?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [177530, 178720)",
+          "characterRange": [
+            177530,
+            178720
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1975",
+      "title": "Fardo de ropa y recepción de la entrada de Cleopatra",
+      "statement": "El invitado reproduce la escena conocida como la alfombra. En Plutarco el escondite se asocia a un fardo de ropa de cama. La comparación permite señalar cómo una adaptación visual transforma el detalle de una tradición biográfica.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [178470, 180010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dice la biografía y cuándo se popularizó la forma de la alfombra en recreaciones?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [178470, 180010)",
+          "characterRange": [
+            178470,
+            180010
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1976",
+      "title": "Biblioteca de Alejandría y alcance disputado del incendio",
+      "statement": "La entrevista sostiene que solo ardió una fracción durante la guerra alejandrina. Las fuentes atribuyen alcances diferentes al fuego y a los rollos, por lo que el tamaño de la pérdida y el lugar requieren contrastes específicos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [180260, 181450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Dónde sitúa cada autor el fuego y qué colección, depósito o número de rollos llega a identificar?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [180260, 181450)",
+          "characterRange": [
+            180260,
+            181450
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html"
+        },
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Dión Casio, Historia romana",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1977",
+      "title": "Corona de las Lupercales y honores de César",
+      "statement": "La entrevista contrapone el rechazo de la diadema transmitido para las Lupercales y la acumulación de poderes y honores. Una actuación ceremonial puede recibir lecturas distintas de los efectos jurídicos del cargo.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [182930, 184340)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo describen los autores el episodio de la diadema y qué honores se pueden comprobar por otros testimonios?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [182930, 184340)",
+          "characterRange": [
+            182930,
+            184340
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Plutarco, Vida de César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html"
+        },
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Suetonio, Julio César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1978",
+      "title": "Senado como cuerpo y curias como sedes de reunión",
+      "statement": "El podcast distingue la corporación senatorial de los edificios donde podía reunirse y localiza la sesión de los idus en la curia de Pompeyo. Esta distinción permite interpretar la topografía y las tradiciones sobre la muerte de César.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [186430, 188100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué sede identifican los testimonios para esa fecha y a qué obras atribuyen el traslado de la reunión?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [186430, 188100)",
+          "characterRange": [
+            186430,
+            188100
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1979",
+      "title": "Testamento, funeral y disputa por la herencia cesariana",
+      "statement": "La entrevista explica cómo la lectura de legados y la ceremonia fúnebre influyeron en la disputa sobre si los conjurados eran libertadores. Distingue la posición política de Antonio de la adopción testamentaria del sobrino nieto de César.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [190680, 193420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué etapas y actores distinguen los testimonios entre apertura del testamento, ceremonia y movilización política?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [190680, 193420)",
+          "characterRange": [
+            190680,
+            193420
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Suetonio, Julio César",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html"
+        },
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Dión Casio, Historia romana",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1980",
+      "title": "Presentar una guerra civil como conflicto contra un poder extranjero",
+      "statement": "Martín interpreta la propaganda de Octaviano como una forma de situar a Antonio y Cleopatra del lado de un poder extranjero. La posición de Antonio en la política romana y el carácter ptolemaico de la alianza permiten evaluar qué oculta ese encuadre.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [195590, 197520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué monedas, fórmulas oficiales y relatos muestran a quién se atribuyó la condición de enemigo?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [195590, 197520)",
+          "characterRange": [
+            195590,
+            197520
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Dión Casio, Historia romana",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1981",
+      "title": "De aclamación militar a titulatura imperial",
+      "statement": "El invitado sigue el uso de imperator y la incorporación de César y Augusto a nombres de gobernantes. La ley conservada de Vespasiano permite estudiar una autorización concreta, mientras las monedas e inscripciones de varios reinados permiten seguir el uso de los títulos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [198900, 200660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué formas de titulatura anteceden a Vespasiano y cuáles fueron reiteradas o reformuladas después?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [198900, 200660)",
+          "characterRange": [
+            198900,
+            200660
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Dión Casio, Historia romana",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1982",
+      "title": "Incitato y diferencia entre intención atribuida y nombramiento",
+      "statement": "En el podcast se distingue el dicho sobre conceder a Incitato el consulado de un nombramiento efectuado. La atribución de intención en Suetonio no basta para decidir qué dijo Calígula y exige buscar testimonios del acto que se afirma.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [203880, 207490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué grado de certeza indica Suetonio y qué mostrarían las listas consulares?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [203880, 207490)",
+          "characterRange": [
+            203880,
+            207490
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Suetonio, Calígula",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Caligula*.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1983",
+      "title": "Guardia pretoriana y bifurcación política en la sucesión del 41",
+      "statement": "El relato del asesinato de Calígula presenta a miembros de su guardia como actores con intereses distintos, mientras el Senado debate y Claudio es aclamado. La historia de encontrar a Claudio escondido pertenece a una tradición cuya interpretación exige comparar versiones.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [207600, 211980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué atribuye cada fuente al Senado, a los conjurados y a quienes reconocen a Claudio?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [207600, 211980)",
+          "characterRange": [
+            207600,
+            211980
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Suetonio, Calígula",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Caligula*.html"
+        },
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Dión Casio, Historia romana",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1984",
+      "title": "Ausencia, auxilio y beneficio posterior en el incendio de Roma",
+      "statement": "La entrevista reúne ausencia inicial de Nerón, medidas de auxilio y posterior construcción de la Domus Aurea. Tácito distingue circunstancias, rumores y atribuciones sobre el fuego, con un valor probatorio diferente para cada una.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [213720, 216050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos sitúa Tácito antes, durante y después del incendio y a quién atribuye el rumor?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [213720, 216050)",
+          "characterRange": [
+            213720,
+            216050
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Dickinson College Commentaries · Tácito, Anales 15.38",
+          "url": "https://dcc.dickinson.edu/tacitus-annals/15-38"
+        }
+      ]
+    },
+    {
+      "id": "idea-1985",
+      "title": "Memoria del martirio y documentación de un recinto preciso",
+      "statement": "Martín distingue el homenaje a mártires cristianos en el Coliseo de la prueba de muertes concretas ocurridas allí. Los relatos de persecución y los usos devocionales posteriores responden a preguntas con escalas distintas.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [215980, 217270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuente identifica a una víctima, una fecha y un recinto y qué documenta una cruz conmemorativa?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [215980, 217270)",
+          "characterRange": [
+            215980,
+            217270
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parco archeologico del Colosseo · niveles subterráneos del Coliseo",
+          "url": "https://colosseo.it/en/marvels/the-underground-levels-of-the-colosseum/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1986",
+      "title": "Inscripción de Agripa y atribución de la fábrica del Panteón",
+      "statement": "El invitado menciona el Panteón como caso en que el nombre visible de Agripa recuerda una fase anterior. La historia institucional del edificio distingue la fundación original de las reconstrucciones imperiales conservadas.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [218100, 220560)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia sostiene la cronología de la fábrica actual y qué parte depende de atribuciones discutidas?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [218100, 220560)",
+          "characterRange": [
+            218100,
+            220560
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Cultura de Italia · historia del Panteón de Roma",
+          "url": "https://direzionemuseiroma.cultura.gov.it/pantheon/cenni-storici/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1987",
+      "title": "Compra de apoyo pretoriano y disputa imperial en 193",
+      "statement": "Dión Casio presenta el apoyo de la guardia a Didio Juliano como dependiente de una puja tras la muerte de Pertinax. La reacción de ejércitos provinciales muestra que esa promesa podía facilitar la investidura inicial y que su continuidad dependía de otros mandos.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [221540, 224220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo distribuyen las fuentes el poder de decisión entre dinero prometido, guardia, Senado y mandos de provincias?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [221540, 224220)",
+          "characterRange": [
+            221540,
+            224220
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Dión Casio, Historia romana",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1988",
+      "title": "Selección de episodios y reputación de la guardia imperial",
+      "statement": "El invitado observa que narrar traiciones célebres sobrerrepresenta crisis respecto a periodos de servicio ordinario. Las prosopografías, carreras y datos sobre guarnición permiten comprobar las generalizaciones sobre todo el cuerpo.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [224180, 225620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros podrían estimar cambios de tamaño, renovación y servicio a través de distintos reinados?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [224180, 225620)",
+          "characterRange": [
+            224180,
+            225620
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Dión Casio, Historia romana",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1989",
+      "title": "Episodio de Metio Fufecio y frecuencia de un castigo",
+      "statement": "La conversación vuelve al relato que atribuye a Tulo Hostilio un castigo excepcional después de una deserción. El propio entrevistado indica su escasa evidencia sobre repetición, y Livio marca su carácter excepcional dentro de su narración.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [227030, 228450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permite decir una escena única y qué testimonios harían falta para hablar de una práctica habitual?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [227030, 228450)",
+          "characterRange": [
+            227030,
+            228450
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1990",
+      "title": "Tablillas de maldición como vestigios de prácticas y expectativas",
+      "statement": "La entrevista trata la creencia en maldiciones y las tablillas inscritas. El soporte, contexto de depósito y texto permiten estudiar acciones y expectativas de quienes las usaron. La inscripción permite inferir la expectativa del autor de la maldición.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [230080, 231500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del ritual se infiere del contexto y qué parte está expresamente escrita?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [230080, 231500)",
+          "characterRange": [
+            230080,
+            231500
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Roman Inscriptions of Britain · tablilla de maldición de Bath",
+          "url": "https://romaninscriptionsofbritain.org/inscriptions/TabSulis4"
+        }
+      ]
+    },
+    {
+      "id": "idea-1991",
+      "title": "Alejandro frente a Roma como contrafactual antiguo",
+      "statement": "El cierre señala la digresión en la que Livio considera cómo habría acabado un encuentro entre Alejandro y Roma. La digresión documenta una comparación de capacidades y valores del historiador en lugar del resultado de una guerra que no ocurrió.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F52",
+        "title": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "author": "Iban Martín y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [234000, 234970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué supuestos sobre mandos, aliados y permanencia de campañas explican la conclusión de Livio?",
+      "evidence": [
+        {
+          "sourceId": "F52",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [234000, 234970)",
+          "characterRange": [
+            234000,
+            234970
+          ],
+          "speaker": "Iban Martín y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
+          "url": "https://classics.mit.edu/Livy/liv.html"
         }
       ]
     }
@@ -110563,6 +113503,663 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Popularidad, revisión independiente y resolución probatoria son resultados diferentes.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2737",
+      "from": "idea-1919",
+      "to": "idea-1832",
+      "kind": "relaciona",
+      "note": "La resolución del relato depende de lo que permite fechar cada clase de testimonio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2738",
+      "from": "idea-1920",
+      "to": "idea-1610",
+      "kind": "precisa",
+      "note": "La continuidad formal hace que un único año no capture todas las transiciones institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2739",
+      "from": "idea-1921",
+      "to": "idea-1832",
+      "kind": "ejemplifica",
+      "note": "Un lugar conocido puede recibir explicaciones literarias diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2740",
+      "from": "idea-1922",
+      "to": "idea-1584",
+      "kind": "relaciona",
+      "note": "La integración de los sabinos y la muerte del fundador organizan tradiciones distintas de la primera Roma.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2741",
+      "from": "idea-1923",
+      "to": "idea-1832",
+      "kind": "permite_contrastar",
+      "note": "Un proceso urbano prolongado se puede comparar con la atribución regia transmitida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2742",
+      "from": "idea-1924",
+      "to": "idea-1586",
+      "kind": "relaciona",
+      "note": "Ambos relatos presentan conductas individuales como ejemplos públicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2743",
+      "from": "idea-1925",
+      "to": "idea-1921",
+      "kind": "permite_contrastar",
+      "note": "Una tradición con testigos escritos y visuales permite comprobar qué elementos son compartidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2744",
+      "from": "idea-1926",
+      "to": "idea-1920",
+      "kind": "relaciona",
+      "note": "Las convenciones de inicio de una etapa resumen instituciones cuyo funcionamiento se transmite de modo desigual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2745",
+      "from": "idea-1927",
+      "to": "idea-1924",
+      "kind": "relaciona",
+      "note": "El parentesco y la acción personal adquieren valor explicativo en estas historias públicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2746",
+      "from": "idea-1928",
+      "to": "idea-1599",
+      "kind": "relaciona",
+      "note": "El tribunado y el voto centuriado representan vías diferentes de intervención política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2747",
+      "from": "idea-1929",
+      "to": "idea-1926",
+      "kind": "permite_contrastar",
+      "note": "La selección del rey y el reparto consular responden de modo distinto a la continuidad del mando.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2748",
+      "from": "idea-1930",
+      "to": "idea-1598",
+      "kind": "relaciona",
+      "note": "El cambio de estatuto constituye una vía concreta dentro de la historia de la esclavización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2749",
+      "from": "idea-1931",
+      "to": "idea-1929",
+      "kind": "precisa",
+      "note": "La comisión excepcional altera el reparto habitual de facultades y su calendario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2750",
+      "from": "idea-1932",
+      "to": "idea-1586",
+      "kind": "relaciona",
+      "note": "El asedio galo ofrece otra derrota transmitida con elementos de recuperación moral.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2751",
+      "from": "idea-1933",
+      "to": "idea-1586",
+      "kind": "precisa",
+      "note": "La disputa sobre el rescate muestra cómo se reelabora un asedio en torno a un protagonista.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2752",
+      "from": "idea-1934",
+      "to": "idea-1933",
+      "kind": "relaciona",
+      "note": "Camilo enlaza en ambos relatos victorias políticas con renovación de la comunidad romana.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2753",
+      "from": "idea-1935",
+      "to": "idea-1928",
+      "kind": "relaciona",
+      "note": "Las relaciones de deuda y la movilización plebeya se entrecruzan en las historias transmitidas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2754",
+      "from": "idea-1936",
+      "to": "idea-1935",
+      "kind": "precisa",
+      "note": "La memoria de la defensa del Capitolio compite con la lectura de la movilización por deudas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2755",
+      "from": "idea-1937",
+      "to": "idea-1936",
+      "kind": "relaciona",
+      "note": "Una sentencia narrada puede reflejar nociones de sacrificio, espacio y orden público.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2756",
+      "from": "idea-1938",
+      "to": "idea-1937",
+      "kind": "precisa",
+      "note": "Conocer el uso de una pena y conocer su origen son cuestiones documentales diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2757",
+      "from": "idea-1939",
+      "to": "idea-1590",
+      "kind": "relaciona",
+      "note": "Hispania permite contrastar una intervención de guerra con sus efectos posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2758",
+      "from": "idea-1940",
+      "to": "idea-1939",
+      "kind": "precisa",
+      "note": "La guerra fuera de Italia exigía capacidades y recursos nuevos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2759",
+      "from": "idea-1941",
+      "to": "idea-1940",
+      "kind": "relaciona",
+      "note": "Las consecuencias de la primera guerra cambiaron el espacio de actuación cartaginés.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2760",
+      "from": "idea-1942",
+      "to": "idea-1941",
+      "kind": "relaciona",
+      "note": "La composición del ejército refleja redes y reclutamientos regionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2761",
+      "from": "idea-1943",
+      "to": "idea-1942",
+      "kind": "precisa",
+      "note": "El resultado político de una campaña exige atender a los apoyos posteriores a la llegada del ejército.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2762",
+      "from": "idea-1944",
+      "to": "idea-1943",
+      "kind": "relaciona",
+      "note": "La competencia por alianzas condiciona ambos desenlaces en teatros distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2763",
+      "from": "idea-1945",
+      "to": "idea-1938",
+      "kind": "permite_contrastar",
+      "note": "La fecha del primer testimonio cambia lo que se puede afirmar de una anécdota hostil.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2764",
+      "from": "idea-1946",
+      "to": "idea-1931",
+      "kind": "permite_contrastar",
+      "note": "Otro encargo extraordinario permite examinar sus límites y su terminación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2765",
+      "from": "idea-1947",
+      "to": "idea-1927",
+      "kind": "permite_contrastar",
+      "note": "Dos relatos de abuso vinculan la situación de mujeres con rupturas institucionales de naturaleza distinta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2766",
+      "from": "idea-1948",
+      "to": "idea-1946",
+      "kind": "precisa",
+      "note": "La transmisión posterior permite medir qué parte de la codificación es accesible.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2767",
+      "from": "idea-1949",
+      "to": "idea-1598",
+      "kind": "precisa",
+      "note": "Las ocupaciones permiten estudiar grados de autonomía práctica dentro del mismo estatuto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2768",
+      "from": "idea-1950",
+      "to": "idea-1949",
+      "kind": "relaciona",
+      "note": "La coerción dependía de normas e interpretaciones cuya práctica variaba según el caso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2769",
+      "from": "idea-1951",
+      "to": "idea-1949",
+      "kind": "precisa",
+      "note": "Las perspectivas de manumisión variaban según actividad, acceso a recursos y posición doméstica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2770",
+      "from": "idea-1952",
+      "to": "idea-1624",
+      "kind": "relaciona",
+      "note": "La escala de la programación amplía la demanda de organización y recursos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2771",
+      "from": "idea-1953",
+      "to": "idea-1628",
+      "kind": "precisa",
+      "note": "Una pieza fechada documenta a dos participantes en vez de estimar la frecuencia total.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2772",
+      "from": "idea-1954",
+      "to": "idea-1837",
+      "kind": "precisa",
+      "note": "Los gestos de actores distintos exigen pruebas distintas aunque aparezcan en la misma escena.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2773",
+      "from": "idea-1955",
+      "to": "idea-1625",
+      "kind": "precisa",
+      "note": "Una mención de espectáculo acuático requiere identificar su recinto y distinguirlo de los combates ordinarios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2774",
+      "from": "idea-1956",
+      "to": "idea-1952",
+      "kind": "relaciona",
+      "note": "La programación pública también permite estudiar la rivalidad entre espectadores y ciudades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2775",
+      "from": "idea-1957",
+      "to": "idea-1935",
+      "kind": "permite_contrastar",
+      "note": "Abastecimiento y alivio de deudas ofrecían fuentes diferentes de apoyo popular.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2776",
+      "from": "idea-1958",
+      "to": "idea-1957",
+      "kind": "precisa",
+      "note": "La imagen posterior de Ahala permite estudiar recepción del relato y legitimación política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2777",
+      "from": "idea-1959",
+      "to": "idea-1928",
+      "kind": "precisa",
+      "note": "Las vías de acceso a cargos cambian a lo largo del conflicto de los órdenes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2778",
+      "from": "idea-1960",
+      "to": "idea-1957",
+      "kind": "precisa",
+      "note": "La atribución de una intención a Melio depende de las voces que transmiten la acusación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2779",
+      "from": "idea-1961",
+      "to": "idea-1603",
+      "kind": "presupone",
+      "note": "La crisis que recibe César se entiende a partir de precedentes de poder personal armado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2780",
+      "from": "idea-1962",
+      "to": "idea-1960",
+      "kind": "relaciona",
+      "note": "El vocabulario político importa tanto para el relato del conflicto como para lo que hizo cada actor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2781",
+      "from": "idea-1963",
+      "to": "idea-1961",
+      "kind": "ejemplifica",
+      "note": "La fidelidad a un mando exiliado podía combinar fuerzas romanas y apoyos locales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2782",
+      "from": "idea-1964",
+      "to": "idea-1963",
+      "kind": "relaciona",
+      "note": "La autoridad simbólica se añade a los vínculos políticos de la coalición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2783",
+      "from": "idea-1965",
+      "to": "idea-1590",
+      "kind": "ejemplifica",
+      "note": "El caso de Itálica hace visible la permanencia posterior a una campaña.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2784",
+      "from": "idea-1966",
+      "to": "idea-1959",
+      "kind": "permite_contrastar",
+      "note": "La ampliación de ciudadanía y el acceso a magistraturas son formas distintas de integración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2785",
+      "from": "idea-1967",
+      "to": "idea-1835",
+      "kind": "ejemplifica",
+      "note": "Los detalles narrativos de juventud pueden anticipar el tipo de protagonista que el biógrafo quiere mostrar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2786",
+      "from": "idea-1968",
+      "to": "idea-1958",
+      "kind": "permite_contrastar",
+      "note": "Distintas carreras republicanas se apoyaron en antepasados y precedentes reivindicados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2787",
+      "from": "idea-1969",
+      "to": "idea-1604",
+      "kind": "precisa",
+      "note": "Una función de coordinación política compartida puede adoptar formas jurídicas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2788",
+      "from": "idea-1970",
+      "to": "idea-1605",
+      "kind": "precisa",
+      "note": "El relato del general nombra adversarios y aliados mientras organiza su propia justificación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2789",
+      "from": "idea-1971",
+      "to": "idea-1969",
+      "kind": "precisa",
+      "note": "La estructura informal depende de compromisos que podían alterarse con la desaparición de sus sostenes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2790",
+      "from": "idea-1972",
+      "to": "idea-1607",
+      "kind": "permite_contrastar",
+      "note": "Dos fórmulas famosas transmitidas por biógrafos requieren evaluar la variante y la distancia al hecho.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2791",
+      "from": "idea-1973",
+      "to": "idea-1972",
+      "kind": "permite_contrastar",
+      "note": "La narración de la guerra civil combina hechos fechables con distintos tipos de tradición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2792",
+      "from": "idea-1974",
+      "to": "idea-1603",
+      "kind": "precisa",
+      "note": "La conciliación de antiguos rivales formó parte de la reorganización que siguió a la crisis.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2793",
+      "from": "idea-1975",
+      "to": "idea-1683",
+      "kind": "precisa",
+      "note": "La forma narrativa de un encuentro célebre se puede separar de sus circunstancias políticas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2794",
+      "from": "idea-1976",
+      "to": "idea-1975",
+      "kind": "relaciona",
+      "note": "El relato de la estancia de César reúne escenas transmitidas por testigos tardíos con distintos detalles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2795",
+      "from": "idea-1977",
+      "to": "idea-1931",
+      "kind": "permite_contrastar",
+      "note": "Una comisión temporal y una dictadura perpetua tienen marcos de legitimación diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2796",
+      "from": "idea-1978",
+      "to": "idea-1977",
+      "kind": "relaciona",
+      "note": "La sede senatorial y los actos públicos ofrecen clases distintas de indicios sobre el poder.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2797",
+      "from": "idea-1979",
+      "to": "idea-1974",
+      "kind": "relaciona",
+      "note": "Las relaciones construidas durante la vida de César fueron invocadas por rivales después de su muerte.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2798",
+      "from": "idea-1980",
+      "to": "idea-1608",
+      "kind": "precisa",
+      "note": "La figura propagandística de Cleopatra contribuye a una reformulación de la propia guerra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2799",
+      "from": "idea-1981",
+      "to": "idea-1920",
+      "kind": "precisa",
+      "note": "La cronología de los títulos y la de los poderes constitucionales necesitan series separadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2800",
+      "from": "idea-1982",
+      "to": "idea-1835",
+      "kind": "precisa",
+      "note": "Repetir una anécdota de carácter como acto acreditado cambia su alcance.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2801",
+      "from": "idea-1983",
+      "to": "idea-1981",
+      "kind": "relaciona",
+      "note": "La atribución formal de títulos puede ir precedida de una disputa efectiva sobre quién manda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2802",
+      "from": "idea-1984",
+      "to": "idea-1612",
+      "kind": "precisa",
+      "note": "La cronología de decisiones y beneficios no determina por sí sola el origen del fuego.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2803",
+      "from": "idea-1985",
+      "to": "idea-1984",
+      "kind": "permite_contrastar",
+      "note": "Localizar una represión y probar una muerte en un lugar concreto requieren datos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2804",
+      "from": "idea-1986",
+      "to": "idea-1981",
+      "kind": "permite_contrastar",
+      "note": "Una inscripción preserva un nombre con un propósito que puede diferir de fechar la obra donde se lee.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2805",
+      "from": "idea-1987",
+      "to": "idea-1983",
+      "kind": "permite_contrastar",
+      "note": "La guardia incide en dos sucesiones cuya relación con el Senado y otros ejércitos fue diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2806",
+      "from": "idea-1988",
+      "to": "idea-1987",
+      "kind": "matiza",
+      "note": "La crisis de 193 informa sobre un episodio de intervención política dentro de una historia más larga.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2807",
+      "from": "idea-1989",
+      "to": "idea-1937",
+      "kind": "precisa",
+      "note": "La frecuencia de una sanción no se puede estimar a partir de la sola presencia en un relato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2808",
+      "from": "idea-1990",
+      "to": "idea-1973",
+      "kind": "permite_contrastar",
+      "note": "La inscripción de un acto ritual y su recreación en una epopeya dan acceso a fenómenos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2809",
+      "from": "idea-1991",
+      "to": "idea-1919",
+      "kind": "ejemplifica",
+      "note": "Un autor puede interrumpir una secuencia histórica para construir deliberadamente otra clase de argumento.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -114033,6 +117630,132 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 136.195 caracteres UTF-16 de los subtítulos recuperados sin minutaje. Las fichas atribuyen al entrevistado sus hallazgos alegados y enlazan contrastes documentales sobre identificación, cronología y validación de estructuras. Sigue pendiente el cotejo audiovisual."
+    },
+    "F52": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "48b40fc65451c5e0862485772f929e65d97158022905656c28a176555a0687b1",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 235957,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 19000,
+          "sha256": "3e0b015a298340ea7ebb7c71ad91ed8b31fb9c0389b801b32948f5f3488c6f4b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Formato narrativo, convenciones cronológicas, Rómulo, sabinas y versiones de Tarpeya."
+        },
+        {
+          "start": 19000,
+          "end": 37400,
+          "sha256": "fdb0897ea6157801f5f314f9ca5410d9b640ad0181b1e6cec85974fd1fe9468e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Apoteosis, Foro, tradiciones sobre la monarquía, Servio Tulio y crisis de los Tarquinios."
+        },
+        {
+          "start": 37400,
+          "end": 54600,
+          "sha256": "aef4d2f95c6674b3a51faa807c9a014943335830e0d5926ec4bf1c14d7ae8cd9",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Lucrecia, primeras magistraturas, plebe, reclutamiento, Porsena y derrota ante Breno."
+        },
+        {
+          "start": 54600,
+          "end": 73000,
+          "sha256": "39ff8a0ea1a48c2b4c07839a8d8bbd637bdc3d770e9f7759fa792c767b32ffd8",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Saqueo galo, Veyes, cultos, Manlio Capitolino, deudas y prácticas punitivas."
+        },
+        {
+          "start": 73000,
+          "end": 89000,
+          "sha256": "2d43a0c487eec2a5f9a13ee69c3f887dbbdd2823f766bf5ef2b8a007b625c775",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Expansión fuera de Italia, guerras púnicas, Aníbal, alianzas y final de Cartago."
+        },
+        {
+          "start": 89000,
+          "end": 105400,
+          "sha256": "b3811bc06d6d45dd0b46e8952d30dc245fa43ddb4eb6868aa485ddfd2dc0b3a1",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Decenvirato, Virginia, Doce Tablas, trabajo esclavo y manumisión."
+        },
+        {
+          "start": 105400,
+          "end": 125000,
+          "sha256": "76ad0f9c937878c11c75befa42eec8fcaa4c2f9439bd936893d536e7a77a89cf",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Gladiadores, espectáculos, organización, iconografía y recintos."
+        },
+        {
+          "start": 125000,
+          "end": 138000,
+          "sha256": "8c2b8540ae0adfd4995a74d47ee4e476f8749121e6415de291947d52e23206cb",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Pausa publicitaria, abastecimiento, Melio, representación política y fuentes de élite."
+        },
+        {
+          "start": 138000,
+          "end": 153000,
+          "sha256": "0f705cf9d14a1da0050b16c12a94971721d9a227ad6f698a810f8dca8972a2c2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Mario y Sila, Sertorio, Hispania, guerra social y transición hacia César."
+        },
+        {
+          "start": 153000,
+          "end": 169000,
+          "sha256": "1cd56b87b3ab6162173562f929948b4a17b518c38cb4173d1169f9835dce696f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "César, biografía, magistraturas, alianza informal, Galias y rivalidad con Pompeyo."
+        },
+        {
+          "start": 169000,
+          "end": 184000,
+          "sha256": "1e35637f49225b54def654c83dd744ad5d752cbbd22637633b779727584542de",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Rubicón, guerra civil, poesía de Lucano, Pompeyo, Egipto, Cleopatra y poderes de César."
+        },
+        {
+          "start": 184000,
+          "end": 201000,
+          "sha256": "f70b8381ce432c56c397b861635e46b0754bdb14b24ae4e338622385e2f98557",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Idus, funeral, testamento, rivalidad por la sucesión, Augusto y titulatura."
+        },
+        {
+          "start": 201000,
+          "end": 219000,
+          "sha256": "d0085632f6541459f7c8f9d61a0ea2dd514f93742ec474187c8aaa2a0c3a3714",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Calígula, Claudio, guardia, incendio de Roma, memoria de Nerón y dinastía Flavia."
+        },
+        {
+          "start": 219000,
+          "end": 235957,
+          "sha256": "cb003a6020c9333fdc31398ccb3c05e73d98655381b2c7d400d89d7d93323daf",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Adriano, sucesión de 193, Metio Fufecio, prácticas rituales, contrafactual de Livio y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 235.957 caracteres UTF-16 de los subtítulos recuperados sin minutaje. Las fichas distinguen relatos ejemplares, testimonios materiales, hipótesis biográficas y cambios institucionales. Se mantiene pendiente el cotejo audiovisual."
     }
   }
 };
