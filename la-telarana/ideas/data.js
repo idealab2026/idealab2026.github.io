@@ -45436,6 +45436,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F24",
+          "anchor": "00:23:14–00:24:12",
+          "segmentRange": [
+            785,
+            815
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El ponente plantea que la política exterior comparte líneas de continuidad entre las administraciones de Biden y Trump."
         }
       ]
     },
@@ -45468,6 +45481,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F24",
+          "anchor": "00:55:57–00:57:14",
+          "segmentRange": [
+            1884,
+            1928
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El ponente vuelve a invocar RAND 2019 como explicación de decisiones posteriores que habría que verificar por separado."
         }
       ],
       "documentaryReferences": [
@@ -45736,6 +45762,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se comparan ofertas internacionales de financiación e infraestructura y sus posibles condiciones."
+        },
+        {
+          "sourceId": "F24",
+          "anchor": "00:14:42–00:15:43",
+          "segmentRange": [
+            496,
+            531
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se discuten hipótesis sobre condiciones financieras e infraestructura en contratos con países receptores."
         }
       ]
     },
@@ -45864,6 +45903,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F24",
+          "anchor": "00:34:42–00:35:43",
+          "segmentRange": [
+            1175,
+            1207
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El ponente plantea que Estados Unidos y China pueden mantener cooperación en algunas materias pese a la rivalidad."
         }
       ]
     },
@@ -46005,6 +46057,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F24",
+          "anchor": "00:56:05–00:57:14",
+          "segmentRange": [
+            1888,
+            1928
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El ponente vuelve sobre una hipótesis de atribución de los daños de Nord Stream."
         }
       ]
     },
@@ -46082,6 +46147,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El diálogo reúne antecedentes de responsables públicos y dudas sobre nombramientos. Se aplica el criterio de distinguir alegaciones, resoluciones y procedimiento de designación."
+        },
+        {
+          "sourceId": "F24",
+          "anchor": "01:05:03–01:07:22",
+          "segmentRange": [
+            2188,
+            2260
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "En el turno de preguntas se discuten interpretaciones sobre actuaciones judiciales. La ficha aplica el criterio de identificar el auto y su alcance antes de atribuir responsabilidades."
         }
       ],
       "documentaryReferences": [
@@ -47998,6 +48076,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F24",
+          "anchor": "00:02:52–00:04:07",
+          "segmentRange": [
+            93,
+            134
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez invoca la idea de Eisenhower y plantea cómo aplicarla a los proveedores contemporáneos de tecnología."
         }
       ],
       "documentaryReferences": [
@@ -48450,6 +48541,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F24",
+          "anchor": "00:35:19–00:36:40",
+          "segmentRange": [
+            1195,
+            1238
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El ponente liga la posibilidad de sustituir suministros a la capacidad de refinado y a varias industrias dependientes."
         }
       ]
     },
@@ -48836,6 +48940,917 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F24",
+          "anchor": "00:43:33–00:44:42",
+          "segmentRange": [
+            1467,
+            1501
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Al responder a una pregunta de inversión, el ponente distingue conocer el escenario de acertar sus movimientos concretos."
+        }
+      ]
+    },
+    {
+      "id": "idea-0990",
+      "title": "Calendario de anuncios geopolíticos y precios del petróleo",
+      "statement": "Ramírez sugiere que anuncios y rectificaciones afectan a los precios del petróleo. Un estudio de eventos puede fechar cada noticia y separar su efecto de inventarios, demanda, vencimientos y acontecimientos simultáneos.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:00:22–00:01:25",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué variación permanece al comparar ventanas homogéneas con días sin anuncios?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:00:22–00:01:25",
+          "segmentRange": [
+            12,
+            43
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0991",
+      "title": "Elección pública y comparación de incentivos institucionales",
+      "statement": "El ponente recurre a James Buchanan para estudiar cómo responden autoridades y empresas a reglas e incentivos. La aplicación requiere identificar qué puede decidir cada agente y cómo cambian sus recompensas según el procedimiento.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:03:35–00:04:36",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conducta observable cambiaría si se modifica una regla concreta?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:03:35–00:04:36",
+          "segmentRange": [
+            117,
+            151
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0992",
+      "title": "Emergencia reiterada y cambio de normas aceptadas",
+      "statement": "Ramírez plantea que enmarcar decisiones sucesivas como emergencias puede alterar lo que el público acepta. El contraste requiere seguir duración, mecanismos de renovación, controles y cambios observables en preferencias.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:06:06–00:07:11",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida excepcional permaneció tras la emergencia y qué datos muestran un cambio de aceptación?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:06:06–00:07:11",
+          "segmentRange": [
+            203,
+            241
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0993",
+      "title": "Selección competitiva y apoyo posterior a empresas nacionales",
+      "statement": "Ramírez describe un modelo en el que empresas chinas compiten en una primera fase y algunas reciben respaldo público después. Evaluarlo requiere observar entradas, salidas, apoyos y capacidad de mantener cuota sin ayudas.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:07:14–00:08:23",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué sector permite distinguir el desempeño previo al apoyo del efecto de recibirlo?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:07:14–00:08:23",
+          "segmentRange": [
+            244,
+            282
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0994",
+      "title": "Conectividad terrestre y marítima con costes comparables",
+      "statement": "La conferencia trata a Irán como un nodo potencial en las conexiones entre China y Europa. Valorar una alternativa terrestre exige comparar capacidad, plazos, transferencias, permisos y coste por tipo de carga.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:10:56–00:12:32",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tipo de mercancía puede cambiar de ruta en un escenario documentado y con qué capacidad?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:10:56–00:12:32",
+          "segmentRange": [
+            372,
+            423
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0995",
+      "title": "Relevancia de pasos marítimos según el flujo medido",
+      "statement": "El ponente compara Ormuz y Malaca. La EIA ofrece datos de tránsito con periodos y productos diferenciados. El peso de cada paso depende del cargamento, origen y destino examinados.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:11:59–00:13:07",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida refleja la exposición relevante para un importador y qué periodo cubre?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:11:59–00:13:07",
+          "segmentRange": [
+            403,
+            443
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Administración de Información Energética de Estados Unidos · principales pasos del comercio petrolero",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+        }
+      ]
+    },
+    {
+      "id": "idea-0996",
+      "title": "Cooperación estratégica y compromisos de defensa distintos",
+      "statement": "Ramírez examina el alcance de la cooperación entre China e Irán. Verificarla exige distinguir compromisos expresos, proyectos ejecutados y cualquier obligación de asistencia militar invocada.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:13:14–00:14:20",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cláusula o acto posterior demuestra que se asumió la obligación específica discutida?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:13:14–00:14:20",
+          "segmentRange": [
+            447,
+            482
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0997",
+      "title": "Mensajería financiera y compensación como funciones diferentes",
+      "statement": "El ponente contrasta CIPS y SWIFT. El acuerdo publicado por SWIFT sobre mensajería para CIPS permite observar que pueden coexistir. El volumen de transacciones debe interpretarse según qué función realiza cada infraestructura.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:15:35–00:16:16",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del flujo corresponde a mensajes y qué parte a la liquidación efectiva?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:15:35–00:16:16",
+          "segmentRange": [
+            528,
+            549
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Swift · acuerdo para prestar servicios de mensajería a CIPS",
+          "url": "https://www.swift.com/news-events/press-releases/swift-offers-secure-financial-messaging-services-cips"
+        }
+      ]
+    },
+    {
+      "id": "idea-0998",
+      "title": "Restablecimiento de relaciones diplomáticas y alcance regional",
+      "statement": "Ramírez interpreta el acercamiento entre Arabia Saudí e Irán como favorable a la conectividad regional. La declaración de marzo de 2023 documenta compromisos definidos. Su alcance más amplio requiere seguir hechos posteriores y sus causas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:16:39–00:17:40",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromiso bilateral se ejecutó y qué evidencia permite vincularlo con otro resultado regional?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:16:39–00:17:40",
+          "segmentRange": [
+            562,
+            592
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Exteriores chino · declaración conjunta China, Arabia Saudí e Irán de marzo de 2023",
+          "url": "https://www.mfa.gov.cn/eng./zy/gb/202405/t20240531_11367487.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-0999",
+      "title": "Memorando de un corredor y ejecución de proyectos individuales",
+      "statement": "El ponente presenta el corredor India–Oriente Medio–Europa como competidor de otras rutas. El memorando establece principios. La comparación comercial depende de obras, contratos, tráfico y plazos observables.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:17:51–00:19:10",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tramo dispone de financiación y entra en servicio, y qué flujo puede mover?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:17:51–00:19:10",
+          "segmentRange": [
+            599,
+            643
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Gobierno de India · memorando sobre el corredor India–Oriente Medio–Europa",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/sep/doc202399250101.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1000",
+      "title": "Acuerdos de seguridad y facturación del petróleo en dólares",
+      "statement": "Ramírez relaciona la protección de aliados del Golfo con el uso del dólar en el comercio petrolero. Se pueden medir por separado garantías formales, moneda de facturación y preferencias de cartera de los exportadores.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:19:27–00:20:28",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio en los acuerdos de seguridad precede a una alteración verificable de la facturación?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:19:27–00:20:28",
+          "segmentRange": [
+            652,
+            687
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1001",
+      "title": "Exposición de servicios e infraestructura digital a disrupciones geopolíticas",
+      "statement": "La conferencia incluye los centros de datos entre los activos afectados por inestabilidad regional. La evaluación económica puede medir continuidad de servicios, plazos de restauración y exposición de usuarios y proveedores.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:20:03–00:21:18",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicador documenta impacto en servicio o costes y quién asume la pérdida?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:20:03–00:21:18",
+          "segmentRange": [
+            674,
+            712
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1002",
+      "title": "Existencias estratégicas y tiempo de cobertura",
+      "statement": "Ramírez sostiene que las reservas de materias primas dan margen ante interrupciones prolongadas. Evaluarlo requiere distinguir inventarios de uso comercial, stock estratégico, capacidad de movilización y consumo habitual.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:22:14–00:23:26",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuánto tiempo podría cubrir el inventario utilizable en el escenario especificado?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:22:14–00:23:26",
+          "segmentRange": [
+            748,
+            790
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1003",
+      "title": "Reservas de divisas, reservas de oro y métricas de dedolarización",
+      "statement": "El ponente compara la cuota del dólar en reservas y en transacciones. COFER mide la composición por divisas de las reservas de moneda extranjera. Comparar el peso del oro requiere una serie de reservas apropiada y denominadores compatibles.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:24:54–00:26:16",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ocurre con la tendencia al ajustar por tipos de cambio y usar el mismo universo de activos?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:24:54–00:26:16",
+          "segmentRange": [
+            842,
+            885
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fondo Monetario Internacional · composición por divisas de las reservas oficiales",
+          "url": "https://data.imf.org/Datasets/COFER"
+        }
+      ]
+    },
+    {
+      "id": "idea-1004",
+      "title": "Tenencias contabilizadas y motivos de ventas de deuda pública",
+      "statement": "El discurso interpreta descensos en tenencias de bonos del Tesoro como ventas deliberadas o necesidades de liquidez. Las cifras publicadas deben leerse teniendo en cuenta custodia, valoración y diferencia entre posición y flujo.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:26:29–00:27:37",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten identificar la venta neta y atribuirla al titular final?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:26:29–00:27:37",
+          "segmentRange": [
+            892,
+            930
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tesoro de Estados Unidos · preguntas sobre los datos de capital internacional",
+          "url": "https://home.treasury.gov/data/treasury-international-capital-tic-system-home-page/frequently-asked-questions-regarding/ticfaq2"
+        }
+      ]
+    },
+    {
+      "id": "idea-1005",
+      "title": "Dilema de Triffin y condiciones de un emisor de moneda de reserva",
+      "statement": "Ramírez recupera el dilema de Triffin para explicar restricciones sobre el emisor de la moneda de reserva. La formulación histórica bajo convertibilidad al oro y las versiones actuales requieren precisar supuestos y mecanismos por separado.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:28:00–00:29:15",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condición del argumento histórico sigue presente en el régimen monetario que se estudia?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:28:00–00:29:15",
+          "segmentRange": [
+            944,
+            987
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Pagos Internacionales · estudio histórico sobre el dilema de Triffin",
+          "url": "https://www.bis.org/publications/working-paper-684-triffin-dilemma-or-myth"
+        }
+      ]
+    },
+    {
+      "id": "idea-1006",
+      "title": "Plataforma de liquidación, moneda común y convertibilidad en oro",
+      "statement": "El episodio enlaza mBridge con propuestas de liquidación y custodia de oro. La documentación de mBridge describe una plataforma para efectuar pagos transfronterizos con monedas de bancos centrales. Una obligación de convertir saldos en oro requeriría su propio instrumento.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:32:27–00:34:38",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué activo liquida la operación y ante quién se podría hacer valer una conversión?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:32:27–00:34:38",
+          "segmentRange": [
+            1102,
+            1172
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Pagos Internacionales · fase de producto mínimo viable de mBridge",
+          "url": "https://www.bis.org/media-releases/20240605-project-mbridge-reaches-minimum-viable-product-stage-and-invites-further-international"
+        }
+      ]
+    },
+    {
+      "id": "idea-1007",
+      "title": "Transición hegemónica como marco de riesgo",
+      "statement": "El ponente discute la trampa de Tucídides y defiende que la interdependencia puede contener una confrontación. Evaluar el marco requiere comparar transiciones, mecanismos de contención y límites de la analogía histórica.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:34:39–00:36:58",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observación permitiría distinguir rivalidad gestionada de una escalada sostenida?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:34:39–00:36:58",
+          "segmentRange": [
+            1174,
+            1246
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1008",
+      "title": "Consejo de Washington sobre comercio y alianzas en su contexto",
+      "statement": "El ponente usa el mensaje de despedida de George Washington como marco de política exterior. El documento permite precisar qué recomendaba en 1796 y delimitar hasta dónde puede trasladarse a otros acuerdos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez",
+        "location": "00:36:30–00:37:57",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué circunstancias del texto original son comparables con el caso presente?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:36:30–00:37:57",
+          "segmentRange": [
+            1233,
+            1277
+          ],
+          "speaker": "Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Senado de Estados Unidos · discurso de despedida de George Washington",
+          "url": "https://www.senate.gov/about/traditions-symbols/washingtons-farewell-address.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-1009",
+      "title": "Gasto electoral documentado y efecto sobre decisiones públicas",
+      "statement": "La conferencia atribuye influencia política al gasto de grupos de presión. Los registros electorales permiten separar contribuciones, gastos independientes y sus destinatarios. El efecto en decisiones requiere comparar votos, agendas y explicaciones alternativas.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y asistentes al turno de preguntas",
+        "location": "00:44:55–00:46:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos vinculan un gasto concreto con la decisión atribuida y qué otros mecanismos explicarían la coincidencia?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:44:55–00:46:21",
+          "segmentRange": [
+            1510,
+            1558
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Federal Electoral de Estados Unidos · datos públicos de financiación electoral",
+          "url": "https://www.fec.gov/data/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1010",
+      "title": "Custodia, acceso y volatilidad en un activo digital",
+      "statement": "El ponente distingue el acceso a un activo digital y su capacidad para conservar valor. Evaluar la custodia exige identificar quién controla las claves y qué derecho contractual tiene el cliente. La estabilidad se mide con una serie de precios y un horizonte.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y asistentes al turno de preguntas",
+        "location": "00:46:51–00:49:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué riesgo corresponde a la custodia y qué parte procede de la variación del precio?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:46:51–00:49:21",
+          "segmentRange": [
+            1570,
+            1655
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1011",
+      "title": "Atribución diferenciada a gobierno, Estado, organizaciones y población",
+      "statement": "El turno de preguntas explicita que las posiciones sobre Israel pueden pertenecer a autoridades, partidos, grupos de presión o ciudadanos. Atribuir una actuación exige identificar al órgano o persona que tuvo capacidad para decidir.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y asistentes al turno de preguntas",
+        "location": "00:50:13–00:51:09",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuente permite determinar quién actuó y en ejercicio de qué atribuciones?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:50:13–00:51:09",
+          "segmentRange": [
+            1681,
+            1713
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1012",
+      "title": "Pronóstico de tensión regional y sucesos que lo delimitan",
+      "statement": "Ramírez propone escenarios sobre las relaciones entre Turquía e Israel. Convertirlos en previsiones comprobables requiere acotar plazo, partes, umbral de escalada y eventos observables.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y asistentes al turno de preguntas",
+        "location": "00:53:26–00:54:49",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hecho distinguiría el escenario anticipado de un deterioro diplomático ordinario?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:53:26–00:54:49",
+          "segmentRange": [
+            1797,
+            1847
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1013",
+      "title": "Actividad militar, objetivos declarados y cese verificable de hostilidades",
+      "statement": "El ponente caracteriza la guerra de Ucrania como terminada pese a referirse a enfrentamientos. Contrastar esa formulación requiere indicar si se refiere a cambios territoriales, actividad militar, capacidad operativa o un cese pactado.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y asistentes al turno de preguntas",
+        "location": "00:57:40–00:58:43",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros fechados permiten establecer si se cumple el criterio de terminación adoptado?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:57:40–00:58:43",
+          "segmentRange": [
+            1944,
+            1983
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1014",
+      "title": "Financiación mutualizada e incentivos para permanecer en una unión monetaria",
+      "statement": "Ramírez sostiene que el acceso a financiación compartida puede reducir el incentivo de un Estado para abandonar la unión. El efecto depende de las reglas de acceso, costes de refinanciación y alternativas nacionales.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y asistentes al turno de preguntas",
+        "location": "00:59:25–01:01:32",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obligación se comparte, quién responde y qué coste tendría la alternativa bajo escenarios comparables?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "00:59:25–01:01:32",
+          "segmentRange": [
+            2005,
+            2068
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1015",
+      "title": "Capacidad nominal y sustitución verificable en semiconductores",
+      "statement": "La conferencia liga el futuro de Taiwán a una relocalización de semiconductores. Probar una sustitución requiere identificar tecnologías, capacidad productiva efectiva, rendimientos, proveedores y plazos de puesta en servicio.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F24",
+        "title": "El nuevo desorden global: El polvorín de Oriente Medio y el Petróleo | Análisis con Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y asistentes al turno de preguntas",
+        "location": "01:01:56–01:03:27",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte de la capacidad cumple una especificación comparable y puede operar sin el insumo sustituido?",
+      "evidence": [
+        {
+          "sourceId": "F24",
+          "anchor": "01:01:56–01:03:27",
+          "segmentRange": [
+            2083,
+            2133
+          ],
+          "speaker": "Lorenzo Ramírez y asistentes al turno de preguntas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina de Rendición de Cuentas de Estados Unidos · proyectos de semiconductores financiados",
+          "url": "https://files.gao.gov/reports/GAO-26-107882/index.html"
         }
       ]
     }
@@ -65535,6 +66550,240 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La preparación ante incertidumbre puede evaluarse aunque un pronóstico concreto falle.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1808",
+      "from": "idea-0990",
+      "to": "idea-0956",
+      "kind": "precisa",
+      "note": "Una regularidad alegada permite formular una prueba fijada antes de observar los resultados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1809",
+      "from": "idea-0991",
+      "to": "idea-0925",
+      "kind": "relaciona",
+      "note": "La contratación pública permite observar incentivos y controles de participantes con funciones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1810",
+      "from": "idea-0992",
+      "to": "idea-0976",
+      "kind": "relaciona",
+      "note": "Una base jurídica de emergencia permite estudiar la duración y revisión de una medida concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1811",
+      "from": "idea-0993",
+      "to": "idea-0965",
+      "kind": "matiza",
+      "note": "La relación entre Estado y empresa puede aparecer en etapas distintas del desarrollo industrial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1812",
+      "from": "idea-0994",
+      "to": "idea-0907",
+      "kind": "relaciona",
+      "note": "Los corredores propuestos pueden compararse con una medida común de coste y fiabilidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1813",
+      "from": "idea-0995",
+      "to": "idea-0943",
+      "kind": "precisa",
+      "note": "Los flujos por paso permiten concretar una exposición que el comercio marítimo mundial no mide por sí solo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1814",
+      "from": "idea-0996",
+      "to": "idea-0900",
+      "kind": "relaciona",
+      "note": "El mandato y las obligaciones se pueden comprobar por el instrumento de cada acuerdo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1815",
+      "from": "idea-0997",
+      "to": "idea-0899",
+      "kind": "precisa",
+      "note": "La distinción operativa ayuda a medir el uso institucional de una red de pagos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1816",
+      "from": "idea-0998",
+      "to": "idea-0996",
+      "kind": "relaciona",
+      "note": "El texto del acuerdo y su aplicación permiten acotar sus consecuencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1817",
+      "from": "idea-0999",
+      "to": "idea-0994",
+      "kind": "precisa",
+      "note": "La capacidad y el coste de una alternativa dependen del grado real de ejecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1818",
+      "from": "idea-1000",
+      "to": "idea-0899",
+      "kind": "relaciona",
+      "note": "La facturación de petróleo es solo una de las medidas de alcance internacional de una moneda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1819",
+      "from": "idea-1001",
+      "to": "idea-0977",
+      "kind": "precisa",
+      "note": "La dependencia de proveedor puede estudiarse también a partir de la continuidad del servicio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1820",
+      "from": "idea-1002",
+      "to": "idea-0978",
+      "kind": "precisa",
+      "note": "Las existencias pueden reducir temporalmente una dependencia de un tramo de la cadena.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1821",
+      "from": "idea-1003",
+      "to": "idea-0843",
+      "kind": "precisa",
+      "note": "Los cambios en cuotas requieren especificar la cesta, la valoración y la medida de uso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1822",
+      "from": "idea-1004",
+      "to": "idea-1003",
+      "kind": "relaciona",
+      "note": "La variación de saldos puede reflejar operaciones o cambios de valoración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1823",
+      "from": "idea-1005",
+      "to": "idea-0979",
+      "kind": "relaciona",
+      "note": "La provisión internacional de liquidez puede observarse mediante instrumentos concretos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1824",
+      "from": "idea-1006",
+      "to": "idea-0997",
+      "kind": "precisa",
+      "note": "La infraestructura en que se registra un pago y el activo con que se liquida cumplen funciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1825",
+      "from": "idea-1007",
+      "to": "idea-0905",
+      "kind": "precisa",
+      "note": "La cooperación selectiva es una forma observable de gestionar parte de la rivalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1826",
+      "from": "idea-1008",
+      "to": "idea-1007",
+      "kind": "relaciona",
+      "note": "El valor de una analogía depende de los rasgos concretos compartidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1827",
+      "from": "idea-1009",
+      "to": "idea-0986",
+      "kind": "precisa",
+      "note": "El rastro financiero complementa el seguimiento de las deliberaciones y decisiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1828",
+      "from": "idea-1010",
+      "to": "idea-0930",
+      "kind": "relaciona",
+      "note": "La forma del derecho del usuario importa además del funcionamiento técnico del instrumento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1829",
+      "from": "idea-1011",
+      "to": "idea-1009",
+      "kind": "matiza",
+      "note": "Verificar la financiación de un grupo tampoco permite generalizarla a una población.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1830",
+      "from": "idea-1012",
+      "to": "idea-1007",
+      "kind": "ejemplifica",
+      "note": "Un caso concreto permite probar si el marco de rivalidad predice resultados distinguibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1831",
+      "from": "idea-1013",
+      "to": "idea-1012",
+      "kind": "precisa",
+      "note": "Una previsión o diagnóstico necesita un umbral observable de escalada o de cese.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1832",
+      "from": "idea-1014",
+      "to": "idea-0983",
+      "kind": "precisa",
+      "note": "El diseño del instrumento compartido concreta parte del margen fiscal nacional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1833",
+      "from": "idea-1015",
+      "to": "idea-0978",
+      "kind": "ejemplifica",
+      "note": "La fabricación avanzada es un tramo de una cadena con otros posibles cuellos de botella.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -67049,6 +68298,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 4123 de 4123 segmentos hasta 02:11:26. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F24": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "2fb6d292b5aa7f9f16da64466a18eab4fb7f98ce7a7b09ff797f77be4ebbfda5",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 2286,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "547b60e47a076c596a0af3bca7be79c2f233457cb1ad420d4f114d8fb4833af3",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Introducción, incentivos, competencia entre empresas, corredores, pasos marítimos, acuerdos y pagos."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "46b14f6f178d2d0ce9bfddb44685d33e5d25d636c9e14922d5d3ba48418bf59b",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Infraestructura logística, riesgo económico, existencias, financiación, reservas, convertibilidad y sistemas monetarios."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "096d7da777c78b8d4216dc54d9fdee6acf56e5293c430cfea57509efa839e005",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Rivalidad gestionada, discurso de Washington, preguntas sobre Europa, gasto electoral, custodia y atribución política."
+        },
+        {
+          "start": 1800,
+          "end": 2286,
+          "sha256": "4ea23e733cbea0ca9b96dc8a25fa5a23b682b3d411e7fd284d85b5cad5133b3d",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Escenarios de tensión regional, Ucrania, financiación europea, semiconductores, discusión de procedimientos judiciales y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 2286 de 2286 segmentos hasta 01:08:06. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
