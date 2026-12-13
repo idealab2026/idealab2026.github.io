@@ -43984,6 +43984,1364 @@ window.IDEALAB_IDEAS_GRAPH = {
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
         }
       ]
+    },
+    {
+      "id": "idea-0850",
+      "title": "Competencia tecnológica, económica y monetaria como ámbitos diferenciados",
+      "statement": "Ramírez propone leer las disputas de poder en tres ámbitos conectados. Los instrumentos de competencia y los resultados observables son distintos en infraestructura tecnológica, flujos comerciales y sistemas de pago.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:03:36–00:05:24",
+        "exactQuote": false
+      },
+      "inquiry": "Definir indicadores propios y comprobar en cada caso qué mecanismo conecta dos ámbitos.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:03:36–00:05:24",
+          "segmentRange": [
+            112,
+            166
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0851",
+      "title": "Capacidad técnica de vigilancia y ejercicio efectivo del poder",
+      "statement": "El invitado distingue entre disponer de herramientas que posibiliten control y haber implantado un régimen de control. Para examinar el salto hacen falta pruebas de uso, finalidades, alcance y vías de supervisión.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:07:12–00:08:49",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar un sistema, su autoridad, funciones habilitadas, auditorías y mecanismos efectivos de reparación.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:07:12–00:08:49",
+          "segmentRange": [
+            216,
+            261
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0852",
+      "title": "Competencia técnica y delegación de decisiones en sistemas tecnológicos",
+      "statement": "La conversación utiliza tecnocracia para hablar tanto de la selección de responsables con conocimientos técnicos como de la mediación tecnológica de decisiones. Son problemas diferentes de delegación y responsabilidad.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:08:42–00:10:11",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar quién fija objetivos, quién desarrolla herramientas y quién revisa y puede revertir sus decisiones.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:08:42–00:10:11",
+          "segmentRange": [
+            258,
+            302
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0853",
+      "title": "Extensión de un complejo institucional a proveedores tecnológicos",
+      "statement": "Ramírez propone incorporar a los proveedores tecnológicos al análisis de las relaciones entre administraciones y contratistas. Su tesis puede examinarse identificando contratos, dependencias y reglas de supervisión.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:10:09–00:11:48",
+        "exactQuote": false
+      },
+      "inquiry": "Cartografiar contratos públicos, atribuciones, auditorías y vigencia, sin inferir coordinación a partir de una categoría general.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:10:09–00:11:48",
+          "segmentRange": [
+            302,
+            348
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0854",
+      "title": "Asimetría de información entre proveedores y administraciones",
+      "statement": "La entrevista compara el acceso de empresas y autoridades a información relevante para decisiones. La ventaja depende de qué datos poseen, qué pueden compartir y qué autoridad tiene capacidad de auditoría.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:11:46–00:13:57",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar propietarios, encargados y destinatarios de los datos y contrastar los derechos de acceso con su uso acreditado.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:11:46–00:13:57",
+          "segmentRange": [
+            348,
+            411
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0855",
+      "title": "Valor informativo derivado de agregar y clasificar datos",
+      "statement": "Los interlocutores distinguen la producción de datos de su agregación para inferir patrones y decidir. La utilidad para una tarea depende de cobertura, exclusiones y criterios de integración.",
+      "kind": "mecanismo",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:13:29–00:15:13",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar qué mejora frente a datos separados y qué sesgos añade la integración.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:13:29–00:15:13",
+          "segmentRange": [
+            398,
+            450
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0856",
+      "title": "Financiación, contratos y atribución de la dirección de una empresa",
+      "statement": "El invitado enlaza coincidencias de personas, inversores y contratos con afirmaciones sobre la dirección de empresas. El tipo y la intensidad del vínculo requieren documentos de gobierno, financiación o mandato diferenciados.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:15:11–00:17:39",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar participaciones y derechos de voto, decisiones del consejo y contratos fechados antes de inferir control.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:15:11–00:17:39",
+          "segmentRange": [
+            450,
+            525
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0857",
+      "title": "Coste de búsqueda y selección de asuntos visibles",
+      "statement": "El invitado describe la selección periodística como un mecanismo que influye en el punto de partida de la investigación del público. Disponibilidad documental, exposición y tiempo de consulta pueden medirse por separado.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:17:22–00:19:16",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar repertorios de fuentes, tiempos de búsqueda y decisiones de cobertura sobre casos equivalentes.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:17:22–00:19:16",
+          "segmentRange": [
+            518,
+            576
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0858",
+      "title": "Medidas de interacción y profundidad informativa de un formato",
+      "statement": "La entrevista contrapone reacciones en vídeos breves y profundidad de sus explicaciones. El éxito según reproducciones o comentarios y el aprendizaje que genera son resultados distintos.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:19:07–00:20:56",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar muestras equivalentes y medir comprensión, retención y alcance, evitando inferir consecuencias clínicas de métricas de plataforma.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:19:07–00:20:56",
+          "segmentRange": [
+            572,
+            628
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0859",
+      "title": "Convergencia por incentivos sin necesidad de dirección central",
+      "statement": "El invitado usa la elección pública para sugerir que actores diferentes pueden actuar de forma parecida al enfrentarse a incentivos similares. La hipótesis se puede comparar con difusión de pautas y con coordinación explícita.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:21:35–00:23:23",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar incentivos, decisiones y casos negativos y comprobar si los actores reaccionan cuando cambian esas condiciones.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:21:35–00:23:23",
+          "segmentRange": [
+            649,
+            709
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0860",
+      "title": "Promesa publicitaria y evaluación del riesgo de una inversión",
+      "statement": "El episodio incorpora un espacio comercial que afirma ventajas de un producto financiero. La afirmación publicitaria y la evidencia histórica sobre rentabilidad, costes, disponibilidad y riesgo requieren fuentes distintas.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:23:20–00:25:13",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar información reglamentaria, metodología, comisiones y restricciones y declarar el interés comercial de la comunicación.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:23:20–00:25:13",
+          "segmentRange": [
+            708,
+            762
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0861",
+      "title": "Beneficio de un uso de IA y condiciones bajo las que se presta",
+      "statement": "Ramírez y el presentador distinguen productividad individual y condiciones de un servicio. Evaluar ambos exige medir la tarea mejorada y comprobar qué datos solicita, conserva o comparte el proveedor.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:25:29–00:26:59",
+        "exactQuote": false
+      },
+      "inquiry": "Documentar tiempo, calidad, términos, configuración y flujos de datos en una misma tarea.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:25:29–00:26:59",
+          "segmentRange": [
+            771,
+            821
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0862",
+      "title": "Uso de IA para localizar fuentes y criterio de corroboración",
+      "statement": "Ramírez describe cómo usa resúmenes para orientar lecturas y cómo una respuesta cambia al aportar información adicional. Una respuesta depende del material disponible y debe cotejarse con los documentos que cita o describe.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:27:03–00:29:32",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar pasaje, edición y contexto de cada cita, y registrar qué datos se facilitaron antes de evaluar una respuesta.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:27:03–00:29:32",
+          "segmentRange": [
+            824,
+            901
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0863",
+      "title": "Complementariedad tecnológica y escenarios de pacto entre competidores",
+      "statement": "El invitado plantea que las dependencias entre Estados Unidos y China pueden crear incentivos de cooperación sectorial. La coexistencia de acuerdos y barreras debe evaluarse sin inferir por ello un pacto general.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:29:32–00:32:44",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar acuerdos técnicos, controles vigentes y datos comerciales por sector y horizonte.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:29:32–00:32:44",
+          "segmentRange": [
+            902,
+            994
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0864",
+      "title": "Capacidad computacional anunciada y verificación de una previsión tecnológica",
+      "statement": "La entrevista menciona hipótesis de cómputo, datos y energía para lograr capacidades futuras. Un requisito propuesto y un resultado demostrado pertenecen a niveles distintos.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:34:39–00:37:18",
+        "exactQuote": false
+      },
+      "inquiry": "Definir la capacidad que se pronostica, métricas reproducibles y requisitos que se hayan demostrado en el periodo previsto.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:34:39–00:37:18",
+          "segmentRange": [
+            1052,
+            1124
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0865",
+      "title": "Predicción estadística y uso de una inferencia para decidir",
+      "statement": "El episodio compara usos predictivos en varios ámbitos. La capacidad de identificar un patrón no basta para justificar una decisión sobre personas. Deben examinarse errores, consecuencias y derecho a revisión.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:38:05–00:39:52",
+        "exactQuote": false
+      },
+      "inquiry": "Medir falsos positivos y negativos, límites de uso y vías de impugnación, en condiciones cercanas al uso real.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:38:05–00:39:52",
+          "segmentRange": [
+            1150,
+            1205
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0866",
+      "title": "Agregación de datos y comprobación de anonimización",
+      "statement": "La entrevista cuestiona si ciertos análisis agregados permiten identificar a personas. La agregación y la anonimización requieren verificar cuál es el conjunto publicado y si puede combinarse con otras fuentes.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:39:03–00:40:22",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar el riesgo de reidentificación según el conjunto y el contexto, y consultar las definiciones del RGPD.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:39:03–00:40:22",
+          "segmentRange": [
+            1180,
+            1220
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento general de protección de datos",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=es"
+        }
+      ]
+    },
+    {
+      "id": "idea-0867",
+      "title": "Identidad digital y posibilidad de vincular actividades",
+      "statement": "El invitado interpreta la identidad digital como vía para vincular actividades de una misma persona. El reglamento europeo establece el uso voluntario de la cartera de identidad. La evaluación debe atender además a los datos que revela cada uso y a las alternativas efectivas.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:42:38–00:45:29",
+        "exactQuote": false
+      },
+      "inquiry": "Leer el artículo 5 bis y verificar voluntariedad, atributos compartidos y mecanismos que impiden usos indebidos.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:42:38–00:45:29",
+          "segmentRange": [
+            1292,
+            1373
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento (UE) 2024/1183 sobre identidad digital",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj?locale=es"
+        }
+      ]
+    },
+    {
+      "id": "idea-0868",
+      "title": "Consentimiento formal y capacidad real de elegir un proveedor",
+      "statement": "La discusión plantea si aceptar condiciones de uso implica una opción real cuando un servicio resulta difícil de sustituir. La capacidad de elección depende de costes de cambio, portabilidad, alternativas y finalidades de tratamiento.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:45:36–00:47:46",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar información al usuario, posibilidad de retirar consentimiento y alternativas comparables antes de juzgar la voluntariedad.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:45:36–00:47:46",
+          "segmentRange": [
+            1377,
+            1447
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento general de protección de datos",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=es"
+        }
+      ]
+    },
+    {
+      "id": "idea-0869",
+      "title": "Concentración bursátil y comparación con burbujas históricas",
+      "statement": "Ramírez plantea que el comportamiento de unos pocos valores afecta a la comparación de índices, y lo vincula con la burbuja puntocom. La concentración, la valoración y la evolución de beneficios son observaciones diferentes.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:47:41–00:49:53",
+        "exactQuote": false
+      },
+      "inquiry": "Recalcular los índices con metodología explícita y comparar resultados y beneficios esperados con series históricas equivalentes.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:47:41–00:49:53",
+          "segmentRange": [
+            1446,
+            1510
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0870",
+      "title": "Designación de un sector estratégico y condiciones de apoyo público",
+      "statement": "Los interlocutores asocian ciertas prioridades estratégicas con financiación pública. La designación puede facilitar apoyo, y para evaluar un caso se necesitan instrumento, requisitos, ejecución, resultados y condiciones de salida.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:49:17–00:52:06",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar presupuesto, autorización, beneficiarios, riesgos y resultado medido con la situación previa.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:49:17–00:52:06",
+          "segmentRange": [
+            1495,
+            1577
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0871",
+      "title": "Relaciones entre inversores, clientes y proveedores en empresas de IA",
+      "statement": "El episodio plantea que algunas empresas mantienen a la vez vínculos de inversión y de negocio. Para evaluar dependencia o circularidad financiera hacen falta cuentas y contratos que distingan ingresos, financiación, compromisos y operaciones con partes vinculadas.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:50:45–00:53:52",
+        "exactQuote": false
+      },
+      "inquiry": "Conciliar flujos de caja y estados financieros, identificar notas de partes vinculadas y revisar la secuencia de anuncios.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:50:45–00:53:52",
+          "segmentRange": [
+            1538,
+            1634
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0872",
+      "title": "Pseudonimato y coste de participar en un debate público",
+      "statement": "Ramírez sostiene que exigir identidad visible puede aumentar el coste de intervenir para algunas personas. Pseudonimato, anonimato frente a terceros e identificación por el proveedor son configuraciones distintas.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:54:34–00:58:05",
+        "exactQuote": false
+      },
+      "inquiry": "Medir cambios de participación, riesgos de acoso y garantías de reclamación bajo políticas de identificación distintas.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:54:34–00:58:05",
+          "segmentRange": [
+            1660,
+            1766
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0873",
+      "title": "Carteras de credenciales, certificados y dinero digital como instrumentos distintos",
+      "statement": "La discusión vincula certificados sanitarios, identidad y futuro euro digital. El análisis necesita comparar finalidad, emisor, datos y base jurídica de cada instrumento antes de atribuirles un diseño conjunto.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:58:42–01:01:56",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar los documentos de cada proyecto y verificar si existe interoperabilidad obligatoria, voluntaria o inexistente para usos concretos.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "00:58:42–01:01:56",
+          "segmentRange": [
+            1783,
+            1887
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento (UE) 2024/1183 sobre identidad digital",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj?locale=es"
+        },
+        {
+          "label": "Banco Central Europeo · preguntas frecuentes sobre el euro digital",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.es.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-0874",
+      "title": "Anuncio de un piloto de prestaciones y evidencia de ejecución",
+      "statement": "El invitado menciona una iniciativa que dice encontrarse en preparación y extrapola posibles efectos sobre prestaciones. Un proyecto propuesto, uno autorizado y uno ejecutado son estados distintos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:03:01–01:05:12",
+        "exactQuote": false
+      },
+      "inquiry": "Buscar un expediente, autoridad responsable, presupuesto, usuarios y resultados antes de tratarlo como un programa operativo.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:03:01–01:05:12",
+          "segmentRange": [
+            1921,
+            1987
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0875",
+      "title": "Restricción de uso del dinero y automatización de un pago",
+      "statement": "El invitado atribuye al euro digital límites programados sobre dónde o cuándo gastar. El BCE distingue en el diseño publicado utilizar condiciones para ejecutar un pago y restringir los usos de la unidad monetaria.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:07:17–01:10:12",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar la propuesta normativa y el diseño del BCE y especificar qué parte se refiere a un escenario hipotético.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:07:17–01:10:12",
+          "segmentRange": [
+            2050,
+            2145
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco Central Europeo · preguntas frecuentes sobre el euro digital",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.es.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-0876",
+      "title": "Poder adquisitivo, liquidez y elección de un instrumento de ahorro",
+      "statement": "El episodio contrapone el coste de mantener depósitos al valor de disponer de liquidez. Para evaluar esa decisión se necesitan datos de rentabilidad real, comisiones, liquidez y exposición a pérdidas por instrumento.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:08:46–01:11:14",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar alternativas bajo el mismo horizonte y supuestos de inflación, riesgo y necesidad de disponer del dinero.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:08:46–01:11:14",
+          "segmentRange": [
+            2096,
+            2177
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0877",
+      "title": "Recursos de los hogares y capacidad de participación pública",
+      "statement": "El invitado sostiene que disponer de tiempo y recursos tras cubrir necesidades básicas facilita informarse y participar. La relación propuesta requiere contrastes que separen recursos, redes y preferencias.",
+      "kind": "tesis",
+      "domain": "Instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:10:52–01:12:33",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar horarios, ingresos disponibles y participación con medidas de acceso a información y controles por edad y contexto.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:10:52–01:12:33",
+          "segmentRange": [
+            2167,
+            2216
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0878",
+      "title": "Ficción política como generadora de hipótesis y no como demostración",
+      "statement": "La conversación usa novelas y mitos para describir posibles cambios en instituciones y tecnología. Una analogía permite formular preguntas si se concreta qué mecanismo se compara y qué diferencias subsisten.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:11:44–01:16:16",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar el mecanismo propuesto y contrastarlo en observaciones independientes del relato de ficción.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:11:44–01:16:16",
+          "segmentRange": [
+            2192,
+            2326
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0879",
+      "title": "Prosperidad y democratización como hipótesis comparada",
+      "statement": "El invitado afirma que algunos estrategas esperaban que la apertura económica de China cambiara su sistema político. La hipótesis se contrasta con decisiones, derechos, instituciones y series económicas, evitando generalizar sobre disposiciones culturales de toda una población.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:16:20–01:18:01",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar las estrategias originales y comparar trayectorias alternativas con indicadores políticos explícitos.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:16:20–01:18:01",
+          "segmentRange": [
+            2330,
+            2381
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0880",
+      "title": "Identificación biométrica y garantías en servicios esenciales",
+      "statement": "La entrevista cuestiona intervenciones que vinculan acceso a prestaciones con identificación biométrica. La evaluación de un sistema requiere evidencia sobre consentimiento, necesidad, minimización, alternativas, protección de datos y efectos en el acceso.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:18:17–01:21:09",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar la base jurídica, la arquitectura documentada y las vías de atención para quienes no puedan usar la identificación.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:18:17–01:21:09",
+          "segmentRange": [
+            2390,
+            2476
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento general de protección de datos",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=es"
+        }
+      ]
+    },
+    {
+      "id": "idea-0881",
+      "title": "Finalidad declarada de una intervención y evaluación de sus efectos",
+      "statement": "El episodio contrapone intenciones declaradas y consecuencias que atribuye a programas de política pública. Los efectos sobre personas requieren evidencia directa y no se pueden inferir de afirmaciones generales sobre los motivos de los responsables.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:21:57–01:25:24",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar el programa concreto, diseño de evaluación, resultados observados y explicaciones competidoras.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:21:57–01:25:24",
+          "segmentRange": [
+            2500,
+            2608
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0882",
+      "title": "Diagnósticos de personalidad y explicación de decisiones públicas",
+      "statement": "Los participantes proponen explicaciones psicológicas para decisiones de dirigentes. El análisis público puede observar actos, incentivos y consecuencias sin atribuir un diagnóstico personal sin evaluación clínica.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:28:50–01:32:30",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar decisiones y registros disponibles y distinguir entre caracterización retórica y evidencia de un mecanismo.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:28:50–01:32:30",
+          "segmentRange": [
+            2710,
+            2817
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0883",
+      "title": "Predicción centralizada y variabilidad de la ejecución local",
+      "statement": "Ramírez usa un ejemplo de reparto para mostrar que los sistemas dependen de decisiones ordinarias y hechos contingentes. Un modelo puede describir patrones agregados sin anticipar cada resultado individual.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:36:32–01:38:53",
+        "exactQuote": false
+      },
+      "inquiry": "Definir nivel de predicción, incertidumbre esperada y mecanismos de corrección cuando se incumplan supuestos.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:36:32–01:38:53",
+          "segmentRange": [
+            2940,
+            3014
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0884",
+      "title": "Declaración de publicidad política y alcance de las reglas de difusión",
+      "statement": "El presentador describe una pregunta sobre publicidad electoral al publicar un vídeo. El reglamento europeo regula transparencia y segmentación de publicidad política. El alcance de un formulario y su efecto sobre una publicación requieren examinar también las reglas de la plataforma.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:41:12–01:43:53",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar si un contenido es publicidad, qué se solicita declarar y qué avisos y recursos existen en el procedimiento.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:41:12–01:43:53",
+          "segmentRange": [
+            3090,
+            3170
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento (UE) 2024/900 sobre publicidad política",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/900/oj?locale=es"
+        }
+      ]
+    },
+    {
+      "id": "idea-0885",
+      "title": "Alcance de publicación e hipótesis de intervención algorítmica",
+      "statement": "El episodio infiere limitación deliberada de alcance a partir del rendimiento de publicaciones. Un cambio de audiencia puede responder a múltiples factores. Una auditoría debería comparar casos similares y documentar avisos y reglas.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:44:08–01:46:12",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir distribución, posición en recomendaciones y restricciones comunicadas y comparar rendimientos bajo condiciones equivalentes.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:44:08–01:46:12",
+          "segmentRange": [
+            3180,
+            3245
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0886",
+      "title": "Invitaciones, independencia y divulgación de condiciones",
+      "statement": "Ramírez comenta invitaciones a foros y su decisión de declinar algunas. La evaluación editorial puede distinguir acceso a interlocutores, financiación, derecho de edición y obligaciones de divulgación.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:46:19–01:48:48",
+        "exactQuote": false
+      },
+      "inquiry": "Registrar invitaciones aceptadas, quién asume los costes y qué condiciones pueden influir en el contenido.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:46:19–01:48:48",
+          "segmentRange": [
+            3250,
+            3323
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0887",
+      "title": "Separación entre registro de hechos, interpretación y propuesta",
+      "statement": "Los interlocutores distinguen el análisis periodístico de la recomendación de soluciones. La transparencia editorial consiste en señalar qué se observó, cómo se interpretó y si se formula una preferencia.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:51:27–01:53:26",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar una pieza y comprobar que el lector puede remontar cada afirmación factual hasta sus fuentes.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:51:27–01:53:26",
+          "segmentRange": [
+            3404,
+            3465
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0888",
+      "title": "Capacidad de actuación local frente a inquietudes sistémicas",
+      "statement": "El invitado propone concentrarse también en vínculos cercanos y márgenes de decisión propios. Esta recomendación ética y personal se distingue de la verificación de sus hipótesis sobre el sistema.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:53:43–01:56:54",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar qué medidas describe como decisiones personales y cuáles requerirían evaluar resultados colectivos.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "01:53:43–01:56:54",
+          "segmentRange": [
+            3475,
+            3575
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0889",
+      "title": "Comprobación de afirmaciones afines y respeto de límites de exposición",
+      "statement": "En el cierre, el invitado propone verificar también los mensajes que coinciden con la postura propia y reconoce que no toda persona quiere exponerse al mismo contenido. La evaluación de evidencia no requiere imponer una exposición igual a todos.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "02:00:48–02:04:54",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar fuentes discordantes con criterios comunes y ofrecer localizadores que permitan consultar el material de forma voluntaria.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "02:00:48–02:04:54",
+          "segmentRange": [
+            3697,
+            3822
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0890",
+      "title": "Adopción selectiva de herramientas y preservación de vínculos",
+      "statement": "Los interlocutores discuten usos de la tecnología que aportan acceso y contactos y usos que generan dependencias. Se puede evaluar cada herramienta según finalidad, alternativas y condiciones de salida.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F20",
+        "title": "El experimento secreto con el que las élites nos controlan · entrevista a Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "02:04:54–02:09:44",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar qué tarea se quiere preservar y qué controles o alternativas reducen dependencia sin perder esa función.",
+      "evidence": [
+        {
+          "sourceId": "F20",
+          "anchor": "02:04:54–02:09:44",
+          "segmentRange": [
+            3823,
+            3970
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -59421,6 +60779,375 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La alta frecuencia de declaraciones puede estudiarse junto con la capacidad de verificar y revisar cada una.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1668",
+      "from": "idea-0850",
+      "to": "idea-0780",
+      "kind": "relaciona",
+      "note": "La rivalidad entre potencias puede coexistir con dependencias sectoriales y decisiones diferentes según el ámbito.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1669",
+      "from": "idea-0851",
+      "to": "idea-0745",
+      "kind": "precisa",
+      "note": "Las capacidades disponibles y sus usos comprobados deben registrarse de forma diferenciada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1670",
+      "from": "idea-0852",
+      "to": "idea-0606",
+      "kind": "relaciona",
+      "note": "Entender la responsabilidad requiere identificar los ámbitos de actuación y control de cada órgano.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1671",
+      "from": "idea-0853",
+      "to": "idea-0808",
+      "kind": "precisa",
+      "note": "La dependencia tecnológica se puede verificar por contratos y competencias, además de atribuciones discursivas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1672",
+      "from": "idea-0854",
+      "to": "idea-0810",
+      "kind": "relaciona",
+      "note": "La custodia, la jurisdicción y el acceso efectivo son dimensiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1673",
+      "from": "idea-0855",
+      "to": "idea-0669",
+      "kind": "precisa",
+      "note": "Integrar datos aumenta algunas capacidades a la vez que exige documentar autorizaciones y finalidades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1674",
+      "from": "idea-0856",
+      "to": "idea-0806",
+      "kind": "relaciona",
+      "note": "Las conexiones observadas pueden suscitar una investigación y no establecen por sí solas la autoridad para decidir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1675",
+      "from": "idea-0857",
+      "to": "idea-0790",
+      "kind": "relaciona",
+      "note": "Una conclusión sobre selección editorial requiere observar qué estuvo disponible y qué se mostró.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1676",
+      "from": "idea-0858",
+      "to": "idea-0849",
+      "kind": "precisa",
+      "note": "El volumen y ritmo de contenidos se deben distinguir de sus efectos sobre la comprensión y confianza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1677",
+      "from": "idea-0859",
+      "to": "idea-0817",
+      "kind": "precisa",
+      "note": "Los incentivos compartidos ofrecen una explicación alternativa a la coordinación directa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1678",
+      "from": "idea-0860",
+      "to": "idea-0630",
+      "kind": "ejemplifica",
+      "note": "Etiquetar el patrocinio permite aplicar un criterio de verificación distinto del utilizado para el debate.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1679",
+      "from": "idea-0861",
+      "to": "idea-0854",
+      "kind": "relaciona",
+      "note": "Las ventajas de un servicio y la asimetría informativa que lo acompaña se miden por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1680",
+      "from": "idea-0862",
+      "to": "idea-0649",
+      "kind": "precisa",
+      "note": "La búsqueda asistida y la verificación documental son tareas sucesivas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1681",
+      "from": "idea-0863",
+      "to": "idea-0780",
+      "kind": "matiza",
+      "note": "La interdependencia puede sostener cooperación parcial sin resolver la rivalidad a largo plazo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1682",
+      "from": "idea-0864",
+      "to": "idea-0732",
+      "kind": "precisa",
+      "note": "Una previsión depende de recursos comprometidos y rendimiento demostrado, además del anuncio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1683",
+      "from": "idea-0865",
+      "to": "idea-0587",
+      "kind": "relaciona",
+      "note": "El desempeño de una prueba debe comprobarse en el entorno de aplicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1684",
+      "from": "idea-0866",
+      "to": "idea-0855",
+      "kind": "matiza",
+      "note": "La agregación puede aportar valor y sus garantías de privacidad requieren una comprobación propia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1685",
+      "from": "idea-0867",
+      "to": "idea-0810",
+      "kind": "relaciona",
+      "note": "La identidad usada en el acceso debe distinguirse de quién recibe los datos y con qué finalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1686",
+      "from": "idea-0868",
+      "to": "idea-0861",
+      "kind": "precisa",
+      "note": "El beneficio de un servicio debe evaluarse junto a qué margen conserva quien lo usa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1687",
+      "from": "idea-0869",
+      "to": "idea-0812",
+      "kind": "precisa",
+      "note": "La comparación histórica requiere separar el precio de los activos y el crecimiento de su uso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1688",
+      "from": "idea-0870",
+      "to": "idea-0856",
+      "kind": "relaciona",
+      "note": "Una relación financiera se evalúa por sus instrumentos y derechos verificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1689",
+      "from": "idea-0871",
+      "to": "idea-0869",
+      "kind": "matiza",
+      "note": "La valoración agregada requiere examinar de dónde proceden los ingresos y la financiación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1690",
+      "from": "idea-0872",
+      "to": "idea-0670",
+      "kind": "ejemplifica",
+      "note": "El efecto de vigilar o identificar sobre la conducta se puede examinar con medidas separadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1691",
+      "from": "idea-0873",
+      "to": "idea-0867",
+      "kind": "precisa",
+      "note": "El alcance de una cartera de identidad debe verificarse por función y por norma aplicable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1692",
+      "from": "idea-0874",
+      "to": "idea-0732",
+      "kind": "relaciona",
+      "note": "Un piloto se puede evaluar por resultados solo una vez documentados autorización y ejecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1693",
+      "from": "idea-0875",
+      "to": "idea-0813",
+      "kind": "relaciona",
+      "note": "Los derechos, el emisor y las condiciones de uso definen instrumentos de pago distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1694",
+      "from": "idea-0876",
+      "to": "idea-0815",
+      "kind": "relaciona",
+      "note": "La facilidad de uso y la preservación de valor se comprueban con indicadores diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1695",
+      "from": "idea-0877",
+      "to": "idea-0857",
+      "kind": "precisa",
+      "note": "El coste de buscar información puede depender del tiempo que queda disponible al hogar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1696",
+      "from": "idea-0878",
+      "to": "idea-0763",
+      "kind": "relaciona",
+      "note": "Las analogías sirven para estructurar comparaciones cuyo resultado debe comprobarse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1697",
+      "from": "idea-0879",
+      "to": "idea-0827",
+      "kind": "matiza",
+      "note": "La prosperidad puede relacionarse con actitudes y no determina por sí sola el cambio de régimen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1698",
+      "from": "idea-0880",
+      "to": "idea-0868",
+      "kind": "precisa",
+      "note": "La capacidad de elegir adquiere más importancia cuando el servicio cubre una necesidad esencial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1699",
+      "from": "idea-0881",
+      "to": "idea-0664",
+      "kind": "relaciona",
+      "note": "La finalidad pública se examina junto a condiciones de autorización, control y evaluación de efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1700",
+      "from": "idea-0882",
+      "to": "idea-0622",
+      "kind": "relaciona",
+      "note": "Una atribución clínica a partir de conductas observadas requiere información que la fuente no aporta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1701",
+      "from": "idea-0883",
+      "to": "idea-0865",
+      "kind": "precisa",
+      "note": "La capacidad predictiva depende de su objetivo y del entorno donde se usa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1702",
+      "from": "idea-0884",
+      "to": "idea-0809",
+      "kind": "relaciona",
+      "note": "Una obligación de transparencia requiere distinguirse de decisiones sobre retirada, alcance o monetización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1703",
+      "from": "idea-0885",
+      "to": "idea-0809",
+      "kind": "precisa",
+      "note": "La hipótesis sobre alcance se comprueba con métricas y no solo con la presencia pública del contenido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1704",
+      "from": "idea-0886",
+      "to": "idea-0791",
+      "kind": "relaciona",
+      "note": "Declarar intereses e incentivos observables facilita evaluar el argumento que finalmente se comunica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1705",
+      "from": "idea-0887",
+      "to": "idea-0862",
+      "kind": "relaciona",
+      "note": "La posibilidad de verificar el documento original sostiene la distinción entre hecho e interpretación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1706",
+      "from": "idea-0888",
+      "to": "idea-0877",
+      "kind": "relaciona",
+      "note": "El tiempo y las relaciones cercanas son recursos que pueden facilitar capacidad de actuación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1707",
+      "from": "idea-0889",
+      "to": "idea-0887",
+      "kind": "precisa",
+      "note": "La trazabilidad documenta cómo se verificó un hecho sin convertir una interpretación en obligación para el lector.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1708",
+      "from": "idea-0890",
+      "to": "idea-0861",
+      "kind": "precisa",
+      "note": "La utilidad de un servicio se puede conservar mediante decisiones separadas sobre usos y datos.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -60687,6 +62414,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 2590 de 2590 segmentos hasta 01:31:36. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F20": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "9ab8c237e94bbc025ff00eb5761c9a3c4fa1603a9d9c33f224012f624f2d3f1b",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 4005,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "efbe81cc2ead2500ee19e00e71d31d2a96b9df6c98cd04063ecf353d991d2e50",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Marcos de competencia, capacidad tecnológica y ejercicio de poder, contratación, agregación de datos y selección periodística."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "0cad13c646bcb841982ab487c5a628cdd38c11ca3f57d233153b7aebc46154e3",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Incentivos, patrocinio, verificación de fuentes con IA, colaboración sectorial y criterios para evaluar predicciones."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "44035b48a426498c3e9cd7de9b836d345398d29c43cfd3a907bf3ac3ee9dd08e",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Fuentes y límites de inferencias, identidad digital, consentimiento, mercados y financiación, y pseudonimato."
+        },
+        {
+          "start": 1800,
+          "end": 2400,
+          "sha256": "3714543ae40206591edcb4c22333ca9e7274053322fc87d7464f62d698c62893",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Proyectos de identificación y pago, estado de pilotos, programabilidad, liquidez, participación y límites de analogías."
+        },
+        {
+          "start": 2400,
+          "end": 3000,
+          "sha256": "62aa78ac7b50934f3d8abe2e08c3b53ef456cbe91e4f9bf6309c884f398ca099",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Garantías de identificación, evaluación de programas, responsabilidad, límites de atribuciones clínicas y ejecución local."
+        },
+        {
+          "start": 3000,
+          "end": 3600,
+          "sha256": "bd18ca8af86ff8bf47ff78033527d7239691698d4c2b812f303721668a2278e6",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Reglas de difusión, medición del alcance, independencia de comunicadores, separación entre hechos e interpretación y margen personal de actuación."
+        },
+        {
+          "start": 3600,
+          "end": 4005,
+          "sha256": "8bae15e5185cbf00ff873fa92d3238edff7cb4330eb8c9a619e69a67fafc8c65",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Verificación de afirmaciones afines, límites personales de exposición, herramientas elegidas según la finalidad y cierre de la entrevista."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 4005 de 4005 segmentos hasta 02:10:45. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
