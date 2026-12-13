@@ -65409,6 +65409,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33590, 35150)",
+          "characterRange": [
+            33590,
+            35150
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo atribuye una función logística al cauce del Nilo y propone una relación con la meseta de Guiza."
         }
       ],
       "documentaryReferences": [
@@ -65832,6 +65845,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Los lugares sugeridos en la conversación dependen de interpretaciones que requieren una cronología independiente del relato."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [79020, 80830)",
+          "characterRange": [
+            79020,
+            80830
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación aproxima edad y profundidad para ubicar la estructura alegada en el relato de Platón."
         }
       ],
       "documentaryReferences": [
@@ -67141,6 +67167,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [47000, 49280)",
+          "characterRange": [
+            47000,
+            49280
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado enumera fases de detección remota, prospección e inspección."
         }
       ]
     },
@@ -67618,6 +67657,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Este vídeo reproduce la atribución de los tres monumentos de Guiza a Keops, Kefrén y Micerino."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23600, 24880)",
+          "characterRange": [
+            23600,
+            24880
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado cuestiona la función funeraria de algunas pirámides a partir de cámaras y hallazgos ausentes."
         }
       ],
       "documentaryReferences": [
@@ -67698,6 +67750,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11030, 12120)",
+          "characterRange": [
+            11030,
+            12120
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Donnellan atribuye a otro investigador una segunda Esfinge y presenta la simetría como indicio."
         }
       ]
     },
@@ -67993,6 +68058,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Vivas relaciona la exclusiva de The Times con el incentivo de otros periódicos a difundir la supuesta maldición."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [43320, 44200)",
+          "characterRange": [
+            43320,
+            44200
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista trata la transmisión mediática de maldiciones y formas de cierre de monumentos."
         }
       ],
       "documentaryReferences": [
@@ -68201,6 +68279,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se discute la equivalencia geométrica entre la disposición de Guiza y el cinturón de Orión."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31200, 32500)",
+          "characterRange": [
+            31200,
+            32500
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista presenta la correlación con Orión como un indicio que considera difícil de ignorar."
         }
       ],
       "documentaryReferences": [
@@ -68243,6 +68334,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19880, 21140)",
+          "characterRange": [
+            19880,
+            21140
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista remite a la hipótesis de erosión por agua y fecha anterior en la Esfinge."
         }
       ]
     },
@@ -68317,6 +68421,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [30880, 32350)",
+          "characterRange": [
+            30880,
+            32350
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado relaciona los conductos y la orientación celeste sin precisar el mismo tipo de prueba para cada conducto."
         }
       ],
       "documentaryReferences": [
@@ -75651,6 +75768,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La conversación vuelve sobre aval institucional, acreditación y condiciones administrativas de una misión arqueológica."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [116600, 119660)",
+          "characterRange": [
+            116600,
+            119660
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista distingue comunicar hallazgos, solicitar permisos y atribuir titularidad en marcos jurídicos diferentes."
         }
       ]
     },
@@ -76160,6 +76290,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La conversación recurre al texto platónico como punto de partida del relato en lugar de aportar un registro histórico externo."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70420, 72420)",
+          "characterRange": [
+            70420,
+            72420
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Donnellan recurre a la historia que el diálogo atribuye a sacerdotes egipcios para interpretar referencias locales."
         }
       ],
       "documentaryReferences": [
@@ -81095,6 +81238,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La conversación resume el trazado concéntrico y las obras de acceso en la ciudad narrada."
+        },
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [79120, 80940)",
+          "characterRange": [
+            79120,
+            80940
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado compara una forma batimétrica alegada con el trazado concéntrico descrito por Critias."
         }
       ],
       "documentaryReferences": [
@@ -83885,6 +84041,1464 @@ window.IDEALAB_IDEAS_GRAPH = {
             246210
           ],
           "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1880",
+      "title": "Arquetipo de descubridor y fuerza de una presentación audiovisual",
+      "statement": "La presentación recurre a Indiana Jones para encuadrar al entrevistado y sus hallazgos atribuidos. El encuadre prepara al público para una narrativa de descubrimiento antes de examinar las mediciones.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1600, 3770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia la recepción de una hipótesis cuando primero se presentan el personaje, el lugar o el registro de observación?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1600, 3770)",
+          "characterRange": [
+            1600,
+            3770
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1881",
+      "title": "Prospección de Hawara, respuesta instrumental y lectura arquitectónica",
+      "statement": "Donnellan atribuye a un trabajo anterior una señal de prospección en Hawara. Las publicaciones de exploración del recinto permiten comparar métodos, cobertura y límites de la interpretación de restos arquitectónicos.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8950, 10680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos instrumentales y comprobaciones de campo permiten atribuir una señal a un muro, una cavidad o sedimentos?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8950, 10680)",
+          "characterRange": [
+            8950,
+            10680
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Inge Uytterhoeven e Ingrid Blom-Böer · estudio de prospección del laberinto de Hawara",
+          "url": "https://journals.sagepub.com/doi/10.1177/030751330208800108"
+        },
+        {
+          "label": "Griffith Institute, Universidad de Oxford · bibliografía topográfica de Hawara",
+          "url": "https://www-griffith.ames.ox.ac.uk/topbib/pdf/pm4.pdf#page=126"
+        }
+      ]
+    },
+    {
+      "id": "idea-1882",
+      "title": "Descripción antigua del laberinto y comprobación de su planta",
+      "statement": "La entrevista combina las habitaciones descritas por Heródoto con dimensiones, usos y accesos propuestos para Hawara. La vinculación del recinto con el complejo de Amenemhat III tiene evidencias distintas de una reconstrucción de su planta.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11980, 15370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de la descripción antigua están respaldadas por excavaciones, y qué se sigue sólo de analogías o testimonios?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11980, 15370)",
+          "characterRange": [
+            11980,
+            15370
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Inge Uytterhoeven e Ingrid Blom-Böer · estudio de prospección del laberinto de Hawara",
+          "url": "https://journals.sagepub.com/doi/10.1177/030751330208800108"
+        },
+        {
+          "label": "University College London · Amenemhat III y testimonios asociados",
+          "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/amenemhatIII.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1883",
+      "title": "Atribución de una canalización a Napoleón y cronología hídrica de Hawara",
+      "statement": "La entrevista atribuye inundación y canalización a una decisión de Napoleón. Entre observar agua hoy y establecer su causa histórica median documentos de obra, mapas fechados y una reconstrucción hidrogeológica.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13070, 14330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros identificarían la fecha de construcción, quién la ordenó y cómo cambió el nivel freático?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13070, 14330)",
+          "characterRange": [
+            13070,
+            14330
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Inge Uytterhoeven e Ingrid Blom-Böer · estudio de prospección del laberinto de Hawara",
+          "url": "https://journals.sagepub.com/doi/10.1177/030751330208800108"
+        }
+      ]
+    },
+    {
+      "id": "idea-1884",
+      "title": "Conservación diferencial y expectativa de huellas de una civilización",
+      "statement": "El entrevistado propone que la pérdida de estructuras explique su ausencia. La tafonomía permite modelar qué materiales y rasgos deberían sobrevivir y qué técnicas podrían detectarlos.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17325, 19520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué huellas se esperarían aun con conservación deficiente y cómo conocer la probabilidad de detectarlas?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17325, 19520)",
+          "characterRange": [
+            17325,
+            19520
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1885",
+      "title": "Mecanismo de erosión y fecha independiente para la Esfinge",
+      "statement": "Donnellan presenta la erosión por agua como indicio de una edad mucho mayor. La explicación del desgaste debe contrastarse con estratigrafía, materiales y cronología independiente del monumento.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [20100, 21570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué marcas distinguen causas de erosión y cuáles permiten fechar la propia talla?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20100, 21570)",
+          "characterRange": [
+            20100,
+            21570
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Handbook of Egyptology · arte y arqueología de la meseta de Guiza",
+          "url": "https://academic.oup.com/edited-volume/43506/chapter/364132852"
+        },
+        {
+          "label": "Bonani y colaboradores · datación de material de monumentos de los Reinos Antiguo y Medio",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A967302ADD527BFEB9226457682C0B4A/S0033822200038558a.pdf/radiocarbon-dates-of-old-and-middle-kingdom-monuments-in-egypt.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1886",
+      "title": "Umbrales distintos al hablar del origen de una civilización",
+      "statement": "La entrevista reúne escritura, navegación, arte, ley y comercio como indicadores de civilización. Distintas actividades pueden tener cronologías y formas de organización diferentes, incluso sin formar un único conjunto.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21855, 23590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicador se fecha con cada evidencia y qué criterios justifican reunirlo con otros en una misma categoría?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21855, 23590)",
+          "characterRange": [
+            21855,
+            23590
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1887",
+      "title": "Ausencia de un cadáver y lectura del complejo funerario de Guiza",
+      "statement": "Donnellan toma la ausencia de restos humanos en cámaras concretas y algunas características internas para cuestionar su función. La interpretación funeraria usa además el conjunto monumental, sus instalaciones y su relación con otros contextos.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23610, 24940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué efectos tendrían el saqueo, la reutilización o diferencias de diseño al evaluar un complejo como conjunto?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23610, 24940)",
+          "characterRange": [
+            23610,
+            24940
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Handbook of Egyptology · arte y arqueología de la meseta de Guiza",
+          "url": "https://academic.oup.com/edited-volume/43506/chapter/364132852"
+        },
+        {
+          "label": "Bonani y colaboradores · datación de material de monumentos de los Reinos Antiguo y Medio",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A967302ADD527BFEB9226457682C0B4A/S0033822200038558a.pdf/radiocarbon-dates-of-old-and-middle-kingdom-monuments-in-egypt.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1888",
+      "title": "Motivos compartidos de inundación y sincronización de eventos",
+      "statement": "La conversación aproxima relatos de inundación de varias tradiciones a un evento global. Compararlos requiere distinguir transmisión, formación independiente y evidencias geológicas fechadas por región.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [24890, 26390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fechas y huellas permitirían discriminar un episodio común de una colección de episodios y motivos distintos?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [24890, 26390)",
+          "characterRange": [
+            24890,
+            26390
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Holliday y colaboradores · revisión crítica de la hipótesis de impacto al comienzo del Younger Dryas",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0012825223001915"
+        },
+        {
+          "label": "Cuaternario y Geomorfología · registro costeño de eventos marinos de alta energía en la bahía de Cádiz",
+          "url": "https://recyt.fecyt.es/index.php/CUGEO/article/view/29935"
+        }
+      ]
+    },
+    {
+      "id": "idea-1889",
+      "title": "Aspecto superficial y comprobación de un proceso químico en una cámara",
+      "statement": "La entrevista considera ennegrecimiento y apariencia vítrea como señales de uso técnico. Para inferir un proceso se necesita identificar material, contaminación, cambios posteriores y testigos de comparación.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29300, 31700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué análisis de procedencia conocida permitirían separar combustión, alteración superficial y depósitos de otra causa?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29300, 31700)",
+          "characterRange": [
+            29300,
+            31700
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1890",
+      "title": "Canales excavados y afirmación de un paso marítimo natural antiguo",
+      "statement": "La entrevista plantea una conexión navegable oriental en el Holoceno y la usa para explicar poder territorial. La historia de los canales construidos no establece por sí sola la existencia de ese paso natural.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33300, 34780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué depósitos, fechas y perfiles de terreno permitirían comprobar una comunicación natural entre las dos cuencas?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33300, 34780)",
+          "characterRange": [
+            33300,
+            34780
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Suez Canal Authority · cronología de los canales antiguos y modernos",
+          "url": "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx"
+        }
+      ]
+    },
+    {
+      "id": "idea-1891",
+      "title": "Atribución de Keops y convergencia de fuentes de datación",
+      "statement": "La entrevista reduce la atribución de la Gran Pirámide a un grafiti. La evaluación incluye contexto arqueológico, dataciones de materiales y registros de transporte hacia el complejo durante el reinado de Keops.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [36090, 37750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fecha y qué aspecto de la obra respalda cada registro y qué afirmación excede su alcance?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [36090, 37750)",
+          "characterRange": [
+            36090,
+            37750
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Handbook of Egyptology · arte y arqueología de la meseta de Guiza",
+          "url": "https://academic.oup.com/edited-volume/43506/chapter/364132852"
+        },
+        {
+          "label": "Bonani y colaboradores · datación de material de monumentos de los Reinos Antiguo y Medio",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A967302ADD527BFEB9226457682C0B4A/S0033822200038558a.pdf/radiocarbon-dates-of-old-and-middle-kingdom-monuments-in-egypt.pdf"
+        },
+        {
+          "label": "Ghoneim y colaboradores · rama Ahramat del Nilo",
+          "url": "https://www.nature.com/articles/s43247-024-01379-7"
+        }
+      ]
+    },
+    {
+      "id": "idea-1892",
+      "title": "Durabilidad de un monumento y atribución de intención a sus promotores",
+      "statement": "Donnellan interpreta la longevidad del monumento como un propósito de beneficiar a generaciones futuras. El comportamiento de la construcción a largo plazo y la intención original requieren clases de evidencia diferentes.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38260, 39840)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inscripciones y elecciones de obra permitirían comprobar distintas finalidades atribuidas a una estructura duradera?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38260, 39840)",
+          "characterRange": [
+            38260,
+            39840
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1893",
+      "title": "Coste comparado de hipótesis de elevación monumental",
+      "statement": "El invitado prefiere imaginar una solución hidráulica a ciertas rampas. Una comparación exige definir carga, recorrido, recursos, fases de obra y huellas esperables de cada mecanismo.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [40050, 42200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué límites mediría un modelo para distinguir transporte hasta el monumento y operaciones de elevación?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [40050, 42200)",
+          "characterRange": [
+            40050,
+            42200
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1894",
+      "title": "Beatrice, fecha del naufragio y verificación del sarcófago de Micerino",
+      "statement": "La entrevista evoca fechas tardías y un objetivo de prospección que no identificó. El expediente histórico sitúa en 1838 la pérdida del sarcófago transportado por el Beatrice y no confirma un lugar de hallazgo.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44460, 46980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cadena documental y material permitiría vincular una estructura sumergida y el sarcófago embarcado en 1838?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44460, 46980)",
+          "characterRange": [
+            44460,
+            46980
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Nicky Nielsen · redes mercantiles y exportación del sarcófago de Micerino en el Beatrice",
+          "url": "https://journals.sagepub.com/doi/10.1177/08438714241226841"
+        }
+      ]
+    },
+    {
+      "id": "idea-1895",
+      "title": "Búsqueda escalonada de pecios y denominador de aciertos",
+      "statement": "La entrevista describe un recorrido de fuentes escritas, imágenes, prospección y revisión sobre el terreno, y atribuye una tasa de éxito al equipo. Para interpretarla requiere saber cómo se formaron y resolvieron los casos.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [46790, 49380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cuenta como detección, coincidencia aproximada e identificación y cuántos candidatos se comprobaron?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [46790, 49380)",
+          "characterRange": [
+            46790,
+            49380
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1896",
+      "title": "Restos compatibles con un barco e identificación del Bonhomme Richard",
+      "statement": "Donnellan atribuye maderos y observaciones de inmersiones al barco de John Paul Jones. Los registros de búsqueda naval y patrimonial permiten distinguir búsquedas, candidatos y procedencia probatoria de piezas.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [50850, 53540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué marcador material individualiza el navío entre los pecios de la región y quién pudo verificarlo con independencia?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [50850, 53540)",
+          "characterRange": [
+            50850,
+            53540
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naval History and Heritage Command · prospecciones del Bonhomme Richard",
+          "url": "https://www.history.navy.mil/content/history/nhhc/research/underwater-archaeology/sites-and-projects/ship-wrecksites/bonhomme-richard-expedition.html"
+        },
+        {
+          "label": "Historic England · ficha patrimonial del pecio de Filey Bay, identificado como un candidato",
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000080?section=official-list-entry"
+        }
+      ]
+    },
+    {
+      "id": "idea-1897",
+      "title": "Drenaje de Nemi, recuperación de naves y prueba de una función",
+      "statement": "El museo documenta dos naves de época de Calígula y la recuperación arqueológica del siglo XX. El drenaje antiguo reutilizado y el destino original de cada embarcación plantean preguntas separadas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [54190, 55130)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos prueban la asociación con el emperador y cuáles permiten discutir la función de las naves?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [54190, 55130)",
+          "characterRange": [
+            54190,
+            55130
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Cultura de Italia · Museo de las Naves Romanas de Nemi",
+          "url": "https://direzioneregionalemuseilazio.cultura.gov.it/en/luoghi/museo-delle-navi-romane/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1898",
+      "title": "Tumba de Alarico como objetivo de búsqueda sin inspección",
+      "statement": "La conversación presenta un candidato localizado por escaneo que el equipo dice no haber comprobado de manera directa. La tradición literaria, la señal y la identificación requieren tres comprobaciones distintas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [55290, 56500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos públicos permitirían revisar la señal y contrastar interpretaciones previas a una inspección arqueológica?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [55290, 56500)",
+          "characterRange": [
+            55290,
+            56500
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1899",
+      "title": "Objetos Bugatti documentados y atribuciones de anomalías en campos",
+      "statement": "La conversación vincula objetos enterrados atribuidos a la familia Bugatti con señales en varios predios. La historia documentada del avión 100P puede verificarse por separado de las atribuciones de vehículos perdidos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [56970, 59650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inventarios o archivos permiten reconciliar los objetos conservados, los perdidos y los candidatos sin excavar?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56970, 59650)",
+          "characterRange": [
+            56970,
+            59650
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Experimental Aircraft Association · avión Bugatti 100P conservado en museo",
+          "url": "https://www.eaa.org/eaa-museum/museum-collection/aircraft-collection-folder/1938-bugatti-model-100-racer"
+        }
+      ]
+    },
+    {
+      "id": "idea-1900",
+      "title": "Objetos de una época frente a la unidad de un tesoro de Juan de Inglaterra",
+      "statement": "La conversación conecta objetos recuperados con una tradición sobre el bagaje del rey perdido en 1216. Para vincularlos se requiere contexto datado y evidencia de que formaban parte de ese conjunto.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [59960, 63500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se distingue un conjunto contemporáneo de un depósito asociado de manera demostrable al episodio narrado?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [59960, 63500)",
+          "characterRange": [
+            59960,
+            63500
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Cambridge · itinerario y fuentes sobre Juan antes y después de la Carta Magna",
+          "url": "https://www.cam.ac.uk/research/features/on-the-trail-of-king-john-before-and-after-the-signing-of-magna-carta"
+        }
+      ]
+    },
+    {
+      "id": "idea-1901",
+      "title": "Investigación institucional y atribución de fallos en el caso Titan",
+      "statement": "La entrevista comenta la seguridad de actividades submarinas a partir del caso Titan. Los informes oficiales permiten distinguir causas documentadas, responsabilidades y explicaciones atribuidas a los participantes.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [64620, 66920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registraron las investigaciones sobre supervisión y verificación y qué parte del relato son valoraciones personales?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [64620, 66920)",
+          "characterRange": [
+            64620,
+            66920
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "US Coast Guard · resultado de la investigación sobre el sumergible Titan",
+          "url": "https://www.news.uscg.mil/Press-Releases/Article/4265651/coast-guard-marine-board-of-investigation-releases-report-on-titan-submersible/"
+        },
+        {
+          "label": "National Transportation Safety Board · expediente de investigación del Titan",
+          "url": "https://www.ntsb.gov/investigations/Pages/DCA23FM036.aspx"
+        }
+      ]
+    },
+    {
+      "id": "idea-1902",
+      "title": "Gadeira como referencia textual y localización de la metrópoli atlante",
+      "statement": "Donnellan usa la mención de Gadeira para localizar la capital del relato. Critias 114a–c distingue el dominio de Gadiro del sector principal atribuido a Atlante, y proporciona información narrativa de alcance geográfico limitado.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [69960, 72440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué localización está expresamente atribuida a cada dominio dentro del relato y cuál agrega una lectura posterior?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [69960, 72440)",
+          "characterRange": [
+            69960,
+            72440
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Platón, Critias",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        },
+        {
+          "label": "Perseus Digital Library · Platón, Timeo",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1903",
+      "title": "Corrales de pesca y prueba estratigráfica de una fase anterior",
+      "statement": "El entrevistado interpreta alineaciones bajo corrales de pesca como restos de estructuras anteriores. El estudio patrimonial de los corrales ofrece contexto para comprobar relaciones de construcción y de mantenimiento.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [72590, 75230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué uniones, sedimentos o materiales fechables podrían distinguir una fase reutilizada de la configuración reciente del corral?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [72590, 75230)",
+          "characterRange": [
+            72590,
+            75230
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Andaluz del Patrimonio Histórico · estudio de corrales de pesca",
+          "url": "https://repositorio.iaph.es/bitstream/11532/329947/3/IAPH_PROY_INV_REDPESCA_F2_CASO_ESTUDIO_CORRALES_PESCA_2019.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1904",
+      "title": "Comparaciones de trazados naturales y antropogénicos en fondos someros",
+      "statement": "Donnellan contrasta lo que observa con disposiciones naturales de la costa. Verificar una intervención humana exige criterios reproducibles sobre traza, fracturas, uniones y contexto.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [76660, 78730)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Evaluarían revisores independientes y sin atribución previa del caso del mismo modo las imágenes y muestras de comparación?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [76660, 78730)",
+          "characterRange": [
+            76660,
+            78730
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Geomorphology · nivel marino relativo y cambios costeros holocenos en la bahía de Cádiz",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0169555X2400182X"
+        }
+      ]
+    },
+    {
+      "id": "idea-1905",
+      "title": "Profundidad actual y edad de una posible estructura costera",
+      "statement": "La entrevista usa unos veinte metros de profundidad para inferir una antigüedad mínima. La evolución relativa del mar, la subsidencia local, la posición original y los sedimentos impiden equiparar una cota con una fecha única.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [78920, 80780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué curva local y qué material fechado en contexto permitirían establecer una secuencia de construcción, abandono y depósito?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [78920, 80780)",
+          "characterRange": [
+            78920,
+            80780
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Geomorphology · nivel marino relativo y cambios costeros holocenos en la bahía de Cádiz",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0169555X2400182X"
+        }
+      ]
+    },
+    {
+      "id": "idea-1906",
+      "title": "Dirección de escombros y comprobación de un evento de destrucción",
+      "statement": "La entrevista atribuye a una ola el patrón direccional de materiales. Comparar depósitos y estructuras debe considerar arrastre posterior, corrientes, colapso, orientación, fecha y procedencia.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [80530, 82820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores independientes distinguirían un evento extremo de acumulaciones de varios episodios?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80530, 82820)",
+          "characterRange": [
+            80530,
+            82820
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cuaternario y Geomorfología · registro costeño de eventos marinos de alta energía en la bahía de Cádiz",
+          "url": "https://recyt.fecyt.es/index.php/CUGEO/article/view/29935"
+        },
+        {
+          "label": "Geomorphology · nivel marino relativo y cambios costeros holocenos en la bahía de Cádiz",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0169555X2400182X"
+        }
+      ]
+    },
+    {
+      "id": "idea-1907",
+      "title": "Reconstrucción visual de un paisaje sumergido y sus grados de certeza",
+      "statement": "La reconstrucción del entrevistado integra estructuras interpretadas, analogías urbanas y un paisaje de bahías. Presentarlos de forma trazable permite reconocer qué observado sostiene cada elemento añadido.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [82560, 85530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se podría volver a medir con el registro y qué elementos de la imagen dependen de analogías externas?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [82560, 85530)",
+          "characterRange": [
+            82560,
+            85530
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1908",
+      "title": "Rasgos comunes del paisaje y continuidad cultural atribuida",
+      "statement": "La entrevista aproxima agricultura, fauna y costumbres actuales de Cádiz a la descripción platónica. Las similitudes puntuales necesitan una secuencia de transmisión antes de poder sostener continuidad histórica.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [85920, 87370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia fechada y específica vincularía un rasgo actual con poblaciones anteriores sin seleccionar sólo semejanzas?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [85920, 87370)",
+          "characterRange": [
+            85920,
+            87370
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1909",
+      "title": "Datación de la escritura del sudoeste y prueba de ascendencia cultural",
+      "statement": "El invitado aproxima Tartessos a los atlantes y atribuye gran antigüedad a su escritura. La secuencia de epigrafía paleohispánica ofrece testimonios de la Edad del Hierro que deben fecharse según su contexto.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [87480, 89570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inscripciones se pueden datar materialmente y qué prueba sería necesaria para proponer una tradición previa más antigua?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [87480, 89570)",
+          "characterRange": [
+            87480,
+            89570
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Eugenio R. Luján · epigrafía paleohispánica del suroeste de la península ibérica",
+          "url": "https://ifc.dpz.es/recursos/publicaciones/38/77/16lujan.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1910",
+      "title": "Orientación, captación solar y prueba de una función energética",
+      "statement": "Donnellan presenta de manera hipotética una función energética que combinaría orientación y agua. Una forma expuesta al Sol por sí misma no identifica un sistema de captación, conversión y uso.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [91620, 93520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué residuo o conexión funcional, medido y fechado, permitiría distinguir una tecnología de una comparación visual?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [91620, 93520)",
+          "characterRange": [
+            91620,
+            93520
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1911",
+      "title": "Younger Dryas como episodio climático y debate sobre su causa",
+      "statement": "El invitado atribuye el enfriamiento a un impacto y lo conecta con un cataclismo universal. La existencia de un episodio climático y la hipótesis de impacto tienen apoyos y objeciones diferentes, y no fijan la fecha de una ciudad.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [94820, 96600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores se datan en el mismo intervalo, y qué evidencia sería necesaria para demostrar causalidad local y global?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [94820, 96600)",
+          "characterRange": [
+            94820,
+            96600
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Holliday y colaboradores · revisión crítica de la hipótesis de impacto al comienzo del Younger Dryas",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0012825223001915"
+        },
+        {
+          "label": "Earth-Science Reviews · réplica dentro del debate del Younger Dryas",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0012825224002885"
+        }
+      ]
+    },
+    {
+      "id": "idea-1912",
+      "title": "Pronóstico de impacto en 2032 y revisión mediante nuevas observaciones",
+      "statement": "En la conversación se presenta una probabilidad creciente. Las observaciones posteriores de NASA descartaron un riesgo significativo de choque terrestre para 2024 YR4 en 2032 y después descartaron su impacto lunar.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [95910, 96240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones y fecha corresponden a cada estimación antes de repetir una cifra de riesgo?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [95910, 96240)",
+          "characterRange": [
+            95910,
+            96240
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "NASA · descarte de impacto lunar de 2024 YR4 después de nuevas observaciones",
+          "url": "https://science.nasa.gov/blogs/webb/2026/03/06/how-nasas-webb-helped-rule-out-asteroids-chance-of-2032-lunar-impact/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1913",
+      "title": "Rasgo observado, figura simbólica e inferencia de una técnica perdida",
+      "statement": "La conversación asocia motivos sobre talla, longevidad o formas biológicas a poblaciones o técnicas no documentadas. La interpretación requiere identificar el contexto, unidades y referentes de cada motivo, junto con evidencia material independiente.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [98900, 104460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro permitiría distinguir un motivo simbólico, una medida textual y un caso material comprobado?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [98900, 104460)",
+          "characterRange": [
+            98900,
+            104460
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1914",
+      "title": "Documental, consulta informal y revisión independiente de un hallazgo",
+      "statement": "Donnellan menciona una serie audiovisual y la opinión favorable de especialistas consultados. La verificación arqueológica requiere que observadores independientes tengan acceso a datos suficientes para reproducir los resultados.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [104140, 109440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentación permitiría revisar datos originales, métodos y alternativas al margen de opiniones atribuidas o de la serie?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [104140, 109440)",
+          "characterRange": [
+            104140,
+            109440
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1915",
+      "title": "Hallazgos casuales, actividad autorizada y preservación en su contexto",
+      "statement": "La entrevista compara hallazgos subacuáticos en distintos países. Los marcos normativos y la convención de la UNESCO distinguen notificación, intervención autorizada, titularidad y preservación arqueológica.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [115300, 119700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto consta como hallazgo, comunicación o autorización, qué organismo lo documenta y en qué jurisdicción?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [115300, 119700)",
+          "characterRange": [
+            115300,
+            119700
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley del Patrimonio Histórico de Andalucía",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2494"
+        },
+        {
+          "label": "UNESCO · principios de la Convención de 2001 sobre patrimonio cultural subacuático",
+          "url": "https://www.unesco.org/en/underwater-heritage/principles-2001"
+        },
+        {
+          "label": "Gobierno del Reino Unido · notificación de material procedente de pecios",
+          "url": "https://www.gov.uk/report-wreck-material/reporting-wreck-material"
+        }
+      ]
+    },
+    {
+      "id": "idea-1916",
+      "title": "Tierra firme descrita por Timeo y evidencia de conocimiento de América",
+      "statement": "El entrevistado identifica con América la tierra firme más allá de la isla. El texto sólo proporciona su geografía narrativa, por lo que identificar ese referente requiere evidencias independientes sobre transmisión de conocimientos.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [121980, 123100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro de navegación o intercambio permitiría sostener esa identificación para la fecha del diálogo?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [121980, 123100)",
+          "characterRange": [
+            121980,
+            123100
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Platón, Timeo",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1917",
+      "title": "Edad de una ocupación rupestre y significado de sus grabados",
+      "statement": "La conversación vincula cuevas de Gibraltar con dibujos de barcos de gran antigüedad. La publicación científica sobre el grabado neandertal de Gorham documenta un motivo abstracto y su contexto arqueológico específico.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [126020, 127170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué procedimientos permiten datar un motivo individual y con qué criterios se identifica lo que representa?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [126020, 127170)",
+          "characterRange": [
+            126020,
+            127170
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · complejo de cuevas de Gorham en Gibraltar",
+          "url": "https://whc.unesco.org/en/list/1500"
+        },
+        {
+          "label": "Rodríguez-Vidal y colaboradores · grabado abstracto neandertal de Gorham",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4169962/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1918",
+      "title": "Recepción del público y confirmación de una hipótesis documental",
+      "statement": "La entrevista menciona aplausos, asistencia y reacciones al visionado como señales de impacto. Esas observaciones permiten estudiar recepción, mientras evaluar una hipótesis depende de qué evidencias se pueden comprobar.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F51",
+        "title": "The Wild Project #316 - Michael Donnellan | Afirma haber descubierto LA ATLÁNTIDA",
+        "author": "Michael Donnellan y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [127360, 128420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores medirían aceptación pública y cuáles comprobarían la clasificación de las estructuras discutidas?",
+      "evidence": [
+        {
+          "sourceId": "F51",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [127360, 128420)",
+          "characterRange": [
+            127360,
+            128420
+          ],
+          "speaker": "Michael Donnellan y Jordi Wild",
           "role": "atribucion_textual",
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
@@ -108598,6 +110212,357 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Las poblaciones reunidas bajo un nombre general conservan diferencias de lugar y período.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2698",
+      "from": "idea-1880",
+      "to": "idea-1823",
+      "kind": "relaciona",
+      "note": "La cultura popular puede abrir una pregunta histórica y también orientar cómo se recibe su respuesta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2699",
+      "from": "idea-1881",
+      "to": "idea-1451",
+      "kind": "ejemplifica",
+      "note": "Una interpretación arqueológica requiere datos contextualizados y validación de campo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2700",
+      "from": "idea-1882",
+      "to": "idea-1881",
+      "kind": "precisa",
+      "note": "Las señales instrumentales y las fuentes narrativas tienen alcances diferenciados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2701",
+      "from": "idea-1883",
+      "to": "idea-1882",
+      "kind": "matiza",
+      "note": "El estado presente de un recinto y la fecha de una transformación son hechos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2702",
+      "from": "idea-1884",
+      "to": "idea-1881",
+      "kind": "relaciona",
+      "note": "La posibilidad de detectar depende tanto del estado de conservación como del instrumento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2703",
+      "from": "idea-1885",
+      "to": "idea-1476",
+      "kind": "precisa",
+      "note": "La cronología exige separar procesos compatibles con una forma de desgaste.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2704",
+      "from": "idea-1886",
+      "to": "idea-1884",
+      "kind": "precisa",
+      "note": "Un conjunto de indicadores bien definido permite medir de manera diferenciada su conservación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2705",
+      "from": "idea-1887",
+      "to": "idea-1462",
+      "kind": "precisa",
+      "note": "La atribución y la función se apoyan en contextos de más de una clase.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2706",
+      "from": "idea-1888",
+      "to": "idea-1420",
+      "kind": "precisa",
+      "note": "La fecha del relato y la datación de un depósito deben evaluarse primero por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2707",
+      "from": "idea-1889",
+      "to": "idea-1887",
+      "kind": "matiza",
+      "note": "La función del edificio requiere comprobar de forma independiente los indicios materiales propuestos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2708",
+      "from": "idea-1890",
+      "to": "idea-1411",
+      "kind": "matiza",
+      "note": "La navegación exige localizar la conexión y demostrar que estaba abierta en la época propuesta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2709",
+      "from": "idea-1891",
+      "to": "idea-1409",
+      "kind": "precisa",
+      "note": "El diario de Merer aporta procedencia de actividades logísticas que se compara con el resto del registro.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2710",
+      "from": "idea-1892",
+      "to": "idea-1887",
+      "kind": "relaciona",
+      "note": "El tipo de evidencia de la función debe guardar relación con el propósito atribuido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2711",
+      "from": "idea-1893",
+      "to": "idea-1432",
+      "kind": "precisa",
+      "note": "La plausibilidad de una rampa depende del trazado y de las fases propuestas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2712",
+      "from": "idea-1894",
+      "to": "idea-1451",
+      "kind": "permite_contrastar",
+      "note": "El reconocimiento de un rectángulo motivó una inspección cuyo resultado no confirmó el pecio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2713",
+      "from": "idea-1895",
+      "to": "idea-1894",
+      "kind": "precisa",
+      "note": "Los candidatos inconclusos son necesarios para calcular el rendimiento del procedimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2714",
+      "from": "idea-1896",
+      "to": "idea-1895",
+      "kind": "precisa",
+      "note": "Reconocer restos de un navío y asignarle un nombre son niveles diferentes de identificación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2715",
+      "from": "idea-1897",
+      "to": "idea-1896",
+      "kind": "permite_contrastar",
+      "note": "Los testimonios de objetos identificados permiten compararlos con candidatos de atribución abierta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2716",
+      "from": "idea-1898",
+      "to": "idea-1451",
+      "kind": "ejemplifica",
+      "note": "Un objetivo remoto permanece como hipótesis si todavía falta su comprobación de campo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2717",
+      "from": "idea-1899",
+      "to": "idea-1898",
+      "kind": "relaciona",
+      "note": "Una prospección necesita evidencia externa que vincule un objetivo con el objeto concreto buscado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2718",
+      "from": "idea-1900",
+      "to": "idea-1894",
+      "kind": "ejemplifica",
+      "note": "Una pérdida conocida por documentos no autentica por sí sola un candidato de prospección.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2719",
+      "from": "idea-1901",
+      "to": "idea-1895",
+      "kind": "relaciona",
+      "note": "Una actividad de exploración tiene procedimientos documentables separados del resultado observado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2720",
+      "from": "idea-1902",
+      "to": "idea-1802",
+      "kind": "precisa",
+      "note": "La cadena de los nombres requiere comprobar el lugar exacto que cada nombre designa en el texto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2721",
+      "from": "idea-1903",
+      "to": "idea-1902",
+      "kind": "matiza",
+      "note": "La concordancia geográfica con un relato necesita una secuencia arqueológica independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2722",
+      "from": "idea-1904",
+      "to": "idea-1451",
+      "kind": "precisa",
+      "note": "La semejanza visual se comprueba frente a causas naturales que pueden producir patrones parecidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2723",
+      "from": "idea-1905",
+      "to": "idea-1420",
+      "kind": "precisa",
+      "note": "Una fecha arqueológica no se deduce únicamente de la cota submarina.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2724",
+      "from": "idea-1906",
+      "to": "idea-1905",
+      "kind": "precisa",
+      "note": "Las inferencias sobre el momento y el mecanismo de destrucción requieren pruebas separadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2725",
+      "from": "idea-1907",
+      "to": "idea-1904",
+      "kind": "relaciona",
+      "note": "La interpretación de una imagen necesita separar observación y reconstrucción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2726",
+      "from": "idea-1908",
+      "to": "idea-1902",
+      "kind": "matiza",
+      "note": "Una candidata geográfica se evalúa con criterios que puedan descartar ubicaciones alternativas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2727",
+      "from": "idea-1909",
+      "to": "idea-1908",
+      "kind": "precisa",
+      "note": "La continuidad cultural debe apoyarse en series cronológicas con procedencia identificable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2728",
+      "from": "idea-1910",
+      "to": "idea-1478",
+      "kind": "matiza",
+      "note": "La orientación de un conducto y una finalidad energética se comprueban por métodos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2729",
+      "from": "idea-1911",
+      "to": "idea-1888",
+      "kind": "precisa",
+      "note": "Una coincidencia amplia requiere una cronología y un mecanismo verificados de forma independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2730",
+      "from": "idea-1912",
+      "to": "idea-1911",
+      "kind": "permite_contrastar",
+      "note": "El registro de nuevas mediciones permite distinguir la revisión de una hipótesis de una certeza anterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2731",
+      "from": "idea-1913",
+      "to": "idea-1888",
+      "kind": "relaciona",
+      "note": "El parecido entre motivos de distintas culturas no valida una explicación causal compartida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2732",
+      "from": "idea-1914",
+      "to": "idea-1907",
+      "kind": "precisa",
+      "note": "Un relato audiovisual identifica qué se propone explicar, mientras la reproducción requiere evidencia accesible.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2733",
+      "from": "idea-1915",
+      "to": "idea-1661",
+      "kind": "relaciona",
+      "note": "La procedencia administrativa es comprobable y distinta de la identificación propuesta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2734",
+      "from": "idea-1916",
+      "to": "idea-1902",
+      "kind": "matiza",
+      "note": "El encaje lingüístico y geográfico debe valorarse junto con la documentación histórica externa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2735",
+      "from": "idea-1917",
+      "to": "idea-1913",
+      "kind": "ejemplifica",
+      "note": "La forma interpretada y el contexto fechado necesitan pruebas de vínculo directas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2736",
+      "from": "idea-1918",
+      "to": "idea-1914",
+      "kind": "precisa",
+      "note": "Popularidad, revisión independiente y resolución probatoria son resultados diferentes.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -111990,6 +113955,84 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 251.787 caracteres UTF-16 de los subtítulos recuperados sin minutaje. Las fichas identifican afirmaciones de la conversación y enlazan documentos para contrastar fechas, instituciones, registros materiales y recepción cultural. Sigue pendiente el cotejo audiovisual."
+    },
+    "F51": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "68a62a24b65b2df1ee2cfc92533e3355adcaed680d9dba202970088829774959",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 136195,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 17300,
+          "sha256": "d0184cb83c19c5e8816074552a0090b39b8f6e2cff138a6830d5bf7d2d0ca190",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Presentación, arqueología y cine, Hawara, relatos del laberinto, hipótesis de segunda Esfinge y antigüedad."
+        },
+        {
+          "start": 17300,
+          "end": 33800,
+          "sha256": "f4af534580587075e341b0b72841e03cc71ed74d960a5c09cb4fe0b83faa8333",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Conservación, prospección, erosión, definición de civilización, complejos de Guiza y conjeturas técnicas."
+        },
+        {
+          "start": 33800,
+          "end": 51100,
+          "sha256": "a3fec81f5a5552d75982e363f39efc839fe99988eb9651e80f3e614b66501697",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Navegación, cronología monumental, usos, excavación, Beatrice, antecedentes y prospección de pecios."
+        },
+        {
+          "start": 51100,
+          "end": 68100,
+          "sha256": "aac700c99818deead1b7d29ed51828fdc494a4205a4d94cf66355cec54f105f4",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Bonhomme Richard, conservación, Nemi, Alarico, Bugatti, Juan de Inglaterra y reflexión sobre seguridad."
+        },
+        {
+          "start": 68100,
+          "end": 85200,
+          "sha256": "e783b7afe0f7477a9f6692a46adfba259e0eb37e47b7217e4a2521370b5817a8",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Candidatura atlante, Gadeira, corrales, interpretaciones batimétricas, erosión y reconstrucción del paisaje."
+        },
+        {
+          "start": 85200,
+          "end": 102600,
+          "sha256": "61195fc91a81ed5ac22d8562153a65304c0a2f853d431922e1f7e9d18b4a8bd7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Analogías costeras, escritura, conservación, energía, Younger Dryas y motivos recurrentes."
+        },
+        {
+          "start": 102600,
+          "end": 119500,
+          "sha256": "15d13e5694cd2203ea140615e0c96066a0ce43d522125db6ef823463734400ce",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Analogías biológicas, documental y revisión, recepción, museos, declaración de hallazgos y financiación."
+        },
+        {
+          "start": 119500,
+          "end": 136195,
+          "sha256": "08cbbb177fe23105a2bb0351cc2575259f6f0a1728d8b0f4dce0ca2b587c6a90",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Planes y colaboraciones atribuidos, América, Gibraltar, estreno audiovisual, conversación cultural y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 136.195 caracteres UTF-16 de los subtítulos recuperados sin minutaje. Las fichas atribuyen al entrevistado sus hallazgos alegados y enlazan contrastes documentales sobre identificación, cronología y validación de estructuras. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
