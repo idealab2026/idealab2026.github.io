@@ -120448,6 +120448,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 1, «Un animal sin importancia»",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             1005,
             1493
@@ -120704,6 +120705,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 1 · Un animal sin importancia",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             10931,
             11954
@@ -120746,6 +120748,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 1 · Un animal sin importancia",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             13088,
             14857
@@ -120784,6 +120787,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 1 · Un animal sin importancia",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             16341,
             18325
@@ -120822,6 +120826,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 1 · Un animal sin importancia",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             15454,
             15658
@@ -120860,6 +120865,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 1 · Un animal sin importancia",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             22864,
             24183
@@ -120902,6 +120908,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 1 · Un animal sin importancia",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             31065,
             34404
@@ -120944,6 +120951,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 1 · Un animal sin importancia",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             34404,
             35951
@@ -120982,6 +120990,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 2 · El árbol del saber",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             42844,
             43695
@@ -121024,6 +121033,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 2 · El árbol del saber",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             46184,
             48950
@@ -121056,6 +121066,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 2 · El árbol del saber",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             55741,
             57267
@@ -121094,6 +121105,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 2 · El árbol del saber",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             50597,
             51651
@@ -121126,6 +121138,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 2 · El árbol del saber",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             60515,
             62518
@@ -121164,6 +121177,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 2 · El árbol del saber",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             68805,
             70321
@@ -121196,6 +121210,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 2 · El árbol del saber",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             73969,
             76357
@@ -121234,6 +121249,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 2 · El árbol del saber",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             77657,
             78310
@@ -121266,6 +121282,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             90973,
             91035
@@ -121304,6 +121321,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             92059,
             92131
@@ -121342,6 +121360,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             94881,
             95006
@@ -121374,6 +121393,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             98500,
             98589
@@ -121406,6 +121426,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             103701,
             103768
@@ -121444,6 +121465,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             111852,
             111914
@@ -121476,6 +121498,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             119615,
             119691
@@ -121514,6 +121537,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             116425,
             116497
@@ -121552,6 +121576,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             128901,
             128982
@@ -121594,6 +121619,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             133827,
             133874
@@ -121636,6 +121662,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "sourceId": "libro-sapiens",
           "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+          "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
           "characterRange": [
             140246,
             140323
@@ -121651,6 +121678,1170 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Crevecoeur et al. · Scientific Reports, 2021",
           "url": "https://pubmed.ncbi.nlm.nih.gov/34045477/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2785",
+      "title": "Ocupación insular y tecnología marítima",
+      "statement": "Ocupar poblaciones separadas por mar constituye evidencia indirecta de travesías. El diseño de las embarcaciones y la regularidad de la navegación requieren indicios adicionales.",
+      "domain": "Historia ambiental",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué huellas distinguirían travesías planificadas de cruces esporádicos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 4 · EL DILUVIO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 4 · EL DILUVIO",
+          "characterRange": [
+            145164,
+            145220
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Ocupar poblaciones separadas por mar constituye evidencia indirecta de travesías. El diseño de las embarcaciones y la regularidad de la navegación requieren indicios adicionales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Clarkson et al. · Nature, 2017",
+          "url": "https://www.nature.com/articles/nature22968"
+        }
+      ]
+    },
+    {
+      "id": "idea-2786",
+      "title": "Atribución regional de la extinción de megafauna",
+      "statement": "El capítulo evalúa caza, modificación del paisaje e interacción con el clima. Una asociación global con la llegada humana deja abierta la importancia relativa de cada mecanismo en cada región.",
+      "domain": "Historia ambiental",
+      "kind": "objecion",
+      "status": "indeterminada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cronologías locales permitirían separar mecanismos concurrentes?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 4 · EL DILUVIO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 4 · EL DILUVIO",
+          "characterRange": [
+            157726,
+            157770
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo evalúa caza, modificación del paisaje e interacción con el clima. Una asociación global con la llegada humana deja abierta la importancia relativa de cada mecanismo en cada región.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Svenning et al. · Cambridge Prisms: Extinction, 2024",
+          "url": "https://doi.org/10.1017/ext.2024.4"
+        },
+        {
+          "label": "Perry et al. · Nature Communications, 2014",
+          "url": "https://www.nature.com/articles/ncomms6436"
+        }
+      ]
+    },
+    {
+      "id": "idea-2787",
+      "title": "Reproducción lenta y mortalidad adicional",
+      "statement": "El ejemplo del diprotodonte plantea que una población de baja fecundidad podría decrecer con poca mortalidad adicional sostenida. Es un mecanismo propuesto para el caso australiano.",
+      "domain": "Historia ambiental",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tasas de fecundidad, mortalidad y densidad harían suficiente ese mecanismo?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 4 · EL DILUVIO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 4 · EL DILUVIO",
+          "characterRange": [
+            153648,
+            153723
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ejemplo del diprotodonte plantea que una población de baja fecundidad podría decrecer con poca mortalidad adicional sostenida. Es un mecanismo propuesto para el caso australiano.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2788",
+      "title": "Oleadas históricas de impacto ecológico",
+      "statement": "Harari compara las expansiones de recolectores, agricultores e industrias para discutir cómo cambian los mecanismos y el alcance de las extinciones.",
+      "domain": "Historia ambiental",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden comparar oleadas con registros de calidad desigual?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 4 · EL DILUVIO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 4 · EL DILUVIO",
+          "characterRange": [
+            170019,
+            170065
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari compara las expansiones de recolectores, agricultores e industrias para discutir cómo cambian los mecanismos y el alcance de las extinciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Svenning et al. · Cambridge Prisms: Extinction, 2024",
+          "url": "https://doi.org/10.1017/ext.2024.4"
+        }
+      ]
+    },
+    {
+      "id": "idea-2789",
+      "title": "Domesticaciones en distintos focos",
+      "statement": "Harari presenta orígenes independientes de la domesticación de especies en distintas regiones. El alcance y el momento de cada proceso se investigan con evidencias arqueológicas y genéticas específicas.",
+      "domain": "Agricultura y bienestar",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué rasgos distinguen domesticación local, adopción y mezcla posterior?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+          "characterRange": [
+            174781,
+            174820
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari presenta orígenes independientes de la domesticación de especies en distintas regiones. El alcance y el momento de cada proceso se investigan con evidencias arqueológicas y genéticas específicas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Larson et al. · PNAS, 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24757054/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2790",
+      "title": "Capacidad de sustentación y bienestar individual",
+      "statement": "Harari separa el aumento de alimento y población total de la distribución del esfuerzo, el riesgo y la calidad de vida. La afirmación de empeoramiento general requiere comparar lugares y períodos.",
+      "domain": "Agricultura y bienestar",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué combinación de dieta, mortalidad, trabajo y estacionalidad permitiría evaluar el caso?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+          "characterRange": [
+            178132,
+            178186
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari separa el aumento de alimento y población total de la distribución del esfuerzo, el riesgo y la calidad de vida. La afirmación de empeoramiento general requiere comparar lugares y períodos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2791",
+      "title": "Dependencia acumulativa de la agricultura",
+      "statement": "En el relato de Harari, cambios incrementales favorables a corto plazo elevan la población y reducen la viabilidad de volver a la subsistencia previa.",
+      "domain": "Agricultura y bienestar",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Dónde se observan reversiones y qué condiciones las permitieron?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+          "characterRange": [
+            196772,
+            196829
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "En el relato de Harari, cambios incrementales favorables a corto plazo elevan la población y reducen la viabilidad de volver a la subsistencia previa.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2792",
+      "title": "Monumentos, asentamiento y causalidad agrícola",
+      "statement": "El capítulo sugiere que congregar y alimentar trabajadores pudo favorecer el cultivo. La existencia de arquitectura monumental y de posibles estructuras domésticas admite varias secuencias de actividad.",
+      "domain": "Agricultura y bienestar",
+      "kind": "objecion",
+      "status": "indeterminada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué dataciones y restos de procesamiento de alimentos distinguirían esas secuencias?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+          "characterRange": [
+            206207,
+            206240
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo sugiere que congregar y alimentar trabajadores pudo favorecer el cultivo. La existencia de arquitectura monumental y de posibles estructuras domésticas admite varias secuencias de actividad.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Decisión 42 COM 8B.34, 2018",
+          "url": "https://whc.unesco.org/en/decisions/7148"
+        }
+      ]
+    },
+    {
+      "id": "idea-2793",
+      "title": "Abundancia de animales y bienestar",
+      "statement": "Harari distingue el éxito numérico de las poblaciones domesticadas de la experiencia de los animales criados. La separación permite evaluar una mejora productiva con criterios de bienestar independientes.",
+      "domain": "Agricultura y bienestar",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores permiten comparar bienestar en sistemas de cría diferentes?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA",
+          "characterRange": [
+            218106,
+            218170
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari distingue el éxito numérico de las poblaciones domesticadas de la experiencia de los animales criados. La separación permite evaluar una mejora productiva con criterios de bienestar independientes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2794",
+      "title": "Excedente agrícola y capacidad de coordinación",
+      "statement": "Según Harari, los excedentes y el transporte hacen viable la concentración urbana. Las reglas sobre recursos y conflictos constituyen una condición adicional para sostenerla.",
+      "domain": "Cooperación y orden social",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué instituciones explican que concentraciones de recursos similares produzcan órdenes políticos distintos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+          "characterRange": [
+            229296,
+            229368
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Según Harari, los excedentes y el transporte hacen viable la concentración urbana. Las reglas sobre recursos y conflictos constituyen una condición adicional para sostenerla.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2795",
+      "title": "Principios de legitimación en Hammurabi y en 1776",
+      "statement": "Harari compara un orden jurídico que asigna remedios por estatus con una declaración que enuncia igualdad y derechos. La semejanza corresponde a su función legitimadora, sin equiparar el contenido ni su aplicación.",
+      "domain": "Cooperación y orden social",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden comparar las pretensiones normativas y su aplicación institucional?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+          "characterRange": [
+            241864,
+            241900
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari compara un orden jurídico que asigna remedios por estatus con una declaración que enuncia igualdad y derechos. La semejanza corresponde a su función legitimadora, sin equiparar el contenido ni su aplicación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo del Louvre · El Código de Hammurabi",
+          "url": "https://www.louvre.fr/en/the-code-of-hammurabi"
+        },
+        {
+          "label": "National Archives · Declaración de Independencia",
+          "url": "https://www.archives.gov/historical-docs/declaration"
+        }
+      ]
+    },
+    {
+      "id": "idea-2796",
+      "title": "Reproducción institucional por sanción y adhesión",
+      "statement": "El libro plantea que sostener un orden requiere personas dispuestas a aplicar sus reglas incluso donde existen sanciones. La adhesión puede ser desigual entre grupos y funciones.",
+      "domain": "Cooperación y orden social",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué arreglos reducen la dependencia de la adhesión activa de agentes individuales?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+          "characterRange": [
+            249841,
+            249906
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro plantea que sostener un orden requiere personas dispuestas a aplicar sus reglas incluso donde existen sanciones. La adhesión puede ser desigual entre grupos y funciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2797",
+      "title": "Estabilidad intersubjetiva de las instituciones",
+      "statement": "Una regla compartida sobrevive al cambio de opinión de un miembro cuando otros siguen aplicándola. Harari usa las organizaciones y el dinero para distinguir este fenómeno de una creencia personal.",
+      "domain": "Cooperación y orden social",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambios coordinados pueden alterar una institución con reglas ampliamente compartidas?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES",
+          "characterRange": [
+            262770,
+            262836
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Una regla compartida sobrevive al cambio de opinión de un miembro cuando otros siguen aplicándola. Harari usa las organizaciones y el dinero para distinguir este fenómeno de una creencia personal.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2798",
+      "title": "Memoria externa y escala administrativa",
+      "statement": "Harari vincula el registro material con la gestión de series de datos que deben sobrevivir a las personas que las produjeron.",
+      "domain": "Escritura y administración",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué límites conserva una administración que registra pero no recupera los datos de forma fiable?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+          "characterRange": [
+            275729,
+            275760
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari vincula el registro material con la gestión de series de datos que deben sobrevivir a las personas que las produjeron.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · Los orígenes de la escritura",
+          "url": "https://www.metmuseum.org/de/essays/the-origins-of-writing"
+        }
+      ]
+    },
+    {
+      "id": "idea-2799",
+      "title": "Registrar y recuperar información son capacidades distintas",
+      "statement": "Escribir un documento deja una huella. Encontrar la versión pertinente entre miles requiere clasificación, preservación y reglas de consulta.",
+      "domain": "Escritura y administración",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambia la fiabilidad de una decisión cuando falta el último documento o su localización?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+          "characterRange": [
+            288018,
+            288074
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Escribir un documento deja una huella. Encontrar la versión pertinente entre miles requiere clasificación, preservación y reglas de consulta.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2800",
+      "title": "Alcance de la notación en quipus",
+      "statement": "El capítulo destaca los registros cuantitativos andinos. La propuesta de signos de alcance lingüístico en determinados quipus coloniales exige distinguir ejemplos, épocas y grados de desciframiento.",
+      "domain": "Escritura y administración",
+      "kind": "objecion",
+      "status": "indeterminada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué lecturas predicen signos independientes y podrían replicarse en nuevas piezas?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+          "characterRange": [
+            281267,
+            281304
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo destaca los registros cuantitativos andinos. La propuesta de signos de alcance lingüístico en determinados quipus coloniales exige distinguir ejemplos, épocas y grados de desciframiento.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Smithsonian National Museum of the American Indian · Guía inca",
+          "url": "https://americanindian.si.edu/nk360/inka/pdf/inka-teachers-guide.pdf"
+        },
+        {
+          "label": "Hyland · Current Anthropology, 2017",
+          "url": "https://doi.org/10.1086/691682"
+        }
+      ]
+    },
+    {
+      "id": "idea-2801",
+      "title": "Cuantificar un concepto exige definir un indicador",
+      "statement": "El capítulo describe la traducción de categorías sociales a escalas numéricas, lo que facilita el procesamiento y puede ocultar aspectos del fenómeno que el indicador deja fuera.",
+      "domain": "Escritura y administración",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se prueba que una medida conserva aquello que se pretende evaluar?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 7 · SOBRECARGA DE MEMORIA",
+          "characterRange": [
+            294287,
+            294318
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo describe la traducción de categorías sociales a escalas numéricas, lo que facilita el procesamiento y puede ocultar aspectos del fenómeno que el indicador deja fuera.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2802",
+      "title": "Naturalización de jerarquías históricas",
+      "statement": "Harari compara cómo órdenes distintos presentan como inevitables clasificaciones que se mantienen mediante reglas y relatos. Conviene distinguir su origen histórico de su justificación posterior.",
+      "domain": "Desigualdad e instituciones",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos permitirían reconstruir cambios de justificación de una misma regla?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA",
+          "characterRange": [
+            362656,
+            362705
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari compara cómo órdenes distintos presentan como inevitables clasificaciones que se mantienen mediante reglas y relatos. Conviene distinguir su origen histórico de su justificación posterior.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2803",
+      "title": "Las barreras de acceso pueden reproducir sus propios indicios",
+      "statement": "Excluir a un grupo de educación o empleo reduce su presencia en esos ámbitos. Usar esa distribución como justificación de nuevas exclusiones cierra el circuito causal propuesto por Harari.",
+      "domain": "Desigualdad e instituciones",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué intervención permitiría observar el acceso en condiciones comparables?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA",
+          "characterRange": [
+            382428,
+            382472
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Excluir a un grupo de educación o empleo reduce su presencia en esos ámbitos. Usar esa distribución como justificación de nuevas exclusiones cierra el circuito causal propuesto por Harari.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National Archives · Decimocuarta Enmienda, 1868",
+          "url": "https://www.archives.gov/milestone-documents/14th-amendment"
+        }
+      ]
+    },
+    {
+      "id": "idea-2804",
+      "title": "Igualdad jurídica y acceso efectivo",
+      "statement": "Reformar una norma formal puede modificar derechos sin eliminar automáticamente prácticas, recursos y desigualdades heredadas.",
+      "domain": "Desigualdad e instituciones",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores permiten observar el cambio efectivo tras modificar una regla?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA",
+          "characterRange": [
+            379008,
+            379072
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Reformar una norma formal puede modificar derechos sin eliminar automáticamente prácticas, recursos y desigualdades heredadas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National Archives · Decimocuarta Enmienda, 1868",
+          "url": "https://www.archives.gov/milestone-documents/14th-amendment"
+        },
+        {
+          "label": "National Archives · Decimonovena Enmienda, 1920",
+          "url": "https://www.archives.gov/historical-docs/19th-amendment"
+        },
+        {
+          "label": "Gobierno de India · Constitución, artículo 17",
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=75"
+        }
+      ]
+    },
+    {
+      "id": "idea-2805",
+      "title": "Variación histórica de los papeles de género",
+      "statement": "El libro contrasta derechos, obligaciones y símbolos atribuidos en sociedades distintas. La variación de esos papeles aporta evidencia contra tratarlos como reglas sociales invariables.",
+      "domain": "Desigualdad e instituciones",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden comparar derechos formales y participación efectiva en épocas distintas?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA",
+          "characterRange": [
+            400579,
+            400636
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro contrasta derechos, obligaciones y símbolos atribuidos en sociedades distintas. La variación de esos papeles aporta evidencia contra tratarlos como reglas sociales invariables.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National Archives · Decimonovena Enmienda, 1920",
+          "url": "https://www.archives.gov/historical-docs/19th-amendment"
+        }
+      ]
+    },
+    {
+      "id": "idea-2806",
+      "title": "Explicaciones rivales de la persistencia del patriarcado",
+      "statement": "Harari examina hipótesis de fuerza, agresión y división del cuidado, y plantea contraejemplos. La extensión histórica del fenómeno deja abierta la tarea de identificar mecanismos de origen y mantenimiento.",
+      "domain": "Desigualdad e instituciones",
+      "kind": "objecion",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué variación entre sociedades permitiría comprobar una hipótesis frente a las demás?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA",
+          "characterRange": [
+            406989,
+            407050
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari examina hipótesis de fuerza, agresión y división del cuidado, y plantea contraejemplos. La extensión histórica del fenómeno deja abierta la tarea de identificar mecanismos de origen y mantenimiento.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2807",
+      "title": "Tensiones internas y cambio cultural",
+      "statement": "Harari propone que una sociedad cambia también al gestionar valores en tensión. La articulación entre caballería y devoción cristiana es uno de sus ejemplos.",
+      "domain": "Conexiones entre sociedades",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos permitirían distinguir efectos de una tensión interna de cambios debidos a redes externas?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 9 · LA FLECHA DE LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 9 · LA FLECHA DE LA HISTORIA",
+          "characterRange": [
+            424342,
+            424416
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari propone que una sociedad cambia también al gestionar valores en tensión. La articulación entre caballería y devoción cristiana es uno de sus ejemplos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2808",
+      "title": "Integración histórica a distintas escalas",
+      "statement": "El capítulo distingue fragmentaciones locales de una tendencia agregada al contacto. Probar esa tendencia exige elegir una unidad comparable y una medida consistente de conectividad.",
+      "domain": "Conexiones entre sociedades",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Se obtiene el mismo patrón al medir rutas, instituciones, idiomas y circulación de objetos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 9 · LA FLECHA DE LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 9 · LA FLECHA DE LA HISTORIA",
+          "characterRange": [
+            430555,
+            430586
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo distingue fragmentaciones locales de una tendencia agregada al contacto. Probar esa tendencia exige elegir una unidad comparable y una medida consistente de conectividad.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2809",
+      "title": "Conectividad global y diversidad local",
+      "statement": "Compartir redes políticas o económicas puede aumentar la interacción y coexistir con prácticas locales diferentes.",
+      "domain": "Conexiones entre sociedades",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores miden homogeneidad y cuáles solo conectividad?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 9 · LA FLECHA DE LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 9 · LA FLECHA DE LA HISTORIA",
+          "characterRange": [
+            437012,
+            437052
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Compartir redes políticas o económicas puede aumentar la interacción y coexistir con prácticas locales diferentes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2810",
+      "title": "Tres formas de universalismo",
+      "statement": "El libro distingue mercados que pueden incorporar clientes, imperios que pueden incorporar súbditos y religiones que pueden incorporar creyentes. Son mecanismos de ampliación con reglas y alcances diferentes.",
+      "domain": "Conexiones entre sociedades",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué condiciones limitan a cada forma cuando intenta incorporar grupos nuevos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 9 · LA FLECHA DE LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 9 · LA FLECHA DE LA HISTORIA",
+          "characterRange": [
+            442562,
+            442598
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro distingue mercados que pueden incorporar clientes, imperios que pueden incorporar súbditos y religiones que pueden incorporar creyentes. Son mecanismos de ampliación con reglas y alcances diferentes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2811",
+      "title": "Simultaneidad y conexión causal",
+      "statement": "Harari usa Tikal y Adrianópolis para mostrar que fechar dos sucesos en un mismo año no constituye una conexión causal. Las referencias sitúan ambos en 378 d. C.",
+      "domain": "Conexiones entre sociedades",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué clases de evidencia mostrarían una relación entre hechos contemporáneos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 9 · LA FLECHA DE LA HISTORIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 9 · LA FLECHA DE LA HISTORIA",
+          "characterRange": [
+            433665,
+            433728
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari usa Tikal y Adrianópolis para mostrar que fechar dos sucesos en un mismo año no constituye una conexión causal. Las referencias sitúan ambos en 378 d. C.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cambridge University Press · Cronología de Adrianópolis",
+          "url": "https://assets.cambridge.org/97810092/96939/excerpt/9781009296939_excerpt.pdf#page=10"
+        },
+        {
+          "label": "Metropolitan Museum of Art · Cronología maya, 1–500 d. C.",
+          "url": "https://www.metmuseum.org/ja/toah/ht/05/caa"
+        }
+      ]
+    },
+    {
+      "id": "idea-2812",
+      "title": "Tres funciones monetarias",
+      "statement": "El dinero permite expresar precios en una unidad, intercambiar y conservar capacidad de compra. Cada función puede apoyarse en instrumentos diferentes.",
+      "domain": "Dinero e intercambio",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué propiedades permiten que un instrumento cumpla una función mejor que otra?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 10 · EL OLOR DEL DINERO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 10 · EL OLOR DEL DINERO",
+          "characterRange": [
+            455115,
+            455171
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El dinero permite expresar precios en una unidad, intercambiar y conservar capacidad de compra. Cada función puede apoyarse en instrumentos diferentes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Inglaterra · Introducción al dinero, 2014",
+          "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-in-the-modern-economy-an-introduction"
+        }
+      ]
+    },
+    {
+      "id": "idea-2813",
+      "title": "Una unidad de cuenta reduce comparaciones bilaterales",
+      "statement": "El ejemplo del zapatero y las manzanas ilustra cómo una unidad común simplifica la comparación de muchos precios y cómo un medio de intercambio evita buscar una coincidencia directa de necesidades.",
+      "domain": "Dinero e intercambio",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuándo el crédito o la compensación de obligaciones pueden reducir los mismos costes?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 10 · EL OLOR DEL DINERO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 10 · EL OLOR DEL DINERO",
+          "characterRange": [
+            452962,
+            452982
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ejemplo del zapatero y las manzanas ilustra cómo una unidad común simplifica la comparación de muchos precios y cómo un medio de intercambio evita buscar una coincidencia directa de necesidades.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2814",
+      "title": "La aceptación futura sostiene el intercambio monetario",
+      "statement": "El receptor tiene motivos para aceptar un medio de pago si espera que terceros también lo acepten. Harari atribuye parte de esa expectativa a redes de intercambio y autoridades.",
+      "domain": "Dinero e intercambio",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distinguirían en la práctica la confianza en el emisor y la aceptación por la red de intercambios?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 10 · EL OLOR DEL DINERO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 10 · EL OLOR DEL DINERO",
+          "characterRange": [
+            462135,
+            462188
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El receptor tiene motivos para aceptar un medio de pago si espera que terceros también lo acepten. Harari atribuye parte de esa expectativa a redes de intercambio y autoridades.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Inglaterra · Introducción al dinero, 2014",
+          "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-in-the-modern-economy-an-introduction"
+        }
+      ]
+    },
+    {
+      "id": "idea-2815",
+      "title": "Arbitraje y convergencia condicionada de precios",
+      "statement": "El capítulo imagina que comprar en el mercado más barato y vender en otro reduce la brecha de precio. Su alcance depende de costes, posibilidad de traslado y barreras al comercio.",
+      "domain": "Dinero e intercambio",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué brechas de precios pueden persistir por transporte, riesgo o prohibiciones?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 10 · EL OLOR DEL DINERO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 10 · EL OLOR DEL DINERO",
+          "characterRange": [
+            473783,
+            473838
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo imagina que comprar en el mercado más barato y vender en otro reduce la brecha de precio. Su alcance depende de costes, posibilidad de traslado y barreras al comercio.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2816",
+      "title": "Convertibilidad monetaria y reglas comunitarias",
+      "statement": "Harari distingue la capacidad de poner precio a bienes y servicios de la decisión social y política de permitir su venta.",
+      "domain": "Dinero e intercambio",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué justificaciones aparecen cuando una comunidad limita la venta de un bien?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 10 · EL OLOR DEL DINERO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 10 · EL OLOR DEL DINERO",
+          "characterRange": [
+            477318,
+            477365
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari distingue la capacidad de poner precio a bienes y servicios de la decisión social y política de permitir su venta.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
         }
       ]
     }
@@ -154310,6 +155501,126 @@ window.IDEALAB_IDEAS_GRAPH = {
       "kind": "relaciona",
       "note": "El aprendizaje de técnicas amplía el conocimiento acumulado de un grupo a través de la transmisión cultural.",
       "evidence": []
+    },
+    {
+      "id": "r-3583",
+      "from": "idea-2787",
+      "to": "idea-2786",
+      "kind": "ejemplifica",
+      "note": "La baja fecundidad ofrece un mecanismo concreto dentro de una atribución que exige reconstruir cada caso.",
+      "evidence": []
+    },
+    {
+      "id": "r-3584",
+      "from": "idea-2786",
+      "to": "idea-2788",
+      "kind": "matiza",
+      "note": "El patrón de oleadas ordena comparaciones y cada episodio conserva su incertidumbre causal.",
+      "evidence": []
+    },
+    {
+      "id": "r-3585",
+      "from": "idea-2791",
+      "to": "idea-2790",
+      "kind": "precisa",
+      "note": "La expansión demográfica posterior a ganancias de productividad explica por qué las medidas agregadas y las individuales pueden divergir.",
+      "evidence": []
+    },
+    {
+      "id": "r-3586",
+      "from": "idea-2793",
+      "to": "idea-2790",
+      "kind": "relaciona",
+      "note": "En ambos casos, multiplicar poblaciones y mejorar sus experiencias son dimensiones que se deben medir por separado.",
+      "evidence": []
+    },
+    {
+      "id": "r-3587",
+      "from": "idea-2797",
+      "to": "idea-2769",
+      "kind": "precisa",
+      "note": "La intersubjetividad desarrolla la idea de que una convención reconocida colectivamente permite coordinar extraños.",
+      "evidence": []
+    },
+    {
+      "id": "r-3588",
+      "from": "idea-2796",
+      "to": "idea-2794",
+      "kind": "relaciona",
+      "note": "La aplicación institucional de reglas explica parte de la coordinación que una dotación material por sí sola deja abierta.",
+      "evidence": []
+    },
+    {
+      "id": "r-3589",
+      "from": "idea-2799",
+      "to": "idea-2798",
+      "kind": "precisa",
+      "note": "Las reglas de archivo determinan si lo registrado puede utilizarse de forma operativa.",
+      "evidence": []
+    },
+    {
+      "id": "r-3590",
+      "from": "idea-2800",
+      "to": "idea-2798",
+      "kind": "ejemplifica",
+      "note": "Un soporte material para datos administrativos puede adoptar convenciones muy distintas de las tablillas mesopotámicas.",
+      "evidence": []
+    },
+    {
+      "id": "r-3591",
+      "from": "idea-2803",
+      "to": "idea-2802",
+      "kind": "ejemplifica",
+      "note": "El resultado de las barreras puede presentarse erróneamente como causa de una jerarquía.",
+      "evidence": []
+    },
+    {
+      "id": "r-3592",
+      "from": "idea-2804",
+      "to": "idea-2803",
+      "kind": "matiza",
+      "note": "La fecha de una reforma se puede verificar y la trayectoria de su efecto requiere otra clase de evidencia.",
+      "evidence": []
+    },
+    {
+      "id": "r-3593",
+      "from": "idea-2809",
+      "to": "idea-2808",
+      "kind": "precisa",
+      "note": "La interdependencia puede aumentar en una escala donde la variedad de prácticas se mantiene.",
+      "evidence": []
+    },
+    {
+      "id": "r-3594",
+      "from": "idea-2810",
+      "to": "idea-2808",
+      "kind": "relaciona",
+      "note": "Los tres mecanismos propuestos permiten formular indicadores distintos de alcance social.",
+      "evidence": []
+    },
+    {
+      "id": "r-3595",
+      "from": "idea-2813",
+      "to": "idea-2812",
+      "kind": "ejemplifica",
+      "note": "El ejemplo distingue el valor de una unidad de cuenta del papel de un medio de intercambio.",
+      "evidence": []
+    },
+    {
+      "id": "r-3596",
+      "from": "idea-2814",
+      "to": "idea-2797",
+      "kind": "ejemplifica",
+      "note": "La aceptación de un medio depende de expectativas compartidas y de prácticas observables de intercambio.",
+      "evidence": []
+    },
+    {
+      "id": "r-3597",
+      "from": "idea-2816",
+      "to": "idea-2814",
+      "kind": "matiza",
+      "note": "La aceptación del medio de pago y la legitimidad social de una compraventa son cuestiones diferentes.",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -159969,43 +161280,136 @@ window.IDEALAB_IDEAS_GRAPH = {
       "source": "IDEA_LAB_DRIVE_CANONICAL",
       "hashBasis": "texto_UTF8_devuelto_por_Drive",
       "unit": "characters",
-      "totalUnits": 1031680,
-      "sha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
+      "totalUnits": 1015975,
+      "sha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
       "readbackVerified": true,
       "batches": [
         {
           "start": 0,
-          "end": 2050,
-          "sha256": "36abf839e503db3e344565c07be91c5468aeb36a372fd98df77426bedc62a630",
+          "end": 38540,
+          "sha256": "656cdc3063032018ac56d76d9bbb1fc446726ade8284c86e089936e2195940bb",
           "readAt": "2026-12-13",
-          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
-          "findings": "Extracción conceptual y formulación de una pregunta de contraste: Tres revoluciones como esquema de la historia humana."
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Reconciliación de lo ya leído con los pasajes recuperados.",
+          "findings": "Evolución ramificada y costes adaptativos: conciliación de pasajes recuperados."
         },
         {
-          "start": 2050,
-          "end": 39070,
-          "sha256": "3a02382ed8d6771857c48cb1be51897b3ae9b60be0df68b131ade364dd86228d",
+          "start": 38540,
+          "end": 86534,
+          "sha256": "6900c4902429950df6e9fb896988693d62fae5fbe7fe0a070f624895395a5613",
           "readAt": "2026-12-13",
-          "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
-          "findings": "Ramificación, intercambio genético, costes adaptativos y alternativas para la desaparición neandertal."
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Reconciliación de lo ya leído con los pasajes recuperados.",
+          "findings": "Lenguaje, convenciones y transmisión: cotejo de las líneas recuperadas."
         },
         {
-          "start": 39070,
-          "end": 87703,
-          "sha256": "1e60ae53550bf7db2c7974ff49d369852fbd93398d01441427b68b85e1fe114d",
+          "start": 86534,
+          "end": 142338,
+          "sha256": "dd1ffe62d26d0e76d7d4888e895ba99973c4405b85ef210b28b6741d427a6879",
           "readAt": "2026-12-13",
-          "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
-          "findings": "Lenguaje, cooperación, límites reputacionales, personalidad jurídica y transmisión cultural."
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Reconciliación de lo ya leído con los pasajes recuperados.",
+          "findings": "Analogía etnográfica, inferencia funeraria y demografía: cotejo de los segmentos recuperados."
         },
         {
-          "start": 87703,
-          "end": 144313,
-          "sha256": "40d2bd928f38e06378672f709a1aba74f689d553bdd73c036de220b7131bb834",
+          "start": 142338,
+          "end": 171922,
+          "sha256": "172574c986bda200ffaa6654c6b88fcdf8be739148cc44152ff34c2554c802b4",
           "readAt": "2026-12-13",
-          "method": "Lectura del texto disponible, devuelto por el Drive institucional con hash verificado.",
-          "findings": "Variabilidad cultural, sesgo de preservación, analogía etnográfica, longevidad, domesticación y límites de inferencia funeraria."
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Capacidades marítimas, inferencia causal de las extinciones y oleadas de impacto."
+        },
+        {
+          "start": 171922,
+          "end": 218802,
+          "sha256": "15b97a7e2f1f9135ccb44956aa99c4db79ca13a5a8a9dfccab723525974212af",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Orígenes múltiples, dependencia agrícola, tensión entre escala y bienestar, y alternativas para interpretar Göbekli Tepe."
+        },
+        {
+          "start": 218802,
+          "end": 267013,
+          "sha256": "26f992edb531488757303a79c25f47e09c3a394542a7e4063b86b4e37a71b45e",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Excedentes, coordinación y coerción, comparación normativa, materialización e intersubjetividad."
+        },
+        {
+          "start": 267013,
+          "end": 296525,
+          "sha256": "1ca1e80a5b043516147b5c715f6680103e55f16fba26f7190936be11a4b79d63",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Memoria externa, recuperación documental y riesgos de confundir indicadores con fenómenos."
+        },
+        {
+          "start": 296525,
+          "end": 422118,
+          "sha256": "5da7ce75f44f5093bcfa16b653172f5c35d0fe197fc140e087b35951ae2f5afa",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Naturalización de las jerarquías, reproducción de desventajas y límites de explicaciones sobre el patriarcado. Copia idéntica adyacente del capítulo 8; se cuenta una sola vez en la ficha."
+        },
+        {
+          "start": 422118,
+          "end": 444724,
+          "sha256": "907f3ee1a27622675860507cf4c52c08d57fae84b710901d3627af230f9c03b4",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Tensiones culturales, escala de observación, interconexión sin homogeneidad y órdenes universalistas."
+        },
+        {
+          "start": 444724,
+          "end": 480301,
+          "sha256": "4ea71df9692422ae7feb9f4da0cac6e613f4af2b1dfe73456f88a3708a56e149",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Funciones del dinero, simplificación de precios, confianza monetaria, arbitraje y fronteras del mercado."
         }
-      ]
+      ],
+      "previousReviews": {
+        "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "unit": "characters",
+          "totalUnits": 1031680,
+          "sha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
+          "readbackVerified": true,
+          "batches": [
+            {
+              "start": 0,
+              "end": 2050,
+              "sha256": "36abf839e503db3e344565c07be91c5468aeb36a372fd98df77426bedc62a630",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+              "findings": "Extracción conceptual y formulación de una pregunta de contraste: Tres revoluciones como esquema de la historia humana."
+            },
+            {
+              "start": 2050,
+              "end": 39070,
+              "sha256": "3a02382ed8d6771857c48cb1be51897b3ae9b60be0df68b131ade364dd86228d",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
+              "findings": "Ramificación, intercambio genético, costes adaptativos y alternativas para la desaparición neandertal."
+            },
+            {
+              "start": 39070,
+              "end": 87703,
+              "sha256": "1e60ae53550bf7db2c7974ff49d369852fbd93398d01441427b68b85e1fe114d",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
+              "findings": "Lenguaje, cooperación, límites reputacionales, personalidad jurídica y transmisión cultural."
+            },
+            {
+              "start": 87703,
+              "end": 144313,
+              "sha256": "40d2bd928f38e06378672f709a1aba74f689d553bdd73c036de220b7131bb834",
+              "readAt": "2026-12-13",
+              "method": "Lectura del texto disponible, devuelto por el Drive institucional con hash verificado.",
+              "findings": "Variabilidad cultural, sesgo de preservación, analogía etnográfica, longevidad, domesticación y límites de inferencia funeraria."
+            }
+          ]
+        }
+      }
     },
     "libro-esto-no-existe": {
       "version": 1,

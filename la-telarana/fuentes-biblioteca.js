@@ -79,7 +79,8 @@
         "characterRange": [
           10601,
           10684
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "australopithecus",
@@ -89,7 +90,8 @@
         "characterRange": [
           6833,
           7624
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "neandertales",
@@ -99,7 +101,8 @@
         "characterRange": [
           7601,
           7719
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "erectus",
@@ -109,7 +112,8 @@
         "characterRange": [
           7849,
           8369
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "floresiensis",
@@ -119,7 +123,8 @@
         "characterRange": [
           9136,
           9582
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "flores",
@@ -129,7 +134,8 @@
         "characterRange": [
           8438,
           9582
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "denisovanos",
@@ -139,7 +145,8 @@
         "characterRange": [
           31751,
           32052
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "denisova",
@@ -149,7 +156,8 @@
         "characterRange": [
           9584,
           10029
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "uso-del-fuego",
@@ -159,7 +167,8 @@
         "characterRange": [
           21978,
           22956
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "hombre-leon",
@@ -169,7 +178,8 @@
         "characterRange": [
           41869,
           42241
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "stadel",
@@ -179,7 +189,8 @@
         "characterRange": [
           41957,
           42241
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "armand-peugeot",
@@ -189,7 +200,8 @@
         "characterRange": [
           67460,
           67917
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "peugeot",
@@ -199,7 +211,8 @@
         "characterRange": [
           60515,
           60606
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "nueva-irlanda",
@@ -209,7 +222,8 @@
         "characterRange": [
           77730,
           78308
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "nueva-bretana",
@@ -219,7 +233,8 @@
         "characterRange": [
           78085,
           78308
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "obsidiana",
@@ -229,7 +244,8 @@
         "characterRange": [
           77800,
           78308
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "bari",
@@ -239,7 +255,8 @@
         "characterRange": [
           92115,
           92130
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "ache",
@@ -249,7 +266,8 @@
         "characterRange": [
           120855,
           120887
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "kalahari",
@@ -259,7 +277,8 @@
         "characterRange": [
           99424,
           99447
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "perro",
@@ -269,7 +288,8 @@
         "characterRange": [
           103701,
           103730
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "lascaux",
@@ -279,7 +299,8 @@
         "characterRange": [
           129436,
           129470
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "cueva-manos",
@@ -289,7 +310,8 @@
         "characterRange": [
           130254,
           130292
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "sungir",
@@ -299,7 +321,8 @@
         "characterRange": [
           131753,
           131787
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "mamut",
@@ -309,7 +332,8 @@
         "characterRange": [
           131991,
           132017
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "jebel-sahaba",
@@ -319,7 +343,8 @@
         "characterRange": [
           139419,
           139448
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
       },
       {
         "id": "ofnet",
@@ -329,7 +354,371 @@
         "characterRange": [
           139716,
           139749
-        ]
+        ],
+        "archiveSha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede"
+      },
+      {
+        "id": "australia",
+        "name": "Australia",
+        "kind": "Lugar",
+        "note": "Capítulo 4 · EL DILUVIO. La expansión australiana permite examinar barreras marítimas y transformaciones ecológicas.",
+        "characterRange": [
+          143658,
+          143706
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "diprotodonte",
+        "name": "Diprotodonte",
+        "kind": "Género biológico",
+        "note": "Capítulo 4 · EL DILUVIO. Marsupial extinto que Harari usa para discutir los riesgos de mortalidad adicional en fauna de baja fecundidad.",
+        "characterRange": [
+          148213,
+          148239
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "wrangel",
+        "name": "Isla de Wrangel",
+        "kind": "Isla",
+        "note": "Capítulo 4 · EL DILUVIO. El libro usa la persistencia insular tardía del mamut como contraste con su desaparición continental.",
+        "characterRange": [
+          152600,
+          152618
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "nueva-zelanda",
+        "name": "Nueva Zelanda",
+        "kind": "Lugar",
+        "note": "Capítulo 4 · EL DILUVIO. El caso se compara con Australia para discutir el efecto de la llegada humana.",
+        "characterRange": [
+          152054,
+          152083
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "maories",
+        "name": "Pueblo maorí",
+        "kind": "Colectivo",
+        "note": "Capítulo 4 · EL DILUVIO. El capítulo enmarca la llegada polinesia a Nueva Zelanda en las expansiones insulares.",
+        "characterRange": [
+          152292,
+          152318
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "trigo",
+        "name": "Trigo",
+        "kind": "Género biológico",
+        "note": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA. El cultivo ejemplifica cómo los cambios agrarios aumentan la capacidad de sustento y la dependencia del trabajo humano.",
+        "characterRange": [
+          178701,
+          178784
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "natufios",
+        "name": "Cultura natufia",
+        "kind": "Colectivo",
+        "note": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA. El capítulo presenta comunidades levantinas que combinaban asentamientos y explotación de alimentos silvestres.",
+        "characterRange": [
+          191365,
+          191392
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "jerico",
+        "name": "Jericó",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA. Harari usa el oasis para comparar densidad de población y condiciones de subsistencia.",
+        "characterRange": [
+          186374,
+          186389
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "gobekli-tepe",
+        "name": "Göbekli Tepe",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 5 · EL MAYOR FRAUDE DE LA HISTORIA. El complejo monumental sirve para discutir el papel de la organización ritual en las transiciones agrícolas.",
+        "characterRange": [
+          202750,
+          202770
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "hammurabi",
+        "name": "Hammurabi",
+        "kind": "Persona",
+        "note": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES. El rey de Babilonia aparece al comparar dos formulaciones históricas de justicia.",
+        "characterRange": [
+          236280,
+          236321
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "codigo-hammurabi",
+        "name": "Código de Hammurabi",
+        "kind": "Documento",
+        "note": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES. La estela reúne sentencias organizadas por asuntos y es la base documental del ejemplo.",
+        "characterRange": [
+          236420,
+          236466
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "babilonia",
+        "name": "Babilonia",
+        "kind": "Ciudad",
+        "note": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES. La ciudad introduce el contexto del código en el capítulo. La estimación comparativa de tamaño se atribuye al autor.",
+        "characterRange": [
+          236008,
+          236053
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "declaracion-eeuu",
+        "name": "Declaración de Independencia de Estados Unidos",
+        "kind": "Documento",
+        "note": "Capítulo 6 · CONSTRUYENDO PIRÁMIDES. El documento es el contrapunto de Harari a la jerarquía jurídica babilónica.",
+        "characterRange": [
+          240591,
+          240637
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "sumerios",
+        "name": "Sumerios",
+        "kind": "Colectivo",
+        "note": "Capítulo 7 · SOBRECARGA DE MEMORIA. El capítulo los presenta como creadores de sistemas que almacenaban información fuera de la memoria personal.",
+        "characterRange": [
+          275306,
+          275327
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "uruk",
+        "name": "Uruk",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 7 · SOBRECARGA DE MEMORIA. La tablilla citada ejemplifica los primeros usos administrativos de la escritura en el relato.",
+        "characterRange": [
+          278105,
+          278141
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "quipu",
+        "name": "Quipu",
+        "kind": "Artefacto",
+        "note": "Capítulo 7 · SOBRECARGA DE MEMORIA. El libro lo describe como soporte andino de registro mediante cuerdas y nudos.",
+        "characterRange": [
+          281541,
+          281576
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "inca",
+        "name": "Imperio inca",
+        "kind": "Imperio",
+        "note": "Capítulo 7 · SOBRECARGA DE MEMORIA. Harari menciona el uso administrativo de quipus en el imperio andino.",
+        "characterRange": [
+          282185,
+          282208
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "aristoteles",
+        "name": "Aristóteles",
+        "kind": "Persona",
+        "note": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA. El capítulo atribuye a Aristóteles una justificación de la esclavitud como condición natural.",
+        "characterRange": [
+          362950,
+          362971
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "decimocuarta-enmienda",
+        "name": "Decimocuarta Enmienda de Estados Unidos",
+        "kind": "Documento",
+        "note": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA. La reforma ilustra la diferencia entre reconocer igualdad jurídica y transformar relaciones sociales.",
+        "characterRange": [
+          379439,
+          379473
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "decimonovena-enmienda",
+        "name": "Decimonovena Enmienda de Estados Unidos",
+        "kind": "Documento",
+        "note": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA. El pasaje contrapone dos momentos del sufragio. La reforma de 1920 se incorpora como contraste documental.",
+        "characterRange": [
+          421326,
+          421385
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "castas-india",
+        "name": "Sistema de castas en India",
+        "kind": "Institución",
+        "note": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA. Harari discute su reproducción en el tiempo. La narración sobre su origen se presenta como hipótesis.",
+        "characterRange": [
+          371143,
+          371180
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "clennon-king",
+        "name": "Clennon King",
+        "kind": "Persona",
+        "note": "Capítulo 8 · NO HAY JUSTICIA EN LA HISTORIA. El capítulo presenta su intento de matriculación como ejemplo de segregación.",
+        "characterRange": [
+          384076,
+          384109
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "adrianopolis",
+        "name": "Adrianópolis",
+        "kind": "Ciudad",
+        "note": "Capítulo 9 · LA FLECHA DE LA HISTORIA. La batalla se usa como ejemplo de acontecimientos simultáneos en sociedades sin relación directa. El contraste documental sitúa el episodio en 378 d. C.",
+        "characterRange": [
+          433344,
+          433373
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "tikal",
+        "name": "Tikal",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 9 · LA FLECHA DE LA HISTORIA. El capítulo contrapone un acontecimiento de Tikal en el año 378 a otro romano.",
+        "characterRange": [
+          433478,
+          433521
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "teotihuacan",
+        "name": "Teotihuacán",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 9 · LA FLECHA DE LA HISTORIA. La conexión entre élites de Teotihuacán y Tikal figura en el ejemplo. La investigación distingue la llegada documentada de su mecanismo político.",
+        "characterRange": [
+          433536,
+          433578
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "ibn-battuta",
+        "name": "Ibn Battuta",
+        "kind": "Persona",
+        "note": "Capítulo 9 · LA FLECHA DE LA HISTORIA. El itinerario ilustra para Harari la conectividad afroasiática anterior a la expansión oceánica europea.",
+        "characterRange": [
+          434779,
+          434823
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "tasmania",
+        "name": "Tasmania",
+        "kind": "Isla",
+        "note": "Capítulo 9 · LA FLECHA DE LA HISTORIA. El capítulo compara el aislamiento insular histórico y la incorporación colonial posterior.",
+        "characterRange": [
+          432335,
+          432366
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "cortes",
+        "name": "Hernán Cortés",
+        "kind": "Persona",
+        "note": "Capítulo 10 · EL OLOR DEL DINERO. El contraste entre oro y otros medios de intercambio se presenta a partir del encuentro colonial.",
+        "characterRange": [
+          444789,
+          444823
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "lidia",
+        "name": "Lidia",
+        "kind": "Reino",
+        "note": "Capítulo 10 · EL OLOR DEL DINERO. Es una región fundamental de la acuñación temprana en el relato.",
+        "characterRange": [
+          467392,
+          467412
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "aliates",
+        "name": "Aliates de Lidia",
+        "kind": "Persona",
+        "note": "Capítulo 10 · EL OLOR DEL DINERO. El capítulo le atribuye las primeras emisiones lidias. Su datación exacta continúa discutida.",
+        "characterRange": [
+          467392,
+          467425
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "cauris",
+        "name": "Conchas cauri como dinero",
+        "kind": "Artefacto",
+        "note": "Capítulo 10 · EL OLOR DEL DINERO. El ejemplo permite distinguir la función monetaria del soporte metálico.",
+        "characterRange": [
+          455636,
+          455664
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "siclo-plata",
+        "name": "Siclo de plata mesopotámico",
+        "kind": "Unidad de medida",
+        "note": "Capítulo 10 · EL OLOR DEL DINERO. El capítulo distingue el metal valorado por peso de la pieza acuñada.",
+        "characterRange": [
+          466096,
+          466131
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "denario",
+        "name": "Denario romano",
+        "kind": "Artefacto",
+        "note": "Capítulo 10 · EL OLOR DEL DINERO. El libro usa la moneda romana al explicar la aceptación vinculada con una autoridad emisora.",
+        "characterRange": [
+          469492,
+          469509
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
       }
     ],
     "canonicalDriveReview": {
@@ -337,43 +726,136 @@
       "source": "IDEA_LAB_DRIVE_CANONICAL",
       "hashBasis": "texto_UTF8_devuelto_por_Drive",
       "unit": "characters",
-      "totalUnits": 1031680,
-      "sha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
+      "totalUnits": 1015975,
+      "sha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
       "readbackVerified": true,
       "batches": [
         {
           "start": 0,
-          "end": 2050,
-          "sha256": "36abf839e503db3e344565c07be91c5468aeb36a372fd98df77426bedc62a630",
+          "end": 38540,
+          "sha256": "656cdc3063032018ac56d76d9bbb1fc446726ade8284c86e089936e2195940bb",
           "readAt": "2026-12-13",
-          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
-          "findings": "Primera extracción de entidades y atribuciones del pasaje: Capítulo 1, «Un animal sin importancia»."
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Reconciliación de lo ya leído con los pasajes recuperados.",
+          "findings": "Taxonomía y coexistencia: cotejo de las líneas recuperadas con los registros previos."
         },
         {
-          "start": 2050,
-          "end": 39070,
-          "sha256": "3a02382ed8d6771857c48cb1be51897b3ae9b60be0df68b131ade364dd86228d",
+          "start": 38540,
+          "end": 86534,
+          "sha256": "6900c4902429950df6e9fb896988693d62fae5fbe7fe0a070f624895395a5613",
           "readAt": "2026-12-13",
-          "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
-          "findings": "Taxonomía y coexistencia de especies, yacimientos, contraste de fechas y procedencia paleogenómica."
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Reconciliación de lo ya leído con los pasajes recuperados.",
+          "findings": "Arqueología y Peugeot: cotejo de la edición y conservación de las relaciones documentadas."
         },
         {
-          "start": 39070,
-          "end": 87703,
-          "sha256": "1e60ae53550bf7db2c7974ff49d369852fbd93398d01441427b68b85e1fe114d",
+          "start": 86534,
+          "end": 142338,
+          "sha256": "dd1ffe62d26d0e76d7d4888e895ba99973c4405b85ef210b28b6741d427a6879",
           "readAt": "2026-12-13",
-          "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
-          "findings": "Entidades arqueológicas y empresariales, menciones y relaciones verificadas."
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Reconciliación de lo ya leído con los pasajes recuperados.",
+          "findings": "Grupos, yacimientos y domesticación: cotejo de las omisiones de la primera extracción."
         },
         {
-          "start": 87703,
-          "end": 144313,
-          "sha256": "40d2bd928f38e06378672f709a1aba74f689d553bdd73c036de220b7131bb834",
+          "start": 142338,
+          "end": 171922,
+          "sha256": "172574c986bda200ffaa6654c6b88fcdf8be739148cc44152ff34c2554c802b4",
           "readAt": "2026-12-13",
-          "method": "Lectura del texto disponible, devuelto por el Drive institucional con hash verificado.",
-          "findings": "Colectivos, domesticación y yacimientos. Se registran saltos de continuidad del TXT para cotejo de edición."
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Australia, islas de Oceanía y Ártico, megafauna y evidencias de población."
+        },
+        {
+          "start": 171922,
+          "end": 218802,
+          "sha256": "15b97a7e2f1f9135ccb44956aa99c4db79ca13a5a8a9dfccab723525974212af",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Cultivos, cultura natufia y yacimientos del Neolítico temprano."
+        },
+        {
+          "start": 218802,
+          "end": 267013,
+          "sha256": "26f992edb531488757303a79c25f47e09c3a394542a7e4063b86b4e37a71b45e",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Códigos, declaraciones, Babilonia y gobernantes citados."
+        },
+        {
+          "start": 267013,
+          "end": 296525,
+          "sha256": "1ca1e80a5b043516147b5c715f6680103e55f16fba26f7190936be11a4b79d63",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Uruk, cultura sumeria, quipu e Imperio inca."
+        },
+        {
+          "start": 296525,
+          "end": 422118,
+          "sha256": "5da7ce75f44f5093bcfa16b653172f5c35d0fe197fc140e087b35951ae2f5afa",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Aristóteles, enmiendas estadounidenses, castas y casos comparativos. Copia idéntica adyacente del capítulo 8; se cuenta una sola vez en la ficha."
+        },
+        {
+          "start": 422118,
+          "end": 444724,
+          "sha256": "907f3ee1a27622675860507cf4c52c08d57fae84b710901d3627af230f9c03b4",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Adrianópolis, Tikal, Teotihuacán, Ibn Battuta y Tasmania."
+        },
+        {
+          "start": 444724,
+          "end": 480301,
+          "sha256": "4ea71df9692422ae7feb9f4da0cac6e613f4af2b1dfe73456f88a3708a56e149",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Lidia, Aliates, conchas cauri, siclo y denario."
         }
-      ]
+      ],
+      "previousReviews": {
+        "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "unit": "characters",
+          "totalUnits": 1031680,
+          "sha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
+          "readbackVerified": true,
+          "batches": [
+            {
+              "start": 0,
+              "end": 2050,
+              "sha256": "36abf839e503db3e344565c07be91c5468aeb36a372fd98df77426bedc62a630",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+              "findings": "Primera extracción de entidades y atribuciones del pasaje: Capítulo 1, «Un animal sin importancia»."
+            },
+            {
+              "start": 2050,
+              "end": 39070,
+              "sha256": "3a02382ed8d6771857c48cb1be51897b3ae9b60be0df68b131ade364dd86228d",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
+              "findings": "Taxonomía y coexistencia de especies, yacimientos, contraste de fechas y procedencia paleogenómica."
+            },
+            {
+              "start": 39070,
+              "end": 87703,
+              "sha256": "1e60ae53550bf7db2c7974ff49d369852fbd93398d01441427b68b85e1fe114d",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
+              "findings": "Entidades arqueológicas y empresariales, menciones y relaciones verificadas."
+            },
+            {
+              "start": 87703,
+              "end": 144313,
+              "sha256": "40d2bd928f38e06378672f709a1aba74f689d553bdd73c036de220b7131bb834",
+              "readAt": "2026-12-13",
+              "method": "Lectura del texto disponible, devuelto por el Drive institucional con hash verificado.",
+              "findings": "Colectivos, domesticación y yacimientos. Se registran saltos de continuidad del TXT para cotejo de edición."
+            }
+          ]
+        }
+      }
     },
     "relationships": [
       {
@@ -431,6 +913,27 @@
         "type": "Domesticación documentada",
         "source": "https://www.nature.com/articles/s41586-026-10170-x",
         "note": "El estudio paleogenómico identifica perros en contextos humanos paleolíticos de Eurasia occidental. El lugar y el momento inicial de domesticación siguen abiertos."
+      },
+      {
+        "a": "maories",
+        "b": "nueva-zelanda",
+        "type": "Poblamiento documentado",
+        "source": "https://www.nature.com/articles/ncomms6436",
+        "note": "El estudio coteja fechas independientes del poblamiento polinesio y de explotación y desaparición de las moas en Nueva Zelanda."
+      },
+      {
+        "a": "hammurabi",
+        "b": "codigo-hammurabi",
+        "type": "Atribución documental",
+        "source": "https://www.louvre.fr/en/the-code-of-hammurabi",
+        "note": "El Louvre atribuye al reinado de Hammurabi las sentencias inscritas en la estela."
+      },
+      {
+        "a": "inca",
+        "b": "quipu",
+        "type": "Registro administrativo",
+        "source": "https://americanindian.si.edu/nk360/inka/pdf/inka-teachers-guide.pdf",
+        "note": "El Smithsonian documenta el empleo de cuerdas anudadas para registrar cantidades de cosechas, hogares y recursos en el ámbito inca."
       }
     ]
   },
