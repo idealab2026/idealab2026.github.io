@@ -205,7 +205,7 @@
    ["7. Cuatro rasgos de la ola que viene", 245533, 281505],
    ["8. Incentivos imparables · Transcripción con cortes", 281535, 354480],
    ["9. El gran pacto · Faltan las páginas 170–171 en el TXT", 354502, 383399],
-   ["10. Amplificadores de la fragilidad", 383440, 444968],
+   ["10. Amplificadores de la fragilidad · Transcripción con páginas intercaladas", 383440, 444968],
    ["11. El futuro de las naciones", 445003, 502035],
    ["12. El dilema", 502054, 543271],
    ["13. La contención debe ser viable", 543310, 577962],

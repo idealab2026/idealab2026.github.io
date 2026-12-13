@@ -23456,6 +23456,168 @@
         "bookSourceId": "libro-la-ola-que-viene",
         "methodologicalLimits": "El evento fecha la entrada en vigor de las disposiciones principales. La aprobación de la ley y algunas previsiones procedimentales son anteriores."
       }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-nhs-incidente-mayo-2017",
+      "y": 2017.358904109589,
+      "t": "Un incidente informático mundial interrumpe servicios del NHS inglés",
+      "c": "Acontecimientos",
+      "d": "Hospitales y otros centros del NHS de Inglaterra sufrieron interrupciones en sus servicios el 12 de mayo de 2017. La auditoría pública posterior documentó cancelaciones y extrajo lecciones para la preparación y la atención al paciente.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-05-12",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "National Audit Office · investigación de los efectos sobre el NHS",
+          "url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber%20attack-and-the-nhs/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-nhs-inglaterra",
+          "libro-la-ola-que-viene-marcus-hutchins"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde al inicio observado. La auditoría distingue centros afectados indirectamente de aquellos cuyos sistemas resultaron comprometidos."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-incidente-ucrania-junio-2017",
+      "y": 2017.4849315068493,
+      "t": "Un incidente informático originado en Ucrania afecta a organizaciones de varios países",
+      "c": "Acontecimientos",
+      "d": "El 27 de junio de 2017 se produjo una disrupción digital de gran escala con un impacto inicial en Ucrania y consecuencias para organizaciones de otros países. Los organismos británicos documentaron posteriormente su alcance y atribución oficial.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-06-27",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "National Cyber Security Centre · informe sobre impactos y atribución",
+          "url": "https://www.ncsc.gov.uk/files/ncsc_nca_report.pdf"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El evento fecha el incidente. La atribución pública de distintos gobiernos se produjo en 2018 y se trata como una conclusión oficial."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-acnudh-sinkiang",
+      "y": 2022.66301369863,
+      "t": "El ACNUDH publica su evaluación sobre derechos humanos en Sinkiang",
+      "c": "Acontecimientos",
+      "d": "La Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos publicó su evaluación de preocupaciones de derechos en la región. El documento sirve para situar las referencias del libro a detención, discriminación y vigilancia.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2022-08-31",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "ACNUDH · evaluación de derechos humanos en Sinkiang",
+          "url": "https://digitallibrary.un.org/record/3985699/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-sinkiang"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la publicación y las conclusiones tienen el alcance y la formulación expresos de la evaluación."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-dma-primera-designacion",
+      "y": 2023.6794520547944,
+      "t": "La Comisión Europea anuncia sus primeros guardianes de acceso digitales",
+      "c": "Acontecimientos",
+      "d": "La Comisión Europea anunció sus primeras seis designaciones de guardianes de acceso bajo el Reglamento de Mercados Digitales y delimitó los servicios básicos de plataforma afectados.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2023-09-06",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Comisión Europea · primeras designaciones en mercados digitales",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/digital-markets-act-commission-designates-six-gatekeepers"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-apple-plataforma"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde al anuncio de las designaciones. La pertenencia y las obligaciones se evalúan por servicio y pueden cambiar."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-von-neumann-tecnologia",
+      "y": 1955.4136986301369,
+      "t": "John von Neumann publica su ensayo sobre la supervivencia ante el cambio tecnológico",
+      "c": "Acontecimientos",
+      "d": "Fortune publicó en junio de 1955 el ensayo en el que von Neumann examinaba los problemas de coordinación política ante un rápido cambio tecnológico. El capítulo lo recupera como antecedente de su dilema.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1955-06",
+        "datePrecision": "mes",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Fortune · ensayo de John von Neumann de junio de 1955",
+          "url": "https://fortune.com/article/can-we-survive-technology/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-john-von-neumann"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la publicación original en la revista. El ensayo es un argumento histórico y no valida escenarios posteriores."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-accidente-chornobil",
+      "y": 1986.3150684931506,
+      "t": "Accidente en la central nuclear de Chornóbil",
+      "c": "Acontecimientos",
+      "d": "Un accidente grave en la central nuclear de Chornóbil el 26 de abril de 1986 produjo efectos sanitarios, sociales y ambientales que motivaron cooperación internacional y estudios a largo plazo.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1986-04-26",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Naciones Unidas · aniversario y antecedentes de Chornóbil",
+          "url": "https://www.un.org/en/observances/chernobyl-remembrance-day/background"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-chernobil"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde al accidente. Las estimaciones de impacto a largo plazo requieren distinguir población, periodo y fuente."
+      }
     }
   ]
 }

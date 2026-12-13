@@ -137248,6 +137248,1074 @@ window.IDEALAB_IDEAS_GRAPH = {
         "location": "9. El gran pacto",
         "exactQuote": false
       }
+    },
+    {
+      "id": "idea-3209",
+      "title": "Un incidente digital puede interrumpir servicios asistenciales",
+      "statement": "La investigación del National Audit Office documenta citas canceladas y organizaciones que sufrieron interrupciones indirectas. La continuidad exige anticipar dependencias compartidas y asignar responsabilidades de respuesta.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "mecanismo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se miden por separado el impacto asistencial y los daños directos a sistemas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            389976,
+            390023
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La investigación del National Audit Office documenta citas canceladas y organizaciones que sufrieron interrupciones indirectas. La continuidad exige anticipar dependencias compartidas y asignar responsabilidades de respuesta.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "National Audit Office · investigación de los efectos sobre el NHS",
+          "url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber%20attack-and-the-nhs/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3210",
+      "title": "Las interrupciones digitales pueden propagarse de un sector a otro",
+      "statement": "El incidente de junio de 2017 afectó a organizaciones de distintos países y sectores. Los informes oficiales permiten contrastar alcance y atribución, con distinto grado de detalle según la fuente.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué dependencias compartidas deberían entrar en un plan de continuidad?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            388187,
+            388221
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El incidente de junio de 2017 afectó a organizaciones de distintos países y sectores. Los informes oficiales permiten contrastar alcance y atribución, con distinto grado de detalle según la fuente.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "National Cyber Security Centre · informe sobre impactos y atribución",
+          "url": "https://www.ncsc.gov.uk/files/ncsc_nca_report.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-3211",
+      "title": "El contenido sintético aumenta el valor de verificar la procedencia",
+      "statement": "El capítulo describe el coste social de decidir bajo incertidumbre cuando piezas verosímiles pueden circular sin garantías suficientes de origen. Autenticidad, veracidad y responsabilidad editorial son preguntas separadas.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué registros, verificaciones y correcciones permiten sostener la confianza en una comunicación?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            410216,
+            410266
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo describe el coste social de decidir bajo incertidumbre cuando piezas verosímiles pueden circular sin garantías suficientes de origen. Autenticidad, veracidad y responsabilidad editorial son preguntas separadas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3212",
+      "title": "La gobernanza de la investigación incluye prevención y vigilancia de incidentes",
+      "statement": "El capítulo señala que los proyectos con fines sanitarios también necesitan evaluación independiente de riesgos, supervisión institucional y aprendizaje a partir de fallos.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo pueden los órganos de revisión evaluar beneficios, alternativas y responsabilidades de seguimiento?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            429321,
+            429388
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo señala que los proyectos con fines sanitarios también necesitan evaluación independiente de riesgos, supervisión institucional y aprendizaje a partir de fallos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3213",
+      "title": "Las pruebas disponibles no resuelven por completo el origen de la COVID-19",
+      "statement": "SAGO informó en 2025 que el peso de la evidencia disponible favorece el salto zoonótico y que faltan datos para cerrar otras hipótesis. Esa evaluación obliga a matizar la atribución de causa que sugiere el capítulo.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "objecion",
+      "status": "indeterminada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia nueva permitiría actualizar el peso de cada explicación?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            428121,
+            428180
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "SAGO informó en 2025 que el peso de la evidencia disponible favorece el salto zoonótico y que faltan datos para cerrar otras hipótesis. Esa evaluación obliga a matizar la atribución de causa que sugiere el capítulo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OMS · evaluación del grupo científico SAGO de junio de 2025",
+          "url": "https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19"
+        }
+      ]
+    },
+    {
+      "id": "idea-3214",
+      "title": "El desempleo tecnológico plantea cómo distribuir el tiempo liberado",
+      "statement": "El capítulo recupera la idea de Keynes de que una productividad mayor puede liberar tiempo. Que ese tiempo se traduzca en ocio elegido o en pérdida de ingresos depende de la transición y de sus instituciones.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Quién captura el aumento de productividad y cómo cambia el reparto entre horas, empleo y salarios?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            432182,
+            432234
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo recupera la idea de Keynes de que una productividad mayor puede liberar tiempo. Que ese tiempo se traduzca en ocio elegido o en pérdida de ingresos depende de la transición y de sus instituciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3215",
+      "title": "La ayuda al redactar redujo el tiempo en un experimento acotado",
+      "statement": "Noy y Zhang midieron una reducción media del 40 % en el tiempo y una mejora del 18 % en la calidad de tareas acotadas de escritura profesional. El diseño no estima cambios de empleo ni un aumento equivalente de productividad en toda la economía.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Hasta dónde se replica el resultado en tareas largas, colaborativas y revisadas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            434808,
+            434875
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Noy y Zhang midieron una reducción media del 40 % en el tiempo y una mejora del 18 % en la calidad de tareas acotadas de escritura profesional. El diseño no estima cambios de empleo ni un aumento equivalente de productividad en toda la economía.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Noy y Zhang · experimento sobre tareas de escritura profesional",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37440646/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3216",
+      "title": "La exposición local a robots industriales puede presionar empleo y salarios",
+      "statement": "Acemoğlu y Restrepo estiman efectos negativos locales en Estados Unidos. Esa evidencia histórica delimita una vía de impacto y deja abierta su traslación al software generativo y a otros mercados.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué comparaciones permitirían distinguir efectos territoriales, sectoriales y agregados?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            435452,
+            435495
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Acemoğlu y Restrepo estiman efectos negativos locales en Estados Unidos. Esa evidencia histórica delimita una vía de impacto y deja abierta su traslación al software generativo y a otros mercados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Acemoğlu y Restrepo · evidencia de mercados laborales estadounidenses",
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/705716"
+        }
+      ]
+    },
+    {
+      "id": "idea-3217",
+      "title": "La automatización puede aumentar la demanda de tareas complementarias",
+      "statement": "El contraste con David Autor introduce complementariedad, mayor demanda y creación de tareas. La tesis de sustitución amplia del libro requiere probar cuánto pesan esos mecanismos y en qué plazos.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué actividades puede aumentar la demanda de la contribución humana cuando una tarea se automatiza?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            436116,
+            436178
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El contraste con David Autor introduce complementariedad, mayor demanda y creación de tareas. La tesis de sustitución amplia del libro requiere probar cuánto pesan esos mecanismos y en qué plazos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "David Autor · historia y futuro de la automatización del trabajo",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Fjep.29.3.3"
+        }
+      ]
+    },
+    {
+      "id": "idea-3218",
+      "title": "Competencias y geografía condicionan el acceso a nuevos empleos",
+      "statement": "Las transiciones pueden concentrar las pérdidas de empleo donde resulta difícil trasladarse, formarse o encontrar condiciones equivalentes. El saldo agregado puede ocultar esos costes y sus implicaciones fiscales.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué ocurre con la duración del desempleo, los salarios y la base tributaria de las regiones más expuestas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            438582,
+            438652
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Las transiciones pueden concentrar las pérdidas de empleo donde resulta difícil trasladarse, formarse o encontrar condiciones equivalentes. El saldo agregado puede ocultar esos costes y sus implicaciones fiscales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3219",
+      "title": "Los factores de tensión pueden reforzarse simultáneamente",
+      "statement": "Suleyman propone evaluar juntos continuidad operativa, integridad de la información, seguridad y transiciones laborales porque pueden exigir capacidad pública al mismo tiempo.",
+      "domain": "Fragilidad, continuidad y empleo",
+      "kind": "tesis",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores mostrarían que dos fuentes de presión se amplifican en la práctica?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "10. Amplificadores de la fragilidad",
+          "characterRange": [
+            442964,
+            443014
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman propone evaluar juntos continuidad operativa, integridad de la información, seguridad y transiciones laborales porque pueden exigir capacidad pública al mismo tiempo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "10. Amplificadores de la fragilidad",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3220",
+      "title": "Los efectos de una innovación dependen de las instituciones que la adoptan",
+      "statement": "El ejemplo medieval conecta una tecnología con organización, recursos y autoridad. Se conserva como hipótesis histórica ilustrativa y requiere cotejar otras causas de la transformación social.",
+      "domain": "Concentración y fragmentación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué datos apoyarían una contribución de la innovación y de qué manera se distinguiría de otros cambios?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "11. El futuro de las naciones",
+          "characterRange": [
+            448197,
+            448239
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ejemplo medieval conecta una tecnología con organización, recursos y autoridad. Se conserva como hipótesis histórica ilustrativa y requiere cotejar otras causas de la transformación social.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "11. El futuro de las naciones",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3221",
+      "title": "La soberanía puede erosionarse aunque persista la forma estatal",
+      "statement": "La idea de un entorno postsoberano sirve para examinar cómo nuevas capacidades privadas y transnacionales afectan legitimidad, coordinación y autoridad. La lectura de Brown discute la soberanía desde otro tipo de evidencia, su expresión territorial.",
+      "domain": "Concentración y fragmentación",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué funciones se mantienen formalmente y dónde cambia la capacidad efectiva de decidir?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "11. El futuro de las naciones",
+          "characterRange": [
+            451330,
+            451372
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La idea de un entorno postsoberano sirve para examinar cómo nuevas capacidades privadas y transnacionales afectan legitimidad, coordinación y autoridad. La lectura de Brown discute la soberanía desde otro tipo de evidencia, su expresión territorial.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "11. El futuro de las naciones",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Princeton University Press · Walled States, Waning Sovereignty",
+          "url": "https://press.princeton.edu/books/hardcover/9781935408086/walled-states-waning-sovereignty"
+        }
+      ]
+    },
+    {
+      "id": "idea-3222",
+      "title": "La Compañía de las Indias Orientales ejerció potestades públicas hasta 1858",
+      "statement": "El Parlamento británico fecha la transferencia de poderes administrativos a la Corona en 1858 y la disolución formal en 1874. Esto corrige la cronología de un pasaje y acota la comparación con plataformas actuales.",
+      "domain": "Concentración y fragmentación",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué potestades legales históricas son comparables con las funciones privadas actuales y cuáles dependen de un régimen colonial?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "11. El futuro de las naciones",
+          "characterRange": [
+            452229,
+            452300
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El Parlamento británico fecha la transferencia de poderes administrativos a la Corona en 1858 y la disolución formal en 1874. Esto corrige la cronología de un pasaje y acota la comparación con plataformas actuales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "11. El futuro de las naciones",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Parlamento británico · fin de los poderes administrativos de la compañía",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/east-india-company-and-raj-1785-1858/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3223",
+      "title": "Las organizaciones procesan información y coordinan acción colectiva",
+      "statement": "Suleyman compara empresas y burocracias con sistemas que agregan información y actúan hacia objetivos comunes. La unidad de análisis resulta especialmente relevante al estudiar el efecto de la IA sobre la capacidad organizativa.",
+      "domain": "Concentración y fragmentación",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distingue la capacidad de una organización de la suma de las tareas que realizan sus integrantes?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "11. El futuro de las naciones",
+          "characterRange": [
+            454215,
+            454271
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman compara empresas y burocracias con sistemas que agregan información y actúan hacia objetivos comunes. La unidad de análisis resulta especialmente relevante al estudiar el efecto de la IA sobre la capacidad organizativa.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "11. El futuro de las naciones",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3224",
+      "title": "Escala, datos y experiencia de despliegue pueden reforzar a los líderes",
+      "statement": "El libro plantea un ciclo en el que distribución, capacidad de inversión y aprendizaje acumulan ventajas. El resultado depende del acceso de competidores a infraestructura y clientes, de la interoperabilidad y de los costes de entrada.",
+      "domain": "Concentración y fragmentación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Con qué indicadores se puede detectar el ciclo de rendimientos acumulados en un mercado concreto?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "11. El futuro de las naciones",
+          "characterRange": [
+            467100,
+            467150
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro plantea un ciclo en el que distribución, capacidad de inversión y aprendizaje acumulan ventajas. El resultado depende del acceso de competidores a infraestructura y clientes, de la interoperabilidad y de los costes de entrada.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "11. El futuro de las naciones",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3225",
+      "title": "Las plataformas pueden actuar como puertas de acceso a mercados",
+      "statement": "La figura jurídica europea del guardián de acceso permite identificar ciertos servicios que conectan empresas y consumidores. Proporciona un contraste institucional para la tesis del libro sobre plataformas que organizan la participación de terceros.",
+      "domain": "Concentración y fragmentación",
+      "kind": "mecanismo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué obligaciones e indicadores permiten medir el poder de intermediación en servicios distintos?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "11. El futuro de las naciones",
+          "characterRange": [
+            462749,
+            462814
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La figura jurídica europea del guardián de acceso permite identificar ciertos servicios que conectan empresas y consumidores. Proporciona un contraste institucional para la tesis del libro sobre plataformas que organizan la participación de terceros.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "11. El futuro de las naciones",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · primeras designaciones en mercados digitales",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/digital-markets-act-commission-designates-six-gatekeepers"
+        }
+      ]
+    },
+    {
+      "id": "idea-3226",
+      "title": "La concentración de datos aumenta los costes de una supervisión débil",
+      "statement": "La agregación de datos puede dar una capacidad de observación y decisión difícil de impugnar. El capítulo propone examinar empresas y gobiernos y observar sus incentivos y controles.",
+      "domain": "Concentración y fragmentación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué límites de finalidad, conservación, acceso y revisión independiente previenen el abuso?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "11. El futuro de las naciones",
+          "characterRange": [
+            476542,
+            476593
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La agregación de datos puede dar una capacidad de observación y decisión difícil de impugnar. El capítulo propone examinar empresas y gobiernos y observar sus incentivos y controles.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "11. El futuro de las naciones",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3227",
+      "title": "La evaluación del ACNUDH distingue abusos documentados y calificación jurídica",
+      "statement": "La evaluación publicada en 2022 documenta graves violaciones de derechos y examina el alcance de la detención arbitraria y discriminatoria. El contraste usa sus conclusiones expresas y deja abiertas afirmaciones del libro que exceden el informe.",
+      "domain": "Concentración y fragmentación",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia y qué estándar jurídico respaldan el uso de cada calificación?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "11. El futuro de las naciones",
+          "characterRange": [
+            477406,
+            477438
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La evaluación publicada en 2022 documenta graves violaciones de derechos y examina el alcance de la detención arbitraria y discriminatoria. El contraste usa sus conclusiones expresas y deja abiertas afirmaciones del libro que exceden el informe.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "11. El futuro de las naciones",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "ACNUDH · evaluación de derechos humanos en Sinkiang",
+          "url": "https://digitallibrary.un.org/record/3985699/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3228",
+      "title": "Tecnologías accesibles podrían ampliar la capacidad de prestar servicios locales",
+      "statement": "El capítulo imagina que energía, educación y algunos servicios puedan organizarse a menor escala. La hipótesis exige medir coste, calidad, cumplimiento, financiación y acceso al mismo tiempo.",
+      "domain": "Concentración y fragmentación",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué servicios pueden sostenerse localmente sin perder garantías de universalidad y calidad?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "11. El futuro de las naciones",
+          "characterRange": [
+            488859,
+            488924
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo imagina que energía, educación y algunos servicios puedan organizarse a menor escala. La hipótesis exige medir coste, calidad, cumplimiento, financiación y acceso al mismo tiempo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "11. El futuro de las naciones",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3229",
+      "title": "La difusión de herramientas puede coincidir con infraestructura concentrada",
+      "statement": "El libro propone seguir dos escalas al mismo tiempo. Grandes proveedores pueden controlar infraestructura y distribución mientras comunidades adoptan herramientas y adaptan sus usos.",
+      "domain": "Concentración y fragmentación",
+      "kind": "tesis",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué componentes se concentran y cuáles se distribuyen en un mismo sector y periodo?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "11. El futuro de las naciones",
+          "characterRange": [
+            496563,
+            496621
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro propone seguir dos escalas al mismo tiempo. Grandes proveedores pueden controlar infraestructura y distribución mientras comunidades adoptan herramientas y adaptan sus usos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "11. El futuro de las naciones",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3230",
+      "title": "La gobernanza afronta riesgos graves tanto por inacción como por concentración del control",
+      "statement": "El autor plantea dos extremos, la acumulación de daños de gran alcance y una respuesta que erosiona libertades mediante vigilancia indiscriminada. Sirven como marco para evaluar diseños institucionales.",
+      "domain": "Dilema de la contención",
+      "kind": "tesis",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué políticas reducen riesgo material y amplían al mismo tiempo las garantías de debido proceso, proporcionalidad y revisión?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "12. El dilema",
+          "characterRange": [
+            505756,
+            505781
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor plantea dos extremos, la acumulación de daños de gran alcance y una respuesta que erosiona libertades mediante vigilancia indiscriminada. Sirven como marco para evaluar diseños institucionales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "12. El dilema",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3231",
+      "title": "Una dependencia común puede convertir fallos locales en problemas sistémicos",
+      "statement": "El capítulo combina dependencia de sistemas compartidos, incertidumbre en su desempeño y efectos simultáneos. Propone evaluar resiliencia, capacidad de recuperación y responsabilidad antes de introducir una dependencia crítica.",
+      "domain": "Dilema de la contención",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué pruebas de independencia y recuperación admiten los sistemas de mayor impacto?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "12. El dilema",
+          "characterRange": [
+            513116,
+            513177
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo combina dependencia de sistemas compartidos, incertidumbre en su desempeño y efectos simultáneos. Propone evaluar resiliencia, capacidad de recuperación y responsabilidad antes de introducir una dependencia crítica.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "12. El dilema",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3232",
+      "title": "Las garantías de seguridad deben mantenerse a lo largo del tiempo y entre instituciones",
+      "statement": "El cumplimiento inicial debe sostenerse cuando cambian equipos, sistemas, ubicaciones y condiciones de uso. La gobernanza necesita mecanismos para evaluar repetición, seguimiento y respuesta a incidentes.",
+      "domain": "Dilema de la contención",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué pruebas conservan validez después de cambios significativos de sistema u operador?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "12. El dilema",
+          "characterRange": [
+            514821,
+            514875
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El cumplimiento inicial debe sostenerse cuando cambian equipos, sistemas, ubicaciones y condiciones de uso. La gobernanza necesita mecanismos para evaluar repetición, seguimiento y respuesta a incidentes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "12. El dilema",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3233",
+      "title": "Una emergencia puede desplazar de forma duradera los contrapesos",
+      "statement": "El autor imagina que sucesivas crisis elevan la tolerancia al control y reducen la revisión. El mecanismo requiere comprobar duración, alcance, necesidad y capacidad de impugnación de las medidas.",
+      "domain": "Dilema de la contención",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cláusulas de caducidad y revisión preservan los derechos después de una emergencia?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "12. El dilema",
+          "characterRange": [
+            526277,
+            526313
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor imagina que sucesivas crisis elevan la tolerancia al control y reducen la revisión. El mecanismo requiere comprobar duración, alcance, necesidad y capacidad de impugnación de las medidas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "12. El dilema",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3234",
+      "title": "La megamáquina combina coordinación social y poder técnico",
+      "statement": "El concepto de Mumford permite preguntar cómo se integran organización, supervisión y tecnología y qué autoridad determina sus fines. En el capítulo se aplica al riesgo de concentración institucional.",
+      "domain": "Dilema de la contención",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué estructura de gobierno permite distribuir autoridad y supervisión sin perder capacidad coordinadora?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "12. El dilema",
+          "characterRange": [
+            528956,
+            528999
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El concepto de Mumford permite preguntar cómo se integran organización, supervisión y tecnología y qué autoridad determina sus fines. En el capítulo se aplica al riesgo de concentración institucional.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "12. El dilema",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3235",
+      "title": "Pausar toda innovación también tendría costes sociales",
+      "statement": "El autor sostiene que una moratoria amplia comprometería algunas respuestas al clima, la salud y el envejecimiento. Es una objeción al alcance total de la pausa que permite preguntar por qué opciones pueden evaluarse en ámbitos concretos.",
+      "domain": "Dilema de la contención",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué beneficios se perderían con una pausa de cada escala, duración y ámbito?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "12. El dilema",
+          "characterRange": [
+            539092,
+            539134
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor sostiene que una moratoria amplia comprometería algunas respuestas al clima, la salud y el envejecimiento. Es una objeción al alcance total de la pausa que permite preguntar por qué opciones pueden evaluarse en ámbitos concretos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "12. El dilema",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3236",
+      "title": "El envejecimiento requiere distinguir proyecciones globales y nacionales",
+      "statement": "La revisión demográfica de Naciones Unidas de 2024 ofrece trayectorias plausibles diferentes por territorio. Las relaciones entre población activa, productividad y gasto público dependen de supuestos demográficos y económicos.",
+      "domain": "Dilema de la contención",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué escenarios alternativos modifican la presión sobre el empleo y los servicios de una región concreta?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "12. El dilema",
+          "characterRange": [
+            534971,
+            535015
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La revisión demográfica de Naciones Unidas de 2024 ofrece trayectorias plausibles diferentes por territorio. Las relaciones entre población activa, productividad y gasto público dependen de supuestos demográficos y económicos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "12. El dilema",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · World Population Prospects 2024",
+          "url": "https://population.un.org/wpp"
+        }
+      ]
+    },
+    {
+      "id": "idea-3237",
+      "title": "El escenario de minerales del Banco Mundial tiene horizonte 2050",
+      "statement": "El capítulo sitúa en 2030 un aumento del 500 %. La referencia del Banco Mundial de 2020 habla de una posible subida cercana al 500 % en la producción de determinados minerales para 2050. Hay que conservar variable, horizonte y condicional.",
+      "domain": "Dilema de la contención",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué supuestos de tecnología de baterías y transición energética sostienen el escenario?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "12. El dilema",
+          "characterRange": [
+            536887,
+            536952
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo sitúa en 2030 un aumento del 500 %. La referencia del Banco Mundial de 2020 habla de una posible subida cercana al 500 % en la producción de determinados minerales para 2050. Hay que conservar variable, horizonte y condicional.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "12. El dilema",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Banco Mundial · escenario de minerales para energía limpia",
+          "url": "https://www.worldbank.org/en/news/press-release/2020/05/11/mineral-production-to-soar-as-demand-for-clean-energy-increases"
+        }
+      ]
+    },
+    {
+      "id": "idea-3238",
+      "title": "La velocidad del progreso puede desbordar la coordinación institucional",
+      "statement": "El ensayo de von Neumann de 1955 plantea un desfase entre capacidades técnicas y sus marcos políticos. El libro lo recupera como antecedente de la discusión contemporánea sobre la contención.",
+      "domain": "Dilema de la contención",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué arreglos institucionales acortan el desfase entre capacidad técnica y respuesta pública?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "12. El dilema",
+          "characterRange": [
+            540014,
+            540071
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo de von Neumann de 1955 plantea un desfase entre capacidades técnicas y sus marcos políticos. El libro lo recupera como antecedente de la discusión contemporánea sobre la contención.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "12. El dilema",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Fortune · ensayo de John von Neumann de junio de 1955",
+          "url": "https://fortune.com/article/can-we-survive-technology/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -171585,6 +172653,110 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3208",
       "to": "idea-3122"
+    },
+    {
+      "id": "r-3793",
+      "kind": "ejemplo",
+      "note": "Dos incidentes históricos muestran la diferencia entre fallo directo y disrupción por dependencias.",
+      "evidence": [],
+      "from": "idea-3209",
+      "to": "idea-3210"
+    },
+    {
+      "id": "r-3794",
+      "kind": "requisito_probatorio",
+      "note": "La productividad en una tarea solo informa de un eslabón entre uso de herramientas y demanda de empleo.",
+      "evidence": [],
+      "from": "idea-3215",
+      "to": "idea-3217"
+    },
+    {
+      "id": "r-3795",
+      "kind": "mecanismo",
+      "note": "La distribución territorial de exposición y oportunidades ayuda a interpretar los efectos locales.",
+      "evidence": [],
+      "from": "idea-3218",
+      "to": "idea-3216"
+    },
+    {
+      "id": "r-3796",
+      "kind": "consecuencia",
+      "note": "La coincidencia de presiones implica preparar a las instituciones para responder en varios frentes.",
+      "evidence": [],
+      "from": "idea-3219",
+      "to": "idea-3208"
+    },
+    {
+      "id": "r-3797",
+      "kind": "ejemplo",
+      "note": "El ejemplo explicita que la difusión de un artefacto tiene consecuencias a través de cambios organizativos.",
+      "evidence": [],
+      "from": "idea-3220",
+      "to": "idea-3205"
+    },
+    {
+      "id": "r-3798",
+      "kind": "mecanismo",
+      "note": "La coordinación de datos y recursos proporciona una vía para acumular ventaja.",
+      "evidence": [],
+      "from": "idea-3223",
+      "to": "idea-3224"
+    },
+    {
+      "id": "r-3799",
+      "kind": "ejemplo",
+      "note": "La prestación local concreta una dimensión de difusión dentro del mismo sistema.",
+      "evidence": [],
+      "from": "idea-3228",
+      "to": "idea-3229"
+    },
+    {
+      "id": "r-3800",
+      "kind": "requisito_probatorio",
+      "note": "La evaluación de derechos permite comprobar daños institucionales y el alcance de afirmaciones específicas.",
+      "evidence": [],
+      "from": "idea-3227",
+      "to": "idea-3226"
+    },
+    {
+      "id": "r-3801",
+      "kind": "consecuencia",
+      "note": "La fragilidad y la concentración planteadas en el capítulo 9 conducen a distintos extremos de gobernanza.",
+      "evidence": [],
+      "from": "idea-3230",
+      "to": "idea-3207"
+    },
+    {
+      "id": "r-3802",
+      "kind": "mecanismo",
+      "note": "Las dependencias compartidas ayudan a explicar por qué algunas presiones no evolucionan de forma independiente.",
+      "evidence": [],
+      "from": "idea-3231",
+      "to": "idea-3219"
+    },
+    {
+      "id": "r-3803",
+      "kind": "mecanismo",
+      "note": "La emergencia puede acelerar la acumulación de datos y facultades que después necesitan revisión.",
+      "evidence": [],
+      "from": "idea-3233",
+      "to": "idea-3226"
+    },
+    {
+      "id": "r-3804",
+      "kind": "consecuencia",
+      "note": "El seguimiento de incidentes permite comprobar si las garantías se mantienen fuera de la evaluación inicial.",
+      "evidence": [],
+      "from": "idea-3232",
+      "to": "idea-3212"
+    },
+    {
+      "id": "r-3805",
+      "kind": "requisito_probatorio",
+      "note": "La demografía es uno de los supuestos que hay que explicitar al valorar el coste de una pausa.",
+      "evidence": [],
+      "from": "idea-3236",
+      "to": "idea-3235"
     }
   ],
   "sourceProgress": {
@@ -177925,6 +179097,30 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Capítulo 9. Se distingue la experiencia del autor de los resultados de encuestas y revisiones. Se explicita el límite de cobertura en el tramo ausente."
+        },
+        {
+          "start": 383399,
+          "end": 444968,
+          "sha256": "76de7caac6c4d9ac676d2583a1a47bf15397aceee744ca04f438e49c6ea2baf3",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 10. Se registran mecanismos de fallos en cascada, efectos laborales y límites de la atribución. La transcripción intercala partes de varias páginas."
+        },
+        {
+          "start": 444968,
+          "end": 502035,
+          "sha256": "62cda7507b3286d95b72c1c2eb6833674e672886add0771c87d87b3e6832d98d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 11. Se sigue la coexistencia de dinámicas de concentración y fragmentación y se separa evidencia institucional de analogías."
+        },
+        {
+          "start": 502035,
+          "end": 543271,
+          "sha256": "719e6e07c27ffe301bf8291a71eadba1c7ab4826d3e6331cd80731541a675d6b",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 12. Los escenarios se registran como argumentos, las proyecciones como tales y los hechos históricos con su contraste."
         }
       ]
     },
