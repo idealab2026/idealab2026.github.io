@@ -183,17 +183,17 @@
    ["Epílogo. Una nueva mentalidad", 428109, 467322]
   ]},
   "utopia": {sha256: "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802", sections: [
-   ["0. libro primero", 20, 73121],
-   ["1. libro segundo - introducción", 73158, 79870],
-   ["2. libro segundo - las ciudades y en particular amauroto", 79932, 85483],
-   ["3. libro segundo - los magistrados", 85523, 88153],
-   ["4. libro segundo - los oficios", 88189, 100404],
-   ["5. libro segundo - las relaciones mutuas", 100450, 111845],
-   ["6. libro segundo - las salidas de los utopienses", 111899, 156435],
-   ["7. libro segundo - los siervos", 156471, 174463],
-   ["8. libro segundo - la cuestión militar", 174507, 195192],
-   ["9. libro segundo - las religiones de los utopienses", 195249, 219454],
-   ["10. libro segundo - conclusión", 219490, 228992]
+   ["Libro primero", 20, 73121],
+   ["Libro segundo · Introducción", 73158, 79870],
+   ["Libro segundo · Las ciudades y en particular Amauroto", 79932, 85483],
+   ["Libro segundo · Los magistrados", 85523, 88153],
+   ["Libro segundo · Los oficios", 88189, 100404],
+   ["Libro segundo · Las relaciones mutuas", 100450, 111845],
+   ["Libro segundo · Las salidas de los utopienses", 111899, 156435],
+   ["Libro segundo · Los siervos", 156471, 174463],
+   ["Libro segundo · La cuestión militar", 174507, 195192],
+   ["Libro segundo · Las religiones de los utopienses", 195249, 219454],
+   ["Libro segundo · Conclusión", 219490, 228992]
   ]},
   "la-ola-que-viene": {sha256: "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0", sections: [
    ["1. La contención no es vIAble", 33, 38566],

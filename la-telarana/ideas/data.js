@@ -131260,6 +131260,719 @@ window.IDEALAB_IDEAS_GRAPH = {
         "location": "Epílogo. Una nueva mentalidad",
         "exactQuote": false
       }
+    },
+    {
+      "id": "idea-3035",
+      "title": "Un marco diplomático real sostiene una conversación ficticia",
+      "statement": "El prólogo narrativo integra la embajada del personaje de Moro en una escena literaria y hace de Amberes el punto de encuentro con un viajero inventado.",
+      "domain": "Filosofía política",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué detalles de la misión de 1515 confirma la documentación y cuáles pertenecen al artificio narrativo?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            227,
+            299
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El prólogo narrativo integra la embajada del personaje de Moro en una escena literaria y hace de Amberes el punto de encuentro con un viajero inventado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Moro narrador"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Sheffield Hallam University · Early Modern Literary Studies",
+          "url": "https://extra.shu.ac.uk/emls/iemls/work/chapters/utop-chp"
+        },
+        {
+          "label": "KU Leuven Bibliotheken · Utopia & More",
+          "url": "https://bib.kuleuven.be/bijzondere-collecties/tentoonstellingen/utopia-more"
+        }
+      ]
+    },
+    {
+      "id": "idea-3036",
+      "title": "Una técnica útil puede inducir exceso de confianza",
+      "statement": "El episodio de la brújula plantea que una mejora de navegación puede favorecer decisiones de viaje más imprudentes cuando se sobreestima la seguridad que aporta.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo separa el episodio la mejora técnica de la decisión sobre cuándo navegar?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            8200,
+            8222
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El episodio de la brújula plantea que una mejora de navegación puede favorecer decisiones de viaje más imprudentes cuando se sobreestima la seguridad que aporta.",
+          "verifiedFromCanonical": true,
+          "speaker": "Moro narrador"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3037",
+      "title": "La filosofía puede beneficiar al pueblo desde el consejo real",
+      "statement": "El personaje de Moro sostiene que el saber y la experiencia de un filósofo podrían mejorar el gobierno si este acepta intervenir como consejero de un príncipe.",
+      "domain": "Filosofía política",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Hasta qué punto puede un consejero influir si depende de la autoridad del propio príncipe?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            12094,
+            12122
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El personaje de Moro sostiene que el saber y la experiencia de un filósofo podrían mejorar el gobierno si este acepta intervenir como consejero de un príncipe.",
+          "verifiedFromCanonical": true,
+          "speaker": "Moro narrador"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3038",
+      "title": "La corte puede premiar la adulación y castigar el desacuerdo",
+      "statement": "Hitlodeo atribuye la resistencia al consejo nuevo a incentivos de reputación y favoritismo. En el banquete relata que los comensales celebran sus razones cuando el cardenal muestra aprobación.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo escenifica la reacción del banquete el problema de la independencia de juicio?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            45118,
+            45162
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo atribuye la resistencia al consejo nuevo a incentivos de reputación y favoritismo. En el banquete relata que los comensales celebran sus razones cuando el cardenal muestra aprobación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3039",
+      "title": "La pena por robo debe guardar proporción con el daño",
+      "statement": "En el debate con el jurista, Hitlodeo cuestiona la pena capital por robo tanto por la desproporción del castigo como por su incapacidad de eliminar la necesidad material.",
+      "domain": "Filosofía política",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué peso tienen las razones morales y cuáles requieren evidencia sobre los efectos de la pena?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            16578,
+            16634
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "En el debate con el jurista, Hitlodeo cuestiona la pena capital por robo tanto por la desproporción del castigo como por su incapacidad de eliminar la necesidad material.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3040",
+      "title": "La pérdida del sustento puede elevar el riesgo de robo",
+      "statement": "Hitlodeo pone en relación la pobreza, las secuelas de guerra y el desempleo con la falta de alternativas para subsistir. El pasaje disputa la explicación centrada en la voluntad individual.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué alternativas de sustento tendrían los grupos que enumera el personaje?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            17657,
+            17704
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo pone en relación la pobreza, las secuelas de guerra y el desempleo con la falta de alternativas para subsistir. El pasaje disputa la explicación centrada en la voluntad individual.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3041",
+      "title": "La conversión de cultivos en pastos puede desplazar hogares",
+      "statement": "La imagen de las ovejas condensa una tesis causal del personaje: la concentración de tierras para pastos reduce la demanda de trabajo agrario y obliga a emigrar a parte de las familias.",
+      "domain": "Filosofía política",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué muestran las investigaciones de 1517 sobre los lugares, hogares y actividades afectados?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            24463,
+            24516
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La imagen de las ovejas condensa una tesis causal del personaje: la concentración de tierras para pastos reduce la demanda de trabajo agrario y obliga a emigrar a parte de las familias.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Royal Historical Society · The Inquisitions of Depopulation in 1517",
+          "url": "https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/abs/inquisitions-of-depopulation-in-1517-and-the-domesday-of-inclosures/A23246A42DFC300FDDDCBF80DF3493C1"
+        },
+        {
+          "label": "The National Archives · Enclosure awards and maps",
+          "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/enclosure-awards/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3042",
+      "title": "Los vendedores concentrados pueden aplazar la venta de lana",
+      "statement": "Hitlodeo distingue entre un vendedor único y un grupo de propietarios ricos capaces de esperar un precio favorable. Lo presenta como explicación del encarecimiento junto a los cambios productivos.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la explicación depende de la concentración y qué parte de la oferta tras la epizootia?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            25345,
+            25400
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo distingue entre un vendedor único y un grupo de propietarios ricos capaces de esperar un precio favorable. Lo presenta como explicación del encarecimiento junto a los cambios productivos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3043",
+      "title": "La prevención del robo empieza en las condiciones de vida",
+      "statement": "El personaje propone recuperar vivienda, cultivo y oficios y evitar la concentración abusiva. Interpreta el castigo como una respuesta tardía si el poder desatiende la pérdida de ingresos.",
+      "domain": "Filosofía política",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué medidas mejoran el acceso al sustento y qué mecanismos intervienen entre desempleo y delito?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            27517,
+            27553
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El personaje propone recuperar vivienda, cultivo y oficios y evitar la concentración abusiva. Interpreta el castigo como una respuesta tardía si el poder desatiende la pérdida de ingresos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3044",
+      "title": "Igualar las penas del robo y el homicidio distorsiona los incentivos",
+      "statement": "Si el castigo marginal por matar a la víctima es nulo, argumenta Hitlodeo, el infractor puede percibir que gana impunidad al eliminar a un testigo.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿De qué supuestos sobre sanción y probabilidad de detección depende esta hipótesis?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            32026,
+            32077
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Si el castigo marginal por matar a la víctima es nulo, argumenta Hitlodeo, el infractor puede percibir que gana impunidad al eliminar a un testigo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3045",
+      "title": "La restitución y el trabajo forzado coexisten en el ejemplo polilerita",
+      "statement": "La sociedad imaginada devuelve lo sustraído a la víctima y añade trabajo compulsivo, vigilancia y penas severas. En el propio ejemplo conviven reparación material y coerción penal.",
+      "domain": "Filosofía política",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la respuesta repara a la víctima y qué parte restringe la libertad del condenado?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            33816,
+            33863
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La sociedad imaginada devuelve lo sustraído a la víctima y añade trabajo compulsivo, vigilancia y penas severas. En el propio ejemplo conviven reparación material y coerción penal.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3046",
+      "title": "El cardenal plantea probar una reforma penal antes de generalizarla",
+      "statement": "En el banquete ficticio, Morton propone suspender provisionalmente ciertas condenas para observar el funcionamiento de una alternativa. Su propuesta conserva la sentencia previa como posible desenlace.",
+      "domain": "Filosofía política",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resultados y costes reconoce el diálogo y qué criterios para medirlos deja abiertos?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            38960,
+            39006
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "En el banquete ficticio, Morton propone suspender provisionalmente ciertas condenas para observar el funcionamiento de una alternativa. Su propuesta conserva la sentencia previa como posible desenlace.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Morton, personaje"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3047",
+      "title": "Una conquista puede generar costes mayores que conservar el reino original",
+      "statement": "El ejemplo ficticio de los acorianos contrapone el prestigio de adquirir territorio a los costes de gobernarlo, afrontar rebeliones y sostener la ocupación.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Por qué conservar el nuevo reino resulta más exigente que la conquista inicial según el ejemplo?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            49640,
+            49677
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ejemplo ficticio de los acorianos contrapone el prestigio de adquirir territorio a los costes de gobernarlo, afrontar rebeliones y sostener la ocupación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3048",
+      "title": "La dependencia de los jueces permite sesgar la aplicación de la ley",
+      "statement": "El consejo imaginado por Hitlodeo incluye presionar a quienes juzgan para que la interpretación del derecho coincida con los intereses materiales del soberano.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué independencia necesitan los jueces para resolver contra el interés inmediato del rey?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            53854,
+            53892
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El consejo imaginado por Hitlodeo incluye presionar a quienes juzgan para que la interpretación del derecho coincida con los intereses materiales del soberano.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3049",
+      "title": "Empobrecer al pueblo puede hacer más inestable un reino",
+      "statement": "El personaje de Moro replica a quienes identifican la pobreza de los súbditos con la seguridad del monarca. Señala que las personas con menos que perder tendrían más incentivos para resistir.",
+      "domain": "Filosofía política",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuándo refuerza el bienestar la legitimidad y cuándo intervienen otras causas de conflicto?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            55960,
+            56028
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El personaje de Moro replica a quienes identifican la pobreza de los súbditos con la seguridad del monarca. Señala que las personas con menos que perder tendrían más incentivos para resistir.",
+          "verifiedFromCanonical": true,
+          "speaker": "Moro narrador"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3050",
+      "title": "Limitar el tesoro real puede mantener dinero en circulación",
+      "statement": "En el ejemplo macario, el soberano afronta un techo para sus reservas. El relato le atribuye la doble función de contener la extracción y preservar medios de pago para los ciudadanos.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo decidir el nivel compatible con las necesidades públicas y la circulación ordinaria?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            58504,
+            58563
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "En el ejemplo macario, el soberano afronta un techo para sus reservas. El relato le atribuye la doble función de contener la extracción y preservar medios de pago para los ciudadanos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3051",
+      "title": "La vía indirecta busca un mal menor dentro de instituciones imperfectas",
+      "statement": "El personaje de Moro usa la comparación con el teatro para defender una intervención adaptada al contexto. Propone seguir participando cuando se pueda reducir un daño aunque la reforma completa resulte inviable.",
+      "domain": "Filosofía política",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo identifica el consejero el margen efectivo de reducción del daño?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            61246,
+            61311
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El personaje de Moro usa la comparación con el teatro para defender una intervención adaptada al contexto. Propone seguir participando cuando se pueda reducir un daño aunque la reforma completa resulte inviable.",
+          "verifiedFromCanonical": true,
+          "speaker": "Moro narrador"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3052",
+      "title": "El consejo indirecto puede terminar legitimando decisiones injustas",
+      "statement": "Hitlodeo objeta que una corte que exige asentimiento puede convertir al consejero prudente en cómplice. El desacuerdo central es si cabe intervenir sin avalar decisiones arbitrarias.",
+      "domain": "Filosofía política",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué condiciones permitirían disentir sin quedar reducido a avalar lo ya decidido?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            64066,
+            64116
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo objeta que una corte que exige asentimiento puede convertir al consejero prudente en cómplice. El desacuerdo central es si cabe intervenir sin avalar decisiones arbitrarias.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3053",
+      "title": "La propiedad privada obstaculiza la justicia distributiva según Hitlodeo",
+      "statement": "Hitlodeo sostiene que la concentración de bienes se reproduce bajo la propiedad privada. Considera que los límites al patrimonio pueden mitigar el daño, mientras que la comunidad de bienes atacaría su origen.",
+      "domain": "Filosofía política",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué supuestos necesita su argumento para pasar de una crítica a la concentración a una crítica a toda propiedad privada?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            67038,
+            67099
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo sostiene que la concentración de bienes se reproduce bajo la propiedad privada. Considera que los límites al patrimonio pueden mitigar el daño, mientras que la comunidad de bienes atacaría su origen.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3054",
+      "title": "El personaje de Moro cuestiona los incentivos bajo la comunidad de bienes",
+      "statement": "El interlocutor teme que caiga el esfuerzo si el rendimiento individual depende del trabajo ajeno. También pregunta cómo se sostendrían la autoridad y el orden sin diferencias patrimoniales.",
+      "domain": "Filosofía política",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué instituciones del libro segundo intentan responder a ambos reparos?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            68774,
+            68825
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El interlocutor teme que caiga el esfuerzo si el rendimiento individual depende del trabajo ajeno. También pregunta cómo se sostendrían la autoridad y el orden sin diferencias patrimoniales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Moro narrador"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3055",
+      "title": "La capacidad de incorporar conocimiento puede importar más que su origen",
+      "statement": "Hitlodeo relata que los utopienses asimilan saberes de unos náufragos y contrasta esa receptividad con la resistencia europea a aprender de instituciones ajenas.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué papel atribuye el relato al aprendizaje activo frente a la invención independiente?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero",
+          "characterRange": [
+            71727,
+            71774
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo relata que los utopienses asimilan saberes de unos náufragos y contrasta esa receptividad con la resistencia europea a aprender de instituciones ajenas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero",
+        "exactQuote": false
+      }
     }
   ],
   "edges": [
@@ -164917,6 +165630,94 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3033",
       "to": "idea-2961"
+    },
+    {
+      "id": "r-3708",
+      "kind": "ejemplo",
+      "note": "La embajada histórica da verosimilitud al encuentro literario que activa la comparación entre sociedades.",
+      "evidence": [],
+      "from": "idea-3035",
+      "to": "idea-2754"
+    },
+    {
+      "id": "r-3709",
+      "kind": "objecion",
+      "note": "El favoritismo que relata Hitlodeo pone en duda cuánto bien puede aportar un consejero nuevo.",
+      "evidence": [],
+      "from": "idea-3038",
+      "to": "idea-3037"
+    },
+    {
+      "id": "r-3710",
+      "kind": "apoyo",
+      "note": "La falta de alternativas económicas explica por qué el personaje propone políticas de sustento.",
+      "evidence": [],
+      "from": "idea-3040",
+      "to": "idea-3043"
+    },
+    {
+      "id": "r-3711",
+      "kind": "ejemplo",
+      "note": "La sustitución de cultivos por pastos ejemplifica un mecanismo concreto de pérdida de sustento.",
+      "evidence": [],
+      "from": "idea-3041",
+      "to": "idea-3040"
+    },
+    {
+      "id": "r-3712",
+      "kind": "derivacion",
+      "note": "El personaje atribuye a los mismos cambios de propiedad efectos sobre la estructura del mercado lanero.",
+      "evidence": [],
+      "from": "idea-3042",
+      "to": "idea-3041"
+    },
+    {
+      "id": "r-3713",
+      "kind": "apoyo",
+      "note": "El argumento marginal añade una razón de seguridad a la objeción de justicia proporcional.",
+      "evidence": [],
+      "from": "idea-3044",
+      "to": "idea-3039"
+    },
+    {
+      "id": "r-3714",
+      "kind": "ejemplo",
+      "note": "La respuesta ficticia polilerita permite examinar una alternativa a la pena capital por hurto y sus costes.",
+      "evidence": [],
+      "from": "idea-3045",
+      "to": "idea-3039"
+    },
+    {
+      "id": "r-3715",
+      "kind": "requisito_probatorio",
+      "note": "Morton reclama una prueba antes de trasladar a Inglaterra la institución imaginada.",
+      "evidence": [],
+      "from": "idea-3046",
+      "to": "idea-3045"
+    },
+    {
+      "id": "r-3716",
+      "kind": "objecion",
+      "note": "Hitlodeo disputa que la intervención gradual preserve la independencia moral.",
+      "evidence": [],
+      "from": "idea-3052",
+      "to": "idea-3051"
+    },
+    {
+      "id": "r-3717",
+      "kind": "derivacion",
+      "note": "El método de adaptación al auditorio desarrolla la defensa del consejo político de Moro.",
+      "evidence": [],
+      "from": "idea-3051",
+      "to": "idea-3037"
+    },
+    {
+      "id": "r-3718",
+      "kind": "objecion",
+      "note": "La objeción del narrador plantea un coste que la tesis distributiva de Hitlodeo tiene que responder.",
+      "evidence": [],
+      "from": "idea-3054",
+      "to": "idea-3053"
     }
   ],
   "sourceProgress": {
@@ -171078,6 +171879,14 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Extracción conceptual y formulación de una pregunta de contraste: El viajero como recurso para comparar sociedades."
+        },
+        {
+          "start": 4100,
+          "end": 73121,
+          "sha256": "3a29cdd376c648443d9e86b39af5c7e0c1b7f5931bcc92ebb0a6d04f7b13759c",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Libro primero completo. Distinción entre ficción y contexto documentado. Posiciones contrapuestas sobre consejo político, justicia penal, rentas, cercamientos, propiedad e incentivos."
         }
       ]
     },
