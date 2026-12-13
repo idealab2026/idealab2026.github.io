@@ -4,6 +4,7 @@
  const records = [
   {
     "slug": "conde-montecristo",
+    "order": 83,
     "title": "El conde de Montecristo",
     "author": "Alejandro Dumas",
     "publication": {
@@ -52,6 +53,7 @@
   },
   {
     "slug": "sapiens",
+    "order": 84,
     "title": "Sapiens. De animales a dioses",
     "author": "Yuval Noah Harari",
     "publication": {
@@ -1652,6 +1654,7 @@
   },
   {
     "slug": "esto-no-existe",
+    "order": 85,
     "title": "Esto no existe",
     "author": "Juan Soto Ivars",
     "publication": {
@@ -1695,6 +1698,7 @@
   },
   {
     "slug": "libertad-igualdad",
+    "order": 86,
     "title": "Libertad o igualdad",
     "author": "Daniel Lacalle",
     "publication": {
@@ -1738,6 +1742,7 @@
   },
   {
     "slug": "utopia",
+    "order": 87,
     "title": "Utopía",
     "author": "Tomás Moro",
     "publication": {
@@ -1790,6 +1795,7 @@
   },
   {
     "slug": "la-ola-que-viene",
+    "order": 88,
     "title": "La ola que viene",
     "author": "Mustafa Suleyman",
     "publication": {
@@ -1832,6 +1838,7 @@
   },
   {
     "slug": "psicologia-dinero",
+    "order": 89,
     "title": "La psicología del dinero",
     "author": "Morgan Housel",
     "publication": {
@@ -1874,6 +1881,7 @@
   },
   {
     "slug": "1984",
+    "order": 90,
     "title": "1984",
     "author": "George Orwell",
     "publication": {
@@ -1922,6 +1930,7 @@
   },
   {
     "slug": "espana-solucion",
+    "order": 91,
     "title": "España tiene solución",
     "author": "Iván Espinosa de los Monteros",
     "publication": {
@@ -1971,7 +1980,7 @@
   const start = Date.UTC(year, 0, 1);
   return year + (Date.UTC(year, month - 1, day || 1) - start) / (Date.UTC(year + 1, 0, 1) - start);
  }
- const entries = records.map((book, index) => {
+ const entries = records.map((book) => {
   const {slug, title, author, publication, canonicalDriveReview: review} = book;
   const id = "libro-" + slug;
   const sourceUrl = base + "/biblioteca-montecristo/?libro=" + slug;
@@ -1984,7 +1993,7 @@
   };
   const mentions = book.entities.map((entity) => ({...entity, id: id + "-" + entity.id, source: sourceUrl}));
   return {
-   ...book, book: true, id, order: 1000 + index, type: "Libro", creator: author, participants: [], sourceUrl, progress,
+   ...book, book: true, id, type: "Libro", creator: author, participants: [], sourceUrl, progress,
    entityGraph: {
     metadata: {id, title},
     nodes: [
