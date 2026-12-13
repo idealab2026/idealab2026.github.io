@@ -11871,10 +11871,10 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 690,
+    "committedVerifiedEvents": 699,
     "fromReviewedSource": 126,
     "fromSourceInReview": 511,
-    "fromBibliography": 46,
+    "fromBibliography": 55,
     "publishedInPages": false,
     "eventsBySource": {
       "1": [
@@ -12705,7 +12705,16 @@
         "study-libro-esto-no-existe-vigencia-convenio-estambul",
         "study-libro-esto-no-existe-reforma-articulo-49",
         "study-libro-esto-no-existe-plan-violencia-domestica-1998",
-        "study-libro-esto-no-existe-vigesimo-aniversario-ley-1-2004"
+        "study-libro-esto-no-existe-vigesimo-aniversario-ley-1-2004",
+        "study-libro-esto-no-existe-conferencia-beijing-1995",
+        "study-libro-esto-no-existe-testimonio-publico-ana-orantes",
+        "study-libro-esto-no-existe-reforma-proteccion-maltrato-1999",
+        "study-libro-esto-no-existe-stc-59-2008",
+        "study-libro-esto-no-existe-sts-677-2018",
+        "study-libro-esto-no-existe-tjue-complemento-pension-2019",
+        "study-libro-esto-no-existe-tjue-complemento-pension-2025",
+        "study-libro-esto-no-existe-rdl-9-2018-acreditacion",
+        "study-libro-esto-no-existe-acuerdo-acreditacion-2021"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",

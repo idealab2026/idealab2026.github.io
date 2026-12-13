@@ -20798,6 +20798,254 @@
         "bookSourceId": "libro-esto-no-existe",
         "methodologicalLimits": "El comunicado acredita el acto y su fecha. La evaluación de los efectos de la ley requiere otras fuentes."
       }
+    },
+    {
+      "id": "study-libro-esto-no-existe-conferencia-beijing-1995",
+      "y": 1995.704109589041,
+      "t": "La Conferencia de Beijing adopta su Declaración y Plataforma de Acción",
+      "c": "Acontecimientos",
+      "d": "La Cuarta Conferencia Mundial sobre la Mujer se reunió en Beijing del 4 al 15 de septiembre de 1995 y adoptó una declaración y una plataforma de acción.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1995-09-15",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "Naciones Unidas · Cuarta Conferencia Mundial sobre la Mujer",
+          "url": "https://www.un.org/es/conferences/women/beijing1995"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-beijing-1995"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "La fecha indica el cierre de la conferencia. La incorporación de sus propuestas depende de los procesos de cada país."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-testimonio-publico-ana-orantes",
+      "y": 1997.9232876712329,
+      "t": "Ana Orantes da testimonio público en Canal Sur",
+      "c": "Acontecimientos",
+      "d": "Ana Orantes intervino en el programa De tarde en tarde de la televisión pública andaluza para relatar la violencia que había sufrido. El archivo conserva su intervención.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1997-12-04",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "Archivo de Canal Sur · Testimonio de Ana Orantes",
+          "url": "https://blogs.canalsur.es/documentacionyarchivo/ana-orantes-relata-los-malos-tratos-sufridos-durante-40-anos/"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-ana-orantes",
+          "libro-esto-no-existe-canal-sur"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "La ficha corresponde a la emisión original. Los hechos posteriores y sus efectos legislativos tienen documentación propia."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-reforma-proteccion-maltrato-1999",
+      "y": 1999.4356164383562,
+      "t": "La Ley Orgánica 14/1999 reforma la protección a víctimas de malos tratos",
+      "c": "Acontecimientos",
+      "d": "La ley modificó el Código Penal y la Ley de Enjuiciamiento Criminal. Entre sus medidas figuraban el tratamiento de la violencia psíquica habitual y medidas de aproximación a la víctima.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1999-06-09",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Ley Orgánica 14/1999 de protección a las víctimas de malos tratos",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-12907"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-ley-organica-14-1999"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "Es una reforma anterior a la orden de protección de 2003 y a la ley integral de 2004, de distinto alcance."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-stc-59-2008",
+      "y": 2008.3661202185792,
+      "t": "El Tribunal Constitucional dicta la sentencia 59/2008 sobre el artículo 153.1",
+      "c": "Acontecimientos",
+      "d": "El Pleno desestimó la cuestión de inconstitucionalidad planteada en relación con el artículo 153.1 tras su reforma por la Ley Orgánica 1/2004. La publicación incluye votos particulares.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2008-05-14",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Sentencia del Tribunal Constitucional 59/2008",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2008-9606"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-tribunal-constitucional-es",
+          "libro-esto-no-existe-stc-59-2008",
+          "libro-esto-no-existe-ley-organica-1-2004"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El fallo resuelve la cuestión sobre el precepto impugnado. La sentencia identifica el objeto y el alcance del examen."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-sts-677-2018",
+      "y": 2018.9671232876713,
+      "t": "El Tribunal Supremo dicta la sentencia 677/2018 sobre agresiones mutuas en la pareja",
+      "c": "Acontecimientos",
+      "d": "La Sala de lo Penal resolvió un recurso de casación relativo a la aplicación del artículo 153 del Código Penal. La resolución aborda la exigencia de un propósito específico de dominación.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2018-12-20",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "CENDOJ · Sentencia del Tribunal Supremo 677/2018, copia de la UC3M",
+          "url": "https://www.uc3m.es/igualdad/media/igualdad/doc/archivo/doc_pleno-2018/sts-pleno-20-12-2018.pdf"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-tribunal-supremo-es",
+          "libro-esto-no-existe-sts-677-2018"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El criterio se refiere a los tipos examinados y a los hechos fijados en la resolución. No sustituye el análisis de otros casos."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-tjue-complemento-pension-2019",
+      "y": 2019.945205479452,
+      "t": "El TJUE resuelve el asunto C-450/18 sobre el complemento de pensión",
+      "c": "Acontecimientos",
+      "d": "El Tribunal de Justicia examinó la versión previa del complemento que se concedía a mujeres con dos o más hijos. Su sentencia interpretó la directiva sobre igualdad de trato en la Seguridad Social.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2019-12-12",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "TJUE · Sentencia del asunto C-450/18 sobre el complemento de pensión",
+          "url": "https://infocuria.curia.europa.eu/tabs/redirect/juris/liste.jsf?language=ES&num=C-450%2F18"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-tjue"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito se refiere a la redacción anterior del complemento. La reforma posterior fue objeto de otros asuntos."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-tjue-complemento-pension-2025",
+      "y": 2025.3671232876711,
+      "t": "El TJUE resuelve los asuntos acumulados sobre el complemento para reducir la brecha de género",
+      "c": "Acontecimientos",
+      "d": "El Tribunal de Justicia examinó el complemento reformado y consideró contrarios a la directiva los requisitos adicionales impuestos a los hombres en situación idéntica.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2025-05-15",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "EUR-Lex · Sentencia de 15 de mayo de 2025 en los asuntos C-623/23 y C-626/23",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62023CJ0623"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-tjue"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "Las peticiones prejudiciales se remitieron en 2023. La resolución se dictó en 2025 y se refiere a la normativa examinada en esos asuntos."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-rdl-9-2018-acreditacion",
+      "y": 2018.5890410958905,
+      "t": "Publicación del Real Decreto-ley 9/2018 sobre el Pacto de Estado contra la violencia de género",
+      "c": "Acontecimientos",
+      "d": "El BOE publicó el real decreto-ley que modificó la acreditación de situaciones de violencia de género y otras medidas relacionadas con el Pacto de Estado.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2018-08-04",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto-ley 9/2018",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-11135"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-real-decreto-ley-9-2018",
+          "libro-esto-no-existe-ley-organica-1-2004"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "La fecha indica la publicación de la norma. El hito documenta el cambio normativo y su ámbito administrativo."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-acuerdo-acreditacion-2021",
+      "y": 2021.9479452054795,
+      "t": "Publicación del acuerdo sobre acreditación de situaciones de violencia de género",
+      "c": "Acontecimientos",
+      "d": "El BOE difundió el acuerdo de la Conferencia Sectorial de Igualdad con el procedimiento básico de valoración y emisión de acreditaciones administrativas.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2021-12-13",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Acuerdo de la Conferencia Sectorial sobre acreditación de las situaciones de violencia de género",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-20570"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-acuerdo-acreditacion-2021"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "La publicación documenta el procedimiento común. La concesión y sus efectos dependen del expediente y del derecho solicitado."
+      }
     }
   ]
 }

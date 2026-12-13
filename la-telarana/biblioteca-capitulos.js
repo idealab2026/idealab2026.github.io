@@ -159,7 +159,7 @@
    ["I. La narrativa de género · Parte I", 0, 74801, "capitulo-i-parte-i", "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee"],
    ["I. La narrativa de género · Parte II", 39, 63303],
    ["II. La ley que lo cambió todo · Parte I", 63347, 120877],
-   ["II. La ley que lo cambió todo · Parte II", 120922, 171184],
+   ["II. La ley que lo cambió todo · Parte II", 122897, 171184],
    ["III. Lo que no existe", 171212, 259958],
    ["IV. La denuncia como un arma · Parte I", 260003, 340164],
    ["IV. La denuncia como un arma · Parte II", 340210, 435239],
