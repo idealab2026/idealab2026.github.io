@@ -131973,6 +131973,1062 @@ window.IDEALAB_IDEAS_GRAPH = {
         "location": "Libro primero",
         "exactQuote": false
       }
+    },
+    {
+      "id": "idea-3056",
+      "title": "La fundación de Utopía comienza con una conquista",
+      "statement": "Hitlodeo atribuye a Utopo tanto la conquista de Abraxa como la transformación física del istmo. El relato adopta una perspectiva civilizatoria que puede leerse junto con las reglas coloniales posteriores.",
+      "domain": "Instituciones y territorio",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tensiones crea ese origen para el modelo político que el viajero presenta?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Introducción",
+          "characterRange": [
+            74951,
+            74991
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo atribuye a Utopo tanto la conquista de Abraxa como la transformación física del istmo. El relato adopta una perspectiva civilizatoria que puede leerse junto con las reglas coloniales posteriores.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Introducción",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3057",
+      "title": "Las ciudades comparten leyes y se coordinan en una sede central",
+      "statement": "El relato combina ciudades de diseño semejante, delegación por ciudad y una sede favorecida por su accesibilidad territorial.",
+      "domain": "Instituciones y territorio",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué competencias conservan las ciudades y cuáles corresponden a su consejo común?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Introducción",
+          "characterRange": [
+            75772,
+            75828
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato combina ciudades de diseño semejante, delegación por ciudad y una sede favorecida por su accesibilidad territorial.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Introducción",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3058",
+      "title": "La rotación agrícola solapa aprendices y trabajadores experimentados",
+      "statement": "Los turnos rurales se renuevan parcialmente. Quienes ya conocen el trabajo forman a los recién llegados y reducen el riesgo de que coincida una cohorte sin experiencia.",
+      "domain": "Instituciones y territorio",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo equilibra la rotación el reparto del esfuerzo y la transmisión del oficio?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Introducción",
+          "characterRange": [
+            77647,
+            77699
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los turnos rurales se renuevan parcialmente. Quienes ya conocen el trabajo forman a los recién llegados y reducen el riesgo de que coincida una cohorte sin experiencia.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Introducción",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3059",
+      "title": "La previsión agrícola incluye producir por encima del consumo",
+      "statement": "Las ciudades estiman sus necesidades pero producen más alimentos para afrontar imprevistos y compartir excedentes. Los filarcos movilizan ayuda para los picos de trabajo como la cosecha.",
+      "domain": "Instituciones y territorio",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué costes tiene mantener capacidad y producción de reserva?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Introducción",
+          "characterRange": [
+            79197,
+            79262
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Las ciudades estiman sus necesidades pero producen más alimentos para afrontar imprevistos y compartir excedentes. Los filarcos movilizan ayuda para los picos de trabajo como la cosecha.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Introducción",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3060",
+      "title": "El abastecimiento combina conducción y captación alternativa",
+      "statement": "La ciudad canaliza el agua de un manantial protegido. Donde esta conducción no llega, la provisión se apoya en depósitos de lluvia.",
+      "domain": "Urbanismo",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué problema de cobertura resuelve cada mecanismo de abastecimiento en el modelo narrado?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las ciudades y en particular Amaurota",
+          "characterRange": [
+            82523,
+            82574
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La ciudad canaliza el agua de un manantial protegido. Donde esta conducción no llega, la provisión se apoya en depósitos de lluvia.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las ciudades y en particular Amaurota",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3061",
+      "title": "La vivienda se asigna por sorteo periódico",
+      "statement": "Las casas descritas son accesibles y su ocupación se reasigna cada diez años. El diseño traslada al espacio doméstico el rechazo de la propiedad privada narrado antes.",
+      "domain": "Urbanismo",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambiaría la inversión de cada hogar en una vivienda si su ocupación se reasignara a plazo fijo?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las ciudades y en particular Amaurota",
+          "characterRange": [
+            83589,
+            83631
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Las casas descritas son accesibles y su ocupación se reasigna cada diez años. El diseño traslada al espacio doméstico el rechazo de la propiedad privada narrado antes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las ciudades y en particular Amaurota",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3062",
+      "title": "La emulación entre manzanas incentiva el cuidado de los jardines",
+      "statement": "La competición por el cuidado de los jardines sostiene una tarea útil para la comunidad. El relato ofrece un incentivo de reconocimiento que funciona dentro de su régimen de bienes comunes.",
+      "domain": "Urbanismo",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Hasta dónde serviría la emulación en actividades menos visibles que la jardinería?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las ciudades y en particular Amaurota",
+          "characterRange": [
+            83930,
+            83990
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La competición por el cuidado de los jardines sostiene una tarea útil para la comunidad. El relato ofrece un incentivo de reconocimiento que funciona dentro de su régimen de bienes comunes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las ciudades y en particular Amaurota",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3063",
+      "title": "El principado es electivo y vitalicio con cláusula antitiránica",
+      "statement": "Los distritos proponen candidaturas y los sifograntes eligen por voto secreto. El cargo dura de por vida con una salvedad ante la sospecha de tiranía.",
+      "domain": "Gobierno y deliberación",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Quién puede activar la excepción y qué reglas hacen falta para resolver una acusación de tiranía?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los magistrados",
+          "characterRange": [
+            86128,
+            86179
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los distritos proponen candidaturas y los sifograntes eligen por voto secreto. El cargo dura de por vida con una salvedad ante la sospecha de tiranía.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los magistrados",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3064",
+      "title": "Las decisiones públicas deben pasar por órganos deliberativos",
+      "statement": "El relato restringe las decisiones públicas tomadas fuera del Senado o las asambleas e incorpora a las familias a través de sus representantes. Presenta estas normas como un freno a la conspiración y la opresión.",
+      "domain": "Gobierno y deliberación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué capacidad efectiva de revisión tienen las familias y sus representantes?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los magistrados",
+          "characterRange": [
+            87149,
+            87202
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato restringe las decisiones públicas tomadas fuera del Senado o las asambleas e incorpora a las familias a través de sus representantes. Presenta estas normas como un freno a la conspiración y la opresión.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los magistrados",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3065",
+      "title": "Posponer el debate busca reducir el apego a opiniones precipitadas",
+      "statement": "El Senado ficticio evita discutir una propuesta el día en que se presenta. La demora busca reducir la probabilidad de que alguien defienda su primera reacción por preservar su reputación.",
+      "domain": "Gobierno y deliberación",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distinguiría el beneficio de reflexionar del coste de demorar decisiones urgentes?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los magistrados",
+          "characterRange": [
+            87666,
+            87710
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El Senado ficticio evita discutir una propuesta el día en que se presenta. La demora busca reducir la probabilidad de que alguien defienda su primera reacción por preservar su reputación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los magistrados",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3066",
+      "title": "La formación agrícola común acompaña a la especialización en un oficio",
+      "statement": "Agricultura y oficio forman parte de la educación de la población. El relato prevé el cambio de aprendizaje con otra familia y subordina la elección final a la necesidad de la ciudad.",
+      "domain": "Economía del trabajo",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué margen de elección individual deja el sistema entre herencia familiar y necesidad colectiva?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los oficios",
+          "characterRange": [
+            89830,
+            89876
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Agricultura y oficio forman parte de la educación de la población. El relato prevé el cambio de aprendizaje con otra familia y subordina la elección final a la necesidad de la ciudad.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los oficios",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3067",
+      "title": "La obligación laboral común conserva una división de tareas por sexo",
+      "statement": "El capítulo incluye a hombres y mujeres en la obligación de trabajar, mientras reserva en gran medida determinados oficios a las mujeres y justifica la distinción con una premisa de inferioridad física.",
+      "domain": "Economía del trabajo",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué depende de la organización del oficio y qué depende de los supuestos de género del interlocutor?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los oficios",
+          "characterRange": [
+            89604,
+            89641
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo incluye a hombres y mujeres en la obligación de trabajar, mientras reserva en gran medida determinados oficios a las mujeres y justifica la distinción con una premisa de inferioridad física.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los oficios",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3068",
+      "title": "Hitlodeo atribuye la jornada breve a la participación laboral y al menor lujo",
+      "statement": "El viajero considera suficientes seis horas porque una proporción mayor de personas trabaja en necesidades comunes y se dedica menos esfuerzo al consumo de ostentación.",
+      "domain": "Economía del trabajo",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué ocurriría con la duración de la jornada si aumentaran el consumo o las necesidades de cuidado?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los oficios",
+          "characterRange": [
+            93395,
+            93432
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El viajero considera suficientes seis horas porque una proporción mayor de personas trabaja en necesidades comunes y se dedica menos esfuerzo al consumo de ostentación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los oficios",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3069",
+      "title": "El mantenimiento preventivo reduce el trabajo de reconstrucción",
+      "statement": "El relato compara la reparación temprana de inmuebles con su abandono. También vincula la necesidad de menos producción textil con prendas duraderas y una menor variedad de atuendos.",
+      "domain": "Economía del trabajo",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambian los costes totales si se remunera el mantenimiento y la duración de los bienes?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los oficios",
+          "characterRange": [
+            97892,
+            97938
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato compara la reparación temprana de inmuebles con su abandono. También vincula la necesidad de menos producción textil con prendas duraderas y una menor variedad de atuendos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los oficios",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3070",
+      "title": "El estudio puede facilitar el paso a funciones intelectuales",
+      "statement": "Los trabajadores pueden dedicar el tiempo libre a aprender y acceder mediante su desempeño al grupo del que salen diversos cargos. La exención de trabajo manual es condicional.",
+      "domain": "Economía del trabajo",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué criterios controlan la entrada y la salida del grupo intelectual?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los oficios",
+          "characterRange": [
+            96311,
+            96345
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los trabajadores pueden dedicar el tiempo libre a aprender y acceder mediante su desempeño al grupo del que salen diversos cargos. La exención de trabajo manual es condicional.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los oficios",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3071",
+      "title": "La jornada breve se justifica por el tiempo de formación y disfrute",
+      "statement": "El ideal que cierra la sección convierte la reducción del esfuerzo material necesario en tiempo para descansar, estudiar y cultivar el espíritu.",
+      "domain": "Economía del trabajo",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tiempo libera la jornada y quién puede aprovecharlo si el cuidado doméstico se reparte desigualmente?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los oficios",
+          "characterRange": [
+            100063,
+            100088
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ideal que cierra la sección convierte la reducción del esfuerzo material necesario en tiempo para descansar, estudiar y cultivar el espíritu.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los oficios",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3072",
+      "title": "La expectativa de abastecimiento reduce el incentivo a acaparar",
+      "statement": "El jefe de cada familia retira del mercado público lo necesario. Hitlodeo atribuye el escaso acaparamiento a la abundancia y a la confianza en el suministro futuro.",
+      "domain": "Distribución y parentesco",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué ocurre con la regla de acceso por necesidad cuando desaparece la certeza de reposición?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las relaciones mutuas",
+          "characterRange": [
+            103801,
+            103837
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El jefe de cada familia retira del mercado público lo necesario. Hitlodeo atribuye el escaso acaparamiento a la abundancia y a la confianza en el suministro futuro.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las relaciones mutuas",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3073",
+      "title": "La atención hospitalaria tiene prioridad en el reparto de recursos",
+      "statement": "La ciudad del relato reserva instalaciones amplias para enfermos y distribuye primero los alimentos prescritos por sus médicos. El ingreso descrito depende de la voluntad de la persona.",
+      "domain": "Distribución y parentesco",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué criterios de asignación usa el relato en un momento de escasez de personal o recursos?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las relaciones mutuas",
+          "characterRange": [
+            105349,
+            105390
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La ciudad del relato reserva instalaciones amplias para enfermos y distribuye primero los alimentos prescritos por sus médicos. El ingreso descrito depende de la voluntad de la persona.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las relaciones mutuas",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3074",
+      "title": "La socialización de los comedores mantiene un reparto desigual del trabajo",
+      "statement": "Las comidas se organizan colectivamente y se habilitan salas para nodrizas. La preparación recae por turnos en mujeres y las labores más penosas en personas subordinadas.",
+      "domain": "Distribución y parentesco",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tareas colectiviza la institución y qué jerarquías laborales reproduce?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las relaciones mutuas",
+          "characterRange": [
+            107352,
+            107390
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Las comidas se organizan colectivamente y se habilitan salas para nodrizas. La preparación recae por turnos en mujeres y las labores más penosas en personas subordinadas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las relaciones mutuas",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3075",
+      "title": "La casa mantiene la autoridad del varón de mayor edad",
+      "statement": "La esposa pasa al hogar del marido y los descendientes varones permanecen con su familia, bajo la autoridad del mayor capaz. El orden doméstico añade límites a la igualdad económica proclamada.",
+      "domain": "Distribución y parentesco",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo afecta esta jerarquía al acceso al mercado cuando retira bienes el jefe del hogar?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las relaciones mutuas",
+          "characterRange": [
+            100697,
+            100747
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La esposa pasa al hogar del marido y los descendientes varones permanecen con su familia, bajo la autoridad del mayor capaz. El orden doméstico añade límites a la igualdad económica proclamada.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las relaciones mutuas",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3076",
+      "title": "El equilibrio demográfico se persigue con traslados entre hogares y ciudades",
+      "statement": "El relato fija tamaños para los hogares y prevé redistribuir población, enviar colonos o retornarlos para repoblar ciudades de la isla. El ajuste administrativo prima la continuidad de esas comunidades.",
+      "domain": "Distribución y parentesco",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué elección personal conserva cada persona cuando se la reasigna a otro hogar o ciudad?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las relaciones mutuas",
+          "characterRange": [
+            101212,
+            101254
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato fija tamaños para los hogares y prevé redistribuir población, enviar colonos o retornarlos para repoblar ciudades de la isla. El ajuste administrativo prima la continuidad de esas comunidades.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las relaciones mutuas",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3077",
+      "title": "El argumento del suelo improductivo legitima el despojo colonial en el relato",
+      "statement": "Hitlodeo expone que la isla justifica expulsar a comunidades que rechacen someterse a sus leyes si juzga que sus tierras están infrautilizadas. El ejemplo deja ver quién define el uso legítimo del suelo.",
+      "domain": "Distribución y parentesco",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Puede considerarse voluntaria una integración amparada por la amenaza de expulsión?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las relaciones mutuas",
+          "characterRange": [
+            102182,
+            102224
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo expone que la isla justifica expulsar a comunidades que rechacen someterse a sus leyes si juzga que sus tierras están infrautilizadas. El ejemplo deja ver quién define el uso legítimo del suelo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las relaciones mutuas",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3078",
+      "title": "La movilidad utopiense está condicionada a permisos y deberes",
+      "statement": "La hospitalidad del viaje convive con salvoconductos de duración fijada, obligaciones de trabajo y castigo para los desplazamientos no autorizados.",
+      "domain": "Ética y economía política",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué libertades de residencia y movimiento deja el sistema cuando hay desacuerdo con la autoridad local?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las salidas de los utopienses",
+          "characterRange": [
+            112021,
+            112070
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La hospitalidad del viaje convive con salvoconductos de duración fijada, obligaciones de trabajo y castigo para los desplazamientos no autorizados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las salidas de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3079",
+      "title": "Las ciudades compensan déficits sin exigir una contraprestación bilateral",
+      "statement": "El Senado examina dónde sobran y dónde faltan productos. Cada ciudad puede ayudar a otra y recibir recursos de una tercera sin que las cuentas se liquiden por pares.",
+      "domain": "Ética y economía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué información y compromisos hacen sostenible una mutualidad territorial de este tipo?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las salidas de los utopienses",
+          "characterRange": [
+            114052,
+            114107
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El Senado examina dónde sobran y dónde faltan productos. Cada ciudad puede ayudar a otra y recibir recursos de una tercera sin que las cuentas se liquiden por pares.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las salidas de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3080",
+      "title": "El excedente exportable se calcula después de cubrir reservas",
+      "statement": "El comercio exterior parte de una reserva alimentaria de dos años. A cambio de sus excedentes, la isla obtiene hierro y activos con usos externos que puede movilizar ante contingencias.",
+      "domain": "Ética y economía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué costes tiene mantener la reserva y cómo se decide el excedente realmente disponible?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las salidas de los utopienses",
+          "characterRange": [
+            114461,
+            114501
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El comercio exterior parte de una reserva alimentaria de dos años. A cambio de sus excedentes, la isla obtiene hierro y activos con usos externos que puede movilizar ante contingencias.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las salidas de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3081",
+      "title": "El oro vale por una convención que la institución puede invertir",
+      "statement": "Los utopienses lo usan fuera de la isla pero asocian sus objetos internos a tareas serviles o al castigo. El episodio de los anemolios dramatiza el carácter aprendido del prestigio material.",
+      "domain": "Ética y economía política",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué diferencia hay entre el valor monetario externo y los símbolos de distinción dentro de la isla?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las salidas de los utopienses",
+          "characterRange": [
+            117598,
+            117655
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los utopienses lo usan fuera de la isla pero asocian sus objetos internos a tareas serviles o al castigo. El episodio de los anemolios dramatiza el carácter aprendido del prestigio material.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las salidas de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3082",
+      "title": "La observación repetida distingue el conocimiento natural de la adivinación",
+      "statement": "El relato atribuye a los utopienses un interés por medir ciclos celestes y contrastar señales meteorológicas mediante la experiencia. Critica la adivinación por astros en el mismo pasaje.",
+      "domain": "Ética y economía política",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué inferencias presenta como fundadas en observaciones y cuáles requieren comprobar causas?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las salidas de los utopienses",
+          "characterRange": [
+            127841,
+            127905
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato atribuye a los utopienses un interés por medir ciclos celestes y contrastar señales meteorológicas mediante la experiencia. Critica la adivinación por astros en el mismo pasaje.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las salidas de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3083",
+      "title": "La ética del placer narrada presupone inmortalidad y recompensa",
+      "statement": "La teoría de los utopienses emplea supuestos religiosos junto con la razón para justificar la virtud costosa y la búsqueda de un placer compatible con el bienestar ajeno.",
+      "domain": "Ética y economía política",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué argumentos sobre el placer conserva la teoría si se suspenden las premisas religiosas?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las salidas de los utopienses",
+          "characterRange": [
+            129606,
+            129670
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La teoría de los utopienses emplea supuestos religiosos junto con la razón para justificar la virtud costosa y la búsqueda de un placer compatible con el bienestar ajeno.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las salidas de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3084",
+      "title": "El placer propio encuentra un límite en el bien ajeno",
+      "statement": "El relato distingue el deleite razonable del disfrute que causa injusticia o impide un bien mayor. También cifra parte del placer en la ayuda mutua y la conciencia de obrar bien.",
+      "domain": "Ética y economía política",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué criterio decide entre un deleite propio y las consecuencias que recaen sobre otros?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las salidas de los utopienses",
+          "characterRange": [
+            133227,
+            133288
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato distingue el deleite razonable del disfrute que causa injusticia o impide un bien mayor. También cifra parte del placer en la ayuda mutua y la conciencia de obrar bien.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las salidas de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3085",
+      "title": "La salud estable cuenta como placer corporal",
+      "statement": "Los utopienses discuten si la salud es placer o condición necesaria para disfrutar. Su posición final atribuye un valor propio al equilibrio corporal y prioridad a los placeres del espíritu.",
+      "domain": "Ética y economía política",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Puede haber bienestar corporal sin una sensación estimulante que se perciba en un momento dado?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las salidas de los utopienses",
+          "characterRange": [
+            143992,
+            144025
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los utopienses discuten si la salud es placer o condición necesaria para disfrutar. Su posición final atribuye un valor propio al equilibrio corporal y prioridad a los placeres del espíritu.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las salidas de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3086",
+      "title": "Transferir una técnica requiere aprendizaje local además del ejemplo importado",
+      "statement": "Los viajeros aportan libros y explicaciones parciales sobre imprenta y papel. La narración atribuye el resultado al ensayo de los utopienses, que dominan y perfeccionan las técnicas.",
+      "domain": "Ética y economía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué capacidades previas necesita una comunidad para reproducir una técnica a partir de indicios?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las salidas de los utopienses",
+          "characterRange": [
+            155065,
+            155125
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los viajeros aportan libros y explicaciones parciales sobre imprenta y papel. La narración atribuye el resultado al ensayo de los utopienses, que dominan y perfeccionan las técnicas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las salidas de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3087",
+      "title": "La ostentación confunde valor de uso con superioridad personal",
+      "statement": "El razonamiento compara la experiencia directa de usar un bien con el reconocimiento que se espera por su precio o rareza. Cuestiona que este último sea un placer natural.",
+      "domain": "Ética y economía política",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Hay diferencia entre la utilidad percibida de un objeto y la posición social que se atribuye a poseerlo?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las salidas de los utopienses",
+          "characterRange": [
+            136178,
+            136224
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El razonamiento compara la experiencia directa de usar un bien con el reconocimiento que se espera por su precio o rareza. Cuestiona que este último sea un placer natural.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las salidas de los utopienses",
+        "exactQuote": false
+      }
     }
   ],
   "edges": [
@@ -165718,6 +166774,126 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3054",
       "to": "idea-3053"
+    },
+    {
+      "id": "r-3719",
+      "kind": "objecion",
+      "note": "La descripción aporta un incentivo social concreto frente al temor del narrador a la falta total de motivación.",
+      "evidence": [],
+      "from": "idea-3062",
+      "to": "idea-3054"
+    },
+    {
+      "id": "r-3720",
+      "kind": "ejemplo",
+      "note": "La reasignación de viviendas hace visible el programa de bienes comunes a escala doméstica.",
+      "evidence": [],
+      "from": "idea-3061",
+      "to": "idea-3053"
+    },
+    {
+      "id": "r-3721",
+      "kind": "objecion",
+      "note": "La publicidad y la discusión escalonada responden al riesgo de concentración de decisión que el libro primero representa en la corte.",
+      "evidence": [],
+      "from": "idea-3064",
+      "to": "idea-3048"
+    },
+    {
+      "id": "r-3722",
+      "kind": "objecion",
+      "note": "El procedimiento pone un freno a decisiones guiadas por reputación entre los participantes.",
+      "evidence": [],
+      "from": "idea-3065",
+      "to": "idea-3038"
+    },
+    {
+      "id": "r-3723",
+      "kind": "apoyo",
+      "note": "La reducción del trabajo de reposición es una premisa concreta de la jornada reducida.",
+      "evidence": [],
+      "from": "idea-3069",
+      "to": "idea-3068"
+    },
+    {
+      "id": "r-3724",
+      "kind": "objecion",
+      "note": "La explicación del viajero intenta responder a la objeción inicial sobre el esfuerzo bajo un régimen de bienes comunes.",
+      "evidence": [],
+      "from": "idea-3068",
+      "to": "idea-3054"
+    },
+    {
+      "id": "r-3725",
+      "kind": "apoyo",
+      "note": "La jornada breve sostiene materialmente el fin de liberar horas para otras actividades.",
+      "evidence": [],
+      "from": "idea-3068",
+      "to": "idea-3071"
+    },
+    {
+      "id": "r-3726",
+      "kind": "ejemplo",
+      "note": "La expansión al continente repite la legitimación de un orden político tras la ocupación.",
+      "evidence": [],
+      "from": "idea-3077",
+      "to": "idea-3056"
+    },
+    {
+      "id": "r-3727",
+      "kind": "ejemplo",
+      "note": "El mercado público expone el mecanismo de acceso que la tesis distributiva del libro primero dejaba abierto.",
+      "evidence": [],
+      "from": "idea-3072",
+      "to": "idea-3053"
+    },
+    {
+      "id": "r-3728",
+      "kind": "ejemplo",
+      "note": "La cocina colectiva permite localizar otra actividad asignada principalmente a las mujeres.",
+      "evidence": [],
+      "from": "idea-3074",
+      "to": "idea-3067"
+    },
+    {
+      "id": "r-3729",
+      "kind": "apoyo",
+      "note": "La coordinación interurbana precisa excedentes y reservas en alguna parte de la isla.",
+      "evidence": [],
+      "from": "idea-3079",
+      "to": "idea-3059"
+    },
+    {
+      "id": "r-3730",
+      "kind": "apoyo",
+      "note": "Los usos externos aclaran por qué el metal se acumula pese a su escasa estima doméstica.",
+      "evidence": [],
+      "from": "idea-3080",
+      "to": "idea-3081"
+    },
+    {
+      "id": "r-3731",
+      "kind": "apoyo",
+      "note": "La crítica a la ostentación explica la inversión del prestigio dramatizada con los embajadores.",
+      "evidence": [],
+      "from": "idea-3087",
+      "to": "idea-3081"
+    },
+    {
+      "id": "r-3732",
+      "kind": "supuesto",
+      "note": "La retribución posterior y la benevolencia divina forman parte del argumento que el narrador atribuye a los utopienses.",
+      "evidence": [],
+      "from": "idea-3083",
+      "to": "idea-3084"
+    },
+    {
+      "id": "r-3733",
+      "kind": "ejemplo",
+      "note": "La imprenta concretiza el patrón de apropiación de saber que el viajero había descrito en el libro primero.",
+      "evidence": [],
+      "from": "idea-3086",
+      "to": "idea-3055"
     }
   ],
   "sourceProgress": {
@@ -171887,6 +173063,54 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Libro primero completo. Distinción entre ficción y contexto documentado. Posiciones contrapuestas sobre consejo político, justicia penal, rentas, cercamientos, propiedad e incentivos."
+        },
+        {
+          "start": 73121,
+          "end": 79870,
+          "sha256": "5027fba30411ee8101823a35e81f2ec96ac0b17948c9635fd01370cbfa851e1f",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Introducción del libro segundo. Fundación coercitiva en el relato, uniformidad administrativa, aprendizaje solapado, reserva alimentaria y coordinación estacional."
+        },
+        {
+          "start": 79870,
+          "end": 85483,
+          "sha256": "4e9acc07e3d681adac8a24a6886fa00626ffedb80a5631b49f5ad71a7cc79fe0",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Ciudades de diseño adaptable, abastecimiento con alternativas, vivienda por sorteo y cuidado comunitario del espacio urbano."
+        },
+        {
+          "start": 85483,
+          "end": 88153,
+          "sha256": "b2a124437a8710e440b1106ed0711fe2ad355ad6c5d953530cffcb4be463f512",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Deliberación en dos tiempos, elección indirecta del príncipe, representación escalonada y defensa institucional frente a la concentración de poder."
+        },
+        {
+          "start": 88153,
+          "end": 100404,
+          "sha256": "a150abc8647431680aa620997c28b91362cd54f441256fe74c69cc74ddd4a702",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Jornada de seis horas, demanda material moderada, asignación de oficios, uso del ocio y mecanismos de promoción intelectual."
+        },
+        {
+          "start": 100404,
+          "end": 111845,
+          "sha256": "c1d3aefba0494db2ec8cc00828175be5c0982c32c988dbd2ddc7f58d5e5170f5",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Acceso a bienes por necesidad, redistribución demográfica, cuidados, trabajo doméstico y expansión colonial que tensiona el ideal comunitario."
+        },
+        {
+          "start": 111845,
+          "end": 156435,
+          "sha256": "eea3acda529c1f592170d2485837eec5039bfb1c6946a38f127a6e6b3e229531",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Movilidad condicionada, solidaridad territorial, valor social del oro, razón y experiencia, placer y virtud, transmisión de la imprenta y usos externos de las reservas."
         }
       ]
     },

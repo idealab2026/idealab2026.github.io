@@ -185,7 +185,7 @@
   "utopia": {sha256: "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802", sections: [
    ["Libro primero", 20, 73121],
    ["Libro segundo · Introducción", 73158, 79870],
-   ["Libro segundo · Las ciudades y en particular Amauroto", 79932, 85483],
+   ["Libro segundo · Las ciudades y en particular Amaurota", 79932, 85483],
    ["Libro segundo · Los magistrados", 85523, 88153],
    ["Libro segundo · Los oficios", 88189, 100404],
    ["Libro segundo · Las relaciones mutuas", 100450, 111845],

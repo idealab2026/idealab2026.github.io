@@ -22396,6 +22396,86 @@
         "bookSourceId": "libro-utopia",
         "methodologicalLimits": "La existencia de la comisión acredita la investigación. Su cobertura y la de los retornos conservados condicionan cualquier generalización."
       }
+    },
+    {
+      "id": "study-libro-utopia-sofocles-edicion-aldina",
+      "y": 1502,
+      "t": "Aldo Manucio publica las tragedias de Sófocles en Venecia",
+      "c": "Acontecimientos",
+      "d": "La imprenta de Aldo Manucio publicó en Venecia las siete tragedias de Sófocles en griego. El libro segundo de Utopía menciona esta edición como parte del equipaje literario de Hitlodeo.",
+      "s": "Biblioteca de Montecristo · Utopía · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1502",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=utopia",
+        "confirmedBy": {
+          "label": "The Morgan Library & Museum · Ejemplar de Sófocles impreso por Aldo en 1502",
+          "url": "https://www.themorgan.org/printed-books/53008"
+        },
+        "relatedTelarana": [
+          "libro-utopia",
+          "libro-utopia-sofocles",
+          "libro-utopia-aldo-manucio"
+        ],
+        "bookSourceId": "libro-utopia",
+        "methodologicalLimits": "El ejemplar conservado confirma la edición histórica. Su presencia en la biblioteca insular es parte de la ficción de Moro."
+      }
+    },
+    {
+      "id": "study-libro-utopia-edicion-paris",
+      "y": 1517,
+      "t": "Se publica en París la segunda edición latina de Utopía",
+      "c": "Acontecimientos",
+      "d": "La edición parisina de Utopía incluyó la carta preliminar de Guillaume Budé a Thomas Lupset. Pasó a formar parte de los primeros impresos continentales de la obra de Moro.",
+      "s": "Biblioteca de Montecristo · Utopía · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1517",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=utopia",
+        "confirmedBy": {
+          "label": "Bibliothèque nationale de France · Bibliographie des éditions parisiennes du XVIe siècle",
+          "url": "https://bp16.bnf.fr/ark:/12148/cb41876352z/"
+        },
+        "relatedTelarana": [
+          "libro-utopia"
+        ],
+        "bookSourceId": "libro-utopia",
+        "methodologicalLimits": "La fecha de esta edición sin año impreso se sitúa hacia 1517 en el catálogo de la BnF. Es posterior a la impresión de Lovaina."
+      }
+    },
+    {
+      "id": "study-libro-utopia-ediciones-basilea",
+      "y": 1518,
+      "t": "La imprenta de Johann Froben publica Utopía en Basilea",
+      "c": "Acontecimientos",
+      "d": "Las ediciones latinas de marzo y noviembre de 1518 salieron del taller de Froben en Basilea. Integran la serie de cuatro impresiones tempranas que documenta la introducción crítica de Cambridge.",
+      "s": "Biblioteca de Montecristo · Utopía · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1518",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=utopia",
+        "confirmedBy": {
+          "label": "Cambridge University Press · Utopia, introducción a la edición crítica",
+          "url": "https://assets.cambridge.org/97805210/24976/frontmatter/9780521024976_frontmatter.pdf"
+        },
+        "relatedTelarana": [
+          "libro-utopia"
+        ],
+        "bookSourceId": "libro-utopia",
+        "methodologicalLimits": "La comparación editorial distingue estas dos impresiones de la edición parisina anterior y de la traducción inglesa posterior."
+      }
     }
   ]
 }
