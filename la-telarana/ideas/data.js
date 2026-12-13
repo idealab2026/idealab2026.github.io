@@ -126379,6 +126379,1383 @@ window.IDEALAB_IDEAS_GRAPH = {
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a456"
         }
       ]
+    },
+    {
+      "id": "idea-2910",
+      "title": "¿Qué consecuencias sociales persisten tras un proceso penal?",
+      "statement": "Soto Ivars recoge relatos de personas que describen cambios en trabajo, vínculos y reputación durante y después del procedimiento. Reunir estas experiencias permite estudiar consecuencias con independencia del desenlace y sin inferir la frecuencia general de cada una.",
+      "domain": "Consecuencias de los procesos y lectura de testimonios",
+      "kind": "concepto",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué seguimiento longitudinal permitiría medir duración, reversibilidad y alcance de esos efectos?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte I",
+          "characterRange": [
+            262336,
+            262380
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Soto Ivars recoge relatos de personas que describen cambios en trabajo, vínculos y reputación durante y después del procedimiento. Reunir estas experiencias permite estudiar consecuencias con independencia del desenlace y sin inferir la frecuencia general de cada una.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte I",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2911",
+      "title": "Las resoluciones de conformidad requieren interpretar el procedimiento que las produce",
+      "statement": "El ensayo propone que la duración del proceso, el coste y la incertidumbre afectan a decisiones sobre conformidad. La ley prevé control judicial y condiciones para dictarla. La frecuencia agregada de conformidades aporta información sobre el trámite.",
+      "domain": "Consecuencias de los procesos y lectura de testimonios",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia permitiría cuantificar por separado decisiones, motivos, control judicial y desenlaces?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte I",
+          "characterRange": [
+            295903,
+            295972
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo propone que la duración del proceso, el coste y la incertidumbre afectan a decisiones sobre conformidad. La ley prevé control judicial y condiciones para dictarla. La frecuencia agregada de conformidades aporta información sobre el trámite.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley de Enjuiciamiento Criminal, artículo 801",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036#a801"
+        }
+      ]
+    },
+    {
+      "id": "idea-2912",
+      "title": "Distinguir garantías formales de las dificultades percibidas durante el proceso",
+      "statement": "El libro describe una vivencia de indefensión en algunos relatos. La presunción de inocencia es una garantía constitucional y su aplicación se estudia en resoluciones y actuaciones concretas. Los costes de defenderse constituyen una dimensión adicional.",
+      "domain": "Consecuencias de los procesos y lectura de testimonios",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué datos permiten estudiar, de manera independiente, las garantías aplicadas y las dificultades de acceso a la defensa?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte I",
+          "characterRange": [
+            298187,
+            298220
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro describe una vivencia de indefensión en algunos relatos. La presunción de inocencia es una garantía constitucional y su aplicación se estudia en resoluciones y actuaciones concretas. Los costes de defenderse constituyen una dimensión adicional.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución española, artículo 24",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24"
+        }
+      ]
+    },
+    {
+      "id": "idea-2913",
+      "title": "El estudio de Hines distingue amenazas referidas y poblaciones de referencia",
+      "statement": "Hines y sus colegas desarrollaron una medida de autoinforme y compararon una muestra de hombres que buscaron ayuda con una muestra poblacional. El resultado que cita el libro corresponde a amenazas declaradas en esos grupos concretos.",
+      "domain": "Consecuencias de los procesos y lectura de testimonios",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambiaría la estimación al medir hechos consumados o resoluciones en una población distinta?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte I",
+          "characterRange": [
+            300417,
+            300438
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hines y sus colegas desarrollaron una medida de autoinforme y compararon una muestra de hombres que buscaron ayuda con una muestra poblacional. El resultado que cita el libro corresponde a amenazas declaradas en esos grupos concretos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Hines, Douglas y Berger · Medición de agresión legal y administrativa autoinformada",
+          "url": "https://doi.org/10.1002/ab.21540"
+        },
+        {
+          "label": "George Mason University · Entrevista con Denise Hines",
+          "url": "https://socialwork.gmu.edu/news/2022-04/expert-addresses-common-misconceptions-about-men-who-experience-intimate-partner"
+        }
+      ]
+    },
+    {
+      "id": "idea-2914",
+      "title": "¿Cómo se evalúan las decisiones de protección en condiciones de incertidumbre?",
+      "statement": "Soto Ivars entrevista a profesionales y propone que su percepción del riesgo condiciona algunas respuestas. Para examinar esa hipótesis se pueden distinguir valoraciones iniciales, medidas acordadas y desenlaces bajo criterios de comparación definidos.",
+      "domain": "Consecuencias de los procesos y lectura de testimonios",
+      "kind": "concepto",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué registros permitirían estudiar simultáneamente el acceso oportuno a protección, su proporcionalidad y los resultados?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte I",
+          "characterRange": [
+            320523,
+            320573
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Soto Ivars entrevista a profesionales y propone que su percepción del riesgo condiciona algunas respuestas. Para examinar esa hipótesis se pueden distinguir valoraciones iniciales, medidas acordadas y desenlaces bajo criterios de comparación definidos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte I",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2915",
+      "title": "El movimiento Me Too antecede a la difusión de su etiqueta en 2017",
+      "statement": "La organización sitúa su fundación en 2006 y la difusión amplia de la etiqueta en 2017. El marco permite distinguir las actividades de apoyo iniciales y la posterior movilización pública.",
+      "domain": "Difusión pública y categorías de evidencia",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos describen los objetivos en cada etapa y el contenido de la convocatoria pública en 2017?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte II",
+          "characterRange": [
+            371190,
+            371232
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La organización sitúa su fundación en 2006 y la difusión amplia de la etiqueta en 2017. El marco permite distinguir las actividades de apoyo iniciales y la posterior movilización pública.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "me too. International · Historia del movimiento",
+          "url": "https://metoomvmt.org/get-to-know-us/history-inception/"
+        },
+        {
+          "label": "ONU Mujeres · Origen del movimiento y difusión del hashtag en 2017",
+          "url": "https://chile.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/Library/Publications/2018/Towards-an-end-to-sexual-harassment-en.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2916",
+      "title": "El 2 % citado se refiere a acusados federales de Estados Unidos en 2018",
+      "statement": "El ensayo presenta la cifra como proporción de las denuncias penales estadounidenses que llegan a juicio. El análisis de Pew la calcula sobre acusados de asuntos federales en el ejercicio 2018 y distingue los sistemas estatales.",
+      "domain": "Difusión pública y categorías de evidencia",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué jurisdicción, periodo y fase procesal corresponden a un porcentaje de juicios?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte II",
+          "characterRange": [
+            364703,
+            364725
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo presenta la cifra como proporción de las denuncias penales estadounidenses que llegan a juicio. El análisis de Pew la calcula sobre acusados de asuntos federales en el ejercicio 2018 y distingue los sistemas estatales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · Juicios en casos penales federales de Estados Unidos en 2018",
+          "url": "https://www.pewresearch.org/short-reads/2019/06/11/only-2-of-federal-criminal-defendants-go-to-trial-and-most-who-do-are-found-guilty/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2917",
+      "title": "La publicación de testimonios y una sentencia producen resultados distintos",
+      "statement": "Soto Ivars analiza las consecuencias reputacionales de denuncias hechas públicas. Una reconstrucción exige identificar el testimonio, su contraste periodístico, las decisiones laborales o institucionales y las actuaciones judiciales en sus propios documentos.",
+      "domain": "Difusión pública y categorías de evidencia",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué fuente permite fechar cada resultado y qué evidencias contiene sobre el alcance de lo decidido?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte II",
+          "characterRange": [
+            379692,
+            379775
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Soto Ivars analiza las consecuencias reputacionales de denuncias hechas públicas. Una reconstrucción exige identificar el testimonio, su contraste periodístico, las decisiones laborales o institucionales y las actuaciones judiciales en sus propios documentos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución española, artículo 24",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24"
+        },
+        {
+          "label": "me too. International · Historia del movimiento",
+          "url": "https://metoomvmt.org/get-to-know-us/history-inception/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2918",
+      "title": "La reforma de 2022 cambió la clasificación de los delitos contra la libertad sexual",
+      "statement": "El texto de 2022 eliminó la distinción anterior entre abuso y agresión sexual. La Ley Orgánica 4/2023 introdujo modificaciones posteriores. Comparar expedientes exige trabajar con las versiones aplicables y la motivación de cada resolución.",
+      "domain": "Difusión pública y categorías de evidencia",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué fecha y qué régimen legal se consideraron para calificar un hecho o revisar una condena?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte II",
+          "characterRange": [
+            393225,
+            393254
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto de 2022 eliminó la distinción anterior entre abuso y agresión sexual. La Ley Orgánica 4/2023 introdujo modificaciones posteriores. Comparar expedientes exige trabajar con las versiones aplicables y la motivación de cada resolución.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 10/2022 de garantía integral de la libertad sexual",
+          "url": "https://www.boe.es/eli/es/lo/2022/09/06/10"
+        },
+        {
+          "label": "BOE · Ley Orgánica 4/2023 de modificación de delitos contra la libertad sexual",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-10213&tn=2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2919",
+      "title": "Un cambio de puesto en un índice compuesto requiere examinar sus indicadores",
+      "statement": "El capítulo usa el puesto de España en un índice que agrega inclusión, justicia y seguridad. La posición depende de la cobertura y de lo observado en otros países. Evaluar un cambio de seguridad requiere revisar el componente correspondiente y su serie.",
+      "domain": "Difusión pública y categorías de evidencia",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuánto del cambio proviene de cada indicador, de la regla de agregación o de cambios en los países incluidos?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte II",
+          "characterRange": [
+            380588,
+            380603
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo usa el puesto de España en un índice que agrega inclusión, justicia y seguridad. La posición depende de la cobertura y de lo observado en otros países. Evaluar un cambio de seguridad requiere revisar el componente correspondiente y su serie.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Georgetown Institute for Women, Peace and Security · Metodología del índice",
+          "url": "https://giwps.georgetown.edu/wps-index-methodology/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2920",
+      "title": "Las cifras generales de mortalidad dejan abierta la relación con procesos judiciales",
+      "statement": "El autor plantea una hipótesis sobre procesos judiciales y riesgo de suicidio. Las series del INE describen fallecimientos por causa, sexo y edad. Para estimar una relación con procedimientos o incertidumbre familiar se requieren datos vinculados de forma anónima y análisis de otros factores concurrentes.",
+      "domain": "Difusión pública y categorías de evidencia",
+      "kind": "metodo",
+      "status": "indeterminada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué datos protegidos y qué diseño permitirían estudiar esa hipótesis sin atribuir una causa a partir de casos aislados?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "IV. La denuncia como un arma · Parte II",
+          "characterRange": [
+            415385,
+            415445
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor plantea una hipótesis sobre procesos judiciales y riesgo de suicidio. Las series del INE describen fallecimientos por causa, sexo y edad. Para estimar una relación con procedimientos o incertidumbre familiar se requieren datos vinculados de forma anónima y análisis de otros factores concurrentes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "IV. La denuncia como un arma · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "INE · Alcance y metodología de la Estadística de Defunciones según Causa de Muerte",
+          "url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176780&idp=1254735573175&menu=faq"
+        }
+      ]
+    },
+    {
+      "id": "idea-2921",
+      "title": "El INE registra un aumento de las custodias compartidas entre 2014 y 2023",
+      "statement": "El 21,3 % de 2014 y el 48,4 % de 2023 pertenecen a la serie de divorcios de parejas con hijos del INE. La evolución mide resoluciones observadas. Estimar su relación con empleo, reparto de cuidados u otros cambios requiere datos adicionales.",
+      "domain": "Custodia, protección de la infancia y prueba",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambios en la composición de los divorcios, la práctica judicial y el reparto de cuidados se observan durante el mismo periodo?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte I",
+          "characterRange": [
+            445965,
+            445998
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El 21,3 % de 2014 y el 48,4 % de 2023 pertenecen a la serie de divorcios de parejas con hijos del INE. La evolución mide resoluciones observadas. Estimar su relación con empleo, reparto de cuidados u otros cambios requiere datos adicionales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "INE · Estadística de Nulidades, Separaciones y Divorcios 2023",
+          "url": "https://www.ine.es/dyngs/Prensa/es/ENSD2023.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2922",
+      "title": "El derecho al respeto de la vida familiar admite restricciones bajo condiciones",
+      "statement": "La exposición del libro omite el segundo apartado del artículo 8. El texto exige base legal y necesidad para fines enumerados, entre ellos la protección de la salud y de los derechos y libertades de otras personas.",
+      "domain": "Custodia, protección de la infancia y prueba",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué finalidad, base legal y justificación figuran en la decisión que afecta a la vida familiar?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte I",
+          "characterRange": [
+            456990,
+            457041
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La exposición del libro omite el segundo apartado del artículo 8. El texto exige base legal y necesidad para fines enumerados, entre ellos la protección de la salud y de los derechos y libertades de otras personas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Convenio Europeo de Derechos Humanos, artículo 8",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1979-24010"
+        },
+        {
+          "label": "TEDH · Elsholz contra Alemania",
+          "url": "https://hudoc.echr.coe.int/?i=001-58763"
+        }
+      ]
+    },
+    {
+      "id": "idea-2923",
+      "title": "La sentencia 106/2022 exige una decisión motivada sobre las visitas",
+      "statement": "El capítulo cita la interpretación constitucional del artículo 94 del Código Civil. La resolución distingue la regla legal y la potestad judicial de acordar visitas o estancias mediante decisión fundada en las circunstancias y el interés superior del menor.",
+      "domain": "Custodia, protección de la infancia y prueba",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué valoración documenta la resolución que acuerda, mantiene, modifica o suspende las visitas?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte I",
+          "characterRange": [
+            460387,
+            460446
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo cita la interpretación constitucional del artículo 94 del Código Civil. La resolución distingue la regla legal y la potestad judicial de acordar visitas o estancias mediante decisión fundada en las circunstancias y el interés superior del menor.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Sentencia 106/2022 del Tribunal Constitucional sobre visitas y estancias",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17272"
+        }
+      ]
+    },
+    {
+      "id": "idea-2924",
+      "title": "La escucha de víctimas menores exige especialización y garantías",
+      "statement": "El autor cuestiona cómo se recogen testimonios en procesos familiares y penales. El artículo 11 prevé una escucha con profesionales y espacios adecuados. Evaluar la calidad de una entrevista concreta exige revisar el procedimiento documentado y el resto de las pruebas.",
+      "domain": "Custodia, protección de la infancia y prueba",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentación permite comprobar cómo se recogió una declaración y cómo se valoró junto con otras pruebas?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte I",
+          "characterRange": [
+            471127,
+            471176
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor cuestiona cómo se recogen testimonios en procesos familiares y penales. El artículo 11 prevé una escucha con profesionales y espacios adecuados. Evaluar la calidad de una entrevista concreta exige revisar el procedimiento documentado y el resto de las pruebas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 8/2021, artículos 11 y 12",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347"
+        }
+      ]
+    },
+    {
+      "id": "idea-2925",
+      "title": "La ley excluye criterios sin aval científico que presuman manipulación adulta",
+      "statement": "El capítulo interpreta el artículo 11.3 como una prohibición general de considerar cualquier hecho de manipulación. La disposición identifica criterios que presuponen interferencia sin aval científico. La OMS explica por qué la alienación parental quedó fuera de la CIE-11.",
+      "domain": "Custodia, protección de la infancia y prueba",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué hechos observados y qué evidencia independiente sustentan una valoración sin partir de una presunción diagnóstica?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte I",
+          "characterRange": [
+            483005,
+            483073
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo interpreta el artículo 11.3 como una prohibición general de considerar cualquier hecho de manipulación. La disposición identifica criterios que presuponen interferencia sin aval científico. La OMS explica por qué la alienación parental quedó fuera de la CIE-11.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 8/2021, artículos 11 y 12",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347"
+        },
+        {
+          "label": "OMS · Alcance de la CIE-11 respecto a la alienación parental",
+          "url": "https://www.who.int/standards/classifications/frequently-asked-questions/parental-alienation"
+        }
+      ]
+    },
+    {
+      "id": "idea-2926",
+      "title": "Los estudios sobre memoria y sugestión orientan preguntas de investigación",
+      "statement": "Soto Ivars menciona a Loftus para explicar cómo las entrevistas pueden influir en los recuerdos. Una hipótesis general sobre la sugestión requiere evidencia del caso para valorar el origen y la fiabilidad de una declaración individual.",
+      "domain": "Custodia, protección de la infancia y prueba",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué datos permiten establecer cuándo se obtuvo cada declaración, en qué condiciones y qué elementos independientes la corroboran?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte I",
+          "characterRange": [
+            490721,
+            490762
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Soto Ivars menciona a Loftus para explicar cómo las entrevistas pueden influir en los recuerdos. Una hipótesis general sobre la sugestión requiere evidencia del caso para valorar el origen y la fiabilidad de una declaración individual.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 8/2021, artículos 11 y 12",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347"
+        }
+      ]
+    },
+    {
+      "id": "idea-2927",
+      "title": "Las sentencias europeas examinan la actuación estatal en litigios concretos de vida familiar",
+      "statement": "Mincheva examinó la respuesta de las autoridades búlgaras a dificultades de contacto y declaró vulnerado el artículo 8. Elsholz evaluó la justificación de las medidas y las garantías al decidir. Ambos fallos resuelven litigios sobre vida familiar y actuación estatal.",
+      "domain": "Custodia, protección de la infancia y prueba",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué obligación y qué actuación concreta examinó el tribunal en cada sentencia, y qué parte de sus conclusiones se apoya en hechos propios del caso?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte I",
+          "characterRange": [
+            496397,
+            496448
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Mincheva examinó la respuesta de las autoridades búlgaras a dificultades de contacto y declaró vulnerado el artículo 8. Elsholz evaluó la justificación de las medidas y las garantías al decidir. Ambos fallos resuelven litigios sobre vida familiar y actuación estatal.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "TEDH · Mincheva contra Bulgaria",
+          "url": "https://hudoc.echr.coe.int/eng?i=001-100273"
+        },
+        {
+          "label": "TEDH · Elsholz contra Alemania",
+          "url": "https://hudoc.echr.coe.int/?i=001-58763"
+        },
+        {
+          "label": "BOE · Convenio Europeo de Derechos Humanos, artículo 8",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1979-24010"
+        }
+      ]
+    },
+    {
+      "id": "idea-2928",
+      "title": "Los dos indultos parciales citados se publicaron en fechas distintas",
+      "statement": "El capítulo presenta las decisiones como simultáneas. El BOE publicó un real decreto de indulto parcial en noviembre de 2021 y el otro en mayo de 2022. Cada decreto especifica qué penas conmuta y las condiciones aplicables.",
+      "domain": "Protección de menores, decisiones públicas y medición de la violencia",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué decisión toma cada real decreto y cómo se distingue de la sentencia condenatoria anterior?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte II",
+          "characterRange": [
+            524028,
+            524074
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo presenta las decisiones como simultáneas. El BOE publicó un real decreto de indulto parcial en noviembre de 2021 y el otro en mayo de 2022. Cada decreto especifica qué penas conmuta y las condiciones aplicables.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Real Decreto 1024/2021, conmutación parcial de penas",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-18878"
+        },
+        {
+          "label": "BOE · Real Decreto 405/2022, conmutación parcial de penas",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-8542"
+        }
+      ]
+    },
+    {
+      "id": "idea-2929",
+      "title": "Las declaraciones discrepantes admiten más de una hipótesis explicativa",
+      "statement": "El autor plantea una disyuntiva de explicaciones sobre dos declaraciones en un caso familiar. La incompatibilidad entre versiones exige examinar sus circunstancias y su apoyo independiente. La diferencia entre declaraciones, por sí sola, deja su origen indeterminado.",
+      "domain": "Protección de menores, decisiones públicas y medición de la violencia",
+      "kind": "objecion",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia permite distinguir experiencias distintas, recuerdo, contexto de entrevista e influencia de otras personas?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte II",
+          "characterRange": [
+            530825,
+            530869
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor plantea una disyuntiva de explicaciones sobre dos declaraciones en un caso familiar. La incompatibilidad entre versiones exige examinar sus circunstancias y su apoyo independiente. La diferencia entre declaraciones, por sí sola, deja su origen indeterminado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 8/2021, artículos 11 y 12",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347"
+        }
+      ]
+    },
+    {
+      "id": "idea-2930",
+      "title": "La sentencia 54/2025 anula un auto por motivación insuficiente",
+      "statement": "El fallo de amparo examina la ponderación de las circunstancias del menor, los indicios apreciados y la libertad de residencia. El Código Civil exige consentimiento de ambos progenitores o autorización judicial para cambiar su residencia habitual. La sentencia y el voto particular recogen las posiciones sobre el caso.",
+      "domain": "Protección de menores, decisiones públicas y medición de la violencia",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cuestión concreta resolvió el amparo y qué elementos debía ponderar el órgano que dictó el auto?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte II",
+          "characterRange": [
+            537726,
+            537753
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El fallo de amparo examina la ponderación de las circunstancias del menor, los indicios apreciados y la libertad de residencia. El Código Civil exige consentimiento de ambos progenitores o autorización judicial para cambiar su residencia habitual. La sentencia y el voto particular recogen las posiciones sobre el caso.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Sentencia 54/2025 del Tribunal Constitucional y voto particular",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-7420"
+        },
+        {
+          "label": "BOE · Código Civil, artículo 154",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+        }
+      ]
+    },
+    {
+      "id": "idea-2931",
+      "title": "Una encuesta de actitudes mide respuestas a preguntas concretas",
+      "statement": "El capítulo examina un porcentaje de jóvenes de acuerdo con un enunciado sobre políticas de igualdad. Explicar sus respuestas por factores educativos, experiencia personal, medios o composición de la muestra requiere contrastar esas hipótesis por separado.",
+      "domain": "Protección de menores, decisiones públicas y medición de la violencia",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué dicen el cuestionario, el diseño muestral y las comparaciones de la encuesta sobre la población observada?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte II",
+          "characterRange": [
+            538624,
+            538667
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo examina un porcentaje de jóvenes de acuerdo con un enunciado sobre políticas de igualdad. Explicar sus respuestas por factores educativos, experiencia personal, medios o composición de la muestra requiere contrastar esas hipótesis por separado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte II",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2932",
+      "title": "La LOMLOE incorpora Educación en Valores Cívicos y Éticos",
+      "statement": "El texto publicado incluye esta área en algún curso del tercer ciclo de primaria y establece contenidos para secundaria. El capítulo discute su puesta en práctica. Determinar qué sucede en un centro requiere evidencia específica de su currículo y actuaciones.",
+      "domain": "Protección de menores, decisiones públicas y medición de la violencia",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la práctica corresponde a una obligación legal, a la concreción curricular o a una decisión del centro?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte II",
+          "characterRange": [
+            547047,
+            547099
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto publicado incluye esta área en algún curso del tercer ciclo de primaria y establece contenidos para secundaria. El capítulo discute su puesta en práctica. Determinar qué sucede en un centro requiere evidencia específica de su currículo y actuaciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 3/2020 de modificación de la Ley de Educación",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-17264"
+        }
+      ]
+    },
+    {
+      "id": "idea-2933",
+      "title": "El ámbito de un centro de crisis y la cobertura del sistema de atención son mediciones distintas",
+      "statement": "El acta municipal documenta un debate sobre ampliar el contrato del centro de crisis a menores varones. También recoge referencias a recursos alternativos y a derivaciones. Estimar acceso efectivo exige confrontar esas previsiones con datos sobre oferta, espera y continuidad de atención.",
+      "domain": "Protección de menores, decisiones públicas y medición de la violencia",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentación permite reconstruir la primera atención, la derivación y el acceso efectivo en cada recurso?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte II",
+          "characterRange": [
+            553693,
+            553736
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El acta municipal documenta un debate sobre ampliar el contrato del centro de crisis a menores varones. También recoge referencias a recursos alternativos y a derivaciones. Estimar acceso efectivo exige confrontar esas previsiones con datos sobre oferta, espera y continuidad de atención.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Ayuntamiento de Madrid · Diario de Sesiones del 28 de enero de 2020, punto 12",
+          "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCPleno/Actividad/Pleno/2020/2020-01-28/DS_1857_PO_28_01_20.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "idea-2934",
+      "title": "Las proporciones de Unicef tienen alcance mundial y corresponden a una categoría concreta",
+      "statement": "Las estimaciones de una de cada ocho mujeres y niñas y alrededor de uno de cada once hombres y niños vivos se refieren a violación o agresión sexual sufrida en la infancia. Unicef distingue esta categoría de las estimaciones que incluyen otras formas de violencia sexual.",
+      "domain": "Protección de menores, decisiones públicas y medición de la violencia",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué categoría, población, edad y región utiliza cada cifra al comparar necesidades de atención?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte II",
+          "characterRange": [
+            557340,
+            557382
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Las estimaciones de una de cada ocho mujeres y niñas y alrededor de uno de cada once hombres y niños vivos se refieren a violación o agresión sexual sufrida en la infancia. Unicef distingue esta categoría de las estimaciones que incluyen otras formas de violencia sexual.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Unicef · Estimaciones mundiales de violencia sexual en la infancia",
+          "url": "https://www.unicef.org/press-releases/over-370-million-girls-and-women-globally-subjected-rape-or-sexual-assault-children"
+        }
+      ]
+    },
+    {
+      "id": "idea-2935",
+      "title": "La serie de menores víctimas de violencia de género tiene un ámbito definido",
+      "statement": "El informe judicial de 2024 registra nueve víctimas menores ese año en la categoría que estudia y 62 desde 2013. Comparar esta serie con estimaciones sobre mortalidad de menores requiere identificar vínculos familiares, ámbito de violencia, unidad de recuento y estado de cada caso.",
+      "domain": "Protección de menores, decisiones públicas y medición de la violencia",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué fuente registra todos los homicidios de menores con criterios uniformes y con información del vínculo con su autor?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte II",
+          "characterRange": [
+            564839,
+            564892
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El informe judicial de 2024 registra nueve víctimas menores ese año en la categoría que estudia y 62 desde 2013. Comparar esta serie con estimaciones sobre mortalidad de menores requiere identificar vínculos familiares, ámbito de violencia, unidad de recuento y estado de cada caso.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "CGPJ · Informe de víctimas mortales de violencia de género de 2024",
+          "url": "https://www.poderjudicial.es/stfls/CGPJ/OBSERVATORIO%20DE%20VIOLENCIA%20DOM%C3%89STICA/INFORMES/FICHERO/20250505%20Informe%20sobre%20v%C3%ADctimas%20mortales%20de%20la%20violencia%20de%20g%C3%A9nero%202024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2936",
+      "title": "Los recuentos de noticias y las series judiciales requieren reglas de inclusión comunes",
+      "statement": "El propio capítulo reconoce que su recuento depende de noticias disponibles e incluye muertes que aún se investigaban. Para medir homicidios intrafamiliares se necesitan definiciones explícitas, deduplicación, seguimiento de resoluciones y cobertura comparable en todos los años.",
+      "domain": "Protección de menores, decisiones públicas y medición de la violencia",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distinguirían víctimas, hechos, personas investigadas y condenas en una serie comparable?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "V. Los hijos · Parte II",
+          "characterRange": [
+            576064,
+            576105
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El propio capítulo reconoce que su recuento depende de noticias disponibles e incluye muertes que aún se investigaban. Para medir homicidios intrafamiliares se necesitan definiciones explícitas, deduplicación, seguimiento de resoluciones y cobertura comparable en todos los años.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "V. Los hijos · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "CGPJ · Informe de víctimas mortales de violencia de género de 2024",
+          "url": "https://www.poderjudicial.es/stfls/CGPJ/OBSERVATORIO%20DE%20VIOLENCIA%20DOM%C3%89STICA/INFORMES/FICHERO/20250505%20Informe%20sobre%20v%C3%ADctimas%20mortales%20de%20la%20violencia%20de%20g%C3%A9nero%202024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2937",
+      "title": "El autor plantea que la polarización influye en la confianza cotidiana",
+      "statement": "El cierre usa escenas relatadas por el autor para ilustrar el recelo entre hombres y mujeres. Estimar cambios en confianza social y sus causas exige medidas comparables a lo largo del tiempo y contraste entre explicaciones alternativas.",
+      "domain": "Confianza social, rectificación registral y propuestas de reforma",
+      "kind": "mecanismo",
+      "status": "indeterminada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores de confianza, percepción de seguridad y exposición a discursos públicos pueden compararse entre periodos?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "VI. La reacción",
+          "characterRange": [
+            588351,
+            588376
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El cierre usa escenas relatadas por el autor para ilustrar el recelo entre hombres y mujeres. Estimar cambios en confianza social y sus causas exige medidas comparables a lo largo del tiempo y contraste entre explicaciones alternativas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "VI. La reacción",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2938",
+      "title": "La ley distingue el procedimiento de rectificación registral y sus efectos",
+      "statement": "La Ley 4/2023 regula solicitud, comparecencia, ratificación, resolución e inscripción, sin exigir un informe médico o psicológico. El artículo 46 fija el momento de los efectos y conserva el régimen previo a los efectos de la Ley Orgánica 1/2004 para las situaciones anteriores a la inscripción.",
+      "domain": "Confianza social, rectificación registral y propuestas de reforma",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué efectos atribuye la ley a la inscripción y qué régimen se mantiene para hechos o situaciones anteriores?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "VI. La reacción",
+          "characterRange": [
+            596320,
+            596382
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La Ley 4/2023 regula solicitud, comparecencia, ratificación, resolución e inscripción, sin exigir un informe médico o psicológico. El artículo 46 fija el momento de los efectos y conserva el régimen previo a los efectos de la Ley Orgánica 1/2004 para las situaciones anteriores a la inscripción.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "VI. La reacción",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 4/2023, artículos 43 a 46",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366"
+        }
+      ]
+    },
+    {
+      "id": "idea-2939",
+      "title": "El artículo 46 delimita los efectos de la rectificación sobre la acción positiva",
+      "statement": "El capítulo presenta los beneficios como una consecuencia general del cambio. La ley distingue situaciones generadas después de la inscripción y derechos patrimoniales ya consolidados. Las condiciones de acceso a una ayuda concreta constan en su convocatoria y en la resolución correspondiente.",
+      "domain": "Confianza social, rectificación registral y propuestas de reforma",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué prestación concreta se discute y qué norma determina su acceso y la fecha relevante?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "VI. La reacción",
+          "characterRange": [
+            605204,
+            605262
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo presenta los beneficios como una consecuencia general del cambio. La ley distingue situaciones generadas después de la inscripción y derechos patrimoniales ya consolidados. Las condiciones de acceso a una ayuda concreta constan en su convocatoria y en la resolución correspondiente.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "VI. La reacción",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 4/2023, artículos 43 a 46",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366"
+        }
+      ]
+    },
+    {
+      "id": "idea-2940",
+      "title": "Estudiar comunidades digitales requiere distinguir corpus, grupos y participantes",
+      "statement": "El autor esboza una tipología de espacios en línea. Ribeiro y colaboradores analizaron foros y comunidades de Reddit, distinguiendo varios grupos y estudiando sus interacciones. Las conclusiones dependen de qué comunidades y periodos cubre el corpus.",
+      "domain": "Confianza social, rectificación registral y propuestas de reforma",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué etiquetas, criterios de clasificación y datos permitirían comparar comunidades y cambios de participación?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "VI. La reacción",
+          "characterRange": [
+            608939,
+            609008
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor esboza una tipología de espacios en línea. Ribeiro y colaboradores analizaron foros y comunidades de Reddit, distinguiendo varios grupos y estudiando sus interacciones. Las conclusiones dependen de qué comunidades y periodos cubre el corpus.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "VI. La reacción",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "AAAI · Ribeiro y colaboradores, evolución de la manosfera en la web",
+          "url": "https://par.nsf.gov/biblio/10252378-evolution-manosphere-across-web"
+        }
+      ]
+    },
+    {
+      "id": "idea-2941",
+      "title": "Una auditoría de expedientes necesita criterios explícitos de selección y codificación",
+      "statement": "Soto Ivars propone revisar sentencias para dimensionar el fenómeno que denuncia. Una evaluación reproducible distingue expedientes y resoluciones, codifica por separado indicios y hechos declarados probados, y documenta coincidencias y discrepancias entre lectores.",
+      "domain": "Confianza social, rectificación registral y propuestas de reforma",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se diseñarían el muestreo y la revisión para estimar la incertidumbre sin equiparar el criterio de un lector a una decisión judicial?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "VI. La reacción",
+          "characterRange": [
+            620452,
+            620508
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Soto Ivars propone revisar sentencias para dimensionar el fenómeno que denuncia. Una evaluación reproducible distingue expedientes y resoluciones, codifica por separado indicios y hechos declarados probados, y documenta coincidencias y discrepancias entre lectores.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "VI. La reacción",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Fiscalía General del Estado · Actividad de la Unidad de Violencia sobre la Mujer en 2024",
+          "url": "https://www.fiscal.es/memorias/memoria2025/FISCALIA_SITE/capitulo_III/cap_III_1_5.html"
+        },
+        {
+          "label": "BOE · Código Penal, artículo 456",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a456"
+        }
+      ]
+    },
+    {
+      "id": "idea-2942",
+      "title": "El estudio de las demoras exige reconstruir tiempos y efectos por expediente",
+      "statement": "El capítulo atribuye efectos familiares y reputacionales a la duración de algunos procesos. La medición requiere fechar actuaciones, cambios de medidas y resultados. El efecto de la duración puede estudiarse junto con la complejidad del expediente y las diferencias de recursos.",
+      "domain": "Confianza social, rectificación registral y propuestas de reforma",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué variables permitirían separar los efectos de las demoras de las características del procedimiento?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "VI. La reacción",
+          "characterRange": [
+            622342,
+            622402
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo atribuye efectos familiares y reputacionales a la duración de algunos procesos. La medición requiere fechar actuaciones, cambios de medidas y resultados. El efecto de la duración puede estudiarse junto con la complejidad del expediente y las diferencias de recursos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "VI. La reacción",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2943",
+      "title": "Las propuestas de mediación deben examinarse conforme al ámbito y las garantías aplicables",
+      "statement": "El libro cita a Ortuño al proponer más intervención extrajudicial en conflictos familiares. La Ley Orgánica del Poder Judicial excluye los medios adecuados de solución de controversias en los casos del artículo 89. Evaluar las alternativas exige identificar el tipo de caso y sus salvaguardas.",
+      "domain": "Confianza social, rectificación registral y propuestas de reforma",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué asuntos admite el ordenamiento estas vías y cómo se evalúan los resultados y la seguridad de las personas involucradas?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "VI. La reacción",
+          "characterRange": [
+            623474,
+            623517
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro cita a Ortuño al proponer más intervención extrajudicial en conflictos familiares. La Ley Orgánica del Poder Judicial excluye los medios adecuados de solución de controversias en los casos del artículo 89. Evaluar las alternativas exige identificar el tipo de caso y sus salvaguardas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "VI. La reacción",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Editorial Ariel · Justicia sin jueces, de Pascual Ortuño Muñoz",
+          "url": "https://proapi.planetadelibros.com/descargas/sala-prensa-libro/sinopsis-y-biografia/273972/justicia-sin-jueces.pdf"
+        },
+        {
+          "label": "BOE · Ley Orgánica del Poder Judicial, artículo 89.9",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#aochentaynueve"
+        }
+      ]
+    },
+    {
+      "id": "idea-2944",
+      "title": "Soto Ivars propone reformar el sistema preservando la protección a víctimas",
+      "statement": "El cierre formula cambios en disposiciones penales, protección y funcionamiento de la Justicia. Es una propuesta del autor. Su evaluación exigiría especificar medidas, objetivos, costes y resultados observables de acceso a protección y de garantías procesales.",
+      "domain": "Confianza social, rectificación registral y propuestas de reforma",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores permitirían estudiar los resultados de una reforma en distintos perfiles de víctimas y procedimientos?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "VI. La reacción",
+          "characterRange": [
+            619562,
+            619632
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El cierre formula cambios en disposiciones penales, protección y funcionamiento de la Justicia. Es una propuesta del autor. Su evaluación exigiría especificar medidas, objetivos, costes y resultados observables de acceso a protección y de garantías procesales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "VI. La reacción",
+        "exactQuote": false
+      }
     }
   ],
   "edges": [
@@ -159540,6 +160917,158 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-2907",
       "to": "idea-2908"
+    },
+    {
+      "id": "r-3646",
+      "kind": "precisa",
+      "note": "Los relatos señalan resultados relevantes. Su frecuencia y relación con un trámite requieren datos complementarios.",
+      "evidence": [],
+      "from": "idea-2910",
+      "to": "idea-2874"
+    },
+    {
+      "id": "r-3647",
+      "kind": "relaciona",
+      "note": "Las dos fichas distinguen garantías y responsabilidades de los procedimientos que resuelven otros efectos.",
+      "evidence": [],
+      "from": "idea-2912",
+      "to": "idea-2901"
+    },
+    {
+      "id": "r-3648",
+      "kind": "relaciona",
+      "note": "Ambos instrumentos requieren conservar las unidades observadas, la población de referencia y el modo de recogida.",
+      "evidence": [],
+      "from": "idea-2913",
+      "to": "idea-2881"
+    },
+    {
+      "id": "r-3649",
+      "kind": "relaciona",
+      "note": "Distinguir etapas y actores permite examinar formas diferentes de difundir un relato y responder a él.",
+      "evidence": [],
+      "from": "idea-2915",
+      "to": "idea-2917"
+    },
+    {
+      "id": "r-3650",
+      "kind": "ejemplifica",
+      "note": "La comparación internacional muestra la necesidad de conservar el denominador y la fase procesal.",
+      "evidence": [],
+      "from": "idea-2916",
+      "to": "idea-2903"
+    },
+    {
+      "id": "r-3651",
+      "kind": "precisa",
+      "note": "Un efecto atribuible a una política exige mediciones compatibles y evidencia sobre factores concurrentes.",
+      "evidence": [],
+      "from": "idea-2920",
+      "to": "idea-2908"
+    },
+    {
+      "id": "r-3652",
+      "kind": "precisa",
+      "note": "La interpretación constitucional permite precisar el alcance de la norma de visitas dentro de las distintas decisiones sobre guarda y contacto.",
+      "evidence": [],
+      "from": "idea-2923",
+      "to": "idea-2902"
+    },
+    {
+      "id": "r-3653",
+      "kind": "relaciona",
+      "note": "Las condiciones de la entrevista y las pruebas independientes permiten evaluar aspectos diferentes del testimonio.",
+      "evidence": [],
+      "from": "idea-2924",
+      "to": "idea-2926"
+    },
+    {
+      "id": "r-3654",
+      "kind": "precisa",
+      "note": "El mismo artículo dispone garantías para la escucha y exige evitar planteamientos que presuman manipulación sin aval científico.",
+      "evidence": [],
+      "from": "idea-2925",
+      "to": "idea-2924"
+    },
+    {
+      "id": "r-3655",
+      "kind": "ejemplifica",
+      "note": "Las resoluciones examinan cómo se justifica y aplica el artículo 8 ante problemas concretos de contacto familiar.",
+      "evidence": [],
+      "from": "idea-2927",
+      "to": "idea-2922"
+    },
+    {
+      "id": "r-3656",
+      "kind": "relaciona",
+      "note": "Las resoluciones examinan decisiones diferentes y permiten identificar qué circunstancias motivan cada intervención judicial en el ámbito familiar.",
+      "evidence": [],
+      "from": "idea-2930",
+      "to": "idea-2923"
+    },
+    {
+      "id": "r-3657",
+      "kind": "relaciona",
+      "note": "La discrepancia da lugar a hipótesis que se pueden contrastar con circunstancias de la declaración y fuentes independientes.",
+      "evidence": [],
+      "from": "idea-2929",
+      "to": "idea-2926"
+    },
+    {
+      "id": "r-3658",
+      "kind": "relaciona",
+      "note": "Comparar series sobre violencia exige conservar la categoría, el ámbito territorial y la población de referencia.",
+      "evidence": [],
+      "from": "idea-2934",
+      "to": "idea-2935"
+    },
+    {
+      "id": "r-3659",
+      "kind": "precisa",
+      "note": "Las reglas de inclusión y el estado de cada caso determinan el alcance de ambos recuentos.",
+      "evidence": [],
+      "from": "idea-2936",
+      "to": "idea-2935"
+    },
+    {
+      "id": "r-3660",
+      "kind": "relaciona",
+      "note": "Explicar actitudes y confianza requiere medidas comparables y analizar las hipótesis alternativas sobre su origen.",
+      "evidence": [],
+      "from": "idea-2937",
+      "to": "idea-2931"
+    },
+    {
+      "id": "r-3661",
+      "kind": "precisa",
+      "note": "La fecha de efectos de la inscripción y la regulación de la medida concreta sirven para precisar el alcance de la acción positiva.",
+      "evidence": [],
+      "from": "idea-2938",
+      "to": "idea-2939"
+    },
+    {
+      "id": "r-3662",
+      "kind": "precisa",
+      "note": "La propuesta de auditoría exige declarar cómo se seleccionan y codifican los casos, además de distinguir distintos tipos de resultados.",
+      "evidence": [],
+      "from": "idea-2941",
+      "to": "idea-2909"
+    },
+    {
+      "id": "r-3663",
+      "kind": "relaciona",
+      "note": "La duración por fase aporta una dimensión medible para estudiar la persistencia de los efectos sociales.",
+      "evidence": [],
+      "from": "idea-2942",
+      "to": "idea-2910"
+    },
+    {
+      "id": "r-3664",
+      "kind": "matiza",
+      "note": "La viabilidad de las vías extrajudiciales depende del tipo de asunto, las exclusiones legales y las salvaguardas.",
+      "evidence": [],
+      "from": "idea-2943",
+      "to": "idea-2944"
     }
   ],
   "sourceProgress": {
@@ -165456,7 +166985,7 @@ window.IDEALAB_IDEAS_GRAPH = {
           "end": 171184,
           "sha256": "335173a95dea6f237c7453af56d3b575891e97849439b64dd5e29e0d2ce92111",
           "readAt": "2026-12-13",
-          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. Se coteja y cuenta una sola vez el tramo repetido entre las dos partes del capítulo II.",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. Se coteja y cuenta una sola vez el tramo repetido al principio de esta sección.",
           "findings": "Interpretación de los tipos, distinción entre motivación y hechos probados, alcance de las comparaciones de ayudas, y rectificación de la fecha de la segunda sentencia europea."
         },
         {
@@ -165466,6 +166995,46 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Contraste de acreditación administrativa, resoluciones, series revisables y límites de las estimaciones testimoniales. Los relatos familiares se manejan como atribuciones privadas."
+        },
+        {
+          "start": 259958,
+          "end": 340164,
+          "sha256": "1762abddd0fd17b6c7d6e30685aae636e460c3b2fa370fe78e7d23432ce8eacf",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Diferencia entre relato, contexto judicial y evidencia, efectos extraprocesales, conformidad, muestras de ayuda y evaluación del riesgo."
+        },
+        {
+          "start": 340164,
+          "end": 435239,
+          "sha256": "af8c4388b1bf833d2e51f6b8757801e42d57a2632562edb005e626434fb1d48d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. Se coteja y cuenta una sola vez el tramo repetido al principio de esta sección.",
+          "findings": "Orígenes del movimiento, distintos ámbitos de decisión pública y procesal, límites de comparaciones internacionales y de inferencias sobre mortalidad."
+        },
+        {
+          "start": 435239,
+          "end": 517049,
+          "sha256": "642c0385529976a4ec4504a953a5ff6deade31d18b594ecd15ec4692dd9432d8",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Tendencias de custodia, condiciones de intervención en la vida familiar, garantías para el testimonio y alcance de las sentencias europeas."
+        },
+        {
+          "start": 517049,
+          "end": 585975,
+          "sha256": "a2b12b356167509dc8b22929ed9ac48ab8a77a7fdf94f6c93751ad85f23b458d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Distinción entre amparo y fondo, alcance de centros especializados y uso de denominadores comparables en educación y violencia contra menores."
+        },
+        {
+          "start": 585975,
+          "end": 629729,
+          "sha256": "bbc5e404e203ce0ed1b5465bcefe1005574a26cec6378c61add960bff8204616",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Hipótesis sobre confianza social, alcance de efectos registrales, heterogeneidad de foros y criterios para evaluar reformas, demoras y mediación."
         }
       ],
       "appendices": {

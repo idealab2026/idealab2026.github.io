@@ -11871,10 +11871,10 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 699,
+    "committedVerifiedEvents": 713,
     "fromReviewedSource": 126,
     "fromSourceInReview": 511,
-    "fromBibliography": 55,
+    "fromBibliography": 69,
     "publishedInPages": false,
     "eventsBySource": {
       "1": [
@@ -12714,7 +12714,21 @@
         "study-libro-esto-no-existe-tjue-complemento-pension-2019",
         "study-libro-esto-no-existe-tjue-complemento-pension-2025",
         "study-libro-esto-no-existe-rdl-9-2018-acreditacion",
-        "study-libro-esto-no-existe-acuerdo-acreditacion-2021"
+        "study-libro-esto-no-existe-acuerdo-acreditacion-2021",
+        "study-libro-esto-no-existe-publicacion-justicia-poetica",
+        "study-libro-esto-no-existe-origen-movimiento-metoo",
+        "study-libro-esto-no-existe-difusion-metoo-2017",
+        "study-libro-esto-no-existe-publicacion-ley-libertad-sexual-2022",
+        "study-libro-esto-no-existe-reforma-libertad-sexual-2023",
+        "study-libro-esto-no-existe-sentencia-elsholz",
+        "study-libro-esto-no-existe-sentencia-mincheva",
+        "study-libro-esto-no-existe-publicacion-ley-proteccion-infancia",
+        "study-libro-esto-no-existe-pleno-madrid-centro-crisis",
+        "study-libro-esto-no-existe-publicacion-lomloe",
+        "study-libro-esto-no-existe-estimaciones-unicef-violencia-sexual-infancia",
+        "study-libro-esto-no-existe-sentencia-54-2025-motivacion",
+        "study-libro-esto-no-existe-publicacion-justicia-sin-jueces",
+        "study-libro-esto-no-existe-publicacion-ley-4-2023-igualdad-personas-trans"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",

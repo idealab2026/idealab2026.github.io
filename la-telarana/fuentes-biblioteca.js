@@ -2047,6 +2047,237 @@
           185810
         ],
         "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "denise-hines",
+        "name": "Denise Hines",
+        "kind": "Persona",
+        "note": "IV. La denuncia como un arma · Parte I. El capítulo utiliza su investigación sobre la violencia en la pareja y el acceso a ayuda de hombres que afirman haberla sufrido.",
+        "characterRange": [
+          300105,
+          300146
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "franz-kafka",
+        "name": "Franz Kafka",
+        "kind": "Persona",
+        "note": "IV. La denuncia como un arma · Parte I. El autor utiliza una analogía literaria con Kafka para describir la desorientación y la pérdida de vida cotidiana que le narran personas sometidas a procesos judiciales.",
+        "characterRange": [
+          274486,
+          274511
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "braulio-garcia-jaen",
+        "name": "Braulio García Jaén",
+        "kind": "Persona",
+        "note": "IV. La denuncia como un arma · Parte I. El autor del reportaje Justicia poética aparece como referencia para discutir la dificultad de reparar un error judicial.",
+        "characterRange": [
+          276879,
+          276910
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "tarana-burke",
+        "name": "Tarana Burke",
+        "kind": "Persona",
+        "note": "IV. La denuncia como un arma · Parte II. El capítulo menciona la labor de la activista que fundó el movimiento Me Too en 2006.",
+        "characterRange": [
+          371170,
+          371213
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "alyssa-milano",
+        "name": "Alyssa Milano",
+        "kind": "Persona",
+        "note": "IV. La denuncia como un arma · Parte II. Su publicación de octubre de 2017 contribuyó a la difusión del hashtag, según la documentación del movimiento y ONU Mujeres.",
+        "characterRange": [
+          371460,
+          371489
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "movimiento-metoo",
+        "name": "Movimiento Me Too",
+        "kind": "Organización",
+        "note": "IV. La denuncia como un arma · Parte II. El capítulo aborda la difusión del movimiento fundado en 2006 y su repercusión en el debate público de 2017.",
+        "characterRange": [
+          363772,
+          363798
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "convencion-europea-derechos-humanos",
+        "name": "Convenio Europeo de Derechos Humanos",
+        "kind": "Documento",
+        "note": "V. Los hijos · Parte I. El capítulo invoca el derecho al respeto de la vida privada y familiar al examinar las medidas judiciales sobre el contacto con los hijos.",
+        "characterRange": [
+          456851,
+          456905
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "lo-8-2021",
+        "name": "Ley Orgánica 8/2021 de protección integral a la infancia y la adolescencia frente a la violencia",
+        "kind": "Documento",
+        "note": "V. Los hijos · Parte I. El capítulo discute el artículo 11, que regula la escucha de las víctimas menores de edad y excluye criterios sin aval científico que presuman manipulación adulta.",
+        "characterRange": [
+          482493,
+          482608
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "tedh",
+        "name": "Tribunal Europeo de Derechos Humanos",
+        "kind": "Institución",
+        "note": "V. Los hijos · Parte I. Soto Ivars cita decisiones del tribunal en litigios sobre vida familiar, contacto entre progenitores e hijos y tutela judicial.",
+        "characterRange": [
+          494913,
+          494966
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "elsholz-alemania",
+        "name": "Elsholz contra Alemania",
+        "kind": "Documento",
+        "note": "V. Los hijos · Parte I. El capítulo cita la sentencia de Gran Sala de 2000 al discutir las obligaciones de las autoridades en decisiones sobre contacto familiar.",
+        "characterRange": [
+          495027,
+          495061
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "mincheva-bulgaria",
+        "name": "Mincheva contra Bulgaria",
+        "kind": "Documento",
+        "note": "V. Los hijos · Parte I. El capítulo cita la sentencia europea de 2010 sobre la actuación de las autoridades ante las dificultades para ejercer el derecho de visita.",
+        "characterRange": [
+          495699,
+          495726
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "elizabeth-loftus",
+        "name": "Elizabeth Loftus",
+        "kind": "Persona",
+        "note": "V. Los hijos · Parte I. Su investigación sobre la memoria sirve al autor para plantear el problema de la sugestión al recoger declaraciones.",
+        "characterRange": [
+          490685,
+          490733
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "sonia-vaccaro",
+        "name": "Sonia Vaccaro",
+        "kind": "Persona",
+        "note": "V. Los hijos · Parte I. El libro la cita en la discusión sobre los conceptos empleados para describir la violencia que afecta a menores en conflictos familiares.",
+        "characterRange": [
+          476998,
+          477032
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "lomloe",
+        "name": "LOMLOE",
+        "kind": "Documento",
+        "note": "V. Los hijos · Parte II. El ensayo comenta el currículo de Educación en Valores Cívicos y Éticos incorporado mediante la Ley Orgánica 3/2020.",
+        "characterRange": [
+          546844,
+          546867
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "ayuntamiento-madrid",
+        "name": "Ayuntamiento de Madrid",
+        "kind": "Institución",
+        "note": "V. Los hijos · Parte II. El capítulo analiza un debate del pleno municipal de enero de 2020 sobre el ámbito de atención de un centro de crisis.",
+        "characterRange": [
+          552903,
+          552939
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "unicef",
+        "name": "Unicef",
+        "kind": "Institución",
+        "note": "V. Los hijos · Parte II. El libro cita sus estimaciones mundiales sobre la proporción de personas que sufrieron violencia sexual durante la infancia.",
+        "characterRange": [
+          557215,
+          557250
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "observatorio-cgpj-violencia",
+        "name": "Observatorio contra la Violencia Doméstica y de Género del CGPJ",
+        "kind": "Institución",
+        "note": "V. Los hijos · Parte II. El libro discute el alcance de las series judiciales que publica este órgano y los problemas de comparación entre categorías y periodos.",
+        "characterRange": [
+          565871,
+          565948
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "ley-4-2023-personas-trans",
+        "name": "Ley 4/2023 para la igualdad real y efectiva de las personas trans",
+        "kind": "Documento",
+        "note": "VI. La reacción. El capítulo utiliza su regulación de la mención registral del sexo para discutir efectos y medidas de acción positiva.",
+        "characterRange": [
+          594621,
+          594671
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "mgtow",
+        "name": "Men Going Their Own Way (MGTOW)",
+        "kind": "Concepto",
+        "note": "VI. La reacción. El capítulo incluye esta corriente en su descripción de espacios digitales sobre masculinidad, junto con otros grupos estudiados por separado en la investigación de Ribeiro y colaboradores.",
+        "characterRange": [
+          609254,
+          609299
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "pascual-ortuno-munoz",
+        "name": "Pascual Ortuño Muñoz",
+        "kind": "Persona",
+        "note": "VI. La reacción. El ensayo presenta su obra como referencia para las vías extrajudiciales de resolución de conflictos.",
+        "characterRange": [
+          624073,
+          624109
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
+      },
+      {
+        "id": "justicia-sin-jueces",
+        "name": "Justicia sin jueces",
+        "kind": "Documento",
+        "note": "VI. La reacción. El libro de Ortuño examina negociación, mediación, conciliación y arbitraje como métodos de resolución de conflictos.",
+        "characterRange": [
+          624111,
+          624146
+        ],
+        "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb"
       }
     ],
     "canonicalDriveReview": {
@@ -2087,7 +2318,7 @@
           "end": 171184,
           "sha256": "335173a95dea6f237c7453af56d3b575891e97849439b64dd5e29e0d2ce92111",
           "readAt": "2026-12-13",
-          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. Se coteja y cuenta una sola vez el tramo repetido entre las dos partes del capítulo II.",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. Se coteja y cuenta una sola vez el tramo repetido al principio de esta sección.",
           "findings": "Tribunal Constitucional, Tribunal Supremo, resoluciones de 2008 y 2018, TJUE y Ley catalana 5/2008."
         },
         {
@@ -2097,6 +2328,46 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Real Decreto-ley 9/2018, acuerdo de acreditación de 2021, Fiscalía General del Estado, Código Civil y Ley Orgánica 10/2022."
+        },
+        {
+          "start": 259958,
+          "end": 340164,
+          "sha256": "1762abddd0fd17b6c7d6e30685aae636e460c3b2fa370fe78e7d23432ce8eacf",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Denise Hines, Franz Kafka y Braulio García Jaén."
+        },
+        {
+          "start": 340164,
+          "end": 435239,
+          "sha256": "af8c4388b1bf833d2e51f6b8757801e42d57a2632562edb005e626434fb1d48d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. Se coteja y cuenta una sola vez el tramo repetido al principio de esta sección.",
+          "findings": "Tarana Burke, Alyssa Milano, el movimiento Me Too y la Ley Orgánica 4/2023."
+        },
+        {
+          "start": 435239,
+          "end": 517049,
+          "sha256": "642c0385529976a4ec4504a953a5ff6deade31d18b594ecd15ec4692dd9432d8",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Normas de protección infantil, Convenio Europeo, Tribunal Europeo y referencias sobre conflicto familiar."
+        },
+        {
+          "start": 517049,
+          "end": 585975,
+          "sha256": "a2b12b356167509dc8b22929ed9ac48ab8a77a7fdf94f6c93751ad85f23b458d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Sentencia 54/2025, LOMLOE, pleno municipal, Unicef, informe judicial de mortalidad e indultos publicados."
+        },
+        {
+          "start": 585975,
+          "end": 629729,
+          "sha256": "bbc5e404e203ce0ed1b5465bcefe1005574a26cec6378c61add960bff8204616",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Ley 4/2023, movimientos en línea y libro de Pascual Ortuño sobre resolución de conflictos."
         }
       ],
       "appendices": {
@@ -2176,6 +2447,34 @@
         "type": "Resolución documentada",
         "source": "https://www.uc3m.es/igualdad/media/igualdad/doc/archivo/doc_pleno-2018/sts-pleno-20-12-2018.pdf",
         "note": "La copia del CENDOJ identifica a la Sala de lo Penal como órgano que dicta la resolución."
+      },
+      {
+        "a": "tarana-burke",
+        "b": "movimiento-metoo",
+        "type": "Fundación documentada",
+        "source": "https://metoomvmt.org/get-to-know-us/history-inception/",
+        "note": "La organización fecha en 2006 el inicio de la iniciativa de Tarana Burke."
+      },
+      {
+        "a": "tedh",
+        "b": "elsholz-alemania",
+        "type": "Sentencia de Gran Sala",
+        "source": "https://hudoc.echr.coe.int/?i=001-58763",
+        "note": "La Gran Sala dictó sentencia el 13 de julio de 2000 y declaró vulnerados los artículos 8 y 6.1."
+      },
+      {
+        "a": "tedh",
+        "b": "mincheva-bulgaria",
+        "type": "Sentencia",
+        "source": "https://hudoc.echr.coe.int/eng?i=001-100273",
+        "note": "El tribunal declaró vulnerado el artículo 8 en su sentencia de 2 de septiembre de 2010."
+      },
+      {
+        "a": "pascual-ortuno-munoz",
+        "b": "justicia-sin-jueces",
+        "type": "Autoría",
+        "source": "https://proapi.planetadelibros.com/descargas/sala-prensa-libro/sinopsis-y-biografia/273972/justicia-sin-jueces.pdf",
+        "note": "La ficha editorial atribuye el libro a Pascual Ortuño Muñoz."
       }
     ]
   },

@@ -21046,6 +21046,391 @@
         "bookSourceId": "libro-esto-no-existe",
         "methodologicalLimits": "La publicación documenta el procedimiento común. La concesión y sus efectos dependen del expediente y del derecho solicitado."
       }
+    },
+    {
+      "id": "study-libro-esto-no-existe-publicacion-justicia-poetica",
+      "y": 2025.0383561643835,
+      "t": "Publicación de Justicia poética de Braulio García Jaén",
+      "c": "Acontecimientos",
+      "d": "Ediciones Península publicó el libro de investigación de Braulio García Jaén. Soto Ivars lo cita al discutir el coste personal de un error judicial.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2025-01-15",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "Ediciones Península · Justicia poética",
+          "url": "https://proapi.planetadelibros.com/descargas/sala-prensa-libro/sinopsis-y-biografia/414125/justicia-poetica.pdf"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-braulio-garcia-jaen"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito fecha la publicación del reportaje. El argumento analógico de Soto Ivars pertenece a su propio ensayo."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-origen-movimiento-metoo",
+      "y": 2006,
+      "t": "Tarana Burke inicia el movimiento Me Too",
+      "c": "Acontecimientos",
+      "d": "La organización sitúa en 2006 el inicio de la iniciativa de Tarana Burke de apoyo a supervivientes de violencia sexual. La difusión internacional de su lema llegó años después.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2006",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "me too. International · Historia del movimiento",
+          "url": "https://metoomvmt.org/get-to-know-us/history-inception/"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-tarana-burke",
+          "libro-esto-no-existe-movimiento-metoo"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El año corresponde a la fundación del movimiento según su historia institucional."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-difusion-metoo-2017",
+      "y": 2017.786301369863,
+      "t": "El lema Me Too se difunde en redes sociales tras la convocatoria de Alyssa Milano",
+      "c": "Acontecimientos",
+      "d": "La convocatoria en redes de Alyssa Milano impulsó la difusión de la etiqueta Me Too en octubre de 2017. El movimiento de apoyo que usaba ese lema había sido fundado por Tarana Burke.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-10-15",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "me too. International · Material de consentimiento y cronología del hashtag",
+          "url": "https://metoomvmt.org/wp-content/uploads/2020/05/BMR-consent-toolkit_FINAL.pdf"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-alyssa-milano",
+          "libro-esto-no-existe-movimiento-metoo"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito fecha la convocatoria que impulsó la difusión y permite distinguirla de la fundación de la iniciativa."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-publicacion-ley-libertad-sexual-2022",
+      "y": 2022.682191780822,
+      "t": "Publicación de la Ley Orgánica 10/2022 de garantía integral de la libertad sexual",
+      "c": "Acontecimientos",
+      "d": "El BOE publicó la Ley Orgánica 10/2022, fechada el 6 de septiembre. Incluye disposiciones de prevención y atención, además de modificaciones de los delitos contra la libertad sexual.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2022-09-07",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Ley Orgánica 10/2022 de garantía integral de la libertad sexual",
+          "url": "https://www.boe.es/eli/es/lo/2022/09/06/10"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-lo-10-2022"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "La fecha indica la publicación del texto inicial. El análisis de sanciones y revisiones requiere atender a la versión de la norma."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-reforma-libertad-sexual-2023",
+      "y": 2023.3205479452056,
+      "t": "Publicación de la Ley Orgánica 4/2023 sobre delitos contra la libertad sexual",
+      "c": "Acontecimientos",
+      "d": "El BOE publicó la Ley Orgánica 4/2023, que modificó el Código Penal, la Ley de Enjuiciamiento Criminal y la legislación de responsabilidad penal de los menores.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2023-04-28",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Ley Orgánica 4/2023 de modificación de delitos contra la libertad sexual",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-10213&tn=2"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-lo-10-2022"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito documenta la publicación de la reforma y se refiere a las disposiciones que figuran en el texto oficial."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-sentencia-elsholz",
+      "y": 2000.5300546448088,
+      "t": "Sentencia del TEDH en Elsholz contra Alemania",
+      "c": "Acontecimientos",
+      "d": "La Gran Sala examinó la denegación de contacto entre un padre y su hijo. Declaró que se habían vulnerado el derecho al respeto de la vida familiar y las garantías de un proceso equitativo.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2000-07-13",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "TEDH · Elsholz contra Alemania",
+          "url": "https://hudoc.echr.coe.int/?i=001-58763"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-tedh",
+          "libro-esto-no-existe-elsholz-alemania",
+          "libro-esto-no-existe-convencion-europea-derechos-humanos"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito fecha la sentencia y describe su fallo en las circunstancias del litigio."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-sentencia-mincheva",
+      "y": 2010.668493150685,
+      "t": "Sentencia del TEDH en Mincheva contra Bulgaria",
+      "c": "Acontecimientos",
+      "d": "El tribunal examinó la respuesta de las autoridades búlgaras ante las dificultades para hacer efectivo el contacto familiar. La sentencia concluyó que se había vulnerado el artículo 8 del Convenio.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2010-09-02",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "TEDH · Mincheva contra Bulgaria",
+          "url": "https://hudoc.echr.coe.int/eng?i=001-100273"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-tedh",
+          "libro-esto-no-existe-mincheva-bulgaria",
+          "libro-esto-no-existe-convencion-europea-derechos-humanos"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito recoge el fallo sobre la actuación estatal en ese caso y la disposición aplicada."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-publicacion-ley-proteccion-infancia",
+      "y": 2021.4246575342465,
+      "t": "Publicación de la Ley Orgánica 8/2021 de protección a la infancia frente a la violencia",
+      "c": "Acontecimientos",
+      "d": "El BOE publicó la ley sobre protección integral de la infancia y la adolescencia frente a la violencia. Su artículo 11 establece garantías para la escucha de las víctimas menores de edad y el tratamiento de su testimonio.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2021-06-05",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Ley Orgánica 8/2021, artículos 11 y 12",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-lo-8-2021"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito fecha la publicación de la norma. Su aplicación a un procedimiento requiere consultar las disposiciones pertinentes."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-pleno-madrid-centro-crisis",
+      "y": 2020.0737704918033,
+      "t": "Debate municipal sobre el ámbito del centro de crisis de Madrid",
+      "c": "Acontecimientos",
+      "d": "El Pleno de Madrid debatió una proposición para incluir a los menores varones en el objeto del contrato del centro de crisis de violencia sexual. La propuesta fue rechazada.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2020-01-28",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "Ayuntamiento de Madrid · Diario de Sesiones del 28 de enero de 2020, punto 12",
+          "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCPleno/Actividad/Pleno/2020/2020-01-28/DS_1857_PO_28_01_20.pdf#page=18"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-ayuntamiento-madrid"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El acta documenta la propuesta, intervenciones y votación de 2020. La cobertura de los servicios requiere datos sobre su funcionamiento."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-publicacion-lomloe",
+      "y": 2020.9945355191257,
+      "t": "Publicación de la Ley Orgánica 3/2020 de modificación de la Ley de Educación",
+      "c": "Acontecimientos",
+      "d": "El BOE publicó la reforma de la Ley de Educación. Entre los cambios figura la incorporación de Educación en Valores Cívicos y Éticos con contenidos sobre derechos, convivencia e igualdad.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2020-12-30",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Ley Orgánica 3/2020 de modificación de la Ley de Educación",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-17264"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-lomloe"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito fecha el texto publicado. La aplicación curricular requiere identificar el curso y la norma de desarrollo."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-estimaciones-unicef-violencia-sexual-infancia",
+      "y": 2024.7732240437158,
+      "t": "Unicef publica estimaciones mundiales sobre violencia sexual en la infancia",
+      "c": "Acontecimientos",
+      "d": "Unicef publicó sus primeras estimaciones mundiales y regionales sobre la violencia sexual sufrida durante la infancia. Identificó por separado las estimaciones de violación o agresión sexual y las de una categoría más amplia.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2024-10-10",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "Unicef · Estimaciones mundiales de violencia sexual en la infancia",
+          "url": "https://www.unicef.org/press-releases/over-370-million-girls-and-women-globally-subjected-rape-or-sexual-assault-children"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-unicef"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "La fecha corresponde a la publicación. Las cifras son estimaciones poblacionales que se interpretan con sus definiciones."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-sentencia-54-2025-motivacion",
+      "y": 2025.186301369863,
+      "t": "Sentencia 54/2025 sobre la motivación de medidas provisionales de guarda",
+      "c": "Acontecimientos",
+      "d": "El Tribunal Constitucional estimó el recurso de amparo y anuló el auto impugnado. La sentencia examinó la motivación de las medidas provisionales en relación con el interés superior del menor y la libertad de residencia.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2025-03-10",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Sentencia 54/2025 del Tribunal Constitucional y voto particular",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-7420"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-tribunal-constitucional-es"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito recoge el objeto y el fallo del amparo, que incluye voto particular. Se omiten los datos identificativos de la familia."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-publicacion-justicia-sin-jueces",
+      "y": 2018.7890410958903,
+      "t": "Publicación de Justicia sin jueces de Pascual Ortuño Muñoz",
+      "c": "Acontecimientos",
+      "d": "Editorial Ariel publicó un libro de Pascual Ortuño sobre métodos de resolución de conflictos como la mediación, la conciliación y el arbitraje. Soto Ivars lo cita al plantear cambios en la gestión de conflictos familiares.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2018-10-16",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "Editorial Ariel · Justicia sin jueces, de Pascual Ortuño Muñoz",
+          "url": "https://proapi.planetadelibros.com/descargas/sala-prensa-libro/sinopsis-y-biografia/273972/justicia-sin-jueces.pdf"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-pascual-ortuno-munoz",
+          "libro-esto-no-existe-justicia-sin-jueces"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito fecha la publicación. El alcance de cada procedimiento se determina conforme a la normativa aplicable."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-publicacion-ley-4-2023-igualdad-personas-trans",
+      "y": 2023.1616438356164,
+      "t": "Publicación de la Ley 4/2023 para la igualdad de las personas trans y los derechos LGTBI",
+      "c": "Acontecimientos",
+      "d": "El BOE publicó la Ley 4/2023, fechada el 28 de febrero. Su título II regula la rectificación registral de la mención del sexo, sus efectos y la posibilidad de reversión.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2023-03-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Ley 4/2023, artículos 43 a 46",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-ley-4-2023-personas-trans"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito corresponde a la publicación de la ley. Los efectos de una inscripción se examinan en relación con la situación jurídica concreta."
+      }
     }
   ]
 }
