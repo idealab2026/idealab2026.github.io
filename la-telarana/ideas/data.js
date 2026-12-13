@@ -45538,6 +45538,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F23",
+          "anchor": "00:53:33–00:56:07",
+          "segmentRange": [
+            1656,
+            1735
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez vuelve a plantear la complementariedad entre materias primas, demanda y capacidad industrial como hipótesis de integración euroasiática."
         }
       ]
     },
@@ -45710,6 +45723,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F23",
+          "anchor": "01:23:33–01:26:41",
+          "segmentRange": [
+            2581,
+            2682
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se comparan ofertas internacionales de financiación e infraestructura y sus posibles condiciones."
         }
       ]
     },
@@ -45934,6 +45960,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F23",
+          "anchor": "01:25:16–01:26:44",
+          "segmentRange": [
+            2638,
+            2684
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La dependencia de equipos y materiales para la transición aparece como restricción de la política exterior."
         }
       ]
     },
@@ -46030,6 +46069,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F23",
+          "anchor": "01:55:09–01:57:41",
+          "segmentRange": [
+            3596,
+            3678
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo reúne antecedentes de responsables públicos y dudas sobre nombramientos. Se aplica el criterio de distinguir alegaciones, resoluciones y procedimiento de designación."
         }
       ],
       "documentaryReferences": [
@@ -46106,6 +46158,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F23",
+          "anchor": "00:19:09–00:21:44",
+          "segmentRange": [
+            580,
+            665
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez desarrolla su tesis sobre redes financieras y participación estadounidense en el proceso de integración."
         }
       ]
     },
@@ -46310,6 +46375,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F23",
+          "anchor": "01:58:58–01:59:50",
+          "segmentRange": [
+            3718,
+            3745
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez vuelve sobre la Ley de Servicios Digitales y la amenaza que atribuye a sus reglas de moderación."
         }
       ],
       "documentaryReferences": [
@@ -46674,6 +46752,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F23",
+          "anchor": "01:32:51–01:33:44",
+          "segmentRange": [
+            2882,
+            2912
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista vuelve a equiparar funciones de monedas estables y monedas digitales públicas. La ficha conserva el contraste entre tipos de emisor."
         }
       ],
       "documentaryReferences": [
@@ -46750,6 +46841,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F23",
+          "anchor": "01:33:08–01:34:08",
+          "segmentRange": [
+            2892,
+            2925
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez vuelve a proponer que el respaldo de monedas estables genera demanda de activos del Tesoro estadounidense."
         }
       ]
     },
@@ -47510,6 +47614,1224 @@ window.IDEALAB_IDEAS_GRAPH = {
             607
           ],
           "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0955",
+      "title": "Fundamento jurídico y control de sanciones a individuos",
+      "statement": "Ramírez cita una inclusión individual en una lista y la interpreta como un ataque a la libertad de expresión. El análisis necesita examinar por separado la motivación del acto, las medidas aplicadas y las vías de revisión.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:04:44–00:06:13",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto motivado identificó a la persona sancionada y qué revisión judicial se puede documentar?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:04:44–00:06:13",
+          "segmentRange": [
+            154,
+            197
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0956",
+      "title": "Patrones históricos y capacidad de anticipación",
+      "statement": "Ramírez propone relacionar hechos dispersos para anticipar tendencias. Una evaluación puede fijar la predicción antes del resultado e incluir los episodios que contradicen el patrón.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:06:02–00:07:02",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observación futura habría refutado la predicción y cuándo quedó registrada?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:06:02–00:07:02",
+          "segmentRange": [
+            193,
+            224
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0957",
+      "title": "Figuras fundacionales y construcción de memoria institucional",
+      "statement": "La entrevista cuestiona la mitificación de Jean Monnet y Robert Schuman. La historia de su memoria pública puede estudiarse con manuales, conmemoraciones, archivos y cambios en las versiones divulgadas.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:09:38–00:12:07",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué relato se repitió en qué instituciones y cómo cambió entre ediciones?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:09:38–00:12:07",
+          "segmentRange": [
+            301,
+            370
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0958",
+      "title": "Redes profesionales y prueba de un mandato concreto",
+      "statement": "El episodio utiliza la carrera internacional de Monnet para explicar su actuación política. Una reconstrucción comprobable distingue relaciones personales, financiación, empleo formal, instrucciones verificadas y decisiones.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:13:01–00:15:03",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento acredita el mandato y el alcance de las facultades atribuidas?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:13:01–00:15:03",
+          "segmentRange": [
+            399,
+            460
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0959",
+      "title": "Integración por sectores y secuencia de competencias",
+      "statement": "La entrevista interpreta la Comunidad Europea del Carbón y del Acero como un paso hacia integraciones posteriores. La declaración de 1950 permite distinguir la propuesta sectorial de las nuevas competencias introducidas por cada tratado.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:16:07–00:17:51",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencias nacen en cada acto y cuáles siguen en manos de los Estados?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:16:07–00:17:51",
+          "segmentRange": [
+            494,
+            545
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Unión Europea · Declaración Schuman de mayo de 1950",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-0960",
+      "title": "Reparaciones, préstamos y ayuda de reconstrucción",
+      "statement": "Ramírez vincula el Plan Dawes con el Plan Marshall. El primero abordó las reparaciones alemanas a partir de 1924 y el segundo se aplicó en la reconstrucción posterior a la Segunda Guerra Mundial. El contraste debe identificar beneficiarios, obligaciones y mecanismos de cada programa.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:21:20–00:23:01",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué desembolsos y obligaciones permiten comparar efectos entre los dos programas?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:21:20–00:23:01",
+          "segmentRange": [
+            652,
+            705
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina del Historiador de Estados Unidos · planes Dawes y Young",
+          "url": "https://history.state.gov/milestones/1921-1936/dawes"
+        },
+        {
+          "label": "Oficina del Historiador de Estados Unidos · Plan Marshall",
+          "url": "https://history.state.gov/milestones/1945-1952/marshall-plan"
+        }
+      ]
+    },
+    {
+      "id": "idea-0961",
+      "title": "Acceso preferente inferido del diseño de un mercado común",
+      "statement": "Ramírez sostiene que el mercado común se diseñó para permitir un acceso favorable a empresas estadounidenses. Su hipótesis puede contrastarse con aranceles, medidas de inversión y resultados por origen y sector.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:22:57–00:24:22",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué disposición concedía la ventaja alegada y qué diferencia muestran los flujos comerciales?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:22:57–00:24:22",
+          "segmentRange": [
+            704,
+            749
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0962",
+      "title": "Fecha de creación y papel de una organización en un proceso histórico",
+      "statement": "El episodio agrupa instituciones en una explicación de la Guerra Fría cultural. Los documentos constitutivos permiten verificar en qué etapas pudo actuar cada organización. La NED fue creada décadas después de la Declaración Schuman.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:24:03–00:25:50",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué organismo existía en el periodo investigado y qué actividades tiene documentadas entonces?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:24:03–00:25:50",
+          "segmentRange": [
+            741,
+            795
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National Endowment for Democracy · historia institucional",
+          "url": "https://www.ned.org/about/history/"
+        }
+      ]
+    },
+    {
+      "id": "idea-0963",
+      "title": "Autoría de borradores y negociación de textos fundacionales",
+      "statement": "Ramírez atribuye a actores estadounidenses la redacción del borrador de la CECA. Contrastar esa atribución exige distinguir el borrador alegado, la declaración presentada en 1950 y el tratado firmado posteriormente.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:29:23–00:32:09",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué versión se conserva, quién la fechó y qué coincidencias textuales permiten seguir su incorporación?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:29:23–00:32:09",
+          "segmentRange": [
+            902,
+            987
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Unión Europea · Declaración Schuman de mayo de 1950",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-0964",
+      "title": "Archivo editorial de unas memorias políticas",
+      "statement": "El episodio formula una hipótesis sobre el patrocinio y la elaboración de las memorias de Monnet. Pueden compararse correspondencia, contratos, borradores y testimonios editoriales para evaluar qué aportó cada participante.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:36:10–00:38:00",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasaje puede rastrearse desde un borrador y qué responsabilidad atribuye su documentación?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:36:10–00:38:00",
+          "segmentRange": [
+            1120,
+            1178
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0965",
+      "title": "Influencia del complejo militar-industrial como problema de control democrático",
+      "statement": "La entrevista recupera la advertencia de Eisenhower sobre la influencia del complejo militar-industrial. El discurso de 1961 documenta la preocupación. Para evaluar su alcance en otra época hacen falta datos sobre contratación, supervisión y decisiones.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:38:10–00:40:01",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órgano supervisó una decisión y qué registros muestran la intervención de los contratistas?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:38:10–00:40:01",
+          "segmentRange": [
+            1185,
+            1235
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivos Nacionales de Estados Unidos · discurso de despedida de Eisenhower",
+          "url": "https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address"
+        }
+      ]
+    },
+    {
+      "id": "idea-0966",
+      "title": "Distribución de competencias y mecanismos de representación",
+      "statement": "La entrevista contrasta varios modelos de organización federal y supranacional. Una comparación institucional puede examinar quién inicia, aprueba y ejecuta decisiones en cada materia y qué control conserva cada nivel de gobierno.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:40:28–00:44:01",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencias y vías de representación distinguen a las instituciones comparadas?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:40:28–00:44:01",
+          "segmentRange": [
+            1250,
+            1360
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Tratado de la Unión Europea, artículo 17",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M017"
+        }
+      ]
+    },
+    {
+      "id": "idea-0967",
+      "title": "Proximidad geográfica y afiliación institucional",
+      "statement": "El diálogo observa que la geografía de Europa y las fronteras de la Unión Europea son categorías distintas. La cercanía física crea oportunidades y costes concretos para comerciar, negociar o abastecerse.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:45:00–00:46:38",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué flujo o coste depende de la proximidad física y qué norma afecta a ese flujo?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:45:00–00:46:38",
+          "segmentRange": [
+            1391,
+            1438
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0968",
+      "title": "Garantías diplomáticas en la reunificación alemana",
+      "statement": "El episodio presenta compromisos de no ampliación a partir de conversaciones entre interlocutores occidentales y soviéticos. Distinguir las formulaciones de los memorandos de reunión y las obligaciones adoptadas permite delimitar su alcance.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:47:15–00:48:58",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué territorio y qué condiciones cubría cada expresión y cómo se incorporaron al arreglo final?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:47:15–00:48:58",
+          "segmentRange": [
+            1460,
+            1512
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National Security Archive · memorando de James Baker sobre su reunión con Gorbachov",
+          "url": "https://nsarchive.gwu.edu/document/20370-national-security-archive-doc-08-secretary"
+        }
+      ]
+    },
+    {
+      "id": "idea-0969",
+      "title": "Privatización, asignación inicial y concentración posterior de propiedad",
+      "statement": "Ramírez critica la privatización rusa y discute quién recibió los activos. Las condiciones de subasta, la distribución inicial y los movimientos posteriores permiten explicar mecanismos distintos de concentración.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:49:46–00:51:33",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué activos se transfirieron, qué método se utilizó y cómo cambió su propiedad tras la adjudicación?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:49:46–00:51:33",
+          "segmentRange": [
+            1538,
+            1593
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0970",
+      "title": "Conversación exploratoria y procedimiento de adhesión a una alianza",
+      "statement": "La entrevista cita el recuerdo de una conversación informal sobre el ingreso ruso en la OTAN. La invitación formal requiere distinguir quién exploró la opción y qué decisión adoptaron los integrantes de la alianza.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:52:33–00:55:23",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comunicado o acta permite determinar si hubo una invitación en los términos del artículo 10?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "00:52:33–00:55:23",
+          "segmentRange": [
+            1629,
+            1712
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · Tratado del Atlántico Norte, artículo 10",
+          "url": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0971",
+      "title": "Percepción mutua de amenaza y escalada",
+      "statement": "Ramírez sostiene que la promoción reiterada de una imagen de amenaza puede alimentar reacciones que refuerzan esa percepción. La hipótesis se puede examinar con secuencias de acciones, percepciones documentadas y respuestas observables.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:00:17–01:01:52",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia distingue una reacción a la política del interlocutor de una estrategia ya decidida?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:00:17–01:01:52",
+          "segmentRange": [
+            1851,
+            1897
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0972",
+      "title": "Aplicación coherente de criterios jurídicos entre conflictos",
+      "statement": "La entrevista reclama consistencia al valorar injerencias internacionales. Aplicar un criterio común exige delimitar los hechos, la norma aplicable y las diferencias pertinentes entre casos.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:03:08–01:04:58",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué principio se invoca y qué diferencias fácticas cambiarían su aplicación?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:03:08–01:04:58",
+          "segmentRange": [
+            1935,
+            1990
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0973",
+      "title": "Principal inmovilizado, ingresos generados y mecanismos de préstamo",
+      "statement": "El episodio reúne varias vías para financiar a Ucrania. Un análisis de incidencia puede distinguir el principal inmovilizado, los rendimientos, las garantías y el beneficiario contractual de cada desembolso.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:10:43–01:12:42",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué activo cubre cada instrumento y a quién corresponde cada derecho de cobro?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:10:43–01:12:42",
+          "segmentRange": [
+            2176,
+            2234
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento (UE) 2025/2600 sobre medidas de emergencia",
+          "url": "https://eur-lex.europa.eu/eli/reg/2025/2600/oj/eng"
+        }
+      ]
+    },
+    {
+      "id": "idea-0974",
+      "title": "Testimonio de un inversor y atribución de coordinación electoral",
+      "statement": "Ramírez invoca memorias de un inversor para explicar una elección y una crisis financiera. Un testimonio sobre una conversación identifica lo que el autor recuerda. La ejecución y sus efectos requieren documentos independientes.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:13:06–01:15:18",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro vincula a los participantes con una actuación concreta y permite estimar su efecto?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:13:06–01:15:18",
+          "segmentRange": [
+            2246,
+            2314
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0975",
+      "title": "Consenso institucional y capacidad de oposición",
+      "statement": "El entrevistado teme que la búsqueda de consenso desplace la discrepancia. El contraste puede examinar reglas de votación, acceso público a las actas, capacidad de enmienda y garantías para minorías.",
+      "kind": "objecion",
+      "domain": "Política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:15:13–01:16:54",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué procedimiento permite mantener una objeción registrada y qué efecto tiene sobre la decisión?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:15:13–01:16:54",
+          "segmentRange": [
+            2312,
+            2365
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0976",
+      "title": "Base jurídica específica de una medida de emergencia",
+      "statement": "Ramírez interpreta el uso del artículo 122 como un precedente contra la unanimidad. El reglamento de 2025 cita el apartado 1 de ese artículo del Tratado de Funcionamiento de la Unión Europea. Su alcance se evalúa por el objeto y la duración del acto y por la base jurídica de cada medida posterior.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:18:14–01:19:40",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto se aprobó sobre esa base y qué materias siguen sujetas a otros procedimientos?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:18:14–01:19:40",
+          "segmentRange": [
+            2410,
+            2457
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento (UE) 2025/2600 sobre medidas de emergencia",
+          "url": "https://eur-lex.europa.eu/eli/reg/2025/2600/oj/eng"
+        }
+      ]
+    },
+    {
+      "id": "idea-0977",
+      "title": "Jurisdicción sobre datos y dependencia de un proveedor tecnológico",
+      "statement": "La conversación extiende la preocupación por proveedores extranjeros a servidores y servicios de datos. Para comprobarla hay que distinguir ubicación, jurisdicción, acceso administrativo, subcontratación y posibilidades de migración.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:22:32–01:24:30",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué escenario permite verificar quién puede acceder a los datos y con qué autorización?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:22:32–01:24:30",
+          "segmentRange": [
+            2550,
+            2612
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0978",
+      "title": "Dependencia distinta en extracción, transformación y componentes",
+      "statement": "La entrevista enlaza controles tecnológicos y minerales críticos. En una cadena de suministro conviene medir por separado la extracción, el refinado y la fabricación, además del tiempo necesario para cambiar de proveedor.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:28:25–01:30:44",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fase concentra capacidad y qué alternativa es viable en el plazo evaluado?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:28:25–01:30:44",
+          "segmentRange": [
+            2738,
+            2815
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0979",
+      "title": "Moneda de financiación, intermediación bancaria y líneas de liquidez",
+      "statement": "La entrevista usa Credit Suisse para hablar de financiación en dólares. Resulta posible distinguir crédito de bancos comerciales, líneas de liquidación entre bancos centrales y medidas específicas de asistencia de emergencia.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:34:53–01:36:29",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué institución tenía la obligación de entregar dólares y a qué contraparte se dirigía cada operación?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:34:53–01:36:29",
+          "segmentRange": [
+            2950,
+            3000
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "FINMA · informe sobre la crisis de Credit Suisse",
+          "url": "https://www.finma.ch/en/news/2023/12/20231219-mm-cs-bericht/"
+        },
+        {
+          "label": "Reserva Federal · líneas de intercambio de liquidez entre bancos centrales",
+          "url": "https://www.federalreserve.gov/monetarypolicy/central-bank-liquidity-swaps.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0980",
+      "title": "Pérdida de valor de activos y salida de depósitos",
+      "statement": "El diálogo relaciona alzas de tipos, pérdidas en cartera y retiradas. Para evaluar una crisis bancaria conviene separar valoración, liquidez inmediata, estructura de depósitos y capital.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:36:49–01:38:03",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué shock dejó de financiarse con activos líquidos y cuándo afectó al capital regulatorio?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:36:49–01:38:03",
+          "segmentRange": [
+            3011,
+            3051
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0981",
+      "title": "Vinculación de transacciones y credenciales de identidad",
+      "statement": "La entrevista plantea riesgos derivados de unir datos de pago e identidad. Una evaluación técnica necesita saber qué campos se observan, quién puede combinarlos y con qué finalidad autorizada.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:38:10–01:40:02",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué entidad puede reconstruir el perfil y qué registros de acceso permiten comprobar el uso efectivo?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:38:10–01:40:02",
+          "segmentRange": [
+            3055,
+            3112
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0982",
+      "title": "Refinanciación soberana y condiciones de asistencia",
+      "statement": "Ramírez aplica el concepto de deudocracia a Grecia. El mecanismo propuesto puede estudiarse distinguiendo vencimientos, fuentes de financiación, compromisos formales de política y resultados económicos.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:43:43–01:45:54",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condición exigía cada desembolso y qué alternativas estaban disponibles cuando vencían las obligaciones?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:43:43–01:45:54",
+          "segmentRange": [
+            3226,
+            3295
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Mecanismo Europeo de Estabilidad · asistencia financiera a Grecia",
+          "url": "https://www.esm.europa.eu/assistance/greece"
+        }
+      ]
+    },
+    {
+      "id": "idea-0983",
+      "title": "Política monetaria común y responsabilidades fiscales nacionales",
+      "statement": "El entrevistado atribuye a la moneda única cambios en el margen de actuación fiscal. El contraste puede distinguir el tipo de interés común, el coste efectivo de financiación de cada país y las reglas aplicables a sus presupuestos.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:45:57–01:47:43",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué restricción procede de las reglas fiscales y qué parte se observa en las condiciones de financiación?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:45:57–01:47:43",
+          "segmentRange": [
+            3298,
+            3356
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0984",
+      "title": "Asistencia de liquidez y compras de activos con objetivos distintos",
+      "statement": "El episodio presenta al banco central como proveedor de respaldo a bancos, Estados y empresas. Conviene distinguir las operaciones de liquidez, los programas de compra en el mercado y su objetivo de política monetaria.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:48:24–01:49:47",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué activo, contraparte, mercado y objetivo tenía el programa examinado?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:48:24–01:49:47",
+          "segmentRange": [
+            3377,
+            3421
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco Central Europeo · programas de compra de activos",
+          "url": "https://www.ecb.europa.eu/mopo/implement/app/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-0985",
+      "title": "Cooperación entre bancos centrales y atribución de autoridad",
+      "statement": "El entrevistado presenta al Banco de Pagos Internacionales como coordinador de la política monetaria. Los documentos institucionales permiten identificar qué tareas son de cooperación y qué decisiones adopta cada banco bajo su propio mandato.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:51:03–01:52:57",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto identificable tendría que existir para que una recomendación se convirtiera en una obligación?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:51:03–01:52:57",
+          "segmentRange": [
+            3463,
+            3519
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Pagos Internacionales · mandato institucional",
+          "url": "https://www.bis.org/about"
+        }
+      ]
+    },
+    {
+      "id": "idea-0986",
+      "title": "Trazabilidad de aportaciones a un proyecto regulatorio",
+      "statement": "La entrevista sostiene que grupos privados influyen en la redacción de normas europeas. La atribución puede estudiarse siguiendo las consultas, las versiones públicas, las enmiendas y los votos.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:58:42–01:59:48",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué propuesta concreta de un participante aparece en el texto y cuándo entró en el procedimiento?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "01:58:42–01:59:48",
+          "segmentRange": [
+            3710,
+            3744
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0987",
+      "title": "Crédito barato, asignación de inversión y productividad",
+      "statement": "Ramírez vincula el abaratamiento del crédito y la refinanciación con estancamiento productivo. Para probarlo interesa observar qué sectores recibieron fondos, qué inversiones realizaron y cómo evolucionaron su productividad y competencia.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "02:00:25–02:02:19",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio en composición sectorial permite distinguir un auge de crédito de un incremento productivo sostenible?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "02:00:25–02:02:19",
+          "segmentRange": [
+            3764,
+            3826
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0988",
+      "title": "Adhesión europea y distribución de fondos agrícolas y de cohesión",
+      "statement": "El episodio anticipa efectos distributivos si Ucrania ingresa en la Unión Europea. Su magnitud depende de las reglas de adhesión, los periodos transitorios y el presupuesto que finalmente se acuerde.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "02:06:59–02:09:03",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué distribución cambiaría bajo cada regla y de qué calendario depende ese cambio?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "02:06:59–02:09:03",
+          "segmentRange": [
+            3978,
+            4045
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de la Unión Europea · procedimiento de ampliación",
+          "url": "https://www.consilium.europa.eu/en/policies/how-enlargement-works/"
+        }
+      ]
+    },
+    {
+      "id": "idea-0989",
+      "title": "Robustez de decisiones con escenarios alternativos",
+      "statement": "El diálogo termina proponiendo prepararse para cambios aunque sus autores y fechas sean inciertos. El análisis de escenarios puede identificar decisiones que siguen funcionando bajo varios resultados y señales que justificarían revisarlas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F23",
+        "title": "El PODER REAL que CONTROLA la UNIÓN EUROPEA desde las SOMBRAS | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "02:09:08–02:10:29",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión se mantiene bajo dos escenarios opuestos y cuál depende de acertar un pronóstico?",
+      "evidence": [
+        {
+          "sourceId": "F23",
+          "anchor": "02:09:08–02:10:29",
+          "segmentRange": [
+            4049,
+            4089
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
           "role": "atribucion_textual",
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
@@ -63898,6 +65220,321 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El vínculo con financiadores puede estudiarse con trazabilidad documental antes de atribuir influencia.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1773",
+      "from": "idea-0955",
+      "to": "idea-0912",
+      "kind": "precisa",
+      "note": "El procedimiento de adopción de sanciones y el control de una inclusión individual responden a preguntas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1774",
+      "from": "idea-0956",
+      "to": "idea-0897",
+      "kind": "precisa",
+      "note": "Las semejanzas retrospectivas ganan valor si permiten formular predicciones comprobables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1775",
+      "from": "idea-0957",
+      "to": "idea-0913",
+      "kind": "relaciona",
+      "note": "La conmemoración es un objeto de estudio distinto de la negociación original.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1776",
+      "from": "idea-0958",
+      "to": "idea-0913",
+      "kind": "precisa",
+      "note": "Las redes de contactos pueden analizarse por los mecanismos verificables de influencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1777",
+      "from": "idea-0959",
+      "to": "idea-0957",
+      "kind": "relaciona",
+      "note": "El estudio de las competencias contrasta lo que cuenta la memoria institucional con el texto de cada etapa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1778",
+      "from": "idea-0960",
+      "to": "idea-0959",
+      "kind": "precisa",
+      "note": "Una cronología explícita distingue instrumentos con fechas y objetivos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1779",
+      "from": "idea-0961",
+      "to": "idea-0960",
+      "kind": "relaciona",
+      "note": "Conviene distinguir las condiciones de la ayuda de las reglas que luego rigieron el comercio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1780",
+      "from": "idea-0962",
+      "to": "idea-0957",
+      "kind": "precisa",
+      "note": "La cronología permite atribuir correctamente la producción y la difusión de cada relato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1781",
+      "from": "idea-0963",
+      "to": "idea-0958",
+      "kind": "precisa",
+      "note": "La atribución de un encargo requiere un rastro documental de su ejecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1782",
+      "from": "idea-0964",
+      "to": "idea-0957",
+      "kind": "ejemplifica",
+      "note": "Una publicación con archivo disponible permite estudiar la formación de la memoria institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1783",
+      "from": "idea-0965",
+      "to": "idea-0925",
+      "kind": "relaciona",
+      "note": "Las compras públicas ofrecen un ámbito observable para estudiar la advertencia general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1784",
+      "from": "idea-0966",
+      "to": "idea-0959",
+      "kind": "precisa",
+      "note": "La secuencia de tratados se puede evaluar por la distribución de atribuciones resultante.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1785",
+      "from": "idea-0967",
+      "to": "idea-0896",
+      "kind": "precisa",
+      "note": "La complementariedad económica necesita un vínculo efectivo además de la cercanía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1786",
+      "from": "idea-0968",
+      "to": "idea-0897",
+      "kind": "precisa",
+      "note": "El sentido del enunciado diplomático depende de su fecha, contexto y destinatario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1787",
+      "from": "idea-0969",
+      "to": "idea-0958",
+      "kind": "relaciona",
+      "note": "La documentación distingue posiciones, mandatos y transacciones efectivamente realizadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1788",
+      "from": "idea-0970",
+      "to": "idea-0968",
+      "kind": "relaciona",
+      "note": "La interpretación de una conversación depende del acto formal que pueda acreditarse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1789",
+      "from": "idea-0971",
+      "to": "idea-0897",
+      "kind": "precisa",
+      "note": "La secuencia temporal permite comprobar el mecanismo propuesto junto con los documentos contemporáneos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1790",
+      "from": "idea-0972",
+      "to": "idea-0971",
+      "kind": "matiza",
+      "note": "La explicación de una escalada y la evaluación jurídica de un acto cumplen funciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1791",
+      "from": "idea-0973",
+      "to": "idea-0842",
+      "kind": "relaciona",
+      "note": "La identificación del instrumento permite evaluar sus efectos en financiación y riesgo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1792",
+      "from": "idea-0974",
+      "to": "idea-0963",
+      "kind": "relaciona",
+      "note": "La atribución de un efecto va más allá de identificar al autor de un relato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1793",
+      "from": "idea-0975",
+      "to": "idea-0966",
+      "kind": "precisa",
+      "note": "Las reglas de oposición son una dimensión concreta de la distribución de poder.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1794",
+      "from": "idea-0976",
+      "to": "idea-0912",
+      "kind": "matiza",
+      "note": "Las normas sobre sanciones y medidas económicas de emergencia deben identificarse para cada acto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1795",
+      "from": "idea-0977",
+      "to": "idea-0903",
+      "kind": "precisa",
+      "note": "Contratos de infraestructura y servicios en la nube permiten aplicar la misma pregunta en ámbitos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1796",
+      "from": "idea-0978",
+      "to": "idea-0908",
+      "kind": "precisa",
+      "note": "Descomponer la cadena permite identificar la dependencia con menores opciones de sustitución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1797",
+      "from": "idea-0979",
+      "to": "idea-0930",
+      "kind": "relaciona",
+      "note": "La identidad del emisor o la contraparte determina qué obligación soporta cada entidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1798",
+      "from": "idea-0980",
+      "to": "idea-0979",
+      "kind": "precisa",
+      "note": "Las líneas de asistencia y la exposición del balance explican dimensiones distintas del problema.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1799",
+      "from": "idea-0981",
+      "to": "idea-0977",
+      "kind": "precisa",
+      "note": "El control de identidad requiere delimitar campos accesibles además de jurisdicción y proveedor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1800",
+      "from": "idea-0982",
+      "to": "idea-0979",
+      "kind": "relaciona",
+      "note": "La asistencia soberana y la liquidez bancaria implican contrapartes y condiciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1801",
+      "from": "idea-0983",
+      "to": "idea-0982",
+      "kind": "precisa",
+      "note": "El marco fiscal condiciona cómo puede reaccionar un Estado ante sus vencimientos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1802",
+      "from": "idea-0984",
+      "to": "idea-0842",
+      "kind": "precisa",
+      "note": "La calificación de la operación permite evaluar qué riesgo se adquirió y quién accedió a ella.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1803",
+      "from": "idea-0985",
+      "to": "idea-0979",
+      "kind": "relaciona",
+      "note": "La cooperación mediante líneas de liquidez puede examinarse sin atribuir poderes más amplios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1804",
+      "from": "idea-0986",
+      "to": "idea-0963",
+      "kind": "precisa",
+      "note": "La comparación de borradores permite examinar autoría e influencia en procedimientos actuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1805",
+      "from": "idea-0987",
+      "to": "idea-0983",
+      "kind": "precisa",
+      "note": "Los tipos se transmiten de forma diferente según la estructura de financiación de cada sector.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1806",
+      "from": "idea-0988",
+      "to": "idea-0959",
+      "kind": "ejemplifica",
+      "note": "Una ampliación futura añade decisiones sobre competencias y financiación que deben rastrearse en el texto aprobado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1807",
+      "from": "idea-0989",
+      "to": "idea-0956",
+      "kind": "matiza",
+      "note": "La preparación ante incertidumbre puede evaluarse aunque un pronóstico concreto falle.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -65342,6 +66979,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 616 de 616 segmentos hasta 00:21:07. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F23": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "9ca1441ff0fa83a9f8aa26b1cf9168efd32156c516db389192f37bcaf604928d",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 4123,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "9e07eef4894c38f16d0b74e3969c311d267764142d1831b9aa38de70669e5fd8",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Introducción, sanciones individuales, patrones históricos, Monnet, memoria institucional e integración por sectores."
+        },
+        {
+          "start": 600,
+          "end": 1250,
+          "sha256": "89c68657f0a5fe5bd2e256240d0a05047240f6968b31d2cc722ea214d088f4ac",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Financiación, planes Dawes y Marshall, Guerra Fría cultural, declaración Schuman, borradores y complejo militar-industrial."
+        },
+        {
+          "start": 1250,
+          "end": 1900,
+          "sha256": "0c883384afcc948a6e688382142665db922703935b8a04900eb2310fa317f799",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Modelos institucionales, reunificación alemana, transición económica rusa, alianzas y percepción de amenazas."
+        },
+        {
+          "start": 1900,
+          "end": 2500,
+          "sha256": "d13339eecf8f6dc99b4545feaa0ef626b41bbc98863b7dc959556b67dff9ff7f",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Criterios jurídicos en conflictos, atribuciones y pruebas, préstamos para Ucrania, control democrático y medidas de emergencia."
+        },
+        {
+          "start": 2500,
+          "end": 3050,
+          "sha256": "aa197701d98404b2e26318550af7d69a09931a45f230f57c856311a23f3af495",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Autonomía tecnológica, comercio, minerales críticos, monedas estables, financiación en dólares y liquidez bancaria."
+        },
+        {
+          "start": 3050,
+          "end": 3600,
+          "sha256": "f6e94a74d5a33b1fe30b4968d3077e4249db167592328c4d11d768b0e0fbd5f0",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Datos de transacciones, refinanciación soberana, moneda común, compras de activos, unión bancaria y cooperación institucional."
+        },
+        {
+          "start": 3600,
+          "end": 4123,
+          "sha256": "166f84d80a36130c6dda774ba000eaa6808fc3585ce91c5d45c3c18b818b03e6",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Atribución de influencia en nombramientos y regulación, productividad, ampliación europea, escenarios y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 4123 de 4123 segmentos hasta 02:11:26. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
