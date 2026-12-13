@@ -65793,6 +65793,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El Critias vuelve a situar la guerra nueve mil años antes dentro del relato y atribuye el hundimiento a terremotos."
+        },
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [10830, 11235)",
+          "characterRange": [
+            10830,
+            11235
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La síntesis sitúa en Timeo 25c–d el hundimiento y lo distingue de la datación de un fenómeno externo."
         }
       ],
       "documentaryReferences": [
@@ -75926,6 +75939,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El comienzo del relato atlante del Critias ofrece una explicación interna de traducción y conservación de los nombres."
+        },
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [190, 547)",
+          "characterRange": [
+            190,
+            547
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La primera respuesta presenta la cadena narrativa de Sais a Critias a través de Solón."
         }
       ],
       "documentaryReferences": [
@@ -80822,6 +80848,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [11501, 11907)",
+          "characterRange": [
+            11501,
+            11907
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación resume el trazado concéntrico y las obras de acceso en la ciudad narrada."
         }
       ],
       "documentaryReferences": [
@@ -80898,6 +80937,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [11908, 12064)",
+          "characterRange": [
+            11908,
+            12064
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La síntesis remite a la sección del Critias sobre leyes, diez reyes y ritual de juramento."
         }
       ],
       "documentaryReferences": [
@@ -80978,6 +81030,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [12066, 12360)",
+          "characterRange": [
+            12066,
+            12360
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La última respuesta identifica la interrupción de la narración al comenzar la intervención de Zeus."
         }
       ],
       "documentaryReferences": [
@@ -80988,6 +81053,528 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury con numeración de Stephanus",
           "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1809",
+      "title": "Grado de precisión al fechar los diálogos atlantes",
+      "statement": "La conversación aproxima el Timeo y el Critias al año 360 a. C. La comparación estilística y otros testimonios sostienen una datación relativa debatida, con menor resolución que un año determinado.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [51, 172)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se podría apoyar mediante estilometría y qué evidencia independiente restringiría una fecha absoluta?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [51, 172)",
+          "characterRange": [
+            51,
+            172
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · datación y composición del Timeo",
+          "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · Platón, corpus y cronología",
+          "url": "https://plato.stanford.edu/archives/spr2022/entries/plato/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1810",
+      "title": "Traslado indebido del desenlace entre el Timeo y el Critias",
+      "statement": "Una respuesta de Gemini atribuye al Critias la escena que narra el hundimiento, mientras que la respuesta posterior la localiza en Timeo 25c–d. El Critias conservado se interrumpe cuando Zeus va a hablar.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [965, 1468)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirmaciones sobre la destrucción se pueden localizar en cada diálogo y qué queda sin narrar?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [965, 1468)",
+          "characterRange": [
+            965,
+            1468
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1811",
+      "title": "Función política del relato atlante y existencia de un referente",
+      "statement": "La conversación resume la lectura moral del contraste entre Atenas y Atlántida. Esa función puede estudiarse en la construcción del relato, mientras que identificar un referente histórico necesitaría evidencia independiente.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [1470, 1766)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos sostienen la lectura política y qué evidencia nueva haría falta para una hipótesis histórica?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [1470, 1766)",
+          "characterRange": [
+            1470,
+            1766
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · función de los mitos en los diálogos de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-myths/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1812",
+      "title": "Inventario transmitido y corpus de atribución platónica",
+      "statement": "La conversación intenta enumerar todas las obras de Platón. Diógenes Laercio documenta nueve tetralogías en la tradición de Trasilo y conserva otros agrupamientos. El alcance de un listado depende de qué obras, cartas y apócrifos se incluyan.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [2014, 2495)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué criterio de inclusión permite distinguir títulos transmitidos, obras defendidas como auténticas y comparaciones modernas?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [2014, 2495)",
+          "characterRange": [
+            2014,
+            2495
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Diógenes Laercio, libro III, §§57–62, catálogo atribuido a Trasilo",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0004.tlg001.perseus-eng2%3A3.1/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · Platón, corpus y cronología",
+          "url": "https://plato.stanford.edu/archives/spr2022/entries/plato/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1813",
+      "title": "Periodización de los diálogos como hipótesis de lectura",
+      "statement": "La división en cuatro etapas y fechas de la conversación es un esquema editorial. Otras reconstrucciones utilizan tres grupos o explican diferencias doctrinales sin adoptar una evolución lineal.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [2497, 4448)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Se sostienen los grupos cuando se comparan por estilo, cronología relativa y contenidos de forma independiente?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [2497, 4448)",
+          "characterRange": [
+            2497,
+            4448
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · Platón, corpus y cronología",
+          "url": "https://plato.stanford.edu/archives/spr2022/entries/plato/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · metafísica y epistemología de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1814",
+      "title": "Autoría discutida y empleo histórico de la Carta VII",
+      "statement": "La conversación presenta su autenticidad como posición mayoritaria. La autoría sigue discutida y cambia el valor que cabe atribuir a la carta como testimonio autobiográfico de Platón sobre Sicilia.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [4451, 4660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información histórica puede contrastarse sin asumir de entrada que Platón fue su autor?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [4451, 4660)",
+          "characterRange": [
+            4451,
+            4660
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · Arquitas y problemas de autoría de la Carta VII",
+          "url": "https://plato.stanford.edu/entries/archytas/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1815",
+      "title": "Título personal y función dramática del personaje",
+      "statement": "La conversación presenta el nombre del título como indicación del interlocutor principal de Sócrates. El Filebo ofrece un caso donde el personaje da nombre al diálogo y Protarco sostiene gran parte de la discusión.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [5018, 6260)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué funciones puede señalar un título personal además de la intervención sostenida en el diálogo?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [5018, 6260)",
+          "characterRange": [
+            5018,
+            6260
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Filebo, traducción de Harold North Fowler",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg010.perseus-eng2%3A11/"
+        },
+        {
+          "label": "Perseus Digital Library · Diógenes Laercio, libro III, §§57–62, catálogo atribuido a Trasilo",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0004.tlg001.perseus-eng2%3A3.1/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1816",
+      "title": "Título temático, título alternativo y clasificación antigua",
+      "statement": "La conversación distingue nombres propios, situaciones y funciones. Diógenes Laercio transmite que Trasilo reunía un título personal y otro temático por obra. El dato histórico permite situar cuándo y cómo circulan distintas denominaciones.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [6287, 7490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué procede del título transmitido y qué es interpretación del género o del tema central?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [6287, 7490)",
+          "characterRange": [
+            6287,
+            7490
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Diógenes Laercio, libro III, §§57–62, catálogo atribuido a Trasilo",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0004.tlg001.perseus-eng2%3A3.1/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1817",
+      "title": "Ascenso, readaptación y regreso en la alegoría de la caverna",
+      "statement": "La conversación localiza la alegoría en República VII, 514a–517c. La secuencia incluye la dificultad de habituarse a la luz y el regreso, aspectos que amplían la lectura como tránsito entre niveles de conocimiento.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [8037, 8604)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué añaden la readaptación y el retorno a la relación entre educación y vida política?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [8037, 8604)",
+          "characterRange": [
+            8037,
+            8604
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ad Fontes Library · República, texto griego y traducción de Paul Shorey",
+          "url": "https://adfonteslibrary.org/work-plato-republic"
+        }
+      ]
+    },
+    {
+      "id": "idea-1818",
+      "title": "Sol y línea dividida como analogías con funciones distintas",
+      "statement": "El libro VI de la República vincula la visión y la inteligibilidad mediante el símil del sol. La línea dividida ordena relaciones entre tipos de objetos y estados cognitivos.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [8955, 9380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de la analogía del sol aparecen en la línea y qué clasificación añade esta?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [8955, 9380)",
+          "characterRange": [
+            8955,
+            9380
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ad Fontes Library · República, texto griego y traducción de Paul Shorey",
+          "url": "https://adfonteslibrary.org/work-plato-republic"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy · metafísica y epistemología de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1819",
+      "title": "Pasajes sobre las formas con preguntas filosóficas distintas",
+      "statement": "La conversación reúne reminiscencia del Fedón, belleza del Banquete y contemplación del Fedro. Cada pasaje aborda una cuestión propia y la coincidencia temática requiere comprobar cómo se articulan.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [9397, 10114)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué distinción se conserva al cotejar las funciones de las formas en argumentos sobre aprender, amar y conocer?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [9397, 10114)",
+          "characterRange": [
+            9397,
+            10114
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · metafísica y epistemología de Platón",
+          "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1820",
+      "title": "Stephanus como localización reproducible entre ediciones",
+      "statement": "La conversación usa Stephanus para localizar el pasaje atlante. Timeo 21a–23c desarrolla la transmisión y los cataclismos, mientras la descripción explícita de la isla como potencia se encuentra hacia 24e–25b.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [10653, 11268)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proposición corresponde a cada sección y cómo se verifica en otras ediciones sin confundir numeraciones?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [10653, 11268)",
+          "characterRange": [
+            10653,
+            11268
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Timeo, traducción de Robert Gregg Bury",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1821",
+      "title": "Correspondencias de traducción para los materiales de las murallas",
+      "statement": "La conversación ofrece nombres modernos para los metales de las murallas en el Critias. Comparar griego, traducciones y vocabulario antiguo es necesario antes de inferir composiciones o identificar el oricalco con un material moderno.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F49",
+        "title": "Platón y el Mito de la Atlántida",
+        "author": "Gemini · conversación en NotebookLM",
+        "location": "Conversación recuperada, caracteres UTF-16 [11501, 11907)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué términos aparecen en Critias 116b–c y qué divergencias introducen sus traducciones?",
+      "evidence": [
+        {
+          "sourceId": "F49",
+          "anchor": "Conversación recuperada, caracteres UTF-16 [11501, 11907)",
+          "characterRange": [
+            11501,
+            11907
+          ],
+          "speaker": "Gemini · conversación en NotebookLM",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
         }
       ]
     }
@@ -105058,6 +105645,123 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La comparación verifica hasta dónde se cumplen los anuncios narrativos.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2627",
+      "from": "idea-1809",
+      "to": "idea-1743",
+      "kind": "precisa",
+      "note": "Una cronología relativa y una fecha absoluta requieren pruebas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2628",
+      "from": "idea-1810",
+      "to": "idea-1808",
+      "kind": "permite_contrastar",
+      "note": "El estado transmitido de ambos diálogos permite resolver un error de localización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2629",
+      "from": "idea-1811",
+      "to": "idea-1750",
+      "kind": "relaciona",
+      "note": "La petición de Sócrates aporta un motivo explícito para narrar una ciudad ideal en acción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2630",
+      "from": "idea-1812",
+      "to": "idea-1809",
+      "kind": "relaciona",
+      "note": "Ordenar por fecha presupone decidir qué obras forman parte del inventario considerado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2631",
+      "from": "idea-1813",
+      "to": "idea-1812",
+      "kind": "precisa",
+      "note": "Un inventario transmite obras, mientras una periodización propone relaciones entre ellas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2632",
+      "from": "idea-1814",
+      "to": "idea-1812",
+      "kind": "ejemplifica",
+      "note": "Un texto transmitido puede tener atribución y valor documental controvertidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2633",
+      "from": "idea-1815",
+      "to": "idea-1705",
+      "kind": "permite_contrastar",
+      "note": "El relevo entre Filebo y Protarco ofrece una excepción observable a la regla general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2634",
+      "from": "idea-1816",
+      "to": "idea-1815",
+      "kind": "precisa",
+      "note": "Las denominaciones pueden describir un personaje, una institución o el asunto del diálogo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2635",
+      "from": "idea-1817",
+      "to": "idea-1750",
+      "kind": "relaciona",
+      "note": "El conocimiento filosófico plantea la pregunta por su aplicación dentro de la ciudad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2636",
+      "from": "idea-1818",
+      "to": "idea-1817",
+      "kind": "presupone",
+      "note": "El comienzo del libro VII retoma las relaciones con la luz presentadas en el libro VI.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2637",
+      "from": "idea-1819",
+      "to": "idea-1818",
+      "kind": "matiza",
+      "note": "El mapa de pasajes distingue motivos comunes de la función argumental de cada pasaje.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2638",
+      "from": "idea-1820",
+      "to": "idea-1810",
+      "kind": "precisa",
+      "note": "Delimitar pasajes permite comprobar las dos atribuciones sobre el desenlace.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2639",
+      "from": "idea-1821",
+      "to": "idea-1802",
+      "kind": "relaciona",
+      "note": "Una denominación traducida conserva una mediación que conviene documentar al hacer una identificación material.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -108302,6 +109006,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 504.912 caracteres UTF-16 del OCR institucional de Diálogos VI, Gredos (1992, primera reimpresión de 1997), con 296 páginas y las pp. 280–281 presentes. Las fichas distinguen diálogos e introducciones. Los rangos empiezan en el archivo OCR, que conserva saltos de página. El cotejo visual con el PDF completo queda pendiente. El Critias termina en la interrupción del relato transmitido."
+    },
+    "F49": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "7c927c6032364b8367da705789529c237fc497cc45a644e8a2ef6a2c76d0261b",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 12554,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 2014,
+          "sha256": "2272ce60791bb1f7d347781b2c38e73a22fd1da78e147bafe54d17f5dcfdb28d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Diálogos donde aparece la Atlántida, atribución del hundimiento y función del relato."
+        },
+        {
+          "start": 2014,
+          "end": 4930,
+          "sha256": "fc2dc1c98eab02331f5a781fff8a28b9a068c9b38b560322091e31af7fa59e75",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Lista de obras, propuesta de periodización y autoría discutida de textos transmitidos."
+        },
+        {
+          "start": 4930,
+          "end": 7771,
+          "sha256": "e7c1e8a2811cfa1c2522cce8f083f23b27ec3ce2bd9a23b688a3927731c2d84f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Títulos personales, temáticos y por función, con antecedentes del catálogo antiguo."
+        },
+        {
+          "start": 7771,
+          "end": 10280,
+          "sha256": "010eea8ad3accebdba246aed10d2451b92ffa52898693b446c1f3d153853b6e7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Caverna, sol, línea dividida y naturaleza de las formas en varios diálogos."
+        },
+        {
+          "start": 10280,
+          "end": 12554,
+          "sha256": "acc3cd6e0e70c83f602fab43dc03eb188e36d6d14c705339e553fc50ef0c25db",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Referencias Stephanus, orden narrativo, infraestructura, gobierno y cierre del Critias."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 12.554 caracteres UTF-16 de la conversación recuperada. Se distingue la síntesis generada de sus contrastes con los diálogos y las fuentes de historia de la filosofía."
     }
   }
 };
