@@ -14,6 +14,16 @@ assert(start>=0&&end>start,"No se encuentra el filtro de estudios");
 const runtime={cats:["Eras geológicas","Acontecimientos","Personajes","Historia bíblica","Filosofía","Pontífices","Actualidad","Cine","Literatura"],GEO:["Europa","Asia","África","América","Oceanía","Antártida","Mundial"]};
 vm.runInNewContext(timeline.slice(start,end)+"\nthis.validStudy=validStudy;",runtime);
 assert(feed.items.every(e=>runtime.validStudy(e)),"El lector de producción rechaza estudios del catálogo");
+const bookContext={window:{}};
+vm.runInNewContext(fs.readFileSync("la-telarana/fuentes-biblioteca.js","utf8"),bookContext);
+for(const book of bookContext.window.IdeaLabBibliography){
+ const event=book.timeline;
+ assert(runtime.validStudy(event)&&event.c==="Literatura","Publicación bibliográfica inválida: "+book.id);
+ assert.equal(event.investigation.bookSourceId,book.id);
+ assert.equal(Math.floor(event.y),Number(event.investigation.date.slice(0,4)));
+ assert.equal(event.investigation.relatedTelarana[0],book.entityGraph.nodes[0].id);
+ if(event.canonicalEventId)assert(JSON.parse(fs.readFileSync("linea-historia/data.json","utf8")).items.some(row=>row.id===event.canonicalEventId));
+}
 assert(runtime.validStudy(feed.items.find(e=>e.id==='study-f33-sociedad-francfort-1810')),"F33 debe cargar en la cronología");
 const ancient=history.items.find(e=>e.id==="h-CA37");
 assert.equal(ancient.y,-12000,"El archivo histórico no se debe alterar");

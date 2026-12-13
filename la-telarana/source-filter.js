@@ -41,13 +41,14 @@ function sameOriginal(value,original){
  return String(value).split(/[?#]/)[0].replace(/\/$/,"")===String(original).split(/[?#]/)[0].replace(/\/$/,"");
 }
 
-function createTracker(sourceCatalog){
+function createTracker(sourceCatalog,bibliography){
  var publicSources=(sourceCatalog||[]).filter(function(s){return s&&Number.isInteger(s.order)&&s.order>=1&&s.order<=999})
   .map(function(s){return {id:"f"+s.order,order:s.order,title:String(s.title||"Fuente "+s.order),duplicateOf:s.duplicateOf||null,
    percent:Number.isFinite(s.percent)?s.percent:null,percentInherited:Boolean(s.percentInherited),progressV2:s.progressV2||null,
    sourceUrl:/^https?:\/\//i.test(s.sourceUrl||"")?s.sourceUrl:null,
    type:String(s.type||"Tipo por determinar"),creator:s.creator||null,
    participants:Array.isArray(s.participants)?s.participants.filter(function(p){return typeof p==="string"&&p.trim()}):[]}});
+ publicSources=publicSources.concat(bibliography||[]);
  var membership=new Map(),labels=new Map(),sourceMeta=new Map(),graphNodes=new Map();
  function section(key){
   if(!membership.has(key))membership.set(key,{nodes:new Set(),edges:new Set(),claims:new Set(),references:new Set()});
@@ -121,7 +122,7 @@ function createTracker(sourceCatalog){
   var entries=publicSources.map(function(s){
    var p=membership.get(s.id),count=p?p.nodes.size:0,relations=p?p.edges.size:0;
    var canonical=membership.get(s.duplicateOf?"f"+s.duplicateOf:s.id);
-   var progress=scoreProgress(s.progressV2,{nodes:canonical?canonical.nodes.size:0,edges:canonical?canonical.edges.size:0,claims:canonical?canonical.claims.size:0,references:canonical?canonical.references.size:0});
+   var progress=s.book?s.progress:scoreProgress(s.progressV2,{nodes:canonical?canonical.nodes.size:0,edges:canonical?canonical.edges.size:0,claims:canonical?canonical.claims.size:0,references:canonical?canonical.references.size:0});
    var meta=sourceMeta.get(s.id)||{creator:null,participants:[]};
    var people=Array.from(new Set(s.participants.concat(meta.participants)));
    var entities=new Set();
@@ -131,13 +132,13 @@ function createTracker(sourceCatalog){
     if(entityType(node)==="Fuente"&&sameOriginal(node.source,s.sourceUrl))return;
     entities.add(node.name);
    });
-   return {id:s.id,order:s.order,title:s.title,duplicateOf:s.duplicateOf,nodes:count,edges:relations,
+   return {id:s.id,order:s.order,book:s.book,title:s.title,duplicateOf:s.duplicateOf,nodes:count,edges:relations,
     available:count>0||relations>0,extra:false,percent:s.percent,progress:progress,editorialScore:progress?progress.score:s.percent,percentInherited:s.percentInherited,
     sourceUrl:s.sourceUrl,type:s.type,creator:s.creator||meta.creator||null,participants:people,
     entities:Array.from(entities).sort(function(a,b){return a.localeCompare(b,"es")})};
   });
   membership.forEach(function(p,id){
-   if(id.startsWith("f")&&/^f\d+$/.test(id))return;
+   if(/^f\d+$/.test(id)||publicSources.some(function(s){return s.id===id}))return;
    entries.push({id:id,order:null,title:labels.get(id)||id,duplicateOf:null,nodes:p.nodes.size,edges:p.edges.size,available:p.nodes.size>0||p.edges.size>0,extra:true,percent:null,percentInherited:false,sourceUrl:null,type:"Capa de contexto",creator:null,participants:[]});
   });
   return entries.sort(function(a,b){
@@ -168,7 +169,7 @@ function mount(opts){
  function isActive(id){return selected===null||selected.has(id)}
  function renderList(){
   var sources=engine.entries(),text=norm(search.value),filtered=sources.filter(function(s){
-   return !text||norm((s.order?"f"+s.order+" ":"")+s.title).includes(text)
+   return !text||norm([s.book?"Libro Biblioteca de Montecristo":s.order?"f"+s.order:"",s.title,s.creator].join(" ")).includes(text)
   });
   var loaded=available(),chosen=selected===null?loaded.length:loaded.filter(function(s){return selected.has(s.id)}).length;
   button.textContent=selected===null?"Fuentes · todas":"Fuentes · "+chosen+"/"+loaded.length;
@@ -180,7 +181,7 @@ function mount(opts){
    var label=document.createElement("label");label.className="source-filter-row"+(source.available?"":" unavailable");
    var checkbox=document.createElement("input");checkbox.type="checkbox";checkbox.value=source.id;
    checkbox.checked=source.available&&isActive(source.id);checkbox.disabled=!source.available;
-   checkbox.setAttribute("aria-label",(source.order?"Fuente "+source.order:"Contexto")+": "+source.title);
+   checkbox.setAttribute("aria-label",(source.book?"Libro":source.order?"Fuente "+source.order:"Contexto")+": "+source.title);
    checkbox.addEventListener("change",function(){
     if(selected===null)selected=new Set(available().map(function(x){return x.id}));
     if(this.checked)selected.add(source.id);else selected.delete(source.id);
@@ -190,7 +191,7 @@ function mount(opts){
    });
    var caption=document.createElement("span");caption.className="source-filter-description";
    var titleLine=document.createElement("div");titleLine.className="source-filter-title-line";
-   var title=document.createElement("strong");title.textContent=(source.order?"F"+String(source.order).padStart(2,"0")+" · ":"")+source.title;
+   var title=document.createElement("strong");title.textContent=(source.book?"Libro · ":source.order?"F"+String(source.order).padStart(2,"0")+" · ":"")+source.title;
    var percent=document.createElement("span");percent.className="source-filter-percent";
    percent.textContent=Number.isFinite(source.progress?.textCoverage)?source.progress.textCoverage+" % analizado":"Sin medir";
    percent.title="Cobertura textual medida. No indica veracidad ni cierre audiovisual.";

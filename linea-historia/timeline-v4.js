@@ -93,7 +93,7 @@ function valid(d){
 }
 function validStudy(d){
  var info=d&&d.investigation||{};
- return !!(valid(d)&&/^study-(?:v\d+|vf\d+|f\d+|twp253)-[a-z0-9-]+$/.test(d.id||"")&&
+ return !!(valid(d)&&/^study-(?:v\d+|vf\d+|f\d+|twp253|libro)-[a-z0-9-]+$/.test(d.id||"")&&
   (info.status==="hecho_documentado"||(info.status==="hecho_documentado_por_prensa"&&info.sourceOrder===6))&&((/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(info.date||"")&&info.datePrecision!=="año_ac")||
    (info.datePrecision==="año_ac"&&/^[1-9]\d{0,3} a\. C\.$/.test(info.date||"")&&Number.parseInt(info.date,10)===-Number(d.y)))&&
   info.confirmedBy&&String(info.confirmedBy.url||"").startsWith("https://")&&
@@ -858,7 +858,7 @@ function studyDate(date,precision){
 function showStudyNote(d){
  stopWikiRequest();
  var info=d.investigation||{},root=$("note-body");
- $("note-kicker").textContent="Estudio documental · IDEA LAB";
+ $("note-kicker").textContent=info.bookSourceId?"Biblioteca de Montecristo · Publicación":"Estudio documental · IDEA LAB";
  $("note-title").textContent=displayName(d);
  root.replaceChildren();
  root.append(el("div",studyDate(info.date,info.datePrecision),"note-date"));
@@ -871,17 +871,18 @@ function showStudyNote(d){
  if(info.confirmedBy&&info.confirmedBy.url)documentedLink(proof,info.confirmedBy.url,info.confirmedBy.label||"Consultar fuente de contraste");
  root.append(proof);
  root.append(el("h3","Referencia en La Telaraña","wiki-section-title"));
- root.append(el("p",info.sourceOrder?("Estudio de la fuente "+info.sourceOrder+". El testimonio no sustituye a la documentación del hecho."):("Estudio complementario de La Telaraña. Numeración pendiente de reconciliar con el catálogo; el episodio no sustituye a las pruebas históricas."),"source-note"));
+ if(!info.bookSourceId)root.append(el("p",info.sourceOrder?("Estudio de la fuente "+info.sourceOrder+". El testimonio no sustituye a la documentación del hecho."):("Estudio complementario de La Telaraña. Numeración pendiente de reconciliar con el catálogo; el episodio no sustituye a las pruebas históricas."),"source-note"));
  var contextual=el("div",null,"research-sources");
- if(info.sourceUrl)documentedLink(contextual,info.sourceUrl,"Consultar el episodio");
+ if(info.sourceUrl)documentedLink(contextual,info.sourceUrl,info.bookSourceId?"Abrir ficha en la Biblioteca":"Consultar el episodio");
  if(Array.isArray(info.additionalSources))info.additionalSources.forEach(function(extra){
   if(!extra||!extra.url)return;
   documentedLink(contextual,extra.url,extra.title||"Consultar otra fuente");
   if(extra.note)contextual.append(el("p",String(extra.note).slice(0,600),"research-limits"));
  });
  if(Array.isArray(info.relatedTelarana)&&info.relatedTelarana.length){
-  documentedLink(contextual,"https://idealab2026.github.io/la-telarana/?entidad="+encodeURIComponent(info.relatedTelarana[0]),"Ver protagonista y relaciones en La Telaraña");
+  documentedLink(contextual,"https://idealab2026.github.io/la-telarana/?entidad="+encodeURIComponent(info.relatedTelarana[0]),info.bookSourceId?"Ver la obra en la red de entidades":"Ver protagonista y relaciones en La Telaraña");
  }
+ if(info.bookSourceId)documentedLink(contextual,"https://idealab2026.github.io/la-telarana/ideas/?fuente="+encodeURIComponent(info.bookSourceId),"Ver ideas de esta obra");
  root.append(contextual);
  if(info.methodologicalLimits){
   root.append(el("h3","Límites de la evidencia","wiki-section-title"));
@@ -1630,7 +1631,7 @@ function init(){
   worldGeo=results[3]&&Array.isArray(results[3].features)?results[3]:{features:[]};
   populateCountrySelect();
   var historical=Array.isArray(results[0].items)?results[0].items.filter(valid).map(correctKnownHistorical):[];
-  var additional=Array.isArray(results[1].items)?results[1].items:[];
+  var additional=(Array.isArray(results[1].items)?results[1].items:[]).concat((window.IdeaLabBibliography||[]).map(function(book){return book.timeline}));
   var seenIds=new Set(historical.map(function(d){return d.id}));
   function keyFor(d){
    return String(d.t||"").toLocaleLowerCase("es").normalize("NFD")
@@ -1641,10 +1642,15 @@ function init(){
   var studyAliases=new Map();
   additional.forEach(function(d){
    if(!validStudy(d)||seenIds.has(d.id))return;
-   var canonical=studyCanonicalIds[d.id];
+   var canonical=studyCanonicalIds[d.id]||d.canonicalEventId;
    if(canonical&&seenIds.has(canonical)){
     var index=historical.findIndex(function(item){return item.id===canonical});
     historical[index]=mergeCanonicalStudy(historical[index],d);
+    if(d.duplicateEventIds?.length)historical=historical.filter(function(item){
+     if(item.id===canonical||!d.duplicateEventIds.includes(item.id))return true;
+     studyAliases.set(item.id,canonical);
+     return false;
+    });
     studyAliases.set(d.id,canonical);return;
    }
    var key=keyFor(d);

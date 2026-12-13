@@ -3,11 +3,12 @@
 "use strict";
 function norm(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
 function score(s){var v=s.progress?.textCoverage;return Number.isFinite(v)&&v>=0&&v<=100?v:null}
+function label(s){return s.book?"Libro":"F"+String(s.order).padStart(2,"0")}
 function rowsFor(sources,search,type,sort){
  var query=norm(search),shown=(sources||[]).filter(function(s){
   if(!s||s.extra)return false;
   if(type&&type!=="todas"&&s.type!==type)return false;
-  return !query||norm(["F"+String(s.order).padStart(2,"0"),s.title,s.type,s.creator,(s.participants||[]).join(" "),(s.entities||[]).join(" ")].join(" ")).includes(query);
+  return !query||norm([label(s),s.title,s.type,s.creator,(s.participants||[]).join(" "),(s.entities||[]).join(" "),s.book?"Biblioteca de Montecristo":""].join(" ")).includes(query);
  });
  return shown.slice().sort(function(a,b){
   if(sort==="percent-desc"||sort==="percent-asc"){
@@ -36,7 +37,7 @@ function renderEntities(source){
  cell.appendChild(preview);
  if(names.length>limit){
   var details=el("details","sources-entity-details");
-  var more=names.length-limit,sourceId="F"+String(source.order).padStart(2,"0");
+  var more=names.length-limit,sourceId=source.book?source.title:label(source);
   var summary=el("summary");
   function labelDisclosure(){
    summary.textContent=details.open?"Ocultar lista":"Ver "+more+" más";
@@ -69,7 +70,7 @@ function mount(opts){
   visible.forEach(function(s){
    var tr=el("tr");
    if(s.duplicateOf)tr.className="sources-is-duplicate";
-   tr.appendChild(el("td","sources-id","F"+String(s.order).padStart(2,"0")));
+   tr.appendChild(el("td","sources-id",label(s)));
    var name=el("td","sources-title-cell");
    var title=el("strong",null,s.title);name.appendChild(title);
    if(s.duplicateOf)name.appendChild(el("small","sources-duplicate","Duplicada de F"+String(s.duplicateOf).padStart(2,"0")));
@@ -82,7 +83,10 @@ function mount(opts){
     var bar=el("div","sources-progress-bar"),fill=el("span");
     fill.style.width=Math.min(100,Math.max(0,score(s)))+"%";bar.appendChild(fill);coverage.appendChild(bar);
    }else coverage.appendChild(el("strong","sources-unknown","Sin medir"));
-   if(s.progress){
+   if(s.book&&s.progress){
+    coverage.appendChild(el("small",null,s.progress.reviewedUnits+" / "+s.progress.totalUnits+" caracteres del texto disponible"));
+    if(s.progress.supplementalSections)coverage.appendChild(el("small",null,"Anexos OCR pendientes de revisión: "+s.progress.supplementalSections));
+   }else if(s.progress){
      var p=s.progress,b=p.parts;
      if(webText)coverage.appendChild(el("small",null,p.closed?"Web archivada · revisión editorial cerrada":"Web archivada · contraste pendiente"));
      else if(pdfText)coverage.appendChild(el("small",null,p.closed?"PDF archivado · revisión editorial cerrada":"PDF archivado · revisión editorial pendiente"));
@@ -104,7 +108,7 @@ function mount(opts){
    if(s.sourceUrl){
     var anchor=el("a","sources-open-link","Abrir ↗");
     anchor.href=s.sourceUrl;anchor.target="_blank";anchor.rel="noopener noreferrer";
-    anchor.setAttribute("aria-label","Abrir fuente original F"+String(s.order).padStart(2,"0"));
+    anchor.setAttribute("aria-label",s.book?"Abrir ficha de biblioteca: "+s.title:"Abrir fuente original "+label(s));
     linkCell.appendChild(anchor);
    }else linkCell.appendChild(el("span","sources-unknown","Sin URL pública"));
    tr.appendChild(linkCell);body.appendChild(tr);
