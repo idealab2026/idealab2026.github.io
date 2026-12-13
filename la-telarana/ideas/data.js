@@ -135186,6 +135186,837 @@ window.IDEALAB_IDEAS_GRAPH = {
         "location": "3. El problema de la contención",
         "exactQuote": false
       }
+    },
+    {
+      "id": "idea-3151",
+      "title": "DQN ilustra aprendizaje dentro de un entorno de prueba acotado",
+      "statement": "El ejemplo de Breakout ilustra que un sistema puede adquirir una estrategia eficaz a partir de la experiencia en el juego. La demostración mide comportamiento bajo reglas y objetivos bien delimitados.",
+      "domain": "Inteligencia artificial",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué propiedades de un juego facilitan medir el desempeño y cuáles faltan en el mundo real?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            108533,
+            108569
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ejemplo de Breakout ilustra que un sistema puede adquirir una estrategia eficaz a partir de la experiencia en el juego. La demostración mide comportamiento bajo reglas y objetivos bien delimitados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Nature · Mnih y colaboradores, 2015",
+          "url": "https://www.nature.com/articles/nature14236"
+        }
+      ]
+    },
+    {
+      "id": "idea-3152",
+      "title": "AlphaGo muestra que una estrategia puede resultar inesperada incluso para especialistas",
+      "statement": "Suleyman relata que una jugada poco convencional tuvo valor en una partida de go. La sorpresa para humanos puede motivar investigación adicional y no equivale por sí sola a conocimiento general.",
+      "domain": "Inteligencia artificial",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distinguiría un descubrimiento transferible de una ventaja en un juego específico?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            112123,
+            112163
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman relata que una jugada poco convencional tuvo valor en una partida de go. La sorpresa para humanos puede motivar investigación adicional y no equivale por sí sola a conocimiento general.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Google · informe de la serie en Seúl",
+          "url": "https://blog.google/innovation-and-ai/products/what-we-learned-in-seoul-with-alphago/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3153",
+      "title": "La mejora de AlexNet se mide en puntos de error top 5",
+      "statement": "El artículo de los investigadores recoge 15,3 % de error frente a 26,2 % del siguiente participante en 2012. La diferencia es de 10,9 puntos porcentuales en esa métrica de clasificación.",
+      "domain": "Inteligencia artificial",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué se evalúa en el concurso y qué discrepancias aparecen al cambiar la población de imágenes o la tarea?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            127318,
+            127374
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El artículo de los investigadores recoge 15,3 % de error frente a 26,2 % del siguiente participante en 2012. La diferencia es de 10,9 puntos porcentuales en esa métrica de clasificación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Krizhevsky, Sutskever y Hinton · datos de la competición ILSVRC-2012",
+          "url": "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-3154",
+      "title": "Los resultados en pruebas concretas miden competencias distintas",
+      "statement": "El capítulo pasa de juegos y visión a sistemas de lenguaje y escenarios más abiertos. La comparación entre esos resultados exige especificar tarea, entorno, métrica y grado de supervisión.",
+      "domain": "Inteligencia artificial",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo controlar que una prueba de referencia mide transferencia y no familiaridad con conjuntos de entrenamiento?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            167213,
+            167282
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo pasa de juegos y visión a sistemas de lenguaje y escenarios más abiertos. La comparación entre esos resultados exige especificar tarea, entorno, métrica y grado de supervisión.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3155",
+      "title": "La atención permite ponderar relaciones entre elementos del contexto",
+      "statement": "El capítulo usa el transformer para explicar cómo un modelo asigna pesos variables a relaciones entre componentes de la entrada, lo que facilita construir representaciones de contexto.",
+      "domain": "Inteligencia artificial",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se mide el uso del contexto sin confundir ponderación con comprensión fiable?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            137290,
+            137374
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo usa el transformer para explicar cómo un modelo asigna pesos variables a relaciones entre componentes de la entrada, lo que facilita construir representaciones de contexto.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Vaswani y colaboradores · Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        }
+      ]
+    },
+    {
+      "id": "idea-3156",
+      "title": "La hipótesis del escalado proyecta mejoras con más recursos",
+      "statement": "Suleyman presenta el aumento de datos, parámetros y cómputo como motor posible de rendimiento. Reconoce la incertidumbre de extrapolar de tendencias empíricas hacia capacidades generales.",
+      "domain": "Inteligencia artificial",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué tareas persisten las mejoras y cuándo aparecen rendimientos decrecientes, límites de datos o costes desproporcionados?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            148493,
+            148526
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman presenta el aumento de datos, parámetros y cómputo como motor posible de rendimiento. Reconoce la incertidumbre de extrapolar de tendencias empíricas hacia capacidades generales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3157",
+      "title": "La eficiencia puede ampliar el acceso sin aumentar el tamaño del modelo",
+      "statement": "El capítulo distingue el crecimiento de los proyectos de frontera de la reducción de recursos necesarios para un rendimiento comparable. El abaratamiento puede aumentar la difusión de modelos más pequeños.",
+      "domain": "Inteligencia artificial",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Hace falta comparar coste de entrenamiento, coste de uso y calidad para decidir qué sistema es más eficiente?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            152118,
+            152172
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo distingue el crecimiento de los proyectos de frontera de la reducción de recursos necesarios para un rendimiento comparable. El abaratamiento puede aumentar la difusión de modelos más pequeños.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3158",
+      "title": "Los modelos pueden reproducir y amplificar sesgos presentes en los datos",
+      "statement": "El pasaje vincula respuestas estereotipadas con los materiales de entrenamiento y las decisiones de ajuste. La magnitud del efecto depende de las tareas y de las evaluaciones realizadas.",
+      "domain": "Inteligencia artificial",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué pruebas evalúan diferencias perjudiciales entre grupos y qué cambios de diseño las reducen?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            156914,
+            156971
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El pasaje vincula respuestas estereotipadas con los materiales de entrenamiento y las decisiones de ajuste. La magnitud del efecto depende de las tareas y de las evaluaciones realizadas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3159",
+      "title": "La apariencia de conciencia puede influir en la relación con un sistema",
+      "statement": "La conversación de LaMDA motiva una distinción entre impresión del interlocutor y evidencia de conciencia. El autor considera relevante el efecto persuasivo aun con errores y contradicciones.",
+      "domain": "Inteligencia artificial",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo afecta el diseño conversacional a la atribución de agencia o de confianza por el usuario?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            163485,
+            163554
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La conversación de LaMDA motiva una distinción entre impresión del interlocutor y evidencia de conciencia. El autor considera relevante el efecto persuasivo aun con errores y contradicciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3160",
+      "title": "La competencia especializada deja abierta la transferencia entre dominios",
+      "statement": "El capítulo registra críticas sobre explicación y transferencia. La capacidad demostrada en un entorno delimitado requiere pruebas distintas para sostener que se generaliza a uno nuevo.",
+      "domain": "Inteligencia artificial",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tareas inéditas permiten separar transferencia genuina de un rendimiento circunscrito al dominio?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            166015,
+            166070
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo registra críticas sobre explicación y transferencia. La capacidad demostrada en un entorno delimitado requiere pruebas distintas para sostener que se generaliza a uno nuevo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3161",
+      "title": "Una prueba de capacidad práctica debe observar acciones y supervisión",
+      "statement": "Suleyman propone una evaluación de objetivos complejos y de duración prolongada, centrada en si se consigue el objetivo y cuánta intervención humana se necesita. La prueba es una propuesta conceptual.",
+      "domain": "Inteligencia artificial",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se evalúan el resultado, los efectos secundarios, los permisos otorgados y el control efectivo?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            172658,
+            172736
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman propone una evaluación de objetivos complejos y de duración prolongada, centrada en si se consigue el objetivo y cuánta intervención humana se necesita. La prueba es una propuesta conceptual.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Alan M. Turing · Computing Machinery and Intelligence",
+          "url": "https://doi.org/10.1093/mind/LIX.236.433"
+        }
+      ]
+    },
+    {
+      "id": "idea-3162",
+      "title": "La inteligencia artificial capaz designa una etapa intermedia",
+      "statement": "Suleyman llama IAC a sistemas con capacidad para coordinar tareas y objetivos complejos con supervisión limitada. El término busca precisar qué hitos pueden observarse antes de atribuir inteligencia general.",
+      "domain": "Inteligencia artificial",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué grado de autonomía y de corrección permitiría operar con supervisión significativamente menor?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            176780,
+            176820
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman llama IAC a sistemas con capacidad para coordinar tareas y objetivos complejos con supervisión limitada. El término busca precisar qué hitos pueden observarse antes de atribuir inteligencia general.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3163",
+      "title": "Las capacidades observables merecen prioridad frente a fechas especulativas",
+      "statement": "El capítulo critica que los plazos de una singularidad desplacen la evaluación de efectos ya observables, como cambios en privacidad, contenido sintético o la confianza pública.",
+      "domain": "Inteligencia artificial",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué umbrales de desempeño o exposición deberían activar una evaluación antes de discutir horizontes más lejanos?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "4. La tecnología de la inteligencia",
+          "characterRange": [
+            170053,
+            170104
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo critica que los plazos de una singularidad desplacen la evaluación de efectos ya observables, como cambios en privacidad, contenido sintético o la confianza pública.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "4. La tecnología de la inteligencia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3164",
+      "title": "Los costes de secuenciar requieren una base de comparación homogénea",
+      "statement": "El autor compara un proyecto pionero con costes recientes de secuenciación. El NHGRI distingue coste por unidad y por genoma, y explica qué actividades se cuentan y qué calidad representan sus datos.",
+      "domain": "Biotecnología y bioética",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Se están comparando la inversión de un programa científico y el coste de repetir un servicio, o métricas equivalentes?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "5. La tecnología de la vida",
+          "characterRange": [
+            186636,
+            186685
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor compara un proyecto pionero con costes recientes de secuenciación. El NHGRI distingue coste por unidad y por genoma, y explica qué actividades se cuentan y qué calidad representan sus datos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "5. La tecnología de la vida",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "NHGRI · método y datos del coste de secuenciación",
+          "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data"
+        }
+      ]
+    },
+    {
+      "id": "idea-3165",
+      "title": "La edición heredable plantea obligaciones hacia generaciones futuras",
+      "statement": "El capítulo distingue aplicaciones clínicas a una persona de intervenciones cuyos cambios pueden transmitirse. Plantea una cuestión de consentimiento, seguridad y coordinación institucional a largo plazo.",
+      "domain": "Biotecnología y bioética",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué límites y qué obligaciones de seguimiento deben fijarse antes de permitir que una intervención sea heredable?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "5. La tecnología de la vida",
+          "characterRange": [
+            188573,
+            188631
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo distingue aplicaciones clínicas a una persona de intervenciones cuyos cambios pueden transmitirse. Plantea una cuestión de consentimiento, seguridad y coordinación institucional a largo plazo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "5. La tecnología de la vida",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Organización Mundial de la Salud · recomendaciones sobre edición del genoma humano",
+          "url": "https://www.who.int/publications/i/item/9789240030381"
+        }
+      ]
+    },
+    {
+      "id": "idea-3166",
+      "title": "Una aplicación terapéutica debe evaluarse para una indicación y población concretas",
+      "statement": "El libro cita la anemia falciforme como ejemplo de posibilidad clínica. La aprobación posterior de Casgevy documenta una indicación regulada y no autoriza extrapolar a las demás enfermedades mencionadas.",
+      "domain": "Biotecnología y bioética",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué población, evidencia de beneficio y seguimiento sustentan una autorización concreta?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "5. La tecnología de la vida",
+          "characterRange": [
+            189828,
+            189904
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro cita la anemia falciforme como ejemplo de posibilidad clínica. La aprobación posterior de Casgevy documenta una indicación regulada y no autoriza extrapolar a las demás enfermedades mencionadas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "5. La tecnología de la vida",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "FDA · decisión regulatoria de diciembre de 2023",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+        }
+      ]
+    },
+    {
+      "id": "idea-3167",
+      "title": "La accesibilidad biotecnológica exige reforzar la supervisión",
+      "statement": "El ensayo contrasta la difusión de capacidades de investigación con la dificultad de mantener procedimientos éticos consistentes. Presenta la rendición de cuentas como un problema que rebasa el laboratorio individual.",
+      "domain": "Biotecnología y bioética",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué supervisión permite proteger a participantes y comunidades cuando la investigación se distribuye?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "5. La tecnología de la vida",
+          "characterRange": [
+            200732,
+            200815
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo contrasta la difusión de capacidades de investigación con la dificultad de mantener procedimientos éticos consistentes. Presenta la rendición de cuentas como un problema que rebasa el laboratorio individual.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "5. La tecnología de la vida",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Organización Mundial de la Salud · recomendaciones sobre edición del genoma humano",
+          "url": "https://www.who.int/publications/i/item/9789240030381"
+        }
+      ]
+    },
+    {
+      "id": "idea-3168",
+      "title": "Los cambios de población tienen efectos ecológicos difíciles de anticipar",
+      "statement": "El pasaje sobre biodiversidad reúne posibles intervenciones y destaca su incertidumbre. La evaluación científica debe considerar interacciones, reversibilidad e implicaciones más allá del beneficio inicial.",
+      "domain": "Biotecnología y bioética",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia ecológica y qué consentimiento social exige una intervención que podría cruzar fronteras?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "5. La tecnología de la vida",
+          "characterRange": [
+            196680,
+            196738
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El pasaje sobre biodiversidad reúne posibles intervenciones y destaca su incertidumbre. La evaluación científica debe considerar interacciones, reversibilidad e implicaciones más allá del beneficio inicial.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "5. La tecnología de la vida",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3169",
+      "title": "Ampliar la vida saludable es una previsión que requiere resultados longitudinales",
+      "statement": "El capítulo presenta la investigación sobre envejecimiento y distingue el número de años vividos de la salud en esos años. La expectativa de aumentos amplios sigue formulada como escenario.",
+      "domain": "Biotecnología y bioética",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué criterios clínicos y qué horizonte distinguirían una mejora provisional de un aumento sostenido de años saludables?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "5. La tecnología de la vida",
+          "characterRange": [
+            199357,
+            199399
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo presenta la investigación sobre envejecimiento y distingue el número de años vividos de la salud en esos años. La expectativa de aumentos amplios sigue formulada como escenario.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "5. La tecnología de la vida",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3170",
+      "title": "La biofabricación podría cambiar el balance ambiental de algunas cadenas",
+      "statement": "El texto cita materiales y procesos industriales como aplicaciones posibles. El beneficio depende del balance de energía, recursos, residuos y escala durante todo el ciclo de vida.",
+      "domain": "Biotecnología y bioética",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Con qué comparación de ciclo de vida se evaluaría una reducción real del impacto?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "5. La tecnología de la vida",
+          "characterRange": [
+            202626,
+            202715
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto cita materiales y procesos industriales como aplicaciones posibles. El beneficio depende del balance de energía, recursos, residuos y escala durante todo el ciclo de vida.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "5. La tecnología de la vida",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3171",
+      "title": "Las estructuras predichas aceleran la investigación con incertidumbre explícita",
+      "statement": "La publicación a gran escala de AlphaFold aumentó la disponibilidad de predicciones. La función biológica, la relevancia clínica y la precisión en casos específicos se evalúan mediante evidencia adicional.",
+      "domain": "Biotecnología y bioética",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué nivel de confianza y qué contraste experimental requiere cada aplicación de las predicciones?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "5. La tecnología de la vida",
+          "characterRange": [
+            211343,
+            211393
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La publicación a gran escala de AlphaFold aumentó la disponibilidad de predicciones. La función biológica, la relevancia clínica y la precisión en casos específicos se evalúan mediante evidencia adicional.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "5. La tecnología de la vida",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "EMBL-EBI · cronología y escala de la publicación de predicciones",
+          "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3172",
+      "title": "CASP continuó después del avance de AlphaFold",
+      "statement": "El texto afirma que dejó de celebrarse. El programa oficial de CASP16 documenta una edición posterior, en 2024. Un resultado destacado cambia las referencias y la evaluación sigue siendo necesaria.",
+      "domain": "Biotecnología y bioética",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué retos nuevos se probaron en ediciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "5. La tecnología de la vida",
+          "characterRange": [
+            210320,
+            210338
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto afirma que dejó de celebrarse. El programa oficial de CASP16 documenta una edición posterior, en 2024. Un resultado destacado cambia las referencias y la evaluación sigue siendo necesaria.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "5. La tecnología de la vida",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Prediction Center · programa oficial de CASP16",
+          "url": "https://predictioncenter.org/casp16/doc/CASP16_Meeting_Program.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-3173",
+      "title": "Competencias compartidas permiten medir avances entre disciplinas",
+      "statement": "El caso CASP muestra cómo un protocolo comunitario ofrece un terreno común a equipos de biología estructural y aprendizaje automático. Es un caso distinto de proclamar resuelto todo un campo.",
+      "domain": "Biotecnología y bioética",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué problemas conserva la validación externa cuando cambia la composición de métodos y equipos?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "5. La tecnología de la vida",
+          "characterRange": [
+            207921,
+            207971
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El caso CASP muestra cómo un protocolo comunitario ofrece un terreno común a equipos de biología estructural y aprendizaje automático. Es un caso distinto de proclamar resuelto todo un campo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "5. La tecnología de la vida",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Prediction Center · programa oficial de CASP16",
+          "url": "https://predictioncenter.org/casp16/doc/CASP16_Meeting_Program.pdf"
+        }
+      ]
     }
   ],
   "edges": [
@@ -169331,6 +170162,94 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3147",
       "to": "idea-3145"
+    },
+    {
+      "id": "r-3769",
+      "kind": "ejemplo",
+      "note": "DQN muestra el tipo de competencia que es medible en un entorno de reglas y recompensa acotadas.",
+      "evidence": [],
+      "from": "idea-3151",
+      "to": "idea-3154"
+    },
+    {
+      "id": "r-3770",
+      "kind": "requisito_probatorio",
+      "note": "La estrategia inesperada en go abre la pregunta de si puede transferirse a otros problemas.",
+      "evidence": [],
+      "from": "idea-3152",
+      "to": "idea-3160"
+    },
+    {
+      "id": "r-3771",
+      "kind": "ejemplo",
+      "note": "Abaratar un nivel de rendimiento puede hacer más fácil su difusión incluso mientras aumenta el coste de frontera.",
+      "evidence": [],
+      "from": "idea-3157",
+      "to": "idea-3127"
+    },
+    {
+      "id": "r-3772",
+      "kind": "objecion",
+      "note": "La fluidez del diálogo puede convencer sin que el sistema resuelva objetivos abiertos o actúe con fiabilidad.",
+      "evidence": [],
+      "from": "idea-3159",
+      "to": "idea-3161"
+    },
+    {
+      "id": "r-3773",
+      "kind": "derivacion",
+      "note": "El concepto de IAC traslada la propuesta de prueba a una clase de sistemas.",
+      "evidence": [],
+      "from": "idea-3162",
+      "to": "idea-3161"
+    },
+    {
+      "id": "r-3774",
+      "kind": "requisito_probatorio",
+      "note": "La preferencia por capacidades observables exige fijar tareas y criterios para evaluar la previsión.",
+      "evidence": [],
+      "from": "idea-3163",
+      "to": "idea-3119"
+    },
+    {
+      "id": "r-3775",
+      "kind": "ejemplo",
+      "note": "La autorización clínica acotada muestra cómo puede operar una supervisión que distingue indicaciones.",
+      "evidence": [],
+      "from": "idea-3166",
+      "to": "idea-3167"
+    },
+    {
+      "id": "r-3776",
+      "kind": "derivacion",
+      "note": "La posibilidad de efectos intergeneracionales aumenta los compromisos de seguimiento y control.",
+      "evidence": [],
+      "from": "idea-3165",
+      "to": "idea-3167"
+    },
+    {
+      "id": "r-3777",
+      "kind": "ejemplo",
+      "note": "Las consecuencias ecológicas indirectas ilustran el problema de la intervención que cambia un sistema complejo.",
+      "evidence": [],
+      "from": "idea-3168",
+      "to": "idea-3139"
+    },
+    {
+      "id": "r-3778",
+      "kind": "ejemplo",
+      "note": "AlphaFold proporciona un caso documentado de beneficio de la convergencia científica.",
+      "evidence": [],
+      "from": "idea-3171",
+      "to": "idea-3118"
+    },
+    {
+      "id": "r-3779",
+      "kind": "requisito_probatorio",
+      "note": "La continuidad de la evaluación indica que el volumen de predicciones no agota el problema de su validación.",
+      "evidence": [],
+      "from": "idea-3172",
+      "to": "idea-3171"
     }
   ],
   "sourceProgress": {
@@ -175623,6 +176542,22 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Capítulo 3. Efectos indirectos, límites del control tecnológico, excepciones parciales, comparación de jurisdicciones y contraste documental de tratados."
+        },
+        {
+          "start": 104969,
+          "end": 181272,
+          "sha256": "be936486d4121e95a4c97599dc429e6bc8af506c578ebdf3f4ff4bc0d90b91af",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 4. Aprendizaje por refuerzo, validación por tareas, escalado y eficiencia, rendimiento fuera de prueba, antropomorfismo, límites de transferencia y agencia supervisada."
+        },
+        {
+          "start": 181272,
+          "end": 215836,
+          "sha256": "2c50eb2f0b97ebd965a8428351b779749c5c9fc694c4e450afe91ea6338d2cb3",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 5. Coste y comparabilidad de la genómica, terapias frente a previsiones, edición heredable, validación de predicciones y control de efectos ecológicos."
         }
       ]
     },

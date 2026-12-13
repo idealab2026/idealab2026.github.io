@@ -22964,6 +22964,282 @@
         "bookSourceId": "libro-la-ola-que-viene",
         "methodologicalLimits": "Se fecha la adopción. Los calendarios de retirada y los efectos sobre el ozono se observan en periodos posteriores."
       }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-propuesta-dartmouth",
+      "y": 1955.66301369863,
+      "t": "Se fecha la propuesta del proyecto de IA de Dartmouth",
+      "c": "Acontecimientos",
+      "d": "La propuesta de John McCarthy, Marvin Minsky, Nathaniel Rochester y Claude Shannon, fechada el 31 de agosto de 1955, formuló un proyecto de investigación sobre inteligencia artificial para el verano siguiente.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1955-08-31",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Stanford · propuesta original para el proyecto de Dartmouth",
+          "url": "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Se distingue la fecha del documento de la celebración del encuentro en 1956 y de las investigaciones anteriores en computación."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-deep-blue-kasparov",
+      "y": 1997.3561643835617,
+      "t": "Deep Blue vence a Garri Kaspárov en la revancha de ajedrez",
+      "c": "Acontecimientos",
+      "d": "Deep Blue ganó el encuentro de seis partidas disputado en Nueva York en mayo de 1997. El resultado representa un hito de la evaluación de sistemas informáticos frente a especialistas humanos.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1997-05-11",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "IBM · historia de Deep Blue",
+          "url": "https://www.ibm.com/history/deep-blue"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-deep-blue",
+          "libro-la-ola-que-viene-garri-kasparov"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El episodio corresponde a la revancha de 1997. Kaspárov había ganado el encuentro anterior en 1996."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-alexnet-imagenet",
+      "y": 2012,
+      "t": "AlexNet gana la competición ILSVRC de clasificación de imágenes",
+      "c": "Acontecimientos",
+      "d": "AlexNet obtuvo un error top 5 del 15,3 % frente al 26,2 % de la segunda entrada en ILSVRC-2012, según el trabajo publicado por Krizhevsky, Sutskever y Hinton.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2012",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Krizhevsky, Sutskever y Hinton · datos de la competición ILSVRC-2012",
+          "url": "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-alexnet",
+          "libro-la-ola-que-viene-geoffrey-hinton",
+          "libro-la-ola-que-viene-fei-fei-li"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La cifra corresponde a esa métrica y conjunto de prueba. No presupone la misma mejora para todos los usos de visión."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-dqn-publicacion",
+      "y": 2015.150684931507,
+      "t": "Nature publica los resultados de DQN en juegos de Atari",
+      "c": "Acontecimientos",
+      "d": "El artículo de Mnih y sus colaboradores documentó el aprendizaje de DQN en 49 juegos de Atari. El trabajo relacionó redes neuronales profundas y aprendizaje por refuerzo en un entorno evaluable.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2015-02-25",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Nature · Mnih y colaboradores, 2015",
+          "url": "https://www.nature.com/articles/nature14236"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-deepmind",
+          "libro-la-ola-que-viene-dqn"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la publicación en línea. El prototipo y el recuerdo personal de Suleyman fueron anteriores."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-alphago-lee-sedol",
+      "y": 2016.2021857923498,
+      "t": "AlphaGo concluye su encuentro con Lee Sedol con un resultado de 4–1",
+      "c": "Acontecimientos",
+      "d": "El programa AlphaGo ganó cuatro de las cinco partidas de la serie celebrada en Seúl. Lee Sedol ganó la cuarta partida y el encuentro terminó el 15 de marzo de 2016.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2016-03-15",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Google · informe de la serie en Seúl",
+          "url": "https://blog.google/innovation-and-ai/products/what-we-learned-in-seoul-with-alphago/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-alphago",
+          "libro-la-ola-que-viene-lee-sedol",
+          "libro-la-ola-que-viene-deepmind"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El resultado está acotado al go y a esa serie de partidas. Las versiones posteriores utilizaron otros métodos de aprendizaje."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-transformer-preimpresion",
+      "y": 2017.4438356164383,
+      "t": "Se difunde la prepublicación que presenta la arquitectura Transformer",
+      "c": "Acontecimientos",
+      "d": "Vaswani y sus coautores depositaron en arXiv el trabajo Attention Is All You Need. El artículo presentó una arquitectura basada en atención que inspiró desarrollos posteriores en los modelos de lenguaje.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-06-12",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Vaswani y colaboradores · Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-transformer"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde al depósito de la primera versión. La publicación en las actas de NeurIPS fue posterior."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-nobel-edicion-genoma",
+      "y": 2020.7650273224044,
+      "t": "El Nobel de Química reconoce a Charpentier y Doudna por la edición del genoma",
+      "c": "Acontecimientos",
+      "d": "La Real Academia Sueca de Ciencias anunció el Premio Nobel de Química a Emmanuelle Charpentier y Jennifer Doudna por el desarrollo de un método de edición del genoma que el capítulo trata como hito.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2020-10-07",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Nobel Prize · reconocimiento por la edición del genoma",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-jennifer-doudna",
+          "libro-la-ola-que-viene-emmanuelle-charpentier"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El reconocimiento es posterior a la investigación que describe el libro y corresponde a un método, no a una aprobación clínica general."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-directrices-oms-edicion",
+      "y": 2021.5260273972603,
+      "t": "La OMS publica recomendaciones sobre la edición del genoma humano",
+      "c": "Acontecimientos",
+      "d": "La Organización Mundial de la Salud publicó recomendaciones para la gobernanza y la supervisión de la edición del genoma humano, con atención a responsabilidades, registros y cooperación internacional.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2021-07-12",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Organización Mundial de la Salud · recomendaciones sobre edición del genoma humano",
+          "url": "https://www.who.int/publications/i/item/9789240030381"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El documento establece recomendaciones de gobernanza. Su aplicación legal depende de las jurisdicciones y de los usos contemplados."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-alphafold-base-2022",
+      "y": 2022.5698630136985,
+      "t": "EMBL-EBI y DeepMind amplían la base de predicciones de AlphaFold",
+      "c": "Acontecimientos",
+      "d": "EMBL-EBI anunció que la base de datos de AlphaFold superaba los 200 millones de predicciones de estructuras proteicas. La colaboración había abierto una primera versión en julio de 2021.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2022-07-28",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "EMBL-EBI · cronología y escala de la publicación de predicciones",
+          "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-alphafold",
+          "libro-la-ola-que-viene-embl-ebi",
+          "libro-la-ola-que-viene-deepmind"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El recuento corresponde a predicciones computacionales, con grados de confianza variables, y se distingue de estructuras determinadas experimentalmente."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-casgevy-fda",
+      "y": 2023.9342465753425,
+      "t": "La FDA autoriza Casgevy para una indicación en anemia falciforme",
+      "c": "Acontecimientos",
+      "d": "La FDA autorizó una terapia de edición génica para pacientes de 12 años en adelante con anemia falciforme y crisis vasooclusivas recurrentes. El hito permite seguir una aplicación clínica que el libro anticipaba.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2023-12-08",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "FDA · decisión regulatoria de diciembre de 2023",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Se registra la indicación estadounidense original de diciembre de 2023, posterior a la primera edición del libro."
+      }
     }
   ]
 }
