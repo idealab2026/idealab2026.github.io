@@ -20004,6 +20004,636 @@
         "bookSourceId": "libro-sapiens",
         "methodologicalLimits": "El hito fecha la publicación. Su marco describe dinero moderno y sirve de contraste conceptual para los ejemplos históricos del libro."
       }
+    },
+    {
+      "id": "study-libro-sapiens-numancia-monumento-nacional",
+      "y": 1882.6465753424657,
+      "t": "Declaración de las ruinas de Numancia como Monumento Nacional",
+      "c": "Acontecimientos",
+      "d": "La resolución patrimonial publicada en el BOE recuerda que las ruinas de Numancia fueron declaradas Monumento Nacional por Real Orden de 25 de agosto de 1882.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1882-08-25",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "BOE · Resolución sobre Numancia y el Cerco Romano",
+          "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-1997-22759"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-numancia"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde a la protección moderna. El uso de Numancia como símbolo tiene una historia más amplia."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-mumbai-terminus-unesco",
+      "y": 2004,
+      "t": "Inscripción de la estación Chhatrapati Shivaji Terminus",
+      "c": "Acontecimientos",
+      "d": "La UNESCO incorporó la terminal ferroviaria de Mumbai al Patrimonio Mundial en 2004 y destacó el intercambio entre el neogótico victoriano y tradiciones arquitectónicas indias.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2004",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "UNESCO · Chhatrapati Shivaji Terminus",
+          "url": "https://whc.unesco.org/en/list/945"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-terminal-mumbai"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha es la de la inscripción. La historia de su construcción y la de su denominación pertenecen a momentos distintos."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-leyes-raciales-nuremberg",
+      "y": 1935.704109589041,
+      "t": "Promulgación de las leyes raciales de Núremberg",
+      "c": "Acontecimientos",
+      "d": "El régimen nazi anunció dos leyes en Núremberg que tradujeron su ideología racial en exclusión jurídica. Entre sus efectos estuvo privar de ciudadanía plena a las personas judías.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1935-09-15",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "United States Holocaust Memorial Museum · Leyes de Núremberg",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-nuremberg-race-laws"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-nazismo"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha indica el anuncio de las dos leyes. Sus disposiciones y reglamentos posteriores integraron el sistema de persecución."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-fin-australia-blanca",
+      "y": 1973,
+      "t": "Fin jurídico de la selección migratoria racial en Australia",
+      "c": "Acontecimientos",
+      "d": "La Oficina de Educación Parlamentaria de Australia identifica 1973 como el final legal de la política migratoria de selección racial. La medida culminó un proceso de reformas anteriores.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Oceanía"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1973",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Parliamentary Education Office · Historia de la política migratoria",
+          "url": "https://peo.gov.au/understand-our-parliament/history-of-parliament/history-milestones/australian-parliament-history-timeline/events/migration-act-1966"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-australia"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El año corresponde a la eliminación del criterio racial en la admisión. La reforma no equivale por sí sola a la desaparición de la discriminación."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-concilio-nicea",
+      "y": 325,
+      "t": "Primer Concilio de Nicea convocado por Constantino",
+      "c": "Acontecimientos",
+      "d": "Constantino convocó el concilio que se reunió en Nicea en 325. La reunión abordó controversias doctrinales y eclesiásticas en el Imperio romano.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "0325",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Cambridge History of Christianity · Primer Concilio de Nicea",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-christianity/first-council-of-nicaea/B97B2BF8910506B68F3A63C6FAA484BE"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-constantino"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El año corresponde a la convocatoria y reunión. El hecho no establece por sí solo todos los motivos de la política religiosa de Constantino."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-estudio-sesgo-retrospectivo",
+      "y": 1975,
+      "t": "Publicación del estudio experimental de Fischhoff sobre el sesgo retrospectivo",
+      "c": "Acontecimientos",
+      "d": "El estudio examinó cómo conocer un desenlace altera los juicios retrospectivos bajo incertidumbre. Sirve de contraste a la distinción de Harari entre prever y reconstruir.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1975",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Fischhoff · Artículo original de 1975, reimpreso por BMJ",
+          "url": "https://qualitysafety.bmj.com/content/12/4/304"
+        },
+        "relatedTelarana": [
+          "libro-sapiens"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha el artículo original. Los experimentos no demuestran que todos los acontecimientos históricos sean impredecibles."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-primera-edicion-principia",
+      "y": 1687,
+      "t": "Publicación de la primera edición de los Principia de Newton",
+      "c": "Acontecimientos",
+      "d": "La primera edición de los Principia apareció en 1687 con apoyo de Edmond Halley. El volumen formuló principios de movimiento en lenguaje matemático e influyó en la astronomía y la física posteriores.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1687",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Universidad de Glasgow · Primera edición de los Principia",
+          "url": "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/revolutionsinastronomy/sirisaacnewtonprincipia/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-newton",
+          "libro-sapiens-principia"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha la primera edición. Los límites de la mecánica clásica se establecieron mediante desarrollos posteriores."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-halley-mortalidad-breslau",
+      "y": 1693,
+      "t": "Publicación de las tablas de mortalidad de Halley",
+      "c": "Acontecimientos",
+      "d": "Halley publicó un análisis de registros demográficos de Breslau y utilizó la distribución de edades para estimar resultados relacionados con la mortalidad y las rentas vitalicias.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1693",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Edmond Halley · Philosophical Transactions, 1693",
+          "url": "https://doi.org/10.1098/rstl.1693.0007"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-halley"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El hito fecha el artículo. Las inferencias corresponden a sus datos, época y supuesto de población."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-mapa-waldseemuller-america",
+      "y": 1507,
+      "t": "Publicación del mapamundi de Waldseemüller",
+      "c": "Acontecimientos",
+      "d": "El mapamundi de 1507 representó América como una masa continental separada de Asia e introdujo ese nombre en la cartografía impresa que documenta la Biblioteca del Congreso.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1507",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Biblioteca del Congreso · Mapa de Waldseemüller, 1507",
+          "url": "https://www.loc.gov/exhibits/exploring-the-early-americas/interactives/waldseemuller-maps/worldmap1507/index.html"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-waldseemuller"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde al mapa europeo. El continente estaba habitado y era conocido por sus pueblos desde mucho antes."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-transito-venus-tahiti",
+      "y": 1769,
+      "t": "Observación del tránsito de Venus desde Tahití",
+      "c": "Acontecimientos",
+      "d": "La expedición del Endeavour instaló en Tahití un emplazamiento para observar el tránsito de Venus. Las observaciones de Cook y Charles Green documentan el objetivo astronómico del viaje.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Oceanía"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1769",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Natural History Museum · Expedición del Endeavour",
+          "url": "https://www.nhm.ac.uk/discover/hms-endeavour-250.html"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-james-cook",
+          "libro-sapiens-endeavour",
+          "libro-sapiens-joseph-banks"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El año corresponde a la observación. El informe de Cook y Green se publicó en 1771."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-restitucion-trukanini",
+      "y": 1976.3306010928961,
+      "t": "Ceremonia por los restos de Trukanini en Tasmania",
+      "c": "Acontecimientos",
+      "d": "Tras la reclamación de la comunidad palawa, los restos de Trukanini fueron cremados el 30 de abril y sus cenizas se esparcieron al día siguiente en el canal de D’Entrecasteaux.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Oceanía"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1976-05-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "National Portrait Gallery de Australia · Trukanini y el pueblo palawa",
+          "url": "https://portrait.gov.au/portraits/2006.31/aborigines-the-last-of-the-race-tasmania/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-trukanini",
+          "libro-sapiens-tasmania"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El hito fecha la ceremonia y reconoce la continuidad de la comunidad que impulsó la restitución."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-behistun-patrimonio-mundial",
+      "y": 2006,
+      "t": "Inscripción de Bisotun en el Patrimonio Mundial",
+      "c": "Acontecimientos",
+      "d": "La UNESCO inscribió Bisotun en 2006. Destacó la inscripción trilingüe encargada por Darío I y su importancia para descifrar la escritura cuneiforme en el siglo XIX.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2006",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "UNESCO · Inscripción de Bisotun",
+          "url": "https://whc.unesco.org/en/list/1222"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-behistun",
+          "libro-sapiens-rawlinson"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El año corresponde a la inscripción patrimonial. La talla antigua y su desciframiento pertenecen a cronologías distintas."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-constitucion-voc",
+      "y": 1602,
+      "t": "Fundación de la Compañía Neerlandesa de las Indias Orientales",
+      "c": "Acontecimientos",
+      "d": "La UNESCO fecha en 1602 la fundación de la compañía neerlandesa y conserva la referencia a sus archivos, que permiten estudiar sus actividades comerciales y administrativas en Asia.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1602",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "UNESCO · Archivos de la Compañía Neerlandesa de las Indias Orientales",
+          "url": "https://www.unesco.org/en/memory-world/archives-dutch-east-india-company?hub=1081"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-voc"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El año corresponde a la fundación. La expansión y la transferencia de sus posesiones fueron procesos posteriores."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-publicacion-riqueza-naciones",
+      "y": 1776,
+      "t": "Publicación de La riqueza de las naciones",
+      "c": "Acontecimientos",
+      "d": "La Universidad de Edimburgo conserva y difunde una edición de 1776 de la obra de Adam Smith. Harari la utiliza al estudiar la expansión de la producción y la reinversión.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1776",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Universidad de Edimburgo · Primera edición de La riqueza de las naciones",
+          "url": "https://era.ed.ac.uk/items/05952b5d-a2bf-4091-ae41-6cc5bf874aa2/full"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-adam-smith",
+          "libro-sapiens-riqueza-naciones"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha indica la publicación de la obra, no el origen de todas las ideas económicas que se discuten en ella."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-transferencia-india-corona",
+      "y": 1858,
+      "t": "Transferencia del gobierno de la India británica a la Corona",
+      "c": "Acontecimientos",
+      "d": "El Parlamento británico documenta la transferencia a la Corona de las posesiones y las fuerzas de la Compañía de las Indias Orientales en virtud de la ley de 1858.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1858",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Parlamento británico · East India Company and Raj",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/east-india-company-and-raj-1785-1858/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-east-india-company"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La transferencia de facultades administrativas y la posterior disolución formal de la compañía son actos distintos."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-apertura-liverpool-manchester",
+      "y": 1830.704109589041,
+      "t": "Apertura del ferrocarril Liverpool–Manchester",
+      "c": "Acontecimientos",
+      "d": "El Science Museum Group registra la inauguración de la línea Liverpool–Manchester el 15 de septiembre de 1830. El capítulo la utiliza al estudiar la expansión del transporte comercial a vapor.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1830-09-15",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Science Museum Group · Liverpool & Manchester Railway",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/ap48/liverpool-manchester-railway-co"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-liverpool-manchester",
+          "libro-sapiens-vapor"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El hito fecha esta línea. Existieron ferrocarriles y locomotoras anteriores."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-aluminio-hall-1886",
+      "y": 1886.145205479452,
+      "t": "Obtención de aluminio por Charles Martin Hall",
+      "c": "Acontecimientos",
+      "d": "La American Chemical Society fecha el resultado experimental de Charles Martin Hall en febrero de 1886. Documenta también el trabajo independiente de Paul Héroult y la comercialización posterior.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1886-02-23",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "American Chemical Society · Historia de la producción de aluminio",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/aluminumprocess.html"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-aluminio"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde al experimento de Hall. El descubrimiento del metal y la producción a escala industrial son otros hitos."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-hora-oficial-greenwich",
+      "y": 1880,
+      "t": "La ley británica fija la hora de Greenwich para Gran Bretaña",
+      "c": "Acontecimientos",
+      "d": "La ley fijó la hora media de Greenwich como referencia por defecto para los instrumentos jurídicos en Gran Bretaña. Para Irlanda dispuso la referencia a la hora media de Dublín.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1880",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Parlamento británico · Statutes (Definition of Time) Act 1880",
+          "url": "https://www.legislation.gov.uk/ukpga/Vict/43-44/9/enacted"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-observatorio-greenwich",
+          "libro-sapiens-liverpool-manchester"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Su alcance inmediato era jurídico. La adopción ferroviaria y el establecimiento de estándares internacionales son procesos distintos."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-publicacion-un-mundo-feliz",
+      "y": 1932,
+      "t": "Publicación de Un mundo feliz de Aldous Huxley",
+      "c": "Acontecimientos",
+      "d": "Un mundo feliz se publica en 1932. Harari usa la novela para preguntar si una sociedad que favorece el placer individual a costa de la autonomía puede considerarse deseable.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1932",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Open Library · Edición de 1932 de Brave New World",
+          "url": "https://openlibrary.org/books/OL6770033M/Brave_new_world"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-aldous-huxley",
+          "libro-sapiens-un-mundo-feliz"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El hito fecha la publicación de la novela original, tratada en el capítulo como un escenario ficticio."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-metodo-reconstruccion-dia",
+      "y": 2004.9207650273224,
+      "t": "Publicación del método de reconstrucción del día",
+      "c": "Acontecimientos",
+      "d": "Daniel Kahneman y sus colaboradores publican en Science un método que combina registros de uso del tiempo y de experiencias declaradas al reconstruir actividades del día anterior.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2004-12-03",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Kahneman y colaboradores · Método de reconstrucción del día, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15576620/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-daniel-kahneman"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La publicación describe una herramienta de medición y una muestra definida. Extrapolar sus resultados exige evidencia adicional."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-publicacion-frankenstein",
+      "y": 1818,
+      "t": "Publicación de Frankenstein o el moderno Prometeo",
+      "c": "Acontecimientos",
+      "d": "La primera edición de la novela de Mary Shelley se publica de forma anónima en 1818. Harari la emplea para discutir el alcance de la responsabilidad por una creación.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1818",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Universidad de Oxford · Manuscrito y primera edición de Frankenstein",
+          "url": "https://english.web.ox.ac.uk/node/1278201"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-mary-shelley",
+          "libro-sapiens-frankenstein"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde a la primera edición. La novela se cita como referencia literaria para un argumento ético."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-cierre-proyecto-genoma-humano",
+      "y": 2003.282191780822,
+      "t": "El consorcio anuncia la conclusión del Proyecto Genoma Humano",
+      "c": "Acontecimientos",
+      "d": "El consorcio internacional anuncia la conclusión del proyecto el 14 de abril de 2003. El anuncio marca la entrega de una secuencia de referencia con la cobertura fijada por el programa.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2003-04-14",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "NHGRI · Comunicado sobre el cierre del Proyecto Genoma Humano",
+          "url": "https://www.genome.gov/11006929/2003-release-international-consortium-completes-hgp"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-proyecto-genoma-humano"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El cierre del proyecto no equivale a cubrir cada región del genoma ni a representar toda la diversidad humana."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-inicio-human-brain-project",
+      "y": 2013.7479452054795,
+      "t": "Inicio del Human Brain Project europeo",
+      "c": "Acontecimientos",
+      "d": "CORDIS fecha el inicio de la primera fase del proyecto el 1 de octubre de 2013. El programa europeo agrupó plataformas y líneas de investigación en neurociencia computacional.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2013-10-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Comisión Europea · Ficha inicial del Human Brain Project",
+          "url": "https://cordis.europa.eu/project/id/604102"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-human-brain-project"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El hito distingue el programa europeo del proyecto Blue Brain, creado anteriormente en Suiza."
+      }
     }
   ]
 }

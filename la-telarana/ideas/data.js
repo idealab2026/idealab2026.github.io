@@ -122844,6 +122844,2017 @@ window.IDEALAB_IDEAS_GRAPH = {
           "speaker": "Yuval Noah Harari"
         }
       ]
+    },
+    {
+      "id": "idea-2817",
+      "title": "Criterios operativos de un imperio",
+      "statement": "Harari define el imperio por su gobierno sobre pueblos culturalmente distintos y por la flexibilidad de incorporación territorial. Es una definición de trabajo y sus fronteras requieren comparación.",
+      "domain": "Imperios y herencia cultural",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se clasificaría un caso con gran diversidad interna y fronteras políticamente rígidas?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 11 · VISIONES IMPERIALES",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 11 · VISIONES IMPERIALES",
+          "characterRange": [
+            486322,
+            486390
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari define el imperio por su gobierno sobre pueblos culturalmente distintos y por la flexibilidad de incorporación territorial. Es una definición de trabajo y sus fronteras requieren comparación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2818",
+      "title": "Legitimación imperial por beneficio declarado",
+      "statement": "El capítulo identifica una justificación recurrente en la que una élite atribuye al dominio un interés general. Las proclamaciones de beneficio y los resultados para la población se comprueban por separado.",
+      "domain": "Imperios y herencia cultural",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos permitirían comparar la justificación con prácticas y efectos en territorios concretos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 11 · VISIONES IMPERIALES",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 11 · VISIONES IMPERIALES",
+          "characterRange": [
+            503370,
+            503441
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo identifica una justificación recurrente en la que una élite atribuye al dominio un interés general. Las proclamaciones de beneficio y los resultados para la población se comprueban por separado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2819",
+      "title": "Asimilación cultural y acceso político",
+      "statement": "El aprendizaje del idioma y de las instituciones imperiales puede avanzar antes de la igualdad de acceso a cargos y derechos. El discurso de Claudio da un caso concreto de apertura discutida.",
+      "domain": "Imperios y herencia cultural",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores registrarían la distancia temporal entre adopción cultural y participación política?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 11 · VISIONES IMPERIALES",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 11 · VISIONES IMPERIALES",
+          "characterRange": [
+            507355,
+            507418
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El aprendizaje del idioma y de las instituciones imperiales puede avanzar antes de la igualdad de acceso a cargos y derechos. El discurso de Claudio da un caso concreto de apertura discutida.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Lugdunum · Tabla claudiana",
+          "url": "https://lugdunum.grandlyon.com/Oeuvre/1209-Table-claudienne-discours-prononce-en-faveur-des-Gaulois-par-l-empereur-Claude"
+        }
+      ]
+    },
+    {
+      "id": "idea-2820",
+      "title": "Usos posteriores del patrimonio imperial",
+      "statement": "Una infraestructura puede conservar una huella colonial y adquirir funciones y valoraciones nuevas. Harari usa la estación de Mumbai para ilustrar esa acumulación histórica.",
+      "domain": "Imperios y herencia cultural",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambios de nombre, uso y gestión permiten rastrear la apropiación posterior?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 11 · VISIONES IMPERIALES",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 11 · VISIONES IMPERIALES",
+          "characterRange": [
+            520572,
+            520629
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Una infraestructura puede conservar una huella colonial y adquirir funciones y valoraciones nuevas. Harari usa la estación de Mumbai para ilustrar esa acumulación histórica.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Chhatrapati Shivaji Terminus",
+          "url": "https://whc.unesco.org/en/list/945"
+        }
+      ]
+    },
+    {
+      "id": "idea-2821",
+      "title": "Definición funcional de religión",
+      "statement": "Harari propone identificar la religión por combinar normas obligatorias con una creencia en un orden sobrehumano. Su inclusión de ideologías modernas depende de esta definición analítica.",
+      "domain": "Religión y autoridad",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambiaría la clasificación si se exigieran rituales, deidades o una comunidad organizada?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+          "characterRange": [
+            528670,
+            528706
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari propone identificar la religión por combinar normas obligatorias con una creencia en un orden sobrehumano. Su inclusión de ideologías modernas depende de esta definición analítica.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2822",
+      "title": "Sincretismo y continuidad de las prácticas locales",
+      "statement": "El capítulo observa que religiones universalistas pueden integrar rituales y categorías anteriores. Atribuir una práctica concreta a un antecedente requiere evidencia de transmisión.",
+      "domain": "Religión y autoridad",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos permiten distinguir transmisión, adopción intencionada y semejanza independiente?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+          "characterRange": [
+            560855,
+            560876
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo observa que religiones universalistas pueden integrar rituales y categorías anteriores. Atribuir una práctica concreta a un antecedente requiere evidencia de transmisión.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2823",
+      "title": "El problema del mal y el problema del orden",
+      "statement": "Harari compara dos problemas filosóficos. Un creador bueno y omnipotente plantea la cuestión del sufrimiento y dos principios rivales plantean la de una ley que los ordene.",
+      "domain": "Religión y autoridad",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué presupuestos aceptan las explicaciones que ofrece cada tradición?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+          "characterRange": [
+            556005,
+            556072
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari compara dos problemas filosóficos. Un creador bueno y omnipotente plantea la cuestión del sufrimiento y dos principios rivales plantean la de una ley que los ordene.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2824",
+      "title": "Deseo y sufrimiento en la exposición del budismo",
+      "statement": "El libro presenta una doctrina budista según la cual examinar el apego y sus causas forma parte de la vía para afrontar el sufrimiento. Esta ficha registra una enseñanza religiosa.",
+      "domain": "Religión y autoridad",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo distinguen las interpretaciones budistas entre experiencia dolorosa, deseo y aferramiento?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+          "characterRange": [
+            568372,
+            568420
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro presenta una doctrina budista según la cual examinar el apego y sus causas forma parte de la vía para afrontar el sufrimiento. Esta ficha registra una enseñanza religiosa.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · Buddha",
+          "url": "https://plato.stanford.edu/entries/buddha/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2825",
+      "title": "De una descripción biológica no se deduce una jerarquía moral",
+      "statement": "El capítulo muestra la apropiación política de afirmaciones raciales pseudocientíficas documentada en el nazismo. Las descripciones biológicas no otorgan fundamento moral a la discriminación.",
+      "domain": "Religión y autoridad",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuándo una formulación descriptiva se usa para ocultar la introducción de una premisa normativa?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 12 · LA LEY DE LA RELIGIÓN",
+          "characterRange": [
+            583817,
+            583887
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo muestra la apropiación política de afirmaciones raciales pseudocientíficas documentada en el nazismo. Las descripciones biológicas no otorgan fundamento moral a la discriminación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "United States Holocaust Memorial Museum · Leyes de Núremberg",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-nuremberg-race-laws"
+        }
+      ]
+    },
+    {
+      "id": "idea-2826",
+      "title": "Retrospectiva y probabilidades previas",
+      "statement": "Conocer el desenlace puede aumentar la sensación de que debió ser previsible. Una evaluación histórica puede reconstruir el abanico de posibilidades y la información disponible en aquel momento.",
+      "domain": "Explicación histórica",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos contemporáneos permiten aproximar las expectativas previas al resultado?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+          "characterRange": [
+            595658,
+            595699
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Conocer el desenlace puede aumentar la sensación de que debió ser previsible. Una evaluación histórica puede reconstruir el abanico de posibilidades y la información disponible en aquel momento.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fischhoff · Artículo original de 1975, reimpreso por BMJ",
+          "url": "https://qualitysafety.bmj.com/content/12/4/304"
+        }
+      ]
+    },
+    {
+      "id": "idea-2827",
+      "title": "Una secuencia histórica no identifica por sí sola causas",
+      "statement": "Harari separa reconstruir acontecimientos de explicar por qué esa secuencia se realizó entre alternativas. Una explicación causal debe dar cuenta de comparaciones o mecanismos adicionales.",
+      "domain": "Explicación histórica",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué observaciones habrían diferido según cada explicación candidata?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+          "characterRange": [
+            594129,
+            594189
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari separa reconstruir acontecimientos de explicar por qué esa secuencia se realizó entre alternativas. Una explicación causal debe dar cuenta de comparaciones o mecanismos adicionales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2828",
+      "title": "Una predicción pública puede cambiar lo que se observa",
+      "statement": "Si las personas actúan en respuesta a un pronóstico, sus acciones pueden reforzar o neutralizar el resultado previsto. Estudiar el efecto exige distinguir el pronóstico de la respuesta que produjo.",
+      "domain": "Explicación histórica",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué contraste separaría una previsión errónea de una intervención preventiva eficaz?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+          "characterRange": [
+            599461,
+            599513
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Si las personas actúan en respuesta a un pronóstico, sus acciones pueden reforzar o neutralizar el resultado previsto. Estudiar el efecto exige distinguir el pronóstico de la respuesta que produjo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Robert K. Merton · The Antioch Review, 1948",
+          "url": "https://doi.org/10.2307/4609267"
+        }
+      ]
+    },
+    {
+      "id": "idea-2829",
+      "title": "Difusión cultural y bienestar son resultados distintos",
+      "statement": "La supervivencia de una creencia o institución muestra capacidad de persistir, pero el bienestar de quienes la sostienen requiere criterios independientes.",
+      "domain": "Explicación histórica",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden definir y medir resultados de bienestar sin identificar éxito con prevalencia?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 13 · EL SECRETO DEL ÉXITO",
+          "characterRange": [
+            606006,
+            606071
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La supervivencia de una creencia o institución muestra capacidad de persistir, pero el bienestar de quienes la sostienen requiere criterios independientes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2830",
+      "title": "La investigación empieza por admitir lo que se ignora",
+      "statement": "Harari destaca la disposición a formular preguntas abiertas y revisar una teoría ante observaciones incompatibles. El grado de confianza puede ser alto y seguir condicionado a la evidencia.",
+      "domain": "Ciencia y sociedad",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué nueva observación obligaría a revisar esta explicación?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+          "characterRange": [
+            619663,
+            619700
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari destaca la disposición a formular preguntas abiertas y revisar una teoría ante observaciones incompatibles. El grado de confianza puede ser alto y seguir condicionado a la evidencia.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2831",
+      "title": "Una teoría conecta observaciones mediante un modelo",
+      "statement": "El capítulo propone distinguir reunir datos de formular un modelo que produzca consecuencias comprobables. Los Principia ejemplifican ese segundo paso en la historia de la física.",
+      "domain": "Ciencia y sociedad",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué predicción del modelo se puede cotejar con observaciones obtenidas de forma independiente?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+          "characterRange": [
+            629845,
+            629893
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo propone distinguir reunir datos de formular un modelo que produzca consecuencias comprobables. Los Principia ejemplifican ese segundo paso en la historia de la física.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Glasgow · Primera edición de los Principia",
+          "url": "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/revolutionsinastronomy/sirisaacnewtonprincipia/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2832",
+      "title": "Los pronósticos agregados y los casos individuales tienen incertidumbres distintas",
+      "statement": "Las tablas de mortalidad permiten estimar frecuencias de una población comparable. Su utilidad depende de la muestra y de la validez de trasladar esas tasas al grupo objetivo.",
+      "domain": "Ciencia y sociedad",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambios en edades y condiciones de vida invalidarían la extrapolación?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+          "characterRange": [
+            634629,
+            634692
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Las tablas de mortalidad permiten estimar frecuencias de una población comparable. Su utilidad depende de la muestra y de la validez de trasladar esas tasas al grupo objetivo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Edmond Halley · Philosophical Transactions, 1693",
+          "url": "https://doi.org/10.1098/rstl.1693.0007"
+        }
+      ]
+    },
+    {
+      "id": "idea-2833",
+      "title": "Financiación, capacidad científica y reinversión",
+      "statement": "El libro plantea un circuito en el que recursos políticos y económicos sostienen investigación y los resultados pueden aumentar los recursos disponibles para otras investigaciones.",
+      "domain": "Ciencia y sociedad",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden identificar los retornos y distinguirlos de recursos que habrían crecido de todas formas?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+          "characterRange": [
+            617470,
+            617538
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro plantea un circuito en el que recursos políticos y económicos sostienen investigación y los resultados pueden aumentar los recursos disponibles para otras investigaciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2834",
+      "title": "La evidencia informa decisiones con fines explícitos",
+      "statement": "Conocer consecuencias probables ayuda a comparar proyectos. La decisión entre finalidades legítimas exige hacer explícitos los intereses, costes y criterios éticos.",
+      "domain": "Ciencia y sociedad",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué objetivos se han asumido para decidir entre proyectos igualmente investigables?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+          "characterRange": [
+            676527,
+            676586
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Conocer consecuencias probables ayuda a comparar proyectos. La decisión entre finalidades legítimas exige hacer explícitos los intereses, costes y criterios éticos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2835",
+      "title": "Reducir causas de muerte y eliminar el envejecimiento son problemas distintos",
+      "statement": "Harari presenta la extensión indefinida de la vida como horizonte especulativo. Los avances en supervivencia y prevención permiten evaluar resultados concretos y no resuelven por sí solos ese horizonte.",
+      "domain": "Ciencia y sociedad",
+      "kind": "objecion",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué observaciones distinguirían mejor supervivencia, mayor duración de la vida y cambios en el envejecimiento?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA",
+          "characterRange": [
+            668211,
+            668249
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari presenta la extensión indefinida de la vida como horizonte especulativo. Los avances en supervivencia y prevención permiten evaluar resultados concretos y no resuelven por sí solos ese horizonte.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2836",
+      "title": "Una expedición puede compartir infraestructura científica e imperial",
+      "statement": "Harari usa el Endeavour para mostrar que distintas instituciones pueden financiar un mismo recorrido con fines diferentes. Las observaciones y las reclamaciones de soberanía son resultados separables.",
+      "domain": "Ciencia, exploración y colonialismo",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos establecen quién fijó cada objetivo y quién se benefició de los resultados?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO",
+          "characterRange": [
+            687337,
+            687400
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari usa el Endeavour para mostrar que distintas instituciones pueden financiar un mismo recorrido con fines diferentes. Las observaciones y las reclamaciones de soberanía son resultados separables.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Natural History Museum · Expedición del Endeavour",
+          "url": "https://www.nhm.ac.uk/discover/hms-endeavour-250.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2837",
+      "title": "Expresar incertidumbre en la cartografía",
+      "statement": "El libro lee los espacios sin representar como una forma de hacer visible el conocimiento incompleto. Para evaluar el contraste histórico conviene comparar mapas con funciones y públicos similares.",
+      "domain": "Ciencia, exploración y colonialismo",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distinguiría un espacio desconocido de una omisión hecha por formato o finalidad?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO",
+          "characterRange": [
+            705844,
+            705895
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro lee los espacios sin representar como una forma de hacer visible el conocimiento incompleto. Para evaluar el contraste histórico conviene comparar mapas con funciones y públicos similares.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca del Congreso · Mapa de Waldseemüller, 1507",
+          "url": "https://www.loc.gov/exhibits/exploring-the-early-americas/interactives/waldseemuller-maps/worldmap1507/index.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2838",
+      "title": "La continuidad palawa contradice el relato de su desaparición",
+      "statement": "El libro presenta a Trukanini como la última persona indígena de Tasmania. La National Portrait Gallery documenta la continuidad de descendientes palawa y la campaña comunitaria por recuperar sus restos.",
+      "domain": "Ciencia, exploración y colonialismo",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué ocurre con el relato histórico cuando se incorporan archivos, voces y reclamaciones de la comunidad afectada?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO",
+          "characterRange": [
+            687175,
+            687199
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro presenta a Trukanini como la última persona indígena de Tasmania. La National Portrait Gallery documenta la continuidad de descendientes palawa y la campaña comunitaria por recuperar sus restos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National Portrait Gallery de Australia · Trukanini y el pueblo palawa",
+          "url": "https://portrait.gov.au/portraits/2006.31/aborigines-the-last-of-the-race-tasmania/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2839",
+      "title": "Usar una inscripción multilingüe como evidencia comparativa",
+      "statement": "Contrastar versiones de un mismo texto ayuda a comprobar hipótesis sobre una escritura. Behistún aporta tres versiones y permite distinguir el método del relato sobre un único investigador.",
+      "domain": "Ciencia, exploración y colonialismo",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué lecturas producen concordancias comprobables con otros documentos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO",
+          "characterRange": [
+            733086,
+            733137
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Contrastar versiones de un mismo texto ayuda a comprobar hipótesis sobre una escritura. Behistún aporta tres versiones y permite distinguir el método del relato sobre un único investigador.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Inscripción de Bisotun",
+          "url": "https://whc.unesco.org/en/list/1222"
+        }
+      ]
+    },
+    {
+      "id": "idea-2840",
+      "title": "Parentesco lingüístico y clasificación biológica requieren pruebas distintas",
+      "statement": "El capítulo relata cómo una propuesta de parentesco entre lenguas se convirtió en una doctrina racial pseudocientífica. El parentesco entre lenguas se prueba con evidencia lingüística y no establece jerarquías entre poblaciones.",
+      "domain": "Ciencia, exploración y colonialismo",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué salto inferencial tiene lugar al trasladar una familia de lenguas a una categoría racial?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO",
+          "characterRange": [
+            742629,
+            742690
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo relata cómo una propuesta de parentesco entre lenguas se convirtió en una doctrina racial pseudocientífica. El parentesco entre lenguas se prueba con evidencia lingüística y no establece jerarquías entre poblaciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "United States Holocaust Memorial Museum · Leyes de Núremberg",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-nuremberg-race-laws"
+        }
+      ]
+    },
+    {
+      "id": "idea-2841",
+      "title": "El crédito financia capacidad antes de obtener ingresos",
+      "statement": "En el ejemplo de Harari, los ingresos esperados permiten financiar una inversión presente. La viabilidad depende del cumplimiento de las expectativas y de las condiciones del préstamo.",
+      "domain": "Capitalismo y crecimiento",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué pruebas permitirían distinguir expansión productiva de mayor exposición a pérdidas?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 16 · EL CREDO CAPITALISTA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 16 · EL CREDO CAPITALISTA",
+          "characterRange": [
+            755455,
+            755522
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "En el ejemplo de Harari, los ingresos esperados permiten financiar una inversión presente. La viabilidad depende del cumplimiento de las expectativas y de las condiciones del préstamo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2842",
+      "title": "La creación de depósitos no sigue un multiplicador fijo del efectivo",
+      "statement": "Harari ilustra la diferencia entre depósitos y efectivo con un cociente fijo. El Banco de Inglaterra explica que esa regla no describe la creación monetaria moderna y que el préstamo genera un depósito con restricciones de capital, rentabilidad, política y liquidez.",
+      "domain": "Capitalismo y crecimiento",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué condiciones limitan el crédito cuando la creación de depósitos no depende de un coeficiente fijo de caja?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 16 · EL CREDO CAPITALISTA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 16 · EL CREDO CAPITALISTA",
+          "characterRange": [
+            751997,
+            752032
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari ilustra la diferencia entre depósitos y efectivo con un cociente fijo. El Banco de Inglaterra explica que esa regla no describe la creación monetaria moderna y que el préstamo genera un depósito con restricciones de capital, rentabilidad, política y liquidez.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Inglaterra · Creación monetaria, 2014",
+          "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+        }
+      ]
+    },
+    {
+      "id": "idea-2843",
+      "title": "Beneficios y reinversión como dimensiones separadas",
+      "statement": "Harari identifica la reinversión productiva como un supuesto importante del mecanismo de crecimiento atribuido a Smith. La obtención de beneficios no determina por sí sola el destino del excedente.",
+      "domain": "Capitalismo y crecimiento",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué condiciones se destina el excedente a capacidad, empleo o acumulación pasiva?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 16 · EL CREDO CAPITALISTA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 16 · EL CREDO CAPITALISTA",
+          "characterRange": [
+            763381,
+            763439
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari identifica la reinversión productiva como un supuesto importante del mecanismo de crecimiento atribuido a Smith. La obtención de beneficios no determina por sí sola el destino del excedente.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Edimburgo · Primera edición de La riqueza de las naciones",
+          "url": "https://era.ed.ac.uk/items/05952b5d-a2bf-4091-ae41-6cc5bf874aa2/full"
+        }
+      ]
+    },
+    {
+      "id": "idea-2844",
+      "title": "La financiación por acciones distribuye exposición y puede ampliar escala",
+      "statement": "Dividir la financiación de una empresa entre inversores reduce la exposición individual a una sola expedición. Para Harari, esto ayudó a sostener empresas que ejercían funciones coloniales.",
+      "domain": "Capitalismo y crecimiento",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué facultades públicas y privadas hicieron posible que una sociedad mercantil gobernase territorios?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 16 · EL CREDO CAPITALISTA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 16 · EL CREDO CAPITALISTA",
+          "characterRange": [
+            777082,
+            777141
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Dividir la financiación de una empresa entre inversores reduce la exposición individual a una sola expedición. Para Harari, esto ayudó a sostener empresas que ejercían funciones coloniales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Archivos de la Compañía Neerlandesa de las Indias Orientales",
+          "url": "https://www.unesco.org/en/memory-world/archives-dutch-east-india-company?hub=1081"
+        },
+        {
+          "label": "Parlamento británico · East India Company and Raj",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/east-india-company-and-raj-1785-1858/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2845",
+      "title": "El crédito depende de instituciones que sostienen la confianza",
+      "statement": "El capítulo destaca cumplimiento contractual, límites al fraude y credibilidad judicial. Su valor explicativo debe probarse con comparaciones históricas que consideren otras causas.",
+      "domain": "Capitalismo y crecimiento",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué observaríamos si una mejora del cumplimiento contractual redujera el coste del crédito?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 16 · EL CREDO CAPITALISTA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 16 · EL CREDO CAPITALISTA",
+          "characterRange": [
+            805374,
+            805430
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo destaca cumplimiento contractual, límites al fraude y credibilidad judicial. Su valor explicativo debe probarse con comparaciones históricas que consideren otras causas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2846",
+      "title": "Crecimiento, distribución y trabajo forzado",
+      "statement": "Harari contrapone rentabilidad comercial y bienestar de las poblaciones sometidas a trabajo forzado. El tráfico transatlántico exige incorporar participación estatal, coerción y criterios de medición, además de incentivos privados.",
+      "domain": "Capitalismo y crecimiento",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden reconstruir beneficios y costes sin invisibilizar a las personas forzadas a trabajar?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 16 · EL CREDO CAPITALISTA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 16 · EL CREDO CAPITALISTA",
+          "characterRange": [
+            811498,
+            811562
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari contrapone rentabilidad comercial y bienestar de las poblaciones sometidas a trabajo forzado. El tráfico transatlántico exige incorporar participación estatal, coerción y criterios de medición, además de incentivos privados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "SlaveVoyages · Base de datos del tráfico transatlántico",
+          "url": "https://www.slavevoyages.org/voyage/about"
+        }
+      ]
+    },
+    {
+      "id": "idea-2847",
+      "title": "Conversión de energía y usos industriales",
+      "statement": "El capítulo subraya que mejorar la conversión de energía permite trasladar una familia de tecnologías entre aplicaciones, aunque cada una requiera infraestructura y condiciones particulares.",
+      "domain": "Industrialización y consumo",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambios hicieron viable abandonar las localizaciones donde el combustible era abundante?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+          "characterRange": [
+            830617,
+            830695
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo subraya que mejorar la conversión de energía permite trasladar una familia de tecnologías entre aplicaciones, aunque cada una requiera infraestructura y condiciones particulares.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Science Museum Group · Liverpool & Manchester Railway",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/ap48/liverpool-manchester-railway-co"
+        }
+      ]
+    },
+    {
+      "id": "idea-2848",
+      "title": "Recurso potencial y disponibilidad efectiva",
+      "statement": "La cantidad de energía presente en el entorno difiere de lo que se puede captar, transportar y utilizar. Costes, infraestructuras y efectos ambientales condicionan el acceso.",
+      "domain": "Industrialización y consumo",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué barreras separan el potencial físico de un suministro útil y sostenido?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+          "characterRange": [
+            832916,
+            832943
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La cantidad de energía presente en el entorno difiere de lo que se puede captar, transportar y utilizar. Costes, infraestructuras y efectos ambientales condicionan el acceso.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2849",
+      "title": "Productividad agrícola y cambio ocupacional",
+      "statement": "Harari propone que una mayor productividad agrícola posibilitó aprovechar más mano de obra fuera del campo. Los cambios ocupacionales también dependen de la demanda, los salarios y la movilidad.",
+      "domain": "Industrialización y consumo",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distinguiría el efecto de la productividad agraria de una demanda industrial creciente?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+          "characterRange": [
+            848066,
+            848141
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari propone que una mayor productividad agrícola posibilitó aprovechar más mano de obra fuera del campo. Los cambios ocupacionales también dependen de la demanda, los salarios y la movilidad.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2850",
+      "title": "Cubrir alimentación y medir bienestar animal son tareas distintas",
+      "statement": "El capítulo emplea resultados históricos de apego en primates para separar supervivencia física y necesidades conductuales. Trasladar esa evidencia a otras especies requiere mediciones específicas.",
+      "domain": "Industrialización y consumo",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué observaciones independientes permitirían evaluar bienestar en una especie y un entorno determinados?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+          "characterRange": [
+            846024,
+            846080
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo emplea resultados históricos de apego en primates para separar supervivencia física y necesidades conductuales. Trasladar esa evidencia a otras especies requiere mediciones específicas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Harry Harlow · The Nature of Love, 1958",
+          "url": "https://psychclassics.yorku.ca/Harlow/love"
+        }
+      ]
+    },
+    {
+      "id": "idea-2851",
+      "title": "Consumo y reinversión en la economía industrial",
+      "statement": "Harari presenta la expansión de la demanda y la reinversión como prácticas complementarias para sostener la producción. La distribución social que propone exige comparaciones empíricas.",
+      "domain": "Industrialización y consumo",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Con qué datos se puede observar cómo conviven ahorro, endeudamiento e inversión en distintas poblaciones?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA",
+          "characterRange": [
+            854038,
+            854088
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari presenta la expansión de la demanda y la reinversión como prácticas complementarias para sostener la producción. La distribución social que propone exige comparaciones empíricas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2852",
+      "title": "La biomasa ganadera y humana supera la de mamíferos silvestres",
+      "statement": "Un inventario posterior, medido en masa de carbono, confirma este orden de magnitud para el ganado, los humanos y los mamíferos silvestres. Sus categorías y unidades difieren de las cifras ilustrativas del capítulo.",
+      "domain": "Tiempo industrial, vida social y violencia",
+      "kind": "tesis",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué dimensiones de la diversidad y la abundancia quedan fuera de una comparación por biomasa?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+          "characterRange": [
+            856578,
+            856631
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Un inventario posterior, medido en masa de carbono, confirma este orden de magnitud para el ganado, los humanos y los mamíferos silvestres. Sus categorías y unidades difieren de las cifras ilustrativas del capítulo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Bar-On, Phillips y Milo · Distribución de la biomasa, PNAS",
+          "url": "https://doi.org/10.1073/pnas.1711842115"
+        }
+      ]
+    },
+    {
+      "id": "idea-2853",
+      "title": "Una referencia horaria común permite coordinar actividades dispersas",
+      "statement": "Harari vincula horarios fabriles, transporte y otros servicios. La ley británica de 1880 documenta un ámbito concreto de la estandarización, el uso de referencias comunes en instrumentos jurídicos.",
+      "domain": "Tiempo industrial, vida social y violencia",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué uso de horarios era voluntario, qué uso pertenecía a una red y qué uso fijó la ley?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+          "characterRange": [
+            860549,
+            860591
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari vincula horarios fabriles, transporte y otros servicios. La ley británica de 1880 documenta un ámbito concreto de la estandarización, el uso de referencias comunes en instrumentos jurídicos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parlamento británico · Statutes (Definition of Time) Act 1880",
+          "url": "https://www.legislation.gov.uk/ukpga/Vict/43-44/9/enacted"
+        }
+      ]
+    },
+    {
+      "id": "idea-2854",
+      "title": "Redistribución de funciones entre familias, Estados y mercados",
+      "statement": "El capítulo plantea que servicios, seguros y derechos individuales trasladaron parte de la provisión desde el parentesco hacia otras instituciones. El ritmo y el alcance del cambio requieren comparación histórica.",
+      "domain": "Tiempo industrial, vida social y violencia",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué funciones se trasladaron, cuáles se prestan conjuntamente y cómo varió el proceso según el lugar?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+          "characterRange": [
+            868830,
+            868893
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo plantea que servicios, seguros y derechos individuales trasladaron parte de la provisión desde el parentesco hacia otras instituciones. El ritmo y el alcance del cambio requieren comparación histórica.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2855",
+      "title": "Pertenencia colectiva entre personas desconocidas",
+      "statement": "Harari usa la nación y los grupos de consumo para mostrar cómo símbolos, hábitos y relatos compartidos sostienen pertenencias a una escala superior a la del trato cotidiano.",
+      "domain": "Tiempo industrial, vida social y violencia",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué observaciones permiten distinguir pertenencia simbólica y redes de ayuda efectiva?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+          "characterRange": [
+            886019,
+            886066
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari usa la nación y los grupos de consumo para mostrar cómo símbolos, hábitos y relatos compartidos sostienen pertenencias a una escala superior a la del trato cotidiano.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2856",
+      "title": "Medir la violencia requiere distinguir tipos, periodos y denominadores",
+      "statement": "El argumento del capítulo combina homicidios, conflictos, mortalidad y riesgo esperado de guerra, medidas que pueden evolucionar de manera distinta. UCDP documentó un aumento de conflictos con participación estatal hasta 2024 en su propia serie.",
+      "domain": "Tiempo industrial, vida social y violencia",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué sostiene cada comparación si se fijan la ventana temporal, la categoría de conflicto y la población de referencia?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+          "characterRange": [
+            895916,
+            895950
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El argumento del capítulo combina homicidios, conflictos, mortalidad y riesgo esperado de guerra, medidas que pueden evolucionar de manera distinta. UCDP documentó un aumento de conflictos con participación estatal hasta 2024 en su propia serie.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Uppsala Conflict Data Program · Violencia organizada hasta 2024",
+          "url": "https://academic.oup.com/jpr/article/62/4/1223/8324565"
+        }
+      ]
+    },
+    {
+      "id": "idea-2857",
+      "title": "La paz como expectativa de estabilidad",
+      "statement": "Harari distingue la ausencia observada de combates de su probabilidad percibida. Identifica posibles mecanismos como la interdependencia y los costes de la guerra. El cierre reconoce que su balance refleja el momento de escritura en 2013.",
+      "domain": "Tiempo industrial, vida social y violencia",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden comparar expectativas de guerra sin confundirlas con conflictos finalmente observados?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE",
+          "characterRange": [
+            907909,
+            907952
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari distingue la ausencia observada de combates de su probabilidad percibida. Identifica posibles mecanismos como la interdependencia y los costes de la guerra. El cierre reconoce que su balance refleja el momento de escritura en 2013.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Uppsala Conflict Data Program · Violencia organizada hasta 2024",
+          "url": "https://academic.oup.com/jpr/article/62/4/1223/8324565"
+        }
+      ]
+    },
+    {
+      "id": "idea-2858",
+      "title": "Evaluar la vida y recordar un día miden dimensiones distintas",
+      "statement": "El capítulo contrasta la valoración general de la vida con el balance afectivo de actividades concretas. El método de reconstrucción del día de Kahneman y colegas combina episodios, usos del tiempo y experiencia declarada.",
+      "domain": "Historia del bienestar",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambiaría la historia del bienestar si se dispone de una medida y falta la otra?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+          "characterRange": [
+            953954,
+            953989
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo contrasta la valoración general de la vida con el balance afectivo de actividades concretas. El método de reconstrucción del día de Kahneman y colegas combina episodios, usos del tiempo y experiencia declarada.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Kahneman y colaboradores · Método de reconstrucción del día, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15576620/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2859",
+      "title": "La relación entre ingresos y bienestar emocional carece de un umbral general único",
+      "statement": "Harari sugiere que el ingreso deja de importar a partir de cierto nivel. Un análisis posterior de adultos ocupados de Estados Unidos encuentra formas diferentes de asociación según el nivel de bienestar. La muestra y la medida circunscriben el resultado.",
+      "domain": "Historia del bienestar",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué dimensiones del bienestar y qué grupos de población se están comparando al proponer un umbral de ingresos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+          "characterRange": [
+            930308,
+            930348
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari sugiere que el ingreso deja de importar a partir de cierto nivel. Un análisis posterior de adultos ocupados de Estados Unidos encuentra formas diferentes de asociación según el nivel de bienestar. La muestra y la medida circunscriben el resultado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Killingsworth, Kahneman y Mellers · Ingreso y bienestar emocional, PNAS",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10013834/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2860",
+      "title": "Los premios de lotería pueden elevar la satisfacción vital de forma duradera",
+      "statement": "El capítulo usa el premio como ejemplo de adaptación completa. Un estudio de loterías suecas encuentra aumentos duraderos de satisfacción vital y efectos menores en las medidas afectivas.",
+      "domain": "Historia del bienestar",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distingue la adaptación en el afecto cotidiano de los cambios en la evaluación de la vida?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+          "characterRange": [
+            931913,
+            931951
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo usa el premio como ejemplo de adaptación completa. Un estudio de loterías suecas encuentra aumentos duraderos de satisfacción vital y efectos menores en las medidas afectivas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Lindqvist, Östling y Cesarini · Efectos a largo plazo de los premios de lotería",
+          "url": "https://academic.oup.com/restud/article/87/6/2703/5734654"
+        }
+      ]
+    },
+    {
+      "id": "idea-2861",
+      "title": "Separar selección, causalidad y efecto de los vínculos",
+      "statement": "Harari advierte que una asociación entre matrimonio y bienestar puede reflejar selección previa, condiciones compartidas o efectos en ambas direcciones.",
+      "domain": "Historia del bienestar",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué mediciones anteriores y posteriores a un cambio familiar ayudan a distinguir estas explicaciones?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+          "characterRange": [
+            946643,
+            946689
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari advierte que una asociación entre matrimonio y bienestar puede reflejar selección previa, condiciones compartidas o efectos en ambas direcciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2862",
+      "title": "El significado vital constituye una dimensión propia del bienestar",
+      "statement": "El capítulo propone que una persona puede atribuir valor a actividades exigentes y que esa valoración depende en parte de marcos colectivos. Es una interpretación y requiere evidencia para comparaciones históricas.",
+      "domain": "Historia del bienestar",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Con qué evidencia se podrían distinguir las evaluaciones de sentido de las de satisfacción o afecto?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+          "characterRange": [
+            954891,
+            954950
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo propone que una persona puede atribuir valor a actividades exigentes y que esa valoración depende en parte de marcos colectivos. Es una interpretación y requiere evidencia para comparaciones históricas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2863",
+      "title": "El apego como explicación filosófica del sufrimiento",
+      "statement": "En la lectura que Harari hace del budismo, perseguir sensaciones transitorias y aferrarse a ellas alimenta la insatisfacción. Es un planteamiento doctrinal dentro de su comparación de concepciones del bienestar.",
+      "domain": "Historia del bienestar",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué diferencia hay entre el apego a una experiencia y su descripción en un cuestionario?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS",
+          "characterRange": [
+            965025,
+            965077
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "En la lectura que Harari hace del budismo, perseguir sensaciones transitorias y aferrarse a ellas alimenta la insatisfacción. Es un planteamiento doctrinal dentro de su comparación de concepciones del bienestar.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2864",
+      "title": "Intervenir en los rasgos cambia las presiones que actúan sobre la evolución",
+      "statement": "Harari retoma la cría selectiva y casos recientes para plantear el alcance de la intervención deliberada. La expresión diseño inteligente designa aquí una metáfora de la acción humana, distinta de su uso como explicación del origen de la vida.",
+      "domain": "Tecnología, capacidad y responsabilidad",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué propiedades provienen de intervenciones identificables y cuáles siguen dependiendo de la interacción con el entorno?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+          "characterRange": [
+            973850,
+            973898
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari retoma la cría selectiva y casos recientes para plantear el alcance de la intervención deliberada. La expresión diseño inteligente designa aquí una metáfora de la acción humana, distinta de su uso como explicación del origen de la vida.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Eduardo Kac · GFP Bunny",
+          "url": "https://ekac.org/gfpbunny.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2865",
+      "title": "Restaurar una función y ampliarla plantean preguntas distintas",
+      "statement": "Las experiencias con prótesis aportan resultados específicos de rehabilitación. Harari usa esos resultados para imaginar futuras ampliaciones de capacidad y sus consecuencias para el acceso y la autonomía.",
+      "domain": "Tecnología, capacidad y responsabilidad",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se evalúan las funciones restauradas y quién decide qué prestaciones merecen prioridad?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+          "characterRange": [
+            991889,
+            991946
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Las experiencias con prótesis aportan resultados específicos de rehabilitación. Harari usa esos resultados para imaginar futuras ampliaciones de capacidad y sus consecuencias para el acceso y la autonomía.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Johns Hopkins Applied Physics Laboratory · Demostración de prótesis con Jesse Sullivan",
+          "url": "https://www.jhuapl.edu/news/news-releases/070426-revolutionizing-prosthetics-2009-team-delivers-first-darpa-limb-prototype"
+        },
+        {
+          "label": "Associated Press · Presentación pública de Jesse Sullivan y Claudia Mitchell",
+          "url": "https://www.latimes.com/archives/la-xpm-2006-sep-17-adna-bionic17-story.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2866",
+      "title": "El Human Brain Project europeo empezó en 2013",
+      "statement": "El programa europeo comenzó en octubre de 2013. Blue Brain, el proyecto suizo iniciado en 2005, fue un antecedente. El balance documenta 607 millones de euros de financiación total, incluidos 406 millones aportados por la Unión Europea.",
+      "domain": "Tecnología, capacidad y responsabilidad",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué distingue el coste de un proyecto, la contribución europea y el presupuesto inicial previsto?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+          "characterRange": [
+            1000172,
+            1000210
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El programa europeo comenzó en octubre de 2013. Blue Brain, el proyecto suizo iniciado en 2005, fue un antecedente. El balance documenta 607 millones de euros de financiación total, incluidos 406 millones aportados por la Unión Europea.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · Ficha inicial del Human Brain Project",
+          "url": "https://cordis.europa.eu/project/id/604102"
+        },
+        {
+          "label": "EPFL · Origen del Blue Brain Project",
+          "url": "https://bbp.epfl.ch/bbp/research/domains/bluebrain/frequently_asked_questions/"
+        },
+        {
+          "label": "Comisión Europea · Balance y financiación del Human Brain Project",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/final-human-brain-project-summit-achievements-and-future-of-digital-brain-research"
+        }
+      ]
+    },
+    {
+      "id": "idea-2867",
+      "title": "Simular actividad neural deja abierta la cuestión de la experiencia",
+      "statement": "Harari imagina que una simulación podría reproducir identidad o experiencia subjetiva y reconoce la incertidumbre de esa extrapolación. Las plataformas y atlas del programa europeo son resultados con objetivos medibles.",
+      "domain": "Tecnología, capacidad y responsabilidad",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué observaciones distinguirían una simulación útil para investigar del tipo de experiencia que plantea el capítulo?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+          "characterRange": [
+            999926,
+            999999
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari imagina que una simulación podría reproducir identidad o experiencia subjetiva y reconoce la incertidumbre de esa extrapolación. Las plataformas y atlas del programa europeo son resultados con objetivos medibles.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · Balance y financiación del Human Brain Project",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/final-human-brain-project-summit-achievements-and-future-of-digital-brain-research"
+        }
+      ]
+    },
+    {
+      "id": "idea-2868",
+      "title": "Acceso, privacidad y fines de la mejora humana",
+      "statement": "El libro pregunta qué puede ocurrir cuando oportunidades de intervención, valoración y acceso se distribuyen de forma desigual. Los ejemplos futuros funcionan como escenarios para deliberar sobre objetivos y consentimiento.",
+      "domain": "Tecnología, capacidad y responsabilidad",
+      "kind": "concepto",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Quién puede autorizar una intervención o el uso de datos personales, y quién obtiene sus beneficios?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+          "characterRange": [
+            1003804,
+            1003882
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro pregunta qué puede ocurrir cuando oportunidades de intervención, valoración y acceso se distribuyen de forma desigual. Los ejemplos futuros funcionan como escenarios para deliberar sobre objetivos y consentimiento.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2869",
+      "title": "Elegir qué fines orientarían la modificación de deseos",
+      "statement": "El cierre invita a deliberar sobre las preferencias que se fomentarían y sobre quién tendría poder para decidirlo. Harari presenta sus escenarios como ejercicios de imaginación sujetos a incertidumbre.",
+      "domain": "Tecnología, capacidad y responsabilidad",
+      "kind": "concepto",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo conservar una deliberación legítima cuando la tecnología puede influir en las preferencias de quienes deliberan?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 20 · EL FINAL DE HOMO SAPIENS",
+          "characterRange": [
+            1013610,
+            1013631
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El cierre invita a deliberar sobre las preferencias que se fomentarían y sobre quién tendría poder para decidirlo. Harari presenta sus escenarios como ejercicios de imaginación sujetos a incertidumbre.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2870",
+      "title": "Evaluar el poder humano incluye sus efectos sobre el sufrimiento",
+      "statement": "El epílogo pide incorporar a la evaluación histórica el bienestar individual, otros animales y los ecosistemas afectados, junto con los aumentos de producción, movilidad o capacidad técnica.",
+      "domain": "Poder y responsabilidad",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores humanos, animales y ambientales deben acompañar una historia del crecimiento de nuestras capacidades?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Epílogo · El animal que se convirtió en un dios",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Epílogo · El animal que se convirtió en un dios",
+          "characterRange": [
+            1014488,
+            1014543
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El epílogo pide incorporar a la evaluación histórica el bienestar individual, otros animales y los ecosistemas afectados, junto con los aumentos de producción, movilidad o capacidad técnica.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2871",
+      "title": "La capacidad de intervenir exige deliberar sobre fines y responsabilidades",
+      "statement": "Harari termina con una pregunta ética sobre quién responde por el uso de capacidades que afectan a otros seres y al entorno. El aumento de esas capacidades deja abierta la elección de fines comunes.",
+      "domain": "Poder y responsabilidad",
+      "kind": "concepto",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden representar los intereses de quienes soportan los efectos de una decisión con escaso poder para influir en ella?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Epílogo · El animal que se convirtió en un dios",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Epílogo · El animal que se convirtió en un dios",
+          "characterRange": [
+            1015443,
+            1015497
+          ],
+          "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari termina con una pregunta ética sobre quién responde por el uso de capacidades que afectan a otros seres y al entorno. El aumento de esas capacidades deja abierta la elección de fines comunes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
     }
   ],
   "edges": [
@@ -155621,6 +157632,238 @@ window.IDEALAB_IDEAS_GRAPH = {
       "kind": "matiza",
       "note": "La aceptación del medio de pago y la legitimidad social de una compraventa son cuestiones diferentes.",
       "evidence": []
+    },
+    {
+      "id": "r-3598",
+      "from": "idea-2819",
+      "to": "idea-2818",
+      "kind": "matiza",
+      "note": "La inclusión proclamada puede convivir durante mucho tiempo con barreras diferenciadas de acceso a cargos.",
+      "evidence": []
+    },
+    {
+      "id": "r-3599",
+      "from": "idea-2820",
+      "to": "idea-2809",
+      "kind": "ejemplifica",
+      "note": "Un mismo edificio conecta repertorios estéticos y adquiere significados locales distintos a lo largo del tiempo.",
+      "evidence": []
+    },
+    {
+      "id": "r-3600",
+      "from": "idea-2822",
+      "to": "idea-2821",
+      "kind": "matiza",
+      "note": "Una definición organizativa no agota la variedad de prácticas y tradiciones que pueden coexistir en una comunidad religiosa.",
+      "evidence": []
+    },
+    {
+      "id": "r-3601",
+      "from": "idea-2825",
+      "to": "idea-2802",
+      "kind": "ejemplifica",
+      "note": "Invocar una supuesta ley de la naturaleza fue un recurso de legitimación de un orden discriminatorio.",
+      "evidence": []
+    },
+    {
+      "id": "r-3602",
+      "from": "idea-2826",
+      "to": "idea-2827",
+      "kind": "relaciona",
+      "note": "Considerar alternativas contemporáneas reduce la tentación de confundir el desenlace conocido con una causa demostrada.",
+      "evidence": []
+    },
+    {
+      "id": "r-3603",
+      "from": "idea-2829",
+      "to": "idea-2790",
+      "kind": "relaciona",
+      "note": "Ambos argumentos piden evaluar efectos sobre individuos con medidas distintas del éxito agregado.",
+      "evidence": []
+    },
+    {
+      "id": "r-3604",
+      "from": "idea-2831",
+      "to": "idea-2830",
+      "kind": "precisa",
+      "note": "Un modelo con predicciones comprobables permite identificar las observaciones que pueden exigir revisión.",
+      "evidence": []
+    },
+    {
+      "id": "r-3605",
+      "from": "idea-2834",
+      "to": "idea-2833",
+      "kind": "matiza",
+      "note": "La capacidad de financiar investigación y el criterio empleado para elegir su dirección son dimensiones diferentes.",
+      "evidence": []
+    },
+    {
+      "id": "r-3606",
+      "from": "idea-2836",
+      "to": "idea-2833",
+      "kind": "ejemplifica",
+      "note": "El viaje de Cook ilustra cómo los intereses de varias instituciones sostienen la producción de conocimiento.",
+      "evidence": []
+    },
+    {
+      "id": "r-3607",
+      "from": "idea-2838",
+      "to": "idea-2820",
+      "kind": "matiza",
+      "note": "La restitución muestra la intervención de las comunidades contemporáneas en el destino de colecciones coloniales.",
+      "evidence": []
+    },
+    {
+      "id": "r-3608",
+      "from": "idea-2840",
+      "to": "idea-2825",
+      "kind": "ejemplifica",
+      "note": "Una clasificación entre lenguas se transformó sin respaldo en una jerarquía política de personas.",
+      "evidence": []
+    },
+    {
+      "id": "r-3609",
+      "from": "idea-2842",
+      "to": "idea-2841",
+      "kind": "precisa",
+      "note": "La contabilidad de un préstamo puede ilustrar el mecanismo sin atribuir a los bancos una proporción fija entre préstamos y caja.",
+      "evidence": []
+    },
+    {
+      "id": "r-3610",
+      "from": "idea-2843",
+      "to": "idea-2833",
+      "kind": "relaciona",
+      "note": "La investigación es uno de los destinos que Harari propone para la reinversión de excedentes.",
+      "evidence": []
+    },
+    {
+      "id": "r-3611",
+      "from": "idea-2846",
+      "to": "idea-2829",
+      "kind": "relaciona",
+      "note": "Ambos planteamientos requieren medir el éxito agregado y las condiciones individuales por separado.",
+      "evidence": []
+    },
+    {
+      "id": "r-3612",
+      "from": "idea-2848",
+      "to": "idea-2847",
+      "kind": "matiza",
+      "note": "La capacidad de conversión no elimina las condiciones de disponibilidad del recurso para un uso particular.",
+      "evidence": []
+    },
+    {
+      "id": "r-3613",
+      "from": "idea-2850",
+      "to": "idea-2793",
+      "kind": "precisa",
+      "note": "Los resultados conductuales ofrecen una vía de evaluar bienestar que la producción total no registra.",
+      "evidence": []
+    },
+    {
+      "id": "r-3614",
+      "from": "idea-2851",
+      "to": "idea-2843",
+      "kind": "relaciona",
+      "note": "La expansión de capacidad laboral o industrial y la demanda de sus productos ocupan lugares diferentes en el circuito que describe Harari.",
+      "evidence": []
+    },
+    {
+      "id": "r-3615",
+      "from": "idea-2852",
+      "to": "idea-2850",
+      "kind": "relaciona",
+      "note": "La biomasa y el bienestar responden a preguntas diferentes sobre el impacto de la ganadería intensiva.",
+      "evidence": []
+    },
+    {
+      "id": "r-3616",
+      "from": "idea-2853",
+      "to": "idea-2847",
+      "kind": "relaciona",
+      "note": "La infraestructura industrial introduce posibilidades físicas y necesidades nuevas de coordinación.",
+      "evidence": []
+    },
+    {
+      "id": "r-3617",
+      "from": "idea-2856",
+      "to": "idea-2857",
+      "kind": "precisa",
+      "note": "La frecuencia de conflictos observados aporta evidencia histórica y cubre una dimensión distinta de las expectativas de guerra.",
+      "evidence": []
+    },
+    {
+      "id": "r-3618",
+      "from": "idea-2859",
+      "to": "idea-2858",
+      "kind": "precisa",
+      "note": "El resultado depende de qué dimensión del bienestar se pregunta y para quién se estima la relación.",
+      "evidence": []
+    },
+    {
+      "id": "r-3619",
+      "from": "idea-2862",
+      "to": "idea-2855",
+      "kind": "relaciona",
+      "note": "El capítulo vincula el sentido que se atribuye a una actividad con las narraciones colectivas que comparten quienes la valoran.",
+      "evidence": []
+    },
+    {
+      "id": "r-3620",
+      "from": "idea-2863",
+      "to": "idea-2862",
+      "kind": "relaciona",
+      "note": "Son respuestas distintas que Harari explora al preguntar si la experiencia placentera basta para caracterizar una vida satisfactoria.",
+      "evidence": []
+    },
+    {
+      "id": "r-3621",
+      "from": "idea-2865",
+      "to": "idea-2868",
+      "kind": "ejemplifica",
+      "note": "Un dispositivo de rehabilitación permite plantear la distribución de acceso antes de debatir escenarios de mejora.",
+      "evidence": []
+    },
+    {
+      "id": "r-3622",
+      "from": "idea-2867",
+      "to": "idea-2866",
+      "kind": "precisa",
+      "note": "Los resultados atribuidos al programa deben remitir a los objetivos y la duración del proyecto efectivamente financiado.",
+      "evidence": []
+    },
+    {
+      "id": "r-3623",
+      "from": "idea-2869",
+      "to": "idea-2862",
+      "kind": "relaciona",
+      "note": "En ambos capítulos importa distinguir la satisfacción inmediata de los fines que una persona o una comunidad considera valiosos.",
+      "evidence": []
+    },
+    {
+      "id": "r-3624",
+      "from": "idea-2870",
+      "to": "idea-2850",
+      "kind": "precisa",
+      "note": "Evaluar las condiciones de otros animales exige observar dimensiones que no aparecen en los datos de producción.",
+      "evidence": []
+    },
+    {
+      "id": "r-3625",
+      "from": "idea-2870",
+      "to": "idea-2858",
+      "kind": "relaciona",
+      "note": "Una historia del bienestar debe explicitar qué se mide y a quién incluye cada indicador.",
+      "evidence": []
+    },
+    {
+      "id": "r-3626",
+      "from": "idea-2871",
+      "to": "idea-2869",
+      "kind": "precisa",
+      "note": "El epílogo amplía la pregunta por los fines de la tecnología al exigir responsabilidad por sus efectos sobre otros seres.",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -161363,6 +163606,94 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
           "findings": "Funciones del dinero, simplificación de precios, confianza monetaria, arbitraje y fronteras del mercado."
+        },
+        {
+          "start": 480301,
+          "end": 525558,
+          "sha256": "93b7d3f3357b5628d0ae77adf9ab363eadde2b792ceb75889998f2ecab2b6071",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Criterios del imperio, legitimación, mezcla cultural y distancia entre asimilación e igualdad."
+        },
+        {
+          "start": 525558,
+          "end": 590864,
+          "sha256": "837a534c120fecf55257abeaa89fef617b8a637ba6911f4e5b11362b35b32e9b",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Definición funcional de religión, expansión, sincretismo, problemas del mal y del orden, y distinción entre doctrina, ciencia y norma."
+        },
+        {
+          "start": 590864,
+          "end": 610639,
+          "sha256": "a5ccbc4bcb96d8d6bb823cc5c55db1c4841eb1ce5be0b3875822921e56bbda11",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Sesgo retrospectivo, causalidad, respuesta a predicciones y diferencia entre difusión y bienestar."
+        },
+        {
+          "start": 610639,
+          "end": 678529,
+          "sha256": "954bb5a6a7e8adbcf156c00af5f07901c772bc1e96aa22c2801036e5e42ef96e",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Ignorancia revisable, contraste empírico, pronósticos agregados, prioridades de investigación y progreso sujeto a evidencia."
+        },
+        {
+          "start": 678529,
+          "end": 747668,
+          "sha256": "4d9c23b1c2ff3b9367b0d11ec6be322fe4f8fb804e4f283a46e0e7957afa0967",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Doble uso institucional del conocimiento, incertidumbre cartográfica, comparaciones imperiales y límites al extrapolar parentescos lingüísticos."
+        },
+        {
+          "start": 747668,
+          "end": 818062,
+          "sha256": "18fe6602c262c3ce53a2479cd30a2b53aa57fd3a987df9fc5e64868322502fd1",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Crédito, reinversión, instituciones de confianza y diferencia entre crecimiento, distribución y daño."
+        },
+        {
+          "start": 818062,
+          "end": 855418,
+          "sha256": "b329da81ef0b8d115ba197b16521545390c7e5000f579e01d615c849f1362a32",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Conversión energética, disponibilidad efectiva, productividad y bienestar animal, y relación entre producción y consumo."
+        },
+        {
+          "start": 855418,
+          "end": 916752,
+          "sha256": "b8f46ee58cd2ed5529dcf1d6a55f478bcc925297dc4f5ef67e97ae17f8acce05",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Biomasa y degradación, horarios comunes, cambio de funciones de la familia, pertenencia imaginada y medición de la paz."
+        },
+        {
+          "start": 916752,
+          "end": 970317,
+          "sha256": "5b3f52243fcba8f08853f0d32d14e92cc4a43e4d7d81df925c2152135f17c75f",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Medición del bienestar, evidencia posterior sobre ingresos y lotería, causalidad, significado vital y el enfoque budista del apego."
+        },
+        {
+          "start": 970317,
+          "end": 1013739,
+          "sha256": "824d7af70e8a9d9dcc5c3e4d0d27b325d10eb18f118d9a2b301723c124b1d9c5",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Límites de la intervención deliberada, rehabilitación y mejora, simulación y conciencia, contraste documental del Human Brain Project y gobernanza de fines."
+        },
+        {
+          "start": 1013739,
+          "end": 1015975,
+          "sha256": "593e28715ff82382ee988c837328640560ec44c9312a77a82fa642d0bfee6bab",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Se completa la lectura del epílogo con su balance del bienestar entre especies y su pregunta por la responsabilidad en el uso del poder acumulado."
         }
       ],
       "previousReviews": {
