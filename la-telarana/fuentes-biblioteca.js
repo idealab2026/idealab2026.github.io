@@ -4159,6 +4159,94 @@
         "name": "Atlántida",
         "kind": "Lugar mítico",
         "note": "Suleyman alude al relato platónico como una de las imágenes de oleadas destructoras que abren el capítulo."
+      },
+      {
+        "id": "manu",
+        "name": "Manu",
+        "kind": "Personaje mítico",
+        "note": "1. La contención no es vIAble. Figura de la tradición hinduista evocada en la comparación de relatos sobre el diluvio.",
+        "characterRange": [
+          170,
+          212
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "epopeya-gilgamesh",
+        "name": "Epopeya de Gilgamesh",
+        "kind": "Obra",
+        "note": "1. La contención no es vIAble. Relato mesopotámico que abre la comparación del diluvio con una transformación tecnológica que altera el orden existente.",
+        "characterRange": [
+          320,
+          355
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "noe",
+        "name": "Noé",
+        "kind": "Personaje bíblico",
+        "note": "1. La contención no es vIAble. Figura del relato bíblico del diluvio. El libro lo yuxtapone a relatos procedentes de otras tradiciones.",
+        "characterRange": [
+          486,
+          522
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "platon",
+        "name": "Platón",
+        "kind": "Persona",
+        "note": "1. La contención no es vIAble. El ensayo invoca la Atlántida platónica como otro motivo narrativo de destrucción por el agua.",
+        "characterRange": [
+          544,
+          576
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "deepmind",
+        "name": "DeepMind",
+        "kind": "Organización",
+        "note": "1. La contención no es vIAble. El narrador sitúa su punto de partida profesional en la fundación de este laboratorio de IA en Londres.",
+        "characterRange": [
+          7668,
+          7706
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "demis-hassabis",
+        "name": "Demis Hassabis",
+        "kind": "Persona",
+        "note": "1. La contención no es vIAble. Cofundador del laboratorio según el relato de Suleyman y el testimonio institucional de Hassabis.",
+        "characterRange": [
+          7707,
+          7750
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "shane-legg",
+        "name": "Shane Legg",
+        "kind": "Persona",
+        "note": "1. La contención no es vIAble. Cofundador de DeepMind identificado en la narración de Suleyman.",
+        "characterRange": [
+          7723,
+          7750
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "netscape",
+        "name": "Netscape",
+        "kind": "Empresa",
+        "note": "1. La contención no es vIAble. El recuerdo adolescente de usar este navegador ilustra el entusiasmo del autor por el acceso a la web.",
+        "characterRange": [
+          26091,
+          26129
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
       }
     ],
     "canonicalDriveReview": {
@@ -4177,9 +4265,33 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Primera extracción de entidades y atribuciones del pasaje: Capítulo 1, «La contención no es viable»."
+        },
+        {
+          "start": 4700,
+          "end": 38566,
+          "sha256": "411054bc8fc2c35f186fca6224d362236643b6ead68e91a7b678678eedea90db",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Relatos del diluvio, fundación de DeepMind, difusión tecnológica y planteamiento de los riesgos sociales y políticos. Se distinguen las anécdotas y los escenarios de los hechos documentados."
         }
       ]
-    }
+    },
+    "relationships": [
+      {
+        "a": "demis-hassabis",
+        "b": "deepmind",
+        "type": "Cofundación",
+        "source": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/",
+        "note": "Demis Hassabis fecha la fundación en 2010 e identifica a sus dos cofundadores."
+      },
+      {
+        "a": "shane-legg",
+        "b": "deepmind",
+        "type": "Cofundación",
+        "source": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/",
+        "note": "El testimonio de Hassabis identifica a Shane Legg como cofundador."
+      }
+    ]
   },
   {
     "slug": "psicologia-dinero",

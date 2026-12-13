@@ -133926,6 +133926,402 @@ window.IDEALAB_IDEAS_GRAPH = {
           "url": "https://assets.cambridge.org/97805210/24976/frontmatter/9780521024976_frontmatter.pdf"
         }
       ]
+    },
+    {
+      "id": "idea-3115",
+      "title": "La metáfora de la ola representa difusión y consecuencias sistémicas",
+      "statement": "El libro pasa de relatos culturales de inundación a un marco para describir cambios que comienzan en ámbitos reducidos y después transforman instituciones y prácticas a gran escala.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué casos la difusión tecnológica se parece a una ola y en cuáles es reversible o fragmentaria?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            2161,
+            2235
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro pasa de relatos culturales de inundación a un marco para describir cambios que comienzan en ámbitos reducidos y después transforman instituciones y prácticas a gran escala.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3116",
+      "title": "La próxima ola se apoya en la inteligencia y la biología",
+      "statement": "El ensayo considera la IA y la biología sintética como tecnologías de uso general que amplían la capacidad de intervenir sobre dos fundamentos del mundo humano.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué criterios permiten determinar si dos familias de tecnologías forman realmente una misma ola?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            5282,
+            5340
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo considera la IA y la biología sintética como tecnologías de uso general que amplían la capacidad de intervenir sobre dos fundamentos del mundo humano.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3117",
+      "title": "Los beneficios y riesgos pueden crecer con la misma difusión",
+      "statement": "El autor plantea que usos sociales valiosos y daños de gran alcance pueden derivarse de las mismas capacidades. La realización de sus escenarios depende de cómo y por quién se utilicen.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué beneficios y daños comparten una causa y cuáles se pueden disociar mediante decisiones de despliegue?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            5806,
+            5857
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor plantea que usos sociales valiosos y daños de gran alcance pueden derivarse de las mismas capacidades. La realización de sus escenarios depende de cómo y por quién se utilicen.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3118",
+      "title": "Un avance en una familia tecnológica puede acelerar las otras",
+      "statement": "El ensayo presenta la IA, la robótica y las tecnologías genéticas como ámbitos conectados. Plantea que un progreso puede acelerar desarrollos de otros ámbitos y hacer menos previsible su efecto agregado.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué sectores se mide una aceleración complementaria y qué límites materiales la frenan?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            11647,
+            11701
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo presenta la IA, la robótica y las tecnologías genéticas como ámbitos conectados. Plantea que un progreso puede acelerar desarrollos de otros ámbitos y hacer menos previsible su efecto agregado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3119",
+      "title": "El libro anticipa rendimiento humano generalizado en un plazo corto",
+      "statement": "Suleyman formula durante la escritura una previsión de rendimiento comparable al humano en una amplia variedad de tareas en unos tres años. La amplitud de tareas y el criterio de comparación quedan abiertos.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tareas, poblaciones de referencia y medidas harían comprobable esta previsión?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            10658,
+            10736
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman formula durante la escritura una previsión de rendimiento comparable al humano en una amplia variedad de tareas en unos tres años. La amplitud de tareas y el criterio de comparación quedan abiertos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3120",
+      "title": "La reposición de empleos depende de qué nuevas tareas se puedan automatizar",
+      "statement": "El autor describe la objeción de que una tecnología genera nuevos sectores y empleos. Pregunta si esa respuesta seguirá funcionando si también se automatiza una parte sustancial de los nuevos puestos.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distinguiría la sustitución de tareas, la reconfiguración del empleo y una caída persistente del empleo agregado?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            19038,
+            19117
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor describe la objeción de que una tecnología genera nuevos sectores y empleos. Pregunta si esa respuesta seguirá funcionando si también se automatiza una parte sustancial de los nuevos puestos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3121",
+      "title": "La aversión al pesimismo puede postergar decisiones sobre riesgos",
+      "statement": "Suleyman reúne bajo este término conductas de evitación que describe a partir de experiencias en la industria. Las anécdotas ilustran el concepto y dejan abierta su prevalencia.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distingue la evitación de un riesgo de un desacuerdo razonable sobre su plausibilidad?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            23731,
+            23790
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman reúne bajo este término conductas de evitación que describe a partir de experiencias en la industria. Las anécdotas ilustran el concepto y dejan abierta su prevalencia.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3122",
+      "title": "La vigilancia extrema puede ser un coste de la respuesta tecnológica",
+      "statement": "El autor advierte que algunos gobiernos podrían usar la protección frente a riesgos como justificación de una vigilancia intrusiva. Es uno de los escenarios extremos del dilema político que plantea.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué instituciones pueden exigir rendición de cuentas y proteger derechos mientras se controla un riesgo real?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            14270,
+            14304
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor advierte que algunos gobiernos podrían usar la protección frente a riesgos como justificación de una vigilancia intrusiva. Es uno de los escenarios extremos del dilema político que plantea.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3123",
+      "title": "Una moratoria unilateral tropieza con incentivos estratégicos",
+      "statement": "El ensayo duda de que gobiernos y empresas renuncien aisladamente a tecnologías que consideran de gran valor económico o estratégico. Invita a examinar las condiciones de coordinación.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué mecanismos de verificación y reciprocidad harían sostenible una restricción coordinada?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            15143,
+            15195
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo duda de que gobiernos y empresas renuncien aisladamente a tecnologías que consideran de gran valor económico o estratégico. Invita a examinar las condiciones de coordinación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3124",
+      "title": "Contener exige mecanismos técnicos, sociales y legales coordinados",
+      "statement": "El autor emplea contención para hablar de una capacidad de supervisar y limitar el desarrollo o uso. Su definición abarca varias capas de decisión, desde los diseños de ingeniería hasta las instituciones.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué capa interviene antes de que un daño ocurra y quién tiene mandato para activarla?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            16993,
+            17050
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor emplea contención para hablar de una capacidad de supervisar y limitar el desarrollo o uso. Su definición abarca varias capas de decisión, desde los diseños de ingeniería hasta las instituciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3125",
+      "title": "Los desarrolladores tienen una responsabilidad que comparten las instituciones",
+      "statement": "Suleyman reclama que los creadores afronten los posibles fallos de su tecnología. El texto exige además respuestas políticas y sociales con capacidad de actuar sobre el conjunto.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se reparten los deberes entre quienes construyen, despliegan, regulan y sufren las consecuencias de una tecnología?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            26895,
+            26948
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman reclama que los creadores afronten los posibles fallos de su tecnología. El texto exige además respuestas políticas y sociales con capacidad de actuar sobre el conjunto.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3126",
+      "title": "Un sistema que funciona puede fracasar en su propósito social",
+      "statement": "El bloque final distingue la avería del daño causado al operar normalmente en un contexto institucional dado. Esta distinción amplía la noción de seguridad a los efectos del uso y la gobernanza.",
+      "domain": "Gobernanza de la tecnología",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicador detectaría un fracaso social aun cuando el rendimiento técnico cumple especificaciones?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "1. La contención no es vIAble",
+          "characterRange": [
+            36510,
+            36559
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El bloque final distingue la avería del daño causado al operar normalmente en un contexto institucional dado. Esta distinción amplía la noción de seguridad a los efectos del uso y la gobernanza.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "1. La contención no es vIAble",
+        "exactQuote": false
+      }
     }
   ],
   "edges": [
@@ -167943,6 +168339,54 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3114",
       "to": "idea-2754"
+    },
+    {
+      "id": "r-3753",
+      "kind": "derivacion",
+      "note": "Las dos tecnologías principales dan contenido al patrón general de difusión que el autor introduce con la ola.",
+      "evidence": [],
+      "from": "idea-3116",
+      "to": "idea-3115"
+    },
+    {
+      "id": "r-3754",
+      "kind": "apoyo",
+      "note": "La interacción entre ámbitos es el motivo por el que el autor investiga sus impactos conjuntos.",
+      "evidence": [],
+      "from": "idea-3118",
+      "to": "idea-3116"
+    },
+    {
+      "id": "r-3755",
+      "kind": "objecion",
+      "note": "La protección ante el daño puede generar un riesgo adicional para los derechos de las personas.",
+      "evidence": [],
+      "from": "idea-3122",
+      "to": "idea-3117"
+    },
+    {
+      "id": "r-3756",
+      "kind": "requisito_probatorio",
+      "note": "La contención exige explicar cómo sostener límites cuando los actores temen que otros sigan avanzando.",
+      "evidence": [],
+      "from": "idea-3123",
+      "to": "idea-3124"
+    },
+    {
+      "id": "r-3757",
+      "kind": "derivacion",
+      "note": "La visión de varias capas exige actuaciones de desarrolladores, instituciones y sociedad.",
+      "evidence": [],
+      "from": "idea-3125",
+      "to": "idea-3124"
+    },
+    {
+      "id": "r-3758",
+      "kind": "ejemplo",
+      "note": "La separación entre éxito de ingeniería y protección social hace visible la coexistencia de beneficios y daños.",
+      "evidence": [],
+      "from": "idea-3126",
+      "to": "idea-3117"
     }
   ],
   "sourceProgress": {
@@ -174211,6 +174655,14 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Extracción conceptual y formulación de una pregunta de contraste: Abaratamiento y difusión de tecnologías."
+        },
+        {
+          "start": 4700,
+          "end": 38566,
+          "sha256": "411054bc8fc2c35f186fca6224d362236643b6ead68e91a7b678678eedea90db",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 1 completo. Difusión, optimismo defensivo, dilema entre catástrofe y vigilancia, transformación del trabajo y contención como arquitectura de gobernanza."
         }
       ]
     },
