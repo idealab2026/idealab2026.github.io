@@ -108251,6 +108251,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se señala que el acceso a testimonios y las obligaciones de secreto de funcionarios son cuestiones distintas."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [52820, 58200)",
+          "characterRange": [
+            52820,
+            58200
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión distingue petición de documentos, eventual desclasificación y control parlamentario."
         }
       ],
       "documentaryReferences": [
@@ -108425,6 +108438,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La presencia alegada de un proveedor se usa para inferir usos concretos de datos, que requieren evidencias separadas."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [93020, 97900)",
+          "characterRange": [
+            93020,
+            97900
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se discuten la justificación, el coste y el uso de una adquisición con documentación propia."
         }
       ]
     },
@@ -109785,6 +109811,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se exploran apoyos distintos para una investidura y se formula un pronóstico sobre el pacto."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [10300, 16200)",
+          "characterRange": [
+            10300,
+            16200
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Feijóo recuerda el resultado de 2023 y plantea condiciones en caso de necesitar un pacto."
         }
       ],
       "documentaryReferences": [
@@ -111699,6 +111738,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se asocian actos de regularización y nacionalidad con el resultado electoral. Son procedimientos con efectos jurídicos distintos."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [64250, 69500)",
+          "characterRange": [
+            64250,
+            69500
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se debate sobre posibles decisiones de retorno y volúmenes alegados de una regularización."
         }
       ],
       "documentaryReferences": [
@@ -111845,6 +111897,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [26300, 29490)",
+          "characterRange": [
+            26300,
+            29490
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se separan compromisos y recursos presupuestarios que financian prestaciones."
         }
       ]
     },
@@ -112063,6 +112128,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Los interlocutores entrelazan alegaciones y pronósticos sobre resoluciones. Se deben comprobar actos y estados procesales por separado."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [76400, 89000)",
+          "characterRange": [
+            76400,
+            89000
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se formulan preguntas, denuncias y atribuciones sobre financiación que requieren expedientes y resoluciones concretos."
         }
       ]
     },
@@ -112339,6 +112417,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se valora el contraste entre visiones y el establecimiento de algunos criterios comunes."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [109520, 111150)",
+          "characterRange": [
+            109520,
+            111150
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El candidato propone comparar condiciones de vida entre 2018 y 2026, una pregunta que admite métricas distinguidas."
         }
       ]
     },
@@ -114889,6 +114980,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [51200, 55600)",
+          "characterRange": [
+            51200,
+            55600
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se mencionan magnitudes de redes y de entradas que precisan denominador y comprobación por episodio."
         }
       ],
       "documentaryReferences": [
@@ -115158,6 +115262,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se anticipa la continuidad o reversión de políticas y nombramientos tras el cambio en la composición parlamentaria."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [19860, 23000)",
+          "characterRange": [
+            19860,
+            23000
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El candidato anticipa cambiar el número de ministerios y mantener la actividad de algunas áreas."
         }
       ],
       "documentaryReferences": [
@@ -115540,6 +115657,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [17800, 22500)",
+          "characterRange": [
+            17800,
+            22500
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se citan órganos autonómicos y acuerdos políticos de distintos ámbitos competenciales."
         }
       ],
       "documentaryReferences": [
@@ -116150,6 +116280,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [14200, 18900)",
+          "characterRange": [
+            14200,
+            18900
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje distingue negociación parlamentaria y distribución de carteras."
         }
       ],
       "documentaryReferences": [
@@ -116778,6 +116921,928 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2666",
+      "title": "Protocolo compartido y prueba de una rectificación en campaña",
+      "statement": "Jordi Wild anuncia formato y verificadores comunes para tres entrevistas. Para determinar comparabilidad conviene registrar duración efectiva, preguntas, fuentes empleadas y correcciones en cada una.",
+      "kind": "metodo",
+      "domain": "Periodismo",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [20, 4010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirmaciones recibieron una comprobación reproducible y qué fuente se citó para corregirlas?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [20, 4010)",
+          "characterRange": [
+            20,
+            4010
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2667",
+      "title": "Polarización percibida y atribución entre actores",
+      "statement": "Feijóo atribuye la polarización a Sánchez y el presentador propone responsabilidad compartida. Pueden compararse discursos, cambios en actitudes de grupos y exposición mediática durante un periodo común.",
+      "kind": "tesis",
+      "domain": "Comunicación política",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [6310, 10980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado diferenciaría movilización de un bloque y aumento general de hostilidad política?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [6310, 10980)",
+          "characterRange": [
+            6310,
+            10980
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2668",
+      "title": "Mayoría electoral y propuesta de candidatura a investidura",
+      "statement": "La conversación cita las diferencias de escaños de 2023 y las consultas del rey. El artículo 99 prevé propuesta, debate y votación. El resultado electoral permite cotejar qué apoyos podía reunir cada candidatura.",
+      "kind": "metodo",
+      "domain": "Política institucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [10480, 15000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué apoyos constaron en votaciones y cuándo se planteó cada candidatura?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [10480, 15000)",
+          "characterRange": [
+            10480,
+            15000
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución Española, investidura, nombramientos y presupuestos",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        },
+        {
+          "label": "Junta Electoral Central · resultados oficiales del Congreso en 2023",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18907"
+        }
+      ]
+    },
+    {
+      "id": "idea-2669",
+      "title": "Acuerdo de coalición y facultades de nombramiento ministerial",
+      "statement": "Feijóo evita especificar qué ministerios reservaría y afirma que el presidente tendría preponderancia en algunos nombramientos. La ley recoge la propuesta presidencial de nombramiento y cese. Los compromisos de coalición tienen otra naturaleza.",
+      "kind": "concepto",
+      "domain": "Política institucional",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [14920, 18710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué distribución se anuncia y qué nombramiento formal la materializa?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [14920, 18710)",
+          "characterRange": [
+            14920,
+            18710
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 50/1997 del Gobierno",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336"
+        },
+        {
+          "label": "BOE · Constitución Española, investidura, nombramientos y presupuestos",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2670",
+      "title": "Reducción de carteras, traslado de funciones y coste efectivo",
+      "statement": "El candidato anuncia entre catorce y quince carteras y agrupar políticas de igualdad y vivienda. Para evaluar el efecto se deben comparar competencias, personal, ejecución y resultados de cada área.",
+      "kind": "metodo",
+      "domain": "Administración pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [19400, 22960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué funciones, recursos o servicios se trasladan o modifican con el nuevo organigrama?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [19400, 22960)",
+          "characterRange": [
+            19400,
+            22960
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 50/1997 del Gobierno",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336"
+        }
+      ]
+    },
+    {
+      "id": "idea-2671",
+      "title": "PIB agregado, producción por habitante y productividad del trabajo",
+      "statement": "Feijóo atribuye crecimiento a población y gasto, y habla de menor productividad. Las cuentas permiten distinguir crecimiento real, por persona, por ocupado y por hora. La contribución causal del gasto requiere un análisis adicional.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [23310, 26020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ocurre al comparar crecimiento real, población y horas para el mismo periodo?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [23310, 26020)",
+          "characterRange": [
+            23310,
+            26020
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "INE · contabilidad nacional anual, 2023 a 2025",
+          "url": "https://www.ine.es/dyngs/Prensa/CNA2025.htm"
+        },
+        {
+          "label": "INE · estadística continua de población, octubre de 2026",
+          "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2672",
+      "title": "Revalorización, edad ordinaria y compatibilidad con trabajo",
+      "statement": "El candidato declara mantener actualización con precios y facilitar trabajo después de la edad ordinaria. La ley fija requisitos por edad y cotización en un calendario transitorio. La jubilación activa ya cuenta con un régimen de compatibilidad.",
+      "kind": "metodo",
+      "domain": "Pensiones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [26910, 30500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambian las propuestas respecto del porcentaje, requisitos y colectivos vigentes?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [26910, 30500)",
+          "characterRange": [
+            26910,
+            30500
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley General de la Seguridad Social, artículos 58 y 205 y disposición transitoria séptima",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+        },
+        {
+          "label": "BOE · Real Decreto-ley 11/2024 sobre compatibilidad de jubilación y trabajo",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26917"
+        }
+      ]
+    },
+    {
+      "id": "idea-2673",
+      "title": "Absentismo, incapacidad temporal y demostración de fraude",
+      "statement": "La conversación compara el absentismo de empleados y autónomos y registra una rectificación numérica. Las tasas de ausencia, bajas médicas y fraude deben compartir población, periodo y definición antes de atribuir ahorros.",
+      "kind": "objecion",
+      "domain": "Mercado laboral",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [30610, 35170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fracción de ausencias se documentó como incapacidad, otras causas o fraude confirmado?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [30610, 35170)",
+          "characterRange": [
+            30610,
+            35170
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2674",
+      "title": "Franquicia de IVA, límite europeo y diseño nacional",
+      "statement": "Feijóo anuncia una franquicia bajo 85.000 euros de facturación y menciona un posible margen. La directiva permite a los Estados establecer franquicias bajo determinadas condiciones. El efecto depende del umbral aplicado, las compras y la deducibilidad.",
+      "kind": "objecion",
+      "domain": "Fiscalidad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [35250, 37730)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué norma nacional fijaría los requisitos y qué cambia para el IVA soportado de la empresa?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [35250, 37730)",
+          "characterRange": [
+            35250,
+            37730
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Unión Europea · Directiva 2020/285 sobre el régimen especial de pequeñas empresas",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32020L0285"
+        }
+      ]
+    },
+    {
+      "id": "idea-2675",
+      "title": "Subida nominal, tarifa del IRPF e ingreso real disponible",
+      "statement": "El candidato sostiene que una subida salarial nominal puede alterar la cuota y coexistir con pérdida de poder adquisitivo. El resultado depende de la tarifa efectiva, cotizaciones, deducciones e inflación en el periodo.",
+      "kind": "concepto",
+      "domain": "Fiscalidad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [38200, 40300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia en un ejemplo reproducible con renta inicial, tarifa e índice de precios definidos?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [38200, 40300)",
+          "characterRange": [
+            38200,
+            40300
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2676",
+      "title": "Deuda autonómica en euros, proporción del PIB y diferencia entre periodos",
+      "statement": "El presentador cita niveles de deuda de Galicia y el candidato responde con una posición comparativa. Una comprobación requiere elegir fechas, medida, denominador y universo de comunidades.",
+      "kind": "metodo",
+      "domain": "Finanzas públicas",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [40840, 44020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia el orden por incremento absoluto, relativo o en puntos del PIB?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [40840, 44020)",
+          "characterRange": [
+            40840,
+            44020
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de España · Boletín Estadístico, endeudamiento público por administraciones",
+          "url": "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/InformesBoletinesRevistas/BoletinEstadistico/26/Fich/be_enero2026_es.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2677",
+      "title": "Subvenciones, préstamos y financiación común de la recuperación",
+      "statement": "El candidato califica de deuda fondos descritos como transferencias. El plan de la Comisión distingue subvenciones y préstamos de España. La emisión común europea y la deuda directamente desembolsada a España corresponden a obligaciones diferentes.",
+      "kind": "objecion",
+      "domain": "Finanzas públicas",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [44350, 47400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué importe corresponde a cada categoría y quién figura como deudor?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [44350, 47400)",
+          "characterRange": [
+            44350,
+            47400
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · préstamos y subvenciones en el plan español de recuperación",
+          "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/spains-recovery-and-resilience-plan_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-2678",
+      "title": "Objetivo aliado de gasto, componentes y calendario",
+      "statement": "La entrevista debate el 3,5 por ciento del PIB. La declaración de La Haya separa gasto esencial de defensa, gasto relacionado con seguridad y resiliencia, horizonte de 2035 y revisión en 2029.",
+      "kind": "metodo",
+      "domain": "Política de defensa",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [46700, 49550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del compromiso se examina y cómo se calcularía con una ejecución presupuestaria concreta?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [46700, 49550)",
+          "characterRange": [
+            46700,
+            49550
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · declaración de la Cumbre de La Haya de 2025",
+          "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+        }
+      ]
+    },
+    {
+      "id": "idea-2679",
+      "title": "Autorización parlamentaria y prórroga del presupuesto",
+      "statement": "Feijóo vincula control democrático y votación presupuestaria. El artículo 134 regula examen y aprobación de las cuentas y prórroga automática de los presupuestos anteriores si el nuevo ejercicio comienza sin aprobación.",
+      "kind": "objecion",
+      "domain": "Finanzas públicas",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [49100, 51350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué gasto se ejecutó bajo una prórroga y qué autorizaciones específicas constan?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [49100, 51350)",
+          "characterRange": [
+            49100,
+            51350
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución Española, investidura, nombramientos y presupuestos",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2680",
+      "title": "Señales en redes, alertas oficiales y llegadas registradas",
+      "statement": "El candidato usa cifras distintas para interés en redes y entradas en Ceuta y alude a avisos de inteligencia. Esas cifras, sus fechas y las actuaciones administrativas corresponden a registros diferentes.",
+      "kind": "metodo",
+      "domain": "Protección civil",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [51980, 55760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos acreditan aviso, recepción, decisión y resultados de cada episodio de 2021 y 2026?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [51980, 55760)",
+          "characterRange": [
+            51980,
+            55760
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Servicio de Estudios del Parlamento Europeo · crisis de Ceuta de 2026",
+          "url": "https://research.europarl.europa.eu/EPRS_BRI%282026%29791481"
+        }
+      ]
+    },
+    {
+      "id": "idea-2681",
+      "title": "Declaración del Parlamento Europeo y responsabilidad de un Gobierno",
+      "statement": "La entrevista menciona una resolución europea y atribuye una posición al Gobierno español. El texto y el registro parlamentario identifican la naturaleza y los votos del acto. La posición del Ejecutivo debe acreditarse por sus propias actuaciones.",
+      "kind": "concepto",
+      "domain": "Diplomacia",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [56500, 60290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos acreditan cada posición y cuáles son los efectos jurídicos del acto?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [56500, 60290)",
+          "characterRange": [
+            56500,
+            60290
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parlamento Europeo · resolución sobre la protección fronteriza en Ceuta",
+          "url": "https://barcelona.europarl.europa.eu/es/news/ceuta-borders-protection"
+        }
+      ]
+    },
+    {
+      "id": "idea-2682",
+      "title": "Criterios de ayudas, unidad beneficiaria y condición de residencia",
+      "statement": "El candidato combina propuestas de arraigo y cotización con afirmaciones sobre perceptores del ingreso mínimo vital. Las normas y las estadísticas distinguen requisitos, titulares, hogares y personas asociadas.",
+      "kind": "metodo",
+      "domain": "Política social",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [61000, 64450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué población cuenta la cifra citada y qué requisitos modificaría la propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [61000, 64450)",
+          "characterRange": [
+            61000,
+            64450
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 19/2021 sobre ingreso mínimo vital",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007"
+        }
+      ]
+    },
+    {
+      "id": "idea-2683",
+      "title": "Reglamento europeo de retorno, calendario y acuerdos con terceros países",
+      "statement": "Feijóo defiende acuerdos de retorno con terceros países. El reglamento de 2026 fija condiciones y calendario de aplicación. La existencia de la norma y los acuerdos concretos son comprobaciones separadas.",
+      "kind": "metodo",
+      "domain": "Derecho migratorio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [64600, 67900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué garantías y decisiones individuales se requieren en el supuesto descrito?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [64600, 67900)",
+          "characterRange": [
+            64600,
+            67900
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Unión Europea · Reglamento 2026/2280 y calendario de aplicación",
+          "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81583"
+        }
+      ]
+    },
+    {
+      "id": "idea-2684",
+      "title": "País de nacimiento, nacionalidad y proyección poblacional",
+      "statement": "El candidato usa origen extranjero, nacionalidad e inmigración en el mismo cálculo. El INE publica series con definiciones diferenciadas. Una proyección depende de hipótesis futuras y no se obtiene extrapolando una proporción aislada.",
+      "kind": "objecion",
+      "domain": "Demografía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [67030, 69700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicador reproduce cada cifra con el mismo periodo y denominador?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [67030, 69700)",
+          "characterRange": [
+            67030,
+            69700
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "INE · estadística continua de población, octubre de 2026",
+          "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.htm"
+        },
+        {
+          "label": "BOE · Real Decreto 316/2026 y condiciones para autorizaciones",
+          "url": "https://www.boe.es/eli/es/rd/2026/04/14/316"
+        }
+      ]
+    },
+    {
+      "id": "idea-2685",
+      "title": "Fotografía, cronología y conocimiento atribuible",
+      "statement": "El presentador pregunta por fotografías de Feijóo con Marcial Dorado. El candidato da su cronología y la contrasta con actuaciones posteriores. Una imagen puede fechar un encuentro y la atribución de conocimientos exige pruebas adicionales.",
+      "kind": "metodo",
+      "domain": "Responsabilidad pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [70880, 75600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes distinguen la fecha de las imágenes, las actuaciones públicas y lo que podía saberse en ese momento?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [70880, 75600)",
+          "characterRange": [
+            70880,
+            75600
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2686",
+      "title": "Partícipe a título lucrativo, condena penal y responsabilidad política",
+      "statement": "La entrevista compara Gürtel con otros casos y afirma que se anuló el pronunciamiento respecto del PP. La revisión de 2020 mantuvo la responsabilidad civil a título lucrativo en la primera época. La dimisión y la censura pertenecen al plano político.",
+      "kind": "objecion",
+      "domain": "Responsabilidad pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [78450, 84800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasajes del fallo delimitan cada tipo de responsabilidad y a quién afectan?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [78450, 84800)",
+          "characterRange": [
+            78450,
+            84800
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "El País · alcance de la sentencia del Tribunal Supremo en la primera época de Gürtel",
+          "url": "https://elpais.com/espana/2020-10-14/una-sentencia-que-no-borra-la-financiacion-ilegal-del-pp-un-partido-beneficiado-por-la-corrupcion.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2687",
+      "title": "Contacto de representantes y prueba de un acuerdo alegado",
+      "statement": "El diálogo distingue una conversación entre abogados, decisiones de representación y un presunto ofrecimiento que el candidato niega. Cada afirmación requiere evidencia específica sobre interlocutores, autorización y actos.",
+      "kind": "metodo",
+      "domain": "Responsabilidad pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [85200, 90120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comunicaciones o resoluciones permiten acreditar cada hecho sin inferir un acuerdo por el contacto?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [85200, 90120)",
+          "characterRange": [
+            85200,
+            90120
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2688",
+      "title": "Adquisición de un inmueble, autorización de uso y comparación de costes",
+      "statement": "El entrevistador plantea precio y aptitud de una sede. La licitación o adquisición, la compatibilidad urbanística y las alternativas requieren documentos y perímetros comparables.",
+      "kind": "metodo",
+      "domain": "Contratación pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [92530, 96650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué expediente acredita el precio, la disponibilidad de uso y las alternativas consideradas?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [92530, 96650)",
+          "characterRange": [
+            92530,
+            96650
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2689",
+      "title": "Dominio de un idioma e interpretación institucional",
+      "statement": "El candidato distingue interlocución directa y traducción profesional en negociaciones. La competencia lingüística y el control de términos en documentos ofrecen garantías distintas.",
+      "kind": "concepto",
+      "domain": "Diplomacia",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [98650, 101220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mecanismos lingüísticos se prevén para conversaciones y textos oficiales?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [98650, 101220)",
+          "characterRange": [
+            98650,
+            101220
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2690",
+      "title": "Comparación de bienestar entre dos años de referencia",
+      "statement": "En su alegato, Feijóo propone comparar bienestar entre 2018 y 2026 mediante precios, servicios e impuestos. Una prueba necesita medidas por ámbito y distribuciones de ingresos y acceso.",
+      "kind": "metodo",
+      "domain": "Política pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F80",
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "author": "Alberto Núñez Feijóo y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [108990, 111150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores resultan comparables entre ambos años y dónde se observan resultados divergentes?",
+      "evidence": [
+        {
+          "sourceId": "F80",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [108990, 111150)",
+          "characterRange": [
+            108990,
+            111150
+          ],
+          "speaker": "Alberto Núñez Feijóo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "INE · contabilidad nacional anual, 2023 a 2025",
+          "url": "https://www.ine.es/dyngs/Prensa/CNA2025.htm"
         }
       ]
     }
@@ -148561,6 +149626,231 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Una comparación pública mejora si define qué evidencia puede cambiar una posición.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3484",
+      "from": "idea-2666",
+      "to": "idea-2550",
+      "kind": "precisa",
+      "note": "Un verificador y las referencias a las que recurre cumplen funciones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3485",
+      "from": "idea-2667",
+      "to": "idea-2539",
+      "kind": "relaciona",
+      "note": "El comportamiento convergente no establece por sí solo un origen común.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3486",
+      "from": "idea-2668",
+      "to": "idea-2484",
+      "kind": "precisa",
+      "note": "Aclara los pasos entre escrutinio y elección parlamentaria de un presidente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3487",
+      "from": "idea-2669",
+      "to": "idea-2668",
+      "kind": "relaciona",
+      "note": "La designación de ministros requiere un acto posterior al de investidura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3488",
+      "from": "idea-2670",
+      "to": "idea-2669",
+      "kind": "precisa",
+      "note": "La composición formal del gobierno y el trabajo que absorbe cada órgano se pueden verificar por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3489",
+      "from": "idea-2671",
+      "to": "idea-2551",
+      "kind": "relaciona",
+      "note": "Medir población y empleo permite concretar una parte de la descomposición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3490",
+      "from": "idea-2672",
+      "to": "idea-2534",
+      "kind": "relaciona",
+      "note": "Las reglas de una prestación determinan obligaciones que luego aparecen en su ejecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3491",
+      "from": "idea-2673",
+      "to": "idea-2671",
+      "kind": "relaciona",
+      "note": "Las unidades de trabajo y sus denominadores condicionan la comparación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3492",
+      "from": "idea-2674",
+      "to": "idea-2673",
+      "kind": "matiza",
+      "note": "Las contribuciones y el IVA requieren escalas de cálculo distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3493",
+      "from": "idea-2675",
+      "to": "idea-2674",
+      "kind": "relaciona",
+      "note": "El efecto de un impuesto debe calcularse sobre su propia base y sus reglas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3494",
+      "from": "idea-2676",
+      "to": "idea-2534",
+      "kind": "precisa",
+      "note": "Una cifra pública necesita perímetro y unidad para interpretar su comparación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3495",
+      "from": "idea-2677",
+      "to": "idea-2676",
+      "kind": "matiza",
+      "note": "La deuda de una administración debe distinguirse de obligaciones de otro emisor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3496",
+      "from": "idea-2678",
+      "to": "idea-2677",
+      "kind": "relaciona",
+      "note": "Los compromisos políticos y el gasto ejecutado se acreditan con fuentes diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3497",
+      "from": "idea-2679",
+      "to": "idea-2678",
+      "kind": "precisa",
+      "note": "Los compromisos plurianuales se pueden cotejar con las autorizaciones y su ejecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3498",
+      "from": "idea-2680",
+      "to": "idea-2574",
+      "kind": "precisa",
+      "note": "Separar episodios y tipos de recuento reduce la extrapolación desde números no homologables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3499",
+      "from": "idea-2681",
+      "to": "idea-2680",
+      "kind": "relaciona",
+      "note": "El expediente de una crisis y la respuesta declarativa europea son fuentes distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3500",
+      "from": "idea-2682",
+      "to": "idea-2646",
+      "kind": "precisa",
+      "note": "La cobertura observada de una prestación debe acreditarse antes de estimar efectos laborales o electorales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3501",
+      "from": "idea-2683",
+      "to": "idea-2682",
+      "kind": "relaciona",
+      "note": "La residencia y el retorno corresponden a procedimientos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3502",
+      "from": "idea-2684",
+      "to": "idea-2591",
+      "kind": "precisa",
+      "note": "Una comparación demográfica exige distinguir la variable observada y el universo analizado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3503",
+      "from": "idea-2685",
+      "to": "idea-2480",
+      "kind": "precisa",
+      "note": "Una imagen respalda una observación acotada y debe cotejarse para inferir conocimiento o responsabilidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3504",
+      "from": "idea-2686",
+      "to": "idea-2627",
+      "kind": "precisa",
+      "note": "Una comparación de casos requiere distinguir fallo, responsabilidad civil y consecuencias políticas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3505",
+      "from": "idea-2687",
+      "to": "idea-2540",
+      "kind": "precisa",
+      "note": "El acceso a una versión del episodio no equivale a una determinación procesal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3506",
+      "from": "idea-2688",
+      "to": "idea-2457",
+      "kind": "precisa",
+      "note": "El acto de adquisición y el uso efectivo son comprobaciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3507",
+      "from": "idea-2689",
+      "to": "idea-2527",
+      "kind": "relaciona",
+      "note": "La capacidad de intervenir en un foro tiene dimensiones distintas de su resultado negociador.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3508",
+      "from": "idea-2690",
+      "to": "idea-2671",
+      "kind": "matiza",
+      "note": "El crecimiento agregado no determina las condiciones de todos los grupos.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -153993,6 +155283,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 78.012 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas sitúan las interpretaciones poselectorales, distinguen reglas jurídicas de atribuciones y señalan qué pronósticos pueden comprobarse. Sigue pendiente el cotejo audiovisual."
+    },
+    "F80": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "a6b448c675281e0ba49b6863eea5f0f78e1567ff7bd72ec0e89852f9724d6379",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 111193,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 24900,
+          "sha256": "7faed0707ffa3e1344d54eeebf984b1c941a48b2a46908f614325723705f1ce4",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Formato común de entrevistas, verificación, coaliciones, organización administrativa y presentación del debate económico."
+        },
+        {
+          "start": 24900,
+          "end": 50000,
+          "sha256": "438f4bfd26803b21aa854959766d0b0b78f75462f7a1b6a56215029567e7ce9e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Pensiones, cotizaciones, bajas médicas, IVA, deuda, fondos europeos, defensa y prórroga presupuestaria."
+        },
+        {
+          "start": 50000,
+          "end": 74800,
+          "sha256": "68d7dc0c97525c8d82cba7f8cd8218232d9c6d8337aed8a368ce62b670d856d8",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Crisis de Ceuta, supervisión, diplomacia, ayudas, retornos, demografía y preguntas sobre relaciones pasadas."
+        },
+        {
+          "start": 74800,
+          "end": 99200,
+          "sha256": "db377eb970c8c6f4b5cb6a0d416246c53d5afc84ad1f1211fd48cc38b0cf4d3b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Alegaciones y expedientes, Gürtel, criterios de responsabilidad, dinámica interna del partido y valoración de una adquisición."
+        },
+        {
+          "start": 99200,
+          "end": 111193,
+          "sha256": "6e1186400eb425d6639e746e90cbad0d65e2ca2b9a4fd50037f582e8de16275e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Interpretación diplomática, servicio militar, prioridades internacionales, valoración de rivales, cierre y mensaje electoral."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 111.193 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas atribuyen declaraciones de campaña y localizan comparaciones con normas, datos y resoluciones. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
