@@ -90697,6 +90697,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6020, 6670)",
+          "characterRange": [
+            6020,
+            6670
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado afirma que el Holocausto fue un genocidio y rechaza su negación."
         }
       ],
       "documentaryReferences": [
@@ -90739,6 +90752,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6390, 7500)",
+          "characterRange": [
+            6390,
+            7500
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista pasa de observaciones individuales a una alegación más amplia cuya base documental se examina por separado."
         }
       ],
       "documentaryReferences": [
@@ -93633,6 +93659,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El diálogo rechaza atribuir a los civiles la responsabilidad política derivada de su lugar de residencia o identidad."
+        },
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9020, 9970)",
+          "characterRange": [
+            9020,
+            9970
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado reclama protección de civiles y distingue su juicio sobre actos de varios actores del conflicto."
         }
       ]
     },
@@ -94830,6 +94869,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3950, 4890)",
+          "characterRange": [
+            3950,
+            4890
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Jiménez distingue su crítica al dirigente israelí de un juicio sobre personas judías en general."
         }
       ],
       "documentaryReferences": [
@@ -97934,6 +97986,380 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Oxford Research Encyclopedia · saqueo de Roma de 1527",
           "url": "https://academic.oup.com/reference/62416/reference-article-abstract/555921373"
+        }
+      ]
+    },
+    {
+      "id": "idea-2224",
+      "title": "Cooperación entre Estados y atribución de influencia a una población",
+      "statement": "El presentador mezcla apoyo estadounidense a Israel con una premisa de poder colectivo judío. El informe legislativo estadounidense permite examinar asistencia, autorizaciones y condiciones por periodos. Cada decisión responde a actores e instituciones que se pueden identificar.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F61",
+        "title": "¿Por qué los JUDÍOS tienen tanto poder en USA y en el Mundo? - David Jiménez lo analiza",
+        "author": "David Jiménez y presentador de la entrevista",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [405, 1170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones de asistencia y sus razones constan, y qué pruebas serían necesarias para atribuirlas a un actor de influencia concreto?",
+      "evidence": [
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [405, 1170)",
+          "characterRange": [
+            405,
+            1170
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Congressional Research Service · asistencia estadounidense a Israel",
+          "url": "https://www.congress.gov/crs-product/RL33222"
+        },
+        {
+          "label": "Pew Research Center · experiencias y opiniones de judíos de Estados Unidos sobre la guerra entre Israel y Hamás",
+          "url": "https://www.pewresearch.org/short-reads/2024/04/02/how-us-jews-are-experiencing-the-israel-hamas-war/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2225",
+      "title": "Testimonio laboral y motivos declarados de una decisión editorial",
+      "statement": "David Jiménez relata que un medio europeo que mantiene sin identificar suspendió una colaboración después de una publicación suya sobre Netanyahu. El episodio se presenta como su testimonio y la motivación como la explicación que dice haber recibido por teléfono.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F61",
+        "title": "¿Por qué los JUDÍOS tienen tanto poder en USA y en el Mundo? - David Jiménez lo analiza",
+        "author": "David Jiménez y presentador de la entrevista",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1280, 2420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué declaración o documento permitiría corroborar la decisión y sus motivos sin deducir la identidad del medio?",
+      "evidence": [
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1280, 2420)",
+          "characterRange": [
+            1280,
+            2420
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2226",
+      "title": "Libertad de expresión y dependencia laboral del periodista",
+      "statement": "Jiménez describe cómo sopesa mantener la posibilidad de expresar públicamente su criterio frente a conservar un contrato. Para generalizar sobre condiciones laborales se necesita distinguir obligaciones contractuales, decisiones editoriales y el testimonio de un profesional.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F61",
+        "title": "¿Por qué los JUDÍOS tienen tanto poder en USA y en el Mundo? - David Jiménez lo analiza",
+        "author": "David Jiménez y presentador de la entrevista",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2770, 3870)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cláusula o norma regía una intervención en cuenta personal y cómo se aplicó en el caso?",
+      "evidence": [
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2770, 3870)",
+          "characterRange": [
+            2770,
+            3870
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2227",
+      "title": "Alegación de presión externa y cadena documental necesaria",
+      "statement": "Jiménez interpreta el episodio laboral como una señal de presión de un grupo de interés, sin aportar en el fragmento comunicaciones entre ese grupo y el medio. Atribuir intervención externa requiere identificar participantes, petición y efecto documentado.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F61",
+        "title": "¿Por qué los JUDÍOS tienen tanto poder en USA y en el Mundo? - David Jiménez lo analiza",
+        "author": "David Jiménez y presentador de la entrevista",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3920, 5220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rastro público distinguiría la aplicación interna de una política de una actuación de terceros?",
+      "evidence": [
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3920, 5220)",
+          "characterRange": [
+            3920,
+            5220
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2228",
+      "title": "Grupos de presión identificables y alcance de los registros electorales",
+      "statement": "La conversación menciona influencia en Estados Unidos de forma colectiva. La FEC permite consultar entidades concretas como AIPAC PAC o United Democracy Project y sus registros de ingresos y gastos por ciclo. Los registros no demuestran por sí solos coordinación de un grupo religioso ni el efecto causal sobre una votación.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F61",
+        "title": "¿Por qué los JUDÍOS tienen tanto poder en USA y en el Mundo? - David Jiménez lo analiza",
+        "author": "David Jiménez y presentador de la entrevista",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5100, 5810)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué gasto, destinatario y periodo consta para cada organización y qué fuente permitiría evaluar su efecto en una decisión?",
+      "evidence": [
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5100, 5810)",
+          "characterRange": [
+            5100,
+            5810
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Federal Election Commission · registros de AIPAC PAC",
+          "url": "https://www.fec.gov/data/committee/C00797670/"
+        },
+        {
+          "label": "Federal Election Commission · registros de United Democracy Project",
+          "url": "https://www.fec.gov/data/committee/C00799031/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2229",
+      "title": "Memoria del Holocausto y política alemana hacia Israel",
+      "statement": "Jiménez conecta la política alemana con la responsabilidad histórica. La formulación alemana sobre la seguridad de Israel está documentada en el Bundestag. La formulación oficial, una decisión de gobierno y la posibilidad de crítica pública requieren fuentes distintas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F61",
+        "title": "¿Por qué los JUDÍOS tienen tanto poder en USA y en el Mundo? - David Jiménez lo analiza",
+        "author": "David Jiménez y presentador de la entrevista",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5700, 6530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromisos están en textos oficiales y qué diferencias se observan entre decisiones en distintos periodos?",
+      "evidence": [
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5700, 6530)",
+          "characterRange": [
+            5700,
+            6530
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Bundestag · declaración sobre seguridad de Israel y responsabilidad histórica de Alemania",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2023/kw41-de-regierungsbefragung-968752"
+        }
+      ]
+    },
+    {
+      "id": "idea-2230",
+      "title": "Presencia en instituciones y evidencia de intervención coordinada",
+      "statement": "El entrevistado extiende su percepción de influencia a universidades, medios y empresas. La presencia o el éxito de personas en una institución no permite inferir un sistema de control ni una coordinación colectiva.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F61",
+        "title": "¿Por qué los JUDÍOS tienen tanto poder en USA y en el Mundo? - David Jiménez lo analiza",
+        "author": "David Jiménez y presentador de la entrevista",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6560, 7540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actuación identificable en una institución se quiere explicar y qué evidencia conectaría a los actores con ella?",
+      "evidence": [
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6560, 7540)",
+          "characterRange": [
+            6560,
+            7540
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · historia y manifestaciones del antisemitismo",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism"
+        }
+      ]
+    },
+    {
+      "id": "idea-2231",
+      "title": "Migración, recuperación económica y riesgo de atribuir rasgos innatos",
+      "statement": "Jiménez presenta la recuperación de algunos migrantes judíos y compara su trayectoria con la de grupos chinos. Evaluar resultados requiere especificar cohortes, restricciones, capital, organizaciones de apoyo y distribuciones observadas, sin convertir la ascendencia en una aptitud.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F61",
+        "title": "¿Por qué los JUDÍOS tienen tanto poder en USA y en el Mundo? - David Jiménez lo analiza",
+        "author": "David Jiménez y presentador de la entrevista",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7540, 8590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados y comparaciones se mantienen al controlar época de llegada, origen y condiciones de incorporación?",
+      "evidence": [
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7540, 8590)",
+          "characterRange": [
+            7540,
+            8590
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · experiencias y opiniones de judíos de Estados Unidos sobre la guerra entre Israel y Hamás",
+          "url": "https://www.pewresearch.org/short-reads/2024/04/02/how-us-jews-are-experiencing-the-israel-hamas-war/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2232",
+      "title": "Opinión del entrevistado, órdenes de detención y determinación judicial",
+      "statement": "Jiménez califica de crimen de guerra actuaciones atribuidas a Netanyahu. Una opinión pública, una conclusión de una comisión y una orden de detención emitida por una sala judicial tienen funciones distintas. La Corte Penal Internacional publicó en noviembre de 2024 su decisión de emitir órdenes contra Netanyahu y Gallant.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F61",
+        "title": "¿Por qué los JUDÍOS tienen tanto poder en USA y en el Mundo? - David Jiménez lo analiza",
+        "author": "David Jiménez y presentador de la entrevista",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9010, 9910)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos atribuye cada fuente, con qué estándar y en qué fase del procedimiento?",
+      "evidence": [
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9010, 9910)",
+          "characterRange": [
+            9010,
+            9910
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Corte Penal Internacional · comunicado de la Sala de Cuestiones Preliminares de 21 de noviembre de 2024",
+          "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges"
+        },
+        {
+          "label": "Naciones Unidas · conclusiones de la comisión de investigación del 12 de junio de 2024",
+          "url": "https://www.un.org/unispal/document/coi-war-crimes-isreal-hamas-gaza-12jun24/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2233",
+      "title": "Caso público de una actriz y contraste de explicaciones de contratación",
+      "statement": "El fragmento termina al aludir a la salida de una actriz de una película de Scream. La cobertura pública identifica a Melissa Barrera y recoge la versión del estudio. Una decisión identificable permite comprobar declaraciones que no están disponibles en el caso laboral anónimo del invitado.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F61",
+        "title": "¿Por qué los JUDÍOS tienen tanto poder en USA y en el Mundo? - David Jiménez lo analiza",
+        "author": "David Jiménez y presentador de la entrevista",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9910, 10518)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué anunció cada parte y qué información permitiría comparar ese caso con otros cambios de reparto?",
+      "evidence": [
+        {
+          "sourceId": "F61",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9910, 10518)",
+          "characterRange": [
+            9910,
+            10518
+          ],
+          "speaker": "David Jiménez y presentador de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Los Angeles Times · salida de Melissa Barrera de Scream VII",
+          "url": "https://www.latimes.com/delos/story/2023-11-21/melissa-barrera-dropped-from-scream-vii"
         }
       ]
     }
@@ -125739,6 +126165,96 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El orden temporal permite descartar algunas explicaciones y deja otras sujetas a prueba documental.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3042",
+      "from": "idea-2224",
+      "to": "idea-2016",
+      "kind": "permite_contrastar",
+      "note": "Un enunciado sobre todo un grupo exige especificar población, medida y evidencia antes de generalizar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3043",
+      "from": "idea-2225",
+      "to": "idea-0362",
+      "kind": "relaciona",
+      "note": "Una línea editorial declarada tiene un alcance distinto del de una causa externa para una decisión de contratación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3044",
+      "from": "idea-2226",
+      "to": "idea-2225",
+      "kind": "precisa",
+      "note": "Conocer el desenlace comunicado y conocer los criterios del acuerdo son partes distintas de la reconstrucción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3045",
+      "from": "idea-2227",
+      "to": "idea-2225",
+      "kind": "precisa",
+      "note": "Una razón que el testigo dice haber oído y una inferencia posterior de su parte tienen valores probatorios diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3046",
+      "from": "idea-2228",
+      "to": "idea-2224",
+      "kind": "precisa",
+      "note": "Las actuaciones de comités específicos pueden contrastarse sin convertirlas en atributo de toda una población.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3047",
+      "from": "idea-2229",
+      "to": "idea-2224",
+      "kind": "permite_contrastar",
+      "note": "La cooperación exterior se puede estudiar por compromisos verificables en más de un Estado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3048",
+      "from": "idea-2230",
+      "to": "idea-2046",
+      "kind": "precisa",
+      "note": "Imputar acciones a un conjunto requiere pruebas más allá de la presencia de individuos visibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3049",
+      "from": "idea-2231",
+      "to": "idea-2137",
+      "kind": "precisa",
+      "note": "Las condiciones de salida y de recepción varían dentro de migraciones que se presentan con una misma identidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3050",
+      "from": "idea-2232",
+      "to": "idea-2114",
+      "kind": "permite_contrastar",
+      "note": "En procedimientos internacionales se distingue la decisión procesal de un fallo sobre responsabilidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3051",
+      "from": "idea-2233",
+      "to": "idea-2225",
+      "kind": "permite_contrastar",
+      "note": "Los casos con instituciones identificadas permiten un nivel de corroboración que depende de los testimonios públicos conservados.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -129855,6 +130371,44 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 116.068 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Las fichas atribuyen experiencias locales, interpretaciones y propuestas y enlazan documentos para verificar episodios históricos, acuerdos y condiciones jurídicas. Sigue pendiente el cotejo audiovisual."
+    },
+    "F61": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "63a92d98adb55f044c8ddba7a4908a87ac159415c97e9406b6739ce01cda416f",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 10523,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 3930,
+          "sha256": "2d6accb77c5ce54b3873dfbc61cd24a834bc819514b0cc461f3cd0b40887697f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, premisa de la entrevista, fricción laboral narrada y libertad de expresión."
+        },
+        {
+          "start": 3930,
+          "end": 7520,
+          "sha256": "ddb90a5e2ccc59e69c4980f575be895707da718dce3b632303b9f41a9d3ff315",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Alegaciones de presión, política estadounidense y alemana, Holocausto e inferencias sobre instituciones."
+        },
+        {
+          "start": 7520,
+          "end": 10523,
+          "sha256": "18650dc7a474bd62e7d300e3614c325df8b1037b75583463e237710a47e4d313",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Trayectorias de migración, distinción de crítica política y atribución colectiva y alusión final a un caso cinematográfico."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 10.523 caracteres UTF-16 disponibles en el archivo canónico de subtítulos sin minutaje, con la cabecera interna. El fragmento termina a mitad de una frase. Se atribuyen el testimonio laboral y las interpretaciones a quienes las expresan y se contrasta la generalización del título. Sigue pendiente el cotejo audiovisual para comprobar el final del corte."
     }
   }
 };
