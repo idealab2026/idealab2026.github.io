@@ -108334,6 +108334,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El invitado atribuye una adquisición de software y un uso concreto a la administración tributaria."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [134700, 137300)",
+          "characterRange": [
+            134700,
+            137300
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La presencia alegada de un proveedor se usa para inferir usos concretos de datos, que requieren evidencias separadas."
         }
       ]
     },
@@ -109146,6 +109159,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Frattini propone otra versión sobre avisos previos al 7 de octubre y declara que deduce conocimientos e intención a partir de esos relatos."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [173000, 178300)",
+          "characterRange": [
+            173000,
+            178300
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se postulan advertencias y una omisión deliberada antes del 7 de octubre."
         }
       ],
       "documentaryReferences": [
@@ -109314,6 +109340,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [178350, 180650)",
+          "characterRange": [
+            178350,
+            180650
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El interlocutor atribuye muertes a partir de imágenes. La atribución individual requiere documentación adicional."
         }
       ]
     },
@@ -109372,6 +109411,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Las cifras de petróleo se usan para inferir la presión sobre la política china."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [189600, 192300)",
+          "characterRange": [
+            189600,
+            192300
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado analiza el interés chino por el comercio y los suministros regionales."
         }
       ],
       "documentaryReferences": [
@@ -109512,6 +109564,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [19600, 22600)",
+          "characterRange": [
+            19600,
+            22600
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se cuestiona si el resultado electoral cambia efectivamente quién decide. Las reglas de investidura siguen siendo comprobables."
         }
       ],
       "documentaryReferences": [
@@ -109662,6 +109727,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [27100, 30500)",
+          "characterRange": [
+            27100,
+            30500
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión agrupa investigaciones y versiones sobre sus orígenes, con estados procesales distintos."
         }
       ],
       "documentaryReferences": [
@@ -109776,6 +109854,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [39500, 42400)",
+          "characterRange": [
+            39500,
+            42400
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se atribuye a dirigentes occidentales una decisión causal acerca de la revolución de 1979."
         }
       ],
       "documentaryReferences": [
@@ -109967,6 +110058,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [137700, 140200)",
+          "characterRange": [
+            137700,
+            140200
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se afirma el uso de herramientas de IA en operaciones concretas. Sigue siendo necesario comprobar función, control humano y responsabilidad."
         }
       ],
       "documentaryReferences": [
@@ -110423,6 +110527,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [193600, 199400)",
+          "characterRange": [
+            193600,
+            199400
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La fe sirve para interpretar fenómenos políticos y militares, según la posición declarada del interlocutor."
         }
       ]
     },
@@ -111103,6 +111220,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [102000, 103700)",
+          "characterRange": [
+            102000,
+            103700
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se vinculan las relaciones con Marruecos a una estrategia de largo plazo. Requiere documentos de decisión y cronología."
         }
       ],
       "documentaryReferences": [
@@ -111141,6 +111271,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [118500, 122000)",
+          "characterRange": [
+            118500,
+            122000
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se debate percepción de inseguridad, flujos migratorios e hipótesis causales."
         }
       ],
       "documentaryReferences": [
@@ -111179,6 +111322,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [97100, 99000)",
+          "characterRange": [
+            97100,
+            99000
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se interpreta un procedimiento de extranjería como experimento. Los documentos publicados acreditan requisitos y actos del proceso."
         }
       ],
       "documentaryReferences": [
@@ -111357,6 +111513,1250 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2536",
+      "title": "Lectura teológica de la autoridad y alcance empírico de una metáfora",
+      "statement": "Ramírez usa pasajes bíblicos para interpretar el poder y la invocación del interés general. Una lectura teológica puede motivar preguntas sobre decisiones institucionales, cuya respuesta requiere hechos y criterios propios.",
+      "kind": "concepto",
+      "domain": "Filosofía política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [3450, 7790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones concretas se pueden evaluar con un criterio de interés general enunciado antes de observarlas?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [3450, 7790)",
+          "characterRange": [
+            3450,
+            7790
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2537",
+      "title": "Emergencias reiteradas e hipótesis de ampliación de competencias",
+      "statement": "Ramírez sostiene que las emergencias facilitan una cesión persistente de atribuciones. Cada caso permite comprobar duración, prórrogas, revisión y retorno a las competencias ordinarias.",
+      "kind": "tesis",
+      "domain": "Filosofía política",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [8030, 11970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué poderes expiraron tras cada emergencia y cuáles quedaron incorporados a legislación ordinaria?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [8030, 11970)",
+          "characterRange": [
+            8030,
+            11970
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2538",
+      "title": "Selección política, antecedentes profesionales y decisión comprobable",
+      "statement": "El invitado reúne trayectorias profesionales y expedientes de estatus diferente para inferir un sistema de selección. Una investigación distinguiría cargos, fechas, concurso, vínculos vigentes y efectos comprobables sobre decisiones.",
+      "kind": "objecion",
+      "domain": "Política institucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [17800, 23200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros conectarían un vínculo previo con una actuación posterior concreta?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [17800, 23200)",
+          "characterRange": [
+            17800,
+            23200
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2539",
+      "title": "Convergencia por incentivos frente a coordinación documentada",
+      "statement": "El entrevistado propone explicar conductas convergentes mediante incentivos compartidos. Ese mecanismo difiere de una orden común y permite buscar tanto convergencias como decisiones contrarias.",
+      "kind": "mecanismo",
+      "domain": "Política institucional",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [25070, 27240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué caso de desacuerdo permitiría revisar la explicación propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [25070, 27240)",
+          "characterRange": [
+            25070,
+            27240
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2540",
+      "title": "Saturación informativa y estado procesal de un expediente",
+      "statement": "En la conversación se distinguen titulares y diligencias. Una cronología por órgano, actuación y fecha permite contrastar si un titular amplía la imputación que consta en el documento.",
+      "kind": "metodo",
+      "domain": "Periodismo",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [27800, 30200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actuación estaba acreditada en la fecha del titular y qué atribución añadió el medio?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [27800, 30200)",
+          "characterRange": [
+            27800,
+            30200
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2541",
+      "title": "Cumbre diplomática y atribución causal de una revolución",
+      "statement": "La conversación atribuye un resultado político iraní a una decisión de dirigentes occidentales en Guadalupe. Una reconstrucción requiere evidencias sobre lo que se acordó y examinar la secuencia política interna y acciones de actores iraníes.",
+      "kind": "objecion",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [39300, 42270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acta o instrucción contemporánea respaldaría el objetivo preciso que se atribuye a la cumbre?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [39300, 42270)",
+          "characterRange": [
+            39300,
+            42270
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2542",
+      "title": "Explicación general y requisito de un caso que pueda contradecirla",
+      "statement": "El presentador objeta los recursos necesarios para coordinar tantos cambios. Ramírez reduce la pretensión a incentivos descentralizados. Conviene especificar qué observación haría revisar cada explicación.",
+      "kind": "objecion",
+      "domain": "Investigación",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [43250, 46760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados serían incompatibles con cada mecanismo y cómo se buscarían?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [43250, 46760)",
+          "characterRange": [
+            43250,
+            46760
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2543",
+      "title": "Poder blando, acción no violenta y atribución bibliográfica",
+      "statement": "El diálogo asocia la expresión poder blando con Gene Sharp. Joseph Nye documenta el desarrollo del concepto de atracción e influencia. El vínculo con otros trabajos sobre poder exige identificar la obra y la definición correspondientes.",
+      "kind": "concepto",
+      "domain": "Ciencia política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [50080, 52700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obra usa cada término y qué capacidad política describe?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [50080, 52700)",
+          "characterRange": [
+            50080,
+            52700
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Joseph Nye · evolución del concepto de poder blando",
+          "url": "https://www.hks.harvard.edu/publications/soft-power-evolution-concept"
+        }
+      ]
+    },
+    {
+      "id": "idea-2544",
+      "title": "Mitigación y adaptación en la evaluación de una política climática",
+      "statement": "Ramírez defiende la adaptación y cuestiona la mitigación. La síntesis del IPCC atribuye el calentamiento observado a actividades humanas y examina efectos de reducir emisiones y adaptarse a los impactos.",
+      "kind": "objecion",
+      "domain": "Clima",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [54400, 55770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué riesgos se reducen con cada estrategia y en qué horizonte?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [54400, 55770)",
+          "characterRange": [
+            54400,
+            55770
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "IPCC · síntesis de 2023 sobre calentamiento, mitigación y adaptación",
+          "url": "https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2545",
+      "title": "Certificados sanitarios, identidad digital y moneda digital como instrumentos distintos",
+      "statement": "La entrevista interpreta tres instrumentos como una única estrategia. Sus textos definen propósitos, actores, plazos y mecanismos diferentes. El vínculo causal alegado requiere documentos que relacionen las decisiones.",
+      "kind": "metodo",
+      "domain": "Gobernanza digital",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [56150, 62700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obligación o integración concreta permite demostrar un vínculo entre dos instrumentos?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [56150, 62700)",
+          "characterRange": [
+            56150,
+            62700
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Unión Europea · Reglamento 2021/953 sobre certificados COVID",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32021R0953"
+        },
+        {
+          "label": "Unión Europea · Reglamento 2024/1183 sobre identidad digital europea",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183"
+        },
+        {
+          "label": "Banco Central Europeo · estado y diseño del proyecto de euro digital",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2546",
+      "title": "Asistencia de bancos centrales y predicción de crisis al retirarla",
+      "statement": "Ramírez sostiene que la continuidad de apoyo monetario evitó crisis desde 2008 y que su retirada provocaría otra. Es contrastable si se fijan herramienta, signo de la intervención, plazo y criterio de crisis.",
+      "kind": "tesis",
+      "domain": "Economía monetaria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [62780, 64530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué periodos se redujo una intervención y qué indicadores cambiaron en el plazo previsto?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [62780, 64530)",
+          "characterRange": [
+            62780,
+            64530
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2547",
+      "title": "Reconocimiento de patrones y revisión de una hipótesis inicial",
+      "statement": "Ambos interlocutores discuten el riesgo de encontrar lo que se buscaba. Registrar predicción, observaciones contrarias y criterio de revisión permite medir cuánto evolucionó la inferencia.",
+      "kind": "metodo",
+      "domain": "Investigación",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [66400, 69250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos figuran desde el principio y cuáles se añadieron al conocer el desenlace?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [66400, 69250)",
+          "characterRange": [
+            66400,
+            69250
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2548",
+      "title": "Propuesta de publicación, revisión editorial y origen del texto",
+      "statement": "Ramírez relata recibir un artículo preparado y verse presionado para publicarlo. Versiones del documento, asignaciones y cambios de crédito permitirían documentar el caso y distinguirlo de una generalización sobre medios.",
+      "kind": "metodo",
+      "domain": "Periodismo",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [74880, 78800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos pueden acreditar el origen, la edición y la decisión de publicación?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [74880, 78800)",
+          "characterRange": [
+            74880,
+            78800
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2549",
+      "title": "Ingresos publicitarios e independencia editorial medible",
+      "statement": "El entrevistado atribuye cambios de cobertura a contratos de publicidad. Se puede medir si anunciantes y terceros con características comparables reciben tratamientos diferentes antes y después del contrato.",
+      "kind": "mecanismo",
+      "domain": "Periodismo",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [78620, 80600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comparación permitiría separar dependencia publicitaria y relevancia periodística?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [78620, 80600)",
+          "characterRange": [
+            78620,
+            80600
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2550",
+      "title": "Disponibilidad pública de una fuente e independencia de su información",
+      "statement": "Ramírez recomienda acudir a fuentes abiertas en países distintos. El cotejo exige identificar qué medios reproducen un mismo despacho, documento o portavoz.",
+      "kind": "metodo",
+      "domain": "Periodismo",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [80840, 85300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuántos orígenes independientes quedan una vez reconstruida la cadena de citas?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [80840, 85300)",
+          "characterRange": [
+            80840,
+            85300
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2551",
+      "title": "Participación laboral y capacidad local de servicios",
+      "statement": "El diálogo vincula empleo migrante con presión sobre servicios públicos. Empleo, cotizaciones, demanda y capacidad se miden por territorio y periodo para examinar una relación que puede variar entre sectores.",
+      "kind": "metodo",
+      "domain": "Migraciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [86700, 88300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores comprobarían simultáneamente aporte laboral y capacidad de atención local?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [86700, 88300)",
+          "characterRange": [
+            86700,
+            88300
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2552",
+      "title": "Crecimiento de M2 y gobernanza de una facilidad de crédito",
+      "statement": "El invitado mezcla un agregado monetario con compras de crédito corporativo. La serie M2 comprueba la escala del aumento de 2020. Los contratos de la Reserva Federal identifican funciones y responsabilidades en la facilidad.",
+      "kind": "objecion",
+      "domain": "Economía monetaria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [90400, 92360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia resulta entre variación mensual de M2, tamaño de una facilidad y participación de su gestor?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [90400, 92360)",
+          "characterRange": [
+            90400,
+            92360
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Reserva Federal de San Luis · serie mensual M2",
+          "url": "https://fred.stlouisfed.org/series/M2SL"
+        },
+        {
+          "label": "Reserva Federal de Nueva York · contrato de gestión de la facilidad de crédito corporativo secundario",
+          "url": "https://www.newyorkfed.org/medialibrary/media/markets/SMCCF_Investment_Management_Agreement.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2553",
+      "title": "Inversión anunciada y compromisos públicos verificables",
+      "statement": "El diálogo presenta Stargate y otros proyectos como asignaciones presupuestarias. La inversión anunciada, las fuentes privadas de capital, los contratos públicos y los incentivos requieren identificación por separado.",
+      "kind": "objecion",
+      "domain": "Política tecnológica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [93700, 95500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aportaciones se respaldan con un contrato, un presupuesto o un anuncio de inversor?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [93700, 95500)",
+          "characterRange": [
+            93700,
+            95500
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OpenAI · anuncio y estructura del proyecto Stargate",
+          "url": "https://openai.com/index/announcing-the-stargate-project/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2554",
+      "title": "Resolución bancaria y prueba de un piloto deliberado",
+      "statement": "El entrevistado usa Banco Popular para su tesis sobre países laboratorio. La decisión institucional confirma la aplicación de un marco de resolución. La intención alegada requiere pruebas adicionales y distintas de que la medida fuera temprana.",
+      "kind": "metodo",
+      "domain": "Supervisión financiera",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [97440, 99020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestran la base jurídica, la valoración y la fecha de decisión sobre los motivos de la resolución?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [97440, 99020)",
+          "characterRange": [
+            97440,
+            99020
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Junta Única de Resolución · decisión sobre Banco Popular",
+          "url": "https://www.srb.europa.eu/en/node/315"
+        }
+      ]
+    },
+    {
+      "id": "idea-2555",
+      "title": "Resultados de seguridad y garantías judiciales en el mismo periodo",
+      "statement": "Ramírez presenta El Salvador como un caso en que mejoras de seguridad conviven con restricciones a libertades. Las tasas de violencia y las garantías de detención y defensa requieren fuentes propias.",
+      "kind": "tesis",
+      "domain": "Derechos y seguridad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [106600, 110050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes y series documentan cada cambio antes y después de las medidas?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [106600, 110050)",
+          "characterRange": [
+            106600,
+            110050
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2556",
+      "title": "Exposición a tipos, liquidez y poder adquisitivo",
+      "statement": "El entrevistado describe decisiones domésticas y luego compara liquidar deuda y mantener liquidez. Son decisiones expuestas a tipos de interés, inflación e incertidumbre de ingresos en proporciones distintas.",
+      "kind": "concepto",
+      "domain": "Finanzas",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [123670, 126960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué supuestos explican la comparación entre coste real, disponibilidad y volatilidad en su ejemplo?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [123670, 126960)",
+          "characterRange": [
+            123670,
+            126960
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2557",
+      "title": "Salidas a bolsa y predicción de un ajuste posterior",
+      "statement": "El invitado pronostica que ciertas emisiones precederán un ajuste y atribuye una intención a intermediarios. Una prueba necesita calendario, índice de referencia, datos de concentración y evidencia de la actuación alegada.",
+      "kind": "tesis",
+      "domain": "Finanzas",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [128670, 132350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ventana y qué caída identificarían un ajuste atribuible al mecanismo enunciado?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [128670, 132350)",
+          "characterRange": [
+            128670,
+            132350
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2558",
+      "title": "Financiación, proveedor y autoridad pública sobre datos",
+      "statement": "Ramírez interpreta inversión inicial y contratos de Palantir como control de decisiones estatales. Una evaluación puede distinguir origen empresarial, alcance de cada contrato, facultades legales y supervisión.",
+      "kind": "metodo",
+      "domain": "Gobernanza digital",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [132500, 137100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento autorizó un tratamiento concreto y cómo se registra su revisión?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [132500, 137100)",
+          "characterRange": [
+            132500,
+            137100
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "SEC · folleto de Palantir Technologies de 2020",
+          "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312520249544/d904406ds1a.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2559",
+      "title": "Restricciones de uso declaradas y prueba de aplicación en una operación",
+      "statement": "La entrevista atribuye usos militares y una limitación centrada en vigilancia doméstica. La declaración de Anthropic expone también su posición sobre armas plenamente autónomas. Acuerdos, registros e investigaciones son necesarios para comprobar aplicaciones concretas.",
+      "kind": "objecion",
+      "domain": "Gobernanza digital",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [137410, 140260)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué salvaguardas son contractuales, qué controles se probaron y en qué ámbito?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [137410, 140260)",
+          "characterRange": [
+            137410,
+            140260
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Anthropic · declaración sobre sus negociaciones con el Departamento de Defensa estadounidense",
+          "url": "https://www.anthropic.com/news/statement-department-of-war"
+        }
+      ]
+    },
+    {
+      "id": "idea-2560",
+      "title": "Gestora, fondos administrados y propiedad de la gestora",
+      "statement": "El episodio interpreta participaciones visibles como control societario cruzado. Vanguard publica una estructura de propiedad mediante fondos que pertenecen a inversores. La capacidad de voto se evalúa con registros específicos de mandato y acciones.",
+      "kind": "objecion",
+      "domain": "Finanzas",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [140370, 141910)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia revelan los registros entre beneficiario económico, gestor y titular del voto?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [140370, 141910)",
+          "characterRange": [
+            140370,
+            141910
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Vanguard · estructura de propiedad declarada",
+          "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/sets-us-apart/ownership.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2561",
+      "title": "Vigilancia percibida y verificación de tratamiento de datos",
+      "statement": "Ramírez adapta el panóptico de Bentham para proponer que la expectativa de vigilancia cambia conductas. Medir esa expectativa requiere observaciones propias además de inventarios de tratamientos de datos.",
+      "kind": "concepto",
+      "domain": "Gobernanza digital",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [141940, 144010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo distinguir el efecto de la vigilancia percibida y el de reglas de fiscalización efectivas?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [141940, 144010)",
+          "characterRange": [
+            141940,
+            144010
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2562",
+      "title": "Centros de datos y competencia local por red, suelo y agua",
+      "statement": "La entrevista describe conflictos de implantación. Los costes y límites dependen de potencia solicitada, saturación de red, consumo de agua y acuerdos locales.",
+      "kind": "mecanismo",
+      "domain": "Infraestructura",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [147550, 150550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores del proyecto y de la red permiten estimar el efecto en cada lugar?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [147550, 150550)",
+          "characterRange": [
+            147550,
+            150550
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Agencia Internacional de la Energía · centros de datos y oferta eléctrica",
+          "url": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+        }
+      ]
+    },
+    {
+      "id": "idea-2563",
+      "title": "Programa público del Great Reset y prueba de ejecución posterior",
+      "statement": "El invitado vincula múltiples actuaciones con la iniciativa publicada en 2020. El texto acredita una agenda expresada. La ejecución y la relación causal en cada país requieren documentos de decisión adicionales.",
+      "kind": "metodo",
+      "domain": "Política institucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [151280, 156170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actuación adoptada nombra la iniciativa como fundamento y qué otra explicación recoge el expediente?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [151280, 156170)",
+          "characterRange": [
+            151280,
+            156170
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Foro Económico Mundial · texto programático de junio de 2020",
+          "url": "https://www.weforum.org/stories/sustainable-development/now-is-the-time-for-a-great-reset"
+        }
+      ]
+    },
+    {
+      "id": "idea-2564",
+      "title": "Hipótesis sobre el 11-M y estándar para revisar una sentencia",
+      "statement": "El entrevistado propone otra autoría y descarta explicaciones que contrapone. El Tribunal Supremo resolvió recursos en 2008 sobre las condenas. Una revisión de las conclusiones necesita identificar qué hechos fijó el tribunal y qué prueba corroborada los contradice.",
+      "kind": "objecion",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [160450, 166900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del fallo cambiaría si se acreditara una afirmación concreta y con qué evidencia?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [160450, 166900)",
+          "characterRange": [
+            160450,
+            166900
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tribunal Supremo · sentencia 503/2008, copia del documento judicial",
+          "url": "https://www.voltairenet.org/IMG/pdf/11M-Sentencia_Supremo.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2565",
+      "title": "Cadena de custodia y límites de inferir autoría a partir de una disputa",
+      "statement": "El diálogo cuestiona el tratamiento de indicios en el 11-M. La evaluación se puede apoyar en actas, peritajes, contradicción en juicio y lo resuelto en apelación, con una comprobación separada para cada indicio.",
+      "kind": "metodo",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [167520, 171980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento acredita la obtención, custodia y examen contradictorio de cada elemento discutido?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [167520, 171980)",
+          "characterRange": [
+            167520,
+            171980
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tribunal Supremo · sentencia 503/2008, copia del documento judicial",
+          "url": "https://www.voltairenet.org/IMG/pdf/11M-Sentencia_Supremo.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2566",
+      "title": "Atribución de ataques químicos por lugar, fecha y evidencia",
+      "statement": "Ramírez formula una atribución general alternativa al gobierno sirio. El equipo investigador de la OPAQ atribuyó el ataque de Duma de abril de 2018 a la fuerza aérea siria con el estándar de su mandato. Distintos incidentes necesitan expedientes separados.",
+      "kind": "objecion",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [172070, 173160)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hecho y qué método documenta la OPAQ en cada caso invocado?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [172070, 173160)",
+          "characterRange": [
+            172070,
+            173160
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OPAQ · conclusión del equipo de investigación sobre Duma, 2018",
+          "url": "https://www.opcw.org/media-centre/news/2023/01/opcw-releases-third-report-investigation-and-identification-team"
+        }
+      ]
+    },
+    {
+      "id": "idea-2567",
+      "title": "Acuerdo saudí-iraní y secuencia posterior de acontecimientos",
+      "statement": "El diálogo conecta el acuerdo de marzo de 2023 auspiciado por China con acontecimientos posteriores. La declaración trilateral acredita la normalización anunciada. El orden de los hechos solo proporciona una condición temporal para estudiar una relación causal.",
+      "kind": "metodo",
+      "domain": "Diplomacia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [176400, 178560)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comunicaciones vincularían el acuerdo con una decisión ulterior específica?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [176400, 178560)",
+          "characterRange": [
+            176400,
+            178560
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "China, Arabia Saudí e Irán · declaración trilateral de marzo de 2023",
+          "url": "https://www.mfa.gov.cn/eng/zy/gb/202405/t20240531_11367487.html"
+        },
+        {
+          "label": "Naciones Unidas · informe A/HRC/56/26 de la comisión de investigación",
+          "url": "https://www.un.org/unispal/document/coi-report-a-hrc-56-26-27may24/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2568",
+      "title": "Sociedad civil, decisiones gubernamentales y atribución individual",
+      "statement": "La entrevista reconoce pluralidad de posiciones entre población y autoridades. Un análisis de responsabilidades distingue religión, nacionalidad, asociación, cargo y decisiones verificables.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [180030, 184510)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia identifica a quien tomó una decisión, frente a testimonios que solo describen un clima social?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [180030, 184510)",
+          "characterRange": [
+            180030,
+            184510
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · informe A/HRC/56/26 de la comisión de investigación",
+          "url": "https://www.un.org/unispal/document/coi-report-a-hrc-56-26-27may24/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2569",
+      "title": "Reservas, títulos del Tesoro y moneda de facturación",
+      "statement": "El invitado infiere la posición china sobre el dólar a partir de tenencias y comercio. Las series de títulos del Tesoro, reservas internacionales y divisa de liquidación miden objetos distintos.",
+      "kind": "objecion",
+      "domain": "Economía internacional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [192020, 195390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué serie y fecha respaldan cada afirmación sobre la exposición china al dólar?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [192020, 195390)",
+          "characterRange": [
+            192020,
+            195390
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento del Tesoro de Estados Unidos · principales tenedores extranjeros de títulos del Tesoro",
+          "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2570",
+      "title": "Revisión declarada de una predicción sobre Ucrania",
+      "statement": "Ramírez recuerda que descartó la invasión y ofrece otra explicación tras el hecho. La resolución ES-11/1 documenta la posición de la Asamblea General sobre la agresión. La hipótesis de un pacto previo necesita pruebas contemporáneas.",
+      "kind": "metodo",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "author": "Lorenzo Ramírez y Adrià Solà Pastor",
+        "location": "Subtítulos de YouTube, caracteres UTF-16 [199780, 204260)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Dónde consta la predicción anterior y qué documento permitiría comprobar la hipótesis que la sustituyó?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "Subtítulos de YouTube, caracteres UTF-16 [199780, 204260)",
+          "characterRange": [
+            199780,
+            204260
+          ],
+          "speaker": "Lorenzo Ramírez y Adrià Solà Pastor",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Asamblea General de la ONU · resolución ES-11/1 sobre Ucrania",
+          "url": "https://digitallibrary.un.org/record/3965290"
         }
       ]
     }
@@ -141970,6 +143370,321 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Placas, cementerios y ritos son testimonios de memorias públicas situadas.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3354",
+      "from": "idea-2536",
+      "to": "idea-2524",
+      "kind": "relaciona",
+      "note": "La procedencia y el alcance de una interpretación determinan qué tipo de evidencia puede sostenerla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3355",
+      "from": "idea-2537",
+      "to": "idea-2536",
+      "kind": "ejemplifica",
+      "note": "Una tesis sobre una justificación pública se convierte en una pregunta delimitada sobre sus efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3356",
+      "from": "idea-2538",
+      "to": "idea-2509",
+      "kind": "relaciona",
+      "note": "El acceso a un cargo y la atribución causal a quienes lo respaldan requieren pruebas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3357",
+      "from": "idea-2539",
+      "to": "idea-2538",
+      "kind": "precisa",
+      "note": "Una trayectoria similar puede coincidir con una decisión sin establecer una instrucción común.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3358",
+      "from": "idea-2540",
+      "to": "idea-2488",
+      "kind": "matiza",
+      "note": "La repetición de titulares puede remontarse a una sola descripción imprecisa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3359",
+      "from": "idea-2541",
+      "to": "idea-2491",
+      "kind": "matiza",
+      "note": "La cronología deja abierta la responsabilidad causal por cada cambio político.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3360",
+      "from": "idea-2542",
+      "to": "idea-2539",
+      "kind": "cuestiona",
+      "note": "El mecanismo gana capacidad explicativa si define efectos observables ante diferencias de incentivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3361",
+      "from": "idea-2543",
+      "to": "idea-2539",
+      "kind": "matiza",
+      "note": "Formas distintas de influencia pueden generar conductas parecidas y requieren mecanismos especificados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3362",
+      "from": "idea-2544",
+      "to": "idea-2537",
+      "kind": "precisa",
+      "note": "Constatar un riesgo y medir la proporcionalidad de una respuesta son preguntas separadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3363",
+      "from": "idea-2545",
+      "to": "idea-2537",
+      "kind": "permite_contrastar",
+      "note": "El análisis de vigencia y alcance puede comprobarse en las normas y en el estado del proyecto monetario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3364",
+      "from": "idea-2546",
+      "to": "idea-2542",
+      "kind": "ejemplifica",
+      "note": "Una predicción con fecha y variable de prueba permite evaluar un mecanismo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3365",
+      "from": "idea-2547",
+      "to": "idea-2542",
+      "kind": "precisa",
+      "note": "Documentar una hipótesis antes de probarla reduce la posibilidad de redefinirla después.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3366",
+      "from": "idea-2548",
+      "to": "idea-2540",
+      "kind": "relaciona",
+      "note": "Identificar el primer texto ayuda a entender qué aportó o reformuló cada medio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3367",
+      "from": "idea-2549",
+      "to": "idea-2548",
+      "kind": "precisa",
+      "note": "La trazabilidad editorial permite pasar de una presión relatada a un conjunto contrastable de decisiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3368",
+      "from": "idea-2550",
+      "to": "idea-2488",
+      "kind": "precisa",
+      "note": "Contar publicaciones separadas puede sobrestimar el número de verificaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3369",
+      "from": "idea-2551",
+      "to": "idea-2530",
+      "kind": "relaciona",
+      "note": "El acceso a una autorización puede observarse por separado de sus efectos laborales posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3370",
+      "from": "idea-2552",
+      "to": "idea-2546",
+      "kind": "precisa",
+      "note": "La asistencia monetaria debe medirse con su instrumento específico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3371",
+      "from": "idea-2553",
+      "to": "idea-2552",
+      "kind": "relaciona",
+      "note": "Un anuncio de recursos y la responsabilidad de aportarlos son afirmaciones documentales distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3372",
+      "from": "idea-2554",
+      "to": "idea-2542",
+      "kind": "precisa",
+      "note": "La idea de un experimento intencional necesita un criterio que la distinga de una primera aplicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3373",
+      "from": "idea-2555",
+      "to": "idea-2537",
+      "kind": "ejemplifica",
+      "note": "La duración y la revisión de poderes de excepción se pueden examinar junto con sus resultados declarados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3374",
+      "from": "idea-2556",
+      "to": "idea-2546",
+      "kind": "relaciona",
+      "note": "Los cambios monetarios se transmiten de forma heterogénea a un balance doméstico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3375",
+      "from": "idea-2557",
+      "to": "idea-2547",
+      "kind": "ejemplifica",
+      "note": "La previsión se puede dejar registrada antes de observar quién emitió y cómo se movió el mercado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3376",
+      "from": "idea-2558",
+      "to": "idea-2457",
+      "kind": "precisa",
+      "note": "La contratación se puede verificar sin inferir por ella una aplicación a un asunto particular.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3377",
+      "from": "idea-2559",
+      "to": "idea-2496",
+      "kind": "precisa",
+      "note": "Las declaraciones de proveedores y la supervisión efectiva son evidencias distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3378",
+      "from": "idea-2560",
+      "to": "idea-2552",
+      "kind": "relaciona",
+      "note": "El papel de una gestora depende del vehículo, las facultades y los beneficiarios concretos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3379",
+      "from": "idea-2561",
+      "to": "idea-2558",
+      "kind": "matiza",
+      "note": "El alcance psicológico alegado necesita pruebas diferentes de las que verifican la contratación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3380",
+      "from": "idea-2562",
+      "to": "idea-2553",
+      "kind": "precisa",
+      "note": "Una inversión anunciada se conecta con recursos físicos mediante proyectos y permisos determinados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3381",
+      "from": "idea-2563",
+      "to": "idea-2539",
+      "kind": "matiza",
+      "note": "Un programa en común puede coexistir con implementaciones distintas y desacuerdos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3382",
+      "from": "idea-2564",
+      "to": "idea-2550",
+      "kind": "precisa",
+      "note": "La independencia de las pruebas importa también cuando relatos distintos comparten un mismo origen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3383",
+      "from": "idea-2565",
+      "to": "idea-2564",
+      "kind": "precisa",
+      "note": "El cuestionamiento de una pieza debe vincularse con la conclusión judicial concreta que sostiene.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3384",
+      "from": "idea-2566",
+      "to": "idea-2565",
+      "kind": "relaciona",
+      "note": "La atribución exige comprobar pruebas por incidente y vincular cada conclusión a su expediente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3385",
+      "from": "idea-2567",
+      "to": "idea-2476",
+      "kind": "matiza",
+      "note": "El entorno político de una crisis no establece por sí solo intención ni respuesta de actores determinados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3386",
+      "from": "idea-2568",
+      "to": "idea-2460",
+      "kind": "precisa",
+      "note": "Un vínculo religioso o comunitario carece por sí solo de fuerza para atribuir conducta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3387",
+      "from": "idea-2569",
+      "to": "idea-2552",
+      "kind": "relaciona",
+      "note": "La definición del stock y sus titulares determina qué comparación monetaria es válida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3388",
+      "from": "idea-2570",
+      "to": "idea-2547",
+      "kind": "ejemplifica",
+      "note": "Reconocer un error de previsión permite rastrear qué cambió y qué debe verificarse todavía.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -147108,6 +148823,92 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 151.308 caracteres UTF-16 de la transcripción del Google Doc institucional, coincidente con la referencia archivada. Las fichas atribuyen las hipótesis, distinguen las pruebas e identifican divergencias con otras entrevistas. Sigue pendiente el cotejo audiovisual."
+    },
+    "F75": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "f1b61cffd9a6004eef3970861fbc4f0db120dd47dba7e43e1e9015abc3a3e32c",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 207742,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 24900,
+          "sha256": "cc5537901d8143e425c0bccdea536f4166a3a1f2df77d9f354fea5db33dcab7a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con 1.362 entradas de subtítulos de marca temporal única. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Presentación, lectura teológica del poder, emergencia, selección política y patrocinios."
+        },
+        {
+          "start": 24900,
+          "end": 50000,
+          "sha256": "f72edc8dbcc72561ab8d07e3674b9dbc878471c22fde6ed335e8fcd10752401f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con 1.362 entradas de subtítulos de marca temporal única. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Incentivos compartidos, hipótesis sobre política española, intermediación de la prensa, revolución iraní y condiciones para aceptar un cambio de opinión."
+        },
+        {
+          "start": 50000,
+          "end": 74800,
+          "sha256": "098589194d7e2d07bd98675727fbc6ec8e36871505bd2a2ddc857ae99f249880",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con 1.362 entradas de subtítulos de marca temporal única. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Poder blando, mitigación y adaptación, medidas digitales, política monetaria, sesgos y producción periodística."
+        },
+        {
+          "start": 74800,
+          "end": 99600,
+          "sha256": "79711f643425ee4278ee75734680e4b214f197a7a0d0660e4404660045c0a60c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con 1.362 entradas de subtítulos de marca temporal única. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Publicidad, fuentes abiertas, migración y empleo, asistencia monetaria, subvenciones tecnológicas, seguridad y resolución bancaria."
+        },
+        {
+          "start": 99600,
+          "end": 125000,
+          "sha256": "852bf35ef7254c4c066f828d064c0cf7447d72085bf19cd8c9a9dc5538e6ab17",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con 1.362 entradas de subtítulos de marca temporal única. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Escuela austríaca, Argentina, Marruecos, seguridad en El Salvador, preguntas rápidas, oferta de servicios, inseguridad percibida y finanzas domésticas."
+        },
+        {
+          "start": 125000,
+          "end": 150000,
+          "sha256": "2b033c3e6fa4a8945fe63b392b1527365fe1cf775e556d7896d2679422d63982",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con 1.362 entradas de subtítulos de marca temporal única. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Liquidez y valoraciones, salidas a bolsa, contratación tecnológica, acciones cruzadas, control de datos e infraestructuras."
+        },
+        {
+          "start": 150000,
+          "end": 175200,
+          "sha256": "e7a4b597a41194586c2e3c25fac1549f1be4ec5a7c747c3a60344846441ea99e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con 1.362 entradas de subtítulos de marca temporal única. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Protesta pacífica, programa público del Foro Económico Mundial, desinformación, hipótesis sobre el 11-M y atribución por incidente."
+        },
+        {
+          "start": 175200,
+          "end": 199900,
+          "sha256": "19477b37c1d2ee6d5a451a58f6844800d05a1c3c90c8d6044462ea2c07cc0d8a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con 1.362 entradas de subtítulos de marca temporal única. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Atribuciones sobre el 7 de octubre, la diplomacia saudí-iraní, población civil en Líbano, reservas, convicciones religiosas y pronóstico sobre Ucrania."
+        },
+        {
+          "start": 199900,
+          "end": 207742,
+          "sha256": "82a6eaea5ce73afd07133835778215ca930d756f89fce9f16b3ac43085303338",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con 1.362 entradas de subtítulos de marca temporal única. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Revisión de una previsión sobre Ucrania, razones alegadas, afirmaciones sobre cooperación internacional y despedida."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 207.742 caracteres UTF-16 de los subtítulos institucionales. Se registran afirmaciones de la entrevista, objeciones y contrastes con normativa, resoluciones, estadísticas y documentos institucionales. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
