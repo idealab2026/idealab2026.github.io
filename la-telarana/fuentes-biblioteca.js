@@ -230,6 +230,106 @@
           77800,
           78308
         ]
+      },
+      {
+        "id": "bari",
+        "name": "Pueblo barí",
+        "kind": "Colectivo",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. El capítulo recurre a la paternidad compartida descrita etnográficamente entre los barí.",
+        "characterRange": [
+          92115,
+          92130
+        ]
+      },
+      {
+        "id": "ache",
+        "name": "Pueblo aché",
+        "kind": "Colectivo",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Harari usa testimonios sobre los aché de Paraguay y advierte que la persecución que sufrieron condiciona su interpretación.",
+        "characterRange": [
+          120855,
+          120887
+        ]
+      },
+      {
+        "id": "kalahari",
+        "name": "Desierto del Kalahari",
+        "kind": "Lugar",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. La ecología del Kalahari sirve para ilustrar el problema de extrapolar a entornos con recursos y densidades diferentes.",
+        "characterRange": [
+          99424,
+          99447
+        ]
+      },
+      {
+        "id": "perro",
+        "name": "Perro doméstico",
+        "kind": "Especie",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. El libro sitúa su domesticación antes de la agricultura y distingue el hallazgo de la fecha exacta de origen.",
+        "characterRange": [
+          103701,
+          103730
+        ]
+      },
+      {
+        "id": "lascaux",
+        "name": "Cueva de Lascaux",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. La escena del Pozo ilustra las dificultades para inferir creencias a partir del arte parietal.",
+        "characterRange": [
+          129436,
+          129470
+        ]
+      },
+      {
+        "id": "cueva-manos",
+        "name": "Cueva de las Manos",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Las impresiones de manos del Río Pinturas se usan para separar la evidencia material de su significado.",
+        "characterRange": [
+          130254,
+          130292
+        ]
+      },
+      {
+        "id": "sungir",
+        "name": "Sungir",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Sus entierros con ajuares desiguales motivan hipótesis sobre el tratamiento funerario y la posición social.",
+        "characterRange": [
+          131753,
+          131787
+        ]
+      },
+      {
+        "id": "mamut",
+        "name": "Mamut",
+        "kind": "Género biológico",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. El libro describe adornos de marfil de mamut en los enterramientos de Sungir.",
+        "characterRange": [
+          131991,
+          132017
+        ]
+      },
+      {
+        "id": "jebel-sahaba",
+        "name": "Jebel Sahaba",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Harari cita el cementerio para considerar la variación de la violencia prehistórica. Una revisión posterior detectó episodios repetidos.",
+        "characterRange": [
+          139419,
+          139448
+        ]
+      },
+      {
+        "id": "ofnet",
+        "name": "Cueva de Ofnet",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. El texto menciona un conjunto funerario de Baviera al comparar indicios de violencia de distintos yacimientos.",
+        "characterRange": [
+          139716,
+          139749
+        ]
       }
     ],
     "canonicalDriveReview": {
@@ -264,6 +364,14 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
           "findings": "Entidades arqueológicas y empresariales, menciones y relaciones verificadas."
+        },
+        {
+          "start": 87703,
+          "end": 144313,
+          "sha256": "40d2bd928f38e06378672f709a1aba74f689d553bdd73c036de220b7131bb834",
+          "readAt": "2026-12-13",
+          "method": "Lectura del texto disponible, devuelto por el Drive institucional con hash verificado.",
+          "findings": "Colectivos, domesticación y yacimientos. Se registran saltos de continuidad del TXT para cotejo de edición."
         }
       ]
     },
@@ -309,6 +417,20 @@
         "type": "Constitución empresarial",
         "source": "https://www.peugeot.fr/marque/aventure-familiale.html",
         "note": "La historia oficial de la marca sitúa en 1896 la creación de la Société Anonyme des Automobiles et Cycles Peugeot con participación de Armand Peugeot."
+      },
+      {
+        "a": "sungir",
+        "b": "mamut",
+        "type": "Material del ajuar",
+        "source": "https://www.cambridge.org/core/journals/antiquity/article/diversity-and-differential-disposal-of-the-dead-at-sunghir/B7672FB594E94A505A35E10C869F3808",
+        "note": "La documentación de Sungir identifica marfil de mamut entre los materiales de las cuentas y de otros objetos funerarios."
+      },
+      {
+        "a": "homo-sapiens",
+        "b": "perro",
+        "type": "Domesticación documentada",
+        "source": "https://www.nature.com/articles/s41586-026-10170-x",
+        "note": "El estudio paleogenómico identifica perros en contextos humanos paleolíticos de Eurasia occidental. El lugar y el momento inicial de domesticación siguen abiertos."
       }
     ]
   },
