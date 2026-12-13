@@ -57,12 +57,39 @@ for (const [id, expected] of [
  ["f76-almutaman","historia"], ["on-donald-trump","global"], ["f05-abalos","espana"],
  ["f75-nvidia","tecnologia"], ["libro-sapiens-homo-sapiens","ciencia"],
  ["libro-esto-no-existe-ana-orantes","sociedad"], ["libro-1984","cultura"],
- ["f29-elizabeth-lane","pendiente"], ["on-x-twitter","tecnologia"], ["f82-x-twitter","tecnologia"]
+ ["f29-elizabeth-lane","cultura"], ["vf150-juan-serrat","global"], ["rv145-poulin","espana"],
+ ["vf150-manuel-llamas","espana"], ["vf150-robert-zasler","oriente"], ["ce26-cgpj","espana"],
+ ["f17-margallo","global"], ["rv145-ana-palacio","global"], ["f61-ministerio-aleman","global"], ["on-x-twitter","tecnologia"], ["f82-x-twitter","tecnologia"]
 ]) {
  const node = nodes.find(item => item.id === id);
  assert(node,"Caso de referencia ausente: "+id);
  assert.equal(graph.classifyTopic({...node,topic3d:"global"}),expected);
 }
+// Mismo referente con denominaciones no idénticas. Las fichas y sus evidencias se mantienen.
+for (const [a,b,topic] of [
+ ["f30-2022-invasion","f75-ucrania","global"], ["ce26-mohammed-vi","f73-mohamed-vi","global"],
+ ["f25-cfr","f75-cfr","global"], ["f25-trilateral","f75-trilateral","global"],
+ ["f35-iaea","f72-oiea","global"], ["ce26-dgst","vf150-dgst-marruecos","inteligencia"],
+ ["f76-ocde","libro-libertad-igualdad-ocde","global"], ["rv145-ceuta-2021","f76-ceuta-2021","global"]
+]) {
+ for (const id of [a,b]) assert.equal(reviews[id]?.[0],topic,"Referente desalineado: "+id);
+}
+const bios={window:{}};
+vm.runInNewContext(fs.readFileSync("la-telarana/person-biographies.js","utf8"),bios);
+for(const [id,domain] of [
+ ["vf150-juan-serrat","www.lamoncloa.gob.es"], ["vf150-manuel-llamas","www.boe.es"],
+ ["rv145-poulin","www.servimedia.es"], ["vf150-robert-zasler","www.jta.org"],
+ ["f29-elizabeth-lane","tuckercarlson.com"]
+]) {
+ const bio=bios.window.IDEA_TELARANA_BIOGRAPHIES.curated[id];
+ assert.equal(new URL(bio.source).hostname,domain);
+ assert(graph.hasReviewedTopic(id));
+}
+assert(!graph.hasReviewedTopic("desconocido"));
+assert.match(nodes.find(n=>n.id==="vf150-robert-zasler").name,/identidad sin confirmar/);
+for (const id of ["vf150-edge-040","vf150-edge-084","vf150-edge-099","f29-elizabeth-guest"])
+ assert.equal(edges.find(e=>e.id===id)?.confidence,"hipotesis","La identificación no verifica una alegación");
+assert.equal(edges.find(e=>e.id==="vf150-edge-042")?.confidence,"indicio");
 const rawAliases = Object.entries(aliases).filter(([alias,id])=>alias!==id);
 const example = rawAliases.find(([alias,id])=>!Object.hasOwn(reviews,alias) && Object.hasOwn(reviews,id));
 assert(example,"Falta un alias de prueba real");

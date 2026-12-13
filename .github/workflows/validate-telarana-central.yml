@@ -4,6 +4,7 @@ on:
     paths:
       - 'la-telarana/**'
       - 'scripts/load-telarana-graph.mjs'
+      - 'scripts/package-telarana.mjs'
       - 'scripts/test_telarana_themes.mjs'
       - 'scripts/test_telarana_source05.mjs'
       - 'scripts/test_telarana_source06.mjs'
@@ -41,6 +42,7 @@ jobs:
         run: |
           node scripts/test_telarana_3d.mjs
           node scripts/test_telarana_themes.mjs "$BASE_SHA"
+          node scripts/package-telarana.mjs --check
       - name: Reconciliar productor y probar exportación y consumo
         run: |
           node scripts/sync_telarana_public_percent.mjs
