@@ -133029,6 +133029,903 @@ window.IDEALAB_IDEAS_GRAPH = {
         "location": "Libro segundo · Las salidas de los utopienses",
         "exactQuote": false
       }
+    },
+    {
+      "id": "idea-3088",
+      "title": "La igualdad de los ciudadanos coexiste con la esclavitud penal",
+      "statement": "El relato diferencia entre condenados propios o extranjeros y trabajadores foráneos a quienes permite partir. Las condenas forzadas y el trato diferenciado acotan el alcance de la igualdad económica de la isla.",
+      "domain": "Derecho y ética pública",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿A quién incluye el bienestar común y quién queda sujeto a trabajo coercitivo?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los siervos",
+          "characterRange": [
+            156631,
+            156683
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato diferencia entre condenados propios o extranjeros y trabajadores foráneos a quienes permite partir. Las condenas forzadas y el trato diferenciado acotan el alcance de la igualdad económica de la isla.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los siervos",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3089",
+      "title": "El cuidado al final de la vida convive con presión de las autoridades",
+      "statement": "El relato dice que continúan los cuidados de quien rehúsa morir y a la vez describe exhortaciones de sacerdotes y magistrados sobre la carga que supone la enfermedad. La presión institucional es parte de la escena literaria.",
+      "domain": "Derecho y ética pública",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué distingue el consentimiento de una elección condicionada por el juicio de terceros?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los siervos",
+          "characterRange": [
+            158751,
+            158788
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato dice que continúan los cuidados de quien rehúsa morir y a la vez describe exhortaciones de sacerdotes y magistrados sobre la carga que supone la enfermedad. La presión institucional es parte de la escena literaria.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los siervos",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3090",
+      "title": "La disolución matrimonial depende de autorización y examen público",
+      "statement": "El modelo protege a la esposa del repudio por pérdida de belleza y contempla separaciones consentidas. El Senado y sus esposas examinan ciertos divorcios, dentro de reglas que sancionan con dureza la conducta sexual.",
+      "domain": "Derecho y ética pública",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué margen de decisión conserva cada cónyuge frente a la familia, el otro cónyuge y el Senado?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los siervos",
+          "characterRange": [
+            162803,
+            162862
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El modelo protege a la esposa del repudio por pérdida de belleza y contempla separaciones consentidas. El Senado y sus esposas examinan ciertos divorcios, dentro de reglas que sancionan con dureza la conducta sexual.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los siervos",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3091",
+      "title": "La pena puede revisarse por arrepentimiento sin eliminar la coerción",
+      "statement": "El Senado gradúa sanciones y la ficción permite aliviar la condena por gracia del príncipe o sufragio del pueblo. Esa revisión se aplica dentro de un sistema que mantiene la esclavitud y la pena capital en algunos casos.",
+      "domain": "Derecho y ética pública",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distingue el arrepentimiento demostrado de la conducta adaptada a la expectativa de una gracia?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los siervos",
+          "characterRange": [
+            164800,
+            164855
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El Senado gradúa sanciones y la ficción permite aliviar la condena por gracia del príncipe o sufragio del pueblo. Esa revisión se aplica dentro de un sistema que mantiene la esclavitud y la pena capital en algunos casos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los siervos",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3092",
+      "title": "El derecho utopiense atribuye a la tentativa el peso del acto consumado",
+      "statement": "El razonamiento penal de la isla equipara en ciertos supuestos el intento frustrado y el hecho. Se centra en la intención, aunque las consecuencias para la víctima sean distintas.",
+      "domain": "Derecho y ética pública",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tensión genera esta regla con la proporcionalidad que Hitlodeo defiende en el libro primero?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los siervos",
+          "characterRange": [
+            164955,
+            165009
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El razonamiento penal de la isla equipara en ciertos supuestos el intento frustrado y el hecho. Se centra en la intención, aunque las consecuencias para la víctima sean distintas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los siervos",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3093",
+      "title": "La memoria pública ofrece un incentivo a la virtud cívica",
+      "statement": "El modelo premia conductas ejemplares con recuerdo público y erige estatuas para fomentar su imitación. La reputación funciona como incentivo político además de las sanciones legales.",
+      "domain": "Derecho y ética pública",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Quién elige los ejemplos que reciben honores y qué conductas quedan fuera del reconocimiento?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los siervos",
+          "characterRange": [
+            166422,
+            166469
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El modelo premia conductas ejemplares con recuerdo público y erige estatuas para fomentar su imitación. La reputación funciona como incentivo político además de las sanciones legales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los siervos",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3094",
+      "title": "La ley debe poder entenderse para exigir su cumplimiento",
+      "statement": "Los utopienses relacionan la justicia con un ordenamiento comprensible para personas con poco tiempo y educación. La propuesta incluye un procedimiento donde cada litigante habla por sí mismo.",
+      "domain": "Derecho y ética pública",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuándo protege la simplicidad a un litigante y cuándo la ausencia de representación puede debilitarlo?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los siervos",
+          "characterRange": [
+            168577,
+            168650
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los utopienses relacionan la justicia con un ordenamiento comprensible para personas con poco tiempo y educación. La propuesta incluye un procedimiento donde cada litigante habla por sí mismo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los siervos",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3095",
+      "title": "Un mandato extranjero temporal pretende reducir favoritismos locales",
+      "statement": "Las comunidades asociadas solicitan magistrados de la isla. El relato supone que regresar pronto a su país y carecer de lazos con las partes disminuye su exposición a la compra de favores.",
+      "domain": "Derecho y ética pública",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué riesgos de falta de arraigo y rendición de cuentas acompañan esa pretendida independencia?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los siervos",
+          "characterRange": [
+            170025,
+            170064
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Las comunidades asociadas solicitan magistrados de la isla. El relato supone que regresar pronto a su país y carecer de lazos con las partes disminuye su exposición a la compra de favores.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los siervos",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3096",
+      "title": "El pacto escrito no reemplaza la buena fe entre comunidades",
+      "statement": "Los utopienses justifican su rechazo a ciertos pactos internacionales con el vínculo humano común y la experiencia de la mala fe de los príncipes. La alabanza de la fidelidad europea abre una lectura irónica.",
+      "domain": "Derecho y ética pública",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicios del contexto y del tono sostienen o debilitan esa lectura?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Los siervos",
+          "characterRange": [
+            173933,
+            173985
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los utopienses justifican su rechazo a ciertos pactos internacionales con el vínculo humano común y la experiencia de la mala fe de los príncipes. La alabanza de la fidelidad europea abre una lectura irónica.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Los siervos",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3097",
+      "title": "Las razones declaradas para guerrear incluyen defensa y apoyo a terceros",
+      "statement": "El texto cita defensa del territorio y de aliados, y también liberación de pueblos sometidos. La guerra a raíz de una disputa mercantil permite contrastar los criterios declarados con un caso de escalada.",
+      "domain": "Ética de la guerra",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se evalúa si la reparación buscada guarda proporción con los daños producidos?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · La cuestión militar",
+          "characterRange": [
+            174816,
+            174860
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto cita defensa del territorio y de aliados, y también liberación de pueblos sometidos. La guerra a raíz de una disputa mercantil permite contrastar los criterios declarados con un caso de escalada.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · La cuestión militar",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3098",
+      "title": "La respuesta a pérdidas comerciales depende de quién soporta el daño",
+      "statement": "El relato distingue pérdidas de excedentes públicos de Utopía y pérdidas patrimoniales de sus socios. Hitlodeo usa la exposición económica particular para explicar una respuesta más severa por terceros.",
+      "domain": "Ética de la guerra",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué relación tiene la forma de propiedad con la manera de calcular el daño a reparar?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · La cuestión militar",
+          "characterRange": [
+            177336,
+            177393
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato distingue pérdidas de excedentes públicos de Utopía y pérdidas patrimoniales de sus socios. Hitlodeo usa la exposición económica particular para explicar una respuesta más severa por terceros.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · La cuestión militar",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3099",
+      "title": "El rechazo de la guerra convive con trasladar el riesgo a extranjeros",
+      "statement": "Hitlodeo elogia proteger a los ciudadanos, pero el recurso a mercenarios desplaza el peligro hacia personas a las que el narrador concede menor consideración. La obra deja visible esa asimetría.",
+      "domain": "Ética de la guerra",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿La política reduce el daño total o solo cambia quién lo soporta?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · La cuestión militar",
+          "characterRange": [
+            185028,
+            185064
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo elogia proteger a los ciudadanos, pero el recurso a mercenarios desplaza el peligro hacia personas a las que el narrador concede menor consideración. La obra deja visible esa asimetría.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · La cuestión militar",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3100",
+      "title": "Las rentas de los vencidos tensionan el ideal de defensa limitada",
+      "statement": "Tras una victoria, los utopienses trasladan gastos a los vencidos y reclaman cesión de tierras con rentas futuras. La práctica añade dominio exterior a fines declarados de restitución o defensa.",
+      "domain": "Ética de la guerra",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué momento una compensación se transforma en extracción sostenida de otra comunidad?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · La cuestión militar",
+          "characterRange": [
+            193701,
+            193755
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Tras una victoria, los utopienses trasladan gastos a los vencidos y reclaman cesión de tierras con rentas futuras. La práctica añade dominio exterior a fines declarados de restitución o defensa.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · La cuestión militar",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3101",
+      "title": "La libertad de culto busca paz civil y persuasión sin violencia",
+      "statement": "El fundador permite profesar distintas religiones y defenderlas con razones. El relato atribuye a esta regla tanto una función de pacificación como una confianza en la persuasión.",
+      "domain": "Religión y ciudadanía",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué distingue una crítica religiosa permitida de una conducta sancionada como perturbación pública?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las religiones de los utopienses",
+          "characterRange": [
+            199629,
+            199689
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El fundador permite profesar distintas religiones y defenderlas con razones. El relato atribuye a esta regla tanto una función de pacificación como una confianza en la persuasión.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las religiones de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3102",
+      "title": "La tolerancia religiosa deja fuera de los cargos a ciertos disidentes",
+      "statement": "El texto mantiene la exclusión de quienes niegan la inmortalidad del alma o la providencia. Se les permite discutir sus ideas en espacios restringidos, mientras se les priva de reconocimiento cívico.",
+      "domain": "Religión y ciudadanía",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué se distingue la libertad de creer de la igualdad para participar en la vida pública?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las religiones de los utopienses",
+          "characterRange": [
+            202063,
+            202104
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto mantiene la exclusión de quienes niegan la inmortalidad del alma o la providencia. Se les permite discutir sus ideas en espacios restringidos, mientras se les priva de reconocimiento cívico.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las religiones de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3103",
+      "title": "Los ritos compartidos se diseñan para admitir credos diversos",
+      "statement": "El culto público evita fórmulas e imágenes que contradigan a algún credo aceptado, mientras prácticas privativas se realizan en el ámbito doméstico o particular.",
+      "domain": "Religión y ciudadanía",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué margen de pluralidad queda si el culto común ya presupone una divinidad compartida?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las religiones de los utopienses",
+          "characterRange": [
+            213690,
+            213778
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El culto público evita fórmulas e imágenes que contradigan a algún credo aceptado, mientras prácticas privativas se realizan en el ámbito doméstico o particular.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las religiones de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3104",
+      "title": "El sacerdocio combina elección pública e inmunidad frente al juicio",
+      "statement": "Los sacerdotes son elegidos por el pueblo y pueden apartar a alguien del culto. El relato reserva el castigo ordinario a los magistrados, pero exime de juicio a los sacerdotes que delinquen.",
+      "domain": "Religión y ciudadanía",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué respuesta queda disponible si un sacerdote abusa de una autoridad que se declara espiritual?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las religiones de los utopienses",
+          "characterRange": [
+            210181,
+            210250
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los sacerdotes son elegidos por el pueblo y pueden apartar a alguien del culto. El relato reserva el castigo ordinario a los magistrados, pero exime de juicio a los sacerdotes que delinquen.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las religiones de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3105",
+      "title": "La formación moral temprana se presenta como salvaguarda política",
+      "statement": "El relato asigna a los sacerdotes la educación de la juventud para formar predisposiciones duraderas hacia la república. Vincula estabilidad cívica y aprendizaje de normas.",
+      "domain": "Religión y ciudadanía",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué espacio conserva el desacuerdo si la educación busca fijar principios desde la infancia?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las religiones de los utopienses",
+          "characterRange": [
+            209483,
+            209541
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato asigna a los sacerdotes la educación de la juventud para formar predisposiciones duraderas hacia la república. Vincula estabilidad cívica y aprendizaje de normas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las religiones de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3106",
+      "title": "El servicio religioso ofrece dos formas de vida compatibles con el bien común",
+      "statement": "Hitlodeo distingue devotos célibes y austeros de quienes se casan y moderan las privaciones. Ambos grupos asumen labores de cuidado y servicios de utilidad colectiva.",
+      "domain": "Religión y ciudadanía",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué explica la diferencia entre valorar la prudencia de unos y la perfección atribuida a otros?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las religiones de los utopienses",
+          "characterRange": [
+            208030,
+            208063
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo distingue devotos célibes y austeros de quienes se casan y moderan las privaciones. Ambos grupos asumen labores de cuidado y servicios de utilidad colectiva.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las religiones de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3107",
+      "title": "La idea de antepasados presentes actúa como vigilancia moral",
+      "statement": "El ceremonial funerario conserva la memoria de las conductas valiosas. La creencia en que los muertos ven a los vivos refuerza en el relato un deber de conducta incluso sin vigilancia humana.",
+      "domain": "Religión y ciudadanía",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo separa el texto la memoria de los ejemplos públicos y el sentimiento de ser observado en privado?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Las religiones de los utopienses",
+          "characterRange": [
+            204889,
+            204930
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ceremonial funerario conserva la memoria de las conductas valiosas. La creencia en que los muertos ven a los vivos refuerza en el relato un deber de conducta incluso sin vigilancia humana.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Las religiones de los utopienses",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3108",
+      "title": "El patrimonio común alinea interés individual y abastecimiento público",
+      "statement": "Hitlodeo sostiene que quien depende de graneros comunitarios tiene razones para cuidar el patrimonio público. Los bienes privados, según su objeción, empujan a proteger ante todo el hogar particular.",
+      "domain": "Filosofía política",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo verifica la república que el patrimonio común está abastecido y que el acceso sigue siendo equitativo?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Conclusión",
+          "characterRange": [
+            219642,
+            219691
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo sostiene que quien depende de graneros comunitarios tiene razones para cuidar el patrimonio público. Los bienes privados, según su objeción, empujan a proteger ante todo el hogar particular.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Conclusión",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3109",
+      "title": "La seguridad material debe alcanzar a quien ya no puede trabajar",
+      "statement": "El orador contrasta la vejez insegura del trabajador mal pagado con un sustento común que continúa tras la pérdida de capacidad. Ofrece la protección a lo largo de la vida como criterio distributivo.",
+      "domain": "Filosofía política",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué instituciones aseguran ese sustento durante enfermedad y vejez?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Conclusión",
+          "characterRange": [
+            220683,
+            220736
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El orador contrasta la vejez insegura del trabajador mal pagado con un sustento común que continúa tras la pérdida de capacidad. Ofrece la protección a lo largo de la vida como criterio distributivo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Conclusión",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3110",
+      "title": "La legislación puede convertir privilegios particulares en obligaciones generales",
+      "statement": "Hitlodeo acusa a las élites de formular reglas que preservan sus ganancias mientras se presenta su interés como el interés de toda la república. La legalidad formal puede estabilizar una desigualdad material.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo distinguir una captura deliberada de una norma desigual cuyo origen tiene otras causas?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Conclusión",
+          "characterRange": [
+            223526,
+            223555
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Hitlodeo acusa a las élites de formular reglas que preservan sus ganancias mientras se presenta su interés como el interés de toda la república. La legalidad formal puede estabilizar una desigualdad material.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Conclusión",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3111",
+      "title": "La existencia de grano no garantiza el acceso al alimento",
+      "statement": "El ejemplo hipotético contrapone la disponibilidad de cereal en los graneros de los ricos y la privación de quienes no pueden acceder a él. El argumento examina la distribución además de la cosecha.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia se necesitaría para comprobar que la cantidad almacenada era suficiente en un caso real?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Conclusión",
+          "characterRange": [
+            224633,
+            224697
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ejemplo hipotético contrapone la disponibilidad de cereal en los graneros de los ricos y la privación de quienes no pueden acceder a él. El argumento examina la distribución además de la cosecha.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Conclusión",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3112",
+      "title": "Hitlodeo atribuye al dinero una amplia capacidad de generar conflictos",
+      "statement": "El orador sostiene que suprimir el dinero doméstico debilitaría la avaricia, la pobreza y varios delitos. La fuerza de la afirmación supera los mecanismos concretos que el relato ha presentado.",
+      "domain": "Filosofía política",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué conflictos de interés pueden persistir sin transacciones monetarias?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Conclusión",
+          "characterRange": [
+            224221,
+            224284
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El orador sostiene que suprimir el dinero doméstico debilitaría la avaricia, la pobreza y varios delitos. La fuerza de la afirmación supera los mecanismos concretos que el relato ha presentado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Conclusión",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3113",
+      "title": "El orgullo convierte la desigualdad en fuente de satisfacción posicional",
+      "statement": "El discurso final atribuye a la soberbia el deseo de sobresalir mediante la comparación con la desgracia de otros. Con ese mecanismo explica la resistencia de las élites a compartir bienes.",
+      "domain": "Filosofía política",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué permite distinguir la búsqueda de comodidad material de la búsqueda de estatus relativo?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Conclusión",
+          "characterRange": [
+            225650,
+            225697
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El discurso final atribuye a la soberbia el deseo de sobresalir mediante la comparación con la desgracia de otros. Con ese mecanismo explica la resistencia de las élites a compartir bienes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Rafael Hitlodeo"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Conclusión",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3114",
+      "title": "El cierre conserva el desacuerdo entre el narrador y el viajero",
+      "statement": "Moro narrador cuestiona varias instituciones y admite que desearía adoptar otras. La última escena aplaza la discusión y da un motivo para leer las voces por separado.",
+      "domain": "Filosofía política",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué reformas desea el narrador y cuáles quedan indeterminadas por el cierre de la conversación?",
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro segundo · Conclusión",
+          "characterRange": [
+            228091,
+            228154
+          ],
+          "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Moro narrador cuestiona varias instituciones y admite que desearía adoptar otras. La última escena aplaza la discusión y da un motivo para leer las voces por separado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Moro narrador"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro segundo · Conclusión",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Cambridge University Press · Utopia, introducción a la edición crítica",
+          "url": "https://assets.cambridge.org/97805210/24976/frontmatter/9780521024976_frontmatter.pdf"
+        }
+      ]
     }
   ],
   "edges": [
@@ -166894,6 +167791,158 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3086",
       "to": "idea-3055"
+    },
+    {
+      "id": "r-3734",
+      "kind": "ejemplo",
+      "note": "La ficción pasa de un antecedente comparativo de trabajo forzado a sus propias instituciones penales.",
+      "evidence": [],
+      "from": "idea-3088",
+      "to": "idea-3045"
+    },
+    {
+      "id": "r-3735",
+      "kind": "objecion",
+      "note": "Equiparar resultados materialmente distintos tensiona una defensa de la proporcionalidad por daño.",
+      "evidence": [],
+      "from": "idea-3092",
+      "to": "idea-3039"
+    },
+    {
+      "id": "r-3736",
+      "kind": "objecion",
+      "note": "El caso extremo revela que recibir cuidados y evitar presión institucional son dimensiones distintas.",
+      "evidence": [],
+      "from": "idea-3089",
+      "to": "idea-3073"
+    },
+    {
+      "id": "r-3737",
+      "kind": "objecion",
+      "note": "El reconocimiento cívico es otro incentivo explícito en una sociedad sin remuneración monetaria ordinaria.",
+      "evidence": [],
+      "from": "idea-3093",
+      "to": "idea-3054"
+    },
+    {
+      "id": "r-3738",
+      "kind": "objecion",
+      "note": "Las condiciones del mandato intentan reducir la dependencia que facilita la parcialidad judicial.",
+      "evidence": [],
+      "from": "idea-3095",
+      "to": "idea-3048"
+    },
+    {
+      "id": "r-3739",
+      "kind": "objecion",
+      "note": "El trato de los combatientes extranjeros pone en cuestión que la humanidad invocada se aplique con igual alcance a todos.",
+      "evidence": [],
+      "from": "idea-3099",
+      "to": "idea-3097"
+    },
+    {
+      "id": "r-3740",
+      "kind": "derivacion",
+      "note": "El daño comercial amortiguado depende del uso de excedentes y reservas descrito anteriormente.",
+      "evidence": [],
+      "from": "idea-3098",
+      "to": "idea-3080"
+    },
+    {
+      "id": "r-3741",
+      "kind": "objecion",
+      "note": "Las rentas externas matizan la crítica del libro primero al deseo de adquirir territorios.",
+      "evidence": [],
+      "from": "idea-3100",
+      "to": "idea-3047"
+    },
+    {
+      "id": "r-3742",
+      "kind": "objecion",
+      "note": "Las restricciones de ciudadanía delimitan la protección concedida a las creencias admitidas.",
+      "evidence": [],
+      "from": "idea-3102",
+      "to": "idea-3101"
+    },
+    {
+      "id": "r-3743",
+      "kind": "supuesto",
+      "note": "La expectativa de sanción o recompensa después de la muerte informa la justificación de restricciones políticas.",
+      "evidence": [],
+      "from": "idea-3083",
+      "to": "idea-3102"
+    },
+    {
+      "id": "r-3744",
+      "kind": "ejemplo",
+      "note": "El diseño del culto común representa una solución práctica dentro del pluralismo que admite la isla.",
+      "evidence": [],
+      "from": "idea-3103",
+      "to": "idea-3101"
+    },
+    {
+      "id": "r-3745",
+      "kind": "apoyo",
+      "note": "La memoria de los muertos refuerza en el plano religioso la función moral que cumplen los honores públicos.",
+      "evidence": [],
+      "from": "idea-3107",
+      "to": "idea-3093"
+    },
+    {
+      "id": "r-3746",
+      "kind": "apoyo",
+      "note": "El discurso final ofrece la convergencia de intereses como razón adicional a favor de la comunidad de bienes.",
+      "evidence": [],
+      "from": "idea-3108",
+      "to": "idea-3053"
+    },
+    {
+      "id": "r-3747",
+      "kind": "derivacion",
+      "note": "El acceso al patrimonio común durante el retiro concreta la promesa de seguridad compartida.",
+      "evidence": [],
+      "from": "idea-3109",
+      "to": "idea-3108"
+    },
+    {
+      "id": "r-3748",
+      "kind": "derivacion",
+      "note": "La acusación del cierre extiende a intereses de clase el problema observado antes en la corte y los tribunales.",
+      "evidence": [],
+      "from": "idea-3110",
+      "to": "idea-3048"
+    },
+    {
+      "id": "r-3749",
+      "kind": "apoyo",
+      "note": "El ejemplo de escasez distingue disponibilidad y acceso, una condición para que el mercado común sostenga las expectativas.",
+      "evidence": [],
+      "from": "idea-3111",
+      "to": "idea-3072"
+    },
+    {
+      "id": "r-3750",
+      "kind": "apoyo",
+      "note": "La soberbia que diagnostica el cierre depende de comparar posiciones, como el placer de la ostentación discutido antes.",
+      "evidence": [],
+      "from": "idea-3113",
+      "to": "idea-3087"
+    },
+    {
+      "id": "r-3751",
+      "kind": "objecion",
+      "note": "El narrador deja sin aceptar el programa entero defendido por su interlocutor.",
+      "evidence": [],
+      "from": "idea-3114",
+      "to": "idea-3053"
+    },
+    {
+      "id": "r-3752",
+      "kind": "apoyo",
+      "note": "El cierre confirma que el relato comparativo del viajero funciona como perspectiva dentro de una conversación.",
+      "evidence": [],
+      "from": "idea-3114",
+      "to": "idea-2754"
     }
   ],
   "sourceProgress": {
@@ -173111,6 +174160,38 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Movilidad condicionada, solidaridad territorial, valor social del oro, razón y experiencia, placer y virtud, transmisión de la imprenta y usos externos de las reservas."
+        },
+        {
+          "start": 156435,
+          "end": 174463,
+          "sha256": "9be5bf3928577e0eb43f9e72c18c9d8ee297aca40df53af53214deebeb78745c",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Lectura de los pasajes sobre trabajo forzoso, límites de la autonomía ante la enfermedad, matrimonio, sanciones, legibilidad de la ley, imparcialidad y tratados."
+        },
+        {
+          "start": 174463,
+          "end": 195192,
+          "sha256": "eb2b60284c31d34883c9a5f0d552778b02bf799064b38dfd04f6ecfea936549b",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Umbrales para recurrir a la guerra, daño a aliados, tratamiento de poblaciones, transferencia del riesgo y financiación tras la victoria."
+        },
+        {
+          "start": 195192,
+          "end": 219454,
+          "sha256": "7dd4e778c94fb2cd41a6c6562f6adcde83b71e26210e3fecebb03f6963b349d1",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Libertad religiosa con límites, persuasión, convivencia de cultos, requisitos para los cargos, educación cívica y rendición de cuentas sacerdotal."
+        },
+        {
+          "start": 219454,
+          "end": 228992,
+          "sha256": "c75a81d8c518efa3901aa6c61d5be1075df0f7b740d4c9b197c7cd2f8b768233",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Patrimonio público, seguridad material, crítica de la captura de la ley y la mediación monetaria. El narrador conserva su desacuerdo al concluir."
         }
       ]
     },

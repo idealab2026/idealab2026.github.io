@@ -11871,10 +11871,10 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 751,
+    "committedVerifiedEvents": 754,
     "fromReviewedSource": 126,
     "fromSourceInReview": 511,
-    "fromBibliography": 107,
+    "fromBibliography": 110,
     "publishedInPages": false,
     "eventsBySource": {
       "1": [
@@ -12770,7 +12770,10 @@
         "study-libro-utopia-comision-cercamientos",
         "study-libro-utopia-sofocles-edicion-aldina",
         "study-libro-utopia-edicion-paris",
-        "study-libro-utopia-ediciones-basilea"
+        "study-libro-utopia-ediciones-basilea",
+        "study-libro-utopia-traduccion-italiana",
+        "study-libro-utopia-traduccion-inglesa",
+        "study-libro-utopia-traduccion-cordoba"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",
