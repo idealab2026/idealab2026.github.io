@@ -3946,6 +3946,72 @@
           153328
         ],
         "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "alaopolitas",
+        "name": "Alaopolitas",
+        "kind": "Pueblo ficticio",
+        "note": "Libro segundo · La cuestión militar. Pueblo ficticio derrotado en el ejemplo con el que el viajero muestra la escalada de una disputa comercial.",
+        "characterRange": [
+          175735,
+          175785
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "nefelogetas",
+        "name": "Nefelogetas",
+        "kind": "Pueblo ficticio",
+        "note": "Libro segundo · La cuestión militar. Pueblo amigo de Utopía en cuyo favor interviene la isla en el conflicto narrado.",
+        "characterRange": [
+          175882,
+          175915
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "zapoletas",
+        "name": "Zapoletas",
+        "kind": "Pueblo ficticio",
+        "note": "Libro segundo · La cuestión militar. El relato presenta a este pueblo como proveedor de mercenarios y lo describe desde la perspectiva prejuiciosa del viajero.",
+        "characterRange": [
+          182754,
+          182789
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "cuestores",
+        "name": "Cuestores de Utopía",
+        "kind": "Cargo ficticio",
+        "note": "Libro segundo · La cuestión militar. La obra les atribuye la gestión de propiedades públicas fuera de la isla.",
+        "characterRange": [
+          194035,
+          194072
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "mitra-utopia",
+        "name": "Mitra en Utopía",
+        "kind": "Divinidad ficticia",
+        "note": "Libro segundo · Las religiones de los utopienses. Nombre compartido con el que las distintas creencias utopienses designan al ser supremo. Es un uso literario propio de la obra.",
+        "characterRange": [
+          195937,
+          195958
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "butrescos",
+        "name": "Butrescos",
+        "kind": "Orden religiosa ficticia",
+        "note": "Libro segundo · Las religiones de los utopienses. Nombre de los religiosos laicos o devotos que se dedican al servicio y la abnegación según dos modos de vida.",
+        "characterRange": [
+          208030,
+          208063
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
       }
     ],
     "canonicalDriveReview": {
@@ -4020,6 +4086,38 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Permisos de viaje, excedentes, comercio, anemolios y autores clásicos. Separación del episodio ficticio y las ediciones documentadas."
+        },
+        {
+          "start": 156435,
+          "end": 174463,
+          "sha256": "9be5bf3928577e0eb43f9e72c18c9d8ee297aca40df53af53214deebeb78745c",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Distinción entre esclavitud penal, contratación de extranjeros y reforma de las penas. Justicia, familia, distinciones públicas, magistrados externos y tratados como instituciones del relato."
+        },
+        {
+          "start": 174463,
+          "end": 195192,
+          "sha256": "eb2b60284c31d34883c9a5f0d552778b02bf799064b38dfd04f6ecfea936549b",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Conflictos y pueblos ficticios, reclutamiento, mercenarios y rentas en el exterior. Se distingue la justificación del relato de sus consecuencias."
+        },
+        {
+          "start": 195192,
+          "end": 219454,
+          "sha256": "7dd4e778c94fb2cd41a6c6562f6adcde83b71e26210e3fecebb03f6963b349d1",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Mitra, comunidades de culto, sacerdotes, butrescos y fiestas. Estatuto desigual de disidentes y mediación atribuida al sacerdocio."
+        },
+        {
+          "start": 219454,
+          "end": 228992,
+          "sha256": "c75a81d8c518efa3901aa6c61d5be1075df0f7b740d4c9b197c7cd2f8b768233",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Cierre del relato, interpelación a las élites, protección del sustento y objeciones de Moro narrador. Recepción editorial documentada de los dos libros."
         }
       ]
     },

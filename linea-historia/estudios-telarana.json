@@ -22476,6 +22476,84 @@
         "bookSourceId": "libro-utopia",
         "methodologicalLimits": "La comparación editorial distingue estas dos impresiones de la edición parisina anterior y de la traducción inglesa posterior."
       }
+    },
+    {
+      "id": "study-libro-utopia-traduccion-italiana",
+      "y": 1548,
+      "t": "Se imprime en Venecia la traducción italiana de Utopía",
+      "c": "Acontecimientos",
+      "d": "La traducción de Ortensio Lando, impresa en Venecia en 1548, transmite ambos libros. El impreso documenta la difusión de la obra más allá de las primeras ediciones latinas.",
+      "s": "Biblioteca de Montecristo · Utopía · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1548",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=utopia",
+        "confirmedBy": {
+          "label": "Universidad Complutense de Madrid · Biblioteca de Diálogo Hispánico",
+          "url": "https://iump.ucm.es/DialogycaBDDH/BDDH376/utopia/"
+        },
+        "relatedTelarana": [
+          "libro-utopia"
+        ],
+        "bookSourceId": "libro-utopia",
+        "methodologicalLimits": "El hito fecha la edición italiana impresa. Se conocen manuscritos vernáculos y traducciones parciales anteriores."
+      }
+    },
+    {
+      "id": "study-libro-utopia-traduccion-inglesa",
+      "y": 1551,
+      "t": "Se publica la traducción inglesa de Utopía de Ralph Robynson",
+      "c": "Acontecimientos",
+      "d": "La traducción publicada en 1551 por Ralph Robynson llevó al inglés la obra impresa originalmente en latín. El catálogo de la Folger sitúa la traducción varias décadas después de la primera edición.",
+      "s": "Biblioteca de Montecristo · Utopía · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1551",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=utopia",
+        "confirmedBy": {
+          "label": "Folger Shakespeare Library · Catalogue of English Literary Manuscripts",
+          "url": "https://celm.folger.edu/authors/moresirthomas.html"
+        },
+        "relatedTelarana": [
+          "libro-utopia"
+        ],
+        "bookSourceId": "libro-utopia",
+        "methodologicalLimits": "La fecha corresponde a la aparición de la traducción inglesa. La primera edición latina se conserva como hito independiente de 1516."
+      }
+    },
+    {
+      "id": "study-libro-utopia-traduccion-cordoba",
+      "y": 1637,
+      "t": "Se imprime en Córdoba la traducción castellana de Utopía de Medinilla",
+      "c": "Acontecimientos",
+      "d": "El impreso cordobés de Salvador de Cea recoge la traducción de Jerónimo Antonio de Medinilla y Porres. Su recepción debe distinguirse de un manuscrito castellano anterior que conserva ambos libros.",
+      "s": "Biblioteca de Montecristo · Utopía · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1637",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=utopia",
+        "confirmedBy": {
+          "label": "Biblioteca Foral de Bizkaia · Ejemplar impreso de Córdoba de 1637",
+          "url": "https://liburutegibiltegi.bizkaia.eus/handle/20.500.11938/70694?show=full"
+        },
+        "relatedTelarana": [
+          "libro-utopia"
+        ],
+        "bookSourceId": "libro-utopia",
+        "methodologicalLimits": "La edición de 1637 transmite el libro segundo. El manuscrito II/1087 es un testimonio previo, de datación y atribución estudiadas por la Real Biblioteca."
+      }
     }
   ]
 }

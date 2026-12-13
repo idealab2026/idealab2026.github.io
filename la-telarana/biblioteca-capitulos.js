@@ -185,15 +185,15 @@
   "utopia": {sha256: "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802", sections: [
    ["Libro primero", 20, 73121],
    ["Libro segundo · Introducción", 73158, 79870],
-   ["Libro segundo · Las ciudades y en particular Amaurota", 79932, 85483],
-   ["Libro segundo · Los magistrados", 85523, 88153],
-   ["Libro segundo · Los oficios", 88189, 100404],
-   ["Libro segundo · Las relaciones mutuas", 100450, 111845],
-   ["Libro segundo · Las salidas de los utopienses", 111899, 156435],
-   ["Libro segundo · Los siervos", 156471, 174463],
-   ["Libro segundo · La cuestión militar", 174507, 195192],
-   ["Libro segundo · Las religiones de los utopienses", 195249, 219454],
-   ["Libro segundo · Conclusión", 219490, 228992]
+   ["Libro segundo · Las ciudades y en particular Amaurota", 79932, 85468],
+   ["Libro segundo · Los magistrados", 85468, 88130],
+   ["Libro segundo · Los oficios", 88130, 100180],
+   ["Libro segundo · Las relaciones mutuas", 100180, 111621],
+   ["Libro segundo · Las salidas de los utopienses", 111621, 156059],
+   ["Libro segundo · Los siervos", 156059, 174165],
+   ["Libro segundo · La cuestión militar", 174165, 194879],
+   ["Libro segundo · Las religiones de los utopienses", 194879, 219293],
+   ["Libro segundo · Conclusión", 219293, 228992]
   ]},
   "la-ola-que-viene": {sha256: "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0", sections: [
    ["1. La contención no es vIAble", 33, 38566],
