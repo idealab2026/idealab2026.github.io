@@ -2,9 +2,9 @@ name: Validar catálogo central de La Telaraña
 on:
   pull_request:
     paths:
-      - 'la-telarana/source-catalog-public.js'
-      - 'la-telarana/source05-psoe-map-context.js'
-      - 'la-telarana/podcast-wild-253-villarejo.js'
+      - 'la-telarana/**'
+      - 'scripts/load-telarana-graph.mjs'
+      - 'scripts/test_telarana_themes.mjs'
       - 'scripts/test_telarana_source05.mjs'
       - 'scripts/test_telarana_source06.mjs'
       - 'scripts/test_telarana_source07.mjs'
@@ -13,10 +13,8 @@ on:
       - 'scripts/test_historia_eje_mensual.mjs'
       - 'linea-historia/index.html'
       - 'linea-historia/timeline-v4.js'
-      - 'la-telarana/progreso-fuentes.json'
       - 'scripts/sync_telarana_public_percent.mjs'
       - 'scripts/validate_telarana_drive_audit.mjs'
-      - 'la-telarana/AGENTS.md'
       - 'scripts/export-public-sources.mjs'
       - 'scripts/select-central-catalog.mjs'
       - 'scripts/test-export.mjs'
@@ -37,6 +35,12 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.before || github.event.pull_request.base.sha }}
         run: node scripts/validate_telarana_drive_audit.mjs "$BASE_SHA"
+      - name: Validar temas de entidades antes de integrar
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          node scripts/test_telarana_3d.mjs
+          node scripts/test_telarana_themes.mjs "$BASE_SHA"
       - name: Reconciliar productor y probar exportación y consumo
         run: |
           node scripts/sync_telarana_public_percent.mjs

@@ -14,3 +14,11 @@ Esta norma se aplica a todas las fuentes y agentes, incluidas las automatizacion
 ## Taxonomía de entidades (08-12-2026)
 - Los tipos generales del grafo y del esquema local son una taxonomía cerrada de 15 categorías como máximo, definida en `source-filter.js` (`entityTypes` y `entityType`). No generar nuevos tipos generales por fuente.
 - Conservar `node.kind` como subtipo documental original; no modificar identificadores, relaciones, evidencia, ni procedencia para agrupar entidades. Los subtipos nuevos se asignan a una categoría existente; los no reconocidos quedan en `Otro` hasta su revisión. La categoría no determina el nivel de evidencia ni implica que una hipótesis o alegación sea un hecho.
+
+
+## Tema principal de las entidades
+
+- Cada entidad publicada requiere una entrada de tema y criterio en `entity-theme-review.js`. Usar el ID canónico después de la carga real. Si la fuente añade un alias, conservar la decisión de la identidad canónica y resolver explícitamente cualquier discrepancia.
+- Clasificar por identidad, función y contexto. España se refiere aquí a instituciones, política y asuntos públicos españoles. Política internacional corresponde a relaciones exteriores, diplomacia y cooperación o seguridad internacional. Una mención en una fuente geopolítica por sí sola no determina el tema de una persona.
+- Para un alta o cambio a Política internacional, añadir una justificación específica al criterio después de «: ». Los casos cuya identidad o contexto no permiten una decisión se marcan como `pendiente` con el criterio de la incertidumbre.
+- Ejecutar `node scripts/test_telarana_themes.mjs` antes de publicar fuentes nuevas. El control verifica cobertura, coherencia tras fusionar alias y concentraciones anómalas. El informe de 13/12/2026 explica la distribución y los criterios usados.

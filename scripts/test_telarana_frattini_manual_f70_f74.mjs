@@ -37,10 +37,11 @@ assert(html.includes('src="./fuentes-70-74-frattini-inicial.js'),
   "No se importa la primera revisión de Frattini en la web");
 assert(wf.includes("cp la-telarana/fuentes-70-74-frattini-inicial.js dist/la-telarana/fuentes-70-74-frattini-inicial.js"),
   "No se distribuyen las fichas F70–F74 en GitHub Pages");
-assert(graph3d.includes('["iglesia","Iglesia y Vaticano"'),
-  "No se ha creado el sector eclesial del orbe");
-assert(html.includes('<option value="iglesia">Iglesia y Vaticano</option>'),
-  "La nueva categoría no está disponible para seleccionar");
+vm.runInNewContext(graph3d,ctx);
+const church=ctx.window.IdeaLabGraph3D.topics.find(topic=>topic.id==="iglesia");
+assert(church?.label==="Iglesia y Vaticano", "No se ha creado el sector eclesial del orbe");
+assert(html.includes('id="theme3d"')&&html.includes('window.IdeaLabGraph3D.topics.forEach')&&html.includes('$("theme3d").append(option)'),
+  "La categoría eclesial debe proceder de la taxonomía del selector");
 let totalInterviewNotes=0,totalDocumentaryNotes=0,totalExternal=0;
 for(let i=0;i<videos.length;i++){
  const n=i+70,mod=ctx.window["IDEA_TELARANA_F"+n+"_REVIEW"];
