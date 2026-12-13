@@ -40570,6 +40570,1098 @@ window.IDEALAB_IDEAS_GRAPH = {
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
         }
       ]
+    },
+    {
+      "id": "idea-0747",
+      "title": "Reputación exterior como resultado de prioridades reconocibles",
+      "statement": "García-Margallo vincula el respeto exterior a la capacidad de un país para definir un papel y sostenerlo. Es posible evaluar por separado la claridad de compromisos, su continuidad y la respuesta de otros Estados.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:01:27–00:03:18",
+        "exactQuote": false
+      },
+      "inquiry": "Buscar acuerdos, votaciones y respuestas diplomáticas que permitan distinguir reputación declarada de capacidad para participar en decisiones.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:01:27–00:03:18",
+          "segmentRange": [
+            45,
+            90
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0748",
+      "title": "Texto constitucional y caracterización del reparto territorial",
+      "statement": "El invitado apoya su interpretación de la organización territorial en el artículo 2 de la Constitución española. El texto reconoce la autonomía de nacionalidades y regiones y la solidaridad entre ellas dentro de una formulación sobre la unidad de España.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:03:36–00:05:52",
+        "exactQuote": false
+      },
+      "inquiry": "Separar el texto del artículo, la interpretación que se propone y las disposiciones que regulan competencias y financiación.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:03:36–00:05:52",
+          "segmentRange": [
+            97,
+            147
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución española, artículo 2",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2"
+        }
+      ]
+    },
+    {
+      "id": "idea-0749",
+      "title": "Presencia en reuniones informales y participación en decisiones",
+      "statement": "García-Margallo sostiene que una ausencia en una reunión informal puede limitar la influencia si allí se negocia un cierre previo al encuentro formal. Conviene distinguir invitación, participación en la agenda e influencia sobre el resultado.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:06:04–00:07:45",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar objeto de la reunión, asistentes, borradores y relación con la decisión publicada.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:06:04–00:07:45",
+          "segmentRange": [
+            152,
+            193
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0750",
+      "title": "Reciprocidad aliada y previsión de apoyo ante una crisis",
+      "statement": "El invitado plantea que las contribuciones afectan a la disposición política de otros socios para prestar apoyo. Se evalúan por separado el mandato del tratado, la relación política y la forma efectiva de asistencia.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:08:05–00:10:01",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar compromisos formales, contribuciones y respuestas a consultas previas antes de inferir el apoyo futuro.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:08:05–00:10:01",
+          "segmentRange": [
+            201,
+            247
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · Tratado del Atlántico Norte, artículos 4, 5 y 6",
+          "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty"
+        }
+      ]
+    },
+    {
+      "id": "idea-0751",
+      "title": "Política de vecindad con interdependencias simultáneas",
+      "statement": "García-Margallo presenta el Magreb como un ámbito en el que seguridad, movilidad, abastecimiento y relaciones diplomáticas se condicionan entre sí. Una decisión en un expediente puede tener efectos en relaciones con terceros.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:10:01–00:12:21",
+        "exactQuote": false
+      },
+      "inquiry": "Registrar cambios por ámbito y país y comprobar si la reacción de terceros puede vincularse a una decisión concreta.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:10:01–00:12:21",
+          "segmentRange": [
+            248,
+            301
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0752",
+      "title": "Importación de energía y capacidad efectiva de interconexión",
+      "statement": "El invitado diferencia la capacidad para importar o regasificar energía de la capacidad para transferirla al resto del continente. Su estimación sobre sustitución de suministros requiere comprobar capacidad útil, demanda y disponibilidad.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:11:27–00:13:29",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar datos de infraestructura, capacidad contratada y utilización y calcular el máximo transferible bajo supuestos explícitos.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:11:27–00:13:29",
+          "segmentRange": [
+            281,
+            328
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0753",
+      "title": "Continuidad de la acción exterior mediante acuerdos entre gobiernos",
+      "statement": "García-Margallo defiende que algunos objetivos exteriores puedan sostenerse entre alternancias y menciona consultas con antiguos ministros. España fue miembro no permanente del Consejo de Seguridad en el bienio 2015–2016.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:13:26–00:14:52",
+        "exactQuote": false
+      },
+      "inquiry": "Delimitar prioridades que pueden mantenerse entre gobiernos y comprobar cómo se construyó el respaldo a la candidatura española.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:13:26–00:14:52",
+          "segmentRange": [
+            327,
+            365
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Seguridad de Naciones Unidas · mandatos de España",
+          "url": "https://main.un.org/securitycouncil/en/content/spain"
+        }
+      ]
+    },
+    {
+      "id": "idea-0754",
+      "title": "Negociación preparatoria y aprobación formal en organismos públicos",
+      "statement": "El invitado distingue encuentros preparatorios entre responsables que después formalizan una decisión de reuniones de foros privados. La semejanza de los formatos no establece igualdad de acceso, autoridad o efectos jurídicos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:16:21–00:17:59",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar convocante, participantes, agenda, borradores y órgano que aprobó finalmente el acuerdo.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:16:21–00:17:59",
+          "segmentRange": [
+            405,
+            445
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0755",
+      "title": "Desplazamiento del multilateralismo por relaciones de fuerza",
+      "statement": "García-Margallo interpreta el orden contemporáneo como una transición desde reglas e instituciones multilaterales hacia relaciones dominadas por potencias. La hipótesis se puede evaluar por ámbitos, ya que el cambio puede coexistir con instituciones que siguen operando.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:18:09–00:21:08",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar uso de acuerdos multilaterales, capacidad de resolución, coerción y resultados por región y periodo.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:18:09–00:21:08",
+          "segmentRange": [
+            450,
+            519
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0756",
+      "title": "Zonas de influencia y capacidad de elección de terceros",
+      "statement": "El entrevistado describe una tensión entre los intereses de las grandes potencias y la capacidad de otros países para elegir asociaciones. El análisis puede distinguir la presión observada, la norma aplicable y las opciones de la parte afectada.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:21:08–00:23:57",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar actos, acuerdos y posición expresada por los Estados afectados antes de atribuirles falta de margen.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:21:08–00:23:57",
+          "segmentRange": [
+            520,
+            584
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0757",
+      "title": "Compromisos de respeto territorial y mecanismos de cumplimiento",
+      "statement": "El invitado invoca el Memorándum de Budapest de 1994 en su argumento sobre Ucrania. El documento registra compromisos de respeto de la independencia, la soberanía y las fronteras de Ucrania en relación con su adhesión al tratado de no proliferación. El tipo de compromiso y los mecanismos de cumplimiento requieren lectura propia.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:24:02–00:25:43",
+        "exactQuote": false
+      },
+      "inquiry": "Leer cada cláusula y distinguir compromiso escrito, forma de consulta y respuesta posterior ante un incumplimiento.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:24:02–00:25:43",
+          "segmentRange": [
+            588,
+            630
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Memorándum de Budapest",
+          "url": "https://digitallibrary.un.org/record/169471?ln=en&v=pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-0758",
+      "title": "Representación en Naciones Unidas y reconocimiento diplomático bilateral",
+      "statement": "La entrevista aproxima hitos distintos en el acercamiento entre Washington y Pekín. La representación china en Naciones Unidas cambió en 1971, Nixon viajó a China en 1972 y el reconocimiento diplomático estadounidense de Pekín entró en vigor en 1979.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:25:43–00:28:58",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar cada fecha y cada órgano y evitar trasladar automáticamente consecuencias de un proceso al otro.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:25:43–00:28:58",
+          "segmentRange": [
+            631,
+            705
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · resolución 2758 de 1971",
+          "url": "https://digitallibrary.un.org/record/192054"
+        },
+        {
+          "label": "Departamento de Estado · acercamiento de 1972 a China",
+          "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+        },
+        {
+          "label": "Departamento de Estado · comunicado sobre relaciones diplomáticas",
+          "url": "https://history.state.gov/historicaldocuments/frus1977-80v28/d21"
+        }
+      ]
+    },
+    {
+      "id": "idea-0759",
+      "title": "Autonomía estratégica europea y dependencia de suministros",
+      "statement": "García-Margallo defiende mantener la relación transatlántica y reducir dependencias que considera limitantes. Su propuesta vincula autonomía con capacidad industrial y de decisión, además del gasto agregado.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:29:10–00:31:09",
+        "exactQuote": false
+      },
+      "inquiry": "Medir origen de compras, posibilidad de sustitución, disponibilidad y restricciones contractuales o institucionales.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:29:10–00:31:09",
+          "segmentRange": [
+            710,
+            758
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0760",
+      "title": "Influencia de un aliado y convergencia de intereses",
+      "statement": "García-Margallo discute si la coincidencia entre decisiones de dos gobiernos permite atribuir la decisión de uno al otro. La afinidad, la influencia probada y la capacidad unilateral de decisión exigen evidencias distintas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:31:25–00:33:21",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir reuniones, posiciones previas y documentos que permitan identificar cambios de decisión o intereses ya convergentes.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:31:25–00:33:21",
+          "segmentRange": [
+            765,
+            808
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0761",
+      "title": "Alcance de un acuerdo nuclear y cuestiones de seguridad separadas",
+      "statement": "El invitado compara el objeto del acuerdo nuclear con Irán y disputas regionales que sitúa fuera de ese alcance. La evaluación de un acuerdo depende de sus objetivos, compromisos verificables y procedimiento de supervisión.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:33:30–00:35:01",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar el acuerdo y los informes de verificación y clasificar controversias externas a sus cláusulas.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:33:30–00:35:01",
+          "segmentRange": [
+            812,
+            846
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Servicio Europeo de Acción Exterior · acuerdo nuclear de 2015",
+          "url": "https://www.eeas.europa.eu/eeas/joint-comprehensive-plan-action_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-0762",
+      "title": "Conducta de un régimen y límites de la generalización religiosa",
+      "statement": "La discusión usa acciones estatales y de grupos armados para defender un diagnóstico regional. Las atribuciones se deben referir a instituciones, decisiones y responsables, con evidencia específica para cada caso.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:35:15–00:36:49",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar documentos y cronologías de cada organización y evitar inferir una posición de un colectivo a partir de actores seleccionados.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:35:15–00:36:49",
+          "segmentRange": [
+            852,
+            888
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0763",
+      "title": "Analogía imperial y comparación institucional de la fragmentación",
+      "statement": "La entrevista compara el debilitamiento de reglas comunes con la fragmentación tras Roma y reconoce que la integración europea parte de una configuración distinta. La analogía plantea hipótesis limitadas a rasgos explícitos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:36:52–00:38:40",
+        "exactQuote": false
+      },
+      "inquiry": "Definir indicadores de integración y fragmentación y localizar diferencias que impidan extrapolar la trayectoria de un caso al otro.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:36:52–00:38:40",
+          "segmentRange": [
+            890,
+            933
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0764",
+      "title": "Escala de los mercados de capital y crecimiento empresarial europeo",
+      "statement": "El invitado vincula la dificultad para escalar empresas con fragmentación de mercados, composición de la financiación y costes de energía. La relación requiere comprobar mecanismos e indicadores por separado.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:38:25–00:40:02",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar financiación, localización, energía y crecimiento empresarial por cohortes, evitando extrapolar de ejemplos aislados.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:38:25–00:40:02",
+          "segmentRange": [
+            928,
+            967
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0765",
+      "title": "Comparación regulatoria y lectura de compromisos comerciales",
+      "statement": "La entrevista combina recuentos normativos, plazos y cifras de un entendimiento comercial. La comparación exige contar instrumentos equivalentes y leer por separado condiciones, intenciones de compra o inversión y obligaciones jurídicas.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:39:59–00:42:35",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar norma, órgano, unidad de recuento y definición de cada cifra y cotejar el texto conjunto publicado.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:39:59–00:42:35",
+          "segmentRange": [
+            967,
+            1031
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · declaración conjunta sobre el marco comercial de 2025",
+          "url": "https://policy.trade.ec.europa.eu/news/joint-statement-united-states-european-union-framework-agreement-reciprocal-fair-and-balanced-trade-2025-08-21_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-0766",
+      "title": "Planificación exterior y horizonte de revisión institucional",
+      "statement": "García-Margallo señala la aprobación de un marco legal durante su etapa ministerial. La Ley 2/2014 regula la estrategia y el informe de acción exterior como instrumentos de planificación y seguimiento.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:42:31–00:43:18",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar el calendario previsto y cotejarlo con las estrategias e informes efectivamente publicados.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:42:31–00:43:18",
+          "segmentRange": [
+            1030,
+            1046
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 2/2014 de la Acción y del Servicio Exterior del Estado",
+          "url": "https://www.boe.es/eli/es/l/2014/03/25/2/con"
+        }
+      ]
+    },
+    {
+      "id": "idea-0767",
+      "title": "Presión diplomática, procedimiento legal y causa de una reforma",
+      "statement": "García-Margallo relata una conversación diplomática y la vincula a la reforma de la jurisdicción universal. El BOE permite verificar el texto y la fecha de la reforma de 2014. La conversación y su peso causal proceden del testimonio y necesitan corroboración adicional.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:43:07–00:46:13",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar el expediente parlamentario y la cronología con testimonios independientes y distinguir la vía legislativa de su motivación.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:43:07–00:46:13",
+          "segmentRange": [
+            1043,
+            1117
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 1/2014, relativa a la justicia universal",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-2709"
+        }
+      ]
+    },
+    {
+      "id": "idea-0768",
+      "title": "Regímenes fiscales distintos y elección de localización empresarial",
+      "statement": "El invitado propone que diferencias fiscales y de acceso comercial pueden alterar decisiones de localización en torno a Gibraltar. Su efecto depende de las reglas en vigor, las condiciones de acceso y los costes de operar en cada lugar.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:46:09–00:47:33",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar textos aplicables, precios y registros de localización antes de sostener que la fiscalidad explica por sí sola la actividad.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:46:09–00:47:33",
+          "segmentRange": [
+            1116,
+            1152
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0769",
+      "title": "Consulta aliada, respuesta colectiva y ámbito territorial",
+      "statement": "El invitado distingue consultas y asistencia al hablar de Ceuta y Melilla. El artículo 4 prevé consultas, el 5 regula la asistencia ante ataque armado y el 6 define el ámbito geográfico a efectos del 5. Las tres piezas deben leerse juntas y por separado de cualquier pronóstico político.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:51:08–00:54:17",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar el Tratado y solicitudes o decisiones pertinentes antes de afirmar qué medidas se activarían en un supuesto concreto.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:51:08–00:54:17",
+          "segmentRange": [
+            1241,
+            1315
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · Tratado del Atlántico Norte, artículos 4, 5 y 6",
+          "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty"
+        }
+      ]
+    },
+    {
+      "id": "idea-0770",
+      "title": "Política migratoria y coordinación con países de origen y tránsito",
+      "statement": "El invitado relaciona procedimientos de migración, identificación y retorno con la cooperación entre gobiernos. Esta dependencia institucional se puede estudiar preservando el análisis de garantías y circunstancias individuales.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:53:27–00:55:52",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar acuerdos vigentes, condiciones de retorno, vías de recurso y datos que distingan entradas, estancias y decisiones.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:53:27–00:55:52",
+          "segmentRange": [
+            1298,
+            1354
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0771",
+      "title": "Desvío de comercio y efectos desiguales sobre terceros países",
+      "statement": "García-Margallo propone que un arancel bilateral puede desplazar flujos hacia otros mercados y tener efectos diferentes según la especialización de cada economía. La hipótesis admite cambios de demanda, capacidad y precios.",
+      "kind": "mecanismo",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:55:41–00:58:12",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar cuotas de mercado, volúmenes y precios por producto antes y después y comparar con mercados no afectados.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:55:41–00:58:12",
+          "segmentRange": [
+            1350,
+            1415
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0772",
+      "title": "Reconstrucción de un cambio de posición exterior sobre el Sáhara",
+      "statement": "El entrevistado interpreta un cambio de posición española como respuesta a presiones y critica el procedimiento seguido. La evaluación requiere distinguir contenido de la posición, vía de decisión y motivos atribuidos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "00:58:38–01:00:17",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar declaraciones fechadas, comunicaciones oficiales y debates parlamentarios con el marco de Naciones Unidas.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "00:58:38–01:00:17",
+          "segmentRange": [
+            1425,
+            1464
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0773",
+      "title": "Proyección demográfica y escenarios de oferta laboral",
+      "statement": "El invitado usa fecundidad y envejecimiento para argumentar sobre necesidades laborales y migración. El resultado depende del horizonte, las tasas de actividad y la evolución sectorial y admite escenarios alternativos.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "01:00:59–01:02:48",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar proyecciones con hipótesis explícitas de actividad, productividad y saldo migratorio y distinguir población de empleo.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "01:00:59–01:02:48",
+          "segmentRange": [
+            1481,
+            1520
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0774",
+      "title": "Crecimiento del empleo y productividad por trabajador",
+      "statement": "García-Margallo sostiene que la economía puede aumentar producción por más empleo sin que mejore de la misma manera la productividad. El análisis requiere separar volumen total, horas y valor añadido por unidad de trabajo.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "01:02:46–01:04:39",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar horas, empleo, productividad y precios y distinguir efectos de composición de cambios dentro de cada sector.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "01:02:46–01:04:39",
+          "segmentRange": [
+            1520,
+            1564
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0775",
+      "title": "Contextualización histórica y evaluación de normas y prácticas",
+      "statement": "El entrevistado plantea contextualizar las decisiones de conquista y apela a alianzas y normas coloniales. La existencia de normas y la experiencia efectiva de poblaciones son preguntas que requieren fuentes diferentes, incluidas las indígenas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "01:05:04–01:07:46",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar legislación, registros de aplicación, testimonios, estudios históricos y evidencia sobre coerción y cambios demográficos.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "01:05:04–01:07:46",
+          "segmentRange": [
+            1575,
+            1635
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0776",
+      "title": "Balance histórico y límites de los ejemplos seleccionados",
+      "statement": "García-Margallo utiliza instituciones, transferencias y legado cultural para defender una interpretación de la colonización. Los ejemplos positivos o negativos por separado no permiten un balance completo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "01:07:38–01:10:42",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar fechas y definiciones, examinar distribución y costes y consultar historiografía de procedencias distintas.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "01:07:38–01:10:42",
+          "segmentRange": [
+            1634,
+            1704
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0777",
+      "title": "Proximidad cultural y viabilidad de una unión política",
+      "statement": "El invitado distingue vínculos culturales entre España e Iberoamérica y la viabilidad de una unión política. El paso a instituciones comunes requiere preferencias, acuerdos y competencias que no se deducen de la afinidad cultural.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "01:11:32–01:13:12",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar organizaciones regionales existentes, competencias compartidas y apoyos institucionales verificables.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "01:11:32–01:13:12",
+          "segmentRange": [
+            1724,
+            1767
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0778",
+      "title": "Recomendaciones de lectura y verificación de una cita final",
+      "statement": "La entrevista termina con propuestas de lectura y una máxima atribuida a Bismarck. La atribución exige una fuente identificable y no depende del papel retórico que cumpla en el cierre.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F17",
+        "title": "El orden mundial ha cambiado (y Europa no cuenta) · Aladetres 181",
+        "author": "José Manuel García-Margallo y el entrevistador",
+        "location": "01:12:57–01:14:08",
+        "exactQuote": false
+      },
+      "inquiry": "Rastrear ediciones, idioma y primera aparición comprobada y dejar abierta la autoría si no hay documento.",
+      "evidence": [
+        {
+          "sourceId": "F17",
+          "anchor": "01:12:57–01:14:08",
+          "segmentRange": [
+            1760,
+            1789
+          ],
+          "speaker": "José Manuel García-Margallo y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -55080,6 +56172,294 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Las declaraciones tempranas pueden mantenerse aparte de las confirmaciones que se incorporen después.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1565",
+      "from": "idea-0747",
+      "to": "idea-0753",
+      "kind": "relaciona",
+      "note": "Una línea de acción duradera ofrece señales a socios y rivales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1566",
+      "from": "idea-0748",
+      "to": "idea-0564",
+      "kind": "relaciona",
+      "note": "La letra de una norma permite comprobar un componente de la interpretación del orden institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1567",
+      "from": "idea-0749",
+      "to": "idea-0722",
+      "kind": "precisa",
+      "note": "Una ausencia diplomática tiene mayor significado si existe una relación comprobable con un proceso decisorio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1568",
+      "from": "idea-0750",
+      "to": "idea-0690",
+      "kind": "precisa",
+      "note": "Las aportaciones y el reparto de responsabilidades pueden influir por vías distintas en el comportamiento de los aliados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1569",
+      "from": "idea-0751",
+      "to": "idea-0750",
+      "kind": "relaciona",
+      "note": "La gestión de relaciones exige identificar compromisos y reacciones de varios socios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1570",
+      "from": "idea-0752",
+      "to": "idea-0582",
+      "kind": "ejemplifica",
+      "note": "Observar el volumen que entra en un eslabón es insuficiente para medir lo que entrega toda la red.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1571",
+      "from": "idea-0753",
+      "to": "idea-0674",
+      "kind": "relaciona",
+      "note": "Una línea exterior duradera se puede evaluar por la relación entre objetivos, medios y acuerdos políticos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1572",
+      "from": "idea-0754",
+      "to": "idea-0749",
+      "kind": "precisa",
+      "note": "La influencia preparatoria se examina siguiendo el contenido desde la reunión hasta la adopción formal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1573",
+      "from": "idea-0755",
+      "to": "idea-0657",
+      "kind": "relaciona",
+      "note": "Ambas fuentes ofrecen interpretaciones sobre cambios de orden que pueden contrastarse con decisiones documentadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1574",
+      "from": "idea-0756",
+      "to": "idea-0684",
+      "kind": "relaciona",
+      "note": "La autonomía defendida en la doctrina puede entrar en tensión con pretensiones de primacía regional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1575",
+      "from": "idea-0757",
+      "to": "idea-0575",
+      "kind": "relaciona",
+      "note": "La lectura de un acuerdo separa los compromisos enunciados de los mecanismos que los respaldan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1576",
+      "from": "idea-0758",
+      "to": "idea-0660",
+      "kind": "precisa",
+      "note": "Una afirmación cronológica se puede rectificar conservando la distinción entre momentos e instituciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1577",
+      "from": "idea-0759",
+      "to": "idea-0677",
+      "kind": "precisa",
+      "note": "La capacidad industrial utilizable afecta a la autonomía más directamente que el anuncio de una partida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1578",
+      "from": "idea-0760",
+      "to": "idea-0740",
+      "kind": "relaciona",
+      "note": "Una asociación documentada no acredita por sí sola el destino o la intención de decisiones futuras.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1579",
+      "from": "idea-0761",
+      "to": "idea-0757",
+      "kind": "relaciona",
+      "note": "Los compromisos escritos se interpretan con arreglo a su objeto y mecanismos de verificación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1580",
+      "from": "idea-0762",
+      "to": "idea-0728",
+      "kind": "precisa",
+      "note": "El grado de responsabilidad depende de actos y órganos identificados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1581",
+      "from": "idea-0763",
+      "to": "idea-0755",
+      "kind": "matiza",
+      "note": "El paralelismo histórico puede ilustrar una hipótesis sin demostrar que ambos órdenes evolucionen igual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1582",
+      "from": "idea-0764",
+      "to": "idea-0697",
+      "kind": "relaciona",
+      "note": "La profundidad financiera puede estudiarse por su impacto observable en las empresas que acceden a capital.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1583",
+      "from": "idea-0765",
+      "to": "idea-0692",
+      "kind": "precisa",
+      "note": "La reciprocidad comercial se evalúa mejor cuando se distinguen los instrumentos y sus efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1584",
+      "from": "idea-0766",
+      "to": "idea-0753",
+      "kind": "precisa",
+      "note": "Un instrumento legal permite observar si la continuidad se institucionaliza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1585",
+      "from": "idea-0767",
+      "to": "idea-0652",
+      "kind": "relaciona",
+      "note": "Una decisión documentada y el motivo que se le atribuye se verifican con evidencias distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1586",
+      "from": "idea-0768",
+      "to": "idea-0696",
+      "kind": "relaciona",
+      "note": "Los costes internos están entre los mecanismos que pueden afectar decisiones empresariales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1587",
+      "from": "idea-0769",
+      "to": "idea-0750",
+      "kind": "precisa",
+      "note": "La disposición política de los aliados es distinta del procedimiento y del alcance que establece el Tratado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1588",
+      "from": "idea-0770",
+      "to": "idea-0688",
+      "kind": "precisa",
+      "note": "Separar fenómenos y unidades de registro permite evaluar la cooperación con mayor precisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1589",
+      "from": "idea-0771",
+      "to": "idea-0702",
+      "kind": "relaciona",
+      "note": "El desvío de comercio ilustra por qué una estadística bilateral no agota el cambio de exposición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1590",
+      "from": "idea-0772",
+      "to": "idea-0751",
+      "kind": "precisa",
+      "note": "El mismo episodio puede afectar a varios socios sin demostrar por sí solo cuál fue el motivo decisivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1591",
+      "from": "idea-0773",
+      "to": "idea-0770",
+      "kind": "relaciona",
+      "note": "Las proyecciones laborales informan objetivos que luego requieren instrumentos institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1592",
+      "from": "idea-0774",
+      "to": "idea-0686",
+      "kind": "relaciona",
+      "note": "Una medida agregada de crecimiento requiere desagregar el origen y el reparto de sus resultados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1593",
+      "from": "idea-0775",
+      "to": "idea-0569",
+      "kind": "relaciona",
+      "note": "Una formulación jurídica o social no acredita cómo se protegían en la práctica las personas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1594",
+      "from": "idea-0776",
+      "to": "idea-0775",
+      "kind": "precisa",
+      "note": "Un balance requiere cotejar normas, instituciones y experiencias con un mismo marco comparativo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1595",
+      "from": "idea-0777",
+      "to": "idea-0755",
+      "kind": "relaciona",
+      "note": "La cooperación política puede medirse por instituciones y acuerdos, además del discurso de afinidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1596",
+      "from": "idea-0778",
+      "to": "idea-0594",
+      "kind": "ejemplifica",
+      "note": "La repetición de una máxima no acredita su autoría.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -56192,6 +57572,44 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 2902 de 2902 segmentos hasta 01:48:56. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F17": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "1c9a5f4ff5d3a099897cacb973ef868e950694d94e7af4d8c8ab02c59e36f035",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 1789,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "de8edd9ceccddd4ecf47200d4e4159ea070b37490f537fc1a79715cfbae6091f",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Prioridades exteriores, negociación informal, alianzas, energía y vecindad. Marco multilateral, zonas de influencia y margen de elección de terceros."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "013713cb47ce76c5e1add1ee368e4ff7dc3bfeba1f1c7def1824ae4087c6c531",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Compromisos de Budapest, cronología de reconocimiento diplomático de China, autonomía europea, objeto del acuerdo con Irán, financiación, comercio y reforma de jurisdicción."
+        },
+        {
+          "start": 1200,
+          "end": 1789,
+          "sha256": "74456bd2c16d0843502ed9f4f0eaba514169f600ef5775ae4e8f3ee8440d143d",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Tratado atlántico, cooperación migratoria, desvío de comercio, política sobre el Sáhara, productividad y demografía. Memoria colonial, vínculos culturales y recomendaciones de lectura."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 1789 de 1789 segmentos hasta 01:14:08. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
