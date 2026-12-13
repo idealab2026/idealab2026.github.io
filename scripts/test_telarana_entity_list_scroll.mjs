@@ -17,6 +17,8 @@ assert(css.includes(".graph-stack>.graph-panel{height:660px"),"El mapa mantiene 
 assert(css.includes(".graph-panel.entity-list-view #gallery:focus-visible"),"El listado permite desplazar mediante teclado");
 assert(css.includes("@media(max-width:600px){\n .graph-panel.entity-list-view #gallery"),"Adaptación táctil para móvil");
 
+const mobileList=css.match(/@media\(max-width:600px\)\{\s*\.graph-panel\.entity-list-view #gallery[^}]+}\s*\.graph-panel\[data-entity-theme\]\.entity-list-view #gallery\{padding-top:(\d+)px/)?.[1];
+assert(Number(mobileList)>=78,"El selector temático móvil debe quedar por encima de las fichas del listado");
 const gallery=html.match(/<div id="gallery"[^>]+><\/div>/)?.[0]||"";
 assert(gallery.includes('role="region"')&&gallery.includes('tabindex="0"'),"Zona desplazable accesible al teclado");
 assert(gallery.includes("Listado de entidades"),"Nombre accesible actualizado");
