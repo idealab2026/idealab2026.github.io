@@ -1300,6 +1300,403 @@
         "speaker": "Yuval Noah Harari"
       }
     ]
+  },
+  {
+    "id": "idea-f84-qa-concepto-especie",
+    "title": "Concepto biológico de especie",
+    "statement": "Harari introduce un criterio reproductivo para distinguir especies. La capacidad de producir descendencia fértil no ofrece una frontera absoluta en todos los organismos ni permite por sí sola clasificar poblaciones fósiles. El propio capítulo reconoce casos intermedios entre linajes.",
+    "kind": "concepto",
+    "domain": "Evolución humana",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué criterios genéticos, morfológicos y reproductivos permiten delimitar poblaciones extinguidas?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          2817,
+          3633
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-aislamiento-reproductivo",
+    "title": "Aislamiento reproductivo y especiación gradual",
+    "statement": "El aislamiento reproductivo puede acumularse gradualmente entre poblaciones divergentes; un flujo genético limitado no exige una fusión completa. Es una interpretación de la evidencia de introgresión, no una prueba de una frontera taxonómica exacta.",
+    "kind": "mecanismo",
+    "domain": "Evolución humana",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia permite cuantificar las barreras reproductivas entre linajes antiguos?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          32228,
+          33050
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ],
+    "documentaryReferences": [
+      {
+        "label": "Sümer et al. · Nature, genomas humanos tempranos, 2024",
+        "url": "https://www.nature.com/articles/s41586-024-08420-x"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-parentesco-simios",
+    "title": "Parentesco evolutivo entre humanos y otros grandes simios",
+    "statement": "Los humanos pertenecen a los homínidos y comparten ancestros con otros grandes simios. La imagen de una única hembra con dos hijas hace intuitiva la divergencia, pero no describe literalmente un proceso de especiación poblacional ni una fecha exacta.",
+    "kind": "concepto",
+    "domain": "Evolución humana",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se distingue un ancestro común de una especie actual y de una población ancestral?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          5115,
+          5919
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ],
+    "documentaryReferences": [
+      {
+        "label": "Smithsonian · genética y parentesco entre primates",
+        "url": "https://humanorigins.si.edu/evidence/genetics"
+      },
+      {
+        "label": "NCBI MeSH · Hominidae",
+        "url": "https://www.ncbi.nlm.nih.gov/mesh/D015186"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-nanismo-insular",
+    "title": "Nanismo insular en homininos",
+    "statement": "El capítulo interpreta el tamaño de los homininos de Flores como adaptación de poblaciones aisladas a un ambiente insular con recursos limitados. Los fósiles de Mata Menge estudiados en 2024 respaldan una reducción corporal temprana; la ascendencia exacta y las presiones selectivas siguen siendo inferencias.",
+    "kind": "mecanismo",
+    "domain": "Evolución humana",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir reducción evolutiva del tamaño de otros factores que afectan a la talla de los fósiles?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          8259,
+          9075
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ],
+    "documentaryReferences": [
+      {
+        "label": "Kaifu et al. · Nature Communications, 2024",
+        "url": "https://www.nature.com/articles/s41467-024-50649-7"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-bipedismo",
+    "title": "Bipedismo: ventajas y costes adaptativos",
+    "statement": "La locomoción erguida libera las manos de parte de sus funciones locomotoras y cambia el reparto de cargas esqueléticas. El texto expone beneficios y costes, pero su balance evolutivo no demuestra que una sola ventaja explique el origen del bipedismo.",
+    "kind": "mecanismo",
+    "domain": "Evolución humana",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencias anatómicas, ambientales y energéticas permiten evaluar hipótesis sobre el bipedismo?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          14460,
+          15273
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ],
+    "documentaryReferences": [
+      {
+        "label": "Smithsonian · Walking Upright",
+        "url": "https://humanorigins.si.edu/human-characteristics/walking-upright"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-dilema-obstetrico",
+    "title": "Dilema obstétrico e hipótesis metabólica de la gestación",
+    "statement": "Harari expone una explicación de la dependencia neonatal a partir de las restricciones pélvicas y el crecimiento cerebral. Dunsworth et al. cuestionan que el canal del parto determine principalmente el momento del nacimiento y proponen límites metabólicos maternos. Son explicaciones que deben evaluarse, no una causalidad establecida exclusivamente por el bipedismo.",
+    "kind": "tesis",
+    "domain": "Evolución humana",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué parte de la dificultad del parto y de la maduración neonatal explican la pelvis, el metabolismo y otros factores?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          15794,
+          16610
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ],
+    "documentaryReferences": [
+      {
+        "label": "Dunsworth et al. · PNAS, 2012",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22932870/"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-plasticidad-desarrollo",
+    "title": "Plasticidad del desarrollo y transmisión cultural",
+    "statement": "Harari conecta la maduración prolongada de los humanos con la capacidad de adquirir normas, conocimientos y comportamientos diversos. La plasticidad del desarrollo no significa que la educación pueda moldear cualquier rasgo sin restricciones biológicas o sociales.",
+    "kind": "mecanismo",
+    "domain": "Evolución humana",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo interactúan maduración, aprendizaje, entorno y predisposiciones biológicas en la transmisión cultural?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          17311,
+          18125
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-carroñeo-medula",
+    "title": "Aprovechamiento de médula ósea como hipótesis de nicho ecológico",
+    "statement": "El autor presenta el aprovechamiento de huesos y médula como posible especialización de algunos homininos tempranos. Los útiles líticos y las marcas de procesamiento permiten estudiar prácticas alimentarias, pero no demuestran que todos los primeros humanos ocuparan un único nicho.",
+    "kind": "tesis",
+    "domain": "Evolución humana",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué patrones de marcas, contextos fósiles y herramientas distinguen estrategias de acceso a recursos animales?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          18767,
+          19593
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-ascenso-trofico",
+    "title": "Ascenso rápido en la cadena alimentaria y desequilibrio ecológico",
+    "statement": "Harari propone que el ascenso humano acelerado en las redes tróficas dejó menos tiempo para el ajuste ecológico y contribuyó a efectos ambientales. Su extensión a ansiedades humanas y conflictos históricos es especulativa; no se presenta como causalidad probada.",
+    "kind": "tesis",
+    "domain": "Evolución humana",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia ecológica permite distinguir velocidad de expansión, intensidad de depredación y otros factores de impacto?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          20142,
+          20975
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-tecnologia-capacidad",
+    "title": "Tecnología como ampliación de capacidades biológicas",
+    "statement": "El control del fuego sirve a Harari para ilustrar cómo una técnica permite aprovechar procesos físicos más allá de la fuerza corporal inmediata. No convierte el recurso en ilimitado: depende de materiales, energía disponible, conocimiento y condiciones ambientales.",
+    "kind": "mecanismo",
+    "domain": "Evolución humana",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿En qué sentido las tecnologías amplían el conjunto de acciones posibles y cuáles son sus restricciones?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          24718,
+          25535
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-excepcionalismo-humano",
+    "title": "Excepcionalismo humano y contingencia de la supervivencia de un solo linaje",
+    "statement": "Harari sugiere que la ausencia de otras especies humanas vivas facilita concebir a Homo sapiens como separado del reino animal. Es un argumento contrafactual sobre creencias culturales, no una explicación empírica suficiente de su origen ni de la desaparición de otros linajes.",
+    "kind": "tesis",
+    "domain": "Evolución humana",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 1 · Un animal sin importancia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué concepciones religiosas y filosóficas de la condición humana pueden compararse con la evidencia evolutiva?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          36517,
+          37336
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
   }
 ];
  const edges=[
@@ -2195,6 +2592,259 @@
         "readAt": "2026-12-13",
         "role": "atribucion_textual",
         "description": "Pasaje localizado en el texto canónico. La atribución del concepto o tesis no equivale a verificación factual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-40",
+    "from": "idea-f84-qa-concepto-especie",
+    "to": "idea-2759",
+    "kind": "precisa",
+    "note": "Conecta un mecanismo o distinción explícita con el argumento relacionado. La conexión conceptual no constituye prueba causal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          2817,
+          3633
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-41",
+    "from": "idea-f84-qa-aislamiento-reproductivo",
+    "to": "idea-2764",
+    "kind": "precisa",
+    "note": "Conecta un mecanismo o distinción explícita con el argumento relacionado. La conexión conceptual no constituye prueba causal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          32228,
+          33050
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-42",
+    "from": "idea-f84-qa-parentesco-simios",
+    "to": "idea-2759",
+    "kind": "precisa",
+    "note": "Conecta un mecanismo o distinción explícita con el argumento relacionado. La conexión conceptual no constituye prueba causal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          5115,
+          5919
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-43",
+    "from": "idea-f84-qa-nanismo-insular",
+    "to": "idea-2759",
+    "kind": "ejemplifica",
+    "note": "Conecta un mecanismo o distinción explícita con el argumento relacionado. La conexión conceptual no constituye prueba causal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          8259,
+          9075
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-44",
+    "from": "idea-f84-qa-bipedismo",
+    "to": "idea-2762",
+    "kind": "precisa",
+    "note": "Conecta un mecanismo o distinción explícita con el argumento relacionado. La conexión conceptual no constituye prueba causal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          14460,
+          15273
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-45",
+    "from": "idea-f84-qa-dilema-obstetrico",
+    "to": "idea-2761",
+    "kind": "cuestiona",
+    "note": "Delimita el alcance de la hipótesis previa y presenta una explicación alternativa, no una refutación de toda la relación.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          15794,
+          16610
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-46",
+    "from": "idea-f84-qa-plasticidad-desarrollo",
+    "to": "idea-2761",
+    "kind": "precisa",
+    "note": "Conecta un mecanismo o distinción explícita con el argumento relacionado. La conexión conceptual no constituye prueba causal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          17311,
+          18125
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-47",
+    "from": "idea-f84-qa-carroñeo-medula",
+    "to": "idea-2762",
+    "kind": "ejemplifica",
+    "note": "Conecta un mecanismo o distinción explícita con el argumento relacionado. La conexión conceptual no constituye prueba causal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          18767,
+          19593
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-48",
+    "from": "idea-f84-qa-ascenso-trofico",
+    "to": "idea-2788",
+    "kind": "precisa",
+    "note": "Conecta un mecanismo o distinción explícita con el argumento relacionado. La conexión conceptual no constituye prueba causal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          20142,
+          20975
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-49",
+    "from": "idea-f84-qa-tecnologia-capacidad",
+    "to": "idea-2763",
+    "kind": "precisa",
+    "note": "Conecta un mecanismo o distinción explícita con el argumento relacionado. La conexión conceptual no constituye prueba causal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          24718,
+          25535
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-50",
+    "from": "idea-f84-qa-excepcionalismo-humano",
+    "to": "idea-f84-qa-parentesco-simios",
+    "kind": "precisa",
+    "note": "Conecta un mecanismo o distinción explícita con el argumento relacionado. La conexión conceptual no constituye prueba causal.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 1 · Un animal sin importancia",
+        "characterRange": [
+          36517,
+          37336
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-13",
+        "role": "atribucion_textual",
+        "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
         "verifiedFromCanonical": true,
         "speaker": "Yuval Noah Harari"
       }

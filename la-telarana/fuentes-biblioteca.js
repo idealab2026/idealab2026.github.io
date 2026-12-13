@@ -71,7 +71,7 @@
         "id": "homo-sapiens",
         "name": "Homo sapiens",
         "kind": "Especie",
-        "note": "Harari presenta la formación de culturas como parte de su relato sobre la especie."
+        "note": "Harari presenta la formación de culturas como parte de su relato sobre la especie. Contraste posterior: Hublin et al. (Nature, 2017) y Richter et al. (Nature, 2017) sitúan los fósiles de Jebel Irhoud en Marruecos en torno a 315.000 ± 34.000 años; la aparición de nuestra especie no queda circunscrita a África oriental. https://www.nature.com/articles/nature22336 ; https://www.nature.com/articles/nature22335"
       },
       {
         "id": "genero-homo",
@@ -99,7 +99,7 @@
         "id": "neandertales",
         "name": "Homo neanderthalensis",
         "kind": "Especie",
-        "note": "Capítulo 1 · Un animal sin importancia. Harari presenta a los neandertales como una población humana arcaica de Eurasia occidental.",
+        "note": "Capítulo 1 · Un animal sin importancia. Harari presenta a los neandertales como una población humana arcaica de Eurasia occidental. Contraste genómico: Sümer et al. (Nature, publicación electrónica de 2024) analizan genomas tempranos de humanos modernos de Ranis y Zlatý kůň; el flujo genético no implica que todos los linajes se fusionaran ni determina por sí solo las causas de desaparición. https://www.nature.com/articles/s41586-024-08420-x",
         "characterRange": [
           7601,
           7719
@@ -110,7 +110,7 @@
         "id": "erectus",
         "name": "Homo erectus",
         "kind": "Especie",
-        "note": "Capítulo 1 · Un animal sin importancia. El capítulo lo presenta como un ejemplo de expansión y persistencia de una rama humana en Asia.",
+        "note": "Capítulo 1 · Un animal sin importancia. El capítulo lo presenta como un ejemplo de expansión y persistencia de una rama humana en Asia. Revisión de la cronología de Java: Rizal et al., Nature (publicación electrónica de 2019), sitúan el depósito de Ngandong entre 117.000 y 108.000 años; ello no establece una fecha exacta de extinción de la especie. https://www.nature.com/articles/s41586-019-1863-2",
         "characterRange": [
           7849,
           8369
@@ -2866,6 +2866,116 @@
           983412
         ],
         "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "big-bang",
+        "name": "Big Bang",
+        "kind": "Acontecimiento cosmológico",
+        "note": "Capítulo 1 · Un animal sin importancia. El capítulo abre con el origen y evolución temprana del universo. Harari usa una estimación de 13.500 millones de años; NASA sitúa la edad estimada en unos 13.800 millones. https://science.nasa.gov/exoplanets/what-is-the-universe/",
+        "characterRange": [
+          183,
+          191
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "hominidae",
+        "name": "Hominidae",
+        "kind": "Familia biológica",
+        "note": "Capítulo 1 · Un animal sin importancia. El capítulo ubica a los humanos entre los grandes simios. La denominación taxonómica se normaliza a Hominidae. NCBI MeSH incluye humanos, chimpancés, gorilas y orangutanes en esta familia.",
+        "characterRange": [
+          5305,
+          5319
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "valle-neander",
+        "name": "Valle de Neander",
+        "kind": "Lugar",
+        "note": "Capítulo 1 · Un animal sin importancia. El texto utiliza el valle alemán para explicar el nombre de los neandertales. Smithsonian documenta el hallazgo de Feldhofer en ese valle en 1856.",
+        "characterRange": [
+          7518,
+          7535
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "java",
+        "name": "Isla de Java",
+        "kind": "Isla",
+        "note": "Capítulo 1 · Un animal sin importancia. Isla indonesia en la que el texto sitúa a los humanos de Solo y cuya cronología fósil se ha revisado.",
+        "characterRange": [
+          8235,
+          8247
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "valle-solo",
+        "name": "Valle del río Solo",
+        "kind": "Lugar",
+        "note": "Capítulo 1 · Un animal sin importancia. Valle mencionado en la explicación de la denominación de Homo soloensis; el estudio de Rizal et al. localiza el depósito de Ngandong sobre el río Solo.",
+        "characterRange": [
+          8303,
+          8317
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "soloensis",
+        "name": "Homo soloensis",
+        "kind": "Taxón histórico",
+        "note": "Capítulo 1 · Un animal sin importancia. Nombre utilizado por Harari para los humanos de Solo, Java. No implica una especie independiente aceptada: los fósiles de Ngandong suelen estudiarse como Homo erectus tardío. La datación publicada en 2019 sitúa el depósito entre 117.000 y 108.000 años, no en 50.000.",
+        "characterRange": [
+          8270,
+          8285
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "rudolfensis",
+        "name": "Homo rudolfensis",
+        "kind": "Especie",
+        "note": "Capítulo 1 · Un animal sin importancia. Taxón citado entre las ramas tempranas africanas; su delimitación respecto de otros homininos sigue debatida.",
+        "characterRange": [
+          10027,
+          10045
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "ergaster",
+        "name": "Homo ergaster",
+        "kind": "Taxón discutido",
+        "note": "Capítulo 1 · Un animal sin importancia. Nombre usado por parte de la literatura para fósiles africanos tempranos que otros autores incluyen en Homo erectus; no se presupone que sea antepasado directo de todas las ramas posteriores.",
+        "characterRange": [
+          10080,
+          10095
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "lago-turkana",
+        "name": "Lago Turkana (lago Rodolfo)",
+        "kind": "Lugar",
+        "note": "Capítulo 1 · Un animal sin importancia. El texto menciona el lago Rodolfo al explicar el nombre de Homo rudolfensis. La denominación geográfica actual es lago Turkana.",
+        "characterRange": [
+          10063,
+          10076
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "siberia",
+        "name": "Siberia",
+        "kind": "Región",
+        "note": "Capítulo 1 · Un animal sin importancia. Región en la que Harari sitúa la cueva Denisova.",
+        "characterRange": [
+          9542,
+          9549
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
       }
     ],
     "canonicalDriveReview": {
@@ -3358,6 +3468,62 @@
         "type": "Autor y personaje de ficción",
         "source": "https://www.gutenberg.org/files/103/103-h/103-h.htm",
         "note": "La novela de Jules Verne permite comprobar que Phileas Fogg es un personaje literario; no se registra como persona histórica."
+      },
+      {
+        "a": "homo-sapiens",
+        "b": "hominidae",
+        "type": "Pertenencia taxonómica",
+        "source": "https://www.ncbi.nlm.nih.gov/mesh/D015186",
+        "note": "El vocabulario taxonómico MeSH de NCBI incluye al humano moderno entre los homínidos, junto con otros grandes simios."
+      },
+      {
+        "a": "neandertales",
+        "b": "valle-neander",
+        "type": "Procedencia del hallazgo histórico",
+        "source": "https://humanorigins.si.edu/evidence/human-fossils/fossils/feldhofer",
+        "note": "Smithsonian documenta la procedencia del fósil de Feldhofer, descubierto en 1856 en el valle de Neander."
+      },
+      {
+        "a": "soloensis",
+        "b": "java",
+        "type": "Procedencia fósil y denominación histórica",
+        "source": "https://www.nature.com/articles/s41586-019-1863-2",
+        "note": "El trabajo de Rizal et al. localiza los fósiles humanos tardíos de Ngandong en Java y los estudia como Homo erectus. Se conserva soloensis como denominación del libro, no como especie separada demostrada."
+      },
+      {
+        "a": "soloensis",
+        "b": "erectus",
+        "type": "Clasificación taxonómica en la literatura",
+        "source": "https://www.nature.com/articles/s41586-019-1863-2",
+        "note": "Los fósiles tardíos de Ngandong vinculados históricamente con el nombre soloensis se estudian en el artículo como Homo erectus; no se postula una relación de descendencia entre dos especies distintas."
+      },
+      {
+        "a": "java",
+        "b": "valle-solo",
+        "type": "Localización geográfica",
+        "source": "https://www.nature.com/articles/s41586-019-1863-2",
+        "note": "El estudio describe el depósito fósil de Ngandong en las terrazas del río Solo, Java central."
+      },
+      {
+        "a": "rudolfensis",
+        "b": "lago-turkana",
+        "type": "Procedencia de fósiles y etimología",
+        "source": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-rudolfensis",
+        "note": "Smithsonian sitúa el ejemplar KNM-ER 1470 en la cuenca del lago Turkana y relaciona el nombre con su antigua denominación, lago Rodolfo."
+      },
+      {
+        "a": "ergaster",
+        "b": "erectus",
+        "type": "Delimitación taxonómica discutida",
+        "source": "https://australian.museum/learn/science/human-evolution/homo-ergaster/",
+        "note": "El Australian Museum documenta que algunos investigadores consideran Homo ergaster una especie diferenciada y otros lo incluyen en Homo erectus africano; la existencia de ese debate es el hecho documentado."
+      },
+      {
+        "a": "denisova",
+        "b": "siberia",
+        "type": "Localización geográfica",
+        "source": "https://humanorigins.si.edu/research/whats-hot-human-origins/differences-found-between-fossil-and-modern-human-genomes",
+        "note": "Smithsonian localiza la cueva Denisova en el sur de Siberia, en el contexto del estudio genómico denisovano."
       }
     ]
   },

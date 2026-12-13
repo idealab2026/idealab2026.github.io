@@ -24179,6 +24179,226 @@
         "bookSourceId": "libro-sapiens",
         "methodologicalLimits": "Referencia externa de historia de la psicología; no se afirma que Festinger sea citado nominalmente por Harari ni que su libro demuestre la tesis cultural de Sapiens."
       }
+    },
+    {
+      "id": "study-libro-sapiens-feldhofer-1856",
+      "y": 1856,
+      "t": "Hallazgo del fósil neandertal de Feldhofer",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "En 1856 se descubrió en el valle de Neander el fósil de Feldhofer, que se reconoció como humano antiguo. El hallazgo explica el nombre histórico de los neandertales que Harari cita en el capítulo 1.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "DEU"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1856",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Smithsonian · Feldhofer",
+          "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/feldhofer"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-neandertales",
+          "libro-sapiens-valle-neander"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha el hallazgo de Feldhofer, no el origen de la especie ni su primera aparición fósil. El registro no presupone una fecha única de origen."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-knm-er-1470-1972",
+      "y": 1972,
+      "t": "Hallazgo del cráneo KNM-ER 1470 en Kenia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "En 1972 Bernard Ngeneo descubrió el cráneo KNM-ER 1470 en Koobi Fora, Kenia. El Smithsonian lo presenta como un ejemplar de Homo rudolfensis, uno de los taxones que Harari menciona al describir la diversidad humana temprana.",
+      "g": [
+        "África"
+      ],
+      "p": [
+        "KEN"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1972",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Smithsonian · KNM-ER 1470",
+          "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-er-1470"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-rudolfensis",
+          "libro-sapiens-lago-turkana"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde al descubrimiento moderno. La edad fósil y la asignación taxonómica se someten a métodos y debates independientes."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-lomekwi-2015",
+      "y": 2015.3808219178081,
+      "t": "Publicación de la datación de herramientas líticas de Lomekwi 3",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "El 20 de mayo de 2015 se publicó el estudio de artefactos líticos de Lomekwi 3, Kenia, datados en aproximadamente 3,3 millones de años. Aporta evidencia de tecnología lítica anterior a la fecha de 2,5 millones citada por Harari.",
+      "g": [
+        "África"
+      ],
+      "p": [
+        "KEN"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2015-05-20",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Harmand et al. · Nature (2015)",
+          "url": "https://www.nature.com/articles/nature14464"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-genero-homo",
+          "libro-sapiens-lago-turkana"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha la publicación y no la fabricación de los artefactos. Su autoría taxonómica no está establecida y no se atribuye automáticamente al género Homo."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-jebel-irhoud-2017",
+      "y": 2017.4328767123288,
+      "t": "Publicación de los estudios de fósiles de Homo sapiens en Jebel Irhoud",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "El 8 de junio de 2017 Nature publicó los resultados de nuevos fósiles de Jebel Irhoud, Marruecos. Su datación, en torno a 315.000 años, y su morfología permiten reconsiderar la antigüedad y distribución geográfica del origen de nuestra especie.",
+      "g": [
+        "África"
+      ],
+      "p": [
+        "MAR"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-06-08",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Hublin et al. · Nature (2017)",
+          "url": "https://www.nature.com/articles/nature22336"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-homo-sapiens"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha la publicación. El lugar del hallazgo no identifica por sí solo un punto único de origen de toda la especie."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-ngandong-2019",
+      "y": 2019.9616438356165,
+      "t": "Publicación de la nueva cronología del depósito fósil de Ngandong",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "El estudio publicado en línea el 18 de diciembre de 2019 sitúa el depósito de restos de Homo erectus en Ngandong, Java, entre 117.000 y 108.000 años. Revisa la cronología de los humanos tardíos del valle del Solo.",
+      "g": [
+        "Asia"
+      ],
+      "p": [
+        "IDN"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2019-12-18",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Rizal et al. · Nature (publicación electrónica de 2019)",
+          "url": "https://www.nature.com/articles/s41586-019-1863-2"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-soloensis",
+          "libro-sapiens-erectus",
+          "libro-sapiens-java",
+          "libro-sapiens-valle-solo"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha la publicación electrónica. La edad estimada del depósito no fija el último individuo de la especie ni certifica una especie independiente llamada Homo soloensis."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-mata-menge-2024",
+      "y": 2024.5956284153006,
+      "t": "Publicación de nuevas evidencias del tamaño corporal de los homininos de Flores",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "El 6 de agosto de 2024 se publicó un análisis de restos de Mata Menge, incluida evidencia de un húmero adulto diminuto. Los resultados apoyan un tamaño corporal muy pequeño en los homininos de Flores desde hace unos 700.000 años.",
+      "g": [
+        "Asia"
+      ],
+      "p": [
+        "IDN"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2024-08-06",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Kaifu et al. · Nature Communications (2024)",
+          "url": "https://www.nature.com/articles/s41467-024-50649-7"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-floresiensis",
+          "libro-sapiens-flores",
+          "libro-sapiens-erectus"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde al artículo. La hipótesis de descendencia de Homo erectus asiático y las causas selectivas se distinguen de la evidencia de talla."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-genomas-ranis-2024",
+      "y": 2024.9453551912568,
+      "t": "Publicación del análisis genómico de humanos tempranos de Ranis y Zlatý kůň",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "El 12 de diciembre de 2024 se publicó un análisis de genomas de humanos modernos tempranos de Ranis, Alemania, y Zlatý kůň, Chequia, que permite precisar la historia de la población y el entrecruzamiento neandertal.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "DEU",
+        "CZE"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2024-12-12",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Sümer et al. · Nature (publicación electrónica de 2024)",
+          "url": "https://www.nature.com/articles/s41586-024-08420-x"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-homo-sapiens",
+          "libro-sapiens-neandertales"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha la publicación y no el entrecruzamiento prehistórico. Los resultados se refieren a los genomas estudiados y no establecen por sí solos las causas de desaparición neandertal."
+      }
     }
   ]
 }

@@ -13588,5 +13588,45 @@ window.IDEA_TELARANA_THEME_REVIEW = {
  "libro-sapiens-agustin-hipona": [
   "iglesia",
   "actividad: Clasificación por la identidad y el ámbito de la entidad, cotejada en el capítulo correspondiente de F84."
+ ],
+ "libro-sapiens-big-bang": [
+  "ciencia",
+  "disciplina: Taxonomía, paleoantropología o contexto de investigación del capítulo 1."
+ ],
+ "libro-sapiens-hominidae": [
+  "ciencia",
+  "disciplina: Taxonomía, paleoantropología o contexto de investigación del capítulo 1."
+ ],
+ "libro-sapiens-valle-neander": [
+  "ciencia",
+  "disciplina: Taxonomía, paleoantropología o contexto de investigación del capítulo 1."
+ ],
+ "libro-sapiens-java": [
+  "ciencia",
+  "disciplina: Taxonomía, paleoantropología o contexto de investigación del capítulo 1."
+ ],
+ "libro-sapiens-valle-solo": [
+  "ciencia",
+  "disciplina: Taxonomía, paleoantropología o contexto de investigación del capítulo 1."
+ ],
+ "libro-sapiens-soloensis": [
+  "ciencia",
+  "disciplina: Taxonomía, paleoantropología o contexto de investigación del capítulo 1."
+ ],
+ "libro-sapiens-rudolfensis": [
+  "ciencia",
+  "disciplina: Taxonomía, paleoantropología o contexto de investigación del capítulo 1."
+ ],
+ "libro-sapiens-ergaster": [
+  "ciencia",
+  "disciplina: Taxonomía, paleoantropología o contexto de investigación del capítulo 1."
+ ],
+ "libro-sapiens-lago-turkana": [
+  "ciencia",
+  "disciplina: Taxonomía, paleoantropología o contexto de investigación del capítulo 1."
+ ],
+ "libro-sapiens-siberia": [
+  "historia",
+  "contexto_historico: Contexto geográfico de la evidencia citada."
  ]
 };
