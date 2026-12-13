@@ -46924,6 +46924,598 @@ window.IDEALAB_IDEAS_GRAPH = {
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
         }
       ]
+    },
+    {
+      "id": "idea-0938",
+      "title": "Indicios conductuales y prueba de un acuerdo reservado",
+      "statement": "El vídeo interpreta varias ausencias y silencios públicos como indicios de que ya existe un acuerdo sobre Ceuta. Esos indicios admiten explicaciones alternativas. La prueba exigiría un documento autenticado o testimonios independientes sobre partes, objeto y fecha.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:00:00–00:00:53",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro verificable vincula a los negociadores con el supuesto acuerdo?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:00:00–00:00:53",
+          "segmentRange": [
+            0,
+            26
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0939",
+      "title": "Ceuta y el Sáhara Occidental como comparación histórica delimitada",
+      "statement": "Un participante usa la retirada española del Sáhara Occidental como analogía para Ceuta. La comparación debe delimitar la época, el estatuto de cada territorio, las autoridades competentes y el mecanismo que se supone común.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:00:33–00:01:42",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hecho observado en ambos casos se deriva de un mismo mecanismo institucional?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:00:33–00:01:42",
+          "segmentRange": [
+            17,
+            53
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0940",
+      "title": "Preferencias de residentes y posiciones de gobiernos",
+      "statement": "El vídeo distingue la posibilidad de que la población y sus autoridades pueden tener preferencias diferentes. Estimar su distribución exige datos representativos y separar opiniones sobre trabajo, residencia, identidad y soberanía.",
+      "kind": "objecion",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:01:54–00:02:57",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué encuesta permite distinguir estos asuntos en las poblaciones pertinentes y con qué representatividad?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:01:54–00:02:57",
+          "segmentRange": [
+            62,
+            91
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0941",
+      "title": "Cronología de la Marcha Verde y atribución de decisiones",
+      "statement": "En el vídeo se propone una secuencia entre visitas, conversaciones diplomáticas y la Marcha Verde. La atribución de quién organizó cada decisión requiere comprobar lugares, fechas y fuentes contemporáneas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:02:57–00:03:55",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acta, registro de viaje o documento de archivo acredita cada eslabón de la secuencia?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:02:57–00:03:55",
+          "segmentRange": [
+            92,
+            121
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0942",
+      "title": "Declaración diplomática y posición formal sobre un territorio",
+      "statement": "La tertulia cita declaraciones individuales sobre Ceuta y Melilla. Una entrevista permite identificar la opinión expresada. Una posición oficial requiere conocer el mandato del interlocutor y los documentos que la formalizan.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:04:03–00:05:13",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué declaración, tratado o resolución permite identificar a la institución que adoptó la posición?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:04:03–00:05:13",
+          "segmentRange": [
+            126,
+            159
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0943",
+      "title": "Peso del comercio marítimo y exposición específica al Estrecho",
+      "statement": "El vídeo utiliza la magnitud del tráfico marítimo para explicar la importancia de Gibraltar. UNCTAD mide el peso de la vía marítima en el volumen del comercio mundial. Estimar el peso de este estrecho exige datos propios de tráfico y rutas.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:05:57–00:06:42",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cuota del tráfico y del valor transportado depende de este paso y qué desvíos existen?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:05:57–00:06:42",
+          "segmentRange": [
+            172,
+            194
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNCTAD · Informe sobre el transporte marítimo 2024",
+          "url": "https://unctad.org/publication/review-maritime-transport-2024"
+        }
+      ]
+    },
+    {
+      "id": "idea-0944",
+      "title": "Una fuente citada y el alcance de su afirmación",
+      "statement": "La tertulia se apoya en una interpretación de Stephen Zunes sobre la crisis de Ceuta. La declaración trilateral de 2020 documenta compromisos definidos. Vincularlos con decisiones sobre los cruces concreta una hipótesis que necesita evidencia adicional.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:06:45–00:09:16",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento vincula a un firmante con una orden, coordinación o decisión específica durante la crisis?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:06:45–00:09:16",
+          "segmentRange": [
+            197,
+            263
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento de Estado · declaración conjunta Estados Unidos, Marruecos e Israel",
+          "url": "https://2021-2025.state.gov/20-1222"
+        }
+      ]
+    },
+    {
+      "id": "idea-0945",
+      "title": "Protección de personas y responsabilidad estatal en una crisis de frontera",
+      "statement": "El vídeo presenta la dimensión diplomática como explicación de los cruces. La resolución del Parlamento Europeo de junio de 2021 examinó tanto la conducta de las autoridades marroquíes como la protección de los menores en Ceuta.",
+      "kind": "objecion",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:07:26–00:08:37",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obligaciones y hechos individuales se pueden verificar con independencia de las motivaciones diplomáticas alegadas?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:07:26–00:08:37",
+          "segmentRange": [
+            214,
+            246
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parlamento Europeo · resolución sobre la crisis migratoria de Ceuta de 2021",
+          "url": "https://www.europarl.europa.eu/doceo/document/TA-9-2021-0289_ES.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-0946",
+      "title": "Reconocimiento bilateral y estatuto en Naciones Unidas",
+      "statement": "El comentario distingue pronunciamientos bilaterales sobre soberanía y la inscripción del Sáhara Occidental como territorio no autónomo. Son actos de instituciones diferentes y sus consecuencias deben estudiarse por separado.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:07:57–00:09:04",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto adoptó cada institución y qué efecto jurídico afirma producir?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:07:57–00:09:04",
+          "segmentRange": [
+            228,
+            257
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Sáhara Occidental y descolonización",
+          "url": "https://www.un.org/dppa/decolonization/en/nsgt/western-sahara"
+        }
+      ]
+    },
+    {
+      "id": "idea-0947",
+      "title": "Fragmentar una cadena causal sobre polarización y cambios regulatorios",
+      "statement": "El vídeo enlaza discursos polarizantes, acontecimientos migratorios y propuestas de vigilancia. Cada eslabón requiere identificar su momento, el organismo responsable y un indicador de efecto.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:09:14–00:10:38",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia mostraría que una medida concreta fue adoptada a causa del episodio discutido?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:09:14–00:10:38",
+          "segmentRange": [
+            263,
+            300
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0948",
+      "title": "Reivindicaciones marítimas y régimen de paso por estrechos",
+      "statement": "La tertulia asocia reivindicaciones de aguas con capacidad de impedir la navegación. La evaluación jurídica distingue la delimitación de espacios marítimos y el régimen aplicable al paso internacional.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:10:36–00:12:22",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué regla de paso se invoca y qué controversia sobre delimitación sigue abierta?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:10:36–00:12:22",
+          "segmentRange": [
+            300,
+            348
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Convención del Mar, parte III",
+          "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part3.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0949",
+      "title": "Texto de un acuerdo sobre Gibraltar y alcance territorial",
+      "statement": "El vídeo mezcla interpretaciones de Utrecht, el aeropuerto y negociaciones sobre Gibraltar. Para evaluar una supuesta cesión hay que identificar el instrumento, las partes, el objeto y las cláusulas que regulan sus efectos.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:12:19–00:12:53",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué disposición del instrumento examinado modifica una competencia concreta y cuándo se aplica?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:12:19–00:12:53",
+          "segmentRange": [
+            348,
+            366
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de la Unión Europea · acuerdo UE–Reino Unido sobre Gibraltar",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/04/01/eu-uk-relations-member-states-greenlight-eu-uk-deal-on-gibraltar/"
+        }
+      ]
+    },
+    {
+      "id": "idea-0950",
+      "title": "Controles interiores de Schengen y costes para el comercio",
+      "statement": "El vídeo atribuye costes elevados a hipotéticos controles múltiples. El Código de fronteras distingue el control temporal y su procedimiento. Estimar costes exige identificar controles notificados, puntos de paso, demoras y flujos expuestos.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:13:01–00:14:18",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué notificación cubre la frontera analizada y qué datos permiten estimar el efecto en tiempos y costes?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:13:01–00:14:18",
+          "segmentRange": [
+            373,
+            413
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Código de fronteras Schengen",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/399"
+        }
+      ]
+    },
+    {
+      "id": "idea-0951",
+      "title": "Anuncio de cooperación y estado verificable de un proyecto",
+      "statement": "La tertulia interpreta noticias sobre posibles bases como indicio de un plan concluido. Un seguimiento verificable distingue propuesta, autorización, contrato y entrada en operación, con fechas y fuentes propias.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:14:19–00:15:28",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento público permite establecer en qué fase está la iniciativa mencionada?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:14:19–00:15:28",
+          "segmentRange": [
+            415,
+            446
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0952",
+      "title": "Concentración de activos y capacidad efectiva de desinversión",
+      "statement": "El vídeo plantea que un intermediario financiero podría retirar inversiones como respuesta política. Para evaluar el escenario hay que distinguir titularidad, gestión por cuenta de clientes, derechos de voto y restricciones de mandato.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:16:05–00:17:14",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué vehículos podrían desinvertir y quién tiene atribuciones para ordenar esa operación?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:16:05–00:17:14",
+          "segmentRange": [
+            468,
+            503
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0953",
+      "title": "Proximidad geográfica y delimitación de la plataforma continental",
+      "statement": "El vídeo usa la proximidad de territorios para inferir derechos sobre espacios marinos. La Convención del Mar trata la delimitación entre costas adyacentes o situadas frente a frente mediante acuerdos que busquen una solución equitativa.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:17:54–00:19:01",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué espacio se reclama, entre qué costas y a través de qué instrumento se delimita?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:17:54–00:19:01",
+          "segmentRange": [
+            523,
+            556
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Convención del Mar, parte VI",
+          "url": "https://www.un.org/Depts/los/convention_agreements/texts/unclos/part6.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0954",
+      "title": "Posición editorial, financiación y garantías de intervención pública",
+      "statement": "La tertulia cuestiona la independencia de un medio por su selección de contenidos y plantea restringirlo. Evaluar financiación y línea editorial requiere pruebas específicas. Las actuaciones de una autoridad requieren fundamento y vías de revisión.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F22",
+        "title": "El PLAN ya está en marcha: Todo está pactado",
+        "author": "Participantes del vídeo",
+        "location": "00:19:18–00:20:50",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prueba acredita la relación financiera y qué procedimiento permitiría revisar una medida de la autoridad?",
+      "evidence": [
+        {
+          "sourceId": "F22",
+          "anchor": "00:19:18–00:20:50",
+          "segmentRange": [
+            565,
+            607
+          ],
+          "speaker": "Participantes del vídeo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -63153,6 +63745,159 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La modificación de reglas fiscales permite estudiar cómo se financia el gasto y a quién alcanza.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1756",
+      "from": "idea-0938",
+      "to": "idea-0939",
+      "kind": "relaciona",
+      "note": "La semejanza con un precedente histórico permite formular una hipótesis comprobable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1757",
+      "from": "idea-0939",
+      "to": "idea-0941",
+      "kind": "relaciona",
+      "note": "La comprobación de la cronología es un requisito de la comparación histórica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1758",
+      "from": "idea-0940",
+      "to": "idea-0939",
+      "kind": "matiza",
+      "note": "La comparación territorial necesita distinguir las preferencias locales de los actos estatales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1759",
+      "from": "idea-0941",
+      "to": "idea-0897",
+      "kind": "ejemplifica",
+      "note": "Una secuencia histórica no resuelve por sí sola la atribución de motivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1760",
+      "from": "idea-0942",
+      "to": "idea-0938",
+      "kind": "matiza",
+      "note": "El alcance de una declaración depende de su autoría y del instrumento que la respalda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1761",
+      "from": "idea-0943",
+      "to": "idea-0907",
+      "kind": "relaciona",
+      "note": "El coste y la disponibilidad de rutas alternativas ayudan a evaluar la dependencia de un corredor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1762",
+      "from": "idea-0944",
+      "to": "idea-0938",
+      "kind": "precisa",
+      "note": "La existencia de un acuerdo público no acredita el contenido ni la existencia de otro acuerdo alegado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1763",
+      "from": "idea-0945",
+      "to": "idea-0944",
+      "kind": "matiza",
+      "note": "La existencia de una disputa estatal permite examinar por separado la situación de las personas afectadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1764",
+      "from": "idea-0946",
+      "to": "idea-0942",
+      "kind": "precisa",
+      "note": "El tipo de autoridad y de acto determina el alcance de cada posición territorial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1765",
+      "from": "idea-0947",
+      "to": "idea-0944",
+      "kind": "requiere_prueba",
+      "note": "La atribución de coordinación exige registros que conecten las decisiones, además de su coincidencia en el debate.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1766",
+      "from": "idea-0948",
+      "to": "idea-0943",
+      "kind": "precisa",
+      "note": "La exposición comercial depende de las reglas de navegación además del tráfico físico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1767",
+      "from": "idea-0949",
+      "to": "idea-0948",
+      "kind": "precisa",
+      "note": "Las competencias territoriales y la navegación requieren identificar instrumentos específicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1768",
+      "from": "idea-0950",
+      "to": "idea-0943",
+      "kind": "relaciona",
+      "note": "La exposición de una ruta depende de su uso y del coste de cada perturbación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1769",
+      "from": "idea-0951",
+      "to": "idea-0944",
+      "kind": "precisa",
+      "note": "El alcance de una noticia se puede comprobar en actos y decisiones posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1770",
+      "from": "idea-0952",
+      "to": "idea-0938",
+      "kind": "requiere_prueba",
+      "note": "Una capacidad general de influencia no prueba un compromiso ni su ejecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1771",
+      "from": "idea-0953",
+      "to": "idea-0948",
+      "kind": "precisa",
+      "note": "La plataforma continental y el tránsito por un estrecho son problemas jurídicos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1772",
+      "from": "idea-0954",
+      "to": "idea-0922",
+      "kind": "relaciona",
+      "note": "El vínculo con financiadores puede estudiarse con trazabilidad documental antes de atribuir influencia.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -64559,6 +65304,44 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 3743 de 3743 segmentos hasta 01:59:55. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F22": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "85b75f5ad5bdbfcfe21b7ca01a757d67a5ce84c53eefcfe05d5e7211927ee6b5",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 616,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 195,
+          "sha256": "2606c5215bfba5f2397229b333a82b0f39652e7667ae0fab7ae6949048a272aa",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Hipótesis inicial, analogía histórica, preferencias de residentes, declaraciones y tráfico marítimo."
+        },
+        {
+          "start": 195,
+          "end": 415,
+          "sha256": "8da17bd88db07d7c4f1f48d437b2e0a842c0e4bd9c91717216b10d43541228a7",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Argumento atribuido a Stephen Zunes, protección de personas, reconocimiento internacional, Gibraltar y Schengen."
+        },
+        {
+          "start": 415,
+          "end": 616,
+          "sha256": "f00134ff18335824f147fbae33264a0d3e693450211cff971873dff445d70938",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Anuncios, inversión, plataforma continental, posiciones editoriales y cierre del fragmento."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 616 de 616 segmentos hasta 00:21:07. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
