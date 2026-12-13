@@ -169,8 +169,8 @@
   ]},
   "libertad-igualdad": {sha256: "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d", sections: [
    ["1. Cómo hemos llegado hasta aquí", 36, 85177],
-   ["2. La definición de capitalismo social", 85221, 107849],
-   ["3. Hacia una economía colaborativa", 107889, 136256],
+   ["2. La definición de capitalismo social · Transcripción con errores", 85221, 107849],
+   ["3. Hacia una economía colaborativa · Transcripción con errores", 107889, 136256],
    ["4. Parecía una gran idea en su momento", 0, 57409, "capitulo-4", "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6"],
    ["5. Las soluciones mágicas no funcionan", 136301, 189589],
    ["6. Proteccionismo, una falsa protección que nos perjudica más", 189656, 226906],

@@ -21540,6 +21540,169 @@
         "bookSourceId": "libro-libertad-igualdad",
         "methodologicalLimits": "La fecha corresponde al lanzamiento. Las cifras se interpretan con las metodologías y umbrales de esa edición."
       }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-publicacion-startup-nation",
+      "y": 2009,
+      "t": "Publicación de Start-up Nation de Dan Senor y Saul Singer",
+      "c": "Acontecimientos",
+      "d": "La editorial publicó la primera edición de Start-up Nation en 2009. Sus autores abordan el desarrollo del ecosistema emprendedor israelí, citado en el capítulo sobre colaboración.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2009",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Hachette · Start-up Nation, de Dan Senor y Saul Singer",
+          "url": "https://www.hachettebookgroup.com/titles/dan-senor/start-up-nation/9780446541466/"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-startup-nation",
+          "libro-libertad-igualdad-saul-singer",
+          "libro-libertad-igualdad-israel"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha la edición original y utiliza la autoría de la ficha editorial. Las explicaciones del crecimiento requieren evidencia adicional."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-plan-recuperacion-europea-2008",
+      "y": 2008.9016393442623,
+      "t": "La Comisión propone el Plan Europeo de Recuperación Económica",
+      "c": "Acontecimientos",
+      "d": "La Comisión Europea presentó un plan coordinado frente a la crisis con una propuesta de estímulo de unos 200.000 millones de euros, equivalente aproximadamente al 1,5 % del PIB de la Unión.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2008-11-26",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Comisión Europea · Plan Europeo de Recuperación Económica, COM(2008) 800",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52008DC0800"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-plan-recuperacion-ue-2008"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde a la presentación de la propuesta. Su ejecución y efectos requieren evidencia adicional."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-aprobacion-ley-recuperacion-eeuu",
+      "y": 2009.1287671232876,
+      "t": "Aprobación de la ley federal estadounidense de recuperación y reinversión",
+      "c": "Acontecimientos",
+      "d": "Se aprobó la American Recovery and Reinvestment Act, que incluyó medidas para empleo, infraestructura, energía y estabilización presupuestaria de estados y entidades locales.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2009-02-17",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "GovInfo · American Recovery and Reinvestment Act of 2009",
+          "url": "https://www.govinfo.gov/app/details/PLAW-111publ5"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha la aprobación de la ley. El impacto fiscal y económico debe evaluarse con fuentes de ejecución y un contrafactual."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-inicio-smp-bce",
+      "y": 2010.3534246575343,
+      "t": "El Eurosistema inicia las compras del programa SMP",
+      "c": "Acontecimientos",
+      "d": "Los bancos centrales del Eurosistema empezaron las compras del Securities Markets Programme para responder a tensiones de mercado que dificultaban la transmisión de la política monetaria.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2010-05-10",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "BCE · Programas de compras de activos y registro del SMP",
+          "url": "https://www.ecb.europa.eu/mopo/implement/app/html/index.En.html"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-bce"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde al inicio del programa documentado por el BCE y se refiere al SMP."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-bce-condiciones-omt",
+      "y": 2012.6803278688524,
+      "t": "El BCE anuncia las condiciones técnicas de las OMT",
+      "c": "Acontecimientos",
+      "d": "El Consejo de Gobierno detalló las condiciones de las operaciones monetarias de compraventa en los mercados secundarios de deuda soberana y dio por finalizado el SMP.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2012-09-06",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "BCE · Especificación de las operaciones monetarias de compraventa de 2012",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-bce"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito recoge el anuncio y las condiciones del programa. La evidencia de ejecución se comprueba en el registro correspondiente."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-reglamento-fondo-europeo-inversiones-estrategicas",
+      "y": 2015.4794520547946,
+      "t": "Reglamento del Fondo Europeo para Inversiones Estratégicas",
+      "c": "Acontecimientos",
+      "d": "El Parlamento Europeo y el Consejo adoptaron el Reglamento 2015/1017, que estableció el Fondo Europeo para Inversiones Estratégicas como parte del marco para movilizar inversión.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2015-06-25",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "EUR-Lex · Reglamento (UE) 2015/1017 del Fondo Europeo para Inversiones Estratégicas",
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/1017/oj"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-plan-juncker"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde a la adopción del reglamento. La inversión efectivamente movilizada es una medición distinta."
+      }
     }
   ]
 }

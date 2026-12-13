@@ -2675,6 +2675,138 @@
           61882
         ],
         "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "richard-stallman",
+        "name": "Richard Stallman",
+        "kind": "Persona",
+        "note": "2. La definición de capitalismo social · Transcripción con errores. La transcripción identifica a Stallman como autor del epígrafe sobre la elección de métodos adecuados para un objetivo.",
+        "characterRange": [
+          85385,
+          85411
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "bill-gates",
+        "name": "Bill Gates",
+        "kind": "Persona",
+        "note": "2. La definición de capitalismo social · Transcripción con errores. La transcripción menciona a ambos como ejemplo de iniciativas privadas en el ámbito del bienestar.",
+        "characterRange": [
+          101056,
+          101166
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "melinda-french-gates",
+        "name": "Melinda French Gates",
+        "kind": "Persona",
+        "note": "2. La definición de capitalismo social · Transcripción con errores. La transcripción menciona a ambos como ejemplo de iniciativas privadas en el ámbito del bienestar.",
+        "characterRange": [
+          101056,
+          101166
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "albert-einstein",
+        "name": "Albert Einstein",
+        "kind": "Persona",
+        "note": "3. Hacia una economía colaborativa · Transcripción con errores. La transcripción presenta un epígrafe atribuido a Einstein sobre la creación individual en libertad.",
+        "characterRange": [
+          108023,
+          108055
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "startup-nation",
+        "name": "Start-up Nation",
+        "kind": "Documento",
+        "note": "3. Hacia una economía colaborativa · Transcripción con errores. La transcripción cita el libro al presentar el ecosistema emprendedor de Israel. La editorial identifica a Dan Senor y Saul Singer como autores.",
+        "characterRange": [
+          130736,
+          130804
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "saul-singer",
+        "name": "Saul Singer",
+        "kind": "Persona",
+        "note": "3. Hacia una economía colaborativa · Transcripción con errores. El texto menciona al coautor de Start-up Nation. Su filiación bibliográfica se contrastó con la ficha editorial.",
+        "characterRange": [
+          130703,
+          130732
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "israel",
+        "name": "Israel",
+        "kind": "País",
+        "note": "3. Hacia una economía colaborativa · Transcripción con errores. El capítulo presenta a Israel como ejemplo de cooperación entre empresas, inversores, servicios financieros y autoridades.",
+        "characterRange": [
+          129938,
+          129967
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "john-maynard-keynes",
+        "name": "John Maynard Keynes",
+        "kind": "Persona",
+        "note": "4. Parecía una gran idea en su momento. El capítulo debate un ejemplo de la Teoría general sobre estímulo y empleo en circunstancias de desempleo.",
+        "characterRange": [
+          698,
+          730
+        ],
+        "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6"
+      },
+      {
+        "id": "plan-recuperacion-ue-2008",
+        "name": "Plan Europeo de Recuperación Económica de 2008",
+        "kind": "Documento",
+        "note": "4. Parecía una gran idea en su momento. Lacalle discute la propuesta de la Comisión Europea para coordinar medidas de recuperación durante la crisis.",
+        "characterRange": [
+          11872,
+          11923
+        ],
+        "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6"
+      },
+      {
+        "id": "plan-juncker",
+        "name": "Plan de Inversiones para Europa",
+        "kind": "Documento",
+        "note": "4. Parecía una gran idea en su momento. El capítulo comenta la iniciativa europea asociada al Fondo Europeo para Inversiones Estratégicas.",
+        "characterRange": [
+          12267,
+          12295
+        ],
+        "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6"
+      },
+      {
+        "id": "bce",
+        "name": "Banco Central Europeo",
+        "kind": "Institución",
+        "note": "4. Parecía una gran idea en su momento. El capítulo se refiere a compras de deuda durante la crisis del euro y a otras medidas de política monetaria.",
+        "characterRange": [
+          53273,
+          53313
+        ],
+        "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6"
+      },
+      {
+        "id": "alberto-alesina",
+        "name": "Alberto Alesina",
+        "kind": "Persona",
+        "note": "4. Parecía una gran idea en su momento. El capítulo cita su trabajo conjunto sobre la composición y los efectos de las consolidaciones fiscales.",
+        "characterRange": [
+          48473,
+          48523
+        ],
+        "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6"
       }
     ],
     "canonicalDriveReview": {
@@ -2701,11 +2833,47 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Autores y obras sobre libertad individual, organismos estadísticos e investigaciones sobre renta y riqueza."
+        },
+        {
+          "start": 85177,
+          "end": 107849,
+          "sha256": "44b12d855d51b1bc5653a02716206f8428884d5f7192b3e834dfb599c11ed0fa",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El PDF local de transcripción reproduce las repeticiones y los pasajes alterados del TXT.",
+          "findings": "Epígrafe atribuido a Richard Stallman y referencias a inversión empresarial y filantropía. El PDF local de transcripción conserva frases contradictorias y texto repetido."
+        },
+        {
+          "start": 107849,
+          "end": 136256,
+          "sha256": "67f38069d80f6f2860be324527d73a11361e7486bdb0c8f93685f99da217eb73",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El PDF local de transcripción reproduce las repeticiones y los pasajes alterados del TXT.",
+          "findings": "La transcripción presenta a Israel como caso de colaboración y cita Start-up Nation y un estudio de Afonso y Jalles. El PDF local de transcripción también contiene repeticiones y errores de nombres."
         }
       ],
-      "appendices": {}
+      "appendices": {
+        "capitulo-4": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "unit": "characters",
+          "totalUnits": 57409,
+          "sha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+          "readbackVerified": true,
+          "batches": [
+            {
+              "start": 0,
+              "end": 57409,
+              "sha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El OCR presenta cortes y errores de reconocimiento.",
+              "findings": "Keynes, programas de recuperación europeo y estadounidense, Plan Juncker y medidas del BCE, extraídos del anexo OCR cotejado con el escaneo local."
+            }
+          ]
+        }
+      }
     },
-    "supplementalSections": 1,
+    "supplementalSections": 0,
     "relationships": [
       {
         "a": "john-stuart-mill",
