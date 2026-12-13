@@ -108,7 +108,10 @@ for(const [id,p] of Object.entries(progress)){
 function checkReference(e){
  assert(canonical.has(e.sourceId),"Referencia a fuente canónica inexistente");
  const current=progress[e.sourceId];
- const p=e.archiveSha256&&e.archiveSha256!==current?.sha256?current?.previousReviews?.[e.archiveSha256]:current;
+ const appendices=Object.values(current?.appendices||{});
+ const p=e.archiveSha256&&e.archiveSha256!==current?.sha256
+  ? appendices.find(review=>review.sha256===e.archiveSha256)||current?.previousReviews?.[e.archiveSha256]
+  : current;
  assert(p&&e.anchor&&e.verifiedFromCanonical===true&&e.description&&e.readAt&&e.role,"Referencia textual sin procedencia ni función");
  const r=p.unit==="caption_segments"?e.segmentRange:e.characterRange;
  assert(Array.isArray(r)&&r.length===2&&Number.isSafeInteger(r[0])&&Number.isSafeInteger(r[1])&&r[0]>=0&&r[0]<r[1]&&r[1]<=p.batches.at(-1).end,"Pasaje fuera de la cobertura conceptual");

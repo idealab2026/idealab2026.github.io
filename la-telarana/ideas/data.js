@@ -124855,6 +124855,653 @@ window.IDEALAB_IDEAS_GRAPH = {
           "speaker": "Yuval Noah Harari"
         }
       ]
+    },
+    {
+      "id": "idea-2872",
+      "title": "¿Qué permite acceder a las medidas de protección?",
+      "statement": "El autor presenta el control coercitivo y la dependencia económica o social como barreras que pueden persistir incluso cuando existe un sistema público de protección. Lo ilustra con un relato individual.",
+      "domain": "Violencia y prueba",
+      "kind": "concepto",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué distingue el acceso a un recurso de su mera disponibilidad y con qué datos se mide?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "Introducción",
+          "characterRange": [
+            6349,
+            6395
+          ],
+          "archiveSha256": "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor presenta el control coercitivo y la dependencia económica o social como barreras que pueden persistir incluso cuando existe un sistema público de protección. Lo ilustra con un relato individual.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "Introducción",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 1/2004",
+          "url": "https://www.boe.es/eli/es/lo/2004/12/28/1"
+        }
+      ]
+    },
+    {
+      "id": "idea-2873",
+      "title": "Los testimonios recibidos y las cifras registradas responden a preguntas distintas",
+      "statement": "El autor parte de testimonios y correspondencia voluntaria. Una colección de este tipo permite identificar hipótesis para investigar. Para estimar una frecuencia hacen falta un denominador, un procedimiento de selección y una definición comprobable de caso.",
+      "domain": "Violencia y prueba",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué muestra y qué seguimiento permitirían estimar la frecuencia de una alegación falsa acreditada?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "Introducción",
+          "characterRange": [
+            8245,
+            8277
+          ],
+          "archiveSha256": "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor parte de testimonios y correspondencia voluntaria. Una colección de este tipo permite identificar hipótesis para investigar. Para estimar una frecuencia hacen falta un denominador, un procedimiento de selección y una definición comprobable de caso.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "Introducción",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Fiscalía General del Estado · Actividad de la Unidad de Violencia sobre la Mujer en 2024",
+          "url": "https://www.fiscal.es/memorias/memoria2025/FISCALIA_SITE/capitulo_III/cap_III_1_5.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2874",
+      "title": "Evaluar una política incluye medir sus resultados y sus consecuencias procesales",
+      "statement": "El libro plantea que al evaluar medidas de protección deben observarse tanto el acceso y la seguridad de las víctimas como el resultado de los procedimientos. Sus relatos motivan hipótesis que exigen evidencia independiente.",
+      "domain": "Violencia y prueba",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo observar ambos resultados con datos vinculados de forma anónima y garantías para todas las partes?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "Introducción",
+          "characterRange": [
+            9581,
+            9631
+          ],
+          "archiveSha256": "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro plantea que al evaluar medidas de protección deben observarse tanto el acceso y la seguridad de las víctimas como el resultado de los procedimientos. Sus relatos motivan hipótesis que exigen evidencia independiente.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "Introducción",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2875",
+      "title": "Una selección de titulares permite examinar discurso y deja abierta su frecuencia",
+      "statement": "El autor reúne ejemplos escogidos de prensa, publicidad y política para defender una interpretación del discurso público. Una evaluación de representatividad requiere criterios de muestreo y comparación entre contextos y periodos.",
+      "domain": "Encuestas, igualdad y esfera pública",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo codificar un corpus definido para distinguir una tendencia amplia de un conjunto de ejemplos llamativos?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte I",
+          "characterRange": [
+            21418,
+            21452
+          ],
+          "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor reúne ejemplos escogidos de prensa, publicidad y política para defender una interpretación del discurso público. Una evaluación de representatividad requiere criterios de muestreo y comparación entre contextos y periodos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte I",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2876",
+      "title": "Las hipótesis sobre el origen de la desigualdad necesitan ámbito y cronología",
+      "statement": "El capítulo yuxtapone explicaciones distintas sobre el origen y evolución de los roles de género. Las atribuciones del ensayo permiten formular hipótesis históricas sobre contextos concretos.",
+      "domain": "Encuestas, igualdad y esfera pública",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué fuentes comparables permiten evaluar cuándo aparecieron o cambiaron distintas restricciones civiles y económicas?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte I",
+          "characterRange": [
+            22220,
+            22260
+          ],
+          "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo yuxtapone explicaciones distintas sobre el origen y evolución de los roles de género. Las atribuciones del ensayo permiten formular hipótesis históricas sobre contextos concretos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte I",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2877",
+      "title": "El debate decisivo sobre el sufragio femenino fue en octubre de 1931",
+      "statement": "Soto Ivars sitúa en julio la intervención que enfrenta a Victoria Kent y Clara Campoamor. El archivo del Congreso ubica el debate y la votación decisiva el 1 de octubre de 1931.",
+      "domain": "Encuestas, igualdad y esfera pública",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué diferencia hay entre el inicio de las Cortes Constituyentes y la fecha de esta votación?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte I",
+          "characterRange": [
+            39776,
+            39799
+          ],
+          "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Soto Ivars sitúa en julio la intervención que enfrenta a Victoria Kent y Clara Campoamor. El archivo del Congreso ubica el debate y la votación decisiva el 1 de octubre de 1931.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Congreso de los Diputados · Debate entre Clara Campoamor y Victoria Kent",
+          "url": "https://blog.congreso.es/las-mujeres-mandan-la-vision-periodistica-de-la-aprobacion-del-voto-femenino/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2878",
+      "title": "El artículo 49 reformado menciona las necesidades específicas de mujeres y menores con discapacidad",
+      "statement": "La mención consta en el BOE junto a obligaciones generales de accesibilidad, autonomía e inclusión. El autor juzga discriminatoria la reforma. Esa valoración pertenece al ensayo.",
+      "domain": "Encuestas, igualdad y esfera pública",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué obligaciones formula el texto para todo el colectivo y qué atención específica incorpora?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte I",
+          "characterRange": [
+            43651,
+            43714
+          ],
+          "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La mención consta en el BOE junto a obligaciones generales de accesibilidad, autonomía e inclusión. El autor juzga discriminatoria la reforma. Esa valoración pertenece al ensayo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Reforma de 2024 del artículo 49 de la Constitución",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099"
+        }
+      ]
+    },
+    {
+      "id": "idea-2879",
+      "title": "La brecha salarial agregada y una comparación de puestos tienen unidades distintas",
+      "statement": "Eurostat define su indicador no ajustado como diferencia en la remuneración bruta media por hora. La comparación agregada y la comparación individual de puestos o trayectorias se construyen con poblaciones y variables distintas.",
+      "domain": "Encuestas, igualdad y esfera pública",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambia al medir salario anual, salario por hora o una comparación dentro de una ocupación?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte I",
+          "characterRange": [
+            54368,
+            54427
+          ],
+          "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Eurostat define su indicador no ajustado como diferencia en la remuneración bruta media por hora. La comparación agregada y la comparación individual de puestos o trayectorias se construyen con poblaciones y variables distintas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Eurostat · Definición de brecha salarial no ajustada",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3AGender_pay_gap"
+        }
+      ]
+    },
+    {
+      "id": "idea-2880",
+      "title": "El primer hijo es un punto de divergencia en los ingresos documentado por Goldin",
+      "statement": "La síntesis del Premio de Economía de 2023 sitúa una parte importante de la brecha en Estados Unidos dentro de ocupaciones y a partir del primer hijo. Generalizar la magnitud a España exige evidencia local.",
+      "domain": "Encuestas, igualdad y esfera pública",
+      "kind": "mecanismo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué datos separarían interrupciones de carrera, asignación de horarios, penalizaciones salariales y ascensos?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte I",
+          "characterRange": [
+            56429,
+            56468
+          ],
+          "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La síntesis del Premio de Economía de 2023 sitúa una parte importante de la brecha en Estados Unidos dentro de ocupaciones y a partir del primer hijo. Generalizar la magnitud a España exige evidencia local.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Fundación Nobel · Premio de Economía de 2023",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/press-release/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2881",
+      "title": "Interpretar una macroencuesta requiere conservar sus módulos y población",
+      "statement": "La encuesta de 2019 estudió a mujeres residentes de 16 o más años y usó módulos diferenciados. Ofrece estimaciones sobre experiencias declaradas según el cuestionario. Para comparar con hombres o con registros judiciales se necesitan instrumentos y unidades compatibles.",
+      "domain": "Encuestas, igualdad y esfera pública",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambia el resultado al desglosar conductas, periodo de referencia y relación con quien las ejerce?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte I",
+          "characterRange": [
+            68699,
+            68736
+          ],
+          "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La encuesta de 2019 estudió a mujeres residentes de 16 o más años y usó módulos diferenciados. Ofrece estimaciones sobre experiencias declaradas según el cuestionario. Para comparar con hombres o con registros judiciales se necesitan instrumentos y unidades compatibles.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Delegación del Gobierno contra la Violencia de Género · Macroencuesta 2019 y metodología",
+          "url": "https://violenciagenero.igualdad.gob.es/violenciaencifras/macroencuesta/macroencuesta2019/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2882",
+      "title": "El Convenio de Estambul distingue violencia contra las mujeres y violencia doméstica",
+      "statement": "Los artículos 2 y 3 diferencian ambas categorías. El Convenio anima a las partes a aplicarlo a todas las víctimas de violencia doméstica y contempla atención específica a mujeres víctimas de violencia basada en el género.",
+      "domain": "Encuestas, igualdad y esfera pública",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué implicaciones tiene esa distinción al comparar las obligaciones del tratado y la cobertura de una ley nacional?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte I",
+          "characterRange": [
+            73553,
+            73596
+          ],
+          "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los artículos 2 y 3 diferencian ambas categorías. El Convenio anima a las partes a aplicarlo a todas las víctimas de violencia doméstica y contempla atención específica a mujeres víctimas de violencia basada en el género.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Instrumento de ratificación y texto del Convenio de Estambul",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-5947"
+        }
+      ]
+    },
+    {
+      "id": "idea-2883",
+      "title": "La vigencia del tratado y su entrada en vigor para la Unión Europea ocurrieron en fechas distintas",
+      "statement": "El Convenio entró en vigor en general en 2014. El Consejo de Europa fija el 1 de octubre de 2023 como entrada en vigor respecto de la Unión Europea. Son dos hitos institucionales del mismo tratado.",
+      "domain": "Encuestas, igualdad y esfera pública",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿A qué parte y a qué acto corresponde cada fecha de vigencia que se cita?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte I",
+          "characterRange": [
+            72620,
+            72648
+          ],
+          "archiveSha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El Convenio entró en vigor en general en 2014. El Consejo de Europa fija el 1 de octubre de 2023 como entrada en vigor respecto de la Unión Europea. Son dos hitos institucionales del mismo tratado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte I",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Europa · Adopción y entrada en vigor del Convenio de Estambul",
+          "url": "https://www.coe.int/en/web/gender-matters/council-of-europe-convention-on-preventing-and-combating-violence-against-women-and-domestic-violence"
+        },
+        {
+          "label": "Consejo de Europa · Entrada en vigor para la Unión Europea",
+          "url": "https://www.coe.int/en/web/portal/-/istanbul-convention-enters-into-force-in-respect-of-the-european-union"
+        }
+      ]
+    },
+    {
+      "id": "idea-2884",
+      "title": "El gasto aprobado y el efecto de un programa se miden por separado",
+      "statement": "El ensayo reúne ejemplos presupuestarios y los vincula con una hipótesis sobre incentivos. Para comprobarla conviene distinguir asignaciones, gasto ejecutado, destinatarios, objetivos y evaluación de resultados.",
+      "domain": "Debate público y fuentes administrativas",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentos acreditan cada etapa y qué diseño permite evaluar el efecto de la intervención?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte II",
+          "characterRange": [
+            16730,
+            16784
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo reúne ejemplos presupuestarios y los vincula con una hipótesis sobre incentivos. Para comprobarla conviene distinguir asignaciones, gasto ejecutado, destinatarios, objetivos y evaluación de resultados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte II",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2885",
+      "title": "Distinguir dos proposiciones de alcance distinto en una discusión",
+      "statement": "Soto Ivars aplica al debate sobre igualdad la figura retórica de la mota y el castro descrita por Shackel. Identificar un desplazamiento exige reconstruir lo que se sostuvo en cada momento con contexto suficiente.",
+      "domain": "Debate público y fuentes administrativas",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué citas intactas y comparables documentarían que una objeción recibió respuesta cambiando de tesis?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte II",
+          "characterRange": [
+            21550,
+            21575
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Soto Ivars aplica al debate sobre igualdad la figura retórica de la mota y el castro descrita por Shackel. Identificar un desplazamiento exige reconstruir lo que se sostuvo en cada momento con contexto suficiente.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Nicholas Shackel · The Vacuity of Postmodernist Methodology",
+          "url": "https://doi.org/10.1111/j.1467-9973.2005.00370.x"
+        }
+      ]
+    },
+    {
+      "id": "idea-2886",
+      "title": "Las series de violencia doméstica y de género tienen poblaciones de referencia propias",
+      "statement": "El INE publica por separado datos de asuntos inscritos en ambas categorías. Las cifras de víctimas con órdenes o medidas cautelares describen la cobertura del registro. La comparación con encuestas o recuentos de prensa exige armonizar sujetos, relación, periodo y desenlace.",
+      "domain": "Debate público y fuentes administrativas",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué casos compartirían dos fuentes si se armonizaran previamente los criterios de inclusión?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte II",
+          "characterRange": [
+            36504,
+            36542
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El INE publica por separado datos de asuntos inscritos en ambas categorías. Las cifras de víctimas con órdenes o medidas cautelares describen la cobertura del registro. La comparación con encuestas o recuentos de prensa exige armonizar sujetos, relación, periodo y desenlace.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "INE · Estadística de Violencia Doméstica y Violencia de Género 2024",
+          "url": "https://www.ine.es/dyngs/Prensa/EVDVG2024.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2887",
+      "title": "Una revisión retrospectiva de homicidios describe casos y genera hipótesis predictivas",
+      "statement": "El ensayo utiliza un estudio de casos para discutir factores concurrentes. Estimar la capacidad predictiva de un factor requiere comparar con casos sin ese desenlace y evaluar su rendimiento con datos independientes.",
+      "domain": "Debate público y fuentes administrativas",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué muestra y qué medidas de calibración permitirían saber cuánto añade un factor al pronóstico?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte II",
+          "characterRange": [
+            51716,
+            51798
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo utiliza un estudio de casos para discutir factores concurrentes. Estimar la capacidad predictiva de un factor requiere comparar con casos sin ese desenlace y evaluar su rendimiento con datos independientes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Ministerio del Interior · Informes de análisis de homicidios por violencia de género",
+          "url": "https://www.interior.gob.es/opencms/es/archivos-y-documentacion/documentacion-y-publicaciones/publicaciones/publicaciones-descargables/publicaciones-periodicas-anuarios-y-revistas/informe-del-analisis-de-homicidios-por-violencia-de-genero/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2888",
+      "title": "Una serie antes y después requiere definiciones y cobertura compatibles",
+      "statement": "Soto Ivars rastrea el origen de una cifra de 1997. El comunicado del Consejo de Ministros y el informe del Defensor del Pueblo documentan su publicación institucional. El contraste distingue esa publicación de la comprobación independiente de cómo se construyó la cifra.",
+      "domain": "Debate público y fuentes administrativas",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué documentación de casos y definiciones permitiría enlazar los datos anteriores y posteriores a 2004?",
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "I. La narrativa de género · Parte II",
+          "characterRange": [
+            62360,
+            62399
+          ],
+          "archiveSha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Soto Ivars rastrea el origen de una cifra de 1997. El comunicado del Consejo de Ministros y el informe del Defensor del Pueblo documentan su publicación institucional. El contraste distingue esa publicación de la comprobación independiente de cómo se construyó la cifra.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "I. La narrativa de género · Parte II",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "La Moncloa · Referencia del Consejo de Ministros de 30 de abril de 1998",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/1998/c3004980.aspx"
+        },
+        {
+          "label": "Defensor del Pueblo · Informe monográfico de 1998",
+          "url": "https://www.defensordelpueblo.es/informe-monografico/la-violencia-domestica-contra-las-mujeres-1998/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -157864,6 +158511,70 @@ window.IDEALAB_IDEAS_GRAPH = {
       "kind": "precisa",
       "note": "El epílogo amplía la pregunta por los fines de la tecnología al exigir responsabilidad por sus efectos sobre otros seres.",
       "evidence": []
+    },
+    {
+      "id": "r-3627",
+      "kind": "requiere_prueba",
+      "note": "Las consecuencias postuladas requieren mediciones representativas, definiciones precisas y seguimiento de los procedimientos.",
+      "evidence": [],
+      "from": "idea-2873",
+      "to": "idea-2874"
+    },
+    {
+      "id": "r-3628",
+      "kind": "precisa",
+      "note": "Evaluar protección exige observar si las personas en riesgo pueden usar los recursos.",
+      "evidence": [],
+      "from": "idea-2872",
+      "to": "idea-2874"
+    },
+    {
+      "id": "r-3629",
+      "kind": "relaciona",
+      "note": "En ambos casos, interesa conservar el modo de selección antes de extraer una conclusión general.",
+      "evidence": [],
+      "from": "idea-2875",
+      "to": "idea-2873"
+    },
+    {
+      "id": "r-3630",
+      "kind": "precisa",
+      "note": "La evolución desde el nacimiento del primer hijo requiere comparaciones dentro de trayectorias y ocupaciones.",
+      "evidence": [],
+      "from": "idea-2880",
+      "to": "idea-2879"
+    },
+    {
+      "id": "r-3631",
+      "kind": "relaciona",
+      "note": "Los registros y las encuestas deben identificar el tipo de violencia que están midiendo para aplicar el marco que citan.",
+      "evidence": [],
+      "from": "idea-2881",
+      "to": "idea-2882"
+    },
+    {
+      "id": "r-3632",
+      "kind": "precisa",
+      "note": "Evaluar una política exige distinguir sus recursos y productos de los resultados que la motivan.",
+      "evidence": [],
+      "from": "idea-2884",
+      "to": "idea-2874"
+    },
+    {
+      "id": "r-3633",
+      "kind": "relaciona",
+      "note": "Los registros administrativos y las encuestas pueden complementarse cuando se conserva la definición de cada unidad.",
+      "evidence": [],
+      "from": "idea-2886",
+      "to": "idea-2881"
+    },
+    {
+      "id": "r-3634",
+      "kind": "relaciona",
+      "note": "La comparabilidad de registros y la validación del pronóstico son requisitos distintos para evaluar explicaciones o intervenciones.",
+      "evidence": [],
+      "from": "idea-2888",
+      "to": "idea-2887"
     }
   ],
   "sourceProgress": {
@@ -163758,8 +164469,56 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Extracción conceptual y formulación de una pregunta de contraste: Uso político del miedo como hipótesis de lectura."
+        },
+        {
+          "start": 2050,
+          "end": 63303,
+          "sha256": "21174c776edc33a65644757c0f94fccfa423519e83c7b40a1bb5adb513f3e0c3",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Hipótesis sobre el miedo, calidad de la comparación presupuestaria, criterios de cobertura de registros y series, y límites del análisis de homicidios."
         }
-      ]
+      ],
+      "appendices": {
+        "introduccion": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "unit": "characters",
+          "totalUnits": 24391,
+          "sha256": "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688",
+          "readbackVerified": true,
+          "batches": [
+            {
+              "start": 0,
+              "end": 24391,
+              "sha256": "f34033ce9b48e5480af275518d6a38878d3a5919beccd1ab14cc6cab0edc2688",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El OCR presenta cortes y errores de reconocimiento.",
+              "findings": "Planteamiento del ensayo, diferencia entre testimonios y tasas y barreras de acceso a la protección."
+            }
+          ]
+        },
+        "capitulo-i-parte-i": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "unit": "characters",
+          "totalUnits": 76444,
+          "sha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+          "readbackVerified": true,
+          "batches": [
+            {
+              "start": 0,
+              "end": 76444,
+              "sha256": "7249f6e9d95041cebe72077cff8d5df2f5c3ddcb35b27d7e6c968fb2f481f5ee",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El OCR presenta cortes y errores de reconocimiento. Se coteja el solapamiento con la copia del texto principal para evitar contarlo dos veces.",
+              "findings": "Diferencia entre ejemplos y mediciones, contrastes sobre sufragio y el Convenio, brecha salarial y alcance metodológico de las encuestas."
+            }
+          ]
+        }
+      }
     },
     "libro-libertad-igualdad": {
       "version": 1,

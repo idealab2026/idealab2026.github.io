@@ -20634,6 +20634,170 @@
         "bookSourceId": "libro-sapiens",
         "methodologicalLimits": "El hito distingue el programa europeo del proyecto Blue Brain, creado anteriormente en Suiza."
       }
+    },
+    {
+      "id": "study-libro-esto-no-existe-publicacion-ley-organica-1-2004",
+      "y": 2004.9918032786886,
+      "t": "Publicación de la Ley Orgánica 1/2004 de protección integral contra la violencia de género",
+      "c": "Acontecimientos",
+      "d": "El BOE publicó la Ley Orgánica 1/2004, fechada el 28 de diciembre. La norma articula medidas de prevención, asistencia y tutela institucional y judicial en su ámbito de aplicación.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2004-12-29",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Ley Orgánica 1/2004",
+          "url": "https://www.boe.es/eli/es/lo/2004/12/28/1"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-ley-organica-1-2004"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "La publicación fecha el texto original. La vigencia de sus disposiciones se rige por los plazos que fija la propia ley."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-aprobacion-sufragio-femenino",
+      "y": 1931.7479452054795,
+      "t": "Las Cortes Constituyentes aprueban el sufragio femenino",
+      "c": "Acontecimientos",
+      "d": "Las Cortes Constituyentes aprobaron el reconocimiento del sufragio femenino tras un debate en el que intervinieron Clara Campoamor y Victoria Kent. El Congreso documenta que la sesión decisiva se celebró el 1 de octubre.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1931-10-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "Congreso de los Diputados · Debate entre Clara Campoamor y Victoria Kent",
+          "url": "https://blog.congreso.es/las-mujeres-mandan-la-vision-periodistica-de-la-aprobacion-del-voto-femenino/"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-clara-campoamor",
+          "libro-esto-no-existe-victoria-kent"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito fecha la votación parlamentaria. El primer ejercicio del derecho en elecciones generales llegó después."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-vigencia-convenio-estambul",
+      "y": 2014.5808219178082,
+      "t": "Entra en vigor el Convenio de Estambul",
+      "c": "Acontecimientos",
+      "d": "El convenio del Consejo de Europa sobre violencia contra las mujeres y violencia doméstica entró en vigor el 1 de agosto de 2014, tras su apertura a la firma en 2011.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2014-08-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "Consejo de Europa · Adopción y entrada en vigor del Convenio de Estambul",
+          "url": "https://www.coe.int/en/web/gender-matters/council-of-europe-convention-on-preventing-and-combating-violence-against-women-and-domestic-violence"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-convenio-estambul"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "La fecha indica la vigencia general del tratado. Su entrada en vigor respecto de la Unión Europea llegó en 2023."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-reforma-articulo-49",
+      "y": 2024.1284153005465,
+      "t": "Publicación de la reforma del artículo 49 de la Constitución española",
+      "c": "Acontecimientos",
+      "d": "La reforma fechada el 15 de febrero de 2024 se publicó dos días después. Actualizó el artículo relativo a los derechos y la inclusión de las personas con discapacidad.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2024-02-17",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "BOE · Reforma de 2024 del artículo 49 de la Constitución",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-constitucion-espanola"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El texto oficial documenta las obligaciones formuladas. El efecto de las políticas de aplicación requiere evidencias propias."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-plan-violencia-domestica-1998",
+      "y": 1998.3260273972603,
+      "t": "El Consejo de Ministros aprueba el Plan de Acción contra la Violencia Doméstica",
+      "c": "Acontecimientos",
+      "d": "El Consejo de Ministros aprobó un plan de actuación que incluía medidas de sensibilización y atención a las víctimas. La referencia oficial se publicó el 30 de abril de 1998.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1998-04-30",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "La Moncloa · Referencia del Consejo de Ministros de 30 de abril de 1998",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/1998/c3004980.aspx"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-plan-violencia-domestica-1998"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El hito fecha la aprobación del plan. Su contenido y las cifras citadas son datos de procedencia institucional con alcances distintos."
+      }
+    },
+    {
+      "id": "study-libro-esto-no-existe-vigesimo-aniversario-ley-1-2004",
+      "y": 2025.109589041096,
+      "t": "Acto por el vigésimo aniversario de la Ley Orgánica 1/2004",
+      "c": "Acontecimientos",
+      "d": "El Ministerio de Igualdad celebró en el Museo Reina Sofía un acto conmemorativo de la ley. El programa incluyó mesas redondas y reconocimientos a participantes en su desarrollo.",
+      "s": "Biblioteca de Montecristo · Esto no existe · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2025-02-10",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=esto-no-existe",
+        "confirmedBy": {
+          "label": "Ministerio de Igualdad · Acto conmemorativo de la Ley Orgánica 1/2004",
+          "url": "https://www.igualdad.gob.es/comunicacion/sala-de-prensa/el-ministerio-de-igualdad-celebra-un-acto-por-el-20oaniversario-de-la-ley-organica-de-medidas-de-proteccion-integral-contra-la-violencia-de-genero/"
+        },
+        "relatedTelarana": [
+          "libro-esto-no-existe",
+          "libro-esto-no-existe-ley-organica-1-2004",
+          "libro-esto-no-existe-montserrat-comas"
+        ],
+        "bookSourceId": "libro-esto-no-existe",
+        "methodologicalLimits": "El comunicado acredita el acto y su fecha. La evaluación de los efectos de la ley requiere otras fuentes."
+      }
     }
   ]
 }
