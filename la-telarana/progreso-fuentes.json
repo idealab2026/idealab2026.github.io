@@ -11871,10 +11871,10 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 717,
+    "committedVerifiedEvents": 723,
     "fromReviewedSource": 126,
     "fromSourceInReview": 511,
-    "fromBibliography": 73,
+    "fromBibliography": 79,
     "publishedInPages": false,
     "eventsBySource": {
       "1": [
@@ -12734,7 +12734,13 @@
         "study-libro-libertad-igualdad-publicacion-sobre-la-libertad",
         "study-libro-libertad-igualdad-publicacion-camino-de-servidumbre",
         "study-libro-libertad-igualdad-informe-comision-crisis-financiera-eeuu",
-        "study-libro-libertad-igualdad-informe-pobreza-compartida-2018"
+        "study-libro-libertad-igualdad-informe-pobreza-compartida-2018",
+        "study-libro-libertad-igualdad-publicacion-startup-nation",
+        "study-libro-libertad-igualdad-plan-recuperacion-europea-2008",
+        "study-libro-libertad-igualdad-aprobacion-ley-recuperacion-eeuu",
+        "study-libro-libertad-igualdad-inicio-smp-bce",
+        "study-libro-libertad-igualdad-bce-condiciones-omt",
+        "study-libro-libertad-igualdad-reglamento-fondo-europeo-inversiones-estrategicas"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",

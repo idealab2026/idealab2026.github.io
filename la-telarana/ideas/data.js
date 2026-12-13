@@ -128220,6 +128220,612 @@ window.IDEALAB_IDEAS_GRAPH = {
           "url": "https://www.oecd.org/en/data/indicators/tax-wedge.html"
         }
       ]
+    },
+    {
+      "id": "idea-2957",
+      "title": "El capítulo presenta la inversión empresarial en bienestar como una decisión de largo plazo",
+      "statement": "El texto disponible propone evaluar iniciativas que puedan beneficiar a la comunidad y mejorar las condiciones en las que opera una empresa. La hipótesis debe comprobarse con efectos observables para cada grupo interesado.",
+      "domain": "Inversión empresarial y bienestar",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambios en resultados comunitarios y empresariales se pueden atribuir al proyecto a lo largo del tiempo?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "2. La definición de capitalismo social · Transcripción con errores",
+          "characterRange": [
+            96093,
+            96163
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto disponible propone evaluar iniciativas que puedan beneficiar a la comunidad y mejorar las condiciones en las que opera una empresa. La hipótesis debe comprobarse con efectos observables para cada grupo interesado.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "2. La definición de capitalismo social · Transcripción con errores",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2958",
+      "title": "¿Puede una inversión comunitaria ampliar la demanda futura de una empresa?",
+      "statement": "La transcripción plantea que la mejora del entorno económico de una empresa puede ampliar su futura base de clientes. El efecto requiere distinguir la decisión de invertir, los resultados locales y el crecimiento que habría ocurrido sin el proyecto.",
+      "domain": "Inversión empresarial y bienestar",
+      "kind": "mecanismo",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden medir los efectos sobre bienestar local, confianza y demanda de los productos de la empresa?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "2. La definición de capitalismo social · Transcripción con errores",
+          "characterRange": [
+            97292,
+            97338
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La transcripción plantea que la mejora del entorno económico de una empresa puede ampliar su futura base de clientes. El efecto requiere distinguir la decisión de invertir, los resultados locales y el crecimiento que habría ocurrido sin el proyecto.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "2. La definición de capitalismo social · Transcripción con errores",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2959",
+      "title": "Las recompras de acciones y los proyectos sociales son usos diferentes del capital",
+      "statement": "El capítulo contrasta la recompra con destinar fondos a trabajadores, comunidades o medio ambiente. Valorar ese coste de oportunidad requiere analizar los flujos de financiación y los proyectos viables para la empresa y las comunidades.",
+      "domain": "Inversión empresarial y bienestar",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué inversiones estaban disponibles al decidir la recompra y cómo se pueden comparar sus costes, riesgos y resultados?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "2. La definición de capitalismo social · Transcripción con errores",
+          "characterRange": [
+            94179,
+            94232
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo contrasta la recompra con destinar fondos a trabajadores, comunidades o medio ambiente. Valorar ese coste de oportunidad requiere analizar los flujos de financiación y los proyectos viables para la empresa y las comunidades.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "2. La definición de capitalismo social · Transcripción con errores",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2960",
+      "title": "El impacto social de una empresa requiere examinar sus proyectos y sus operaciones",
+      "statement": "El texto relaciona la inversión comunitaria con la prevención de riesgos. Las directrices de la OCDE ofrecen un marco independiente para estudiar también los impactos adversos, la consulta a partes interesadas y la diligencia debida.",
+      "domain": "Inversión empresarial y bienestar",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores documentan beneficios del proyecto y qué mecanismos identifican daños en operaciones y cadenas de suministro?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "2. La definición de capitalismo social · Transcripción con errores",
+          "characterRange": [
+            96005,
+            96064
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto relaciona la inversión comunitaria con la prevención de riesgos. Las directrices de la OCDE ofrecen un marco independiente para estudiar también los impactos adversos, la consulta a partes interesadas y la diligencia debida.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "2. La definición de capitalismo social · Transcripción con errores",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Directrices para empresas multinacionales sobre conducta empresarial responsable",
+          "url": "https://www.oecd.org/en/publications/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_81f92357-en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2961",
+      "title": "El texto presenta la colaboración como parte de su propuesta de capitalismo social",
+      "statement": "Pasajes coherentes de la transcripción proponen que empresas y autoridades cooperen para invertir en bienestar, con iniciativa empresarial y función facilitadora pública. Su eficacia es una hipótesis que se evalúa por proyecto.",
+      "domain": "Colaboración y cambio económico",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resultados produce una colaboración concreta y cómo se asignan las responsabilidades y los riesgos?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "3. Hacia una economía colaborativa · Transcripción con errores",
+          "characterRange": [
+            128076,
+            128159
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Pasajes coherentes de la transcripción proponen que empresas y autoridades cooperen para invertir en bienestar, con iniciativa empresarial y función facilitadora pública. Su eficacia es una hipótesis que se evalúa por proyecto.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "3. Hacia una economía colaborativa · Transcripción con errores",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2962",
+      "title": "El ecosistema israelí combina iniciativas empresariales y medidas públicas concretas",
+      "statement": "La documentación de la Autoridad de Innovación identifica programas de investigación y capital riesgo como Yozma. El caso permite contrastar los roles descritos en el capítulo sin atribuir todo el desarrollo de un sector a un único instrumento.",
+      "domain": "Colaboración y cambio económico",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué empresas recibieron financiación en cada fase y cómo se comparan sus resultados con los de empresas similares?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "3. Hacia una economía colaborativa · Transcripción con errores",
+          "characterRange": [
+            130009,
+            130082
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La documentación de la Autoridad de Innovación identifica programas de investigación y capital riesgo como Yozma. El caso permite contrastar los roles descritos en el capítulo sin atribuir todo el desarrollo de un sector a un único instrumento.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "3. Hacia una economía colaborativa · Transcripción con errores",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Israel Innovation Authority · State of the High-Tech Sector 2022",
+          "url": "https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2023/07/Annual-Innovation-Report-State-of-High-Tech-2022-1.pdf#page=31"
+        },
+        {
+          "label": "Hachette · Start-up Nation, de Dan Senor y Saul Singer",
+          "url": "https://www.hachettebookgroup.com/titles/dan-senor/start-up-nation/9780446541466/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2963",
+      "title": "La editorial acredita a Dan Senor y a Saul Singer como autores de Start-up Nation",
+      "statement": "El TXT y el PDF local de transcripción atribuyen la obra a Dov Seidman y Saul Singer. La ficha editorial identifica a Dan Senor como coautor y sitúa su primera edición en 2009.",
+      "domain": "Colaboración y cambio económico",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué edición figura la referencia y cómo se comprueba la autoría en su portada o ficha editorial?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "3. Hacia una economía colaborativa · Transcripción con errores",
+          "characterRange": [
+            130688,
+            130732
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El TXT y el PDF local de transcripción atribuyen la obra a Dov Seidman y Saul Singer. La ficha editorial identifica a Dan Senor como coautor y sitúa su primera edición en 2009.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "3. Hacia una economía colaborativa · Transcripción con errores",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Hachette · Start-up Nation, de Dan Senor y Saul Singer",
+          "url": "https://www.hachettebookgroup.com/titles/dan-senor/start-up-nation/9780446541466/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2964",
+      "title": "Una inversión comunitaria puede afectar a grupos con intereses diferentes",
+      "statement": "La transcripción amplía la mirada desde los empleados y accionistas hacia la comunidad en la que opera la empresa. Las directrices de la OCDE concretan el papel de la consulta a personas y grupos afectados.",
+      "domain": "Colaboración y cambio económico",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué grupos reciben beneficios, asumen costes o carecen de canales para expresar sus necesidades?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "3. Hacia una economía colaborativa · Transcripción con errores",
+          "characterRange": [
+            121345,
+            121387
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La transcripción amplía la mirada desde los empleados y accionistas hacia la comunidad en la que opera la empresa. Las directrices de la OCDE concretan el papel de la consulta a personas y grupos afectados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "3. Hacia una economía colaborativa · Transcripción con errores",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Directrices para empresas multinacionales sobre conducta empresarial responsable",
+          "url": "https://www.oecd.org/en/publications/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_81f92357-en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2965",
+      "title": "Comparar tamaño del Estado y crecimiento exige definir las variables y el método",
+      "statement": "La transcripción cita un estudio comparativo de Afonso y Jalles. Sus resultados empíricos dependen de la medida de gasto y de desempeño y de la muestra. Evaluar reformas concretas requiere identificar circunstancias y mecanismos propios.",
+      "domain": "Colaboración y cambio económico",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambian los resultados al medir gasto, ingresos o empleo público y al tratar la causalidad en ambos sentidos?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "3. Hacia una economía colaborativa · Transcripción con errores",
+          "characterRange": [
+            136103,
+            136136
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La transcripción cita un estudio comparativo de Afonso y Jalles. Sus resultados empíricos dependen de la medida de gasto y de desempeño y de la muestra. Evaluar reformas concretas requiere identificar circunstancias y mecanismos propios.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "3. Hacia una economía colaborativa · Transcripción con errores",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BCE · Afonso y Jalles, Economic Performance and Government Size",
+          "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1399.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2966",
+      "title": "La evaluación de infraestructura debe estimar la demanda, los costes y los beneficios sociales",
+      "statement": "El autor utiliza proyectos de uso escaso para sostener que la creación inicial de empleo y el volumen de obra son insuficientes para evaluar una inversión. La evaluación requiere medir demanda, coste de capital, mantenimiento y resultados a lo largo del tiempo.",
+      "domain": "Estímulo, deuda e inversión pública",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué alternativa ofrecía efectos comparables a menor coste y qué supuestos de uso se verificaron tras la apertura?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "4. Parecía una gran idea en su momento",
+          "characterRange": [
+            8598,
+            8654
+          ],
+          "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor utiliza proyectos de uso escaso para sostener que la creación inicial de empleo y el volumen de obra son insuficientes para evaluar una inversión. La evaluación requiere medir demanda, coste de capital, mantenimiento y resultados a lo largo del tiempo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "4. Parecía una gran idea en su momento",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2967",
+      "title": "Las estimaciones de multiplicadores fiscales estudiadas dependen del contexto",
+      "statement": "Ilzetzki, Mendoza y Végh analizan diferencias entre 44 economías según apertura, régimen cambiario, endeudamiento y grado de desarrollo. Comparar estimaciones requiere identificar el choque medido y el horizonte de respuesta.",
+      "domain": "Estímulo, deuda e inversión pública",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tipo de gasto, horizonte y características de la economía corresponden a cada estimación citada?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "4. Parecía una gran idea en su momento",
+          "characterRange": [
+            31733,
+            31774
+          ],
+          "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Ilzetzki, Mendoza y Végh analizan diferencias entre 44 economías según apertura, régimen cambiario, endeudamiento y grado de desarrollo. Comparar estimaciones requiere identificar el choque medido y el horizonte de respuesta.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "4. Parecía una gran idea en su momento",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "NBER · Ilzetzki, Mendoza y Végh, How Big (Small?) Are Fiscal Multipliers?",
+          "url": "https://www.nber.org/papers/w16479"
+        }
+      ]
+    },
+    {
+      "id": "idea-2968",
+      "title": "El estudio de Alesina, Favero y Giavazzi compara planes de consolidación por composición",
+      "statement": "El trabajo citado distingue planes basados en gasto o en impuestos y encuentra respuestas diferentes de la inversión. La interpretación depende de la identificación de los episodios, del horizonte y del contexto de cada plan.",
+      "domain": "Estímulo, deuda e inversión pública",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué medidas y ajustes simultáneos explican las diferencias en producción e inversión observadas en los episodios?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "4. Parecía una gran idea en su momento",
+          "characterRange": [
+            48062,
+            48111
+          ],
+          "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El trabajo citado distingue planes basados en gasto o en impuestos y encuentra respuestas diferentes de la inversión. La interpretación depende de la identificación de los episodios, del horizonte y del contexto de cada plan.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "4. Parecía una gran idea en su momento",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "NBER · Alesina, Favero y Giavazzi, The Output Effect of Fiscal Consolidations",
+          "url": "https://www.nber.org/papers/w18336"
+        }
+      ]
+    },
+    {
+      "id": "idea-2969",
+      "title": "La Comisión anunció un paquete de recuperación de alrededor del 1,5 % del PIB de la UE",
+      "statement": "La cifra de 2008 se refiere a un paquete propuesto para el conjunto de la Unión. Evaluar su impacto requiere medir la ejecución por país, el punto de partida y la trayectoria esperada durante la crisis.",
+      "domain": "Estímulo, deuda e inversión pública",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte del paquete se ejecutó en cada país y qué comparación permitiría atribuirle cambios de empleo?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "4. Parecía una gran idea en su momento",
+          "characterRange": [
+            11939,
+            11977
+          ],
+          "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La cifra de 2008 se refiere a un paquete propuesto para el conjunto de la Unión. Evaluar su impacto requiere medir la ejecución por país, el punto de partida y la trayectoria esperada durante la crisis.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "4. Parecía una gran idea en su momento",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · Plan Europeo de Recuperación Económica, COM(2008) 800",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52008DC0800"
+        }
+      ]
+    },
+    {
+      "id": "idea-2970",
+      "title": "La proporción de carreteras suecas citada mide gestión por asociaciones",
+      "statement": "El documento sobre carreteras de bajo volumen indica que las asociaciones privadas gestionan dos tercios de la red. La participación en la gestión y el origen de la financiación son magnitudes distintas, y el modelo combina varias vías de apoyo.",
+      "domain": "Estímulo, deuda e inversión pública",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tramos y gastos financian las asociaciones y qué aportes públicos reciben?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "4. Parecía una gran idea en su momento",
+          "characterRange": [
+            20211,
+            20261
+          ],
+          "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El documento sobre carreteras de bajo volumen indica que las asociaciones privadas gestionan dos tercios de la red. La participación en la gestión y el origen de la financiación son magnitudes distintas, y el modelo combina varias vías de apoyo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "4. Parecía una gran idea en su momento",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "GOV.UK · Estudio de asociaciones suecas de carreteras privadas",
+          "url": "https://www.gov.uk/research-for-development-outputs/private-public-partnership-for-low-volume-roads-the-swedish-private-roads-associations"
+        }
+      ]
+    },
+    {
+      "id": "idea-2971",
+      "title": "El BCE documenta por separado las compras del SMP y el marco de las OMT",
+      "statement": "El BCE inició las compras de valores del SMP en 2010. Al definir las OMT en septiembre de 2012, dio por concluido el SMP. La fecha y el instrumento son esenciales para relacionar anuncios, tenencias y cotizaciones.",
+      "domain": "Estímulo, deuda e inversión pública",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué efectos se pueden distinguir entre anuncios públicos, compras ejecutadas y cambios en las expectativas de mercado?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "4. Parecía una gran idea en su momento",
+          "characterRange": [
+            54580,
+            54626
+          ],
+          "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El BCE inició las compras de valores del SMP en 2010. Al definir las OMT en septiembre de 2012, dio por concluido el SMP. La fecha y el instrumento son esenciales para relacionar anuncios, tenencias y cotizaciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "4. Parecía una gran idea en su momento",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BCE · Programas de compras de activos y registro del SMP",
+          "url": "https://www.ecb.europa.eu/mopo/implement/app/html/index.En.html"
+        },
+        {
+          "label": "BCE · Especificación de las operaciones monetarias de compraventa de 2012",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2972",
+      "title": "Evaluar una ley de estímulo exige comparar con una evolución sin sus medidas",
+      "statement": "El capítulo contrasta el crecimiento durante varias administraciones y los resultados de la recuperación estadounidense con previsiones. Los cambios monetarios, financieros y sectoriales simultáneos requieren un método adicional de atribución.",
+      "domain": "Estímulo, deuda e inversión pública",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué modelo o grupos de comparación permiten separar los efectos de la ley, la política monetaria y la crisis de crédito?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "4. Parecía una gran idea en su momento",
+          "characterRange": [
+            39826,
+            39886
+          ],
+          "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo contrasta el crecimiento durante varias administraciones y los resultados de la recuperación estadounidense con previsiones. Los cambios monetarios, financieros y sectoriales simultáneos requieren un método adicional de atribución.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "4. Parecía una gran idea en su momento",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "GovInfo · American Recovery and Reinvestment Act of 2009",
+          "url": "https://www.govinfo.gov/app/details/PLAW-111publ5"
+        },
+        {
+          "label": "Oficina de Publicaciones de Estados Unidos · Informe de la Comisión de Investigación de la Crisis Financiera",
+          "url": "https://www.govinfo.gov/app/details/GPO-FCIC"
+        }
+      ]
     }
   ],
   "edges": [
@@ -161573,6 +162179,70 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-2948",
       "to": "idea-2753"
+    },
+    {
+      "id": "r-3670",
+      "kind": "relaciona",
+      "note": "La ampliación de la base de clientes es una hipótesis concreta dentro de los posibles beneficios de una inversión comunitaria.",
+      "evidence": [],
+      "from": "idea-2957",
+      "to": "idea-2958"
+    },
+    {
+      "id": "r-3671",
+      "kind": "relaciona",
+      "note": "La decisión de inversión se estudia junto a los usos alternativos de recursos y las condiciones de financiación.",
+      "evidence": [],
+      "from": "idea-2959",
+      "to": "idea-2957"
+    },
+    {
+      "id": "r-3672",
+      "kind": "precisa",
+      "note": "La cooperación permite examinar qué funciones corresponden a empresas, autoridades y comunidades en cada inversión.",
+      "evidence": [],
+      "from": "idea-2961",
+      "to": "idea-2957"
+    },
+    {
+      "id": "r-3673",
+      "kind": "ejemplifica",
+      "note": "El caso documenta instrumentos concretos y ayuda a convertir la idea general en preguntas observables.",
+      "evidence": [],
+      "from": "idea-2962",
+      "to": "idea-2961"
+    },
+    {
+      "id": "r-3674",
+      "kind": "precisa",
+      "note": "Identificar y consultar a las personas afectadas sirve para evaluar impactos y condiciones de participación.",
+      "evidence": [],
+      "from": "idea-2964",
+      "to": "idea-2960"
+    },
+    {
+      "id": "r-3675",
+      "kind": "relaciona",
+      "note": "En ambos casos, estimar el efecto exige documentar ejecución, situación económica de partida y evolución de referencia.",
+      "evidence": [],
+      "from": "idea-2969",
+      "to": "idea-2972"
+    },
+    {
+      "id": "r-3676",
+      "kind": "relaciona",
+      "note": "El tipo de medida, su calendario y el contexto macroeconómico afectan a la comparación de resultados.",
+      "evidence": [],
+      "from": "idea-2967",
+      "to": "idea-2968"
+    },
+    {
+      "id": "r-3677",
+      "kind": "ejemplifica",
+      "note": "La gestión de una red permite observar qué responsabilidades y costes comparten distintos participantes.",
+      "evidence": [],
+      "from": "idea-2970",
+      "to": "idea-2961"
     }
   ],
   "sourceProgress": {
@@ -167606,9 +168276,45 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Pobreza extrema y relativa, referencia de las encuestas, causas de la crisis financiera, cuña fiscal, incidencia de prestaciones y comparabilidad de la desigualdad."
+        },
+        {
+          "start": 85177,
+          "end": 107849,
+          "sha256": "44b12d855d51b1bc5653a02716206f8428884d5f7192b3e834dfb599c11ed0fa",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El PDF local de transcripción reproduce las repeticiones y los pasajes alterados del TXT.",
+          "findings": "Inversión en comunidades, asignación de capital y criterios de evaluación. Las frases contradictorias y las cifras repetidas quedan fuera de las atribuciones."
+        },
+        {
+          "start": 107849,
+          "end": 136256,
+          "sha256": "67f38069d80f6f2860be324527d73a11361e7486bdb0c8f93685f99da217eb73",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El PDF local de transcripción reproduce las repeticiones y los pasajes alterados del TXT.",
+          "findings": "Se conservan los pasajes coherentes sobre cooperación, retos demográficos y relación con grupos interesados. La ficha editorial corrige la autoría de Start-up Nation."
         }
       ],
-      "appendices": {}
+      "appendices": {
+        "capitulo-4": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "unit": "characters",
+          "totalUnits": 57409,
+          "sha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+          "readbackVerified": true,
+          "batches": [
+            {
+              "start": 0,
+              "end": 57409,
+              "sha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6",
+              "readAt": "2026-12-13",
+              "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El OCR presenta cortes y errores de reconocimiento.",
+              "findings": "Evaluación de proyectos, contexto de los multiplicadores, composición de los ajustes y distinción entre programas monetarios."
+            }
+          ]
+        }
+      }
     },
     "libro-utopia": {
       "version": 1,
