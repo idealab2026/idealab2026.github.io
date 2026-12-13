@@ -97767,6 +97767,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [39900, 42400)",
+          "characterRange": [
+            39900,
+            42400
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado reconoce pluralidad de confesiones bajo dominio otomano y la relaciona con continuidad de instituciones."
         }
       ],
       "documentaryReferences": [
@@ -108154,6 +108167,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [65700, 67100)",
+          "characterRange": [
+            65700,
+            67100
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La experiencia de trabajo se presenta como conocimiento situado y hay una reserva expresa sobre generalizarla."
         }
       ]
     },
@@ -108462,6 +108488,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista usa origen y lengua en una caracterización de colaboradores. Cada atribución de conducta requiere prueba individual."
+        },
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [12050, 13700)",
+          "characterRange": [
+            12050,
+            13700
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se atribuye propósito colectivo a llegadas a Ceuta. Es necesario distinguir conducta individual, medidas estatales y datos de llegadas."
         }
       ]
     },
@@ -109353,6 +109392,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El interlocutor atribuye muertes a partir de imágenes. La atribución individual requiere documentación adicional."
+        },
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [67330, 69920)",
+          "characterRange": [
+            67330,
+            69920
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado aporta visitas y conversaciones con víctimas, con un alcance de observación determinado."
         }
       ]
     },
@@ -109615,6 +109667,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [84320, 86000)",
+          "characterRange": [
+            84320,
+            86000
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se vinculan identidades y opciones políticas, sin una serie electoral que permita probar el efecto."
         }
       ]
     },
@@ -109867,6 +109932,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se atribuye a dirigentes occidentales una decisión causal acerca de la revolución de 1979."
+        },
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [75100, 76580)",
+          "characterRange": [
+            75100,
+            76580
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se vuelve sobre la coalición contra el sah y la posterior represión de sectores que participaron en ella."
         }
       ],
       "documentaryReferences": [
@@ -111284,6 +111362,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se debate percepción de inseguridad, flujos migratorios e hipótesis causales."
+        },
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [71330, 72200)",
+          "characterRange": [
+            71330,
+            72200
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se extrapola una impresión visual a una población con composición demográfica no establecida."
         }
       ],
       "documentaryReferences": [
@@ -112751,12 +112842,1003 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [82600, 85100)",
+          "characterRange": [
+            82600,
+            85100
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje contiene un pronóstico que se puede fechar y evaluar con criterios establecidos de antemano."
         }
       ],
       "documentaryReferences": [
         {
           "label": "Asamblea General de la ONU · resolución ES-11/1 sobre Ucrania",
           "url": "https://digitallibrary.un.org/record/3965290"
+        }
+      ]
+    },
+    {
+      "id": "idea-2571",
+      "title": "Convivencia como hipótesis que admite comparación territorial",
+      "statement": "Opazo abre con una afirmación general de incompatibilidad y más adelante admite experiencias de convivencia. Para contrastar su tesis conviene definir derechos, prácticas y resultados por ciudad, grupo y periodo.",
+      "kind": "objecion",
+      "domain": "Libertad religiosa",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [1550, 4700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué casos prolongados de convivencia servirían de contraejemplo y cómo se documentarían?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [1550, 4700)",
+          "characterRange": [
+            1550,
+            4700
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Agencia de los Derechos Fundamentales de la UE · encuesta sobre discriminación y experiencias de personas musulmanas",
+          "url": "https://fra.europa.eu/en/news/2024/muslims-europe-face-ever-more-racism-and-discrimination"
+        }
+      ]
+    },
+    {
+      "id": "idea-2572",
+      "title": "Cambio de creencia y régimen jurídico aplicable",
+      "statement": "La entrevista formula una tesis sobre las consecuencias de abandonar una religión. El derecho a adoptar una creencia y la prohibición de coerción aparecen en el Pacto. Las sanciones y prácticas sociales necesitan verificación por jurisdicción.",
+      "kind": "metodo",
+      "domain": "Libertad religiosa",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [2750, 3430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué normas y decisiones judiciales se aplican al cambio de religión en cada caso citado?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [2750, 3430)",
+          "characterRange": [
+            2750,
+            3430
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ONU · Pacto Internacional de Derechos Civiles y Políticos, artículo 18",
+          "url": "https://www.ohchr.org/sites/default/files/ccpr.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2573",
+      "title": "Acontecimiento religioso y fecha de origen nacional",
+      "statement": "Se presenta la conversión de Recaredo en Toledo como germen de España y se menciona una periodización alternativa. Los criterios de continuidad jurídica, territorial, institucional y cultural producen cronologías distintas.",
+      "kind": "concepto",
+      "domain": "Historiografía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [6660, 9380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué definición vuelve pertinente el concilio de 589 y qué otras fechas seleccionarían criterios diferentes?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [6660, 9380)",
+          "characterRange": [
+            6660,
+            9380
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2574",
+      "title": "Llegadas a Ceuta y uso de analogías militares medievales",
+      "statement": "Opazo compara llegadas contemporáneas con una conquista. La OIM dio cuenta de flujos y de la presencia de menores. Los registros de edad, circunstancias de llegada y actuaciones estatales permiten evaluar por separado los hechos y la analogía.",
+      "kind": "objecion",
+      "domain": "Migraciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [11430, 13300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos verificables apoyan cada descripción del episodio?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [11430, 13300)",
+          "characterRange": [
+            11430,
+            13300
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ONU · seguimiento de la OIM a las llegadas a Ceuta en mayo de 2021",
+          "url": "https://brasil.un.org/pt-br/129006-oim-acompanha-chegada-sem-precedentes-de-migrantes-em-ceuta"
+        }
+      ]
+    },
+    {
+      "id": "idea-2575",
+      "title": "Difusión religiosa, dominio estatal y adopción individual",
+      "statement": "El invitado atribuye la rapidez de la expansión a un rito de ingreso y a la organización política. Los itinerarios de conquista, establecimiento de un gobierno y cambios de prácticas religiosas requieren cronologías propias.",
+      "kind": "objecion",
+      "domain": "Historia religiosa",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [14920, 17090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Con qué series se puede medir la distancia entre conquista y adopción religiosa en distintos lugares?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [14920, 17090)",
+          "characterRange": [
+            14920,
+            17090
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2576",
+      "title": "Tradición del conde Julián y explicación contemporánea de 711",
+      "statement": "El diálogo introduce un relato legendario para explicar un episodio con escasez de testimonios directos. Conviene registrar fecha, autor y transmisión antes de usarlo como causa histórica.",
+      "kind": "metodo",
+      "domain": "Historiografía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [17530, 18530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuál es la primera versión conservada que trae cada motivo y qué documentos tempranos la corroboran?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [17530, 18530)",
+          "characterRange": [
+            17530,
+            18530
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2577",
+      "title": "Alianzas en la conquista e iconografía mariana posterior",
+      "statement": "La conversación menciona alianzas indígenas y el arraigo guadalupano. La historia de las alianzas y la difusión de una devoción describen procesos de diferente fecha y requieren documentos propios.",
+      "kind": "concepto",
+      "domain": "Historia cultural",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [19100, 22430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonios permiten seguir la apropiación de un símbolo entre comunidades?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [19100, 22430)",
+          "characterRange": [
+            19100,
+            22430
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2578",
+      "title": "Arabización, islamización y transferencia de conocimientos",
+      "statement": "El diálogo pregunta si las dos primeras categorías son equivalentes y menciona transmisión lingüística, artística y científica. La documentación material registra intercambios entre grupos con diferentes lenguas y confesiones.",
+      "kind": "concepto",
+      "domain": "Historia cultural",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [22900, 25860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué objetos y textos permiten identificar el canal de una transferencia concreta?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [22900, 25860)",
+          "characterRange": [
+            22900,
+            25860
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum · interacción artística en la península ibérica medieval",
+          "url": "https://www.metmuseum.org/es/essays/artistic-interaction-among-cultures-in-medieval-iberia"
+        }
+      ]
+    },
+    {
+      "id": "idea-2579",
+      "title": "Trayectoria de una familia conversa y estimación de población",
+      "statement": "Opazo usa una historia familiar vinculada a Teresa de Ávila para inferir un fenómeno más amplio. Una prosopografía identifica trayectorias documentadas. La estimación de frecuencia requiere una muestra y archivos comparables.",
+      "kind": "metodo",
+      "domain": "Historia cultural",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [25930, 29700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cobertura territorial y qué sesgo tienen los expedientes conservados?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [25930, 29700)",
+          "characterRange": [
+            25930,
+            29700
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Revista de la Inquisición · reconstrucción documental de las expulsiones de 1492 y 1609–1614",
+          "url": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?cita=ISO+690&id=ANU-I-2018-10009100114&lang=es"
+        },
+        {
+          "label": "BOE · Ley 12/2015 sobre nacionalidad y origen sefardí",
+          "url": "https://www.boe.es/eli/es/l/2015/06/24/12"
+        }
+      ]
+    },
+    {
+      "id": "idea-2580",
+      "title": "Gobierno de Jimena y atribución retrospectiva de decisiones",
+      "statement": "El episodio destaca el gobierno de Jimena en Valencia tras la muerte del Cid e infiere un papel previo. Para precisar ese papel se necesitan documentos fechados sobre actos propios, titulatura y acuerdos.",
+      "kind": "metodo",
+      "domain": "Historia medieval",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [30030, 33100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones se pueden atribuir a Jimena con documentación contemporánea?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [30030, 33100)",
+          "characterRange": [
+            30030,
+            33100
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2581",
+      "title": "Coaliciones medievales y escala del concepto de cruzada",
+      "statement": "El diálogo menciona Las Navas de Tolosa y alianzas del Cid con gobernantes de otra confesión. Conviene distinguir las motivaciones, la convocatoria de una empresa y la caracterización posterior de un periodo de siglos.",
+      "kind": "objecion",
+      "domain": "Historia medieval",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [33150, 36430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia ayuda a delimitar qué campañas respondieron a una convocatoria común?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [33150, 36430)",
+          "characterRange": [
+            33150,
+            36430
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2582",
+      "title": "Expulsiones de 1492 y 1609–1614 como decisiones distintas",
+      "statement": "La entrevista distingue el fin del reino nazarí de una expulsión posterior y formula razones de seguridad. Las medidas sobre sefardíes y moriscos afectaron a poblaciones distintas en fechas y regímenes diferentes.",
+      "kind": "metodo",
+      "domain": "Historia moderna",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [36700, 38490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué instrucciones y correspondencia constan para cada medida y qué experiencia describen sus destinatarios?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [36700, 38490)",
+          "characterRange": [
+            36700,
+            38490
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Revista de la Inquisición · reconstrucción documental de las expulsiones de 1492 y 1609–1614",
+          "url": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?cita=ISO+690&id=ANU-I-2018-10009100114&lang=es"
+        },
+        {
+          "label": "BOE · Ley 12/2015 sobre nacionalidad y origen sefardí",
+          "url": "https://www.boe.es/eli/es/l/2015/06/24/12"
+        }
+      ]
+    },
+    {
+      "id": "idea-2583",
+      "title": "Cronología de 1204 y 1453 y permanencia de un patriarcado",
+      "statement": "El diálogo alude al saqueo durante la cuarta cruzada, ocurrido en 1204, y a la conquista otomana de 1453. El cambio de autoridad y la continuidad de instituciones religiosas permiten formular preguntas diferentes.",
+      "kind": "metodo",
+      "domain": "Historia medieval",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [39100, 42580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambió en cada acontecimiento y qué términos regulaban luego al patriarcado?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [39100, 42580)",
+          "characterRange": [
+            39100,
+            42580
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2584",
+      "title": "Aportaciones de aliados y consecuencias de Lepanto",
+      "statement": "El invitado privilegia a la monarquía hispánica dentro de la Liga Santa y asigna a la victoria de 1571 un efecto duradero. Es posible cotejar composición de la coalición, resultados de la campaña y trayectoria posterior en el Mediterráneo.",
+      "kind": "metodo",
+      "domain": "Historia moderna",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [43200, 46500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medidas distinguen aportación de cada aliado y efecto sobre la capacidad de los contendientes?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [43200, 46500)",
+          "characterRange": [
+            43200,
+            46500
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2585",
+      "title": "Diáspora sefardí y circulación de técnicas e idiomas",
+      "statement": "El pasaje atribuye a la llegada de sefardíes una contribución al mundo otomano. Una historia de la imprenta o del judeoespañol puede seguir lugares, cronologías y redes concretas.",
+      "kind": "concepto",
+      "domain": "Historia cultural",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [46920, 49130)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué impresos fechados y testimonios lingüísticos permiten rastrear la circulación?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [46920, 49130)",
+          "characterRange": [
+            46920,
+            49130
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 12/2015 sobre nacionalidad y origen sefardí",
+          "url": "https://www.boe.es/eli/es/l/2015/06/24/12"
+        }
+      ]
+    },
+    {
+      "id": "idea-2586",
+      "title": "Violencia contra grupos religiosos y estándar jurídico de genocidio",
+      "statement": "Opazo califica de genocidio la violencia contra cristianos en Nigeria. Las denuncias deben investigarse por episodio, víctima y atribución. La categoría jurídica exige además probar una intención específica de destrucción del grupo protegido.",
+      "kind": "metodo",
+      "domain": "Derechos humanos",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [50100, 51800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué casos e investigaciones acreditan víctimas, motivación y una posible intención de destrucción?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [50100, 51800)",
+          "characterRange": [
+            50100,
+            51800
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Procedimientos especiales de la ONU · comunicación NGA 2/2026",
+          "url": "https://spcommreports.ohchr.org/TmSearch/RelCom?code=NGA+2%2F2026"
+        },
+        {
+          "label": "Naciones Unidas · Convención para la Prevención y la Sanción del Delito de Genocidio, artículo II",
+          "url": "https://www.un.org/es/genocideprevention/genocide-convention.shtml"
+        }
+      ]
+    },
+    {
+      "id": "idea-2587",
+      "title": "Asedio de Viena y límites de una narración de siglos de conflicto",
+      "statement": "La entrevista presenta el asedio de 1683 y a la vez caracteriza el dominio otomano como diverso. Una comparación con otros episodios necesita objetivos, participantes y resultados documentados para cada momento.",
+      "kind": "objecion",
+      "domain": "Historia moderna",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [54400, 57450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos comparte Viena con Lepanto y qué diferencias cambian su interpretación?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [54400, 57450)",
+          "characterRange": [
+            54400,
+            57450
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2588",
+      "title": "Destitución de Mubarak, elección de Morsi y quiebre de 2013",
+      "statement": "El entrevistado narra su experiencia en El Cairo y enlaza la movilización de 2011 con el periodo posterior. El seguimiento electoral de 2012 permite fechar la elección y distinguirla de la intervención militar de 2013.",
+      "kind": "metodo",
+      "domain": "Política comparada",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [57880, 61100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencias permiten separar la caída del gobierno, el resultado electoral y la pérdida posterior de poderes?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [57880, 61100)",
+          "characterRange": [
+            57880,
+            61100
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Centro Carter · observación de las elecciones presidenciales egipcias de 2012",
+          "url": "https://www.cartercenter.org/publication/final-report-presidential-election-in-egypt-may-june-2012/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2589",
+      "title": "Testimonios de víctimas y alcance de sanciones contra organizaciones",
+      "statement": "Opazo relata testimonios de víctimas del 7 de octubre y habla de Hamás. El informe de la ONU y las medidas europeas permiten consultar respectivamente los hechos investigados y el alcance de la clasificación aplicable.",
+      "kind": "metodo",
+      "domain": "Derechos humanos",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [67380, 71350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actos atribuye la investigación a actores concretos y qué instrumento regula la clasificación?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [67380, 71350)",
+          "characterRange": [
+            67380,
+            71350
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · informe A/HRC/56/26 sobre hechos del 7 de octubre y el conflicto posterior",
+          "url": "https://www.un.org/unispal/document/coi-report-a-hrc-56-26-27may24/"
+        },
+        {
+          "label": "Consejo de la Unión Europea · medidas relativas a Hamás y a la Yihad Islámica Palestina",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/05/28/hamas-and-the-palestinian-islamic-jihad-council-expands-the-legal-framework-and-adds-ten-individuals-to-the-sanctions-list/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2590",
+      "title": "Régimen de lugares santos y convivencia institucional en Jerusalén",
+      "statement": "El presentador plantea el statu quo como posible contraejemplo y Opazo admite que la convivencia es posible bajo determinadas condiciones. Los arreglos de custodia y uso de lugares santos describen prácticas localizadas.",
+      "kind": "concepto",
+      "domain": "Libertad religiosa",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [76700, 79510)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué reglas se aplican a cada lugar y a qué comunidades se reconoce un derecho de uso?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [76700, 79510)",
+          "characterRange": [
+            76700,
+            79510
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2591",
+      "title": "Estimación de población musulmana y universo de encuesta",
+      "statement": "La entrevista ofrece una cifra imprecisa para Francia. Insee estima en torno al diez por ciento entre personas de 18 a 59 años en Francia metropolitana para 2019–2020. Ese universo acotado es indispensable al citar la estimación.",
+      "kind": "objecion",
+      "domain": "Demografía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [79610, 81800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué definición de religión, universo y periodo respaldan la cifra utilizada en una comparación territorial?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [79610, 81800)",
+          "characterRange": [
+            79610,
+            81800
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Insee · diversidad religiosa en Francia metropolitana y población abarcada",
+          "url": "https://www.insee.fr/fr/statistiques/6793308"
+        }
+      ]
+    },
+    {
+      "id": "idea-2592",
+      "title": "Predicción de conflicto civil y definición de señales observables",
+      "statement": "El invitado pronostica conflictos internos en algunos países europeos en menos de diez años y propone revisar la valoración en cinco. El pronóstico exige delimitar los países y un umbral de resultados verificables.",
+      "kind": "tesis",
+      "domain": "Política comparada",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [83200, 85100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué eventos, fecha límite y condiciones permitirían rechazar el pronóstico?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [83200, 85100)",
+          "characterRange": [
+            83200,
+            85100
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2593",
+      "title": "Cargo religioso del rey marroquí y genealogía dinástica tradicional",
+      "statement": "El pasaje describe la autoridad religiosa de la monarquía. El artículo 41 de la Constitución recoge el título y sus competencias. La genealogía tradicional tiene su propia clase de testimonios.",
+      "kind": "concepto",
+      "domain": "Diplomacia",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [85880, 87540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué facultades jurídicas aparecen en el texto y de dónde procede cada atribución histórica?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [85880, 87540)",
+          "characterRange": [
+            85880,
+            87540
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ConstitutionNet · Constitución de Marruecos de 2011, artículo 41",
+          "url": "https://constitutionnet.org/sites/default/files/the_2011_moroccan_constitution_english.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2594",
+      "title": "Lengua, barrio, creencias e indicadores de integración",
+      "statement": "El invitado destaca la religión y el presentador propone otras variables. Una comparación puede medir lengua de uso, empleo, acceso a servicios, movilidad residencial y participación política sin inferir resultados por el origen de una persona.",
+      "kind": "metodo",
+      "domain": "Migraciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [89100, 91620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten estimar el efecto separado de las variables propuestas?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [89100, 91620)",
+          "characterRange": [
+            89100,
+            91620
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Insee · diversidad religiosa en Francia metropolitana y población abarcada",
+          "url": "https://www.insee.fr/fr/statistiques/6793308"
+        },
+        {
+          "label": "Agencia de los Derechos Fundamentales de la UE · encuesta sobre discriminación y experiencias de personas musulmanas",
+          "url": "https://fra.europa.eu/en/news/2024/muslims-europe-face-ever-more-racism-and-discrimination"
+        }
+      ]
+    },
+    {
+      "id": "idea-2595",
+      "title": "Cobertura facial, elección personal y alcance de una regulación",
+      "statement": "El diálogo pasa del velo integral a otras prendas y trata la coerción social. El caso francés S. A. S. se refiere a vestimenta que oculta el rostro en público. Las restricciones por actividad y la elección individual merecen verificaciones propias.",
+      "kind": "objecion",
+      "domain": "Libertad religiosa",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [90740, 92900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prenda y qué espacio abarca cada norma y cómo documentar coerción en un caso individual?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [90740, 92900)",
+          "characterRange": [
+            90740,
+            92900
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ONU · Pacto Internacional de Derechos Civiles y Políticos, artículo 18",
+          "url": "https://www.ohchr.org/sites/default/files/ccpr.pdf"
+        },
+        {
+          "label": "Tribunal Europeo de Derechos Humanos · sentencia S. A. S. contra Francia",
+          "url": "https://hudoc.echr.coe.int/?i=001-145466"
+        }
+      ]
+    },
+    {
+      "id": "idea-2596",
+      "title": "Cita histórica, voz del autor y aclaraciones en Ratisbona",
+      "statement": "La entrevista evalúa la conferencia de Benedicto XVI. El texto distingue el pasaje atribuido a Manuel II Paleólogo, el razonamiento del autor sobre fe y razón y una nota aclaratoria.",
+      "kind": "metodo",
+      "domain": "Historia religiosa",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [93040, 96670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fragmento pertenece a cada voz cuando se interpreta la conferencia?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [93040, 96670)",
+          "characterRange": [
+            93040,
+            96670
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · conferencia de Benedicto XVI en Ratisbona, septiembre de 2006",
+          "url": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2597",
+      "title": "Metáfora de cruzada cultural y protección de bienes religiosos",
+      "statement": "En el cierre, Opazo usa una metáfora de conflicto para hablar de identidad y protección de templos. Los motivos de conservación, el acceso público y las responsabilidades institucionales se pueden debatir con criterios aplicables a distintas confesiones.",
+      "kind": "concepto",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F76",
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "author": "Mario Opazo y el presentador de Aladetres",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [96900, 98450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué protección corresponde al bien patrimonial y cómo se aplica a lugares de culto diferentes?",
+      "evidence": [
+        {
+          "sourceId": "F76",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [96900, 98450)",
+          "characterRange": [
+            96900,
+            98450
+          ],
+          "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -143685,6 +144767,249 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Reconocer un error de previsión permite rastrear qué cambió y qué debe verificarse todavía.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3389",
+      "from": "idea-2571",
+      "to": "idea-2197",
+      "kind": "relaciona",
+      "note": "El pluralismo otomano ofrece casos históricos delimitados que permiten probar el alcance de la generalización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3390",
+      "from": "idea-2572",
+      "to": "idea-2571",
+      "kind": "precisa",
+      "note": "La capacidad de cambiar de creencia constituye una dimensión comprobable de convivencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3391",
+      "from": "idea-2573",
+      "to": "idea-1920",
+      "kind": "ejemplifica",
+      "note": "Una periodización depende del fenómeno que se quiere explicar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3392",
+      "from": "idea-2574",
+      "to": "idea-2571",
+      "kind": "cuestiona",
+      "note": "Una interpretación de convivencia requiere datos contemporáneos con categorías aplicables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3393",
+      "from": "idea-2575",
+      "to": "idea-2573",
+      "kind": "matiza",
+      "note": "El establecimiento de una autoridad y la adscripción religiosa de una población son cambios diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3394",
+      "from": "idea-2576",
+      "to": "idea-2447",
+      "kind": "ejemplifica",
+      "note": "La fecha del relato y su relación con el hecho determinan el peso de una atribución causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3395",
+      "from": "idea-2577",
+      "to": "idea-2575",
+      "kind": "relaciona",
+      "note": "El cambio de autoridad y la adopción de prácticas religiosas pueden seguir cronologías distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3396",
+      "from": "idea-2578",
+      "to": "idea-2575",
+      "kind": "precisa",
+      "note": "Lengua, comunidad religiosa y autoridad política describen dinámicas que se pueden observar por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3397",
+      "from": "idea-2579",
+      "to": "idea-2578",
+      "kind": "matiza",
+      "note": "Los intermediarios documentados son evidencia de transmisión localizada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3398",
+      "from": "idea-2580",
+      "to": "idea-2576",
+      "kind": "relaciona",
+      "note": "La fama posterior puede orientar una búsqueda que aún debe distinguir tradiciones de actos acreditados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3399",
+      "from": "idea-2581",
+      "to": "idea-2580",
+      "kind": "matiza",
+      "note": "Una alianza concreta ayuda a evaluar las generalizaciones sobre bandos permanentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3400",
+      "from": "idea-2582",
+      "to": "idea-2579",
+      "kind": "precisa",
+      "note": "Las normas sobre conversión y expulsión proporcionan contextos distintos para interpretar trayectorias familiares.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3401",
+      "from": "idea-2583",
+      "to": "idea-2197",
+      "kind": "precisa",
+      "note": "La continuidad institucional es un caso acotado para estudiar pluralidad bajo un mismo imperio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3402",
+      "from": "idea-2584",
+      "to": "idea-2581",
+      "kind": "precisa",
+      "note": "Una coalición de campaña permite concretar el alcance de una motivación religiosa común.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3403",
+      "from": "idea-2585",
+      "to": "idea-2582",
+      "kind": "relaciona",
+      "note": "Las medidas de expulsión y las decisiones de acogida tienen documentos propios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3404",
+      "from": "idea-2586",
+      "to": "idea-2572",
+      "kind": "relaciona",
+      "note": "La discriminación religiosa puede motivar una investigación con estándares específicos según el acto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3405",
+      "from": "idea-2587",
+      "to": "idea-2584",
+      "kind": "permite_contrastar",
+      "note": "Ambos episodios permiten probar una comparación sin asumir una guerra única.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3406",
+      "from": "idea-2588",
+      "to": "idea-2491",
+      "kind": "relaciona",
+      "note": "Los cambios de régimen se pueden examinar desagregando coyuntura, coalición e instituciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3407",
+      "from": "idea-2589",
+      "to": "idea-2586",
+      "kind": "relaciona",
+      "note": "La calificación de actos y organizaciones se apoya en evidencias e instrumentos identificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3408",
+      "from": "idea-2590",
+      "to": "idea-2571",
+      "kind": "cuestiona",
+      "note": "El caso propuesto limita el alcance de una afirmación absoluta sobre convivencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3409",
+      "from": "idea-2591",
+      "to": "idea-2579",
+      "kind": "relaciona",
+      "note": "Una proporción poblacional necesita declarar quién quedó incluido en el denominador.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3410",
+      "from": "idea-2592",
+      "to": "idea-2591",
+      "kind": "matiza",
+      "note": "Una estimación demográfica no constituye en sí misma evidencia de una trayectoria política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3411",
+      "from": "idea-2593",
+      "to": "idea-2528",
+      "kind": "relaciona",
+      "note": "El marco institucional marroquí aporta contexto a la relación bilateral.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3412",
+      "from": "idea-2594",
+      "to": "idea-2591",
+      "kind": "precisa",
+      "note": "La distribución de identidades no mide por sí sola el acceso a instituciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3413",
+      "from": "idea-2595",
+      "to": "idea-2572",
+      "kind": "precisa",
+      "note": "Las libertades de conciencia y manifestación requieren examinar contexto, proporcionalidad y aplicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3414",
+      "from": "idea-2596",
+      "to": "idea-2576",
+      "kind": "relaciona",
+      "note": "La transmisión y la atribución de cada voz inciden en el significado de un pasaje citado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3415",
+      "from": "idea-2597",
+      "to": "idea-2596",
+      "kind": "matiza",
+      "note": "Una interpretación de la fe y la violencia no determina automáticamente una política de patrimonio.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -148909,6 +150234,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 207.742 caracteres UTF-16 de los subtítulos institucionales. Se registran afirmaciones de la entrevista, objeciones y contrastes con normativa, resoluciones, estadísticas y documentos institucionales. Sigue pendiente el cotejo audiovisual."
+    },
+    "F76": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "94afd1a16c4a030a2523d5a54efba011df4812b580495b64ad6e98f990925e26",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 98548,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 24900,
+          "sha256": "2c58720f9469cb7d68aa6f80eedde40c01e8931fc831108402e6bbf5486fc0d8",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Presentación, convivencia, derecho a cambiar de creencia, orígenes históricos de España, Ceuta, difusión del islam y comparación con América."
+        },
+        {
+          "start": 24900,
+          "end": 49400,
+          "sha256": "3f5e34afaeaae99a2585d4a28e1eca78b95345104904e23909d28009e4aa4c98",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Memoria sefardí, conversiones, Jimena, Las Navas, expulsiones, Constantinopla y Lepanto."
+        },
+        {
+          "start": 49400,
+          "end": 74200,
+          "sha256": "c3e3f25beafdeb3cba4cdd02effdf21e6b45e8bf9d940f684fadff13035e8407",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Libertad religiosa, Nigeria, Viena, cambios de gobierno en Egipto, conocimiento regional, víctimas y atribuciones colectivas."
+        },
+        {
+          "start": 74200,
+          "end": 98548,
+          "sha256": "143b767019509e72ee67ea633cb7ed61e1390a099b4c41df6eb875fe12a73c4c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Revolución iraní, lugares santos, demografía, migración, Marruecos, indumentaria, discurso de Ratisbona y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 98.548 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas sitúan históricamente los casos y atribuyen las tesis sobre convivencia, distinguiendo religión, Estado, actores y periodos. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
