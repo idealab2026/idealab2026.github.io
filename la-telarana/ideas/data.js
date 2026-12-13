@@ -130000,6 +130000,1266 @@ window.IDEALAB_IDEAS_GRAPH = {
         "location": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
         "exactQuote": false
       }
+    },
+    {
+      "id": "idea-3003",
+      "title": "El Banco Mundial identifica varios mecanismos en la reducción de la pobreza de China",
+      "statement": "El capítulo enfatiza la apertura económica. La síntesis del Banco Mundial de 2022 distingue la transformación económica de alcance amplio y el apoyo dirigido a zonas y hogares rezagados, junto con cambios de productividad, urbanización e infraestructura.",
+      "domain": "Organización y financiación sanitaria",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden distinguir los efectos de la integración comercial, la migración interna, los cambios agrícolas y los programas focalizados?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "9. El funcionamiento del capitalismo social",
+          "characterRange": [
+            292036,
+            292082
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo enfatiza la apertura económica. La síntesis del Banco Mundial de 2022 distingue la transformación económica de alcance amplio y el apoyo dirigido a zonas y hogares rezagados, junto con cambios de productividad, urbanización e infraestructura.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "9. El funcionamiento del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Banco Mundial · Four Decades of Poverty Reduction in China",
+          "url": "https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf#page=15"
+        },
+        {
+          "label": "Banco Mundial · Poverty and Shared Prosperity 2018",
+          "url": "https://www.worldbank.org/en/publication/poverty-and-shared-prosperity-2018"
+        }
+      ]
+    },
+    {
+      "id": "idea-3004",
+      "title": "Comparar sistemas sanitarios requiere medir gasto total con una unidad común",
+      "statement": "El capítulo contrapone primas estadounidenses con cotizaciones y pagos directos europeos. La OCDE compara gasto por persona ajustado por poder adquisitivo y separa regímenes de financiación. Las cotizaciones sociales pueden financiar más prestaciones además de la sanidad.",
+      "domain": "Organización y financiación sanitaria",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuánto paga el conjunto de la sociedad por funciones sanitarias equivalentes y qué pagos quedan a cargo del hogar?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "9. El funcionamiento del capitalismo social",
+          "characterRange": [
+            314410,
+            314474
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo contrapone primas estadounidenses con cotizaciones y pagos directos europeos. La OCDE compara gasto por persona ajustado por poder adquisitivo y separa regímenes de financiación. Las cotizaciones sociales pueden financiar más prestaciones además de la sanidad.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "9. El funcionamiento del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Gasto sanitario por persona y esquema de financiación",
+          "url": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-expenditure-per-capita_affe6b0a.html"
+        },
+        {
+          "label": "CMS · Cuentas nacionales de gasto sanitario de 2017",
+          "url": "https://www.cms.gov/newsroom/press-releases/cms-office-actuary-releases-2017-national-health-expenditures"
+        }
+      ]
+    },
+    {
+      "id": "idea-3005",
+      "title": "El gasto por beneficiario depende de la población cubierta y las prestaciones",
+      "statement": "El libro contrasta gasto por beneficiario de Medicare y gasto de planes privados. Para interpretar los cocientes deben considerarse edad, necesidades de salud, cobertura y reparto de pagos. La comparación agregada plantea una pregunta de ajuste por riesgo.",
+      "domain": "Organización y financiación sanitaria",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambia el resultado al comparar personas de edades, necesidades y coberturas equivalentes?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "9. El funcionamiento del capitalismo social",
+          "characterRange": [
+            325094,
+            325150
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro contrasta gasto por beneficiario de Medicare y gasto de planes privados. Para interpretar los cocientes deben considerarse edad, necesidades de salud, cobertura y reparto de pagos. La comparación agregada plantea una pregunta de ajuste por riesgo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "9. El funcionamiento del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "CMS · Cuentas nacionales de gasto sanitario de 2017",
+          "url": "https://www.cms.gov/newsroom/press-releases/cms-office-actuary-releases-2017-national-health-expenditures"
+        },
+        {
+          "label": "CMS · Historia de Medicare y Medicaid",
+          "url": "https://www.cms.gov/about-cms/who-we-are/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-3006",
+      "title": "El coste estimado de responsabilidad médica corresponde al gasto estadounidense de 2008",
+      "statement": "El estudio de Mello y colaboradores estimó 55.600 millones de dólares de 2008, equivalentes al 2,4 % del gasto sanitario de aquel año, incluyendo medicina defensiva. La cifra se interpreta como estimación de un conjunto de costes en un periodo concreto.",
+      "domain": "Organización y financiación sanitaria",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la estimación procede de indemnizaciones, administración y cambios de práctica y con qué incertidumbre?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "9. El funcionamiento del capitalismo social",
+          "characterRange": [
+            320017,
+            320067
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El estudio de Mello y colaboradores estimó 55.600 millones de dólares de 2008, equivalentes al 2,4 % del gasto sanitario de aquel año, incluyendo medicina defensiva. La cifra se interpreta como estimación de un conjunto de costes en un periodo concreto.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "9. El funcionamiento del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Health Affairs · Mello y colaboradores, National Costs of the Medical Liability System",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20820010/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3007",
+      "title": "Cobertura, número de pagadores y tipo de proveedor son características separables",
+      "statement": "El capítulo propone un sistema universal con varios pagadores y participación empresarial. Las comparaciones de la OCDE distinguen financiación pública u obligatoria, financiación voluntaria y pagos directos. El alcance de la cobertura requiere datos propios.",
+      "domain": "Organización y financiación sanitaria",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se comparan las combinaciones institucionales por cobertura efectiva, protección financiera, acceso y costes?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "9. El funcionamiento del capitalismo social",
+          "characterRange": [
+            331021,
+            331096
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo propone un sistema universal con varios pagadores y participación empresarial. Las comparaciones de la OCDE distinguen financiación pública u obligatoria, financiación voluntaria y pagos directos. El alcance de la cobertura requiere datos propios.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "9. El funcionamiento del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Gasto sanitario por persona y esquema de financiación",
+          "url": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-expenditure-per-capita_affe6b0a.html"
+        },
+        {
+          "label": "GovInfo · Patient Protection and Affordable Care Act",
+          "url": "https://www.govinfo.gov/app/details/PLAW-111publ148"
+        }
+      ]
+    },
+    {
+      "id": "idea-3008",
+      "title": "Haven fue una iniciativa empresarial para empleados y cerró sus operaciones en 2021",
+      "statement": "Lacalle la presenta como punto de partida para una propuesta de alcance social más amplio. El anuncio de 2018 se refería a los empleados de las empresas en Estados Unidos. En 2021 se comunicó el cierre de la empresa conjunta.",
+      "domain": "Organización y financiación sanitaria",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué mejoras se probaron, en qué población se observaron y qué evidencia permitiría saber si el modelo escala?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "9. El funcionamiento del capitalismo social",
+          "characterRange": [
+            337454,
+            337492
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle la presenta como punto de partida para una propuesta de alcance social más amplio. El anuncio de 2018 se refería a los empleados de las empresas en Estados Unidos. En 2021 se comunicó el cierre de la empresa conjunta.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "9. El funcionamiento del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Berkshire Hathaway, Amazon y JPMorgan Chase · Anuncio conjunto de 2018",
+          "url": "https://www.berkshirehathaway.com/news/jan3018.pdf"
+        },
+        {
+          "label": "Reuters · Anuncio de cierre de Haven en febrero de 2021",
+          "url": "https://uk.investing.com/news/stock-market-news/amazon-berkshire-jpmorgan-healthcare-joint-venture-to-shut-business-next-month-2275066"
+        }
+      ]
+    },
+    {
+      "id": "idea-3009",
+      "title": "La selección académica y la financiación pública describen dimensiones distintas de un centro",
+      "statement": "Las fuentes oficiales distinguen academies y grammar schools como categorías del sistema inglés. Kingston Grammar School es un centro independiente selectivo. El nombre del colegio, por sí solo, deja indeterminado su modelo de financiación.",
+      "domain": "Educación, defensa y presupuesto",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué combinación de admisión, financiación y supervisión corresponde a cada centro de los que compara el capítulo?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "10. El presupuesto del capitalismo social",
+          "characterRange": [
+            347305,
+            347371
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Las fuentes oficiales distinguen academies y grammar schools como categorías del sistema inglés. Kingston Grammar School es un centro independiente selectivo. El nombre del colegio, por sí solo, deja indeterminado su modelo de financiación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "10. El presupuesto del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Gobierno del Reino Unido · Tipos de centros escolares en Inglaterra",
+          "url": "https://www.gov.uk/types-of-school/overview"
+        },
+        {
+          "label": "Kingston Grammar School · Identidad institucional y admisión",
+          "url": "https://www.kgs.org.uk/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3010",
+      "title": "La formación profesional dual alemana combina aprendizaje en empresa y escuela",
+      "statement": "El Instituto Federal de Formación Profesional confirma la organización en dos lugares de aprendizaje. Comparar inserción exige identificar el periodo, la especialidad, el mercado laboral regional y las características de los aprendices.",
+      "domain": "Educación, defensa y presupuesto",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resultados de titulación e inserción muestran programas duales y alternativas para estudiantes comparables?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "10. El presupuesto del capitalismo social",
+          "characterRange": [
+            350164,
+            350208
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El Instituto Federal de Formación Profesional confirma la organización en dos lugares de aprendizaje. Comparar inserción exige identificar el periodo, la especialidad, el mercado laboral regional y las características de los aprendices.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "10. El presupuesto del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Instituto Federal alemán de Formación Profesional · Sistema dual",
+          "url": "https://www.bibb.de/en/77203.php"
+        }
+      ]
+    },
+    {
+      "id": "idea-3011",
+      "title": "Las clasificaciones universitarias y el aprendizaje de los estudiantes requieren indicadores propios",
+      "statement": "El capítulo compara las posiciones internacionales de universidades con el valor formativo de los títulos. Para probar esa relación se deben observar por separado calidad, composición de estudiantes, resultados laborales e indicadores incluidos en el ranking.",
+      "domain": "Educación, defensa y presupuesto",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resultados de aprendizaje o empleo, para trayectorias comparables, complementan la información de un ranking?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "10. El presupuesto del capitalismo social",
+          "characterRange": [
+            342735,
+            342792
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo compara las posiciones internacionales de universidades con el valor formativo de los títulos. Para probar esa relación se deben observar por separado calidad, composición de estudiantes, resultados laborales e indicadores incluidos en el ranking.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "10. El presupuesto del capitalismo social",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3012",
+      "title": "El valor añadido de un sector es distinto de su retorno fiscal neto",
+      "statement": "El capítulo discute gasto militar agregado y lo compara con ventas, empleo, valor añadido e ingresos fiscales. Comprobar si el gasto se recupera requiere evitar el doble recuento y comparar ingresos y costes públicos frente a alternativas presupuestarias.",
+      "domain": "Educación, defensa y presupuesto",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de los ingresos y de la producción sería adicional y qué coste de oportunidad se cuenta en el cálculo?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "10. El presupuesto del capitalismo social",
+          "characterRange": [
+            358366,
+            358420
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo discute gasto militar agregado y lo compara con ventas, empleo, valor añadido e ingresos fiscales. Comprobar si el gasto se recupera requiere evitar el doble recuento y comparar ingresos y costes públicos frente a alternativas presupuestarias.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "10. El presupuesto del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "SIPRI · Estimaciones de gasto militar mundial de 2016",
+          "url": "https://www.sipri.org/media/press-release/2017/world-military-spending-increases-usa-and-europe"
+        }
+      ]
+    },
+    {
+      "id": "idea-3013",
+      "title": "La jornada parcial mide horas y la temporalidad mide la duración esperada del empleo",
+      "statement": "El libro denomina temporal al trabajo de menos de 35 horas por semana. La Oficina de Estadísticas Laborales usa ese umbral para la jornada parcial habitual y clasifica el empleo contingente con criterios distintos sobre la continuidad del puesto.",
+      "domain": "Educación, defensa y presupuesto",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué proporción de las jornadas parciales es involuntaria y cómo se relaciona con la temporalidad efectiva de los contratos?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "10. El presupuesto del capitalismo social",
+          "characterRange": [
+            363303,
+            363356
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro denomina temporal al trabajo de menos de 35 horas por semana. La Oficina de Estadísticas Laborales usa ese umbral para la jornada parcial habitual y clasifica el empleo contingente con criterios distintos sobre la continuidad del puesto.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "10. El presupuesto del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BLS · Trabajo a tiempo parcial y empleo contingente",
+          "url": "https://www.bls.gov/cps/labor-force/contingent-and-alternative-arrangements-faqs-2023.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-3014",
+      "title": "Medir el saldo presupuestario y atribuirlo a una medida fiscal son ejercicios distintos",
+      "statement": "El capítulo atribuye el aumento del déficit federal de 2018 al gasto. El resumen de CBO contabiliza ingresos, desembolsos e intereses. Para estimar el efecto de una reforma tributaria se necesita una trayectoria de ingresos bajo un escenario comparable.",
+      "domain": "Educación, defensa y presupuesto",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se descompone la variación del saldo y qué ingresos habría registrado el mismo año con las reglas previas?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "10. El presupuesto del capitalismo social",
+          "characterRange": [
+            368881,
+            368952
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo atribuye el aumento del déficit federal de 2018 al gasto. El resumen de CBO contabiliza ingresos, desembolsos e intereses. Para estimar el efecto de una reforma tributaria se necesita una trayectoria de ingresos bajo un escenario comparable.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "10. El presupuesto del capitalismo social",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Oficina Presupuestaria del Congreso · Resumen del ejercicio fiscal 2018",
+          "url": "https://www.cbo.gov/publication/54647"
+        },
+        {
+          "label": "GovInfo · Ley federal 115-97, reforma fiscal de 2017",
+          "url": "https://www.govinfo.gov/app/details/PLAW-115publ97"
+        }
+      ]
+    },
+    {
+      "id": "idea-3015",
+      "title": "Lacalle propone revisar el gasto desde una base cero para priorizar servicios esenciales",
+      "statement": "El capítulo propone identificar duplicidades, distinguir programas obligatorios de discrecionales y revisar qué gastos se pueden asumir con otros proveedores. Su aplicación requiere definir qué resultados se preservan y cómo se calculan costes de transición.",
+      "domain": "Educación, defensa y presupuesto",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se miden los ahorros netos y el mantenimiento del servicio tras cada cambio de presupuesto?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "10. El presupuesto del capitalismo social",
+          "characterRange": [
+            371216,
+            371257
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo propone identificar duplicidades, distinguir programas obligatorios de discrecionales y revisar qué gastos se pueden asumir con otros proveedores. Su aplicación requiere definir qué resultados se preservan y cómo se calculan costes de transición.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "10. El presupuesto del capitalismo social",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3016",
+      "title": "El Banco de Pagos Internacionales compara definiciones de empresas con dificultades persistentes",
+      "statement": "La medida amplia exige cobertura de intereses inferior a uno durante al menos tres años y una antigüedad mínima. La medida estrecha incorpora expectativas de baja rentabilidad. Los resultados se refieren a las empresas cotizadas observadas.",
+      "domain": "Empleo, renta básica y confianza social",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué proporción se obtiene bajo cada definición y cuánto depende de la muestra, la edad de las empresas y el sector?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+          "characterRange": [
+            376920,
+            376988
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La medida amplia exige cobertura de intereses inferior a uno durante al menos tres años y una antigüedad mínima. La medida estrecha incorpora expectativas de baja rentabilidad. Los resultados se refieren a las empresas cotizadas observadas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Banco de Pagos Internacionales · The Rise of Zombie Firms",
+          "url": "https://www.bis.org/publications/rise-zombie-firms-causes-and-consequences"
+        }
+      ]
+    },
+    {
+      "id": "idea-3017",
+      "title": "El EURO STOXX 50 está compuesto por 50 valores de la zona del euro",
+      "statement": "La nota del libro lo describe como índice de las 100 mayores empresas europeas. STOXX especifica 50 componentes y un universo de la zona del euro. Esa definición condiciona las conclusiones sobre el tejido empresarial europeo.",
+      "domain": "Empleo, renta básica y confianza social",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué universo empresarial se necesita para evaluar cambios por sector y qué compañías quedan fuera del índice?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+          "characterRange": [
+            379328,
+            379372
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La nota del libro lo describe como índice de las 100 mayores empresas europeas. STOXX especifica 50 componentes y un universo de la zona del euro. Esa definición condiciona las conclusiones sobre el tejido empresarial europeo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "STOXX · Definición del EURO STOXX 50",
+          "url": "https://stoxx.com/index/sx5E/factsheet/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3018",
+      "title": "El balance de la asistencia bancaria debe distinguirse del conjunto del TARP",
+      "statement": "El capítulo utiliza los retornos de los rescates bancarios. El Tesoro publica desembolsos, cobros y costes para cada programa y para el conjunto del TARP, que también incluyó actuaciones sobre vivienda, automoción y otros mercados.",
+      "domain": "Empleo, renta básica y confianza social",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué programas, costes de financiación y flujos se incluyen al estimar el resultado neto de la intervención?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+          "characterRange": [
+            378680,
+            378713
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo utiliza los retornos de los rescates bancarios. El Tesoro publica desembolsos, cobros y costes para cada programa y para el conjunto del TARP, que también incluyó actuaciones sobre vivienda, automoción y otros mercados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Tesoro de Estados Unidos · Resumen financiero de los programas TARP",
+          "url": "https://home.treasury.gov/data/troubled-asset-relief-program"
+        }
+      ]
+    },
+    {
+      "id": "idea-3019",
+      "title": "La cifra de 857 dólares correspondía a una mediana semanal de trabajadores a jornada completa",
+      "statement": "La publicación del BLS para el cuarto trimestre de 2017 identifica una mediana de asalariados a jornada completa. Convertirla a una cifra anual es una aproximación y compararla con datos europeos requiere la misma población, medida y poder adquisitivo.",
+      "domain": "Empleo, renta básica y confianza social",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambios produce utilizar mediana en vez de media, incluir trabajo parcial y ajustar horas y niveles de precios?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+          "characterRange": [
+            387192,
+            387239
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La publicación del BLS para el cuarto trimestre de 2017 identifica una mediana de asalariados a jornada completa. Convertirla a una cifra anual es una aproximación y compararla con datos europeos requiere la misma población, medida y poder adquisitivo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BLS · Earnings of Wage and Salary Workers, cuarto trimestre de 2017",
+          "url": "https://www.bls.gov/news.release/archives/wkyeng_01172018.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-3020",
+      "title": "Una renta básica se caracteriza por periodicidad, pago individual e incondicionalidad",
+      "statement": "La definición de BIEN permite distinguir una renta básica universal de otras transferencias. El diseño de cada propuesta requiere explicitar población, cuantía, compatibilidad con otras prestaciones y financiación.",
+      "domain": "Empleo, renta básica y confianza social",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué aspectos se modifican al pasar de un piloto para personas desempleadas a una política general?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+          "characterRange": [
+            392176,
+            392239
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La definición de BIEN permite distinguir una renta básica universal de otras transferencias. El diseño de cada propuesta requiere explicitar población, cuantía, compatibilidad con otras prestaciones y financiación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Basic Income Earth Network · Definición de renta básica",
+          "url": "https://basicincome.org/about-basic-income/definition/"
+        },
+        {
+          "label": "Gobierno finlandés y Kela · Resultados del experimento de renta básica de 2017–2018",
+          "url": "https://valtioneuvosto.fi/en/-/1271139/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi"
+        }
+      ]
+    },
+    {
+      "id": "idea-3021",
+      "title": "El piloto finlandés incluyó a 2.000 personas desempleadas y registró efectos laborales pequeños",
+      "statement": "La evaluación final describe un piloto de dos años previsto para 2017–2018. El empleo no mostró un efecto claro el primer año y los beneficiarios trabajaron ligeramente más en el periodo de seguimiento posterior. Un cambio simultáneo de reglas limita la atribución causal. También declararon mayor bienestar.",
+      "domain": "Empleo, renta básica y confianza social",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resultados se mantienen al separar años, efectos de la reforma concurrente y respuestas a la encuesta?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+          "characterRange": [
+            394411,
+            394448
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La evaluación final describe un piloto de dos años previsto para 2017–2018. El empleo no mostró un efecto claro el primer año y los beneficiarios trabajaron ligeramente más en el periodo de seguimiento posterior. Un cambio simultáneo de reglas limita la atribución causal. También declararon mayor bienestar.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Gobierno finlandés y Kela · Resultados del experimento de renta básica de 2017–2018",
+          "url": "https://valtioneuvosto.fi/en/-/1271139/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi"
+        }
+      ]
+    },
+    {
+      "id": "idea-3022",
+      "title": "Un programa de empleo garantizado requiere examinar acceso, tareas y transición laboral",
+      "statement": "El capítulo define al Estado como empleador de último recurso y lo compara con aumentos de plantillas públicas. Comparar ambos supuestos requiere comprobar si existe acceso garantizado, qué trabajo se ofrece y qué resultados se miden.",
+      "domain": "Empleo, renta básica y confianza social",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la creación de empleo es adicional y qué trayectorias siguen los participantes después del programa?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+          "characterRange": [
+            397408,
+            397449
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo define al Estado como empleador de último recurso y lo compara con aumentos de plantillas públicas. Comparar ambos supuestos requiere comprobar si existe acceso garantizado, qué trabajo se ofrece y qué resultados se miden.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3023",
+      "title": "¿Qué relación tienen la confianza social, el trato institucional y la desigualdad?",
+      "statement": "Lacalle sitúa la confianza en el centro de su propuesta. Rothstein y Uslaner exploran relaciones entre igualdad, corrupción y confianza. La observación de relaciones entre países deja abiertas la dirección causal y la contribución de cada mecanismo.",
+      "domain": "Empleo, renta básica y confianza social",
+      "kind": "mecanismo",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden distinguir la confianza interpersonal y la confianza institucional, y qué cambios permiten estudiar su evolución?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+          "characterRange": [
+            407004,
+            407066
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle sitúa la confianza en el centro de su propuesta. Rothstein y Uslaner exploran relaciones entre igualdad, corrupción y confianza. La observación de relaciones entre países deja abiertas la dirección causal y la contribución de cada mecanismo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "11. Los resultados, la libertad es mejor que la igualdad forzosa",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Rothstein y Uslaner · All for All: Equality and Social Trust",
+          "url": "https://ces.fas.harvard.edu/uploads/files/Working-Papers-Archives/CES_WP117.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-3024",
+      "title": "Comparar una proyección con los datos exige conservar los supuestos del escenario",
+      "statement": "Lacalle contrapone predicciones pesimistas a avances observados. El trabajo para el Club de Roma examinó escenarios del modelo World3 sobre población, recursos, producción y contaminación. Evaluar cada escenario exige reconstruir qué supuestos se cumplieron y qué variables se midieron.",
+      "domain": "Predicciones históricas y medición del progreso",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resultados eran condicionales y cómo cambian al introducir datos o supuestos alternativos sobre tecnología y recursos?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "12. Nuestros hijos y nietos vivirán mejor que nosotros",
+          "characterRange": [
+            412609,
+            412669
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle contrapone predicciones pesimistas a avances observados. El trabajo para el Club de Roma examinó escenarios del modelo World3 sobre población, recursos, producción y contaminación. Evaluar cada escenario exige reconstruir qué supuestos se cumplieron y qué variables se midieron.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "12. Nuestros hijos y nietos vivirán mejor que nosotros",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Club de Roma · The Limits to Growth",
+          "url": "https://www.clubofrome.org/publication/the-limits-to-growth/"
+        },
+        {
+          "label": "Club de Roma · Descripción del modelo World3 y comparación de escenarios",
+          "url": "https://www.clubofrome.org/publication/earth4all-ltg-model/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3025",
+      "title": "Las tasas mundiales de alfabetización de 2016 distinguen jóvenes y adultos",
+      "statement": "El Instituto de Estadística de la Unesco publicó para 2016 un 86 % de alfabetización adulta y un 91 % de alfabetización juvenil. Cada tasa expresa la proporción dentro del grupo de edad definido.",
+      "domain": "Predicciones históricas y medición del progreso",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo varían los avances al comparar las mismas franjas de edad por sexo, región y cohorte?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "12. Nuestros hijos y nietos vivirán mejor que nosotros",
+          "characterRange": [
+            419152,
+            419214
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El Instituto de Estadística de la Unesco publicó para 2016 un 86 % de alfabetización adulta y un 91 % de alfabetización juvenil. Cada tasa expresa la proporción dentro del grupo de edad definido.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "12. Nuestros hijos y nietos vivirán mejor que nosotros",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Instituto de Estadística de la Unesco · Tasas de alfabetización, edición de 2017",
+          "url": "https://www.uis.unesco.org/sites/default/files/medias/fichiers/2025/04/fs45-literacy-rates-continue-rise-generation-to-next-en-2017_0.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-3026",
+      "title": "La esperanza de vida estadounidense aumentó ocho años entre 1970 y 2015",
+      "statement": "La tabla de NCHS registra 70,8 años en 1970 y 78,8 años en 2015. El capítulo atribuye 13 años a ese periodo. Para el conjunto del mundo, la OMS comunicó un aumento de cinco años entre 2000 y 2015.",
+      "domain": "Predicciones históricas y medición del progreso",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué diferencias se observan al comparar el mismo indicador y la misma geografía en periodos equivalentes?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "12. Nuestros hijos y nietos vivirán mejor que nosotros",
+          "characterRange": [
+            419695,
+            419736
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La tabla de NCHS registra 70,8 años en 1970 y 78,8 años en 2015. El capítulo atribuye 13 años a ese periodo. Para el conjunto del mundo, la OMS comunicó un aumento de cinco años entre 2000 y 2015.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "12. Nuestros hijos y nietos vivirán mejor que nosotros",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "NCHS · Tablas históricas de esperanza de vida de Estados Unidos",
+          "url": "https://www.cdc.gov/nchs/data/hus/2016/015.pdf"
+        },
+        {
+          "label": "NCHS · Mortalidad en Estados Unidos en 2015",
+          "url": "https://www.cdc.gov/nchs/products/databriefs/db267.htm"
+        },
+        {
+          "label": "OMS · Evolución de la esperanza de vida mundial entre 2000 y 2015",
+          "url": "https://www.who.int/en/news-room/detail/19-05-2016-life-expectancy-increased-by-5-years-since-2000-but-health-inequalities-persist"
+        }
+      ]
+    },
+    {
+      "id": "idea-3027",
+      "title": "El Índice de Desarrollo Humano combina salud, educación e ingreso",
+      "statement": "El PNUD agrega índices de esperanza de vida, años de educación e ingreso nacional bruto por persona. Para explicar una variación del IDH conviene examinar los componentes y conservar la misma versión de la serie.",
+      "domain": "Predicciones históricas y medición del progreso",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la diferencia entre países o periodos procede de cada componente y qué desigualdades internas quedan fuera del agregado?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "12. Nuestros hijos y nietos vivirán mejor que nosotros",
+          "characterRange": [
+            419738,
+            419783
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El PNUD agrega índices de esperanza de vida, años de educación e ingreso nacional bruto por persona. Para explicar una variación del IDH conviene examinar los componentes y conservar la misma versión de la serie.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "12. Nuestros hijos y nietos vivirán mejor que nosotros",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "PNUD · Concepto y dimensiones del Índice de Desarrollo Humano",
+          "url": "https://hdr.undp.org/data-center/human-development-index"
+        }
+      ]
+    },
+    {
+      "id": "idea-3028",
+      "title": "El argumento moral de Lacalle vincula iniciativa, cooperación y prosperidad intergeneracional",
+      "statement": "El autor utiliza a Rand y otros autores para defender el valor de la iniciativa empresarial y del intercambio voluntario. El argumento contiene una premisa normativa sobre la libertad y una hipótesis sobre resultados futuros que requiere evaluación propia.",
+      "domain": "Predicciones históricas y medición del progreso",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencias permiten comprobar si se amplían las oportunidades de distintos grupos al cambiar las reglas de un mercado?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "12. Nuestros hijos y nietos vivirán mejor que nosotros",
+          "characterRange": [
+            421672,
+            421723
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor utiliza a Rand y otros autores para defender el valor de la iniciativa empresarial y del intercambio voluntario. El argumento contiene una premisa normativa sobre la libertad y una hipótesis sobre resultados futuros que requiere evaluación propia.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "12. Nuestros hijos y nietos vivirán mejor que nosotros",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3029",
+      "title": "Una menor intensidad energética puede coexistir con un aumento del consumo total",
+      "statement": "Lacalle propone que la tecnología permita producir con menos recursos por unidad. La AIE distingue intensidad energética y demanda total. Para evaluar sostenibilidad se necesitan también volumen de producción, combinación de fuentes y emisiones.",
+      "domain": "Sostenibilidad e innovación intergeneracional",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuánto cambia la demanda total cuando se combinan mejoras de eficiencia, cambios de actividad y composición energética?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "Epílogo. Una nueva mentalidad",
+          "characterRange": [
+            430463,
+            430519
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle propone que la tecnología permita producir con menos recursos por unidad. La AIE distingue intensidad energética y demanda total. Para evaluar sostenibilidad se necesitan también volumen de producción, combinación de fuentes y emisiones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "Epílogo. Una nueva mentalidad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Agencia Internacional de la Energía · Indicadores de eficiencia e intensidad energética",
+          "url": "https://www.iea.org/data-and-statistics/data-tools/energy-efficiency-progress-tracker"
+        }
+      ]
+    },
+    {
+      "id": "idea-3030",
+      "title": "El Acuerdo de París es un tratado con obligaciones y contribuciones nacionales diferenciadas",
+      "statement": "El texto lo describe de forma general como no vinculante. La Convención Marco lo identifica como tratado internacional en vigor y distingue el ciclo de preparación, comunicación y actualización de contribuciones nacionales, con metas determinadas por los países.",
+      "domain": "Sostenibilidad e innovación intergeneracional",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué obligaciones procedimentales establece el tratado y cómo se declaran y revisan las metas nacionales?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "Epílogo. Una nueva mentalidad",
+          "characterRange": [
+            439953,
+            439990
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto lo describe de forma general como no vinculante. La Convención Marco lo identifica como tratado internacional en vigor y distingue el ciclo de preparación, comunicación y actualización de contribuciones nacionales, con metas determinadas por los países.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "Epílogo. Una nueva mentalidad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "CMNUCC · Acuerdo de París y ciclo de contribuciones nacionales",
+          "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+        },
+        {
+          "label": "CMNUCC · Estado de ratificación y entrada en vigor del Acuerdo de París",
+          "url": "https://unfccc.int/process/the-paris-agreement/status-of-ratification"
+        }
+      ]
+    },
+    {
+      "id": "idea-3031",
+      "title": "La movilidad compartida puede cambiar el tamaño de la flota y los kilómetros recorridos",
+      "statement": "El epílogo atribuye a los vehículos compartidos ventajas de espacio y tráfico. El Foro Internacional de Transporte utiliza simulaciones urbanas para explorar escenarios. La evaluación depende de ocupación, viajes en vacío, sustitución de modos e integración con el transporte colectivo.",
+      "domain": "Sostenibilidad e innovación intergeneracional",
+      "kind": "mecanismo",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo varían acceso, congestión y emisiones según la combinación de servicios y el comportamiento de quienes viajan?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "Epílogo. Una nueva mentalidad",
+          "characterRange": [
+            450285,
+            450330
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El epílogo atribuye a los vehículos compartidos ventajas de espacio y tráfico. El Foro Internacional de Transporte utiliza simulaciones urbanas para explorar escenarios. La evaluación depende de ocupación, viajes en vacío, sustitución de modos e integración con el transporte colectivo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "Epílogo. Una nueva mentalidad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Foro Internacional de Transporte · Estudios de movilidad compartida",
+          "url": "https://www.itf-oecd.org/itf-work-shared-mobility-0"
+        }
+      ]
+    },
+    {
+      "id": "idea-3032",
+      "title": "La disponibilidad de contenidos digitales y su acceso efectivo dependen de la conectividad",
+      "statement": "Lacalle subraya el acceso potencial a los contenidos STEM en línea. La UIT documenta que persisten diferencias en conexión, asequibilidad y habilidades. La mejora del acceso educativo debe comprobarse en las poblaciones que se pretende alcanzar.",
+      "domain": "Sostenibilidad e innovación intergeneracional",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué grupos pueden conectar con una calidad y coste suficientes y qué resultados de aprendizaje obtienen?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "Epílogo. Una nueva mentalidad",
+          "characterRange": [
+            462019,
+            462080
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle subraya el acceso potencial a los contenidos STEM en línea. La UIT documenta que persisten diferencias en conexión, asequibilidad y habilidades. La mejora del acceso educativo debe comprobarse en las poblaciones que se pretende alcanzar.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "Epílogo. Una nueva mentalidad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "UIT · Facts and Figures 2025, conectividad y brechas de uso",
+          "url": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3033",
+      "title": "El epílogo propone combinar elección, competencia y cobertura de servicios",
+      "statement": "Lacalle sostiene que la colaboración entre proveedores públicos y privados puede reducir costes y mejorar acceso. Evaluar la tesis exige definir objetivos de cobertura, protección financiera, calidad y coste social, y medir los efectos sobre diferentes usuarios.",
+      "domain": "Sostenibilidad e innovación intergeneracional",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué datos permiten comprobar si un cambio de provisión mejora el resultado en zonas densas, rurales y de bajos ingresos?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "Epílogo. Una nueva mentalidad",
+          "characterRange": [
+            459657,
+            459702
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle sostiene que la colaboración entre proveedores públicos y privados puede reducir costes y mejorar acceso. Evaluar la tesis exige definir objetivos de cobertura, protección financiera, calidad y coste social, y medir los efectos sobre diferentes usuarios.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "Epílogo. Una nueva mentalidad",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3034",
+      "title": "La menor utilización de un servicio puede tener explicaciones distintas",
+      "statement": "El autor propone medir el éxito de un sistema social por el descenso de la necesidad de ayudas. El número de beneficiarios también depende de cobertura, elegibilidad y acceso, por lo que conviene observar la necesidad mediante indicadores independientes.",
+      "domain": "Sostenibilidad e innovación intergeneracional",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distingue una mejora de las condiciones de vida de una caída de solicitudes provocada por barreras de acceso?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "Epílogo. Una nueva mentalidad",
+          "characterRange": [
+            454925,
+            454983
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor propone medir el éxito de un sistema social por el descenso de la necesidad de ayudas. El número de beneficiarios también depende de cobertura, elegibilidad y acceso, por lo que conviene observar la necesidad mediante indicadores independientes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "Epílogo. Una nueva mentalidad",
+        "exactQuote": false
+      }
     }
   ],
   "edges": [
@@ -163521,6 +164781,142 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3002",
       "to": "idea-3000"
+    },
+    {
+      "id": "r-3691",
+      "kind": "precisa",
+      "note": "El gasto del sistema y el gasto de un asegurador requieren elegir poblaciones de referencia distintas.",
+      "evidence": [],
+      "from": "idea-3004",
+      "to": "idea-3005"
+    },
+    {
+      "id": "r-3692",
+      "kind": "relaciona",
+      "note": "El tipo de pagador y las reglas de copago afectan por vías diferentes al acceso y a la carga económica de los hogares.",
+      "evidence": [],
+      "from": "idea-3007",
+      "to": "idea-2999"
+    },
+    {
+      "id": "r-3693",
+      "kind": "ejemplifica",
+      "note": "El caso distingue el objetivo inicial de una colaboración y la evidencia posterior sobre resultados y permanencia.",
+      "evidence": [],
+      "from": "idea-3008",
+      "to": "idea-2961"
+    },
+    {
+      "id": "r-3694",
+      "kind": "relaciona",
+      "note": "Los dos casos comparan formas de combinar financiación pública, provisión y libertad de elección en ámbitos distintos.",
+      "evidence": [],
+      "from": "idea-3010",
+      "to": "idea-2996"
+    },
+    {
+      "id": "r-3695",
+      "kind": "precisa",
+      "note": "La lectura de los datos fiscales requiere precisar medidas, unidades y situación de partida.",
+      "evidence": [],
+      "from": "idea-3014",
+      "to": "idea-2994"
+    },
+    {
+      "id": "r-3696",
+      "kind": "relaciona",
+      "note": "Ambos análisis requieren definir los resultados que se esperan de una partida y qué alternativas existen.",
+      "evidence": [],
+      "from": "idea-3015",
+      "to": "idea-2966"
+    },
+    {
+      "id": "r-3697",
+      "kind": "precisa",
+      "note": "La elegibilidad y duración del experimento delimitan qué preguntas sobre renta básica puede responder.",
+      "evidence": [],
+      "from": "idea-3020",
+      "to": "idea-3021"
+    },
+    {
+      "id": "r-3698",
+      "kind": "relaciona",
+      "note": "Las dos fichas plantean preguntas diferentes sobre vulnerabilidad financiera, crédito y gobernanza.",
+      "evidence": [],
+      "from": "idea-3016",
+      "to": "idea-2949"
+    },
+    {
+      "id": "r-3699",
+      "kind": "relaciona",
+      "note": "Para comparar medidas de distribución se conservan unidad, estadístico, periodo y población.",
+      "evidence": [],
+      "from": "idea-3019",
+      "to": "idea-2946"
+    },
+    {
+      "id": "r-3700",
+      "kind": "relaciona",
+      "note": "Las reglas de acceso y la percepción de un trato imparcial permiten estudiar efectos institucionales en la confianza.",
+      "evidence": [],
+      "from": "idea-3023",
+      "to": "idea-2975"
+    },
+    {
+      "id": "r-3701",
+      "kind": "relaciona",
+      "note": "Interpretar una proyección exige reconstruir las condiciones del escenario y la evolución alternativa utilizada.",
+      "evidence": [],
+      "from": "idea-3024",
+      "to": "idea-2972"
+    },
+    {
+      "id": "r-3702",
+      "kind": "matiza",
+      "note": "La alfabetización y los años de escolaridad recogen aspectos educativos distintos.",
+      "evidence": [],
+      "from": "idea-3027",
+      "to": "idea-3025"
+    },
+    {
+      "id": "r-3703",
+      "kind": "relaciona",
+      "note": "El cierre enlaza su defensa de la elección responsable con una propuesta sobre cooperación y bienestar.",
+      "evidence": [],
+      "from": "idea-3028",
+      "to": "idea-2948"
+    },
+    {
+      "id": "r-3704",
+      "kind": "precisa",
+      "note": "Las trayectorias de actividad y eficiencia son supuestos que modifican los escenarios de presión sobre recursos.",
+      "evidence": [],
+      "from": "idea-3029",
+      "to": "idea-3024"
+    },
+    {
+      "id": "r-3705",
+      "kind": "ejemplifica",
+      "note": "El transporte permite medir si cambian simultáneamente el acceso, el coste y el uso de recursos.",
+      "evidence": [],
+      "from": "idea-3031",
+      "to": "idea-3033"
+    },
+    {
+      "id": "r-3706",
+      "kind": "precisa",
+      "note": "Una caída de participación solo se interpreta al examinar las necesidades y trayectorias de quienes dejan el programa.",
+      "evidence": [],
+      "from": "idea-3034",
+      "to": "idea-2989"
+    },
+    {
+      "id": "r-3707",
+      "kind": "relaciona",
+      "note": "La propuesta general de colaboración requiere resultados observables por tipo de servicio.",
+      "evidence": [],
+      "from": "idea-3033",
+      "to": "idea-2961"
     }
   ],
   "sourceProgress": {
@@ -169602,6 +170998,46 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Comparación de la financiación y provisión de servicios, significado de las clasificaciones, reformas históricas y límites de las comparaciones de productividad."
+        },
+        {
+          "start": 291500,
+          "end": 341750,
+          "sha256": "4c3f2527162ffe7414c42825510d6c3d74115746c2f0cfb5eac6af2e3514fa3c",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Pobreza en China, comparabilidad del gasto sanitario y de la cobertura, responsabilidad médica, poblaciones de referencia y contraste posterior de Haven."
+        },
+        {
+          "start": 341750,
+          "end": 373965,
+          "sha256": "accc89a584b075e6349e8a4b30a9740b669d17e7343291d72e2381bf6dafebcc",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Comparabilidad de centros y resultados, formación dual, gasto agregado y valor añadido, medición del trabajo parcial, saldo fiscal y presupuesto de base cero."
+        },
+        {
+          "start": 373965,
+          "end": 410939,
+          "sha256": "51701fe9d2968253b44d392c2fea55db2f1d55c4bcdb2373df7cae36f5d354af",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Definiciones de empresas con dificultades persistentes, recuento de programas bancarios, salarios medianos, resultados y límites de experimentos de renta básica."
+        },
+        {
+          "start": 410939,
+          "end": 428074,
+          "sha256": "620c8989475b932a08cb6562f43bb389cb8c0fcf9c1b7a5c81b46ad9cde17301",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Escenarios frente a pronósticos, alfabetización, esperanza de vida, dimensiones del desarrollo humano y premisas normativas del ensayo."
+        },
+        {
+          "start": 428074,
+          "end": 467322,
+          "sha256": "270d62a421b6aff1fef3ffe2fed84e5377f78423981a9561a2b1ed2520d63480",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Intensidad frente a demanda total, alcance jurídico de acuerdos, efectos de movilidad compartida y condiciones de acceso a servicios."
         }
       ],
       "appendices": {

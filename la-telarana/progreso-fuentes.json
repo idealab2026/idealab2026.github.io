@@ -11871,10 +11871,10 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 733,
+    "committedVerifiedEvents": 744,
     "fromReviewedSource": 126,
     "fromSourceInReview": 511,
-    "fromBibliography": 89,
+    "fromBibliography": 100,
     "publishedInPages": false,
     "eventsBySource": {
       "1": [
@@ -12750,7 +12750,18 @@
         "study-libro-libertad-igualdad-reforma-fiscal-eeuu-2017",
         "study-libro-libertad-igualdad-ley-treuhand-rda",
         "study-libro-libertad-igualdad-eleccion-escolar-suecia-1992",
-        "study-libro-libertad-igualdad-incorporacion-grecia-zona-euro"
+        "study-libro-libertad-igualdad-incorporacion-grecia-zona-euro",
+        "study-libro-libertad-igualdad-ley-creacion-medicare-medicaid",
+        "study-libro-libertad-igualdad-aprobacion-affordable-care-act",
+        "study-libro-libertad-igualdad-anuncio-iniciativa-haven",
+        "study-libro-libertad-igualdad-anuncio-fin-haven",
+        "study-libro-libertad-igualdad-sipri-publicacion-gasto-2016",
+        "study-libro-libertad-igualdad-votacion-suiza-renta-basica",
+        "study-libro-libertad-igualdad-resultados-piloto-renta-basica-finlandia",
+        "study-libro-libertad-igualdad-publicacion-ensayo-poblacion-malthus",
+        "study-libro-libertad-igualdad-publicacion-limites-crecimiento-1972",
+        "study-libro-libertad-igualdad-reorganizacion-ferrocarriles-japon",
+        "study-libro-libertad-igualdad-paris-entrada-vigor-2016"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",

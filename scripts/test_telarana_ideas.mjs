@@ -102,6 +102,14 @@ assert.equal(estoChapters.sections.length,11);
 assert(estoChapters.sections.every(chapter=>chapter.percent===100));
 assert.equal(estoReview.batches.at(-1).end,estoReview.totalUnits);
 assert.equal(Object.keys(estoReview.appendices).length,2);
+const libertad=books.find(book=>book.slug==="libertad-igualdad");
+const libertadReview=progress[libertad.id];
+const libertadChapters=measure(libertad.slug,libertadReview);
+assert.equal(libertadChapters.textCoverage,100);
+assert.equal(libertadChapters.sections.length,13);
+assert(libertadChapters.sections.every(chapter=>chapter.percent===100));
+assert.equal(libertadReview.batches.at(-1).end,libertadReview.totalUnits);
+assert.equal(libertadReview.appendices["capitulo-4"].batches.at(-1).end,57409);
 const hash=x=>typeof x==="string"&&/^[a-f0-9]{64}$/.test(x);
 for(const [id,p] of Object.entries(progress)){
  assert(canonical.has(id),"El progreso de ideas debe pertenecer a una fuente canónica");
