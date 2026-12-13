@@ -51582,6 +51582,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El diálogo vuelve a cuestionar la atribución humana del calentamiento. La ficha conserva el contraste con los estudios de atribución física."
+        },
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18830, 20090)",
+          "characterRange": [
+            18830,
+            20090
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación sitúa el calentamiento actual en un contexto de cambios pasados. Atribuir la tendencia reciente requiere comparar los forzamientos y escalas temporales."
         }
       ],
       "documentaryReferences": [
@@ -52195,6 +52208,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La recomendación final es atender a evidencias que cuestionen las propias conclusiones."
+        },
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [47050, 49480)",
+          "characterRange": [
+            47050,
+            49480
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los interlocutores hablan de buscar explicaciones alternativas de testimonios y examinar qué evidencia resiste una comprobación."
         }
       ]
     },
@@ -56167,6 +56193,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38400, 39820)",
+          "characterRange": [
+            38400,
+            39820
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los interlocutores distinguen reglas de convivencia de problemas que aparecen al concentrarse poder o debilitarse los controles."
         }
       ]
     },
@@ -56237,6 +56276,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56010, 57280)",
+          "characterRange": [
+            56010,
+            57280
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado trata la aceptación de una patente como indicio de tecnología disponible. Para examinarlo primero hay que localizar expediente, jurisdicción y estado."
         }
       ],
       "documentaryReferences": [
@@ -56275,6 +56327,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56010, 57340)",
+          "characterRange": [
+            56010,
+            57340
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio vincula registros de patentes con el funcionamiento de dispositivos. La demostración técnica requiere resultados reproducibles."
         }
       ]
     },
@@ -57402,6 +57467,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [50810, 52765)",
+          "characterRange": [
+            50810,
+            52765
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "En la discusión sobre redes sociales se compara la difusión pública de imágenes, roles y mensajes con el conocimiento directo de la persona."
         }
       ]
     },
@@ -62330,6 +62408,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44260, 45430)",
+          "characterRange": [
+            44260,
+            45430
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Al tratar a Nietzsche, la conversación distingue sus textos de lo que otros pudieron seleccionar, editar o utilizar después."
         }
       ]
     },
@@ -63158,6 +63249,1016 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Consejo de Seguridad de Naciones Unidas · intervención del secretario general del 28 de febrero de 2026",
           "url": "https://digitallibrary.un.org/record/4103823"
+        }
+      ]
+    },
+    {
+      "id": "idea-1359",
+      "title": "Curiosidad y formación para conversar entre disciplinas",
+      "statement": "Miller propone elegir estudios que permitan comprender y discutir problemas con personas de distintos ámbitos. Su experiencia sugiere un objetivo formativo que se puede observar mediante la amplitud de las preguntas y la transferencia de lo aprendido.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3000, 5040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tarea permite evaluar si una formación facilita aprender y conversar fuera del propio campo?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3000, 5040)",
+          "characterRange": [
+            3000,
+            5040
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1360",
+      "title": "Orientación educativa y descubrimiento de capacidades a lo largo de la vida",
+      "statement": "El invitado sostiene que una elección académica temprana puede limitar el descubrimiento de capacidades. El contraste puede seguir cambios de itinerario, acceso a actividades diversas y barreras económicas o institucionales.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5920, 8300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué itinerarios amplían las opciones reales y en qué momentos se registran cambios de intereses o habilidades?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5920, 8300)",
+          "characterRange": [
+            5920,
+            8300
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1361",
+      "title": "Educación artística y desarrollo de la expresión creativa",
+      "statement": "La conversación defiende que la escuela dé espacio a aptitudes artísticas y que distinga tipos de desempeño. Para evaluar el efecto se pueden comparar oportunidades, práctica sostenida y resultados en actividades expresivas similares.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8020, 9230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio medible aporta una oportunidad formativa artística y qué diferencias vienen de la experiencia previa?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8020, 9230)",
+          "characterRange": [
+            8020,
+            9230
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1362",
+      "title": "Mortalidad y formación de explicaciones religiosas",
+      "statement": "Miller vincula las preguntas sobre la muerte con el origen de diversas creencias. Es una interpretación que se puede contrastar con fechas, prácticas funerarias, textos y explicaciones alternativas sobre el papel de la religión.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9480, 11100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hallazgo documenta una idea sobre la muerte y qué vínculo permite proponer con una práctica religiosa determinada?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9480, 11100)",
+          "characterRange": [
+            9480,
+            11100
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1363",
+      "title": "El buen salvaje como hipótesis sobre conducta y contexto",
+      "statement": "El invitado considera que la cooperación humana depende de las condiciones sociales. La comparación con el estado de naturaleza de Rousseau permite distinguir una hipótesis filosófica acerca de la sociedad de una generalización empírica sobre pueblos o periodos concretos.",
+      "kind": "concepto",
+      "domain": "Epistemología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10820, 11970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conducta puede observarse para evaluar la hipótesis y en qué contexto tendría validez la comparación?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10820, 11970)",
+          "characterRange": [
+            10820,
+            11970
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Jean-Jacques Rousseau · Discurso sobre el origen de la desigualdad, edición de dominio público",
+          "url": "https://www.gutenberg.org/cache/epub/11136/pg11136-images.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1364",
+      "title": "Semejanza formal entre instituciones antiguas y modernas",
+      "statement": "Miller ve similitudes entre estructuras de épocas distintas. Para estudiar una continuidad hay que identificar funciones, formas de legitimidad y cadena de transmisión. Configuraciones parecidas también pueden surgir de problemas diferentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12460, 13640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué función se conserva y qué registro establece una continuidad histórica entre las instituciones comparadas?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12460, 13640)",
+          "characterRange": [
+            12460,
+            13640
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1365",
+      "title": "Tradición literaria y prueba arqueológica de un asentamiento",
+      "statement": "En el diálogo sobre la Atlántida, la conversación distingue el interés del relato platónico de la evidencia material necesaria para atribuir un asentamiento a una sociedad histórica. Conviene precisar qué artefacto, estrato o emplazamiento se podría fechar y comparar.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [14400, 15990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hallazgo distinguiría una narración literaria de una descripción histórica del lugar propuesto?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14400, 15990)",
+          "characterRange": [
+            14400,
+            15990
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1366",
+      "title": "Monumentalidad temprana y formas de vida en Anatolia",
+      "statement": "El episodio contrasta Göbekli Tepe con Çatalhöyük. La documentación de la UNESCO sitúa el primero en la transición del Neolítico temprano y describe en Çatalhöyük secuencias de viviendas y representaciones artísticas posteriores. Monumentos, evidencias de residencia y agricultura aportan clases distintas de indicios.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15750, 17290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgo demuestra construcción colectiva, qué prueba ocupación continuada y cuál permite inferir un sistema de subsistencia?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15750, 17290)",
+          "characterRange": [
+            15750,
+            17290
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO e ICOMOS · evaluación de la candidatura de Göbekli Tepe",
+          "url": "https://whc.unesco.org/archive/2018/whc18-42com-inf8B1-en.pdf#page=322"
+        },
+        {
+          "label": "UNESCO · yacimiento neolítico de Çatalhöyük",
+          "url": "https://whc.unesco.org/en/list/1405/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1367",
+      "title": "Motivos de inundación y sincronización de registros regionales",
+      "statement": "La conversación compara relatos de inundaciones y posibles catástrofes. Una semejanza literaria puede orientar la búsqueda. Para atribuir relatos a un mismo fenómeno hacen falta cronologías independientes, contextos de transmisión y depósitos compatibles.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17340, 19090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fechas y qué indicios físicos se solapan para los episodios que se pretende relacionar?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17340, 19090)",
+          "characterRange": [
+            17340,
+            19090
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1368",
+      "title": "Reconexión del mar Negro y contraste de la hipótesis catastrófica",
+      "statement": "Miller utiliza el Bósforo como ejemplo de la hipótesis de una inundación brusca. Una revisión de datos sedimentarios y paleontológicos publicados entre 1997 y 2021 encuentra una reconexión gradual en los registros que examina. Las hipótesis se pueden distinguir por el orden y la duración de los cambios en salinidad.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18230, 19380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué combinación de edades, sedimentos y organismos separa una reconexión prolongada de una irrupción súbita?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18230, 19380)",
+          "characterRange": [
+            18230,
+            19380
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Aksu y Hiscott · revisión paleoceanográfica de la reconexión del mar Negro",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0012825222000447"
+        }
+      ]
+    },
+    {
+      "id": "idea-1369",
+      "title": "Interoperabilidad de recarga y coordinación de inversiones",
+      "statement": "Durante la discusión sobre transición energética, el invitado utiliza cargadores incompatibles para ilustrar un coste de coordinación. El anexo II del reglamento europeo permite verificar las exigencias técnicas de interoperabilidad. La hipótesis de control de patentes requiere documentos separados.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [20880, 21960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué incompatibilidades reduce el estándar y qué efecto se puede medir sobre instalación o uso?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20880, 21960)",
+          "characterRange": [
+            20880,
+            21960
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento (UE) 2023/1804, anexo sobre interoperabilidad",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A32023R1804"
+        }
+      ]
+    },
+    {
+      "id": "idea-1370",
+      "title": "Forzamientos naturales y atribución del calentamiento contemporáneo",
+      "statement": "El episodio reúne vulcanismo, cambios oceánicos y calentamiento global. El IPCC atribuye el calentamiento actual principalmente a las emisiones humanas de gases de efecto invernadero y evalúa por separado la variabilidad y los forzamientos naturales. La explicación de un periodo requiere cantidades y plazos compatibles.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [22150, 23840)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones y pruebas de atribución permiten comparar los efectos de cada forzamiento?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22150, 23840)",
+          "characterRange": [
+            22150,
+            23840
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "IPCC · bases físicas del cambio climático, resumen del sexto informe",
+          "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1371",
+      "title": "Nivel medio del mar y efectos locales de la desglaciación",
+      "statement": "El invitado relaciona la retirada de hielo con cambios costeros y posibles memorias de catástrofes. Las reconstrucciones paleoclimáticas registran una elevación del nivel medio no uniforme en el tiempo. Cada costa requiere comparar cambios locales, cronología y evidencia de ocupación.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23450, 25270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del cambio corresponde al nivel medio y qué parte depende de la evolución de la costa estudiada?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23450, 25270)",
+          "characterRange": [
+            23450,
+            25270
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Lambeck y colaboradores · reconstrucción de nivel del mar y hielo desde el máximo glacial",
+          "url": "https://doi.org/10.1073/pnas.1411762111"
+        }
+      ]
+    },
+    {
+      "id": "idea-1372",
+      "title": "Transmisión oral y variación de un relato entre generaciones",
+      "statement": "Miller propone que los relatos de catástrofes pudieron conservar rasgos y cambiar otros por sucesivas transmisiones. Para estudiar el mecanismo se requieren versiones documentadas, contextos de circulación y una evaluación de qué motivos varían.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [24850, 25725)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elemento es estable y qué cambios aparecen en las versiones con fecha y procedencia conocida?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [24850, 25725)",
+          "characterRange": [
+            24850,
+            25725
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1373",
+      "title": "Conservación diferencial y distribución conocida del arte paleolítico",
+      "statement": "El diálogo observa que las cuevas favorecen la conservación de ciertas representaciones. La UNESCO registra arte paleolítico al aire libre en Côa y Siega Verde. Comparar soportes conservados exige distinguir los lugares donde se produjo el arte de aquellos donde pudo sobrevivir y encontrarse.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [25335, 26840)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencias permiten estimar el efecto del soporte y de la exposición sobre lo que se conserva?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25335, 26840)",
+          "characterRange": [
+            25335,
+            26840
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · arte rupestre paleolítico al aire libre en Côa y Siega Verde",
+          "url": "https://whc.unesco.org/en/decisions/?id_decision=4018"
+        }
+      ]
+    },
+    {
+      "id": "idea-1374",
+      "title": "Figuras híbridas y evidencia necesaria para atribuir un rito",
+      "statement": "El invitado interpreta imágenes humano-animales como indicios de posibles prácticas chamánicas. La iconografía permite describir rasgos, contexto y repeticiones. La función ritual o social requiere indicios adicionales que permitan distinguirla de otras interpretaciones.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [26780, 29110)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos del contexto arqueológico apoyan la hipótesis ritual y qué explicación alternativa sigue siendo compatible?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26780, 29110)",
+          "characterRange": [
+            26780,
+            29110
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1375",
+      "title": "Almacenamiento, reparto y formación de autoridades locales",
+      "statement": "Miller vincula la concentración de población y la necesidad de conservar y distribuir cosechas con el desarrollo de instituciones. El mecanismo requiere indicios de almacenamiento, acceso, decisiones de reparto y atribuciones de quienes administraban los excedentes.",
+      "kind": "tesis",
+      "domain": "Instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29500, 31300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hallazgo permite distinguir un almacén doméstico de una estructura centralizada de reparto?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29500, 31300)",
+          "characterRange": [
+            29500,
+            31300
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1376",
+      "title": "Cambio de culto y traslado de la capital durante el reinado de Akenatón",
+      "statement": "El invitado propone que la reorganización del culto a Atón y la fundación de Ajetatón respondieron a cambios en la relación entre faraón y autoridades religiosas. La cronología y los monumentos documentan decisiones. La motivación exige confrontar inscripciones y explicaciones rivales.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31510, 33800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto se conoce por una inscripción y qué documento ayudaría a contrastar el motivo político propuesto?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31510, 33800)",
+          "characterRange": [
+            31510,
+            33800
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · arte, arquitectura y ciudad en el reinado de Akenatón",
+          "url": "https://www.metmuseum.org/essays/art-architecture-and-the-city-in-the-reign-of-amenhotep-iv-akhenaten-ca-13531336-b-c"
+        }
+      ]
+    },
+    {
+      "id": "idea-1377",
+      "title": "Iconografía de Amarna y límites de la interpretación psicológica",
+      "statement": "La conversación interpreta escenas de la familia real como una forma de humanizar al faraón. Los relieves permiten comparar gestos, posturas, convenciones y contexto. La intención psicológica o política atribuida necesita evidencia adicional.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [32725, 34120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgo del relieve cambia respecto de periodos anteriores y qué fuente permite interpretar su finalidad?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [32725, 34120)",
+          "characterRange": [
+            32725,
+            34120
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · catálogo de un relieve de Amarna",
+          "url": "https://www.metmuseum.org/art/collection/search/544932"
+        }
+      ]
+    },
+    {
+      "id": "idea-1378",
+      "title": "Paralelo entre tradiciones religiosas y prueba de una influencia histórica",
+      "statement": "El episodio compara cultos egipcios, monoteísmos y figuras religiosas humanas. Esas semejanzas pueden generar hipótesis. Una filiación histórica requiere una cronología viable y evidencias de contactos, transmisiones textuales o adopción reconocible de prácticas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33560, 37790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué vía de transmisión documentada permitiría distinguir una influencia histórica de un paralelo temático?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33560, 37790)",
+          "characterRange": [
+            33560,
+            37790
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1379",
+      "title": "Juramento presidencial y objetos usados en la ceremonia",
+      "statement": "La conversación utiliza la Biblia en ceremonias presidenciales como ejemplo de persistencia religiosa. El artículo II de la Constitución de Estados Unidos exige un juramento o afirmación y fija su texto. Las prácticas ceremoniales y el valor que les atribuye cada participante pueden documentarse por separado.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [36505, 37900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se exige en el texto constitucional y qué decisiones corresponden al protocolo de cada ceremonia?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [36505, 37900)",
+          "characterRange": [
+            36505,
+            37900
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Congreso de Estados Unidos · Constitución, artículo II",
+          "url": "https://constitution.congress.gov/static/files/Literal_Print_of_Constitution_MCT_1.9.26.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "idea-1380",
+      "title": "Reglas de convivencia y autoridad que aplica sanciones",
+      "statement": "Los interlocutores discuten la función de normas religiosas en la convivencia y los riesgos de abuso de poder. Para evaluar esos efectos hay que identificar quién interpreta la regla, a quién obliga y qué procedimientos aseguran aplicación y revisión.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38100, 39800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mecanismo permite determinar si una regla se aplica con iguales garantías a quienes tienen posiciones distintas?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38100, 39800)",
+          "characterRange": [
+            38100,
+            39800
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1381",
+      "title": "Mecenazgo, públicos y funciones de la producción artística",
+      "statement": "Miller relaciona la diversificación de mecenas con cambios en los usos del arte. Se puede contrastar la propuesta examinando contratos de encargo, destino de las obras y públicos documentados en cada periodo.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [39720, 41010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones del encargo cambiaron cuando se incorporaron nuevos financiadores?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [39720, 41010)",
+          "characterRange": [
+            39720,
+            41010
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1382",
+      "title": "Indicadores de cambio social y alcance de una generalización histórica",
+      "statement": "La conversación interpreta cambios en el trato a mujeres y menores como una transformación cultural. Para evaluar el progreso importa distinguir derechos escritos, prácticas y resultados por sociedad y periodo. Las conclusiones sobre bienestar necesitan fuentes que reflejen la perspectiva de cada población.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [40700, 44400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicador permite comparar el cambio dentro de un contexto sin extrapolarlo a otras comunidades?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [40700, 44400)",
+          "characterRange": [
+            40700,
+            44400
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1383",
+      "title": "Edición póstuma y atribución de una postura filosófica",
+      "statement": "El diálogo advierte que los escritos de Nietzsche se usaron después con fines ajenos a su contexto inicial. La edición de sus cuadernos como La voluntad de poder muestra por qué se debe distinguir obra publicada por el autor, selección editorial y apropiaciones posteriores.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44260, 45300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué versión reproduce lo que escribió Nietzsche y qué decisiones de orden y selección pertenecen a los editores?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44260, 45300)",
+          "characterRange": [
+            44260,
+            45300
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy · Friedrich Nietzsche y la edición de sus cuadernos",
+          "url": "https://plato.stanford.edu/archives/sum2022/entries/nietzsche/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1384",
+      "title": "Testimonio de un fenómeno anómalo y criterios de identificación",
+      "statement": "Los interlocutores distinguen su disposición a creer de la evidencia sobre observaciones difíciles de identificar. NASA indica que no se ha establecido un origen extraterrestre para estos fenómenos y subraya la necesidad de datos adecuados. El contraste requiere observaciones independientes, medidas y evaluación de hipótesis alternativas.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [46630, 51060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dato verificable distinguiría una hipótesis extraordinaria de errores, fenómenos conocidos o evidencia insuficiente?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [46630, 51060)",
+          "characterRange": [
+            46630,
+            51060
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "NASA · preguntas sobre fenómenos anómalos sin identificar y evidencia disponible",
+          "url": "https://science.nasa.gov/uap/faqs/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1385",
+      "title": "Reconocimiento público, personaje y autoría colectiva de una obra",
+      "statement": "El invitado distingue la visibilidad de un actor del trabajo conjunto de escritura, producción e interpretación. Créditos y procesos de trabajo permiten determinar aportaciones concretas. El reconocimiento de una persona puede distribuirse de forma diferente a las responsabilidades de producción.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [51570, 52860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué personas y funciones quedan documentadas en los créditos y a quién reconoce el público?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [51570, 52860)",
+          "characterRange": [
+            51570,
+            52860
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1386",
+      "title": "Representación de perspectivas ajenas y aprendizaje de empatía",
+      "statement": "Según Miller, interpretar a personajes le ayudó a comprender perspectivas diferentes y a ampliar su empatía. Es un testimonio personal. Para evaluar el alcance de la hipótesis se necesitan resultados comparables en otros participantes, tareas y contextos.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [52760, 54200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conducta observable cambiaría con el ejercicio de representación y cómo se compararía con otras actividades?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [52760, 54200)",
+          "characterRange": [
+            52760,
+            54200
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1387",
+      "title": "Solicitud, concesión de patente y prueba de funcionamiento",
+      "statement": "El invitado usa referencias a patentes como indicio de capacidad tecnológica. La oficina estadounidense distingue etapas de tramitación y normalmente no exige un prototipo físico. La capacidad operativa requiere documentación técnica, resultados de ensayos contrastables y validación independiente.",
+      "kind": "objecion",
+      "domain": "Tecnología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F37",
+        "title": "#108// ¿Crees en el  buen salvaje? El origen del cuento humano  con William Miller.",
+        "author": "William Miller y el presentador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [55310, 57250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué número y estado tiene el expediente y qué prueba reproducible acredita el funcionamiento descrito?",
+      "evidence": [
+        {
+          "sourceId": "F37",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [55310, 57250)",
+          "characterRange": [
+            55310,
+            57250
+          ],
+          "speaker": "William Miller y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina de Patentes de Estados Unidos · trámite y requisitos de una solicitud de patente",
+          "url": "https://www.uspto.gov/patents/basics/apply"
         }
       ]
     }
@@ -83178,6 +84279,267 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El inicio de otra fase muestra la necesidad de fechar el cumplimiento y duración del alto el fuego anterior.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2177",
+      "from": "idea-1359",
+      "to": "idea-1053",
+      "kind": "relaciona",
+      "note": "La adquisición de competencias previas amplía las actividades que una persona puede abordar con autonomía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2178",
+      "from": "idea-1360",
+      "to": "idea-1270",
+      "kind": "relaciona",
+      "note": "Los resultados educativos requieren observar más de una fase de la trayectoria.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2179",
+      "from": "idea-1361",
+      "to": "idea-1360",
+      "kind": "ejemplifica",
+      "note": "Una oferta educativa diversa puede hacer visibles aptitudes que no se observan en un itinerario único.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2180",
+      "from": "idea-1362",
+      "to": "idea-0530",
+      "kind": "ejemplifica",
+      "note": "Una reconstrucción de creencias antiguas se apoya en indicios identificables y en el alcance que permiten.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2181",
+      "from": "idea-1363",
+      "to": "idea-1362",
+      "kind": "relaciona",
+      "note": "Las generalizaciones sobre motivaciones humanas requieren evidencia diferente de un ejemplo narrativo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2182",
+      "from": "idea-1364",
+      "to": "idea-0530",
+      "kind": "precisa",
+      "note": "Una analogía temporal necesita evidencia de su origen y su grado de continuidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2183",
+      "from": "idea-1365",
+      "to": "idea-1364",
+      "kind": "precisa",
+      "note": "La semejanza entre un relato y un lugar requiere una conexión demostrable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2184",
+      "from": "idea-1366",
+      "to": "idea-1365",
+      "kind": "ejemplifica",
+      "note": "Los yacimientos conocidos muestran cómo se justifican distintas afirmaciones arqueológicas mediante evidencias materiales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2185",
+      "from": "idea-1367",
+      "to": "idea-1365",
+      "kind": "precisa",
+      "note": "Un motivo narrativo común requiere datos adicionales para determinar qué acontecimiento lo originó.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2186",
+      "from": "idea-1368",
+      "to": "idea-1367",
+      "kind": "permite_contrastar",
+      "note": "Un episodio regional se comprueba por secuencias físicas antes de asociarlo a un relato común.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2187",
+      "from": "idea-1369",
+      "to": "idea-0977",
+      "kind": "relaciona",
+      "note": "La dependencia de un proveedor puede reducirse si las interfaces admiten alternativas verificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2188",
+      "from": "idea-1370",
+      "to": "idea-1045",
+      "kind": "precisa",
+      "note": "El pasado climático y los mecanismos naturales se estudian con el mismo método de atribución cuantitativa aplicado al calentamiento reciente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2189",
+      "from": "idea-1371",
+      "to": "idea-1368",
+      "kind": "relaciona",
+      "note": "La cronología marina global fija un contexto que debe cotejarse con los registros de cada cuenca.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2190",
+      "from": "idea-1372",
+      "to": "idea-1367",
+      "kind": "precisa",
+      "note": "La transmisión cultural aporta una hipótesis comprobable para la distribución de motivos similares.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2191",
+      "from": "idea-1373",
+      "to": "idea-1366",
+      "kind": "ejemplifica",
+      "note": "La forma del registro material condiciona lo que se puede inferir sobre quienes lo produjeron.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2192",
+      "from": "idea-1374",
+      "to": "idea-1373",
+      "kind": "precisa",
+      "note": "Una imagen conservada permite observar su forma, mientras que su uso debe reconstruirse por otras vías.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2193",
+      "from": "idea-1375",
+      "to": "idea-1366",
+      "kind": "relaciona",
+      "note": "La ocupación estable y la organización de recursos se comprueban con diferentes rasgos arqueológicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2194",
+      "from": "idea-1376",
+      "to": "idea-1375",
+      "kind": "ejemplifica",
+      "note": "Un cambio de organización religiosa puede rastrearse mediante decisiones identificables y condiciones del periodo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2195",
+      "from": "idea-1377",
+      "to": "idea-1376",
+      "kind": "precisa",
+      "note": "Una innovación iconográfica y el objetivo político que se le atribuye se comprueban con pruebas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2196",
+      "from": "idea-1378",
+      "to": "idea-1372",
+      "kind": "relaciona",
+      "note": "Para reconstruir una transmisión cultural se pueden comparar las versiones disponibles y su circulación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2197",
+      "from": "idea-1379",
+      "to": "idea-1162",
+      "kind": "ejemplifica",
+      "note": "Un acto protocolario puede tener un significado público más amplio que sus requisitos formales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2198",
+      "from": "idea-1380",
+      "to": "idea-1168",
+      "kind": "relaciona",
+      "note": "La legitimidad de una institución depende también de sus mecanismos de revisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2199",
+      "from": "idea-1381",
+      "to": "idea-1377",
+      "kind": "relaciona",
+      "note": "La iconografía puede analizarse junto con el propósito y los destinatarios que declara un encargo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2200",
+      "from": "idea-1382",
+      "to": "idea-1204",
+      "kind": "precisa",
+      "note": "La movilidad y la calidad institucional se comprueban mediante resultados situados históricamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2201",
+      "from": "idea-1383",
+      "to": "idea-1335",
+      "kind": "ejemplifica",
+      "note": "La autoría y el uso de un texto se establecen siguiendo aportes y decisiones editoriales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2202",
+      "from": "idea-1384",
+      "to": "idea-1061",
+      "kind": "ejemplifica",
+      "note": "Examinar posibles contrapruebas permite evaluar una interpretación preferida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2203",
+      "from": "idea-1385",
+      "to": "idea-1335",
+      "kind": "relaciona",
+      "note": "La identificación pública de una obra y la distribución de sus contribuciones se verifican por fuentes distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2204",
+      "from": "idea-1386",
+      "to": "idea-1363",
+      "kind": "relaciona",
+      "note": "El intercambio de perspectivas es un mecanismo que se puede estudiar como condición de la cooperación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2205",
+      "from": "idea-1387",
+      "to": "idea-1171",
+      "kind": "precisa",
+      "note": "Un documento de propiedad intelectual y un resultado reproducible respaldan afirmaciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -85460,6 +86822,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 20.732 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. La cronología del vídeo culmina en el 28 de febrero de 2026 y se indica la fecha y el alcance de cada contraste. Sigue pendiente el cotejo audiovisual."
+    },
+    "F37": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "6cdb36519cd79f25197ebdaa5ed2f07a70400163bdccccb9c13dbab7ef82924c",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 57827,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 14500,
+          "sha256": "6c1514c81b6e9940799ef139cb3b1086c34b81a7921e6a9e6245fb65e83fdcc4",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Introducción, educación, creatividad, mortalidad, conducta humana, curiosidad, filosofía de la historia y entrada a la prehistoria."
+        },
+        {
+          "start": 14500,
+          "end": 28500,
+          "sha256": "986373d24a84016839d74d5b82cecacd29662d082d67c693ff1b4148abcf578b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Atlántida, yacimientos anatolios, inundaciones, mar Negro, clima, transición energética, transmisión oral y arte rupestre."
+        },
+        {
+          "start": 28500,
+          "end": 43100,
+          "sha256": "c5e38477a78b1baff5640395fc7cf88fbfe7b72fa582f973c7fada531e9e01ae",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Sedentarismo, almacenamiento, organización religiosa, Egipto, representaciones, comparaciones culturales, mecenazgo y cambios sociales."
+        },
+        {
+          "start": 43100,
+          "end": 57827,
+          "sha256": "05405e03437b92655addaf980b40bc1aef7c1b806a70cc7aa9b37ff7a1d970c2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Convivencia, edición y recepción de textos, identidades, testimonios de fenómenos anómalos, actuación, patentes y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 57.827 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. Las referencias externas permiten precisar qué conclusiones se apoyan en datos arqueológicos, climáticos y documentales. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
