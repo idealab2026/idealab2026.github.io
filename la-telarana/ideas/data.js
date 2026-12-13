@@ -35241,6 +35241,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19840, 23590)",
+          "characterRange": [
+            19840,
+            23590
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista presenta el cine como vía de acceso a figuras históricas y explica cómo completa sus vacíos documentales."
         }
       ],
       "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
@@ -65061,6 +65074,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Vivas propone interpretar la composición y los motivos animales de los geoglifos dentro de su cultura y critica la lectura como pistas."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [54190, 58690)",
+          "characterRange": [
+            54190,
+            58690
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado contempla varios usos de líneas y figuras, entre ellos los recorridos y los posibles vínculos con el agua y fechas del cielo."
         }
       ],
       "documentaryReferences": [
@@ -66150,6 +66176,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La conversación usa la estabilidad de una base ancha para explicar por qué la forma piramidal pudo surgir en contextos distintos."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [45570, 47750)",
+          "characterRange": [
+            45570,
+            47750
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista recurre a la estabilidad de las bases anchas para explicar formas piramidales de origen independiente."
         }
       ]
     },
@@ -67850,6 +67889,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [82520, 84480)",
+          "characterRange": [
+            82520,
+            84480
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas relaciona la exclusiva de The Times con el incentivo de otros periódicos a difundir la supuesta maldición."
         }
       ],
       "documentaryReferences": [
@@ -67888,6 +67940,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [79200, 80300)",
+          "characterRange": [
+            79200,
+            80300
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo plantea muertes y causas físicas alternativas en la leyenda, que requieren definir exposición y comparación antes de juzgar la asociación."
         }
       ],
       "documentaryReferences": [
@@ -68032,6 +68097,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [37170, 38530)",
+          "characterRange": [
+            37170,
+            38530
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se discute la equivalencia geométrica entre la disposición de Guiza y el cinturón de Orión."
         }
       ],
       "documentaryReferences": [
@@ -68551,6 +68629,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31230, 33100)",
+          "characterRange": [
+            31230,
+            33100
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se atribuye al ciclo de crecida y limo fértil una función central en la producción agrícola egipcia."
         }
       ],
       "documentaryReferences": [
@@ -68787,6 +68878,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [73490, 74710)",
+          "characterRange": [
+            73490,
+            74710
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista señala la talla en roca de Abu Simbel y su restricción geométrica."
         }
       ],
       "documentaryReferences": [
@@ -74544,6 +74648,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28550, 29830)",
+          "characterRange": [
+            28550,
+            29830
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación aproxima el talión mesopotámico a la tradición bíblica, comparación que exige establecer una vía de transmisión."
         }
       ],
       "documentaryReferences": [
@@ -74582,6 +74699,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25680, 28020)",
+          "characterRange": [
+            25680,
+            28020
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado compara la adaptación de varias dinastías foráneas a prácticas y títulos egipcios."
         }
       ],
       "documentaryReferences": [
@@ -74742,6 +74872,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33510, 36230)",
+          "characterRange": [
+            33510,
+            36230
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación distingue especialización, organización y potenciales tipos de trabajo forzado sin un censo de constructores."
         }
       ],
       "documentaryReferences": [
@@ -75014,6 +75157,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48050, 49120)",
+          "characterRange": [
+            48050,
+            49120
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La comparación subraya la vía fluvial de los materiales en el caso egipcio."
         }
       ],
       "documentaryReferences": [
@@ -75136,6 +75292,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [39770, 43710)",
+          "characterRange": [
+            39770,
+            43710
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas explica con la latitud la observabilidad de estrellas circumpolares y la conecta con el imaginario funerario."
         }
       ],
       "documentaryReferences": [
@@ -75248,6 +75417,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15150, 17720)",
+          "characterRange": [
+            15150,
+            17720
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación vuelve sobre aval institucional, acreditación y condiciones administrativas de una misión arqueológica."
         }
       ]
     },
@@ -75804,6 +75986,1026 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Cambridge Ancient History · origen del calendario civil y límites de la cronología sotíaca",
           "url": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/chronology/9C8F12AA4AA98BA069D7F298600AA4C8"
+        }
+      ]
+    },
+    {
+      "id": "idea-1677",
+      "title": "Vocación narrada y función de las explicaciones biográficas",
+      "statement": "Vivas combina viajes, referentes cinematográficos y una inclinación que describe como difícil de explicar. El relato registra cómo interpreta su vocación a posteriori.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [720, 4520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aportan los testimonios de distintas épocas para distinguir recuerdos de origen y explicaciones retrospectivas?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [720, 4520)",
+          "characterRange": [
+            720,
+            4520
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1678",
+      "title": "Aventura cultural como forma de curiosidad",
+      "statement": "Vivas propone entender la aventura también como una empresa de aprendizaje y usa el contraste entre viaje, turismo y reto deportivo para formularlo.",
+      "kind": "tesis",
+      "domain": "Patrimonio",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4510, 6540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambian la observación y el aprendizaje con el propósito y la organización del viaje?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4510, 6540)",
+          "characterRange": [
+            4510,
+            6540
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1679",
+      "title": "Patrocinio y decisiones de una expedición divulgativa",
+      "statement": "La entrevista relata cómo una propuesta publicitaria ligada a una película se convirtió en expedición con reporteros. Identificar quién financia y qué producto encarga permite interpretar el alcance del relato resultante.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10100, 12700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromisos del encargo afectaron la elección del lugar, los participantes y la publicación?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10100, 12700)",
+          "characterRange": [
+            10100,
+            12700
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1680",
+      "title": "Capacidad institucional y financiera en permisos de excavación",
+      "statement": "La regulación egipcia contrasta la capacidad científica, técnica y financiera de la entidad solicitante. Los detalles de duración o renovación expuestos por el entrevistado requieren cotejo con las condiciones del permiso concreto.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15150, 17680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué requisitos proceden de la ley y cuáles dependen del proyecto, el sitio y su licencia?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15150, 17680)",
+          "characterRange": [
+            15150,
+            17680
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ley egipcia de protección de antigüedades · requisitos de licencias de misiones arqueológicas",
+          "url": "https://whc.unesco.org/document/138868#page=112"
+        }
+      ]
+    },
+    {
+      "id": "idea-1681",
+      "title": "Conservación programada como objetivo de una misión",
+      "statement": "Reexcavar, documentar o estabilizar un sitio conocido puede ser el objetivo de una campaña. La normativa vincula la intervención de misiones extranjeras con compromisos de conservación y labores complementarias.",
+      "kind": "mecanismo",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17720, 19800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué vestigios conviene estabilizar y qué técnicas actuales permiten recuperar información omitida en campañas anteriores?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17720, 19800)",
+          "characterRange": [
+            17720,
+            19800
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ley egipcia de protección de antigüedades · requisitos de licencias de misiones arqueológicas",
+          "url": "https://whc.unesco.org/document/138868#page=112"
+        }
+      ]
+    },
+    {
+      "id": "idea-1682",
+      "title": "Alianzas de Cleopatra e inferencias sobre motivación íntima",
+      "statement": "Monedas, documentos y decisiones de gobierno permiten estudiar la actuación política de Cleopatra. La reconstrucción de afectos personales necesita testimonios de otra clase y está menos documentada.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [20750, 23550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia sostiene cada alianza y qué parte de sus motivos se apoya en una reconstrucción dramática posterior?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20750, 23550)",
+          "characterRange": [
+            20750,
+            23550
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1683",
+      "title": "Guerra civil romana dentro de la sucesión ptolemaica",
+      "statement": "El relato conecta la disputa por el trono egipcio con la huida de Pompeyo y la llegada de César. Distinguir la cronología de ambos conflictos permite examinar sus efectos recíprocos.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23450, 25650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambian las opciones de la dinastía al pasar de la guerra entre César y Pompeyo a la disputa entre Antonio y Octaviano?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23450, 25650)",
+          "characterRange": [
+            23450,
+            25650
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1684",
+      "title": "Anexión romana y continuidad de prácticas egipcias",
+      "statement": "La transformación de Egipto en provincia modifica su soberanía. Los retratos y ajuares de época romana permiten examinar la continuidad y adaptación de prácticas funerarias por separado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [25680, 28120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas persisten bajo la nueva administración y cuáles cambian según el lugar o el período?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25680, 28120)",
+          "characterRange": [
+            25680,
+            28120
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · retratos de momias en el Egipto romano",
+          "url": "https://www.metmuseum.org/de/press-releases/ancient-faces-mummy-portraits-from-roman-egypt-2000-exhibitions"
+        }
+      ]
+    },
+    {
+      "id": "idea-1685",
+      "title": "Punto de referencia en las denominaciones geográficas",
+      "statement": "Vivas observa que términos como Próximo Oriente toman su sentido de una perspectiva concreta. Explicitar quién nombra y desde dónde ayuda a interpretar los límites de la región descrita.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [28020, 31180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia en una comparación histórica cuando se delimitan cuencas o redes de intercambio antes de usar nombres regionales heredados?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28020, 31180)",
+          "characterRange": [
+            28020,
+            31180
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1686",
+      "title": "Indicadores materiales de desigualdad entre trabajadores",
+      "statement": "Los restos de viviendas, dieta y lesiones de Guiza permiten plantear comparaciones entre grupos de trabajadores si se conocen la muestra y el contexto. Una lesión cicatrizada documenta supervivencia y puede aportar indicios de cuidados.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33460, 36600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se evitan las extrapolaciones a toda la mano de obra a partir de los individuos enterrados y estudiados en un sitio?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33460, 36600)",
+          "characterRange": [
+            33460,
+            36600
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ancient Egypt Research Associates · asentamiento de Heit el-Ghurab",
+          "url": "https://aeraweb.org/projects/lost-city/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1687",
+      "title": "Catálogo de pasajes y alcance de una búsqueda subterránea",
+      "statement": "Los espacios internos documentados se atribuyen a conjuntos concretos. Una conexión entre monumentos requiere una observación reproducible y un trazado con extremos comprobables.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [36430, 37220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué zonas están exploradas con resolución suficiente y cómo se podría verificar la continuidad de un pasaje candidato?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [36430, 37220)",
+          "characterRange": [
+            36430,
+            37220
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1688",
+      "title": "Arquitectura de culto y enterramiento en el Templo de las Inscripciones",
+      "statement": "El conjunto de Palenque integra una cripta y un monumento de superficie. La posición del sarcófago, los restos y los textos mayas permiten identificar su función funeraria dentro de un programa más amplio.",
+      "kind": "concepto",
+      "domain": "Arqueología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [43740, 45600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aporta cada evidencia para interpretar el monumento y las imágenes de la lápida como parte de su contexto maya?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [43740, 45600)",
+          "characterRange": [
+            43740,
+            45600
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "INAH · Templo de las Inscripciones y tumba de Pakal",
+          "url": "https://lugares.inah.gob.mx/es/node/4529"
+        },
+        {
+          "label": "Arqueología Mexicana · motivos glíficos, iconográficos y contexto de la lápida de Pakal",
+          "url": "https://arqueologiamexicana.mx/mexico-antiguo/un-astronauta-en-palenque"
+        }
+      ]
+    },
+    {
+      "id": "idea-1689",
+      "title": "Relieve y acceso ritual a espacios elevados o subterráneos",
+      "statement": "El entrevistado compara montañas, cuevas y edificios escalonados como lugares de acceso ritual. La semejanza abre preguntas sobre prácticas locales, jerarquía y significado en cada tradición.",
+      "kind": "tesis",
+      "domain": "Patrimonio",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44920, 47860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué usos son observables en cada sitio y cuáles dependen de generalizaciones entre religiones?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44920, 47860)",
+          "characterRange": [
+            44920,
+            47860
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1690",
+      "title": "Materiales y redes locales al comparar construcciones monumentales",
+      "statement": "La disponibilidad de piedra o tierra, las canteras y los medios de transporte delimitan el rango de técnicas. La comparación exige comprobar cada obra y su cronología.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [47890, 49470)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medidas y huellas podrían separar una elección de materiales de una limitación de abastecimiento o transporte?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [47890, 49470)",
+          "characterRange": [
+            47890,
+            49470
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1691",
+      "title": "Deposición, conducta inferida y finalidad de una huella",
+      "statement": "El entrevistado usa unas colillas para ilustrar el paso de un objeto visible a la inferencia de una actividad. También cabe que el objeto haya sido trasladado, y explicar el propósito exige evidencia adicional.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [50060, 52060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué procesos deposicionales, fechas y observaciones independientes vinculan la huella con la actividad propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [50060, 52060)",
+          "characterRange": [
+            50060,
+            52060
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1692",
+      "title": "Proyección tecnológica contemporánea sobre los geoglifos",
+      "statement": "Vivas muestra cómo la lectura de los geoglifos como pistas proyecta imaginarios de la aviación moderna. Los rasgos de un diseño deben evaluarse primero con datos de su contexto arqueológico.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [52110, 54390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué predicciones específicas haría esa analogía sobre los diseños y qué muestran las observaciones publicadas?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [52110, 54390)",
+          "characterRange": [
+            52110,
+            54390
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · líneas y geoglifos de Nasca y Palpa",
+          "url": "https://whc.unesco.org/en/list/700/"
+        },
+        {
+          "label": "Sakai y colaboradores · prospección y clasificación de geoglifos figurativos de Nasca",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1693",
+      "title": "Hipótesis de agua y cielo por clases de trazado en Nasca",
+      "statement": "El entrevistado propone relaciones con agua, astronomía o prácticas ceremoniales. Cada hipótesis necesita un inventario fechado, un modelo espacial y comparaciones que contemplen coincidencias y superposiciones.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [54390, 56170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proporción de cada clase se asocia a elementos hídricos, posiciones celestes o rutas a partir de un criterio especificado de antemano?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [54390, 56170)",
+          "characterRange": [
+            54390,
+            56170
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · líneas y geoglifos de Nasca y Palpa",
+          "url": "https://whc.unesco.org/en/list/700/"
+        },
+        {
+          "label": "Sakai y colaboradores · prospección y clasificación de geoglifos figurativos de Nasca",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1694",
+      "title": "Cahuachi como centro ceremonial y límites de la hipótesis urbana",
+      "statement": "Las excavaciones aportan indicios de un centro ceremonial con escasa ocupación doméstica densa y permanente. La asociación con recorridos de la pampa debe someterse a concordancia espacial y cronológica.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [54820, 55880)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué áreas de Cahuachi se utilizaron para residencia, ceremonias o visitas periódicas y en qué fechas?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [54820, 55880)",
+          "characterRange": [
+            54820,
+            55880
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Helaine Silverman · identificación arqueológica de Cahuachi como centro de peregrinación",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/00438243.1994.9980257"
+        },
+        {
+          "label": "Sakai y colaboradores · prospección y clasificación de geoglifos figurativos de Nasca",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1695",
+      "title": "Geoglifo continuo como posible recorrido ceremonial",
+      "statement": "La continuidad de una figura puede permitir recorrerla a pie. El uso ritual es una interpretación cuya fuerza aumenta si se documentan accesos, desgaste, secuencias y asociación con rutas contemporáneas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [57910, 58730)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Se conectan los extremos con pasos, senderos o zonas ceremoniales fechados en el mismo período?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [57910, 58730)",
+          "characterRange": [
+            57910,
+            58730
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Sakai y colaboradores · prospección y clasificación de geoglifos figurativos de Nasca",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/"
+        },
+        {
+          "label": "Helaine Silverman · identificación arqueológica de Cahuachi como centro de peregrinación",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/00438243.1994.9980257"
+        }
+      ]
+    },
+    {
+      "id": "idea-1696",
+      "title": "Pertenencia y coste de comprobar un relato de misterio",
+      "statement": "Vivas atribuye parte del atractivo del misterio a la facilidad de consumo, la emoción y la pertenencia que promete el relato. Esa explicación puede contrastarse con conducta de audiencias y disponibilidad de alternativas.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [58680, 61260)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pesa más para distintos públicos, el formato, la identidad compartida o la posibilidad de consultar evidencias?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [58680, 61260)",
+          "characterRange": [
+            58680,
+            61260
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1697",
+      "title": "Oferta divulgativa y formación de la demanda de misterio",
+      "statement": "El entrevistado plantea que una oferta sostenida puede formar hábitos de consumo. Distinguir preferencia de exposición exige comparar mercados, franjas y públicos con acceso diverso a divulgación cultural.",
+      "kind": "tesis",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [61880, 65060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambian elección y retención cuando el mismo público dispone de formatos arqueológicos y de misterio con alcance comparable?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [61880, 65060)",
+          "characterRange": [
+            61880,
+            65060
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1698",
+      "title": "Registro original y atribución de la señal Wow!",
+      "statement": "El registro del Big Ear está fechado el 15 de agosto de 1977, frente a la evocación aproximada de la entrevista. La detección confirma un episodio de radioastronomía con un origen sin atribución confirmada.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [65170, 66570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aportan la impresión original, la configuración instrumental y los intentos de repetición para distinguir posibles orígenes?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [65170, 66570)",
+          "characterRange": [
+            65170,
+            66570
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ohio History Connection · registro original de la señal Wow!",
+          "url": "https://www.ohiomemory.org/cdm/singleitem/id/5816/collection/p267401coll32"
+        },
+        {
+          "label": "Ohio State University Radio Observatory · archivo de observaciones de la señal Wow!",
+          "url": "https://www.bigear.org/wow.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-1699",
+      "title": "Emisión de 1938 y magnitud del pánico atribuido",
+      "statement": "La dramatización de Orson Welles fue el 30 de octubre de 1938. La Biblioteca del Congreso describe cómo las crónicas sensacionalistas popularizaron la imagen posterior de pánico generalizado.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [66590, 67890)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué distinguen las crónicas contemporáneas, los estudios de audiencia y las memorias posteriores sobre su alcance?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [66590, 67890)",
+          "characterRange": [
+            66590,
+            67890
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Library of Congress · recepción y cobertura de La guerra de los mundos",
+          "url": "https://blogs.loc.gov/loc/2016/10/lcm-page-from-the-past-war-of-the-worlds/"
+        },
+        {
+          "label": "National Recording Registry · La guerra de los mundos, 30 de octubre de 1938",
+          "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/TheWaroftheWorlds.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1700",
+      "title": "Cambio de convenciones de aventura entre épocas representadas",
+      "statement": "Vivas interpreta el giro hacia platillos y terror cósmico en la cuarta película de Indiana Jones como alusión al cine de los años cincuenta y a su ambiente cultural. La filiación se puede estudiar mediante comparaciones de obras y materiales de producción.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [68030, 73080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué alusiones están confirmadas por los realizadores y cuáles derivan de una lectura comparada de motivos?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [68030, 73080)",
+          "characterRange": [
+            68030,
+            73080
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1701",
+      "title": "Talla en roca y control de un eje luminoso",
+      "statement": "El templo mayor de Abu Simbel dirige luz al santuario. Su talla en roca restringe las correcciones geométricas y el traslado moderno proporciona documentación para estudiar cómo se conservó el efecto.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [73580, 74600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten comparar el eje y las fechas observadas antes y después de la reubicación?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [73580, 74600)",
+          "characterRange": [
+            73580,
+            74600
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · orientación de Abu Simbel",
+          "url": "https://egymonuments.gov.eg/archaeological-sites/abu-simbel/"
+        },
+        {
+          "label": "UNESCO · campaña internacional para el rescate de Abu Simbel",
+          "url": "https://whc.unesco.org/en/activities/1296/"
+        },
+        {
+          "label": "UNESCO · cronología de la campaña de salvamento de los monumentos nubios",
+          "url": "https://whc.unesco.org/document/6878#page=2"
+        }
+      ]
+    },
+    {
+      "id": "idea-1702",
+      "title": "Arquitectura excavada y tradiciones locales de Lalibela",
+      "statement": "Las iglesias monolíticas de Lalibela muestran que la talla en roca aparece en contextos religiosos y constructivos distintos. UNESCO documenta influencias aksumitas y foráneas en sus rasgos arquitectónicos.",
+      "kind": "concepto",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [74620, 75770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos se explican por tradiciones locales y qué conexiones están respaldadas por estudios de arquitectura?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [74620, 75770)",
+          "characterRange": [
+            74620,
+            75770
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · iglesias excavadas en roca de Lalibela",
+          "url": "https://whc.unesco.org/en/list/18/"
+        },
+        {
+          "label": "UNESCO · informe de misión sobre Lalibela y sus influencias estilísticas",
+          "url": "https://whc.unesco.org/document/169702#page=9"
+        }
+      ]
+    },
+    {
+      "id": "idea-1703",
+      "title": "Relato de viaje y explicación especializada del patrimonio",
+      "statement": "Vivas describe su libro como una combinación de experiencias personales y explicación académica para viajeros. Cada componente tiene un alcance testimonial y distintas necesidades de verificación.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [76820, 79590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo atribuir una anécdota, una reconstrucción de historia y una observación directa dentro de un mismo relato?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [76820, 79590)",
+          "characterRange": [
+            76820,
+            79590
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1704",
+      "title": "Estado arqueológico y cláusulas de reparto en una excavación",
+      "statement": "La entrevista atribuye consecuencias económicas a la calificación de la tumba de Tutankamón. La reconstrucción exige cotejar la concesión aplicable, su interpretación administrativa y el inventario de alteraciones en el hallazgo.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F47",
+        "title": "MCL #36 - Tito Vivas | Las pirámides | Abu Simbel | Líneas de Nazca | Cleopatra | Realidad vs Mitos",
+        "author": "Tito Vivas y MCL",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [80200, 83160)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué formulación consta en la documentación contractual y qué decisiones siguieron a la disputa sobre los objetos?",
+      "evidence": [
+        {
+          "sourceId": "F47",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80200, 83160)",
+          "characterRange": [
+            80200,
+            83160
+          ],
+          "speaker": "Tito Vivas y MCL",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Oxford, Griffith Institute · archivo y materiales sobre el descubrimiento de Tutankamón",
+          "url": "https://www.griffith.ox.ac.uk/learning/learn/discovering-tutankhamun-education-resources.pdf#page=14"
         }
       ]
     }
@@ -98686,6 +99888,258 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El periodo solar común y la apariencia del cielo a una latitud son magnitudes diferentes.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2495",
+      "from": "idea-1677",
+      "to": "idea-0538",
+      "kind": "relaciona",
+      "note": "La circulación de una ficción puede dejar una huella biográfica distinta de su fidelidad histórica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2496",
+      "from": "idea-1678",
+      "to": "idea-1677",
+      "kind": "relaciona",
+      "note": "Ambas ideas abordan la curiosidad como motivación del trabajo de campo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2497",
+      "from": "idea-1679",
+      "to": "idea-1678",
+      "kind": "matiza",
+      "note": "El propósito cultural puede coexistir con un encargo promocional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2498",
+      "from": "idea-1680",
+      "to": "idea-1661",
+      "kind": "precisa",
+      "note": "La autorización tiene alcance material, temporal e institucional comprobable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2499",
+      "from": "idea-1681",
+      "to": "idea-1680",
+      "kind": "ejemplifica",
+      "note": "Una licencia puede abarcar conservación y registro además de excavación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2500",
+      "from": "idea-1682",
+      "to": "idea-1608",
+      "kind": "precisa",
+      "note": "La atribución de motivos exige evaluar procedencia y género de las fuentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2501",
+      "from": "idea-1683",
+      "to": "idea-1682",
+      "kind": "presupone",
+      "note": "El contexto de guerra y sucesión delimita qué alianzas podían sostener el gobierno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2502",
+      "from": "idea-1684",
+      "to": "idea-1644",
+      "kind": "matiza",
+      "note": "La continuidad cultural requiere pruebas específicas incluso ante cambios profundos de régimen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2503",
+      "from": "idea-1685",
+      "to": "idea-1684",
+      "kind": "relaciona",
+      "note": "El mismo territorio admite delimitaciones políticas y geográficas distintas a lo largo del tiempo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2504",
+      "from": "idea-1686",
+      "to": "idea-1412",
+      "kind": "precisa",
+      "note": "Las estimaciones sociales dependen de la representatividad de los restos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2505",
+      "from": "idea-1687",
+      "to": "idea-1432",
+      "kind": "relaciona",
+      "note": "Las reconstrucciones de un recorrido requieren localizar sus segmentos en el terreno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2506",
+      "from": "idea-1688",
+      "to": "idea-1429",
+      "kind": "matiza",
+      "note": "Una forma conocida puede albergar usos que dependen del programa particular de cada edificio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2507",
+      "from": "idea-1689",
+      "to": "idea-1429",
+      "kind": "relaciona",
+      "note": "La analogía formal puede generar hipótesis examinables caso por caso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2508",
+      "from": "idea-1690",
+      "to": "idea-1411",
+      "kind": "permite_contrastar",
+      "note": "Un itinerario documentado ofrece una comparación con entornos de logística diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2509",
+      "from": "idea-1691",
+      "to": "idea-1686",
+      "kind": "relaciona",
+      "note": "La interpretación social de los restos presupone examinar cómo se formó la muestra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2510",
+      "from": "idea-1692",
+      "to": "idea-1404",
+      "kind": "permite_contrastar",
+      "note": "La clasificación y distribución de figuras permiten contrastar interpretaciones generales del sitio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2511",
+      "from": "idea-1693",
+      "to": "idea-1404",
+      "kind": "precisa",
+      "note": "La clasificación distingue hipótesis por rasgos, fechas y relaciones espaciales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2512",
+      "from": "idea-1694",
+      "to": "idea-1693",
+      "kind": "matiza",
+      "note": "La identificación del centro y la función de caminos concretos exigen evidencias distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2513",
+      "from": "idea-1695",
+      "to": "idea-1694",
+      "kind": "relaciona",
+      "note": "Las redes de peregrinación ofrecen un marco arqueológico para evaluar la accesibilidad de los trazados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2514",
+      "from": "idea-1696",
+      "to": "idea-1692",
+      "kind": "relaciona",
+      "note": "Las analogías familiares y la promesa de acceso privilegiado pueden reforzar una misma historia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2515",
+      "from": "idea-1697",
+      "to": "idea-1696",
+      "kind": "matiza",
+      "note": "Las condiciones de distribución pueden contribuir además de las motivaciones personales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2516",
+      "from": "idea-1698",
+      "to": "idea-1691",
+      "kind": "ejemplifica",
+      "note": "Un registro positivo deja abierta su explicación causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2517",
+      "from": "idea-1699",
+      "to": "idea-1696",
+      "kind": "permite_contrastar",
+      "note": "La prensa participa en la construcción del relato que después sirve de evidencia aparente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2518",
+      "from": "idea-1700",
+      "to": "idea-0586",
+      "kind": "relaciona",
+      "note": "Una ficción puede recuperar convenciones de su época representada con fines dramáticos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2519",
+      "from": "idea-1701",
+      "to": "idea-1480",
+      "kind": "precisa",
+      "note": "La iluminación se observa, mientras su propósito y sus cambios requieren documentación separada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2520",
+      "from": "idea-1702",
+      "to": "idea-1701",
+      "kind": "relaciona",
+      "note": "Compartir el soporte de roca sirve para comparar técnicas sin presuponer parentesco histórico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2521",
+      "from": "idea-1703",
+      "to": "idea-1678",
+      "kind": "ejemplifica",
+      "note": "El viaje con propósito cultural puede dar lugar a una forma de mediación escrita.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2522",
+      "from": "idea-1704",
+      "to": "idea-1680",
+      "kind": "permite_contrastar",
+      "note": "La distinción entre estado material y alcance de la licencia aparece en regímenes históricos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -101710,6 +103164,68 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 172.600 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan afirmaciones concretas mediante documentos y estudios identificables. Sigue pendiente el cotejo audiovisual."
+    },
+    "F47": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "3bc0f47051819736895fea0aa71061b43e0bf765a7c93c0293f673bfc29737e8",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 85732,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 14500,
+          "sha256": "1b239789a9de4964317a52366d6040d5bd92ff3fd8ab28517e4a2ed36b10c21e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Vocación, cine, aventura cultural, experiencia de campo y patrocinio de expediciones."
+        },
+        {
+          "start": 14500,
+          "end": 28900,
+          "sha256": "a70d4c015bcf07d7a75f021bf93a93aea0f07f51fbd514cddcf1d8d7a8b8fa44",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Permisos, solvencia, conservación en Egipto, Cleopatra, conflictos romanos y continuidad cultural."
+        },
+        {
+          "start": 28900,
+          "end": 43300,
+          "sha256": "bb4ad7ecb3caae0941ecc83f99a3809e0e689fc4c279cd8d963db9bff6671b09",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Herencias culturales, denominaciones geográficas, crecidas, trabajo en Guiza y arqueoastronomía."
+        },
+        {
+          "start": 43300,
+          "end": 57400,
+          "sha256": "105fcbd80e062ec85273f3f5725928f28dd691f2f4b7d6cfbee85894404f6e59",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Palenque, comparación de arquitectura monumental, evidencia, Nasca y Cahuachi."
+        },
+        {
+          "start": 57400,
+          "end": 71500,
+          "sha256": "a16e303d6edb28ff5d38641a0f3a915a43fe9e93abbbc6f248cb55e4a45219c5",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Recorridos rituales, difusión de relatos de misterio, señal Wow!, recepción radiofónica y contexto de la ficción."
+        },
+        {
+          "start": 71500,
+          "end": 85732,
+          "sha256": "1a8bbdc8a7f0aa6a326a1be5e0dba3f390e3d4a90c37eb78222b1e996c8e2b96",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Abu Simbel, Lalibela, literatura de viajes, disputa por el hallazgo de Tutankamón, exclusiva y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 85.732 caracteres UTF-16 del archivo de subtítulos recuperados sin minutaje. Las referencias complementarias contrastan aspectos identificables. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
