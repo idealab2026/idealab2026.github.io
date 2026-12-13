@@ -108,7 +108,11 @@ const firstBatch={...sapiens.canonicalDriveReview,batches:sapiens.canonicalDrive
 assert.equal(chapters.measure(sapiens.slug,firstBatch).sections[1].percent,0);
 assert.equal(chapters.measure(sapiens.slug,{...firstBatch,sha256:"different edition"}),null);
 const esto=books.find(book=>book.slug==="esto-no-existe");
-assert.deepEqual(Array.from(esto.progress.sections.slice(0,3),chapter=>chapter.percent),[100,100,100]);
+assert.equal(esto.progress.sections.length,11);
+assert.equal(esto.progress.textCoverage,100);
+assert(esto.progress.sections.every(chapter=>chapter.percent===100));
+assert.equal(esto.canonicalDriveReview.batches.at(-1).end,esto.canonicalDriveReview.totalUnits);
+assert.equal(Object.keys(esto.canonicalDriveReview.appendices).length,2);
 assert.equal(esto.progress.sections[1].total,74801,"El arranque duplicado de la parte II se cuenta en el TXT principal");
 assert.equal(books.reduce((count,book)=>count+book.progress.supplementalSections,0),1);
 const booksBody=new Elem("tbody");

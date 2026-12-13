@@ -162,7 +162,7 @@
    ["II. La ley que lo cambió todo · Parte II", 122897, 171184],
    ["III. Lo que no existe", 171212, 259958],
    ["IV. La denuncia como un arma · Parte I", 260003, 340164],
-   ["IV. La denuncia como un arma · Parte II", 340210, 435239],
+   ["IV. La denuncia como un arma · Parte II", 344405, 435239],
    ["V. Los hijos · Parte I", 435268, 517049],
    ["V. Los hijos · Parte II", 517079, 585975],
    ["VI. La reacción", 585997, 629729]

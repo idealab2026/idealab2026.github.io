@@ -94,6 +94,14 @@ assert(ideasChapters.sections.every(chapter=>chapter.percent===100));
 assert.equal(progress[sapiens.id].batches.length,21);
 assert.equal(progress[sapiens.id].batches.at(-1).end,progress[sapiens.id].totalUnits);
 assert(measure(sapiens.slug,{...progress[sapiens.id],batches:progress[sapiens.id].batches.slice(0,1)}).textCoverage<sapiens.progress.textCoverage);
+const esto=books.find(book=>book.slug==="esto-no-existe");
+const estoReview=progress[esto.id];
+const estoChapters=measure(esto.slug,estoReview);
+assert.equal(estoChapters.textCoverage,100);
+assert.equal(estoChapters.sections.length,11);
+assert(estoChapters.sections.every(chapter=>chapter.percent===100));
+assert.equal(estoReview.batches.at(-1).end,estoReview.totalUnits);
+assert.equal(Object.keys(estoReview.appendices).length,2);
 const hash=x=>typeof x==="string"&&/^[a-f0-9]{64}$/.test(x);
 for(const [id,p] of Object.entries(progress)){
  assert(canonical.has(id),"El progreso de ideas debe pertenecer a una fuente canónica");
