@@ -52221,6 +52221,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Los interlocutores hablan de buscar explicaciones alternativas de testimonios y examinar qué evidencia resiste una comprobación."
+        },
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [64700, 67610)",
+          "characterRange": [
+            64700,
+            67610
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los participantes discuten el sesgo de confirmación, cómo escoger ejemplos comparables y qué revisión podría corregir una interpretación."
         }
       ]
     },
@@ -63479,6 +63492,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [151690, 154405)",
+          "characterRange": [
+            151690,
+            154405
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se discute qué clase de evidencia permite pasar de una lectura de Platón a la identificación de una sociedad y un lugar."
         }
       ]
     },
@@ -63511,6 +63537,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [139400, 143150)",
+          "characterRange": [
+            139400,
+            143150
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los participantes vuelven a comparar las cronologías de Göbekli Tepe y Çatalhöyük y discuten qué parte del modelo de transición se revisó."
         }
       ],
       "documentaryReferences": [
@@ -63553,6 +63592,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [168430, 171035)",
+          "characterRange": [
+            168430,
+            171035
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El debate compara narraciones sobre inundaciones y discute si cumplen la misma función en tradiciones distintas."
         }
       ]
     },
@@ -63699,6 +63751,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [157070, 159610)",
+          "characterRange": [
+            157070,
+            159610
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los interlocutores relacionan la desglaciación con cambios en costas que podrían modificar el lugar donde buscar vestigios."
         }
       ],
       "documentaryReferences": [
@@ -63807,6 +63872,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [53390, 56330)",
+          "characterRange": [
+            53390,
+            56330
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas plantea explicaciones simbólicas y contextuales para figuras que otros participantes comparan con artefactos modernos."
         }
       ]
     },
@@ -63947,6 +64025,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [68100, 70900)",
+          "characterRange": [
+            68100,
+            70900
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El debate reúne motivos recurrentes como serpientes y formas geométricas. Su repetición requiere separar repertorio, difusión e interpretación."
         }
       ]
     },
@@ -64151,6 +64242,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [195000, 199350)",
+          "characterRange": [
+            195000,
+            199350
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "En el cierre se contrasta la posibilidad de vida extraterrestre con la evidencia necesaria para atribuir un contacto histórico."
         }
       ],
       "documentaryReferences": [
@@ -64253,12 +64357,1475 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [184150, 186890)",
+          "characterRange": [
+            184150,
+            186890
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "En la discusión sobre tecnología de detección se distingue la posibilidad de registrarla de publicar y reproducir datos y funcionamiento."
         }
       ],
       "documentaryReferences": [
         {
           "label": "Oficina de Patentes de Estados Unidos · trámite y requisitos de una solicitud de patente",
           "url": "https://www.uspto.gov/patents/basics/apply"
+        }
+      ]
+    },
+    {
+      "id": "idea-1388",
+      "title": "Pregunta abierta y carga probatoria de una explicación alternativa",
+      "statement": "Vivas distingue entre un aspecto de la historia aún sin explicación y la afirmación de que una causa extraordinaria lo produjo. La segunda necesita indicios propios que permitan compararla con alternativas.",
+      "kind": "concepto",
+      "domain": "Epistemología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5040, 7180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué predicción exclusiva de la explicación alternativa podría ponerse a prueba?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5040, 7180)",
+          "characterRange": [
+            5040,
+            7180
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1389",
+      "title": "Categoría explicativa y condiciones para someterla a prueba",
+      "statement": "Sánchez-Oro usa ejemplos hipotéticos para mostrar el problema de cubrir una laguna con categorías que cambian de definición. Para contrastarlas hay que fijar a qué se refiere la categoría y qué indicio se esperaría si fuera verdadera.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9660, 12010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observación descartaría la explicación bajo una definición fija?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9660, 12010)",
+          "characterRange": [
+            9660,
+            12010
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1390",
+      "title": "Eje solar de Stonehenge y alcance de la interpretación del monumento",
+      "statement": "Iván usa Stonehenge como indicio de conocimiento de los ciclos solares. English Heritage documenta el eje de los solsticios y analiza cómo lo señalan varios elementos del conjunto. Inferir qué ceremonias se celebraban exige además contexto arqueológico.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12720, 14370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué componentes comparten el eje y qué interpretación exige evidencia contextual adicional?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12720, 14370)",
+          "characterRange": [
+            12720,
+            14370
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "English Heritage · orientación solar de Stonehenge y su entorno",
+          "url": "https://production.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1391",
+      "title": "Curiosidad por el misterio como vía de entrada a la investigación",
+      "statement": "Los participantes describen cómo ciertas obras de divulgación despertaron su interés por la historia o la arqueoastronomía. El origen de la pregunta informa sobre la trayectoria del investigador. La respuesta se evalúa por las fuentes y métodos que la respaldan.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15050, 18180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio se observa entre la forma de formular la primera pregunta y la investigación que produjo después?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15050, 18180)",
+          "characterRange": [
+            15050,
+            18180
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1392",
+      "title": "Calendarios de observación y explicaciones rituales del cielo",
+      "statement": "Vivas vincula el seguimiento de ciclos celestes con necesidades de subsistencia y con su interpretación religiosa. El vínculo puede contrastarse por calendario, contexto agrícola, textos y orientaciones verificadas para cada sociedad.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18480, 21720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elemento vincula una práctica de observación con el calendario de un lugar y con qué finalidad se asocia?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18480, 21720)",
+          "characterRange": [
+            18480,
+            21720
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1393",
+      "title": "Hecho celeste, transmisión escrita y apropiación política de un relato",
+      "statement": "Sánchez-Oro plantea que una observación natural podría inspirar una historia cuya forma posterior responda a fines religiosos o políticos. Para examinarlo conviene distinguir fechas de la observación alegada, primeras versiones y usos documentados del relato.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [22610, 24640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuente fecha el hecho observado y en qué versión aparece por primera vez la interpretación política?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22610, 24640)",
+          "characterRange": [
+            22610,
+            24640
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1394",
+      "title": "Enoc y diferencias entre una mención temprana y su desarrollo posterior",
+      "statement": "Sánchez-Oro diferencia la mención temprana de Enoc de elaboraciones apocalípticas posteriores. Interpretar al personaje requiere identificar qué texto, versión y contexto se está utilizando antes de formular una explicación moderna.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23780, 25920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué versión aparece el episodio que se quiere explicar y qué rasgos se incorporaron solo más tarde?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23780, 25920)",
+          "characterRange": [
+            23780,
+            25920
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1395",
+      "title": "Reconstrucciones técnicas incompatibles a partir de un mismo texto",
+      "statement": "El diálogo compara modelos de artefactos elaborados a partir de descripciones antiguas de carros o seres celestes. Si lectores competentes derivan diseños distintos, el parecido con una máquina necesita corroboración mediante contexto textual y evidencia material.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [25800, 27600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dato del texto seleccionaría un diseño entre los posibles y qué vestigio lo corroboraría de forma independiente?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25800, 27600)",
+          "characterRange": [
+            25800,
+            27600
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1396",
+      "title": "Antigüedad de la especie y límites cronológicos de su registro",
+      "statement": "Miller señala la distancia entre la existencia de Homo sapiens y las épocas con registros más abundantes. El debate requiere distinguir fósiles, conjuntos arqueológicos, arquitectura, tradiciones orales y escritura. Cada clase de registro tiene una cobertura y una cronología propias.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [28610, 30950)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué clase de registro sustenta la fecha afirmada y qué tipo de actividad permite documentar?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28610, 30950)",
+          "characterRange": [
+            28610,
+            30950
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1397",
+      "title": "Experiencia subjetiva y atribución de una fuente de información",
+      "statement": "Miller propone que ciertas experiencias subjetivas podrían interpretarse como contacto con una inteligencia autónoma. Los interlocutores discuten explicaciones internas y culturales. Para decidir entre ellas harían falta observaciones verificables independientemente del relato.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31270, 35500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado comprobaría la adquisición de información que la persona no podía conocer por otras vías?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31270, 35500)",
+          "characterRange": [
+            31270,
+            35500
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1398",
+      "title": "Autoridad ritual y legitimación del poder político",
+      "statement": "Vivas plantea que un acceso ritual considerado privilegiado puede utilizarse para legitimar jerarquías. El patrón se puede estudiar en sociedades concretas mediante textos, prácticas de sucesión, cargos y excepciones al modelo.",
+      "kind": "tesis",
+      "domain": "Instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [37310, 40470)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento o contexto material relaciona una práctica ritual con la legitimidad política en ese caso?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [37310, 40470)",
+          "characterRange": [
+            37310,
+            40470
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1399",
+      "title": "Marcos espaciales aprendidos y comparación entre comunidades",
+      "statement": "Sánchez-Oro usa la orientación por puntos cardinales para ilustrar diferencias en cómo se organiza el espacio. El trabajo en Pormpuraaw aporta comparaciones en tareas definidas. La extensión del resultado a otras personas o capacidades depende del diseño y las muestras.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [42850, 44410)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tarea distingue un marco de referencia absoluto de uno relativo y qué resultados se pueden reproducir?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [42850, 44410)",
+          "characterRange": [
+            42850,
+            44410
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Boroditsky y Gaby · marcos espaciales absolutos en tareas con participantes de Pormpuraaw",
+          "url": "https://doi.org/10.1177/0956797610386621"
+        }
+      ]
+    },
+    {
+      "id": "idea-1400",
+      "title": "Lectura retroactiva del arte rupestre con repertorios visuales modernos",
+      "statement": "El debate compara figuras de Tassili y otros sitios con imágenes actuales de astronautas. La UNESCO describe fases y repertorios diferentes en Tassili. Para evaluar identificaciones conviene estudiar contexto, datación y motivos vecinos, y fechar también cuándo surgió la lectura moderna.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [53560, 57270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos se repiten en la misma fase y cuándo empezó a circular la denominación moderna?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [53560, 57270)",
+          "characterRange": [
+            53560,
+            57270
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · fases y motivos del arte rupestre de Tassili n’Ajjer",
+          "url": "https://whc.unesco.org/en/list/179"
+        }
+      ]
+    },
+    {
+      "id": "idea-1401",
+      "title": "Asociación temporal de señales en placas y prueba de un mecanismo",
+      "statement": "Los participantes discuten puntos luminosos registrados en fotografías astronómicas históricas y una relación temporal propuesta con otros sucesos. Para contrastarla hay que separar características de las placas, cobertura, sesgo de selección, artefactos y explicaciones físicas compatibles.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [57640, 60840)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué control permitiría reproducir el patrón y determinar si aparece en placas ajenas a las fechas elegidas?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [57640, 60840)",
+          "characterRange": [
+            57640,
+            60840
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1402",
+      "title": "Convenciones de la época de un artista al representar un hecho anterior",
+      "statement": "Sánchez-Oro usa una pintura de la matanza de los inocentes para ilustrar cómo un artista puede representar el pasado con vestuario y arquitectura de su propio presente. El ejemplo diferencia lo visible en la obra de lo que permite reconstruir de la época representada.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [60980, 65310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué objetos proceden del contexto del artista y cuáles están respaldados por testimonios de la época del relato?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [60980, 65310)",
+          "characterRange": [
+            60980,
+            65310
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1403",
+      "title": "Catálogo completo de motivos y selección de ejemplos arqueológicos",
+      "statement": "El debate contrapone figuras llamativas con inventarios más amplios y propone examinar también los sesgos de la arqueología. La frecuencia de un motivo se estima con criterios de codificación, universo de referencia y contraste entre analistas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [65440, 72140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proporción se obtiene en el catálogo completo si otros analistas aplican la misma regla de clasificación?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [65440, 72140)",
+          "characterRange": [
+            65440,
+            72140
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · fases y motivos del arte rupestre de Tassili n’Ajjer",
+          "url": "https://whc.unesco.org/en/list/179"
+        }
+      ]
+    },
+    {
+      "id": "idea-1404",
+      "title": "Clases de geoglifos de Nasca y funciones propuestas para cada trazado",
+      "statement": "Los participantes discuten visibilidad, usos rituales y lecturas astronómicas de las líneas de Nasca. La UNESCO describe figuras representativas, líneas y trazados distintos. Comparar sus funciones requiere el contexto de cada conjunto, su fecha y las formas de recorrerlo u observarlo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [72300, 77300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué forma y contexto se documentan para el geoglifo específico y qué hipótesis compiten sobre su uso?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [72300, 77300)",
+          "characterRange": [
+            72300,
+            77300
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Líneas y Geoglifos de Nasca y Palpa",
+          "url": "https://whc.unesco.org/en/list/700"
+        }
+      ]
+    },
+    {
+      "id": "idea-1405",
+      "title": "Dataciones independientes de ocupación humana en White Sands",
+      "statement": "El debate presenta las huellas de White Sands como ejemplo de revisión cronológica. El estudio de 2023 contrasta estimaciones independientes de edad. La presencia humana fechada en ese lugar y la ruta o el momento de entrada al continente se examinan por separado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [78120, 79800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué métodos se aplicaron a los depósitos asociados y qué intervalo apoyan para el rastro?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [78120, 79800)",
+          "characterRange": [
+            78120,
+            79800
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pigati y colaboradores · estimaciones independientes de edad de las huellas de White Sands",
+          "url": "https://pubs.usgs.gov/publication/70249447"
+        }
+      ]
+    },
+    {
+      "id": "idea-1406",
+      "title": "Dataciones en disputa y relación entre materiales y capas en Monte Verde",
+      "statement": "Los interlocutores mencionan Monte Verde como caso de revisión arqueológica. En 2026 se publicaron una revisión que propone una edad del Holoceno medio y una réplica que defiende la ocupación de hace unos 14.500 años. La disputa se centra en la estratigrafía y la relación de las muestras con la ocupación.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [78300, 79870)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué relación entre estrato, muestra y actividad humana explica la discrepancia entre los estudios?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [78300, 79870)",
+          "characterRange": [
+            78300,
+            79870
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Surovell y colaboradores · revisión de la cronología de Monte Verde",
+          "url": "https://pubs.usgs.gov/publication/70279099"
+        },
+        {
+          "label": "Dillehay y colaboradores · respuesta arqueológica y geológica sobre Monte Verde II",
+          "url": "https://doi.org/10.1080/20555563.2026.2699017"
+        }
+      ]
+    },
+    {
+      "id": "idea-1407",
+      "title": "Modificación craneal y explicaciones culturales de su distribución",
+      "statement": "El episodio compara formas craneales en lugares distantes. Los estudios bioarqueológicos documentan prácticas de modificación y examinan su relación con identidades sociales. La semejanza de forma requiere evidencia adicional antes de inferir un modelo común o una transmisión entre culturas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [79910, 88050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué técnicas y contextos documenta cada población y qué dato permitiría atribuir una conexión entre ellas?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [79910, 88050)",
+          "characterRange": [
+            79910,
+            88050
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Christina Torres-Rouff · revisión de la modificación craneal en los Andes",
+          "url": "https://escholarship.org/uc/item/7xt318df"
+        }
+      ]
+    },
+    {
+      "id": "idea-1408",
+      "title": "Documento desclasificado y alcance de la afirmación que acredita",
+      "statement": "Los interlocutores contrastan testimonios sobre fenómenos aéreos con información desclasificada. Que un documento sea oficial permite identificar su organismo y procedencia. La identificación del fenómeno exige datos que respalden la conclusión, además de fecha y condiciones de observación.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [89400, 94100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia hay entre lo que se registró, lo que el documento concluye y lo que se atribuye en público?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [89400, 94100)",
+          "characterRange": [
+            89400,
+            94100
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "NASA · preguntas sobre fenómenos anómalos y evidencia disponible",
+          "url": "https://science.nasa.gov/uap/faqs/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1409",
+      "title": "Diario de Merer y alcance de la evidencia logística sobre la pirámide de Keops",
+      "statement": "Los participantes discuten qué demuestra el diario de Merer. La edición y la excavación del IFAO lo vinculan al transporte de caliza desde Tura al proyecto de la Gran Pirámide. El texto permite seguir un aspecto de su logística, con alcance distinto del de un plano de toda la obra.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [95550, 98950)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué trayecto y qué suministro documenta el diario y qué pregunta de ingeniería requiere otra evidencia?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [95550, 98950)",
+          "characterRange": [
+            95550,
+            98950
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Francés de Arqueología Oriental · excavaciones de Uadi el-Jarf y diario de Merer",
+          "url": "https://www.ifao.egnet.net/recherche/archeologie/ouadi-el-jarf/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1410",
+      "title": "Proporción geométrica y prueba de que se usó una constante al diseñar",
+      "statement": "El debate examina si una proporción aproximada al número pi prueba la intención de incluirlo en una pirámide. El contraste requiere tolerancias, reglas históricas de cálculo, documentación matemática y alternativas que generen la misma proporción aproximada.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [98560, 100775)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué precisión tienen las medidas y qué registro suministra una regla de cálculo de la época que prediga la proporción?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [98560, 100775)",
+          "characterRange": [
+            98560,
+            100775
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "British Museum · papiro matemático de Rhind y su contexto",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=144"
+        }
+      ]
+    },
+    {
+      "id": "idea-1411",
+      "title": "Canteras, ramas del Nilo y transporte al paisaje piramidal",
+      "statement": "Los participantes reúnen evidencia de canteras, textos y vías acuáticas. Un estudio de 2024 identifica tramos de la antigua rama Ahramat cerca de numerosos complejos. Verificar una ruta concreta requiere relacionar la cronología de esa vía con puntos de origen, destino y documentos independientes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [100750, 103620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tramo estaba disponible en el periodo de la obra y qué prueba conecta ese tramo con la entrega de materiales?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [100750, 103620)",
+          "characterRange": [
+            100750,
+            103620
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ghoneim y colaboradores · investigación sobre la antigua rama Ahramat del Nilo",
+          "url": "https://doi.org/10.1038/s43247-024-01379-7"
+        },
+        {
+          "label": "Instituto Francés de Arqueología Oriental · excavaciones de Uadi el-Jarf y diario de Merer",
+          "url": "https://www.ifao.egnet.net/recherche/archeologie/ouadi-el-jarf/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1412",
+      "title": "Asentamiento de Guiza y organización de su fuerza de trabajo",
+      "statement": "El episodio asocia marcas, instalaciones y un asentamiento con la construcción de los complejos. Los resultados de la excavación de Heit el-Ghurab permiten estudiar administración, oficios y abastecimiento. El tipo de relación laboral de cada grupo requiere indicios propios.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [102300, 105100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actividad respalda cada área excavada y qué evidencia permite inferir la condición de sus trabajadores?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [102300, 105100)",
+          "characterRange": [
+            102300,
+            105100
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ancient Egypt Research Associates · excavaciones de Heit el-Ghurab",
+          "url": "https://aeraweb.org/projects/lost-city/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1413",
+      "title": "Orientación funeraria y cambio de simbolismo en los complejos egipcios",
+      "statement": "Vivas relaciona orientaciones, elementos arquitectónicos y titulaturas con un cambio de énfasis religioso. La propuesta requiere fechas, acimuts e inscripciones de cada complejo. Una correspondencia espacial puede tener explicaciones técnicas o rituales.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [107350, 112800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué orientación se midió, qué fecha se le asigna y qué texto apoya la interpretación religiosa?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [107350, 112800)",
+          "characterRange": [
+            107350,
+            112800
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1414",
+      "title": "Pirámides de Dahshur, revestimiento y cambio de inclinación",
+      "statement": "El debate atribuye causas estructurales o astronómicas al doble ángulo de la Pirámide Acodada. El Ministerio egipcio documenta la secuencia de las obras de Esnofru y señala que la Pirámide Roja tuvo revestimiento blanco de Tura. Las hipótesis sobre el cambio de ángulo requieren predicciones propias.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [114400, 123040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indican el revestimiento conservado y las fases constructivas, y qué mediría una hipótesis alternativa del ángulo?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [114400, 123040)",
+          "characterRange": [
+            114400,
+            123040
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · secuencia de pirámides del Reino Antiguo",
+          "url": "https://egymonuments.gov.eg/historical-periods/old-kingdom/"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Pirámide Roja y su revestimiento",
+          "url": "https://egymonuments.gov.eg/monuments/the-red-pyramid"
+        }
+      ]
+    },
+    {
+      "id": "idea-1415",
+      "title": "Cronologías locales al comparar arquitecturas monumentales",
+      "statement": "La conversación reúne desde Guiza hasta Tiwanaku y otros complejos de distintas regiones. Antes de inferir parentesco técnico hay que comparar fechas, materiales, usos y tradiciones locales. Una forma semejante puede resolver problemas estructurales parecidos.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [127110, 131070)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fechas y qué secuencia local respaldan una transmisión entre los sitios comparados?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [127110, 131070)",
+          "characterRange": [
+            127110,
+            131070
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · centro político y espiritual de Tiwanaku",
+          "url": "https://whc.unesco.org/en/list/0567"
+        }
+      ]
+    },
+    {
+      "id": "idea-1416",
+      "title": "Especialización técnica y pérdida de saberes al cambiar de materiales",
+      "statement": "El episodio compara habilidades líticas y prácticas de épocas recientes con tecnologías dominantes actuales. La supervivencia de un saber depende de la continuidad de formación, práctica y demanda. La destreza histórica en una técnica se puede estudiar con restos y ensayos controlados.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [130890, 133580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué operación se puede reproducir con los materiales disponibles y qué saber requería su ejecución repetida?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [130890, 133580)",
+          "characterRange": [
+            130890,
+            133580
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1417",
+      "title": "Piezas inacabadas de cantera y límites de una hipótesis tecnológica",
+      "statement": "Los participantes discuten monolitos y esculturas que quedaron en canteras, como los moai de Rapa Nui. Una pieza inacabada deja evidencia del trabajo iniciado. Para atribuir abandono a un límite técnico hacen falta marcas, contexto y posibles razones alternativas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [134920, 138650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicio permite distinguir un problema técnico de un cambio de proyecto o una interrupción de otra naturaleza?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [134920, 138650)",
+          "characterRange": [
+            134920,
+            138650
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO e ICOMOS · evaluación de Rapa Nui y cantera de Rano Raraku",
+          "url": "https://whc.unesco.org/archive/advisory_body_evaluation/715.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "idea-1418",
+      "title": "Altamira y revisión de una atribución al aparecer hallazgos independientes",
+      "statement": "El debate evoca la resistencia al reconocimiento de la antigüedad de las pinturas de Altamira. El museo documenta su aceptación posterior tras encontrar otros conjuntos de arte rupestre. Es un caso para examinar qué evidencia cambió la atribución y en qué momento.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [143080, 146060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hallazgos permitieron modificar la posición anterior y qué relación guardaban con Altamira?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [143080, 146060)",
+          "characterRange": [
+            143080,
+            146060
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Nacional y Centro de Investigación de Altamira · estudio histórico del reconocimiento de las pinturas",
+          "url": "https://www.cultura.gob.es/mnaltamira/dam/jcr%3Ad3056d2d-a0cb-4045-a080-2e5ce0514b41/fatas-2011-simbolo-identidad-marca-2.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "idea-1419",
+      "title": "Incentivos de difusión y capacidad de abandonar una explicación",
+      "statement": "Los participantes cuestionan incentivos de publicación académica y divulgación del misterio. Se puede evaluar cada circuito comparando rectificaciones, incorporación de referencias recientes y abandono explícito de hipótesis cuando cambian los datos.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [146260, 151240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué publicación corrigió una afirmación previa e identificó la evidencia que motivó el cambio?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [146260, 151240)",
+          "characterRange": [
+            146260,
+            151240
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1420",
+      "title": "Fecha narrada por Platón y cronología geológica independiente",
+      "statement": "El episodio busca una correspondencia entre una fecha relatada en el Timeo y eventos del final de la última glaciación. El diálogo platónico localiza la tradición citada. Una identificación física requiere fechar un lugar y sus restos con independencia de la cronología que da el relato.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [151650, 154420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro independiente permite asociar el relato con una población, un lugar y un evento concreto?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [151650, 154420)",
+          "characterRange": [
+            151650,
+            154420
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Platón · Timeo, edición de Perseus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1421",
+      "title": "Enfriamiento del Dryas Reciente e hipótesis de impacto",
+      "statement": "El episodio distingue el episodio climático registrado de su causa y discute marcadores invocados a favor de un impacto. Las revisiones citadas discrepan sobre su sincronía e interpretación. Una constatación climática, un impacto y sus efectos sobre poblaciones requieren evidencias separadas.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [154460, 158360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cronologías y marcadores únicos permitirían distinguir un impacto de otras explicaciones del cambio climático?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [154460, 158360)",
+          "characterRange": [
+            154460,
+            158360
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cheng y colaboradores · estructura temporal y dinámica climática del Dryas Reciente",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7519346/"
+        },
+        {
+          "label": "Holliday y colaboradores · revisión crítica de la hipótesis de impacto",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0012825223001915"
+        },
+        {
+          "label": "Kennett y colaboradores · respuesta a la revisión sobre la hipótesis de impacto",
+          "url": "https://doi.org/10.1016/j.earscirev.2024.104960"
+        }
+      ]
+    },
+    {
+      "id": "idea-1422",
+      "title": "Monumentalidad de Göbekli Tepe y prueba de una sociedad anterior",
+      "statement": "El episodio discute si un monumento temprano indica la existencia de otra sociedad que habría transmitido su conocimiento. La datación y el contexto del yacimiento permiten comprobar el trabajo de sus constructores. Para demostrar una cultura antecedente hace falta identificar un conjunto anterior y señales de transmisión.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [163770, 168340)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué artefacto, estrato o tradición anterior respaldaría una transferencia en una secuencia fechada?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [163770, 168340)",
+          "characterRange": [
+            163770,
+            168340
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO e ICOMOS · evaluación arqueológica de Göbekli Tepe",
+          "url": "https://whc.unesco.org/archive/2018/whc18-42com-inf8B1-en.pdf#page=322"
+        }
+      ]
+    },
+    {
+      "id": "idea-1423",
+      "title": "Depósitos de inundación y atribución cultural de un relato costero",
+      "statement": "Al discutir hipótesis sobre la Atlántida en el litoral ibérico, los participantes diferencian indicios de inundaciones, restos de asentamientos y el marco narrativo de Platón. Para vincularlos se requiere que datación, estratigrafía y contexto cultural sean compatibles.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [171090, 177340)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué depósito coincide en lugar y fecha con una ocupación documentada y qué prueba lo liga al relato?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [171090, 177340)",
+          "characterRange": [
+            171090,
+            177340
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Platón · Timeo, edición de Perseus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1424",
+      "title": "Registro arqueológico incompleto y evidencia conservada en sedimentos",
+      "statement": "El debate pregunta qué rastros sobreviven a miles de años, incluso bajo el agua o en sedimentos. Estudios de ADN antiguo muestran que algunos restos biológicos pueden detectarse fuera de huesos o dientes. La probabilidad de conservación depende del material, el entorno y la intensidad de muestreo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [177500, 182040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tipo de traza sería razonable encontrar en el entorno propuesto y qué muestreo se ha realizado?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [177500, 182040)",
+          "characterRange": [
+            177500,
+            182040
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Slon y colaboradores · detección de ADN de neandertales y denisovanos en sedimentos",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28450384/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1425",
+      "title": "Radar satelital de superficie y validación de una inferencia subterránea",
+      "statement": "El episodio discute imágenes difundidas sobre supuestas estructuras bajo Guiza. La interferometría SAR documentada por la ESA permite medir desplazamientos de la superficie. Inferir cavidades profundas con otro modelo exige datos accesibles, validación independiente y comparación con estructuras conocidas.",
+      "kind": "objecion",
+      "domain": "Tecnología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [182190, 187650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prueba con un caso de geometría conocida evalúa la profundidad, la resolución y los falsos positivos del modelo?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [182190, 187650)",
+          "characterRange": [
+            182190,
+            187650
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Agencia Espacial Europea · interferometría SAR y medición de deformación superficial",
+          "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Sentinel-1C_demonstrates_power_to_map_land_deformation"
+        }
+      ]
+    },
+    {
+      "id": "idea-1426",
+      "title": "Cavidad detectada, función arqueológica y reproducibilidad instrumental",
+      "statement": "La conversación confronta reconstrucciones privadas con la posibilidad de validar una detección. El estudio de ScanPyramids publicado en 2017 describe un exceso de muones compatible con un vacío en la pirámide de Keops y aporta confirmación mediante detectores independientes. Identificar su función requiere otra evidencia.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [188320, 193590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué detectan los instrumentos por separado y qué observación sería necesaria para atribuir un uso a la cavidad?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [188320, 193590)",
+          "characterRange": [
+            188320,
+            193590
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Morishima y colaboradores · detección del gran vacío mediante muones",
+          "url": "https://doi.org/10.1038/nature24647"
+        }
+      ]
+    },
+    {
+      "id": "idea-1427",
+      "title": "Existencia de vida fuera de la Tierra y prueba de contacto histórico",
+      "statement": "En el cierre, los participantes diferencian la plausibilidad general de vida extraterrestre de la afirmación de que hubo contacto con seres humanos. Cada proposición requiere una observación propia. Un vacío en la reconstrucción arqueológica no aporta un rastro de contacto.",
+      "kind": "concepto",
+      "domain": "Epistemología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F38",
+        "title": "Conspiranoicos RETAN a Arqueólogos: ¿Quién Construyó Realmente las Pirámides y la Atlántida?",
+        "author": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [194950, 201290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia bastaría para vincular un agente externo con la fecha y el lugar de un evento histórico?",
+      "evidence": [
+        {
+          "sourceId": "F38",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [194950, 201290)",
+          "characterRange": [
+            194950,
+            201290
+          ],
+          "speaker": "Jordi Wild, Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván de VM Granmisterio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "NASA · preguntas sobre fenómenos anómalos y evidencia disponible",
+          "url": "https://science.nasa.gov/uap/faqs/"
         }
       ]
     }
@@ -84540,6 +86107,366 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Un documento de propiedad intelectual y un resultado reproducible respaldan afirmaciones distintas.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2206",
+      "from": "idea-1388",
+      "to": "idea-1061",
+      "kind": "precisa",
+      "note": "Una contraprueba exige designar la observación que distinguiría explicaciones rivales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2207",
+      "from": "idea-1389",
+      "to": "idea-1388",
+      "kind": "precisa",
+      "note": "La carga de la prueba se puede examinar una vez que la explicación se ha formulado de manera contrastable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2208",
+      "from": "idea-1390",
+      "to": "idea-1366",
+      "kind": "ejemplifica",
+      "note": "Una estructura monumental permite examinar hipótesis a partir de elementos que pueden medirse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2209",
+      "from": "idea-1391",
+      "to": "idea-1359",
+      "kind": "ejemplifica",
+      "note": "La curiosidad puede impulsar la formación en métodos adecuados para examinar una pregunta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2210",
+      "from": "idea-1392",
+      "to": "idea-1390",
+      "kind": "relaciona",
+      "note": "La orientación de un monumento puede compararse con otros indicios de observación del cielo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2211",
+      "from": "idea-1393",
+      "to": "idea-1372",
+      "kind": "precisa",
+      "note": "Las versiones transmitidas permiten seguir cambios de sentido cuando su procedencia está documentada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2212",
+      "from": "idea-1394",
+      "to": "idea-1393",
+      "kind": "ejemplifica",
+      "note": "La estratigrafía de un relato ayuda a distinguir su primera formulación de usos posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2213",
+      "from": "idea-1395",
+      "to": "idea-1389",
+      "kind": "ejemplifica",
+      "note": "Una explicación que admite diseños muy distintos necesita condiciones adicionales para ser contrastable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2214",
+      "from": "idea-1396",
+      "to": "idea-1373",
+      "kind": "precisa",
+      "note": "La preservación y la cobertura condicionan qué preguntas se pueden contestar para cada periodo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2215",
+      "from": "idea-1397",
+      "to": "idea-1384",
+      "kind": "precisa",
+      "note": "El contenido de un testimonio y la identificación de su causa requieren evidencias distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2216",
+      "from": "idea-1398",
+      "to": "idea-1375",
+      "kind": "relaciona",
+      "note": "Los cargos que administran recursos o ritos pueden estudiarse a partir de funciones identificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2217",
+      "from": "idea-1399",
+      "to": "idea-1382",
+      "kind": "ejemplifica",
+      "note": "Comparar colectivos requiere un indicador contextual y evidencia sobre a quién representa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2218",
+      "from": "idea-1400",
+      "to": "idea-1374",
+      "kind": "precisa",
+      "note": "El parecido actual de una figura ofrece una hipótesis que se examina mediante el contexto de la imagen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2219",
+      "from": "idea-1401",
+      "to": "idea-1384",
+      "kind": "ejemplifica",
+      "note": "Un fenómeno registrado necesita datos de control antes de atribuirle un origen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2220",
+      "from": "idea-1402",
+      "to": "idea-1377",
+      "kind": "ejemplifica",
+      "note": "El análisis iconográfico exige distinguir la convención representativa y el hecho que pretende mostrar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2221",
+      "from": "idea-1403",
+      "to": "idea-1061",
+      "kind": "ejemplifica",
+      "note": "Buscar observaciones que contradigan la lectura preferida reduce el efecto de elegir casos llamativos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2222",
+      "from": "idea-1404",
+      "to": "idea-1390",
+      "kind": "matiza",
+      "note": "El uso astronómico probado en un lugar no determina por sí solo el significado de todos los trazados en otro paisaje.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2223",
+      "from": "idea-1405",
+      "to": "idea-1396",
+      "kind": "ejemplifica",
+      "note": "El resultado se interpreta según lo que se fecha y el contexto que vincula la muestra con la ocupación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2224",
+      "from": "idea-1406",
+      "to": "idea-1396",
+      "kind": "ejemplifica",
+      "note": "La fecha del material y la del hecho arqueológico pueden diferir si cambia la interpretación estratigráfica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2225",
+      "from": "idea-1407",
+      "to": "idea-1378",
+      "kind": "ejemplifica",
+      "note": "Una similitud formal puede surgir con o sin transmisión y debe probarse con contexto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2226",
+      "from": "idea-1408",
+      "to": "idea-1384",
+      "kind": "precisa",
+      "note": "La procedencia oficial de un registro no suple los datos necesarios para identificar un fenómeno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2227",
+      "from": "idea-1409",
+      "to": "idea-1396",
+      "kind": "ejemplifica",
+      "note": "Un registro escrito acredita actividades descritas con un alcance temporal y material preciso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2228",
+      "from": "idea-1410",
+      "to": "idea-1390",
+      "kind": "precisa",
+      "note": "Una coincidencia geométrica exige especificar el criterio de medida y las interpretaciones rivales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2229",
+      "from": "idea-1411",
+      "to": "idea-1409",
+      "kind": "precisa",
+      "note": "La logística de un proyecto se reconstruye combinando registros de entrega y geografía fechada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2230",
+      "from": "idea-1412",
+      "to": "idea-1375",
+      "kind": "ejemplifica",
+      "note": "El espacio de almacenamiento, administración y trabajo puede reconstruir funciones de una comunidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2231",
+      "from": "idea-1413",
+      "to": "idea-1390",
+      "kind": "precisa",
+      "note": "Un eje medido puede apoyar una interpretación ritual si hay evidencias de contexto compatibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2232",
+      "from": "idea-1414",
+      "to": "idea-1410",
+      "kind": "precisa",
+      "note": "Las dimensiones y materiales observados permiten distinguir ajustes de obra e interpretaciones simbólicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2233",
+      "from": "idea-1415",
+      "to": "idea-1378",
+      "kind": "ejemplifica",
+      "note": "Una semejanza formal solo permite plantear la pregunta por una posible transmisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2234",
+      "from": "idea-1416",
+      "to": "idea-1171",
+      "kind": "ejemplifica",
+      "note": "La capacidad de hacer una tarea depende tanto de conocimientos técnicos como de práctica e infraestructura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2235",
+      "from": "idea-1417",
+      "to": "idea-1416",
+      "kind": "precisa",
+      "note": "Los restos de un proceso permiten examinar sus límites prácticos en condiciones concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2236",
+      "from": "idea-1418",
+      "to": "idea-1388",
+      "kind": "ejemplifica",
+      "note": "Una hipótesis antes discutida gana apoyo cuando aparecen observaciones nuevas que permiten contrastarla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2237",
+      "from": "idea-1419",
+      "to": "idea-1055",
+      "kind": "ejemplifica",
+      "note": "La posibilidad de comprobar qué cambió y por qué forma parte de una práctica editorial trazable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2238",
+      "from": "idea-1420",
+      "to": "idea-1365",
+      "kind": "precisa",
+      "note": "La presencia de detalles verificables en una narración no sustituye la identificación material del lugar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2239",
+      "from": "idea-1421",
+      "to": "idea-1370",
+      "kind": "precisa",
+      "note": "Para atribuir un periodo climático hay que evaluar mecanismos y datos con la misma escala temporal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2240",
+      "from": "idea-1422",
+      "to": "idea-1366",
+      "kind": "precisa",
+      "note": "Una fecha temprana de construcción plantea nuevas preguntas sobre los constructores y su organización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2241",
+      "from": "idea-1423",
+      "to": "idea-1367",
+      "kind": "ejemplifica",
+      "note": "La correspondencia temporal de inundaciones y testimonios se comprueba por cronologías independientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2242",
+      "from": "idea-1424",
+      "to": "idea-1373",
+      "kind": "precisa",
+      "note": "La conservación diferencial permite formular qué se puede esperar del registro que queda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2243",
+      "from": "idea-1425",
+      "to": "idea-1387",
+      "kind": "precisa",
+      "note": "La demostración del funcionamiento de una tecnología depende de resultados reproducibles con límites identificados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2244",
+      "from": "idea-1426",
+      "to": "idea-1425",
+      "kind": "permite_contrastar",
+      "note": "Un estudio replicable explicita qué rasgo detecta y qué hipótesis quedan fuera del resultado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2245",
+      "from": "idea-1427",
+      "to": "idea-1388",
+      "kind": "precisa",
+      "note": "La misma regla probatoria se aplica a una causa externa formulada para un caso histórico concreto.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -86868,6 +88795,124 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 57.827 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. Las referencias externas permiten precisar qué conclusiones se apoyan en datos arqueológicos, climáticos y documentales. Sigue pendiente el cotejo audiovisual."
+    },
+    "F38": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "d6b60e2f15dccc66d03ce367e531533a89264dec575ca585b95260dc351e5708",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 201884,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 16500,
+          "sha256": "9d5921f3f4062e8031c40a62645e8eff7560061df4c3173583d9a6beac0dbbf2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Presentación de participantes, criterios de evidencia, incertidumbre, selección de explicaciones y eje solar de Stonehenge."
+        },
+        {
+          "start": 16500,
+          "end": 33000,
+          "sha256": "2d87ebb1371c107a141a2c1614ea9154e7a2c283a212d925dcbc126f0d435792",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Arqueoastronomía, ciclos agrícolas, relatos del cielo, Enoc y Ezequiel, cronologías y experiencias subjetivas."
+        },
+        {
+          "start": 33000,
+          "end": 49000,
+          "sha256": "0c35bf89f8b2d92f00fd9327192ad597affa2a9329e40d8426f7c4e5dc161d9a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Experiencias y atribución, observación astronómica, autoridad ritual, marcos de referencia y explicaciones alternativas."
+        },
+        {
+          "start": 49000,
+          "end": 65500,
+          "sha256": "b3671839ead23e1398f9ef5fa8b1e0c81a8a78dbf4618099963b6b6cb995ac62",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Transferencia de conocimiento, arte rupestre, cronología de interpretaciones modernas, placas fotográficas y convenciones narrativas."
+        },
+        {
+          "start": 65500,
+          "end": 82000,
+          "sha256": "ee3c3c8c8ef4e97c102ae8ee15768092690b7dd4e6b115272044df4d9f9076d3",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Sesgos de selección, geoglifos de Nasca, cambios cronológicos en el poblamiento americano y modificaciones craneales."
+        },
+        {
+          "start": 82000,
+          "end": 98200,
+          "sha256": "c2f2381c79b3954b790fcddf1bd652a4678c3902b20b20113d5fd70058f8ab8d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Contextos de modificación corporal, documentos desclasificados, atribución de fenómenos e inicio del debate de Guiza."
+        },
+        {
+          "start": 98200,
+          "end": 114500,
+          "sha256": "9f52842c5ce07803a542c94493116769055a1e7f63db60778511fe03f55022be",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Geometría, canteras, transporte, asentamiento de trabajadores, estructuras, orientaciones y lecturas funerarias."
+        },
+        {
+          "start": 114500,
+          "end": 131000,
+          "sha256": "855802684b9f045217608d3dd2e134c59043f808d839c742ab8da287fda0e191",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Evolución arquitectónica, Dahshur, revestimientos, orientación de estructuras y comparación de obras de distintas regiones."
+        },
+        {
+          "start": 131000,
+          "end": 147500,
+          "sha256": "a9270337dd93bd523b579e4cc5f2e1bc87a84f69fcc5d0c61e1c07af05a580bf",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Especialización técnica, canteras, cronologías, transición climática y cambios de interpretación del arte de Altamira."
+        },
+        {
+          "start": 147500,
+          "end": 163000,
+          "sha256": "dde2a5b8801aa7d5d20b5d29a1da266cee605a821636240677e3f5ff9d53cb9b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Difusión de hipótesis, Platón, cronología de la desglaciación, hipótesis de impacto y alternativas."
+        },
+        {
+          "start": 163000,
+          "end": 179200,
+          "sha256": "60887def170962f5861b5450cb8615f98951738088b9c4c30a1e3b08ab117e29",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Dryas Reciente, Göbekli Tepe, atribución de relatos, depósitos costeros y posibilidades del registro submarino."
+        },
+        {
+          "start": 179200,
+          "end": 195000,
+          "sha256": "5967c381a77962824c04f50f2f52290c2df5b8c9808b8ab9f2007f0588fd23b7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Preservación de rastros, radar, validación independiente, alcance de las reconstrucciones y observaciones nuevas."
+        },
+        {
+          "start": 195000,
+          "end": 201884,
+          "sha256": "4e933778119cac44a28f19d43d69adc7213eaddb8e363ed09b814de1d5b6484d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Conclusiones, prueba de un contacto, límites metodológicos y cierre del debate."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 201.884 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. Cada hipótesis del debate se examina según la evidencia que correspondería a su alcance. Las referencias documentan contrastes concretos. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
