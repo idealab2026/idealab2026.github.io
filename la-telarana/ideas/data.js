@@ -109772,6 +109772,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El diálogo enlaza resultados y mayorías con previsiones sobre composición y comportamiento del gobierno."
+        },
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [5600, 8420)",
+          "characterRange": [
+            5600,
+            8420
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se exploran apoyos distintos para una investidura y se formula un pronóstico sobre el pacto."
         }
       ],
       "documentaryReferences": [
@@ -111673,6 +111686,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se interpreta un procedimiento de extranjería como experimento. Los documentos publicados acreditan requisitos y actos del proceso."
+        },
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [47500, 50220)",
+          "characterRange": [
+            47500,
+            50220
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se asocian actos de regularización y nacionalidad con el resultado electoral. Son procedimientos con efectos jurídicos distintos."
         }
       ],
       "documentaryReferences": [
@@ -112024,6 +112050,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [24610, 27830)",
+          "characterRange": [
+            24610,
+            27830
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los interlocutores entrelazan alegaciones y pronósticos sobre resoluciones. Se deben comprobar actos y estados procesales por separado."
         }
       ]
     },
@@ -112287,6 +112326,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [74650, 77830)",
+          "characterRange": [
+            74650,
+            77830
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se valora el contraste entre visiones y el establecimiento de algunos criterios comunes."
         }
       ]
     },
@@ -113179,6 +113231,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [58330, 60900)",
+          "characterRange": [
+            58330,
+            60900
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje aporta una experiencia de vida en frontera y la relaciona con relación comunitaria."
         }
       ],
       "documentaryReferences": [
@@ -114029,6 +114094,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [51320, 55020)",
+          "characterRange": [
+            51320,
+            55020
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se conjetura un cambio en el bienestar y en posiciones políticas por migración en varios países europeos."
         }
       ],
       "documentaryReferences": [
@@ -115067,6 +115145,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [390, 4100)",
+          "characterRange": [
+            390,
+            4100
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se anticipa la continuidad o reversión de políticas y nombramientos tras el cambio en la composición parlamentaria."
         }
       ],
       "documentaryReferences": [
@@ -115151,6 +115242,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [41250, 46700)",
+          "characterRange": [
+            41250,
+            46700
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión explora la competencia y diferenciación de dos partidos que podrían colaborar."
         }
       ]
     },
@@ -115183,6 +115287,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [11600, 13500)",
+          "characterRange": [
+            11600,
+            13500
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se comparan costes declarados de campañas. El gasto homologable requiere comprobar las cuentas de los partidos."
         }
       ],
       "documentaryReferences": [
@@ -115927,6 +116044,740 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "BOE · Constitución Española, incluidas sus disposiciones finales y reformas",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2646",
+      "title": "Prestaciones, pobreza y fidelidad electoral como hipótesis distintas",
+      "statement": "Apaolaza vincula indicadores de pobreza y programas de prestaciones con una supuesta fidelidad electoral. Cada relación exige datos temporales, cobertura y comparación con otras variables.",
+      "kind": "tesis",
+      "domain": "Política social",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [630, 3670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos y diseño permiten distinguir efecto de una prestación de cambios económicos simultáneos?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [630, 3670)",
+          "characterRange": [
+            630,
+            3670
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2647",
+      "title": "Resultado territorial, voto de residentes en el exterior y fraude alegado",
+      "statement": "El diálogo atribuye el resultado en Melilla a un colectivo. Los resultados acreditan el escrutinio publicado. La legislación contempla el voto de españoles inscritos en el exterior y una alegación de fraude requiere un expediente propio.",
+      "kind": "objecion",
+      "domain": "Elecciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [3790, 5700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del resultado procede del censo exterior y qué irregularidad consta en una resolución?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [3790, 5700)",
+          "characterRange": [
+            3790,
+            5700
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "RTVE · resultados de las elecciones al Congreso de 2026 en Melilla",
+          "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso/ciudad-de-melilla/"
+        },
+        {
+          "label": "BOE · Ley Orgánica 5/1985 del Régimen Electoral General",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+        }
+      ]
+    },
+    {
+      "id": "idea-2648",
+      "title": "Investidura y apoyos durante una legislatura",
+      "statement": "Los interlocutores distinguen una votación de investidura de la estabilidad para presupuestos y leyes. La primera tiene un procedimiento constitucional específico y cada decisión posterior requiere sus apoyos.",
+      "kind": "concepto",
+      "domain": "Política institucional",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [5770, 8290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromisos permitirían pasar de una mayoría de investidura a una mayoría regular?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [5770, 8290)",
+          "characterRange": [
+            5770,
+            8290
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución Española, artículos 11, 99 y 159",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        },
+        {
+          "label": "RTVE · resultados publicados de las elecciones generales de 2026",
+          "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso"
+        }
+      ]
+    },
+    {
+      "id": "idea-2649",
+      "title": "Coste por voto y comparación de límites de campaña",
+      "statement": "Los participantes comparan dos presupuestos y resultados como indicador de eficiencia. El cálculo depende de la cuenta que se use, si incluye materiales compartidos y qué votos se atribuyen a cada candidatura en coalición.",
+      "kind": "metodo",
+      "domain": "Elecciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [10130, 13630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partidas auditadas y qué denominador hacen comparable el cociente?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [10130, 13630)",
+          "characterRange": [
+            10130,
+            13630
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 5/1985 del Régimen Electoral General",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+        },
+        {
+          "label": "RTVE · resultados publicados de las elecciones generales de 2026",
+          "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso"
+        }
+      ]
+    },
+    {
+      "id": "idea-2650",
+      "title": "Coherencia percibida de un dirigente y cambios de apoyo",
+      "statement": "Los interlocutores vinculan una controversia residencial con la pérdida de credibilidad de un partido. Para evaluar peso electoral requiere datos que distingan exposición al debate, percepciones y evolución de opciones.",
+      "kind": "tesis",
+      "domain": "Comunicación política",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [14020, 16800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia distingue ese efecto de escisiones y cambios de programa?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [14020, 16800)",
+          "characterRange": [
+            14020,
+            16800
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2651",
+      "title": "Contrapeso administrativo y papel de asesoramiento interno",
+      "statement": "Apaolaza describe al personal que objeta propuestas por razones técnicas y cambia su juicio sobre esa función. Los informes preceptivos, las objeciones observadas y la capacidad de detener un acto son instrumentos distintos.",
+      "kind": "concepto",
+      "domain": "Supervisión institucional",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [17570, 19750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué objeciones quedan en un expediente y en qué condiciones cambian la decisión final?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [17570, 19750)",
+          "characterRange": [
+            17570,
+            19750
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2652",
+      "title": "Nombramiento y cese de la Fiscalía y mandato constitucional",
+      "statement": "Los interlocutores dudan de si un nuevo Gobierno puede reemplazar a la Fiscalía General y mezclan ese cargo con el Tribunal Constitucional. El Estatuto incluye el cese del Gobierno proponente entre las causas aplicables. El cargo constitucional tiene su régimen propio.",
+      "kind": "metodo",
+      "domain": "Derecho público",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [19350, 21700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué autoridad y qué supuesto intervienen en cada cese o renovación?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [19350, 21700)",
+          "characterRange": [
+            19350,
+            21700
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Estatuto Orgánico del Ministerio Fiscal, artículos 29 y 31",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-837"
+        },
+        {
+          "label": "BOE · Ley Orgánica 2/1979 del Tribunal Constitucional",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709"
+        },
+        {
+          "label": "BOE · Constitución Española, artículos 11, 99 y 159",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2653",
+      "title": "Símbolos públicos, reglas de uso y percepción de amparo",
+      "statement": "La conversación vincula presencia de símbolos y sensación de respaldo institucional. Las reglas sobre banderas se pueden cotejar mediante situaciones y decisiones concretas. La percepción vecinal requiere una medida propia.",
+      "kind": "metodo",
+      "domain": "Derechos y seguridad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [21600, 24750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comparación permitiría atribuir una diferencia de percepción a una actuación institucional?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [21600, 24750)",
+          "characterRange": [
+            21600,
+            24750
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 39/1981 de uso de la bandera de España y de otras enseñas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-26082"
+        }
+      ]
+    },
+    {
+      "id": "idea-2654",
+      "title": "Información de interés público y prueba de una presión editorial",
+      "statement": "El invitado recuerda un mensaje informal sobre la cobertura de una familia política. La afirmación requiere precisar alcance, atribución y posibles efectos en piezas publicadas. El parentesco carece por sí solo de fuerza para inferir responsabilidad.",
+      "kind": "metodo",
+      "domain": "Periodismo",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [27100, 32200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros o versiones de publicación permiten verificar una intervención sin divulgar datos privados?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [27100, 32200)",
+          "characterRange": [
+            27100,
+            32200
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2655",
+      "title": "Sucesión de liderazgo y horizonte de un pronóstico",
+      "statement": "Apaolaza y Vaquero plantean candidatos y plazos para una sucesión dentro del PSOE. Las candidaturas efectivas, calendarios y apoyos registrados permiten evaluar las previsiones expresadas.",
+      "kind": "tesis",
+      "domain": "Política institucional",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [32400, 36700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué plazo y qué nombramiento harían incorrecto cada pronóstico?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [32400, 36700)",
+          "characterRange": [
+            32400,
+            36700
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2656",
+      "title": "Fragmentación de candidaturas y representación de preferencias",
+      "statement": "La entrevista presenta la proliferación de siglas como producto de competencia organizativa y considera una explicación alternativa basada en representación diferenciada. Las listas, los programas y los trasvases de voto son pruebas distintas.",
+      "kind": "objecion",
+      "domain": "Política institucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [36900, 40780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos muestran si las nuevas candidaturas representan preferencias persistentes o compiten por un mismo electorado?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [36900, 40780)",
+          "characterRange": [
+            36900,
+            40780
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2657",
+      "title": "Etiquetas de campaña y significado de un umbral de éxito",
+      "statement": "La conversación compara el número de escaños con un umbral subjetivo de éxito. Conviene distinguir las metas de campaña, el resultado efectivamente publicado y la incidencia en una mayoría.",
+      "kind": "metodo",
+      "domain": "Elecciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [40870, 44720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comparación cambia al pasar de número de votos a número de escaños?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [40870, 44720)",
+          "characterRange": [
+            40870,
+            44720
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "RTVE · resultados publicados de las elecciones generales de 2026",
+          "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso"
+        }
+      ]
+    },
+    {
+      "id": "idea-2658",
+      "title": "Entrevistas, posicionamiento y movilización diferencial",
+      "statement": "Los interlocutores interpretan humor, tono y llamados al voto útil en campaña como mecanismos para reducir rechazo y concentrar apoyos. Su efecto puede variar por público, calendario y exposición.",
+      "kind": "mecanismo",
+      "domain": "Comunicación política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [44790, 47850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten comparar a quienes vieron cada intervención con audiencias similares?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [44790, 47850)",
+          "characterRange": [
+            44790,
+            47850
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2659",
+      "title": "Autorización de residencia, nacionalidad y nulidad por fraude",
+      "statement": "En el diálogo se agrupan procedimientos distintos y se propone revisar nacionalidades. Las autorizaciones de residencia y el derecho de opción se rigen por normas diferentes. El Código Civil vincula la nulidad por fraude a una sentencia firme.",
+      "kind": "objecion",
+      "domain": "Derecho público",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [47350, 50430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué procedimiento, supuesto jurídico y prueba corresponden a cada caso?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [47350, 50430)",
+          "characterRange": [
+            47350,
+            50430
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Código Civil, artículos 24 y 25",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+        },
+        {
+          "label": "BOE · Ley 20/2022 de Memoria Democrática, disposición adicional octava",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17099"
+        },
+        {
+          "label": "BOE · Real Decreto 316/2026 sobre autorizaciones de residencia",
+          "url": "https://www.boe.es/eli/es/rd/2026/04/14/316"
+        },
+        {
+          "label": "BOE · Ley Orgánica 5/1985 del Régimen Electoral General",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+        },
+        {
+          "label": "BOE · Constitución Española, artículos 11, 99 y 159",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2660",
+      "title": "Comparación europea de políticas de admisión e integración",
+      "statement": "Los interlocutores describen un cambio europeo y atribuyen resultados parecidos a países con programas diferentes. Una comparación debe especificar fechas, población, motivo de admisión y resultados de cada programa.",
+      "kind": "metodo",
+      "domain": "Migraciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [51620, 54580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué series permiten comparar empleo, vivienda y acceso a servicios con definiciones homogéneas?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [51620, 54580)",
+          "characterRange": [
+            51620,
+            54580
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2661",
+      "title": "Frontera jurídica, identidad local y cooperación cotidiana",
+      "statement": "Apaolaza usa su experiencia en una zona fronteriza para asociar identidad local y relación con vecinos. Documentar el caso requiere distinguir jurisdicción, costumbres y prácticas de colaboración cotidiana.",
+      "kind": "concepto",
+      "domain": "Identidad y territorio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [55790, 59390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas persisten en ambos lados y qué instituciones las regulan?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [55790, 59390)",
+          "characterRange": [
+            55790,
+            59390
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2662",
+      "title": "Desplazamiento por violencia y participación en un censo electoral",
+      "statement": "Los invitados relacionan salidas por amenazas con efectos electorales en el País Vasco y luego dan una estimación amplia. Se necesitan definiciones de desplazamiento, testimonios contrastados y registros censales para evaluar ambos fenómenos.",
+      "kind": "metodo",
+      "domain": "Memoria histórica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [60900, 65750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo distinguir traslados por presión, otras migraciones internas y cambios de censo posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [60900, 65750)",
+          "characterRange": [
+            60900,
+            65750
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 5/1985 del Régimen Electoral General",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+        },
+        {
+          "label": "BOE · Ley 29/2011 de reconocimiento y protección integral a las víctimas del terrorismo",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039"
+        }
+      ]
+    },
+    {
+      "id": "idea-2663",
+      "title": "Reinserción, delitos acreditados y atribuciones sobre agresiones",
+      "statement": "La conversación reúne testimonios sobre intimidación y juicios sobre programas de reinserción. Para acreditarlos se deben consultar resoluciones, criterios de esos programas y documentación propia de cada agresión.",
+      "kind": "metodo",
+      "domain": "Derechos y seguridad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [66840, 71020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué expediente documenta una conducta, una medida y sus condiciones en cada caso?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [66840, 71020)",
+          "characterRange": [
+            66840,
+            71020
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 29/2011 de reconocimiento y protección integral a las víctimas del terrorismo",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039"
+        }
+      ]
+    },
+    {
+      "id": "idea-2664",
+      "title": "Preferencias juveniles y significado de una expresión identitaria",
+      "statement": "El invitado interpreta algunas manifestaciones juveniles como búsqueda de raíces y no como alineamiento partidario automático. Para evaluar la hipótesis se necesitan preguntas separadas sobre pertenencia, valores y voto.",
+      "kind": "tesis",
+      "domain": "Sociología política",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [72600, 75110)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evolución reflejan las cohortes y cómo se comparan las distintas dimensiones de identificación?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [72600, 75110)",
+          "characterRange": [
+            72600,
+            75110
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2665",
+      "title": "Acuerdo sobre hechos y desacuerdo sobre políticas",
+      "statement": "En el cierre, ambos interlocutores plantean que se puede acordar una descripción y sostener políticas diferentes, como en la regulación laboral. Distinguir datos, valores y efectos esperados permite precisar el desacuerdo.",
+      "kind": "concepto",
+      "domain": "Deliberación pública",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F79",
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "author": "Chapu Apaolaza y Roberto Vaquero",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [74740, 77940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acuerdo empírico queda escrito y qué diferencia depende de objetivos o instrumentos?",
+      "evidence": [
+        {
+          "sourceId": "F79",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [74740, 77940)",
+          "characterRange": [
+            74740,
+            77940
+          ],
+          "speaker": "Chapu Apaolaza y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -147530,6 +148381,186 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El gobierno provisional pertenece a la propuesta política que debe distinguirse del procedimiento vigente.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3464",
+      "from": "idea-2646",
+      "to": "idea-2623",
+      "kind": "precisa",
+      "note": "Una hipótesis sobre continuidad política se puede dividir en resultados observables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3465",
+      "from": "idea-2647",
+      "to": "idea-2624",
+      "kind": "precisa",
+      "note": "Los datos del escrutinio y las impugnaciones responden a preguntas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3466",
+      "from": "idea-2648",
+      "to": "idea-2484",
+      "kind": "precisa",
+      "note": "Articula la distinción entre apoyos de investidura y comportamiento posterior de una cámara.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3467",
+      "from": "idea-2649",
+      "to": "idea-2626",
+      "kind": "precisa",
+      "note": "La trazabilidad de gasto permite interpretar qué mide la comparación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3468",
+      "from": "idea-2650",
+      "to": "idea-2485",
+      "kind": "precisa",
+      "note": "La controversia debe situarse en una serie temporal y en relación con otros sucesos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3469",
+      "from": "idea-2651",
+      "to": "idea-2634",
+      "kind": "relaciona",
+      "note": "El control institucional puede estudiarse en procedimientos concretos con funciones diferenciadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3470",
+      "from": "idea-2652",
+      "to": "idea-2634",
+      "kind": "precisa",
+      "note": "La supervisión requiere identificar la norma específica para cada función.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3471",
+      "from": "idea-2653",
+      "to": "idea-2571",
+      "kind": "relaciona",
+      "note": "La aplicación de reglas públicas y la experiencia de convivencia tienen evidencias distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3472",
+      "from": "idea-2654",
+      "to": "idea-2548",
+      "kind": "precisa",
+      "note": "La historia editorial de una pieza permite distinguir presión referida y cambio observado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3473",
+      "from": "idea-2655",
+      "to": "idea-2547",
+      "kind": "ejemplifica",
+      "note": "Un resultado puede evaluarse si se conserva la predicción anterior y sus condiciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3474",
+      "from": "idea-2656",
+      "to": "idea-2625",
+      "kind": "relaciona",
+      "note": "La diferenciación entre partidos se puede medir por compromisos, apoyos y trayectorias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3475",
+      "from": "idea-2657",
+      "to": "idea-2624",
+      "kind": "matiza",
+      "note": "Una cifra exacta de escaños todavía requiere explicitar qué comparación le asigna importancia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3476",
+      "from": "idea-2658",
+      "to": "idea-2650",
+      "kind": "relaciona",
+      "note": "Los cambios de imagen deben vincularse con un indicador de preferencia y con el momento del estímulo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3477",
+      "from": "idea-2659",
+      "to": "idea-2647",
+      "kind": "precisa",
+      "note": "La atribución de irregularidades electorales no se puede deducir de la nacionalización de un grupo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3478",
+      "from": "idea-2660",
+      "to": "idea-2594",
+      "kind": "precisa",
+      "note": "Un juicio sobre integración requiere indicadores comunes y contextos regionales identificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3479",
+      "from": "idea-2661",
+      "to": "idea-2653",
+      "kind": "matiza",
+      "note": "La identidad puede manifestarse en prácticas diferentes de los símbolos de los edificios públicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3480",
+      "from": "idea-2662",
+      "to": "idea-2647",
+      "kind": "relaciona",
+      "note": "El padrón y el censo permiten analizar quién podía votar con independencia de una interpretación partidaria.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3481",
+      "from": "idea-2663",
+      "to": "idea-2627",
+      "kind": "relaciona",
+      "note": "La ejecución de una condena, una medida posterior y una nueva imputación son actos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3482",
+      "from": "idea-2664",
+      "to": "idea-2656",
+      "kind": "relaciona",
+      "note": "La afinidad con un marco cultural y la conducta electoral son variables que pueden divergir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3483",
+      "from": "idea-2665",
+      "to": "idea-2547",
+      "kind": "precisa",
+      "note": "Una comparación pública mejora si define qué evidencia puede cambiar una posición.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -152916,6 +153947,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 131.663 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas atribuyen las tesis de teoría política y las cotejan con el texto constitucional, documentos parlamentarios, resoluciones y registros electorales. Sigue pendiente el cotejo audiovisual."
+    },
+    "F79": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "0e9e28ed45621e080e8a83c27696cc511a0875a215e04345c41026e8ad9ee838",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 78012,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 24900,
+          "sha256": "a34dbf55b788f0d14ba2a4f5a3f10323a1b1d3237fc6d0d468747a0051904e07",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Resultados, apoyos de investidura, campañas, justicia, Fiscalía, símbolos y posiciones en País Vasco y Navarra."
+        },
+        {
+          "start": 24900,
+          "end": 50000,
+          "sha256": "786a4df1efa52312e346d29a90157acf626d8b9bb43171728f4e3c645c6cd607",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Tratamiento mediático, sucesión partidaria, fragmentación, campañas, elegibilidad y nacionalidad."
+        },
+        {
+          "start": 50000,
+          "end": 74700,
+          "sha256": "7ca0fa4c393ba3b57eb1cb50e0f83a1416910102c1ba55443811247353edd0e1",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Agenda política, comparación migratoria, identidad y territorio, desplazamiento por violencia, memoria y preferencias generacionales."
+        },
+        {
+          "start": 74700,
+          "end": 78012,
+          "sha256": "b5fc98736ef764a3cb6936f5dc277b92b1e6a0faeb499852503c6f2f8f41431c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Hábitos de información, diálogo entre perspectivas, acuerdos delimitados y despedida."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 78.012 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas sitúan las interpretaciones poselectorales, distinguen reglas jurídicas de atribuciones y señalan qué pronósticos pueden comprobarse. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
