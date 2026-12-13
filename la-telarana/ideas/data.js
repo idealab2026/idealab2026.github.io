@@ -64435,6 +64435,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El episodio menciona una patente sobre el uso de una forma piramidal. La existencia de una patente no sustituye una comprobación experimental."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [107050, 108190)",
+          "characterRange": [
+            107050,
+            108190
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación pone como ejemplo la historia de una patente sobre el uso de la forma piramidal."
         }
       ],
       "documentaryReferences": [
@@ -65268,6 +65281,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Vivas recurre al diario de Merer para anclar una fase del suministro de piedra durante el reinado de Keops."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [77160, 79000)",
+          "characterRange": [
+            77160,
+            79000
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas identifica el antiguo registro de transporte como un indicio sobre las operaciones relacionadas con la pirámide de Keops."
         }
       ],
       "documentaryReferences": [
@@ -65926,6 +65952,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [91440, 94580)",
+          "characterRange": [
+            91440,
+            94580
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo trata la diferencia entre capacidades establecidas de detección y las afirmaciones no confirmadas sobre estructuras bajo Guiza."
         }
       ],
       "documentaryReferences": [
@@ -65964,6 +66003,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [97650, 99650)",
+          "characterRange": [
+            97650,
+            99650
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se habla de la detección de vacíos y de cómo la publicación de métodos permite comprobar lo que acredita la medición."
         }
       ],
       "documentaryReferences": [
@@ -66085,6 +66137,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [166650, 168000)",
+          "characterRange": [
+            166650,
+            168000
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación usa la estabilidad de una base ancha para explicar por qué la forma piramidal pudo surgir en contextos distintos."
         }
       ]
     },
@@ -66302,6 +66367,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [73830, 78710)",
+          "characterRange": [
+            73830,
+            78710
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación compara el número transmitido por Heródoto con el anclaje temporal que brinda el diario de Merer."
         }
       ],
       "documentaryReferences": [
@@ -66480,6 +66558,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80160, 82550)",
+          "characterRange": [
+            80160,
+            82550
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas retoma la terminación de la Pirámide Acodada y la construcción separada de la Roja al examinar las explicaciones de Dahshur."
         }
       ],
       "documentaryReferences": [
@@ -66522,6 +66613,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [82210, 84100)",
+          "characterRange": [
+            82210,
+            84100
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas vuelve a proponer una relación entre las dos pendientes y acontecimientos solares."
         }
       ],
       "documentaryReferences": [
@@ -66644,6 +66748,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9100, 13050)",
+          "characterRange": [
+            9100,
+            13050
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas atribuye a los relatos de revelación un componente de pertenencia que puede orientar su recepción."
         }
       ]
     },
@@ -66708,6 +66825,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6840, 9070)",
+          "characterRange": [
+            6840,
+            9070
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas propone que la escasez de divulgación accesible ayudó a difundir relatos de misterio entre públicos interesados."
         }
       ]
     },
@@ -67111,6 +67241,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [169320, 170230)",
+          "characterRange": [
+            169320,
+            170230
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas vuelve a distinguir un viaje experimental de la corroboración de una travesía antigua."
         }
       ]
     },
@@ -67143,6 +67286,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [169980, 171200)",
+          "characterRange": [
+            169980,
+            171200
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista separa el origen polinesio de Rapa Nui de la existencia de contactos con América."
         }
       ],
       "documentaryReferences": [
@@ -67194,6 +67350,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Vivas retoma la hipótesis de que propiedades geofísicas de un lugar pudieron influir en su uso ritual y deja abierto el caso de Glastonbury."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [104940, 106050)",
+          "characterRange": [
+            104940,
+            106050
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio vuelve a distinguir variaciones geofísicas, experiencias y elecciones antiguas de un emplazamiento."
         }
       ]
     },
@@ -67495,6 +67664,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [109120, 110790)",
+          "characterRange": [
+            109120,
+            110790
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas recurre a la serpiente, el loto y los textos que acompañan las figuras de Dendera para evaluar la lectura de las imágenes."
         }
       ],
       "documentaryReferences": [
@@ -67533,6 +67715,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [109440, 109850)",
+          "characterRange": [
+            109440,
+            109850
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas atribuye el aspecto moderno de las figuras de Abidos a la superposición de signos."
         }
       ],
       "documentaryReferences": [
@@ -67744,6 +67939,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La narración relaciona la fama de Tutankamón con el hallazgo de la tumba en 1922."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [146290, 147290)",
+          "characterRange": [
+            146290,
+            147290
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación vincula la fama moderna de Tutankamón con el descubrimiento y el estado de conservación de su tumba."
         }
       ],
       "documentaryReferences": [
@@ -67982,6 +68190,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56920, 59190)",
+          "characterRange": [
+            56920,
+            59190
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio vuelve a la deriva del año civil egipcio con respecto al ciclo aparente de Sirio y a su atribución a Esnofru y Ramsés II."
         }
       ],
       "documentaryReferences": [
@@ -68032,6 +68253,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [58730, 59400)",
+          "characterRange": [
+            58730,
+            59400
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas interpreta la iluminación del templo de Abu Simbel como parte de una propuesta relativa al calendario."
         }
       ],
       "documentaryReferences": [
@@ -68228,6 +68462,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [144070, 145750)",
+          "characterRange": [
+            144070,
+            145750
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas menciona su hipótesis de una tumba a partir de relaciones entre monumentos y el trabajo que exigiría comprobarla."
         }
       ],
       "documentaryReferences": [
@@ -70099,6 +70346,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [158050, 162220)",
+          "characterRange": [
+            158050,
+            162220
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas distingue la trayectoria histórica de las creencias de lo que una persona cree y de cómo valora su fe."
         }
       ]
     },
@@ -72959,6 +73219,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [134300, 137100)",
+          "characterRange": [
+            134300,
+            137100
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista discute el efecto del cine y los relatos sobre la imagen de Cleopatra y su poder."
         }
       ],
       "documentaryReferences": [
@@ -73851,6 +74124,1686 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1633",
+      "title": "Experiencia, autovaloración y medición de la calibración",
+      "statement": "Vivas y Buerbaum invocan a Dunning y Kruger para relacionar conocimiento y confianza. Las revisiones metodológicas advierten que comparar la autovaloración con medidas ruidosas de rendimiento puede producir un patrón aparente.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4700, 6600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado aparece al medir rendimiento y calibración con evaluaciones independientes?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4700, 6600)",
+          "characterRange": [
+            4700,
+            6600
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "McIntosh y colaboradores · prueba empírica de una explicación del efecto Dunning–Kruger",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9727674/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1634",
+      "title": "Difusión de contenidos polémicos e identificación del efecto de recomendación",
+      "statement": "Los participantes proponen que refutar un bulo puede aumentar la difusión de una publicación por su componente polémico. El ejemplo observado admite explicaciones relacionadas con la audiencia previa, el formato y la conversación.",
+      "kind": "tesis",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [14580, 16540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten aislar el papel de la recomendación de los cambios en tema, audiencia o producción?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14580, 16540)",
+          "characterRange": [
+            14580,
+            16540
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1635",
+      "title": "Distancias temporales dentro del Egipto antiguo",
+      "statement": "Vivas usa la distancia entre Guiza y Cleopatra para señalar cambios que una etiqueta civilizatoria amplia puede ocultar. La comparación debe explicitar fechas de monumentos, reinados y periodos intermedios.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19060, 21350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos políticos o religiosos cambiaron entre dos casos separados por más de un milenio?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19060, 21350)",
+          "characterRange": [
+            19060,
+            21350
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · periodización egipcia y dinastías",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Hatshepsut_From_Queen_to_Pharaoh.pdf#page=23"
+        },
+        {
+          "label": "Universidad de Harvard · Digital Giza, personas y monumentos",
+          "url": "https://giza.fas.harvard.edu/commontopics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1636",
+      "title": "Fronteras naturales y prueba de una explicación de continuidad estatal",
+      "statement": "Vivas atribuye importancia a desiertos, cataratas y el valle del Nilo. La protección y la conectividad deben evaluarse con pasos, rutas de oasis, cambios de frontera y casos de control externo.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [22350, 24260)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué entradas y circuitos de intercambio se mantuvieron en periodos de integración y de fragmentación?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22350, 24260)",
+          "characterRange": [
+            22350,
+            24260
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1637",
+      "title": "Colina primordial y genealogía divina en una lectura del paisaje",
+      "statement": "Vivas expone una cosmogonía egipcia en la que el surgimiento de una colina y el nacimiento del Sol dan paso a varias generaciones de divinidades. El alcance depende de qué tradición y fuente se estén leyendo.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23920, 26490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué variantes se conocen por centro de culto y en qué monumentos se emplea el motivo de la colina?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23920, 26490)",
+          "characterRange": [
+            23920,
+            26490
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Academic · fuentes para estudiar creencias y prácticas funerarias egipcias",
+          "url": "https://academic.oup.com/edited-volume/34502/chapter-abstract/292768854"
+        }
+      ]
+    },
+    {
+      "id": "idea-1638",
+      "title": "Solarización de la monarquía y transformación de la tumba regia",
+      "statement": "Vivas interpreta el ascenso del simbolismo solar como parte de una transición hacia monumentos elevados. La titulatura, la cronología de construcción y los textos funerarios son pruebas distintas para comprobar esa propuesta.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [26490, 28140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios cronológicos en cada registro pudieron anteceder o seguir a la transformación arquitectónica?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26490, 28140)",
+          "characterRange": [
+            26490,
+            28140
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Miroslav Bárta · reinados y desarrollo institucional de la IV a la VIII dinastía",
+          "url": "https://escholarship.org/uc/item/67n4m4c4"
+        },
+        {
+          "label": "Oxford Academic · fuentes para estudiar creencias y prácticas funerarias egipcias",
+          "url": "https://academic.oup.com/edited-volume/34502/chapter-abstract/292768854"
+        }
+      ]
+    },
+    {
+      "id": "idea-1639",
+      "title": "Redistribución de recursos y trabajo estacional en obra pública",
+      "statement": "Vivas vincula los ciclos de inundación con la movilización de trabajadores y el suministro de raciones. Las evidencias de depósitos y pagos permiten examinar la hipótesis sin presuponer la inexistencia general de propiedad ni una sola clase laboral.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [28600, 30370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros distinguen obligaciones, reservas, trabajos especializados y propiedad en tiempos y regiones concretos?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28600, 30370)",
+          "characterRange": [
+            28600,
+            30370
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ben Haring · UCLA Encyclopedia of Egyptology, economía, valores y raciones",
+          "url": "https://escholarship.org/uc/item/2t01s4qj"
+        },
+        {
+          "label": "Ancient Egypt Research Associates · asentamiento de Heit el-Ghurab",
+          "url": "https://aeraweb.org/projects/lost-city/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1640",
+      "title": "Prerrogativas provinciales y cambio del programa monumental",
+      "statement": "Vivas propone que la negociación con élites y gobernadores contribuyó a desplazar recursos desde obras reales hacia complejos provinciales. Cambios en tamaño de monumentos, cargos y recursos deben comprobarse con series fechadas.",
+      "kind": "tesis",
+      "domain": "Historia y memoria",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [30950, 34070)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia podría distinguir decisiones fiscales, cambios de simbología y pérdida de control central?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [30950, 34070)",
+          "characterRange": [
+            30950,
+            34070
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Miroslav Bárta · reinados y desarrollo institucional de la IV a la VIII dinastía",
+          "url": "https://escholarship.org/uc/item/67n4m4c4"
+        },
+        {
+          "label": "Metropolitan Museum of Art · fin del Reino Antiguo y reunificación en el Reino Medio",
+          "url": "https://www.metmuseum.org/ko/essays/egypt-in-the-middle-kingdom-2030-1640-b-c"
+        }
+      ]
+    },
+    {
+      "id": "idea-1641",
+      "title": "Fragilidad de las crecidas, reservas y registros de recursos",
+      "statement": "Vivas distingue la fertilidad asociada a un ciclo agrícola de la seguridad frente a inundaciones anómalas. Contar ganado o almacenar grano son prácticas cuya periodicidad y alcance requieren registros propios.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [36080, 38220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué series permiten reconstruir cosechas, inventarios, obligaciones y mecanismos de respuesta?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [36080, 38220)",
+          "characterRange": [
+            36080,
+            38220
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ben Haring · UCLA Encyclopedia of Egyptology, economía, valores y raciones",
+          "url": "https://escholarship.org/uc/item/2t01s4qj"
+        },
+        {
+          "label": "Metropolitan Museum of Art · agricultura e inundación del Nilo",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/An_Egyptian_Bestiary_The_Metropolitan_Museum_of_Art_Bulletin_v_52_no_4_Spring_1995.pdf#page=40"
+        }
+      ]
+    },
+    {
+      "id": "idea-1642",
+      "title": "Realeza ritual y atribución de responsabilidades por una crisis",
+      "statement": "Vivas recoge la analogía del rey obligado a sostener un orden cósmico. Esa responsabilidad simbólica se distingue de coerción jurídica y de explicaciones materiales de inundaciones o crisis alimentarias.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38630, 39870)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inscripciones y ritos hacen atribuible el orden a la figura regia en un periodo?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38630, 39870)",
+          "characterRange": [
+            38630,
+            39870
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Miroslav Bárta · reinados y desarrollo institucional de la IV a la VIII dinastía",
+          "url": "https://escholarship.org/uc/item/67n4m4c4"
+        }
+      ]
+    },
+    {
+      "id": "idea-1643",
+      "title": "Fórmula ritual, código jurídico y demostración de un préstamo",
+      "statement": "Vivas contrapone fórmulas egipcias sobre el juicio de los difuntos, normas mesopotámicas y mandamientos bíblicos. Las coincidencias de prohibiciones no resuelven por sí mismas la relación entre tradiciones, los géneros ni una vía de transmisión.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [40010, 42800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué paralelos datados y conexiones textuales aportan un criterio para distinguir semejanza y préstamo?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [40010, 42800)",
+          "characterRange": [
+            40010,
+            42800
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · papiro con el pesaje del corazón y representación de Maat",
+          "url": "https://www.metmuseum.org/art/collection/search/557657"
+        }
+      ]
+    },
+    {
+      "id": "idea-1644",
+      "title": "Continuidad de cultos y legitimación de dinastías foráneas",
+      "statement": "Vivas describe a conquistadores que adaptan prácticas egipcias y alude a la adopción de formas faraónicas por los Ptolomeos. La continuidad debe medirse por provincia, institución y época bajo cada nuevo poder.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [42810, 44500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué titulaturas, templos y documentos de gobierno muestran adopción, adaptación o sustitución?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [42810, 44500)",
+          "characterRange": [
+            42810,
+            44500
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · prácticas funerarias y retratos bajo gobierno romano",
+          "url": "https://www.metmuseum.org/de/press-releases/ancient-faces-mummy-portraits-from-roman-egypt-2000-exhibitions"
+        },
+        {
+          "label": "Metropolitan Museum of Art · periodización egipcia y dinastías",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Hatshepsut_From_Queen_to_Pharaoh.pdf#page=23"
+        }
+      ]
+    },
+    {
+      "id": "idea-1645",
+      "title": "Daños en relieves y diagnóstico de lugar, época e intención",
+      "statement": "Vivas enumera marcas que podrían corresponder a preparación de una superficie o alteración de una imagen. Los estudios de estatuas egipcias distinguen daño deliberado, deposición, reutilización y deterioro.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44450, 46200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué marcas, relaciones estratigráficas y comparaciones identifican una intervención antes de atribuirle intención?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44450, 46200)",
+          "characterRange": [
+            44450,
+            46200
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Antiquity · estudio de la alteración, deposición y reutilización de estatuas de Hatshepsut",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/afterlife-of-hatshepsuts-statuary/F22D001E29438008136B6DA04F57C627"
+        }
+      ]
+    },
+    {
+      "id": "idea-1646",
+      "title": "Hicsos, pueblos del mar y límites de las genealogías retrospectivas",
+      "statement": "Vivas vincula episodios de movilidad y ocupación con tradiciones de origen posteriores. La documentación de la época distingue la dinastía hicsa del horizonte de Ramsés III, perteneciente a la XX dinastía. Extrapolar hacia identidades posteriores exige una cadena de evidencia independiente.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [47600, 50330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué nombres y prácticas constan en fuentes contemporáneas y qué pruebas faltan para conectar poblaciones y relatos posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [47600, 50330)",
+          "characterRange": [
+            47600,
+            50330
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Stantis y colaboradores · movilidad y análisis isotópico en Tell el-Dab’a",
+          "url": "https://doi.org/10.1371/journal.pone.0235414"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Ramsés III y el templo de Medinet Habu",
+          "url": "https://egymonuments.gov.eg/en/monuments/the-temple-of-medinet-habu"
+        }
+      ]
+    },
+    {
+      "id": "idea-1647",
+      "title": "Etnónimo en la estela de Merneptah y continuidad histórica",
+      "statement": "Vivas menciona el testimonio de la estela de Merneptah al tratar nombres de poblaciones. Una inscripción puede acreditar el uso de una denominación en un contexto y fecha. No establece por sí sola la identidad de todos los grupos posteriores ni cambios de nombre en época romana.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [49200, 50390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros intermedios permiten estudiar continuidad del nombre, cambios de uso y nuevas denominaciones administrativas?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [49200, 50390)",
+          "characterRange": [
+            49200,
+            50390
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Chicago · estela de Merneptah y mención de Israel",
+          "url": "https://oi-idb-static.uchicago.edu/multimedia/82/oimp31.pdf#page=83"
+        }
+      ]
+    },
+    {
+      "id": "idea-1648",
+      "title": "Coerción documentada y tradición moderna sobre constructores de pirámides",
+      "statement": "Vivas cuestiona la escena cinematográfica de constructores esclavizados y distingue algunas modalidades de trabajo forzado. El registro de arrendamiento, propiedad, dependencia y coerción varía según época y actividad.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [50710, 52750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes corresponden específicamente al Reino Antiguo y cuáles describen relaciones laborales de siglos posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [50710, 52750)",
+          "characterRange": [
+            50710,
+            52750
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ben Haring · UCLA Encyclopedia of Egyptology, economía, valores y raciones",
+          "url": "https://escholarship.org/uc/item/2t01s4qj"
+        },
+        {
+          "label": "Oxford Research Encyclopedia · esclavitud y formas de coerción laboral en Egipto faraónico y helenístico",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553474494"
+        },
+        {
+          "label": "Ancient Egypt Research Associates · asentamiento de Heit el-Ghurab",
+          "url": "https://aeraweb.org/projects/lost-city/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1649",
+      "title": "Alineaciones comparables de Malta y Egipto y diseño de la prueba",
+      "statement": "Vivas compara orientaciones en templos datados en épocas diferentes. Para discutir una correspondencia deben explicitarse la fecha, la ubicación, la topografía y el elemento arquitectónico de cada medida.",
+      "kind": "metodo",
+      "domain": "Arqueoastronomía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [54220, 55380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué orientaciones se eligieron antes de comparar y qué patrones aparecen en el conjunto de templos?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [54220, 55380)",
+          "characterRange": [
+            54220,
+            55380
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · datación y descripción de los templos megalíticos de Malta",
+          "url": "https://whc.unesco.org/en/list/132"
+        }
+      ]
+    },
+    {
+      "id": "idea-1650",
+      "title": "Moneda acuñada, precio contable e intercambio en especie",
+      "statement": "Vivas describe raciones y trueques. Los registros de Deir el-Medina incluyen precios expresados en unidades como el deben, que permiten distinguir medida de valor, medio de pago y moneda acuñada.",
+      "kind": "objecion",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [59400, 61820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indica cada contrato sobre la unidad en que se fija un precio y los bienes con que se liquida?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [59400, 61820)",
+          "characterRange": [
+            59400,
+            61820
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ben Haring · UCLA Encyclopedia of Egyptology, economía, valores y raciones",
+          "url": "https://escholarship.org/uc/item/2t01s4qj"
+        }
+      ]
+    },
+    {
+      "id": "idea-1651",
+      "title": "Protesta laboral y raciones en el papiro de Turín",
+      "statement": "Vivas menciona el paro de trabajadores de la necrópolis de Tebas en tiempos de Ramsés III. El papiro de Turín documenta la reclamación de raciones de grano impagadas y registra los lugares y momentos de la protesta.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [59750, 60880)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del sistema de pagos y reclamaciones puede establecerse con este documento?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [59750, 60880)",
+          "characterRange": [
+            59750,
+            60880
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Egipcio de Turín · papiro de la huelga del reinado de Ramsés III",
+          "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1652",
+      "title": "Vida cotidiana representada y aspiración funeraria",
+      "statement": "Vivas contrasta escenas de jardines, pesca y caza con la vida que sus comitentes aspiraban a perpetuar. Restos de consumo y viviendas pueden ofrecer una prueba distinta sobre hábitos, recursos y su distribución.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [62220, 64310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fragmentos de una escena se corroboran en depósitos domésticos y cuáles son convenciones de representación?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [62220, 64310)",
+          "characterRange": [
+            62220,
+            64310
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Academic · fuentes para estudiar creencias y prácticas funerarias egipcias",
+          "url": "https://academic.oup.com/edited-volume/34502/chapter-abstract/292768854"
+        }
+      ]
+    },
+    {
+      "id": "idea-1653",
+      "title": "Templo, imágenes y circulación de mensajes en el valle del Nilo",
+      "statement": "Vivas atribuye al templo una función de comunicación junto a sus tareas económicas y rituales. La difusión exige reconstruir quién accedía a imágenes, inscripciones y reuniones, y con qué autoridad actuaba el personal.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [64520, 66780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos acreditan los circuitos de transmisión entre una autoridad central y comunidades concretas?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [64520, 66780)",
+          "characterRange": [
+            64520,
+            66780
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1654",
+      "title": "Secuencia de construcción y comprobación de fases de una pirámide",
+      "statement": "Vivas describe un trabajo simultáneo de equipos y propone adaptaciones según la altura. La existencia de rampas en ciertos monumentos y marcas de ejecución en algunas superficies permite contrastar métodos sin fijar una secuencia exacta para todos.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [68280, 70600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rastros documentan cambios de acceso, acabado y material entre partes datadas del mismo monumento?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [68280, 70600)",
+          "characterRange": [
+            68280,
+            70600
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Harvard · Digital Giza, personas y monumentos",
+          "url": "https://giza.fas.harvard.edu/commontopics/"
+        },
+        {
+          "label": "Ministerio de Turismo y Antigüedades de Egipto · Pirámide Acodada de Dahshur",
+          "url": "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1655",
+      "title": "Transporte monumental y evidencia de un itinerario mixto",
+      "statement": "Vivas reúne rastros de pistas, trineos y canales y plantea un uso particular de la flotación para mover monolitos. Su viabilidad y su uso histórico requieren medidas del canal y pruebas específicas del objeto examinado.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [70570, 73150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué huellas discriminan la hipótesis sobre un monolito de otros métodos de carga y descarga?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70570, 73150)",
+          "characterRange": [
+            70570,
+            73150
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Francés de Arqueología Oriental · excavaciones de Uadi el-Jarf y diario de Merer",
+          "url": "https://www.ifao.egnet.net/recherche/archeologie/ouadi-el-jarf/"
+        },
+        {
+          "label": "Ghoneim y colaboradores · investigación sobre la antigua rama Ahramat del Nilo",
+          "url": "https://doi.org/10.1038/s43247-024-01379-7"
+        }
+      ]
+    },
+    {
+      "id": "idea-1656",
+      "title": "Supuestos para estimar la producción diaria en Guiza",
+      "statement": "Vivas y Buerbaum ensayan una media con un número aproximado de bloques y años. Esa media no establece jornadas o rendimiento de un equipo sin conocer volumen de roca de base, rellenos, días efectivos y número de equipos.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [74400, 77090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué intervalos se obtienen al variar esos supuestos y qué observaciones acotan mejor la estimación?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [74400, 77090)",
+          "characterRange": [
+            74400,
+            77090
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Harvard · Digital Giza, personas y monumentos",
+          "url": "https://giza.fas.harvard.edu/commontopics/"
+        },
+        {
+          "label": "Instituto Francés de Arqueología Oriental · excavaciones de Uadi el-Jarf y diario de Merer",
+          "url": "https://www.ifao.egnet.net/recherche/archeologie/ouadi-el-jarf/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1657",
+      "title": "Seked y medición de la pendiente en problemas egipcios",
+      "statement": "Vivas introduce el seked como forma egipcia de describir pendientes. El papiro de Rhind permite reconstruir la razón horizontal por codo de elevación y distinguirla de atribuir una constante moderna al diseño.",
+      "kind": "concepto",
+      "domain": "Arqueología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [79570, 81350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proporción calcula el problema 56 y cómo se compara ese procedimiento con el registro del Reino Antiguo?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [79570, 81350)",
+          "characterRange": [
+            79570,
+            81350
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Washington · problemas del papiro de Rhind sobre pendientes",
+          "url": "https://sites.math.washington.edu/~greenber/Rhind.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1658",
+      "title": "Estrellas circumpolares y ciclos en el simbolismo de la eternidad",
+      "statement": "Vivas asocia estrellas que permanecen sobre el horizonte con perduración y los ciclos del Sol con renovación. El paso de esa distinción a una orientación constructiva necesita evidencias de los dos registros.",
+      "kind": "concepto",
+      "domain": "Arqueoastronomía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [84550, 86480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos permiten localizar las nociones de duración y renovación y cómo se corresponden con orientaciones medibles?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [84550, 86480)",
+          "characterRange": [
+            84550,
+            86480
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Academic · fuentes para estudiar creencias y prácticas funerarias egipcias",
+          "url": "https://academic.oup.com/edited-volume/34502/chapter-abstract/292768854"
+        },
+        {
+          "label": "Museo Egipcio de Turín · tablas astronómicas de decanos en ataúdes",
+          "url": "https://www.museoegizio.it/en/collections-and-research/projects/the-diagonal-star-tables-of-ancient-egypt-corpus-texts-and-cosmology/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1659",
+      "title": "Tablas diagonales de decanos y división de la noche",
+      "statement": "Vivas explica que algunas tapas de ataúd tabulan estrellas que caracterizan tramos nocturnos en intervalos de diez días. El Museo Egipcio de Turín conserva y estudia el corpus material y su contexto funerario.",
+      "kind": "metodo",
+      "domain": "Arqueoastronomía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [86650, 89020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se puede reconstruir sobre observación, horas y organización del calendario a partir de las tablas conservadas?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [86650, 89020)",
+          "characterRange": [
+            86650,
+            89020
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Egipcio de Turín · tablas astronómicas de decanos en ataúdes",
+          "url": "https://www.museoegizio.it/en/collections-and-research/projects/the-diagonal-star-tables-of-ancient-egypt-corpus-texts-and-cosmology/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1660",
+      "title": "Poblamiento de islas y diferencia entre presencia humana y puente terrestre",
+      "statement": "Vivas contrapone viajes marinos y cambios de costa en el Mediterráneo. Cualquier reconstrucción requiere fechar fauna, niveles del mar, primeros asentamientos y evidencias de navegación por separado.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [89200, 91400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicios sitúan las primeras ocupaciones respecto de los cambios paleogeográficos verificables?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [89200, 91400)",
+          "characterRange": [
+            89200,
+            91400
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1661",
+      "title": "Permisos y anuncios de excavación como objetos de análisis",
+      "statement": "Vivas relaciona la gestión egipcia de permisos y anuncios con turismo y con el protagonismo de investigadores locales. Esas interpretaciones se pueden estudiar mediante normas, cronologías de comunicados y participación efectiva en misiones.",
+      "kind": "tesis",
+      "domain": "Patrimonio",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [99480, 102800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué procedimientos y cambios documentados permiten comprobar las razones atribuidas a las decisiones?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [99480, 102800)",
+          "characterRange": [
+            99480,
+            102800
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1662",
+      "title": "Práctica de momificación y alcance de la anatomía inferida",
+      "statement": "Vivas vincula la manipulación ritual de cuerpos con el conocimiento de órganos. Constatar una práctica de conservación no establece por sí solo el conocimiento funcional ni la generalización de una práctica en todas las épocas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [111180, 114390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencias aparecen entre evidencias anatómicas, tratados escritos y variaciones de la preparación funeraria?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [111180, 114390)",
+          "characterRange": [
+            111180,
+            114390
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1663",
+      "title": "Papiros médicos y evidencia independiente de eficacia",
+      "statement": "Vivas menciona textos de reproducción y predicción del sexo fetal. Los papiros documentan que circulaban ciertas pruebas y remedios; su eficacia exige una evaluación separada y concordante para cada resultado.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [114420, 115740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documenta cada texto y qué objetivo y método tendría un estudio para comprobar una afirmación de eficacia?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [114420, 115740)",
+          "characterRange": [
+            114420,
+            115740
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Jason Olszynko-Gryn · historia comparada de pruebas de embarazo y papiro de Berlín",
+          "url": "https://pure.strath.ac.uk/ws/portalfiles/portal/184633055/Olszynko-Gryn-MITP-2023-A-Womans-Right-to-Know.pdf#page=15"
+        }
+      ]
+    },
+    {
+      "id": "idea-1664",
+      "title": "Prótesis conservadas y prueba de uso durante la vida",
+      "statement": "Vivas menciona prótesis en conjunto. El estudio radiológico y las reconstrucciones de dedos artificiales permiten separar posibilidad funcional de uso probado de un ejemplar particular.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [115580, 117550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué señales de desgaste, ajuste o contexto funerario permiten evaluar el uso en vida?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [115580, 117550)",
+          "characterRange": [
+            115580,
+            117550
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "The Anatomical Record · estudio arqueológico y radiológico de un dedo protésico",
+          "url": "https://doi.org/10.1002/ar.23135"
+        }
+      ]
+    },
+    {
+      "id": "idea-1665",
+      "title": "Vestimenta, material conservado y función atribuida",
+      "statement": "Vivas propone funciones prácticas para prendas y cosméticos a partir de clima, representaciones y restos. Una explicación fisiológica específica necesita datos distintos de la presencia de la prenda o su forma.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [118380, 121780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué marcas de uso, procedencia e inscripciones permiten distinguir prácticas, adornos y funciones atribuidas?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [118380, 121780)",
+          "characterRange": [
+            118380,
+            121780
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1666",
+      "title": "Nombre, sombra, ba, ka y akh en el imaginario funerario",
+      "statement": "Vivas presenta elementos de la persona en el pensamiento egipcio. Las colecciones y textos muestran atributos y tareas distintos, como las ofrendas al ka y la movilidad del ba. Las equivalencias modernas son aproximaciones.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [122100, 126990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué funciones se documentan en objetos y textos de cada periodo y qué diferencias se pierden al usar una sola palabra para todas?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [122100, 126990)",
+          "characterRange": [
+            122100,
+            126990
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Fitzwilliam de la Universidad de Cambridge · atributos de la persona en el antiguo Egipto",
+          "url": "https://book-of-the-dead.fitzmuseum.cam.ac.uk/explore/book-of-the-dead/the-soul-in-ancient-egypt"
+        },
+        {
+          "label": "Oxford Academic · fuentes para estudiar creencias y prácticas funerarias egipcias",
+          "url": "https://academic.oup.com/edited-volume/34502/chapter-abstract/292768854"
+        }
+      ]
+    },
+    {
+      "id": "idea-1667",
+      "title": "Campos de Iaru y sustitutos de trabajo en el ajuar",
+      "statement": "Vivas interpreta los campos funerarios como proyección idealizada de la agricultura y vincula los ushebtis al trabajo en el más allá. Las figurillas y sus fórmulas permiten comprobar las obligaciones imaginadas.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [127630, 129270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos del ajuar explican el papel de las figurillas y cómo varían su número y uso?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [127630, 129270)",
+          "characterRange": [
+            127630,
+            129270
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Academic · fuentes para estudiar creencias y prácticas funerarias egipcias",
+          "url": "https://academic.oup.com/edited-volume/34502/chapter-abstract/292768854"
+        },
+        {
+          "label": "British Museum · figurillas funerarias y tareas atribuidas",
+          "url": "https://www.britishmuseum.org/sites/default/files/2020-06/British-Museum_Egypt_Sudan_Newsletter5_2018.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "idea-1668",
+      "title": "Difusión de textos funerarios y acceso al más allá",
+      "statement": "Vivas describe un uso más extendido de textos funerarios en distintos soportes. Mark Smith examina si el cambio documenta un acceso nuevo o una forma nueva de exhibir y preservar creencias que podían existir antes.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [129300, 131780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hallazgos permiten distinguir quién podía aspirar al más allá de quién podía costear un texto durable?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [129300, 131780)",
+          "characterRange": [
+            129300,
+            131780
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Mark Smith · revisión de la llamada democratización del más allá",
+          "url": "https://escholarship.org/uc/item/70g428wj"
+        }
+      ]
+    },
+    {
+      "id": "idea-1669",
+      "title": "Supuestos fondos de Alejandría y clases de textos conservados",
+      "statement": "Vivas propone que algunos textos de culto circularon en ámbitos distintos de una biblioteca de estudio. Es una reconstrucción sobre instituciones de custodia y requiere distinguir copias litúrgicas, tratados y conjeturas sobre fondos perdidos.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [131820, 133360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inventarios o tradiciones de copia permiten identificar qué tipo de texto circulaba en cada institución?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [131820, 133360)",
+          "characterRange": [
+            131820,
+            133360
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1670",
+      "title": "Títulos de reinas y prueba de una regla de sucesión materna",
+      "statement": "Vivas relaciona títulos y papeles rituales de mujeres regias con su participación en la sucesión. La hipótesis de que el derecho al trono se transmitía universalmente por línea femenina ha sido cuestionada y requiere comparar casos por dinastía.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [136900, 141680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué sucesiones, títulos y genealogías serían incompatibles con la regla propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [136900, 141680)",
+          "characterRange": [
+            136900,
+            141680
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CNRS · ficha del estudio de Gay Robins sobre la hipótesis de sucesión por línea materna",
+          "url": "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=12412292"
+        },
+        {
+          "label": "Museo Kelsey de la Universidad de Michigan · mujeres, género y poder en Egipto",
+          "url": "https://lsa.umich.edu/content/dam/kelsey-assets/kelsey-publications/pdfs/women-and-gender-in-ancient-egypt.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1671",
+      "title": "Títulos de mujeres y escala de la autoridad doméstica",
+      "statement": "Vivas relaciona denominaciones honoríficas con posibles responsabilidades en la casa. Un título prueba un modo de describir un lugar social y deja abierta su aplicación cotidiana en hogares y épocas distintos.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [141700, 143060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué contratos, cartas o decisiones patrimoniales permiten evaluar el alcance de la autoridad doméstica?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [141700, 143060)",
+          "characterRange": [
+            141700,
+            143060
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Kelsey de la Universidad de Michigan · mujeres, género y poder en Egipto",
+          "url": "https://lsa.umich.edu/content/dam/kelsey-assets/kelsey-publications/pdfs/women-and-gender-in-ancient-egypt.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1672",
+      "title": "Nombres regios y visibilidad del cambio de culto",
+      "statement": "Vivas compara Tutankatón y Tutankamón para explicar cómo cambia la divinidad invocada en un nombre real. Los soportes, fechas y contextos de uso permiten contrastar ese cambio con otras políticas posteriores a Amarna.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [144950, 147120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inscripciones conservan las dos formas y qué secuencia documenta su reemplazo?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [144950, 147120)",
+          "characterRange": [
+            144950,
+            147120
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · culto, ciudad y corte del periodo de Amarna",
+          "url": "https://www.metmuseum.org/essays/art-architecture-and-the-city-in-the-reign-of-amenhotep-iv-akhenaten-ca-13531336-b-c"
+        }
+      ]
+    },
+    {
+      "id": "idea-1673",
+      "title": "Autoridad egipcia invocada en la narración de Platón",
+      "statement": "Vivas plantea que la referencia al saber egipcio aumenta la autoridad interna del relato de la Atlántida. El Timeo permite seguir quién atribuye qué a quién, y buscar testimonios externos de forma separada.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [147600, 150110)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién narra cada eslabón y qué fuente independiente vincula ese relato con un hecho?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [147600, 150110)",
+          "characterRange": [
+            147600,
+            150110
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Platón · Timeo, edición de Perseus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1674",
+      "title": "Capacidad de grabación y cambio de temas de un género divulgativo",
+      "statement": "Vivas propone que cámaras más accesibles modificaron los relatos en los medios sobre el misterio. La hipótesis requiere comprobar catálogo, duración y distribución de temas en el tiempo.",
+      "kind": "tesis",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [151250, 153250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio aparece al comparar episodios equivalentes controlando fecha, formato y disponibilidad de registros?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [151250, 153250)",
+          "characterRange": [
+            151250,
+            153250
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1675",
+      "title": "Recepción y recombinación de convenciones astronómicas",
+      "statement": "Vivas propone que observaciones y esquemas religiosos de procedencias distintas se combinaron en el Mediterráneo antiguo. La transmisión requiere localizar textos, traducciones y nuevos usos, además de constatar semejanzas.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [164600, 166480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos pueden seguirse entre textos egipcios, mesopotámicos y posteriores y qué se transforma al pasar entre ellos?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [164600, 166480)",
+          "characterRange": [
+            164600,
+            166480
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1676",
+      "title": "Año de 365 días y supuestos geográficos en una comparación de calendarios",
+      "statement": "Vivas compara el calendario egipcio con el Haab maya. Ambos aproximan el año solar, pero ese periodo es planetario y las regiones comparadas no están en un mismo paralelo. Compartir un total de días deja abiertas diferencias de estructura y uso.",
+      "kind": "objecion",
+      "domain": "Arqueoastronomía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F45",
+        "title": "La Verdad sobre los Secretos de las Pirámides de Egipto",
+        "author": "Tito Vivas y Pedro Buerbaum",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [167850, 169500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de los calendarios son comunes, cuáles responden a observaciones locales y cuáles requieren una historia de transmisión?",
+      "evidence": [
+        {
+          "sourceId": "F45",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [167850, 169500)",
+          "characterRange": [
+            167850,
+            169500
+          ],
+          "speaker": "Tito Vivas y Pedro Buerbaum",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Smithsonian National Museum of the American Indian · el Haab en el sistema de calendarios maya",
+          "url": "https://maya.nmai.si.edu/calendar/calendar-system"
+        },
+        {
+          "label": "Cambridge Ancient History · origen del calendario civil y límites de la cronología sotíaca",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/chronology/9C8F12AA4AA98BA069D7F298600AA4C8"
         }
       ]
     }
@@ -96337,6 +98290,402 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Una obra cultural puede influir en la imagen de una época y requerir verificación por detalle.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2451",
+      "from": "idea-1633",
+      "to": "idea-1446",
+      "kind": "relaciona",
+      "note": "El acceso a divulgación y la capacidad de evaluar el propio conocimiento se pueden medir por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2452",
+      "from": "idea-1634",
+      "to": "idea-1569",
+      "kind": "precisa",
+      "note": "Una publicación viral no identifica por sí sola el mecanismo de distribución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2453",
+      "from": "idea-1635",
+      "to": "idea-1486",
+      "kind": "precisa",
+      "note": "Un periodo largo contiene transformaciones que una etiqueta común no fecha.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2454",
+      "from": "idea-1636",
+      "to": "idea-1488",
+      "kind": "relaciona",
+      "note": "El Nilo conecta población y bienes dentro de un territorio con accesos variables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2455",
+      "from": "idea-1637",
+      "to": "idea-1413",
+      "kind": "precisa",
+      "note": "La orientación y la forma de un monumento admiten lecturas simbólicas situadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2456",
+      "from": "idea-1638",
+      "to": "idea-1637",
+      "kind": "precisa",
+      "note": "La relación entre cosmogonía y realeza exige rastrear motivos, títulos y práctica funeraria.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2457",
+      "from": "idea-1639",
+      "to": "idea-1437",
+      "kind": "precisa",
+      "note": "La organización de la mano de obra incluye cómo se obtienen y distribuyen recursos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2458",
+      "from": "idea-1640",
+      "to": "idea-1638",
+      "kind": "matiza",
+      "note": "La ideología solar y la capacidad estatal pueden seguir trayectorias diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2459",
+      "from": "idea-1641",
+      "to": "idea-1487",
+      "kind": "precisa",
+      "note": "La productividad de una crecida media difiere de la exposición a sequías o daños extremos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2460",
+      "from": "idea-1642",
+      "to": "idea-1484",
+      "kind": "relaciona",
+      "note": "La idea de maat aparece también en la legitimación y los deberes atribuidos al soberano.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2461",
+      "from": "idea-1643",
+      "to": "idea-1378",
+      "kind": "ejemplifica",
+      "note": "Una comparación temática necesita demostrar cómo circuló un motivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2462",
+      "from": "idea-1644",
+      "to": "idea-1495",
+      "kind": "precisa",
+      "note": "La conservación de prácticas debe documentarse mediante instituciones y fechas específicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2463",
+      "from": "idea-1645",
+      "to": "idea-1468",
+      "kind": "relaciona",
+      "note": "Una superficie intervenida puede conservar trazas de procesos diferentes que conviene separar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2464",
+      "from": "idea-1646",
+      "to": "idea-1491",
+      "kind": "matiza",
+      "note": "Movilidad, gobierno y transmisión de una tradición tienen cronologías propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2465",
+      "from": "idea-1647",
+      "to": "idea-1646",
+      "kind": "precisa",
+      "note": "Fechar un nombre no basta para reconstruir una genealogía o todas las adscripciones posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2466",
+      "from": "idea-1648",
+      "to": "idea-1437",
+      "kind": "precisa",
+      "note": "El estatuto de constructores concretos y las formas de coerción de un Estado requieren evidencia distinta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2467",
+      "from": "idea-1649",
+      "to": "idea-1480",
+      "kind": "relaciona",
+      "note": "Una observación astronómica local puede compararse si la geometría y los límites se definen en ambos lugares.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2468",
+      "from": "idea-1650",
+      "to": "idea-1651",
+      "kind": "precisa",
+      "note": "Recibir raciones y valorar un bien en una unidad de cuenta son prácticas que pueden coexistir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2469",
+      "from": "idea-1651",
+      "to": "idea-1639",
+      "kind": "permite_contrastar",
+      "note": "Un registro ramésida permite observar un mecanismo de pago en una época y un lugar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2470",
+      "from": "idea-1652",
+      "to": "idea-1497",
+      "kind": "precisa",
+      "note": "El contexto funerario informa la interpretación de escenas que parecen cotidianas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2471",
+      "from": "idea-1653",
+      "to": "idea-1643",
+      "kind": "relaciona",
+      "note": "El público y el canal de un mensaje condicionan cómo debe leerse su forma.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2472",
+      "from": "idea-1654",
+      "to": "idea-1432",
+      "kind": "precisa",
+      "note": "Las familias de soluciones deben contrastarse por fase y por conjunto arquitectónico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2473",
+      "from": "idea-1655",
+      "to": "idea-1411",
+      "kind": "precisa",
+      "note": "El transporte está documentado a escalas distintas de cada reconstrucción del itinerario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2474",
+      "from": "idea-1656",
+      "to": "idea-1434",
+      "kind": "precisa",
+      "note": "Estimar volumen de trabajo exige declarar qué se cuenta y cómo se distribuye.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2475",
+      "from": "idea-1657",
+      "to": "idea-1410",
+      "kind": "precisa",
+      "note": "Una proporción matemáticamente similar merece distinguirse del procedimiento antiguo documentado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2476",
+      "from": "idea-1658",
+      "to": "idea-1477",
+      "kind": "precisa",
+      "note": "Las observaciones circumpolares pueden compararse con repertorios funerarios diferenciados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2477",
+      "from": "idea-1659",
+      "to": "idea-1474",
+      "kind": "relaciona",
+      "note": "Los esquemas astronómicos funerarios son registros comparables con soportes y cronologías distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2478",
+      "from": "idea-1660",
+      "to": "idea-1371",
+      "kind": "precisa",
+      "note": "Conocer el relieve y la cota del mar en cada fecha acota los escenarios de conexión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2479",
+      "from": "idea-1661",
+      "to": "idea-1471",
+      "kind": "relaciona",
+      "note": "El control de difusión modifica el acceso a la información sin identificar por sí solo todos sus motivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2480",
+      "from": "idea-1662",
+      "to": "idea-1497",
+      "kind": "precisa",
+      "note": "Una práctica ritual deja evidencia de intervenciones corporales con alcance médico limitado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2481",
+      "from": "idea-1663",
+      "to": "idea-1662",
+      "kind": "precisa",
+      "note": "Documentar un procedimiento antiguo no comprueba su rendimiento como tratamiento o diagnóstico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2482",
+      "from": "idea-1664",
+      "to": "idea-1430",
+      "kind": "ejemplifica",
+      "note": "Una reconstrucción viable aporta una prueba distinta de la presencia de huellas en la pieza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2483",
+      "from": "idea-1665",
+      "to": "idea-1652",
+      "kind": "matiza",
+      "note": "Parte de la vida cotidiana se infiere a partir de un registro selectivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2484",
+      "from": "idea-1666",
+      "to": "idea-1484",
+      "kind": "relaciona",
+      "note": "El destino después de la muerte depende de cómo se concibe la persona y su continuidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2485",
+      "from": "idea-1667",
+      "to": "idea-1666",
+      "kind": "precisa",
+      "note": "Los ajuares organizan aspectos del sustento y la participación del difunto en el otro mundo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2486",
+      "from": "idea-1668",
+      "to": "idea-1667",
+      "kind": "matiza",
+      "note": "Lo que se conserva en un ajuar depende tanto de acceso material como de creencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2487",
+      "from": "idea-1669",
+      "to": "idea-1481",
+      "kind": "precisa",
+      "note": "La pérdida y supervivencia de un género dependen de sus circuitos de transmisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2488",
+      "from": "idea-1670",
+      "to": "idea-1509",
+      "kind": "relaciona",
+      "note": "Las normas de sucesión deben distinguir interpretación simbólica y resultados documentados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2489",
+      "from": "idea-1671",
+      "to": "idea-1670",
+      "kind": "matiza",
+      "note": "La autoridad documentada en una casa real o en un título no se extrapola a otros hogares.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2490",
+      "from": "idea-1672",
+      "to": "idea-1376",
+      "kind": "precisa",
+      "note": "La titulatura registra una dimensión del cambio de culto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2491",
+      "from": "idea-1673",
+      "to": "idea-1365",
+      "kind": "precisa",
+      "note": "Una cadena de autoridad dentro de un texto tiene un alcance distinto de una procedencia corroborada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2492",
+      "from": "idea-1674",
+      "to": "idea-1569",
+      "kind": "relaciona",
+      "note": "Una observación de contenidos exige separar cambios de oferta y recepción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2493",
+      "from": "idea-1675",
+      "to": "idea-1378",
+      "kind": "precisa",
+      "note": "La transmisión cultural se comprueba por secuencias y cambios reconocibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2494",
+      "from": "idea-1676",
+      "to": "idea-1392",
+      "kind": "precisa",
+      "note": "El periodo solar común y la apariencia del cielo a una latitud son magnitudes diferentes.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -99259,6 +101608,108 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 118.303 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan afirmaciones concretas mediante documentos, piezas y estudios identificables. Sigue pendiente el cotejo audiovisual."
+    },
+    "F45": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "05bce7d21ca943ff5a8cfc8578b155bc32ee145f3859297bb9fd05ed9b818164",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 172600,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 15750,
+          "sha256": "80f4ad22d7e8925ff64ed67ef9b30bebc6d4beb086688af3fb6f36f2f847001a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Apertura, autovaloración del conocimiento, divulgación, pertenencia e incentivos de la difusión."
+        },
+        {
+          "start": 15750,
+          "end": 31500,
+          "sha256": "a004f7ed748d6e57d81b2ab96669bdcf22d96e64266dfcdca6b2e38f3319c10b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Difusión algorítmica, vocación, periodización, geografía, cosmogonía, solarización y redistribución."
+        },
+        {
+          "start": 31500,
+          "end": 47500,
+          "sha256": "2091df9c00f74aad0a0197c0e63350f05418192ded2e83fe2d6844c7bf541633",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Prerrogativas provinciales, fragilidad del ciclo agrícola, juicio de los difuntos, continuidad de cultos y daños a relieves."
+        },
+        {
+          "start": 47500,
+          "end": 63600,
+          "sha256": "178d0c3430158aedab7154f1647955345745ca4804c48615e6fc19116fcd4bda",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Hicsos, etnónimos, formas de trabajo, comparaciones astronómicas, calendario, huelga, raciones e intercambio."
+        },
+        {
+          "start": 63600,
+          "end": 79700,
+          "sha256": "eeb59efa1c37903e72c1fc261f0424baa17de0748e224a92522e4b92a3cb7398",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Representaciones funerarias y domésticas, comunicación, métodos de construcción, transporte, estimación de obra y Merer."
+        },
+        {
+          "start": 79700,
+          "end": 95800,
+          "sha256": "b4f031107b1743b89a4e2040608947a19c3df8d53e9956df5ab831726ab7f373",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Seked, hipótesis sobre pendientes, estrellas circumpolares, decanos, navegación y debate sobre teledetección."
+        },
+        {
+          "start": 95800,
+          "end": 112000,
+          "sha256": "b59cc73895e27635386bfe46edf93e74f349685fdeee2a72f98d0243de16509b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Reproducibilidad, cámaras, permisos, divulgación, relatos energéticos, Dendera y Abidos."
+        },
+        {
+          "start": 112000,
+          "end": 128100,
+          "sha256": "39f1c5516a6988cc85108f4323c7b01a2a139c84eed090aca954d9bfd8c5a5a0",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Momificación, alcance de textos médicos, prótesis, vestimenta y elementos de la persona en el pensamiento funerario."
+        },
+        {
+          "start": 128100,
+          "end": 144200,
+          "sha256": "b3312246a3a1dc0cd596c232637e16a8573bba3b11e93254d12a9a35d2c15dcd",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Iaru y ushebtis, difusión de textos funerarios, Alejandría, Cleopatra, títulos femeninos y sucesión."
+        },
+        {
+          "start": 144200,
+          "end": 160300,
+          "sha256": "8a3772e1b239f831060e7408117fa0072b73fdccdbb48b3e176c3c8a4571650c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Hipótesis de localización, Tutankamón, recepción de Platón, explicaciones mediáticas e historia de las religiones."
+        },
+        {
+          "start": 160300,
+          "end": 172600,
+          "sha256": "394373e33c413c351a35952dd5358fb5f5430741668e73d82c9528325c4597c9",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Creencias y evidencias, transmisión cultural, formas piramidales, calendarios, navegación experimental y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 172.600 caracteres UTF-16 del TXT canónico. Los rangos empiezan en el inicio del archivo de subtítulos sin minutaje. Las referencias enlazadas contrastan afirmaciones concretas mediante documentos y estudios identificables. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
