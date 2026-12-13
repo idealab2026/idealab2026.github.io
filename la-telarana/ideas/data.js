@@ -120395,6 +120395,294 @@ window.IDEALAB_IDEAS_GRAPH = {
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
+    },
+    {
+      "id": "idea-2750",
+      "title": "La llegada del Pharaon como señal de una pérdida",
+      "statement": "Dumas introduce la muerte del capitán a partir de señales observables en el puerto y de preguntas del naviero. La causa se conoce después de que el lector haya visto sus efectos.",
+      "domain": "Literatura",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicios de la maniobra y de la tripulación preparan la revelación en la apertura de la novela?",
+      "source": {
+        "sourceId": "libro-conde-montecristo",
+        "title": "El conde de Montecristo",
+        "author": "Alejandro Dumas",
+        "location": "Capítulo I, «Marsella. La llegada»",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-conde-montecristo",
+          "anchor": "Capítulo I, «Marsella. La llegada»",
+          "characterRange": [
+            839,
+            3322
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Dumas introduce la muerte del capitán a partir de señales observables en el puerto y de preguntas del naviero. La causa se conoce después de que el lector haya visto sus efectos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Alejandro Dumas"
+        }
+      ]
+    },
+    {
+      "id": "idea-2751",
+      "title": "Tres revoluciones como esquema de la historia humana",
+      "statement": "Harari organiza su narración de la trayectoria humana en revoluciones cognitiva, agrícola y científica. La periodización pertenece al marco interpretativo del autor.",
+      "domain": "Historia",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué lugares o periodos se solapan los cambios que la obra presenta como revoluciones?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 1, «Un animal sin importancia»",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 1, «Un animal sin importancia»",
+          "characterRange": [
+            1005,
+            1493
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari organiza su narración de la trayectoria humana en revoluciones cognitiva, agrícola y científica. La periodización pertenece al marco interpretativo del autor.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2752",
+      "title": "Uso político del miedo como hipótesis de lectura",
+      "statement": "Soto Ivars aplica la idea de la doctrina del shock a su interpretación de la narrativa de género en España. La aplicación es una tesis del autor que requiere pruebas propias.",
+      "domain": "Discurso público",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué datos y comparaciones permitirían distinguir la influencia de una campaña del efecto de los hechos, la cobertura mediática y otros factores?",
+      "source": {
+        "sourceId": "libro-esto-no-existe",
+        "title": "Esto no existe",
+        "author": "Juan Soto Ivars",
+        "location": "Capítulo I, parte II, «La doctrina del shock»",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-esto-no-existe",
+          "anchor": "Capítulo I, parte II, «La doctrina del shock»",
+          "characterRange": [
+            553,
+            1177
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Soto Ivars aplica la idea de la doctrina del shock a su interpretación de la narrativa de género en España. La aplicación es una tesis del autor que requiere pruebas propias.",
+          "verifiedFromCanonical": true,
+          "speaker": "Juan Soto Ivars"
+        }
+      ]
+    },
+    {
+      "id": "idea-2753",
+      "title": "Igualdad de trato e igualación de resultados",
+      "statement": "Lacalle abre el capítulo con una distinción atribuida a Hayek entre dispensar el mismo trato y procurar que las personas alcancen el mismo resultado. Funciona como premisa normativa del ensayo.",
+      "domain": "Economía política",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo clasifica esta distinción una política con reglas comunes y efectos distributivos diferentes?",
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "Capítulo 1, «Cómo hemos llegado hasta aquí»",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "Capítulo 1, «Cómo hemos llegado hasta aquí»",
+          "characterRange": [
+            122,
+            374
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle abre el capítulo con una distinción atribuida a Hayek entre dispensar el mismo trato y procurar que las personas alcancen el mismo resultado. Funciona como premisa normativa del ensayo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ]
+    },
+    {
+      "id": "idea-2754",
+      "title": "El viajero como recurso para comparar sociedades",
+      "statement": "Tomás Moro atribuye la descripción de otras formas de vida a un viajero ficticio. El diálogo presenta lo que cuenta como perspectiva de un interlocutor dentro de la obra.",
+      "domain": "Filosofía política",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuándo adopta el narrador las valoraciones de Hitlodeo y cuándo las deja abiertas a discusión?",
+      "source": {
+        "sourceId": "libro-utopia",
+        "title": "Utopía",
+        "author": "Tomás Moro",
+        "location": "Libro primero, encuentro con Rafael Hitlodeo",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-utopia",
+          "anchor": "Libro primero, encuentro con Rafael Hitlodeo",
+          "characterRange": [
+            3439,
+            4006
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Tomás Moro atribuye la descripción de otras formas de vida a un viajero ficticio. El diálogo presenta lo que cuenta como perspectiva de un interlocutor dentro de la obra.",
+          "verifiedFromCanonical": true,
+          "speaker": "Tomás Moro"
+        }
+      ]
+    },
+    {
+      "id": "idea-2755",
+      "title": "Abaratamiento y difusión de tecnologías",
+      "statement": "Suleyman propone que muchas tecnologías fundamentales se difunden al volverse más baratas y fáciles de utilizar. Es una generalización histórica que permite identificar casos que no sigan ese patrón.",
+      "domain": "Tecnología",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué barreras materiales, institucionales o económicas impiden la difusión incluso cuando el coste de uso baja?",
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "Capítulo 1, «La contención no es viable»",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "Capítulo 1, «La contención no es viable»",
+          "characterRange": [
+            2161,
+            3411
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman propone que muchas tecnologías fundamentales se difunden al volverse más baratas y fáciles de utilizar. Es una generalización histórica que permite identificar casos que no sigan ese patrón.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ]
+    },
+    {
+      "id": "idea-2756",
+      "title": "La experiencia personal moldea la percepción financiera",
+      "statement": "Housel plantea que exponerse personalmente a distintos regímenes de inflación, empleo o mercados lleva a formarse creencias distintas sobre el dinero y el riesgo.",
+      "domain": "Psicología económica",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Persiste el efecto de la experiencia una vez que se comparan personas con formación y recursos parecidos?",
+      "source": {
+        "sourceId": "libro-psicologia-dinero",
+        "title": "La psicología del dinero",
+        "author": "Morgan Housel",
+        "location": "Capítulo 1, «Nadie está loco»",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-psicologia-dinero",
+          "anchor": "Capítulo 1, «Nadie está loco»",
+          "characterRange": [
+            386,
+            1844
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Housel plantea que exponerse personalmente a distintos regímenes de inflación, empleo o mercados lleva a formarse creencias distintas sobre el dinero y el riesgo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Morgan Housel"
+        }
+      ]
+    },
+    {
+      "id": "idea-2757",
+      "title": "Vigilancia permanente como recurso de ficción política",
+      "statement": "Orwell presenta la vigilancia como una presencia cotidiana mediante carteles de mirada omnipresente y una telepantalla que el personaje no puede apagar.",
+      "domain": "Literatura",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo distingue la novela entre la vigilancia efectiva y la incertidumbre de los personajes sobre cuándo son observados?",
+      "source": {
+        "sourceId": "libro-1984",
+        "title": "1984",
+        "author": "George Orwell",
+        "location": "Primera parte, capítulo 1",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-1984",
+          "anchor": "Primera parte, capítulo 1",
+          "characterRange": [
+            1212,
+            2008
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Orwell presenta la vigilancia como una presencia cotidiana mediante carteles de mirada omnipresente y una telepantalla que el personaje no puede apagar.",
+          "verifiedFromCanonical": true,
+          "speaker": "George Orwell"
+        }
+      ]
+    },
+    {
+      "id": "idea-2758",
+      "title": "El sistema de precios como mecanismo de coordinación",
+      "statement": "El ensayo retoma de Friedman el ejemplo de un lápiz producido por personas dispersas. El mecanismo propuesto es la coordinación mediante precios entre participantes que no comparten un plan.",
+      "domain": "Economía política",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué información coordinan los precios en esta cadena y qué efectos sobre terceros quedarían sin reflejar?",
+      "source": {
+        "sourceId": "libro-espana-solucion",
+        "title": "España tiene solución",
+        "author": "Iván Espinosa de los Monteros",
+        "location": "«Introducción y 1984», parábola del lápiz",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-espana-solucion",
+          "anchor": "«Introducción y 1984», parábola del lápiz",
+          "characterRange": [
+            2633,
+            3409
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo retoma de Friedman el ejemplo de un lápiz producido por personas dispersas. El mecanismo propuesto es la coordinación mediante precios entre participantes que no comparten un plan.",
+          "verifiedFromCanonical": true,
+          "speaker": "Iván Espinosa de los Monteros"
+        }
+      ]
     }
   ],
   "edges": [
@@ -152932,6 +153220,22 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La verificabilidad posterior ayuda a comparar entrevistas aunque tengan duraciones y énfasis diferentes.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3568",
+      "from": "idea-2757",
+      "to": "idea-0670",
+      "kind": "ejemplifica",
+      "note": "La novela permite imaginar la incertidumbre de estar bajo observación. El ejemplo de ficción sirve para formular la hipótesis sobre conducta, que requiere datos propios.",
+      "evidence": []
+    },
+    {
+      "id": "r-3569",
+      "from": "idea-2752",
+      "to": "idea-0002",
+      "kind": "relaciona",
+      "note": "El argumento del ensayo es una aplicación posible del encuadre a cómo se evalúan amenazas. La conexión editorial no corrobora la atribución causal que hace el ensayista.",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -158566,6 +158870,177 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 195.307 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas registran propuestas y objeciones, cotejan normativa y estadísticas, y relacionan las tres entrevistas electorales sin confundir sus afirmaciones. Sigue pendiente el cotejo audiovisual."
+    },
+    "libro-conde-montecristo": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 2383487,
+      "sha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readbackVerified": true,
+      "batches": [
+        {
+          "start": 0,
+          "end": 3400,
+          "sha256": "621355771ca6f36d4e2c2c63ef57d3493efce88105085301a7ea541e27998692",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+          "findings": "Extracción conceptual y formulación de una pregunta de contraste: La llegada del Pharaon como señal de una pérdida."
+        }
+      ]
+    },
+    "libro-sapiens": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 1031680,
+      "sha256": "151aeb0cf70a7f513cca68edec291e1e3de6498e5cfcb5fca6855f7157515ede",
+      "readbackVerified": true,
+      "batches": [
+        {
+          "start": 0,
+          "end": 2050,
+          "sha256": "36abf839e503db3e344565c07be91c5468aeb36a372fd98df77426bedc62a630",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+          "findings": "Extracción conceptual y formulación de una pregunta de contraste: Tres revoluciones como esquema de la historia humana."
+        }
+      ]
+    },
+    "libro-esto-no-existe": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 629729,
+      "sha256": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+      "readbackVerified": true,
+      "batches": [
+        {
+          "start": 0,
+          "end": 2050,
+          "sha256": "7ad461cd9b3e018e225dcd2906cb5563bad306938d339b6a5c02713b3d6b726d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+          "findings": "Extracción conceptual y formulación de una pregunta de contraste: Uso político del miedo como hipótesis de lectura."
+        }
+      ]
+    },
+    "libro-libertad-igualdad": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 467322,
+      "sha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+      "readbackVerified": true,
+      "batches": [
+        {
+          "start": 0,
+          "end": 2050,
+          "sha256": "86e3c17fa03eea51530680757e79ddd9d8a8c7d1c1b0aeef813246fbeff0e592",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+          "findings": "Extracción conceptual y formulación de una pregunta de contraste: Igualdad de trato e igualación de resultados."
+        }
+      ]
+    },
+    "libro-utopia": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 228992,
+      "sha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+      "readbackVerified": true,
+      "batches": [
+        {
+          "start": 0,
+          "end": 4100,
+          "sha256": "4ecf91e8548c626ad421e56d18f98e9c65232cf48ae30289c7acc024d51395d8",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+          "findings": "Extracción conceptual y formulación de una pregunta de contraste: El viajero como recurso para comparar sociedades."
+        }
+      ]
+    },
+    "libro-la-ola-que-viene": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 701008,
+      "sha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+      "readbackVerified": true,
+      "batches": [
+        {
+          "start": 0,
+          "end": 4700,
+          "sha256": "6c19bdfa6ebcafc9d764778e290ff9faa27d29d8f588dce58cee7595ab8aa04e",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+          "findings": "Extracción conceptual y formulación de una pregunta de contraste: Abaratamiento y difusión de tecnologías."
+        }
+      ]
+    },
+    "libro-psicologia-dinero": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 728088,
+      "sha256": "536343c42199a53b24f8d244f12275d2c51a44e979424dc1bccb70f5e8ec2663",
+      "readbackVerified": true,
+      "batches": [
+        {
+          "start": 0,
+          "end": 2050,
+          "sha256": "8879e9ee635a0249b64c5003347480edc3f721df1ac1cde06164b9ac7e9db79f",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+          "findings": "Extracción conceptual y formulación de una pregunta de contraste: La experiencia personal moldea la percepción financiera."
+        }
+      ]
+    },
+    "libro-1984": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 718909,
+      "sha256": "ec796b333eae6aa2e3559f0b2f8b5f43d5a4981932b598cec400c67110c2f2a7",
+      "readbackVerified": true,
+      "batches": [
+        {
+          "start": 0,
+          "end": 2050,
+          "sha256": "80ab237d3cb4a341f30cab9c549578b79e3a327e117121718975ebc0886ef3f3",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+          "findings": "Extracción conceptual y formulación de una pregunta de contraste: Vigilancia permanente como recurso de ficción política."
+        }
+      ]
+    },
+    "libro-espana-solucion": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 153219,
+      "sha256": "2aba7b05685eed2c27cc9202c9569f6f6248ea1c824084612489cda524475eb9",
+      "readbackVerified": true,
+      "batches": [
+        {
+          "start": 0,
+          "end": 3550,
+          "sha256": "c2632775f45ea7b347223c7933da103225063aace62e734184e1d6ea2b034eaf",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
+          "findings": "Extracción conceptual y formulación de una pregunta de contraste: El sistema de precios como mecanismo de coordinación."
+        }
+      ]
     }
   }
 };

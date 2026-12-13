@@ -35,6 +35,10 @@ assert.equal(scripts.length,1,"El motor independiente debe tener un único scrip
 new vm.Script(scripts[0][1],{filename:"la-telarana/ideas/index.html"});
 const context={window:{}};
 vm.runInNewContext(dataset,context,{timeout:3000});
+vm.runInNewContext(fs.readFileSync("la-telarana/fuentes-biblioteca.js","utf8"),context);
+const books=context.window.IdeaLabBibliography;
+const bookIds=new Set(books.map(b=>b.id));
+const isSource=id=>/^F\d{2,}$/.test(id)||bookIds.has(id);
 const graph=context.window.IDEALAB_IDEAS_GRAPH;
 assert.equal(graph.schemaVersion,1);
 assert(graph.nodes.length>=1&&graph.edges.length>=1);
@@ -58,7 +62,7 @@ for(const node of graph.nodes){
   assert(node.source&&node.source.label,"Nota de lectura sin indicación de procedencia: "+node.id);
  }
  for(const citation of node.evidence){
-  assert(/^F\d{2,}$/.test(citation.sourceId),"Fuente Fxx ausente o inválida: "+node.id);
+  assert(isSource(citation.sourceId),"Fuente ausente o inválida: "+node.id);
   assert(citation.anchor&&citation.verifiedFromCanonical===true,"La evidencia Fxx requiere pasaje localizado y lectura canónica verificada");
  }
 }
@@ -66,7 +70,7 @@ for(const edge of graph.edges){
  assert(ids.has(edge.from)&&ids.has(edge.to)&&edge.from!==edge.to,"Extremos de enlace inválidos: "+edge.id);
  assert(edge.kind&&edge.note&&Array.isArray(edge.evidence),"Falta justificación/estatus de enlace: "+edge.id);
  for(const citation of edge.evidence){
-  assert(/^F\d{2,}$/.test(citation.sourceId)&&citation.anchor&&citation.verifiedFromCanonical===true,
+  assert(isSource(citation.sourceId)&&citation.anchor&&citation.verifiedFromCanonical===true,
    "Relación con evidencia Fxx sin comprobación original: "+edge.id);
  }
 }
@@ -76,6 +80,7 @@ const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
 const sourceId=s=>"F"+String(s.order).padStart(2,"0");
 const canonical=new Set(catalog.filter(s=>!s.duplicateOf).map(sourceId));
 assert(catalog.length>=82 && canonical.size>=79,"No se puede perder el catálogo de fuentes existente");
+for(const id of bookIds)canonical.add(id);
 const progress=graph.sourceProgress||{};
 const hash=x=>typeof x==="string"&&/^[a-f0-9]{64}$/.test(x);
 for(const [id,p] of Object.entries(progress)){
@@ -97,6 +102,19 @@ function checkReference(e){
 }
 for(const n of graph.nodes)for(const e of n.evidence)checkReference(e);
 for(const e of graph.edges)for(const ref of e.evidence)checkReference(ref);
+const library=JSON.parse(fs.readFileSync("biblioteca-montecristo/catalogo.json","utf8")).books;
+assert.equal(bookIds.size,books.length,"IDs bibliográficos únicos");
+assert.deepEqual([...books.map(b=>b.slug)],[...library.map(b=>b.slug)],"Las fuentes deben corresponder al catálogo de la Biblioteca");
+for(const book of books){
+ const match=library.find(b=>b.slug===book.slug);
+ assert.equal(book.title,match.title);
+ assert.equal(book.creator,match.author);
+ assert.equal(new URL(book.sourceUrl).searchParams.get("libro"),book.slug);
+ assert(graph.nodes.some(n=>n.evidence.some(e=>e.sourceId===book.id)),"Falta la lectura conceptual de "+book.id);
+ const review=book.canonicalDriveReview;
+ assert(review.readbackVerified&&review.sha256===progress[book.id].sha256&&review.totalUnits===progress[book.id].totalUnits);
+ assert(hash(review.batches.at(-1).sha256)&&book.progress.textCoverage>0&&book.progress.textCoverage<100);
+}
 assert(progress.F01?.batches?.at(-1)?.end>=302,"No perder el primer lote conceptual de F01");
 assert(graph.nodes.filter(n=>n.evidence.some(e=>e.sourceId==="F01")).length>=8,"No perder las ocho ideas del primer lote");
 

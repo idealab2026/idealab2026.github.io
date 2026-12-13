@@ -79,6 +79,17 @@ const dp=dynamic.entries()[0].progress;assert.equal(dp.references,2);assert.equa
 dynamic.register("f67","test",{nodes:[n1,n2],edges:[e1]},["n1","n2"],["e1"],[n1,n2],[e1]);
 assert.equal(dynamic.entries()[0].progress.score,dp.score);
 assert.equal(rows.length,82);
+vm.runInNewContext(fs.readFileSync(root+"fuentes-biblioteca.js","utf8"),context);
+const books=context.window.IdeaLabBibliography;
+const withBooks=context.window.IdeaLabSourceFilters.createTracker(catalog,books);
+for(const book of books){
+ const graph=book.entityGraph;
+ withBooks.register(book.id,book.title,graph,[],[],graph.nodes,graph.edges);
+ const entry=withBooks.entries().find(row=>row.id===book.id);
+ assert(entry.available&&!entry.extra&&entry.book&&entry.progress.textCoverage>0);
+ assert(withBooks.filter(graph.nodes,graph.edges,new Set([book.id])).edges.some(e=>e.type==="Autoría"));
+}
+assert.equal(table.rowsFor(withBooks.entries(),"Biblioteca de Montecristo","Libro","order-asc").length,9);
 assert.equal(table.rowsFor(rows,"","","order-asc").length,82);
 assert.equal(table.rowsFor(rows,"Frattini","todas","order-asc").some(s=>s.order===69),true);
 assert(table.rowsFor(rows,"","Podcast / entrevista","order-asc").every(s=>s.type==="Podcast / entrevista"));

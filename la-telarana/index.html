@@ -636,7 +636,7 @@ body.graph-expanded{overflow:hidden}
 <div class="sources-dir-content">
 <div class="sources-dir-controls">
 <input id="sources-dir-search" type="search" placeholder="Buscar fuente, entidad o interviniente…" aria-label="Buscar en el catálogo de fuentes">
-<label>Tipo <select id="sources-dir-type" aria-label="Filtrar tipo de fuente"><option value="todas">Todos los tipos</option><option value="Podcast / entrevista">Podcast / entrevista</option><option value="Vídeo">Vídeo</option><option value="Artículo o web">Artículo o web</option><option value="Documento PDF">Documento PDF</option><option value="Tipo no determinado">Sin determinar</option></select></label>
+<label>Tipo <select id="sources-dir-type" aria-label="Filtrar tipo de fuente"><option value="todas">Todos los tipos</option><option value="Podcast / entrevista">Podcast / entrevista</option><option value="Vídeo">Vídeo</option><option value="Artículo o web">Artículo o web</option><option value="Documento PDF">Documento PDF</option><option value="Libro">Libro</option><option value="Tipo no determinado">Sin determinar</option></select></label>
 <label>Orden <select id="sources-dir-sort" aria-label="Ordenar fuentes"><option value="order-asc">Número ↑</option><option value="order-desc">Número ↓</option><option value="percent-desc">Más analizadas</option><option value="percent-asc">Menos analizadas</option></select></label>
 </div>
 <p class="sources-dir-note">El <strong>% analizado</strong> mide la cobertura textual revisada de cada fuente, no la veracidad de las declaraciones ni el cierre audiovisual. «Sin medir» indica que todavía no existe una medición de cobertura fiable. Las entradas duplicadas heredan el porcentaje de la fuente canónica.</p>
@@ -759,7 +759,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-37-contrastes-20261124.js?v=20261124-1"></script>
 <script src="./layout-seed-v2.js?v=20261109-1"></script>
 <script src="./graph-3d.js?v=20261208-espana-casos-pp1"></script>
-<script src="./source-filter.js?v=20261208-tipos15"></script>
+<script src="./source-filter.js?v=20261213-libros"></script>
 <script src="./local-relations-2d.js?v=20261208-tipos15"></script>
 <script src="./fuente-76-mario-opazo.js?v=20261206-f76-temas1"></script>
 <script src="./fuente-77-frattini-sabat.js?v=20261207-f77-2"></script>
@@ -770,13 +770,14 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-81-sanchez-jordi.js?v=20261208-electoral-f81"></script>
 <script src="./fuente-82-colau-jordi.js?v=20261208-electoral-f82"></script>
 <script src="./source-catalog-public.js?v=20261208-f78-f79"></script>
-<script src="./source-directory.js?v=20261205-entidades"></script>
+<script src="./source-directory.js?v=20261213-libros"></script>
+<script src="./fuentes-biblioteca.js?v=1"></script>
 <script src="./rankings.js?v=20261113-rankings-1"></script>
 <script>
 (function(){
 "use strict";
 var DEMO={nodes:[{id:"demo-a",name:"Persona A",kind:"Persona",subtitle:"Ejemplo",note:"Identidad ficticia de demostración",x:250,y:220},{id:"demo-b",name:"Persona B",kind:"Persona",subtitle:"Ejemplo",note:"Identidad ficticia de demostración",x:720,y:210},{id:"demo-c",name:"Organización X",kind:"Organización",subtitle:"Ejemplo",note:"Entidad ficticia",x:510,y:430}],edges:[{id:"demo-e1",a:"demo-a",b:"demo-c",type:"Colaboración",confidence:"documentado",note:"Relación ficticia de prueba"},{id:"demo-e2",a:"demo-b",b:"demo-c",type:"Vínculo por investigar",confidence:"hipotesis",note:"Hipótesis ficticia"}]};
-var data={nodes:[],edges:[]},demo=false,seedError=false,view="graph",selection=null,cam={x:0,y:0,s:1},drag=null;var CARD_W=200,CARD_H=120,edgeMode="focus",hoveredNodeId=null,dimensionMode="3d",layoutMode="orb",graph3d=null,localDiagram=null;var photoLookup=new Map(),photoPages=new Map();var sourceTracker=window.IdeaLabSourceFilters?window.IdeaLabSourceFilters.createTracker(window.IDEA_TELARANA_PUBLIC_SOURCES||[]):null,sourceControls=null,typeControls=null,sourceDirectory=null,shownData=data,searchableData=null;
+var data={nodes:[],edges:[]},demo=false,seedError=false,view="graph",selection=null,cam={x:0,y:0,s:1},drag=null;var CARD_W=200,CARD_H=120,edgeMode="focus",hoveredNodeId=null,dimensionMode="3d",layoutMode="orb",graph3d=null,localDiagram=null;var photoLookup=new Map(),photoPages=new Map();var sourceTracker=window.IdeaLabSourceFilters?window.IdeaLabSourceFilters.createTracker(window.IDEA_TELARANA_PUBLIC_SOURCES||[],window.IdeaLabBibliography):null,sourceControls=null,typeControls=null,sourceDirectory=null,shownData=data,searchableData=null;
 var $=function(id){return document.getElementById(id)},N=function(tag,txt,cls){var e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e},NS="http://www.w3.org/2000/svg";
 var S=function(tag,attr){var e=document.createElementNS(NS,tag);Object.keys(attr||{}).forEach(function(k){e.setAttribute(k,String(attr[k]))});return e};
 function sanitizePodcastNotes(value){
@@ -1163,6 +1164,10 @@ function load(){
   auditLoadStep(m.label,function(){mergeNewEpisode(doc)},Boolean(doc),typeof sourceTracker!=="undefined"&&sourceTracker?sourceTracker.sourceForModule(m):null,doc);
  });
  auditLoadStep("Marcial Dorado · contexto documental independiente",function(){mergeNewEpisode(window.IDEA_TELARANA_DORADO_CONTEXT)},Boolean(window.IDEA_TELARANA_DORADO_CONTEXT),"extra:dorado-contexto",window.IDEA_TELARANA_DORADO_CONTEXT);
+ (window.IdeaLabBibliography||[]).forEach(function(book){
+  var graph=book.entityGraph;
+  auditLoadStep(book.title,function(){mergeNewEpisode(graph)},true,book.id,graph);
+ });
  seedError=!data.nodes.length;
  showLoadAudit();
 }
@@ -1630,7 +1635,7 @@ function relationStatusLabel(edge){
 }
 /* Hitos fechados contrastados publicados por el proyecto hermano.
    Solo lectura: este catálogo no puede modificar las entidades del grafo. */
-var timelineHitos=[];
+var timelineHitos=(window.IdeaLabBibliography||[]).map(function(book){return book.timeline});
 function showTimelineForNode(panel,node){
  var matches=timelineHitos.filter(function(e){
   return e.investigation&&(e.investigation.status==="hecho_documentado"||(e.investigation.status==="hecho_documentado_por_prensa"&&e.investigation.sourceOrder===6))&&
@@ -1658,11 +1663,12 @@ async function hydrateTimelineConnections(){
   var response=await fetch("../linea-historia/estudios-telarana.json",{cache:"no-cache"});
   if(!response.ok)return;
   var doc=await response.json();
-  timelineHitos=Array.isArray(doc.items)?doc.items.filter(function(e){
+  var historical=Array.isArray(doc.items)?doc.items.filter(function(e){
    return e&&/^study-(?:v\d+|vf\d+|f\d+|twp253)-[a-z0-9-]+$/.test(e.id||"")&&
     e.investigation&&(e.investigation.status==="hecho_documentado"||(e.investigation.status==="hecho_documentado_por_prensa"&&e.investigation.sourceOrder===6))&&
     Array.isArray(e.investigation.relatedTelarana);
   }):[];
+  timelineHitos=timelineHitos.concat(historical);
   if(selection&&selection.kind==="node")inspect();
  }catch(e){/* La Telaraña sigue operativa si falla la carga del catálogo externo. */}
 }
@@ -2394,6 +2400,7 @@ if(window.IdeaLabGraph3D){
 var relatedEntity=null,initialSearch=null;
 try{var queryParams=new URLSearchParams(window.location.search);relatedEntity=queryParams.get("entidad");initialSearch=queryParams.get("buscar")}catch(e){}
 if(initialSearch){$("search").value=initialSearch}
+if(relatedEntity)relatedEntity=canonicalEpisodeIds.get(relatedEntity)||relatedEntity;
 if(relatedEntity&&getNode(relatedEntity)){selection={kind:"node",id:relatedEntity}}
 else if(initialSearch){var initialMatches=searchCandidates(initialSearch);if(initialMatches.length===1)selection={kind:"node",id:initialMatches[0].id}}
 render();if(graph3d){graph3d.fit();updateMotionButton();if(selection&&selection.kind==="node"&&graph3d.focusNode)graph3d.focusNode(selection.id)}
