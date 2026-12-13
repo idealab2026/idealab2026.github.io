@@ -103922,6 +103922,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [10300, 14800)",
+          "characterRange": [
+            10300,
+            14800
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La fecha de fundación se presenta con otra periodización y requiere cotejo con hitos documentados."
         }
       ],
       "documentaryReferences": [
@@ -108180,6 +108193,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La experiencia de trabajo se presenta como conocimiento situado y hay una reserva expresa sobre generalizarla."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [18120, 20700)",
+          "characterRange": [
+            18120,
+            20700
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El testimonio describe la exposición civil y experiencia de alertas durante la guerra del Golfo."
         }
       ]
     },
@@ -108212,6 +108238,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [35420, 37950)",
+          "characterRange": [
+            35420,
+            37950
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se señala que el acceso a testimonios y las obligaciones de secreto de funcionarios son cuestiones distintas."
         }
       ],
       "documentaryReferences": [
@@ -108254,6 +108293,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [13890, 15200)",
+          "characterRange": [
+            13890,
+            15200
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se distinguen ámbitos institucionales de inteligencia exterior e interior y de inteligencia militar."
         }
       ],
       "documentaryReferences": [
@@ -108559,6 +108611,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se valora el peso relativo de la información humana y técnica en afirmaciones sobre la guerra."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [48290, 50350)",
+          "characterRange": [
+            48290,
+            50350
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se vuelve a presentar un contraste histórico entre información humana y técnica."
         }
       ]
     },
@@ -108604,6 +108669,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista estima las consecuencias del ataque contra dispositivos. Es necesario corroborar identidad, exposición civil y contexto."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [39840, 42100)",
+          "characterRange": [
+            39840,
+            42100
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se relatan cifras y circunstancias del episodio de 2024. Las víctimas requieren verificación por lugar y tiempo."
         }
       ],
       "documentaryReferences": [
@@ -108659,6 +108737,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se alegan efectos digitales sobre servicios de tránsito y suministro. La evaluación depende de registros de disponibilidad e impacto."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [95400, 97360)",
+          "characterRange": [
+            95400,
+            97360
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se alegan efectos disruptivos sobre comercios. La verificación defensiva requiere registro de impacto y atribución."
         }
       ]
     },
@@ -108733,6 +108824,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [15400, 16800)",
+          "characterRange": [
+            15400,
+            16800
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado reitera requisitos de selección que necesitan contraste con documentación pública."
         }
       ],
       "documentaryReferences": [
@@ -109032,6 +109136,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [43460, 45300)",
+          "characterRange": [
+            43460,
+            45300
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El autor interpreta la secuencia como continuidad de objetivos en el largo plazo."
         }
       ]
     },
@@ -109476,6 +109593,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El invitado analiza el interés chino por el comercio y los suministros regionales."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [54680, 56200)",
+          "characterRange": [
+            54680,
+            56200
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista ofrece una nueva proporción del petróleo que va a China y distingue importación directa y exposición al precio."
         }
       ],
       "documentaryReferences": [
@@ -109750,6 +109880,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [75400, 77950)",
+          "characterRange": [
+            75400,
+            77950
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación atribuye un rol a Marruecos. Los documentos de septiembre y diciembre permiten situar signatarios y fechas."
         }
       ],
       "documentaryReferences": [
@@ -110149,6 +110292,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se afirma el uso de herramientas de IA en operaciones concretas. Sigue siendo necesario comprobar función, control humano y responsabilidad."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [45100, 48620)",
+          "characterRange": [
+            45100,
+            48620
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se atribuyen funciones automáticas a sistemas bélicos. La afirmación requiere evidencia de control y responsabilidad."
         }
       ],
       "documentaryReferences": [
@@ -110459,6 +110615,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [50600, 54500)",
+          "characterRange": [
+            50600,
+            54500
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se hacen afirmaciones sobre alcance de daños y recuentos en 2025 y 2026 que requieren series comparables."
         }
       ],
       "documentaryReferences": [
@@ -110497,6 +110666,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [98000, 99600)",
+          "characterRange": [
+            98000,
+            99600
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado imputa financiación extranjera a actores de protestas. La prueba requiere una relación concreta y corroborada."
         }
       ],
       "documentaryReferences": [
@@ -110573,6 +110755,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [8910, 10150)",
+          "characterRange": [
+            8910,
+            10150
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La clasificación usa presupuesto, misión y eficacia como criterios distintos."
         }
       ]
     },
@@ -113001,6 +113196,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [70900, 75000)",
+          "characterRange": [
+            70900,
+            75000
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado vuelve a utilizar una analogía militar sobre el episodio de Ceuta con una cifra que requiere reconciliación."
         }
       ],
       "documentaryReferences": [
@@ -113835,6 +114043,890 @@ window.IDEALAB_IDEAS_GRAPH = {
             98450
           ],
           "speaker": "Mario Opazo y el presentador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2598",
+      "title": "Espionaje de ficción y representatividad de casos publicados",
+      "statement": "La entrevista contrapone agentes de ficción con perfiles reales. Una comparación de casos divulgados permite evaluar representaciones sin asumir que una muestra de casos visibles reproduce el conjunto de actividades.",
+      "kind": "concepto",
+      "domain": "Comunicación pública",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [2720, 4900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proporción de las afirmaciones admite documentación pública con el mismo criterio?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [2720, 4900)",
+          "characterRange": [
+            2720,
+            4900
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2599",
+      "title": "Investigaciones abiertas y límites de una atribución empresarial",
+      "statement": "En el episodio se exponen alegaciones sobre una empresa tecnológica. La declaración ante la SEC documenta investigaciones y requerimientos. El comunicado del consejo registra una decisión corporativa y cooperación en curso. Cada alegación concreta exige su propia constatación.",
+      "kind": "metodo",
+      "domain": "Supervisión empresarial",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [4870, 7480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué extremo consta en una comunicación regulatoria y qué autoridad podría determinar una infracción?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [4870, 7480)",
+          "characterRange": [
+            4870,
+            7480
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "SEC · informe 10-Q de NVIDIA sobre el trimestre cerrado en octubre de 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "label": "NVIDIA · comunicado de reincorporación y continuidad de investigaciones",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+        }
+      ]
+    },
+    {
+      "id": "idea-2600",
+      "title": "Comparación entre servicios condicionada por misión y observabilidad",
+      "statement": "Frattini propone distintos líderes para presupuesto, información económica y eficacia. Cada clasificación requiere la misma definición de resultado y una muestra que contemple fallos y casos sin atribución.",
+      "kind": "objecion",
+      "domain": "Inteligencia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [9060, 10400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambiaría al comparar misiones equivalentes durante el mismo periodo?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [9060, 10400)",
+          "characterRange": [
+            9060,
+            10400
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2601",
+      "title": "Creación narrada y fecha adoptada por un servicio de inteligencia",
+      "statement": "La entrevista distingue una iniciativa informal en 1948 de actividad en 1949. La historia del Mossad fecha el comienzo del mandato de Reuven Shiloah en 1949. La atribución de un episodio como detonante requiere documentación propia.",
+      "kind": "metodo",
+      "domain": "Historia institucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [12500, 14670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto originario respalda cada fecha y qué criterio usa la historia institucional?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [12500, 14670)",
+          "characterRange": [
+            12500,
+            14670
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Mossad · cronología institucional y directores",
+          "url": "https://mossad.gov.il/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2602",
+      "title": "Entorno de conflicto y alcance de una observación periodística",
+      "statement": "El invitado recuerda cambios en la vida cotidiana y los contrasta con España. Para evaluar extensión y evolución del fenómeno hacen falta observaciones de grupos, lugares y años distintos.",
+      "kind": "metodo",
+      "domain": "Protección civil",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [20520, 24240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del relato corresponde a experiencia propia y qué datos describen la población en conjunto?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [20520, 24240)",
+          "characterRange": [
+            20520,
+            24240
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2603",
+      "title": "Recuerdo de publicidad televisiva y registro de emisión",
+      "statement": "Frattini relata un anuncio de reclutamiento que recuerda de una emisión infantil. La interpretación de intención y alcance requiere identificar pieza, responsable, fecha, franja y emisiones que la acompañaron.",
+      "kind": "metodo",
+      "domain": "Comunicación pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [25360, 28000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué archivo audiovisual o de programación permitiría verificar la pieza y su contexto?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [25360, 28000)",
+          "characterRange": [
+            25360,
+            28000
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2604",
+      "title": "Servicio médico y objeción de conciencia en una institución militar",
+      "statement": "El entrevistado narra un caso de servicio médico con negativa a portar armas. El caso permite preguntar por vías formales, desempeño de funciones y consecuencias institucionales sin extrapolar reacciones de toda una sociedad.",
+      "kind": "concepto",
+      "domain": "Derechos y seguridad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [28050, 30420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué disposición regulaba las funciones admisibles y qué resolución consta en un caso documentado?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [28050, 30420)",
+          "characterRange": [
+            28050,
+            30420
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2605",
+      "title": "Parámetros de Clinton, propuestas para Jerusalén y reservas",
+      "statement": "El episodio atribuye el desenlace a una oferta y a un rechazo únicos. Los parámetros conocidos fueron presentados en diciembre de 2000 en Washington y contienen arreglos específicos para Jerusalén. Conviene distinguir las posiciones y sus reservas en cada ronda.",
+      "kind": "objecion",
+      "domain": "Diplomacia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [31400, 34780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ofreció cada participante, qué respuesta consta y cómo se relaciona con las conversaciones de Taba?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [31400, 34780)",
+          "characterRange": [
+            31400,
+            34780
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Foundation for Middle East Peace · parámetros presentados por Clinton en diciembre de 2000",
+          "url": "https://fmep.org/resource/clinton-parameters/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2606",
+      "title": "Confirmación oral de una fuente y grado real de corroboración",
+      "statement": "Frattini relata conversaciones informales con funcionarios y reservas sobre versiones divulgadas. Una conformidad parcial o anónima requiere indicar qué extremo confirma, de qué forma lo conoce y si otras fuentes son independientes.",
+      "kind": "metodo",
+      "domain": "Periodismo",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [35460, 38590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos verificables permitirían sostener cada afirmación sin revelar la identidad de la fuente?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [35460, 38590)",
+          "characterRange": [
+            35460,
+            38590
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2607",
+      "title": "Recuentos de víctimas y exposición civil en Líbano y Siria",
+      "statement": "La conversación ofrece una estimación de muertes por el incidente de septiembre de 2024. Las comunicaciones de la ONU señalan daños a civiles y sostienen que el episodio merece investigación. Las cifras se deben cotejar por fecha y categoría.",
+      "kind": "objecion",
+      "domain": "Derecho humanitario",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [40750, 43170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros miden víctimas civiles y qué atribución jurídica cabe hacer para cada conjunto?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [40750, 43170)",
+          "characterRange": [
+            40750,
+            43170
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Alto Comisionado de las Naciones Unidas · declaración sobre las explosiones en Líbano y Siria en 2024",
+          "url": "https://romena.ohchr.org/index.php/en/node/384"
+        }
+      ]
+    },
+    {
+      "id": "idea-2608",
+      "title": "Lista atribuida tras Múnich y comprobación de su alcance",
+      "statement": "El invitado afirma que una lista de responsables se ejecutó casi íntegramente. Para evaluarlo hacen falta registros contemporáneos del encargo, de las imputaciones y de los actos atribuidos a cada organismo, incluida la documentación de errores.",
+      "kind": "metodo",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [43250, 46370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué identidades y consecuencias aparecen confirmadas en expedientes independientes?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [43250, 46370)",
+          "characterRange": [
+            43250,
+            46370
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2609",
+      "title": "Automatización alegada y control de un uso de la fuerza",
+      "statement": "El relato atribuye un papel de la IA en una muerte ocurrida en Irán. La existencia de asistencia técnica y el grado de autonomía demandan pruebas separadas. El CICR distingue estas cuestiones al examinar control humano y responsabilidad.",
+      "kind": "metodo",
+      "domain": "Derecho humanitario",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [46530, 48800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuente puede documentar supervisión, decisión final e impacto en civiles?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [46530, 48800)",
+          "characterRange": [
+            46530,
+            48800
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CICR · control humano y posición sobre sistemas de armas autónomos",
+          "url": "https://www.icrc.org/en/document/icrc-position-autonomous-weapon-systems"
+        }
+      ]
+    },
+    {
+      "id": "idea-2610",
+      "title": "Ficción contemporánea y documentación de una crisis",
+      "statement": "El invitado ofrece una serie para ilustrar el alcance de una infiltración alegada. El material promocional la presenta como drama. Resultados y atribuciones sobre la crisis necesitan registros independientes.",
+      "kind": "objecion",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [50700, 52990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirmaciones pueden corroborarse fuera de la obra dramatizada?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [50700, 52990)",
+          "characterRange": [
+            50700,
+            52990
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Apple TV · ficha de la serie de ficción Teherán",
+          "url": "https://images.apple.com/tv-pr/originals/tehran/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2611",
+      "title": "Versiones discordantes sobre conocimiento previo en una alianza",
+      "statement": "En F77 se afirma que Estados Unidos desconocía una decisión hasta detectar señales. En F74 el invitado formuló un aviso directo a la CIA. La discrepancia exige localizar fecha, autoridad y comunicación original para cada versión.",
+      "kind": "metodo",
+      "domain": "Diplomacia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [53000, 56130)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos fechados permiten resolver cuándo supo cada actor lo que se decidía?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [53000, 56130)",
+          "characterRange": [
+            53000,
+            56130
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2612",
+      "title": "Proporciones distintas de petróleo por Ormuz en tres entrevistas",
+      "statement": "Frattini cita una participación china que difiere de otras entrevistas. La comparación debe usar el mismo periodo, producto, medida y denominador.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [54800, 56670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Las cifras expresan destinos de carga, importaciones chinas o participación de toda Asia?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [54800, 56670)",
+          "characterRange": [
+            54800,
+            56670
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Agencia de Información Energética de Estados Unidos · principales estrechos y destinos del petróleo",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+        }
+      ]
+    },
+    {
+      "id": "idea-2613",
+      "title": "Volumen comercial, valor de exportación e ingreso público",
+      "statement": "La conversación usa una cifra tentativa para resumir beneficios petroleros de Estados Unidos tras un cambio en Venezuela. Volumen, valor de transacciones y renta pública o privada requieren documentos y periodos propios.",
+      "kind": "metodo",
+      "domain": "Economía internacional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [59200, 62220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué flujos y receptores se pueden comprobar con estadísticas y balances?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [59200, 62220)",
+          "characterRange": [
+            59200,
+            62220
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2614",
+      "title": "Presencia militar, autogobierno y soberanía en Groenlandia",
+      "statement": "El invitado equipara presencia e influencia estadounidenses con adquisición del territorio. La fuente danesa identifica el régimen de autogobierno. Una afirmación de transferencia de soberanía requiere un acto jurídico distinto de un acuerdo de acceso.",
+      "kind": "objecion",
+      "domain": "Diplomacia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [61250, 64900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué instrumento delimita las competencias y qué acto modificaría el estatus?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [61250, 64900)",
+          "characterRange": [
+            61250,
+            64900
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Exteriores de Dinamarca · régimen político de Groenlandia",
+          "url": "https://um.dk/japan/en/about-denmark/greenland/political-system/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2615",
+      "title": "Testimonio de participantes y evaluación de un programa de expediciones",
+      "statement": "El invitado describe expediciones con participantes seleccionados y relata su efecto percibido. La experiencia comunicada aporta información cualitativa. Los efectos duraderos requieren indicadores, seguimiento y salvaguarda de la privacidad.",
+      "kind": "metodo",
+      "domain": "Intervención social",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [65300, 69920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evaluaciones permiten escuchar a participantes y medir cambios sin divulgar datos personales?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [65300, 69920)",
+          "characterRange": [
+            65300,
+            69920
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2616",
+      "title": "Reconciliación de recuentos sobre llegadas a Ceuta",
+      "statement": "El entrevistado repite una cifra de 82.000. La OIM informó de un orden de magnitud menor para el episodio de mayo de 2021. Comparar episodios exige fijar fechas, área, duplicados y qué clase de registro se cuenta.",
+      "kind": "objecion",
+      "domain": "Migraciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [71200, 74780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro corresponde al mismo episodio y qué población contó?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [71200, 74780)",
+          "characterRange": [
+            71200,
+            74780
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ONU · seguimiento de la OIM a las llegadas a Ceuta en mayo de 2021",
+          "url": "https://brasil.un.org/pt-br/129006-oim-acompanha-chegada-sem-precedentes-de-migrantes-em-ceuta"
+        }
+      ]
+    },
+    {
+      "id": "idea-2617",
+      "title": "Instrumentos de 2020 y atribución de mediación",
+      "statement": "El invitado atribuye a Marruecos la creación de acuerdos y reúne países con situaciones distintas. Los textos de septiembre y la declaración de diciembre permiten identificar participantes y distinguir la mediación alegada de la firma constatada.",
+      "kind": "metodo",
+      "domain": "Diplomacia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [75800, 79400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos sitúan a cada Estado en el proceso y qué evidencia hay de la mediación específica?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [75800, 79400)",
+          "characterRange": [
+            75800,
+            79400
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento de Estado de Estados Unidos · textos de los Acuerdos de Abraham",
+          "url": "https://2017-2021.state.gov/the-abraham-accords"
+        },
+        {
+          "label": "ONU Peacemaker · declaración conjunta de Marruecos, Estados Unidos e Israel, diciembre de 2020",
+          "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/joint-declaration-us-morrocco-israel.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2618",
+      "title": "Anuncio de cooperación y estado verificable de una adquisición",
+      "statement": "En el pasaje se enumeran compras, negociaciones y efectos esperados. El anuncio de cooperación y la autorización de venta, la firma y la entrega requieren documentos distintos.",
+      "kind": "metodo",
+      "domain": "Contratación pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [78220, 82600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué etapa consta acreditada para cada adquisición mencionada?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [78220, 82600)",
+          "characterRange": [
+            78220,
+            82600
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2619",
+      "title": "Servicios exteriores, seguridad interior y continuidad directiva",
+      "statement": "La conversación contrasta el SIS, el MI5 y el CNI. La misión formal y los cambios de dirección se pueden comparar por separado mediante normas, nombramientos fechados y mandatos.",
+      "kind": "concepto",
+      "domain": "Supervisión institucional",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [87120, 91920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿La rotación de responsables coincide con cambios de gobierno en una serie comparable?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [87120, 91920)",
+          "characterRange": [
+            87120,
+            91920
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "SIS · funciones públicas del servicio de inteligencia exterior británico",
+          "url": "https://www.sis.gov.uk/about-us/what-we-do/"
+        },
+        {
+          "label": "BOE · Ley 11/2002 reguladora del Centro Nacional de Inteligencia",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628"
+        }
+      ]
+    },
+    {
+      "id": "idea-2620",
+      "title": "Reorganización del sistema italiano de inteligencia en 2007",
+      "statement": "El invitado menciona al SISMI para describir la organización actual. La arquitectura instituida en 2007 incluye a AISE, AISI y un departamento coordinador. La importancia relativa de cada ámbito exige una medida definida.",
+      "kind": "objecion",
+      "domain": "Supervisión institucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [93400, 95210)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué funciones establece la reforma y qué indicadores permitirían comparar su peso relativo?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [93400, 95210)",
+          "characterRange": [
+            93400,
+            95210
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Servicio de inteligencia italiano · organización del sistema establecido en 2007",
+          "url": "https://www.sicurezzanazionale.gov.it/chi-siamo"
+        }
+      ]
+    },
+    {
+      "id": "idea-2621",
+      "title": "Atribución de un incidente digital o una protesta a una red",
+      "statement": "Se agrupan intrusiones alegadas, protestas, grupos criminales y vínculos extranjeros. Un registro defensivo documenta indisponibilidad e impacto, mientras atribuir dirección o financiación exige pruebas independientes.",
+      "kind": "metodo",
+      "domain": "Seguridad pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [95850, 100100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué caso permite comprobar por separado el incidente, sus autores y un posible vínculo externo?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [95850, 100100)",
+          "characterRange": [
+            95850,
+            100100
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2622",
+      "title": "Trayectoria profesional y autoridad de una afirmación puntual",
+      "statement": "En el cierre, Frattini relata su itinerario desde la prensa hasta la corresponsalía y la creación de iniciativas sociales. La experiencia informa sobre acceso y perspectiva. Las afirmaciones de cada ámbito conservan su carga de documentación.",
+      "kind": "concepto",
+      "domain": "Periodismo",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F77",
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "author": "Eric Frattini y Uri Sabat",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [102150, 108300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos proceden de informes firmados, de recuerdos propios o de terceros?",
+      "evidence": [
+        {
+          "sourceId": "F77",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [102150, 108300)",
+          "characterRange": [
+            102150,
+            108300
+          ],
+          "speaker": "Eric Frattini y Uri Sabat",
           "role": "atribucion_textual",
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
@@ -145010,6 +146102,231 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Una interpretación de la fe y la violencia no determina automáticamente una política de patrimonio.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3416",
+      "from": "idea-2598",
+      "to": "idea-2361",
+      "kind": "precisa",
+      "note": "Las causas de visibilidad de un caso condicionan su uso como ejemplo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3417",
+      "from": "idea-2599",
+      "to": "idea-2488",
+      "kind": "matiza",
+      "note": "Varias versiones públicas de una alegación pueden depender del mismo origen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3418",
+      "from": "idea-2600",
+      "to": "idea-2507",
+      "kind": "precisa",
+      "note": "La etiqueta de mejor servicio queda condicionada al objetivo y al denominador.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3419",
+      "from": "idea-2601",
+      "to": "idea-2353",
+      "kind": "precisa",
+      "note": "La distinción entre iniciativa, dirección formal y puesta en funcionamiento permite comparar fuentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3420",
+      "from": "idea-2602",
+      "to": "idea-2453",
+      "kind": "matiza",
+      "note": "La experiencia documenta exposición situada y puede motivar una comprobación más amplia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3421",
+      "from": "idea-2603",
+      "to": "idea-2517",
+      "kind": "relaciona",
+      "note": "La ficha de producción y la distribución ayudan a probar la función de una imagen pública.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3422",
+      "from": "idea-2604",
+      "to": "idea-2602",
+      "kind": "precisa",
+      "note": "Un caso individual sirve para localizar una regla sin establecer su frecuencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3423",
+      "from": "idea-2605",
+      "to": "idea-2482",
+      "kind": "relaciona",
+      "note": "Las negociaciones se pueden ordenar por sede, mandato y propuestas fechadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3424",
+      "from": "idea-2606",
+      "to": "idea-2599",
+      "kind": "relaciona",
+      "note": "El acceso a una persona con conocimiento potencial no prueba el contenido concreto de una alegación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3425",
+      "from": "idea-2607",
+      "to": "idea-2462",
+      "kind": "precisa",
+      "note": "Distingue una estimación global de observaciones que permiten acreditar exposición y daño.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3426",
+      "from": "idea-2608",
+      "to": "idea-2474",
+      "kind": "matiza",
+      "note": "El expediente de Lillehammer muestra que la identidad atribuida requiere verificación individual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3427",
+      "from": "idea-2609",
+      "to": "idea-2496",
+      "kind": "precisa",
+      "note": "Se mantiene la separación entre mención de IA, grado de control y responsabilidad jurídica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3428",
+      "from": "idea-2610",
+      "to": "idea-2499",
+      "kind": "precisa",
+      "note": "Una serie puede ilustrar una interpretación sin acreditar por sí misma detalles históricos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3429",
+      "from": "idea-2611",
+      "to": "idea-2461",
+      "kind": "permite_contrastar",
+      "note": "Un relato atribuye el conocimiento a una comunicación humana y otro a una detección técnica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3430",
+      "from": "idea-2612",
+      "to": "idea-2531",
+      "kind": "precisa",
+      "note": "La medición de exposición a un estrecho requiere definir flujos y destinos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3431",
+      "from": "idea-2613",
+      "to": "idea-2534",
+      "kind": "relaciona",
+      "note": "Un importe agregado requiere unidad, fecha y titular para interpretar su destino.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3432",
+      "from": "idea-2614",
+      "to": "idea-2458",
+      "kind": "relaciona",
+      "note": "El estatus de un territorio requiere distinguir actos jurídicos, presencia efectiva y posiciones políticas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3433",
+      "from": "idea-2615",
+      "to": "idea-2602",
+      "kind": "relaciona",
+      "note": "Los testimonios de una experiencia localizada tienen un alcance que conviene documentar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3434",
+      "from": "idea-2616",
+      "to": "idea-2574",
+      "kind": "precisa",
+      "note": "Una analogía sobre ese episodio no corrige discrepancias en las fuentes de recuento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3435",
+      "from": "idea-2617",
+      "to": "idea-2487",
+      "kind": "precisa",
+      "note": "Los instrumentos fechados aclaran las distintas etapas de la normalización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3436",
+      "from": "idea-2618",
+      "to": "idea-2457",
+      "kind": "relaciona",
+      "note": "Verificar el acto de contratación antecede a atribuir capacidad operativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3437",
+      "from": "idea-2619",
+      "to": "idea-2454",
+      "kind": "precisa",
+      "note": "La responsabilidad y los nombramientos se verifican según las normas de cada jurisdicción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3438",
+      "from": "idea-2620",
+      "to": "idea-2619",
+      "kind": "ejemplifica",
+      "note": "Las comparaciones de mandatos necesitan la estructura vigente en la fecha del caso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3439",
+      "from": "idea-2621",
+      "to": "idea-2463",
+      "kind": "matiza",
+      "note": "Un efecto visible y un juicio de atribución son resultados que requieren evidencias diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3440",
+      "from": "idea-2622",
+      "to": "idea-2606",
+      "kind": "precisa",
+      "note": "La autoridad de un testimonio depende de su relación específica con el hecho relatado.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -150280,6 +151597,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 98.548 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas sitúan históricamente los casos y atribuyen las tesis sobre convivencia, distinguiendo religión, Estado, actores y periodos. Sigue pendiente el cotejo audiovisual."
+    },
+    "F77": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "5907d18065257444140881373480a4912a85f909d090026341a8ef40d5aae0cd",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 108472,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 25000,
+          "sha256": "4b1b7f360f164325ca6114c826f8a54394745e0b32d5e382ae46f5af2e06b81e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, representación del espionaje, investigación empresarial, cronología institucional, experiencia de defensa civil y periodismo de guerra."
+        },
+        {
+          "start": 25000,
+          "end": 49800,
+          "sha256": "68f3e71c89d3a88670ac437c3df1af51abba1c9897bab4ebc63ebde3c4cc00d9",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Objeción de conciencia, negociación israelo-palestina, fuentes periodísticas, ataques en Líbano, memoria de Múnich, automatización y control humano."
+        },
+        {
+          "start": 49800,
+          "end": 74900,
+          "sha256": "e1e2aeb89035106dd878f5fe8a40384404b1d2c2776b46e1688a2f0c62b7b914",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Conflictos de 2025 y 2026, versiones sobre atribución, petróleo, diplomacia, Groenlandia, expediciones y llegadas a Ceuta."
+        },
+        {
+          "start": 74900,
+          "end": 99600,
+          "sha256": "e207d216c11b60c0c58b6123aa88a8ad5331c55cc2ed29771a2dfc57edef5331",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Normalización diplomática, compras y nombramientos, mandatos de servicios europeos, atribuciones sobre incidentes informáticos y protesta."
+        },
+        {
+          "start": 99600,
+          "end": 108472,
+          "sha256": "01e79d5a032afef570c97e1e78f515993d543ce7babf43484df360e4c064cada",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Crimen organizado, carrera periodística, acceso a archivos y reportajes, origen de iniciativas sociales y despedida."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 108.472 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas registran divergencias entre entrevistas, trazabilidad documental, atribuciones y protección civil. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
