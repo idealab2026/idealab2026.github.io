@@ -45342,6 +45342,1588 @@ window.IDEALAB_IDEAS_GRAPH = {
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
         }
       ]
+    },
+    {
+      "id": "idea-0891",
+      "title": "Presión editorial y margen para disentir",
+      "statement": "Ramírez describe cómo los formatos, los patrocinadores y la coordinación editorial pueden delimitar el espacio de un colaborador. La dependencia puede estudiarse con decisiones documentadas sobre temas, invitados y correcciones.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:07:08–00:09:14",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios de formato dejaron un rastro verificable en la selección de contenidos?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:07:08–00:09:14",
+          "segmentRange": [
+            215,
+            282
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0892",
+      "title": "Diversidad de fuentes y verificación independiente",
+      "statement": "El diálogo propone explorar versiones discrepantes. Su valor probatorio depende de que documenten por vías independientes la misma afirmación y permitan revisar sus diferencias.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:09:12–00:10:18",
+        "exactQuote": false
+      },
+      "inquiry": "¿Los relatos citados remiten a observaciones distintas o reproducen una sola fuente inicial?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:09:12–00:10:18",
+          "segmentRange": [
+            282,
+            315
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0893",
+      "title": "Continuidad estratégica entre administraciones",
+      "statement": "Ramírez considera que algunas prioridades sobreviven a los cambios presidenciales. La continuidad puede evaluarse comparando instrumentos, recursos y decisiones por mandato.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:10:22–00:11:49",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida persistió, en qué versión y durante qué administraciones?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:10:22–00:11:49",
+          "segmentRange": [
+            318,
+            363
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0894",
+      "title": "Un informe de escenarios como fuente sobre políticas posibles",
+      "statement": "El informe de RAND de 2019 estudia medios posibles de competir con Rusia. Identificar qué medidas se adoptaron y quién las autorizó requiere documentos de decisión adicionales.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:11:06–00:12:13",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro vincula una opción específica del informe con una decisión oficial?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:11:06–00:12:13",
+          "segmentRange": [
+            342,
+            373
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "RAND · Extending Russia, estudio de 2019",
+          "url": "https://www.rand.org/pubs/research_reports/RR3063.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-0895",
+      "title": "Policrisis como hipótesis de interacción",
+      "statement": "Ramírez agrupa perturbaciones de distinto origen bajo un marco de policrisis. El concepto adquiere poder explicativo cuando identifica un canal de transmisión y un resultado medible entre dos perturbaciones.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:12:38–00:13:32",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué efecto conjunto puede distinguirse de la suma de perturbaciones separadas?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:12:38–00:13:32",
+          "segmentRange": [
+            385,
+            414
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0896",
+      "title": "Complementariedad de materias primas, industria y demanda en Eurasia",
+      "statement": "Ramírez imagina una articulación económica euroasiática basada en dotaciones complementarias. Su viabilidad depende de demanda, rutas, acuerdos, restricciones comerciales y rivalidades entre los participantes.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:13:29–00:15:35",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proyecto concreto muestra una integración sostenida pese a intereses divergentes?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:13:29–00:15:35",
+          "segmentRange": [
+            413,
+            476
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0897",
+      "title": "Cronología y atribución de motivos estratégicos",
+      "statement": "El episodio combina ampliaciones de alianzas, discursos y crisis militares para reconstruir motivaciones. Una secuencia establece qué precedió a qué. Las motivaciones requieren pruebas adicionales y comparación con otras explicaciones.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:16:14–00:17:34",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros contemporáneos permiten atribuir el motivo a la persona u organismo que decidió?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:16:14–00:17:34",
+          "segmentRange": [
+            496,
+            535
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0898",
+      "title": "Adhesión comercial y expectativas de cambio político",
+      "statement": "El diálogo alude a expectativas de transformación interna de China mediante su integración comercial. La OMC documenta la adhesión del 11 de diciembre de 2001. El efecto político exige definir el cambio esperado y su horizonte.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:17:12–00:18:31",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pronóstico fechado sobre cambio político puede compararse con observaciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:17:12–00:18:31",
+          "segmentRange": [
+            526,
+            565
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Organización Mundial del Comercio · adhesión de China",
+          "url": "https://www.wto.org/english/thewto_e/acc_e/a1_chine_e.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0899",
+      "title": "Infraestructura de pagos y hegemonía monetaria",
+      "statement": "La conversación relaciona las redes de pago alternativas con la posición internacional del dólar. Su uso puede medirse por separado de las reservas, la facturación comercial y los pasivos denominados en cada moneda.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:18:20–00:19:05",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicador distinguiría una nueva vía de liquidación de un cambio en la moneda de reserva?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:18:20–00:19:05",
+          "segmentRange": [
+            560,
+            583
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0900",
+      "title": "Mandato de una alianza, gasto militar y operaciones",
+      "statement": "Ramírez cuestiona el carácter defensivo de la OTAN. Examinar la tesis exige distinguir el tratado, las decisiones sobre operaciones y el gasto de cada miembro.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:20:44–00:22:14",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión concreta se evalúa y qué mandato invocó la institución responsable?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:20:44–00:22:14",
+          "segmentRange": [
+            626,
+            675
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · Tratado del Atlántico Norte",
+          "url": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0901",
+      "title": "Condicionalidad financiera en contratos concretos",
+      "statement": "Ramírez presenta la oferta china de financiación como atractiva para gobiernos que rechazan exigencias de reforma política. Comparar ofertas también exige examinar garantías, obligaciones y posibilidades de renegociación.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:22:30–00:24:47",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambian el coste y el poder de decisión del receptor al comparar contratos del mismo sector?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:22:30–00:24:47",
+          "segmentRange": [
+            684,
+            760
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0902",
+      "title": "Cribado de inversión extranjera y criterios comparables",
+      "statement": "El diálogo cuestiona el trato desigual a inversores de distintos regímenes. El contraste requiere comparar operaciones del mismo sector, exposición de datos, control efectivo y condiciones regulatorias.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:25:15–00:26:45",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones aplicaron los mismos criterios a inversiones comparables?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:25:15–00:26:45",
+          "segmentRange": [
+            777,
+            824
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0903",
+      "title": "Soberanía de datos en infraestructura financiada desde el exterior",
+      "statement": "Ramírez señala que los proyectos de infraestructura pueden incluir servicios digitales. La exposición depende de quién almacena los datos, qué accesos permite el contrato y qué supervisión puede ejercer el receptor.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:27:10–00:28:09",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cláusula limita la reutilización o transferencia de datos tras el despliegue?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:27:10–00:28:09",
+          "segmentRange": [
+            837,
+            867
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0904",
+      "title": "Preferencias políticas y diversidad dentro de una población",
+      "statement": "La entrevista vincula tradiciones culturales con actitudes hacia la autoridad. Para evaluar esa interpretación hacen falta encuestas y observaciones que distingan cohortes, regiones y formas de preguntar.",
+      "kind": "objecion",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:28:04–00:29:13",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado cambiaría al controlar edad, educación o sesgo de respuesta?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:28:04–00:29:13",
+          "segmentRange": [
+            865,
+            901
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0905",
+      "title": "Acuerdos selectivos en una relación de rivalidad",
+      "statement": "Ramírez plantea que la interdependencia puede sostener acuerdos entre rivales mientras continúan sus desacuerdos en otros ámbitos.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:29:26–00:31:17",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acuerdo ofrece beneficios comprobables a cada parte y un mecanismo de cumplimiento?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:29:26–00:31:17",
+          "segmentRange": [
+            909,
+            959
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0906",
+      "title": "Filtraciones sobre negociaciones y compromisos comprobables",
+      "statement": "El episodio enlaza conversaciones sobre Ucrania con posibles intercambios en otros escenarios. Las conjeturas pueden contrastarse registrando participantes, comunicados, fechas y cumplimiento de compromisos formulados públicamente.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:31:35–00:34:19",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirmación produjo un compromiso por escrito y qué fecha se fijó para ejecutarlo?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:31:35–00:34:19",
+          "segmentRange": [
+            968,
+            1051
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0907",
+      "title": "La competitividad comercial de un corredor ártico es estacional",
+      "statement": "Ramírez prevé que un corredor ártico pueda alterar rutas comerciales. El efecto dependería de temporada navegable, costes de seguro, asistencia, puertos y fiabilidad frente a rutas consolidadas.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:34:34–00:36:47",
+        "exactQuote": false
+      },
+      "inquiry": "¿Para qué trayectos y meses resulta competitivo el coste total, incluido el riesgo de retraso?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:34:34–00:36:47",
+          "segmentRange": [
+            1059,
+            1123
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0908",
+      "title": "Diversificación energética a través de varias cadenas de suministro",
+      "statement": "El diálogo distingue el suministro de materiales y equipos para la transición de la energía de respaldo. Cada dependencia se puede medir por concentración, capacidad de sustitución y plazo de respuesta.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:36:51–00:38:18",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué insumo tiene menos proveedores alternativos en el horizonte de planificación elegido?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:36:51–00:38:18",
+          "segmentRange": [
+            1126,
+            1168
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0909",
+      "title": "Atribución de sabotajes a través de registros independientes",
+      "statement": "El episodio discute hipótesis incompatibles sobre Nord Stream. Para evaluarlas se necesitan hallazgos independientes y un vínculo documentado entre evidencia, participantes y atribución.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:39:12–00:42:46",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conclusión sostienen los documentos judiciales o forenses públicos y con qué grado de certeza?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:39:12–00:42:46",
+          "segmentRange": [
+            1195,
+            1311
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0910",
+      "title": "Escenarios energéticos formulados con fechas comprobables",
+      "statement": "El episodio anticipa acuerdos comerciales y trabajos futuros sobre gasoductos. La fecha, la infraestructura, la fase y la fuente de confirmación permiten comprobar la previsión y fechar sus revisiones.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:42:46–00:44:03",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permiso, adjudicación o parte de obra permitiría verificar que comenzó la fase anunciada?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:42:46–00:44:03",
+          "segmentRange": [
+            1312,
+            1349
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0911",
+      "title": "Investigación, responsabilidad y nombramientos institucionales",
+      "statement": "El entrevistado mezcla acusaciones, controversias sobre contratos y juicios de legitimidad. La evaluación debe identificar el procedimiento, su estado procesal y las autoridades que designan o controlan cada cargo.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:44:26–00:47:20",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resolución acredita el estado de cada actuación y qué autoridad decide el nombramiento?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:44:26–00:47:20",
+          "segmentRange": [
+            1361,
+            1453
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Tratado de la Unión Europea, artículo 17",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M017"
+        }
+      ]
+    },
+    {
+      "id": "idea-0912",
+      "title": "Unanimidad y puntos de veto en sanciones europeas",
+      "statement": "El debate usa las sanciones como ejemplo de la tensión entre coordinación y capacidad de veto. El Consejo describe la vía de adopción en política exterior y la normativa económica que aplica las medidas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:47:18–00:48:33",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto jurídico y qué regla de voto correspondieron a la decisión debatida?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:47:18–00:48:33",
+          "segmentRange": [
+            1453,
+            1493
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de la Unión Europea · procedimiento para adoptar sanciones",
+          "url": "https://www.consilium.europa.eu/en/policies/sanctions-adoption-review-procedure/"
+        }
+      ]
+    },
+    {
+      "id": "idea-0913",
+      "title": "Influencia externa y decisiones formales en la integración europea",
+      "statement": "Ramírez atribuye peso a redes transatlánticas en la integración europea. La hipótesis se puede estudiar reconstruyendo financiación, contactos, decisiones de gobierno y negociaciones entre Estados por separado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:48:45–00:50:58",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acta o correspondencia enlaza una aportación concreta con una decisión de integración?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:48:45–00:50:58",
+          "segmentRange": [
+            1502,
+            1567
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0914",
+      "title": "Un anuncio monetario y los mecanismos de inflación",
+      "statement": "El episodio asocia la respuesta a la crisis del euro con inflación posterior. El compromiso del BCE de 2012 se puede fechar. Atribuirle cambios de precios posteriores exige comparar decisiones, retardos y perturbaciones de oferta y demanda.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:51:20–00:52:27",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte de la variación estimada persiste al incluir precios de energía y demanda agregada?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:51:20–00:52:27",
+          "segmentRange": [
+            1580,
+            1618
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco Central Europeo · rueda de prensa de agosto de 2012",
+          "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2012/html/is120802.en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-0915",
+      "title": "Orígenes de partidos, apoyos y pactos de gobierno",
+      "statement": "Las explicaciones sobre partidos debatidas en el episodio pueden evaluarse en tres planos. El surgimiento de una organización, su financiación y sus acuerdos parlamentarios dejan registros distintos.",
+      "kind": "metodo",
+      "domain": "Política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:52:27–00:55:00",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos permiten demostrar el apoyo alegado y qué evidencia identificaría control efectivo?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:52:27–00:55:00",
+          "segmentRange": [
+            1619,
+            1699
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0916",
+      "title": "Intermediación de un gobierno entre socios con intereses divergentes",
+      "statement": "Ramírez presenta a Italia como interlocutora entre socios europeos y transatlánticos e invoca sus políticas gasistas. El valor de esa intermediación puede estudiarse con resultados concretos por negociación.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:55:03–00:56:51",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué concesión o acuerdo se explica por la función de intermediación y qué alternativa había?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:55:03–00:56:51",
+          "segmentRange": [
+            1701,
+            1756
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0917",
+      "title": "Venta, visualización y confianza como medidas distintas de un medio",
+      "statement": "La comparación del episodio entre ventas de prensa y visualizaciones digitales combina unidades diferentes. Un análisis de alcance requiere definir personas únicas, duración observada y público potencial.",
+      "kind": "objecion",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:58:50–01:00:34",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia la comparación si se usa la misma población y ventana temporal?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "00:58:50–01:00:34",
+          "segmentRange": [
+            1816,
+            1873
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0918",
+      "title": "Reforma del freno de deuda y mandato entre elecciones",
+      "statement": "El Bundestag aprobó la reforma del 18 de marzo de 2025 antes de la constitución de la nueva Cámara. El momento de la votación, su validez jurídica y el juicio sobre representatividad se pueden evaluar por separado.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:02:05–01:04:43",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué establecieron los registros parlamentarios sobre composición, mayorías y alcance de la reforma?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:02:05–01:04:43",
+          "segmentRange": [
+            1924,
+            2011
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Bundestag · votación de la reforma del freno de deuda",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw12-de-sondersitzung-1056916"
+        }
+      ]
+    },
+    {
+      "id": "idea-0919",
+      "title": "Garantías para impugnar decisiones de moderación",
+      "statement": "El episodio critica la Ley de Servicios Digitales. El reglamento permite comprobar el alcance de las obligaciones de motivación y de los mecanismos de reclamación ante decisiones de moderación.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:05:10–01:06:39",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué clase de servicio y decisión activa una obligación concreta y qué respuesta recibió el reclamante?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:05:10–01:06:39",
+          "segmentRange": [
+            2026,
+            2077
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento (UE) 2022/2065 de Servicios Digitales",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj?locale=es"
+        }
+      ]
+    },
+    {
+      "id": "idea-0920",
+      "title": "Ayuda exterior, objetivos declarados y resultados por intervención",
+      "statement": "Ramírez interpreta la cooperación exterior estadounidense como herramienta de influencia. La tesis es contrastable para una intervención delimitada con presupuesto, beneficiario, mandato y resultados fechados.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:08:37–01:12:28",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentación permite identificar una intervención, el programa que la financió y su efecto?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:08:37–01:12:28",
+          "segmentRange": [
+            2137,
+            2266
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0921",
+      "title": "Capacidad de negociación de los receptores de cooperación",
+      "statement": "El episodio reclama que los países africanos decidan con quién comerciar. Su capacidad de negociación puede estudiarse por variedad de ofertas, posibilidades de renegociación y capacidad local para ejecutar y supervisar contratos.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:14:29–01:15:54",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué opciones pudo comparar el gobierno receptor y cuáles eligió con sus condiciones?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:14:29–01:15:54",
+          "segmentRange": [
+            2335,
+            2380
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0922",
+      "title": "Trazabilidad de un financiador a una pieza periodística",
+      "statement": "Ramírez describe posibles cadenas entre financiadores, intermediarios y medios. Identificar una influencia sobre un contenido particular exige seguir importes, fechas, destinatarios y condiciones de independencia editorial.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:16:23–01:19:06",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento vincula la financiación a la publicación específica que se quiere evaluar?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:16:23–01:19:06",
+          "segmentRange": [
+            2395,
+            2480
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0923",
+      "title": "Declive de ingresos de audiencia y exposición al patrocinio",
+      "statement": "Ramírez plantea que la pérdida de audiencia incrementa la dependencia de patrocinios e ingresos institucionales. Se puede evaluar siguiendo la composición de los ingresos y decisiones editoriales de cada medio a lo largo del tiempo.",
+      "kind": "tesis",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:19:06–01:20:47",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes de ingreso compensaron la caída y qué cambios editoriales se documentaron?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:19:06–01:20:47",
+          "segmentRange": [
+            2481,
+            2531
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0924",
+      "title": "Reorganización formal y continuidad de programas públicos",
+      "statement": "El entrevistado anticipa que una reorganización de la ayuda exterior puede conservar parte de sus funciones. Una comparación antes y después puede distinguir fondos cerrados, trasladados, renovados y sustituidos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:21:18–01:23:19",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partidas y responsabilidades cambiaron de agencia, y cuáles dejaron de ejecutarse?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:21:18–01:23:19",
+          "segmentRange": [
+            2550,
+            2610
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0925",
+      "title": "Conflictos de interés en la supervisión de compras públicas",
+      "statement": "La entrevista plantea el caso de supervisores con vínculos a contratistas. Declaraciones, recusaciones, alcance de las decisiones y auditorías permiten determinar qué intereses coexistieron con cada atribución.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:25:21–01:27:58",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión estaba dentro de las facultades de la persona afectada y qué salvaguarda se aplicó?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:25:21–01:27:58",
+          "segmentRange": [
+            2671,
+            2753
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0926",
+      "title": "Responsabilidad y supervisión de decisiones automatizadas",
+      "statement": "La entrevista plantea riesgos para los derechos de civiles cuando se emplea automatización en situaciones de coerción. El contraste editorial se centra en decisiones documentadas, control humano, vías de revisión y reparación.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:28:37–01:31:00",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros permiten establecer quién respondió por la decisión y qué revisión independiente existió?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:28:37–01:31:00",
+          "segmentRange": [
+            2776,
+            2851
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0927",
+      "title": "Anuncio de inversión, inversión comprometida y gasto público",
+      "statement": "La presentación de Stargate ofrece cifras de inversión previstas. Para atribuir una aportación pública o privada, interesa seguir quién se comprometió, qué instrumento utilizó y cuánto se desembolsó.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:32:05–01:35:14",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento presupuestario, contrato o informe de ejecución acredita la aportación discutida?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:32:05–01:35:14",
+          "segmentRange": [
+            2885,
+            2978
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OpenAI · anuncio del proyecto Stargate",
+          "url": "https://openai.com/index/announcing-the-stargate-project/"
+        }
+      ]
+    },
+    {
+      "id": "idea-0928",
+      "title": "Coste de un entrenamiento de IA y alcance de la comparación",
+      "statement": "La entrevista interpreta DeepSeek como un desafío a algunas proyecciones de coste. La comparación debe especificar qué fase se cuantificó y qué gastos de desarrollo, datos, infraestructura y operación quedaron fuera.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:36:07–01:38:42",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conjunto comparable de costes permite evaluar cuánto cambió el resultado por unidad de cómputo?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:36:07–01:38:42",
+          "segmentRange": [
+            3003,
+            3084
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0929",
+      "title": "Ingresos públicos recurrentes y riesgos de valoración de un contratista",
+      "statement": "La conversación liga la valoración de un proveedor tecnológico a su acceso a clientes estatales. El análisis puede contrastar ingresos, concentración de clientes y vencimientos con las expectativas incorporadas al precio.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:39:51–01:41:44",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué contratos son renovables y cuánto depende de ellos el escenario de ingresos?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:39:51–01:41:44",
+          "segmentRange": [
+            3122,
+            3180
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0930",
+      "title": "Emisor y derecho de reembolso en dinero digital",
+      "statement": "Ramírez atribuye a algunas monedas estables posibles funciones parecidas a las de una moneda digital pública. El contraste debe identificar emisor, pasivo, garantía y derecho de reembolso. Una CBDC es un pasivo directo del banco central según el BIS.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:43:23–01:45:31",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué entidad debe responder ante el usuario si el instrumento pierde paridad o deja de estar disponible?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:43:23–01:45:31",
+          "segmentRange": [
+            3230,
+            3292
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Pagos Internacionales · definición de CBDC",
+          "url": "https://www.bis.org/publications/fsi-summary-central-bank-digital-currencies-executive-summary"
+        }
+      ]
+    },
+    {
+      "id": "idea-0931",
+      "title": "Reserva de bitcoin y cartera estatal de otros activos",
+      "statement": "La conversación debate si Estados Unidos había configurado una sola reserva. La orden del 6 de marzo de 2025 establece una reserva estratégica de bitcoin y un depósito separado para otros activos digitales con reglas propias.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:45:34–01:46:42",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué transferencias quedan autorizadas para cada cartera y cuándo se incorporaron los activos?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:45:34–01:46:42",
+          "segmentRange": [
+            3294,
+            3329
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Casa Blanca · orden sobre la reserva estratégica de bitcoin",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile/"
+        }
+      ]
+    },
+    {
+      "id": "idea-0932",
+      "title": "Demanda de deuda pública a través de reservas privadas de respaldo",
+      "statement": "Los interlocutores plantean que las reservas de monedas estables pueden ampliar la demanda de deuda pública estadounidense. Su magnitud depende de la composición del respaldo y de si el flujo es adicional al de otros compradores.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:46:40–01:48:02",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proporción de las reservas se invierte en deuda y qué escenario permite estimar demanda neta adicional?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:46:40–01:48:02",
+          "segmentRange": [
+            3329,
+            3370
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0933",
+      "title": "Movilización del ahorro y mecanismos jurídicos concretos",
+      "statement": "El episodio asocia declaraciones sobre ahorro europeo a una posible movilización forzosa. La estrategia de la Comisión puede evaluarse distinguiendo objetivos, instrumentos voluntarios, incentivos y obligaciones expresas.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:48:31–01:50:37",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida exige participación, qué texto la establece y quién puede optar por conservar su depósito?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:48:31–01:50:37",
+          "segmentRange": [
+            3385,
+            3448
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · estrategia de la Unión de Ahorros e Inversiones",
+          "url": "https://finance.ec.europa.eu/news/savings-and-investments-union-2025-03-28_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-0934",
+      "title": "Remuneración y restricciones de uso en el diseño del euro digital",
+      "statement": "Ramírez plantea un escenario de tipos negativos y restricciones de gasto. Las especificaciones publicadas del BCE describen un euro digital sin remuneración y explican el alcance de la programabilidad. Un cambio futuro requeriría su propio contraste documental.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:50:44–01:52:58",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué características están previstas en el texto vigente y qué cambios requerirían otra decisión normativa?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:50:44–01:52:58",
+          "segmentRange": [
+            3453,
+            3524
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco Central Europeo · preguntas frecuentes sobre el euro digital",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.es.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-0935",
+      "title": "Disponibilidad de un depósito frente a gastos imprevistos",
+      "statement": "El diálogo explica una función concreta de la liquidez doméstica. Mantener fondos disponibles puede tener un valor de seguro frente a daños o desembolsos aunque el saldo pierda poder adquisitivo.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:54:01–01:55:08",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué gasto imprevisto podría cubrirse con el depósito y qué coste de liquidación tendría la alternativa?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:54:01–01:55:08",
+          "segmentRange": [
+            3557,
+            3594
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0936",
+      "title": "Financiación privada de sectores y aportación del ahorro de hogares",
+      "statement": "Ramírez anticipa que el ahorro doméstico se podría dirigir a determinadas industrias. La contribución del hogar puede medirse por flujos identificables en depósitos, fondos, títulos directos o impuestos, evitando contar dos veces el mismo flujo.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:55:19–01:57:46",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué vehículo canaliza los fondos, de quién provienen y qué restricciones se aplican al titular?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:55:19–01:57:46",
+          "segmentRange": [
+            3600,
+            3676
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0937",
+      "title": "Gasto militar, impacto agregado y coste de oportunidad",
+      "statement": "El entrevistado cuestiona que aumentar el gasto militar produzca crecimiento. Una evaluación requiere distinguir producción y empleo a corto plazo, importaciones, financiación y beneficios imputados, y compararlos con otros usos del presupuesto.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F21",
+        "title": "El Nuevo ORDEN MUNDIAL que nos OCULTAN | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:57:29–01:59:14",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué especificación permite comparar los efectos según financiación, horizonte y destino del gasto?",
+      "evidence": [
+        {
+          "sourceId": "F21",
+          "anchor": "01:57:29–01:59:14",
+          "segmentRange": [
+            3667,
+            3722
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -61148,6 +62730,429 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La utilidad de un servicio se puede conservar mediante decisiones separadas sobre usos y datos.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1709",
+      "from": "idea-0891",
+      "to": "idea-0809",
+      "kind": "relaciona",
+      "note": "La selección antes de publicar y el alcance posterior corresponden a momentos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1710",
+      "from": "idea-0892",
+      "to": "idea-0891",
+      "kind": "matiza",
+      "note": "El margen para disentir genera hipótesis cuya comprobación requiere documentación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1711",
+      "from": "idea-0893",
+      "to": "idea-0892",
+      "kind": "requiere_prueba",
+      "note": "La comparación necesita registros fechados además de declaraciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1712",
+      "from": "idea-0894",
+      "to": "idea-0893",
+      "kind": "precisa",
+      "note": "Conocer el repertorio disponible delimita lo que puede afirmarse sobre su aplicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1713",
+      "from": "idea-0895",
+      "to": "idea-0894",
+      "kind": "relaciona",
+      "note": "En ambos casos se pide identificar un mecanismo antes de explicar resultados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1714",
+      "from": "idea-0896",
+      "to": "idea-0895",
+      "kind": "ejemplifica",
+      "note": "Los canales comerciales y energéticos permiten examinar interacciones entre perturbaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1715",
+      "from": "idea-0897",
+      "to": "idea-0894",
+      "kind": "relaciona",
+      "note": "La ordenación temporal y la prueba de adopción cumplen funciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1716",
+      "from": "idea-0898",
+      "to": "idea-0896",
+      "kind": "matiza",
+      "note": "La integración de mercados admite trayectorias políticas diversas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1717",
+      "from": "idea-0899",
+      "to": "idea-0896",
+      "kind": "relaciona",
+      "note": "La operación de un corredor comercial y su liquidación monetaria dependen de mecanismos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1718",
+      "from": "idea-0900",
+      "to": "idea-0897",
+      "kind": "precisa",
+      "note": "La distinción entre decisiones e instrumentos acota la atribución estratégica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1719",
+      "from": "idea-0901",
+      "to": "idea-0896",
+      "kind": "precisa",
+      "note": "Los términos de financiación ayudan a estimar si una relación económica puede sostenerse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1720",
+      "from": "idea-0902",
+      "to": "idea-0901",
+      "kind": "relaciona",
+      "note": "La evaluación de contratos puede incluir salvaguardas frente al control de activos críticos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1721",
+      "from": "idea-0903",
+      "to": "idea-0902",
+      "kind": "precisa",
+      "note": "El acceso a datos es un criterio concreto para comparar inversiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1722",
+      "from": "idea-0904",
+      "to": "idea-0898",
+      "kind": "matiza",
+      "note": "La evaluación de un cambio político requiere medidas que representen la diversidad interna.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1723",
+      "from": "idea-0905",
+      "to": "idea-0901",
+      "kind": "relaciona",
+      "note": "Las cláusulas verificables permiten examinar la estabilidad de un acuerdo selectivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1724",
+      "from": "idea-0906",
+      "to": "idea-0905",
+      "kind": "requiere_prueba",
+      "note": "La cooperación propuesta necesita evidencia sobre los términos aceptados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1725",
+      "from": "idea-0907",
+      "to": "idea-0896",
+      "kind": "ejemplifica",
+      "note": "Un corredor permite cuantificar una vía específica de articulación comercial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1726",
+      "from": "idea-0908",
+      "to": "idea-0837",
+      "kind": "precisa",
+      "note": "La capacidad de regasificación cubre una etapa distinta de los suministros industriales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1727",
+      "from": "idea-0909",
+      "to": "idea-0906",
+      "kind": "relaciona",
+      "note": "Las filtraciones y los testimonios requieren separación de los hallazgos verificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1728",
+      "from": "idea-0910",
+      "to": "idea-0908",
+      "kind": "precisa",
+      "note": "Un calendario de proyectos convierte una posibilidad de sustitución en un resultado evaluable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1729",
+      "from": "idea-0911",
+      "to": "idea-0892",
+      "kind": "ejemplifica",
+      "note": "La comprobación documental importa especialmente cuando el debate implica responsabilidades personales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1730",
+      "from": "idea-0912",
+      "to": "idea-0911",
+      "kind": "relaciona",
+      "note": "El procedimiento aplicable aclara dónde se ejerce el control institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1731",
+      "from": "idea-0913",
+      "to": "idea-0893",
+      "kind": "precisa",
+      "note": "Una continuidad histórica exige identificar por qué canal se transmitió la influencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1732",
+      "from": "idea-0914",
+      "to": "idea-0897",
+      "kind": "relaciona",
+      "note": "Un acontecimiento anterior por sí solo tiene capacidad explicativa limitada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1733",
+      "from": "idea-0915",
+      "to": "idea-0913",
+      "kind": "relaciona",
+      "note": "La influencia externa y la decisión formal requieren rastros de evidencia diferenciados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1734",
+      "from": "idea-0916",
+      "to": "idea-0905",
+      "kind": "ejemplifica",
+      "note": "Las coaliciones simultáneas son compatibles con acuerdos selectivos por materia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1735",
+      "from": "idea-0917",
+      "to": "idea-0809",
+      "kind": "precisa",
+      "note": "Los indicadores de distribución necesitan denominadores comparables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1736",
+      "from": "idea-0918",
+      "to": "idea-0912",
+      "kind": "relaciona",
+      "note": "Las reglas formales de adopción permiten acotar una controversia sobre legitimidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1737",
+      "from": "idea-0919",
+      "to": "idea-0809",
+      "kind": "precisa",
+      "note": "Medir el alcance de un contenido y examinar su moderación son preguntas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1738",
+      "from": "idea-0920",
+      "to": "idea-0915",
+      "kind": "precisa",
+      "note": "La relación entre una transferencia y un cambio político requiere evidencia sobre ambos extremos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1739",
+      "from": "idea-0921",
+      "to": "idea-0901",
+      "kind": "precisa",
+      "note": "Los márgenes de elección explican qué condiciones financieras resultan aceptables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1740",
+      "from": "idea-0922",
+      "to": "idea-0920",
+      "kind": "precisa",
+      "note": "El rastro presupuestario puede concretarse hasta el producto financiado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1741",
+      "from": "idea-0923",
+      "to": "idea-0922",
+      "kind": "relaciona",
+      "note": "La dependencia en el balance y la influencia sobre un artículo requieren mediciones complementarias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1742",
+      "from": "idea-0924",
+      "to": "idea-0920",
+      "kind": "relaciona",
+      "note": "La comparación de programas requiere conocer la intervención efectivamente financiada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1743",
+      "from": "idea-0925",
+      "to": "idea-0911",
+      "kind": "precisa",
+      "note": "Los registros del procedimiento permiten pasar de la preocupación general al caso comprobable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1744",
+      "from": "idea-0926",
+      "to": "idea-0925",
+      "kind": "relaciona",
+      "note": "Las responsabilidades delegadas se pueden evaluar por facultades y controles observables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1745",
+      "from": "idea-0927",
+      "to": "idea-0924",
+      "kind": "relaciona",
+      "note": "Las funciones y los importes se observan siguiendo compromisos y ejecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1746",
+      "from": "idea-0928",
+      "to": "idea-0869",
+      "kind": "ejemplifica",
+      "note": "Un nuevo dato sobre el coste puede poner a prueba supuestos de valoración sectorial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1747",
+      "from": "idea-0929",
+      "to": "idea-0925",
+      "kind": "relaciona",
+      "note": "La relación con el cliente público expone al contratista a riesgos además de posibles conflictos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1748",
+      "from": "idea-0930",
+      "to": "idea-0873",
+      "kind": "precisa",
+      "note": "El emisor y la obligación de reembolso distinguen instrumentos con interfaces digitales parecidas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1749",
+      "from": "idea-0931",
+      "to": "idea-0930",
+      "kind": "relaciona",
+      "note": "La función de reserva y las obligaciones frente al titular de un instrumento son dimensiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1750",
+      "from": "idea-0932",
+      "to": "idea-0930",
+      "kind": "precisa",
+      "note": "La composición de los activos de respaldo complementa la identificación del emisor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1751",
+      "from": "idea-0933",
+      "to": "idea-0930",
+      "kind": "matiza",
+      "note": "La existencia de una estrategia financiera requiere identificar la norma que vincula a los titulares.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1752",
+      "from": "idea-0934",
+      "to": "idea-0930",
+      "kind": "precisa",
+      "note": "El tipo de emisor se complementa con las reglas de remuneración y pago.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1753",
+      "from": "idea-0935",
+      "to": "idea-0876",
+      "kind": "ejemplifica",
+      "note": "El fondo para imprevistos ofrece un caso específico de elección por liquidez.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1754",
+      "from": "idea-0936",
+      "to": "idea-0933",
+      "kind": "precisa",
+      "note": "La trazabilidad concreta cómo llegaría al sector un cambio en el ahorro doméstico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1755",
+      "from": "idea-0937",
+      "to": "idea-0918",
+      "kind": "relaciona",
+      "note": "La modificación de reglas fiscales permite estudiar cómo se financia el gasto y a quién alcanza.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -62484,6 +64489,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 4005 de 4005 segmentos hasta 02:10:45. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F21": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "ea5660211b06e2b527e65adb9543bde12d099474329280e57e374c417e4a9baf",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 3743,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "52ff66fc0c1f3369a1de289db9c9db8445bf0fb835909ce6f58e0ec40f145fb0",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Introducción, independencia editorial, continuidad estratégica, escenarios, orden internacional, comercio y hegemonía monetaria."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "3eadf7ddd82d6998fc7014650894cd05d55962e156426293cccbfef4b42e328a",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Mandato de alianzas, condiciones de inversión, infraestructura digital, rivalidad, negociaciones y dependencias energéticas."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "2db529e7cbf223f60c0879c657a55d7fa7e4b58dea52895654cafbd95f242e7c",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Atribución y pronósticos sobre gasoductos, procedimientos europeos, sanciones, formación de partidos e intermediación internacional."
+        },
+        {
+          "start": 1800,
+          "end": 2400,
+          "sha256": "87ae6cf6d27002afed37e287049eefde78e92621688d9da881fc1f0b4a82ec3b",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Indicadores de audiencia, control democrático, reforma fiscal alemana, moderación, programas de ayuda y autonomía de los receptores."
+        },
+        {
+          "start": 2400,
+          "end": 3000,
+          "sha256": "77997707b9ebe74ed0a03c57853fe09e6e8af9aa46073ba35100df755a680398",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Financiación de contenidos, continuidad de agencias, compras públicas, supervisión de decisiones automatizadas y anuncios de inversión."
+        },
+        {
+          "start": 3000,
+          "end": 3600,
+          "sha256": "22dac2de0a0a347e0afbd096ad49fe1366c9028e9266408dfcb9d28fc24f803f",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Costes y valoración tecnológica, instrumentos de dinero digital, reservas, deuda pública y estrategia europea de ahorro."
+        },
+        {
+          "start": 3600,
+          "end": 3743,
+          "sha256": "6580249ca5293fb650292b7703aedd100f2e2a445451c8cd0a580f6efe4df479",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Financiación sectorial, costes de oportunidad de la política presupuestaria y cierre del episodio."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 3743 de 3743 segmentos hasta 01:59:55. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
