@@ -38184,6 +38184,1222 @@ window.IDEALAB_IDEAS_GRAPH = {
           "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf"
         }
       ]
+    },
+    {
+      "id": "idea-0673",
+      "title": "Balance de gestión y programa estratégico en un mismo documento",
+      "statement": "El mensaje presidencial inicial combina una retrospectiva de logros declarados con un programa para años posteriores. La separación permite comprobar los resultados con fuentes independientes y leer el resto como compromisos de una administración.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 2–3",
+        "exactQuote": false
+      },
+      "inquiry": "Clasificar cada afirmación como resultado alegado, compromiso, objetivo o previsión y asignarle la prueba correspondiente.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 2–3",
+          "characterRange": [
+            149,
+            2499
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0674",
+      "title": "Coherencia entre fines, medios y prioridades",
+      "statement": "La estrategia define el diseño estratégico como la conexión entre resultados deseados y medios razonablemente disponibles. Propone ordenar los intereses antes de asignar recursos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 5–6",
+        "exactQuote": false
+      },
+      "inquiry": "Buscar un presupuesto, un responsable, un plazo y una medida de resultado para cada objetivo prioritario.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 5–6",
+          "characterRange": [
+            3588,
+            7101
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0675",
+      "title": "Tesis de sobreextensión tras el fin de la Guerra Fría",
+      "statement": "La administración atribuye errores de política exterior a una agenda demasiado extensa, a costes de alianzas y a decisiones comerciales. Se trata de su diagnóstico político, que reúne hipótesis económicas e institucionales separables.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 5–6",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar gasto, compromisos exteriores, empleo e industria antes de atribuir los resultados a un diagnóstico único.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 5–6",
+          "characterRange": [
+            3588,
+            7101
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0676",
+      "title": "Resiliencia de infraestructura como objetivo de seguridad",
+      "statement": "El documento declara que la infraestructura debe mantener servicios y mitigar daños ante riesgos naturales y acciones hostiles. Este objetivo se puede traducir en continuidad, recuperación y redundancia verificables.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 7",
+        "exactQuote": false
+      },
+      "inquiry": "Definir los servicios esenciales, los tiempos de recuperación admisibles y los resultados de pruebas de continuidad.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 7",
+          "characterRange": [
+            7101,
+            9295
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0677",
+      "title": "Capacidad industrial civil y base productiva de defensa",
+      "statement": "La estrategia vincula la capacidad para producir en tiempo de paz y la capacidad de sostener necesidades de defensa. Ambas dependen de proveedores, trabajadores, equipamiento y capacidad utilizable, según el diagnóstico del documento.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 7–8",
+        "exactQuote": false
+      },
+      "inquiry": "Separar capacidad instalada, producción efectiva, dependencias de insumos y plazos de ampliación.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 7–8",
+          "characterRange": [
+            7101,
+            11585
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0678",
+      "title": "Poder blando como recurso de política exterior",
+      "statement": "La estrategia presenta la influencia cultural como un medio para favorecer intereses de Estados Unidos. Su alcance efectivo depende de qué públicos cambian su conducta y de factores ajenos a la comunicación.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 8",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar audiencias, medidas de exposición y efectos que se puedan distinguir de incentivos económicos o de seguridad.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 8",
+          "characterRange": [
+            9295,
+            11585
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0679",
+      "title": "Coherencia cultural y seguridad en la formulación oficial",
+      "statement": "La Casa Blanca atribuye un papel de seguridad a determinadas formas de identidad cultural, familia y participación laboral. La selección de valores pertenece al programa del documento y su relación causal con la seguridad requiere evaluación por separado.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 8",
+        "exactQuote": false
+      },
+      "inquiry": "Definir indicadores de cada elemento, comprobar qué resultado se postula y evaluar alternativas antes de generalizar.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 8",
+          "characterRange": [
+            9295,
+            11585
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0680",
+      "title": "Liderazgo tecnológico y adopción internacional de estándares",
+      "statement": "La estrategia considera que el liderazgo en tecnologías emergentes puede extender la influencia estadounidense si terceros utilizan sus estándares. La capacidad de desarrollar tecnología y su adopción en mercados y organismos internacionales son hitos distintos.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 9–11",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar organismos, decisiones de adopción, compatibilidad y costes de cambio en cada sector.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 9–11",
+          "characterRange": [
+            11585,
+            15858
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0681",
+      "title": "Capacidad nacional como fundamento de la disuasión",
+      "statement": "El documento sostiene que una combinación de recursos económicos, tecnológicos y militares puede desincentivar una agresión y facilitar algunos acuerdos. Es una hipótesis sobre decisiones de terceros que exige examinar cómo perciben esos recursos.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 12–13",
+        "exactQuote": false
+      },
+      "inquiry": "Precisar cuál habría sido la conducta alternativa y qué evidencia acreditaría que cambió por la disuasión.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 12–13",
+          "characterRange": [
+            15858,
+            20452
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0682",
+      "title": "Preferencia declarada por la no intervención y criterios de excepción",
+      "statement": "El texto enuncia un umbral alto para intervenir y reconoce posibles excepciones. El principio se puede comparar con instrumentos autorizados y decisiones observadas.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 13",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar los criterios de excepción, quién los aplica y cómo se documentan sus decisiones.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 13",
+          "characterRange": [
+            18073,
+            20452
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0683",
+      "title": "Cooperación con sistemas políticos diferentes",
+      "statement": "La administración pide calibrar la relación con otros países según resultados posibles y objetivos compartidos, aunque sus sistemas políticos difieran. Formula así un criterio de selección de socios.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 13",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar acuerdos con distintos socios para identificar qué condiciones se aplican y si las decisiones siguen el criterio declarado.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 13",
+          "characterRange": [
+            18073,
+            20452
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0684",
+      "title": "Autonomía de los Estados y primacía regional declarada",
+      "statement": "La estrategia defiende la soberanía estatal y, a la vez, contempla condicionar parte de las relaciones de socios con terceros en el hemisferio occidental. Esa coexistencia plantea una pregunta sobre la consistencia de las condiciones de cooperación.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 13–14",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar en cada acuerdo qué decisiones conservan los socios y qué restricciones se introducen.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 13–14",
+          "characterRange": [
+            18073,
+            22922
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0685",
+      "title": "Equilibrio de poder como criterio de prioridad regional",
+      "statement": "La estrategia anuncia alianzas destinadas a evitar que un tercero alcance una posición dominante susceptible de amenazar intereses estadounidenses. La aplicación depende de cómo se definan poder, región, amenaza y dominación.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 14",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar umbrales, comparadores e indicadores de capacidades en cada región.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 14",
+          "characterRange": [
+            20452,
+            22922
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0686",
+      "title": "Distribución de beneficios y evaluación de una política industrial",
+      "statement": "El documento declara que la prosperidad debe extenderse entre trabajadores, sectores y territorios. El objetivo distributivo se puede evaluar independientemente del crecimiento agregado.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 14–15",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar empleo, salarios, productividad y precios entre sectores y territorios y definir periodos de seguimiento.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 14–15",
+          "characterRange": [
+            20452,
+            25135
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0687",
+      "title": "Selección por competencias y restricción del acceso al mercado de trabajo",
+      "statement": "La estrategia combina la selección por competencias con el objetivo de priorizar el empleo de trabajadores nacionales. Esos criterios pueden coincidir o generar tensiones según el sector y la disponibilidad de perfiles.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 15",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar vacantes, salarios, oferta de formación y reservas de personal por ocupación.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 15",
+          "characterRange": [
+            22922,
+            25135
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0688",
+      "title": "Desagregación de diagnósticos de movilidad y seguridad",
+      "statement": "La estrategia reúne movilidad internacional, capacidad de servicios, empleo y seguridad dentro de su diagnóstico fronterizo. Cada afirmación causal exige separar poblaciones, mecanismos, indicadores y periodos, sin atribuir conducta a un colectivo.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 15",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar series comparables de cada resultado y controlar explicaciones alternativas antes de atribuirle una causa.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 15",
+          "characterRange": [
+            22922,
+            25135
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0689",
+      "title": "Límites al poder público en el marco de seguridad",
+      "statement": "La estrategia afirma que los poderes de las agencias deben ejercerse con respeto a derechos y con responsabilidad por abusos. Para convertir el principio en práctica se necesitan garantías, supervisión y vías de reclamación.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 16",
+        "exactQuote": false
+      },
+      "inquiry": "Buscar las revisiones, procedimientos y resultados que permitan evaluar cumplimiento efectivo.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 16",
+          "characterRange": [
+            25135,
+            27625
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0690",
+      "title": "Reparto de costes y reparto de responsabilidades dentro de alianzas",
+      "statement": "El documento reclama mayor aportación de los aliados y que asuman un papel principal en sus regiones. Son dos dimensiones distintas, que se pueden medir en presupuestos, capacidades, decisiones y compromisos.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 16",
+        "exactQuote": false
+      },
+      "inquiry": "Separar porcentajes de gasto, contribuciones efectivas y autonomía de los socios para decidir.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 16",
+          "characterRange": [
+            25135,
+            27625
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0691",
+      "title": "Mediación diplomática y resultados políticos y comerciales",
+      "statement": "La estrategia presenta la mediación como instrumento de estabilidad, influencia y apertura de mercados. La firma de un acuerdo y el cumplimiento sostenido requieren resultados observables distintos.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 17",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar acuerdos, mecanismos de seguimiento, evolución posterior y cambios de relaciones comerciales.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 17",
+          "characterRange": [
+            27625,
+            29915
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0692",
+      "title": "Reciprocidad comercial y distinción entre saldo y barreras",
+      "statement": "La estrategia plantea reducir desequilibrios comerciales y combatir barreras y prácticas anticompetitivas. Un saldo bilateral, la existencia de barreras y el resultado para el bienestar son medidas separadas.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 17",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar barreras documentadas y flujos en volumen y valor y controlar condiciones macroeconómicas y sectoriales.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 17",
+          "characterRange": [
+            27625,
+            29915
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0693",
+      "title": "Dependencia de insumos críticos y resiliencia de suministros",
+      "statement": "El documento trata el acceso a insumos como objetivo de seguridad y propone ampliar fuentes y producir más componentes dentro del país. La exposición depende también de la concentración de proveedores, de la sustituibilidad y del tiempo de reposición.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 17–18",
+        "exactQuote": false
+      },
+      "inquiry": "Medir exposición por insumo, proveedores alternativos, plazos de sustitución e inventarios.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 17–18",
+          "characterRange": [
+            27625,
+            32212
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0694",
+      "title": "Aranceles, inversión y relocalización de producción",
+      "statement": "La administración propone emplear aranceles e innovación para impulsar producción interna. La propuesta requiere comprobar respuestas de empresas, costes para compradores, represalias y evolución del volumen realmente producido.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 17–18",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar sectores afectados con alternativas plausibles y medir el efecto en precios e inversión además de la capacidad anunciada.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 17–18",
+          "characterRange": [
+            27625,
+            32212
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0695",
+      "title": "Coste y capacidad de producción en compras de defensa",
+      "statement": "El documento plantea que la eficacia de una base industrial depende del coste y de su escala. La comparación puede formularse económicamente mediante coste total, capacidad de reposición y plazos de entrega.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 18",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar contratos agregados, costes de mantenimiento y disponibilidad efectiva sin detallar capacidades operativas.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 18",
+          "characterRange": [
+            29915,
+            32212
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0696",
+      "title": "Producción energética, competitividad y proyección exterior",
+      "statement": "La estrategia vincula mayor oferta de energía con costes internos, inversión tecnológica y relaciones con socios comerciales. Se trata de un conjunto de hipótesis que pueden dar resultados diferentes según el mercado, el transporte y el periodo.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 18–19",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar producción, precios finales, capacidad exportadora y demanda de los sectores que consumen energía.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 18–19",
+          "characterRange": [
+            29915,
+            34328
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0697",
+      "title": "Profundidad de mercados financieros como recurso de influencia",
+      "statement": "El texto identifica la liquidez y la seguridad de los mercados financieros estadounidenses como recursos estratégicos. Su continuidad depende de comportamientos de inversionistas y socios que requieren observación empírica.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 19",
+        "exactQuote": false
+      },
+      "inquiry": "Medir profundidad de mercado, disponibilidad de financiación, uso de moneda y alternativas para los usuarios.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 19",
+          "characterRange": [
+            32212,
+            34328
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0698",
+      "title": "Primacía hemisférica como criterio de selección de socios",
+      "statement": "El documento anuncia un corolario a la doctrina Monroe. Lo vincula a la prioridad del hemisferio occidental, a controles sobre activos considerados estratégicos y a la ampliación de socios.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 19–21",
+        "exactQuote": false
+      },
+      "inquiry": "Precisar en decisiones públicas qué activos se consideran estratégicos, con qué base y qué margen mantienen los Estados socios.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 19–21",
+          "characterRange": [
+            32212,
+            38984
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0699",
+      "title": "Cadenas regionales y diversificación de dependencias",
+      "statement": "La estrategia propone ampliar vínculos productivos en el hemisferio occidental. El efecto sobre la resiliencia depende del reparto real de producción, financiación y proveedores dentro de la región.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 20–22",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar concentración antes y después por tipo de insumo y distinguir al proveedor inmediato del origen de componentes.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 20–22",
+          "characterRange": [
+            34328,
+            41459
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0700",
+      "title": "Coste de adquisición y coste durante la vida de una infraestructura",
+      "statement": "El documento pide comparar costes iniciales de la ayuda o inversión con riesgos acumulados, financiación y condiciones futuras. La comparación debe aplicarse con los mismos criterios a ofertas de todos los proveedores.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 21–22",
+        "exactQuote": false
+      },
+      "inquiry": "Reunir contratos, costes de mantenimiento, condiciones de deuda y costes de sustitución con un horizonte común.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 21–22",
+          "characterRange": [
+            36602,
+            41459
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0701",
+      "title": "Diplomacia comercial y competencia en contratos públicos",
+      "statement": "El texto pide apoyar empresas estadounidenses en el exterior y, para ciertos casos, conseguir contratos reservados, además de invocar reciprocidad. La compatibilidad entre objetivos puede evaluarse observando los procedimientos de contratación.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 22–23",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar criterios de elegibilidad, competencia, publicación de condiciones, precios y posibilidades de impugnación.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 22–23",
+          "characterRange": [
+            38984,
+            43815
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0702",
+      "title": "Flujo comercial directo y exposición a través de terceros",
+      "statement": "La estrategia discute cómo compras indirectas pueden persistir aunque caiga el peso del comercio directo. El cambio de país exportador y el cambio de origen económico de los insumos son observaciones distintas.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 23–24",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar estadísticas aduaneras, reglas de origen, inversión y valor añadido de cada eslabón.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 23–24",
+          "characterRange": [
+            41459,
+            46139
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0703",
+      "title": "Interdependencia entre estrategia económica y prevención de conflictos en Asia",
+      "statement": "El documento formula un círculo en el que una economía sólida sostiene la disuasión y un contexto estable favorece decisiones económicas de largo plazo. La interacción podría también sufrir tensiones por represalias y costes.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 24–25",
+        "exactQuote": false
+      },
+      "inquiry": "Separar cronológicamente decisiones comerciales, respuestas diplomáticas y evolución de indicadores de estabilidad.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 24–25",
+          "characterRange": [
+            43815,
+            48465
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0704",
+      "title": "Coordinación económica con aliados y alineación de incentivos",
+      "statement": "La estrategia propone que los socios ajusten políticas comerciales, financieras y tecnológicas de forma coordinada. La posición común depende de que sus incentivos y restricciones sean compatibles.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 25–27",
+        "exactQuote": false
+      },
+      "inquiry": "Medir acuerdos realmente aplicados, excepciones, costes por país y compromisos verificables.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 25–27",
+          "characterRange": [
+            46139,
+            53421
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0705",
+      "title": "Financiación, normas e influencia en asociaciones de desarrollo",
+      "statement": "El documento propone usar mercados de capital, tecnología y financiación como componentes de ofertas a países socios. La decisión del receptor depende de las condiciones completas y de otras fuentes disponibles.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 26–27",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar costes, duración, condicionalidad y alternativas con perspectiva de los países que reciben la oferta.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 26–27",
+          "characterRange": [
+            48465,
+            53421
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0706",
+      "title": "Seguridad marítima y continuidad del comercio internacional",
+      "statement": "La estrategia vincula la estabilidad del Indo-Pacífico con el mantenimiento de circuitos comerciales abiertos. El coste económico de una interrupción depende del tránsito, las alternativas y la posibilidad efectiva de sustituir suministros.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 27–28",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar flujos agregados, exposición sectorial y alternativas logísticas sin publicar detalles operativos.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 27–28",
+          "characterRange": [
+            51023,
+            55728
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0707",
+      "title": "Diagnósticos de capacidad europea y objetivos transatlánticos",
+      "statement": "El texto combina afirmaciones sobre economía, demografía, instituciones y cooperación con Europa. Su visión política y sus afirmaciones mensurables requieren verificaciones distintas y atención a diferencias entre países.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 29–30",
+        "exactQuote": false
+      },
+      "inquiry": "Separar indicadores y periodos y comparar sus trayectorias con datos equivalentes por país.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 29–30",
+          "characterRange": [
+            55728,
+            60394
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0708",
+      "title": "Cese de hostilidades, estabilidad regional y reconstrucción",
+      "statement": "La estrategia presenta un cese de hostilidades en Ucrania como vía para reducir escalada, estabilizar Europa y facilitar reconstrucción. Cada resultado depende de condiciones y mecanismos que pueden evaluarse por separado.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 29–31",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar condiciones de cumplimiento, garantía y financiación y medir resultados en horizontes distintos.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 29–31",
+          "characterRange": [
+            55728,
+            62442
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0709",
+      "title": "Reordenación de prioridades en Oriente Medio y persistencia de intereses",
+      "statement": "La administración propone reducir el predominio de Oriente Medio en su agenda, mientras conserva objetivos energéticos, de seguridad y de normalización diplomática. La reordenación se puede comprobar con asignaciones y decisiones observadas.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, páginas físicas 31–33",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar presupuestos, acuerdos y prioridades antes y después y controlar cambios externos en oferta de energía o conflicto.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, páginas físicas 31–33",
+          "characterRange": [
+            60394,
+            67320
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0710",
+      "title": "Transición declarada de ayuda a inversión en África",
+      "statement": "El apartado propone priorizar comercio, inversión y asociaciones selectivas. Los efectos sobre crecimiento, empleo, deuda y autonomía de los socios deben distinguirse del interés de los inversores.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F15",
+        "title": "National Security Strategy of the United States of America · noviembre de 2025",
+        "author": "Casa Blanca · Gobierno de Estados Unidos",
+        "location": "PDF, página física 33",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar instrumentos, contratos, reparto de ingresos y efectos locales con alternativas de cooperación.",
+      "evidence": [
+        {
+          "sourceId": "F15",
+          "anchor": "PDF, página física 33",
+          "characterRange": [
+            64995,
+            67320
+          ],
+          "speaker": "Casa Blanca · Gobierno de Estados Unidos",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sección del documento en que figura el objetivo, principio o diagnóstico que motiva la formulación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -52028,6 +53244,348 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La distancia temporal y la presencia de mecanismos alternativos obligan a contrastar una atribución causal.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1491",
+      "from": "idea-0673",
+      "to": "idea-0663",
+      "kind": "relaciona",
+      "note": "La cronología permite separar un anuncio programático de las decisiones que lo preceden y de su ejecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1492",
+      "from": "idea-0674",
+      "to": "idea-0673",
+      "kind": "precisa",
+      "note": "Una vez identificados los compromisos, se puede comprobar si el documento aporta medios para cumplirlos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1493",
+      "from": "idea-0675",
+      "to": "idea-0657",
+      "kind": "relaciona",
+      "note": "Ambas fuentes proponen lecturas de la estrategia estadounidense tras la Guerra Fría que requieren cotejo con decisiones registradas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1494",
+      "from": "idea-0676",
+      "to": "idea-0640",
+      "kind": "ejemplifica",
+      "note": "Una capacidad alternativa demostrada permite medir la resiliencia con mayor precisión que una declaración de objetivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1495",
+      "from": "idea-0677",
+      "to": "idea-0581",
+      "kind": "precisa",
+      "note": "Una base industrial permite formular preguntas sobre movilización de recursos y capacidad efectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1496",
+      "from": "idea-0678",
+      "to": "idea-0567",
+      "kind": "matiza",
+      "note": "La difusión de una cultura o un relato da información sobre alcance que debe separarse de adhesión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1497",
+      "from": "idea-0679",
+      "to": "idea-0569",
+      "kind": "relaciona",
+      "note": "Los resultados económicos, las orientaciones culturales y los derechos políticos se miden por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1498",
+      "from": "idea-0680",
+      "to": "idea-0678",
+      "kind": "relaciona",
+      "note": "La adopción de un estándar proporciona un resultado observable para un tipo específico de influencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1499",
+      "from": "idea-0681",
+      "to": "idea-0561",
+      "kind": "relaciona",
+      "note": "La reserva de recursos y la credibilidad con que se interpretan los compromisos interactúan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1500",
+      "from": "idea-0682",
+      "to": "idea-0664",
+      "kind": "relaciona",
+      "note": "Las excepciones de seguridad requieren un ámbito definido y controles identificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1501",
+      "from": "idea-0683",
+      "to": "idea-0682",
+      "kind": "relaciona",
+      "note": "Los principios sobre injerencia y cooperación se pueden comparar en acuerdos concretos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1502",
+      "from": "idea-0684",
+      "to": "idea-0683",
+      "kind": "matiza",
+      "note": "La cooperación con gobiernos diferentes puede incorporar condiciones sobre decisiones estratégicas de esos socios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1503",
+      "from": "idea-0685",
+      "to": "idea-0681",
+      "kind": "precisa",
+      "note": "El equilibrio regional especifica una condición institucional de la disuasión planteada en el documento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1504",
+      "from": "idea-0686",
+      "to": "idea-0677",
+      "kind": "matiza",
+      "note": "Una ampliación de capacidad industrial puede tener resultados distributivos distintos según dónde se localice.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1505",
+      "from": "idea-0687",
+      "to": "idea-0686",
+      "kind": "precisa",
+      "note": "Los efectos distributivos dependen, entre otros factores, del criterio usado para cubrir vacantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1506",
+      "from": "idea-0688",
+      "to": "idea-0574",
+      "kind": "matiza",
+      "note": "La definición de un flujo agregado debe poder distinguir las circunstancias y opciones de las personas afectadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1507",
+      "from": "idea-0689",
+      "to": "idea-0664",
+      "kind": "precisa",
+      "note": "El texto estratégico formula un estándar que puede compararse con las facultades de excepción y sus controles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1508",
+      "from": "idea-0690",
+      "to": "idea-0685",
+      "kind": "relaciona",
+      "note": "La contribución de los aliados puede modificar el equilibrio regional por vías presupuestarias e institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1509",
+      "from": "idea-0691",
+      "to": "idea-0674",
+      "kind": "ejemplifica",
+      "note": "Los objetivos declarados de una mediación deben vincularse con recursos y resultados específicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1510",
+      "from": "idea-0692",
+      "to": "idea-0686",
+      "kind": "relaciona",
+      "note": "Una evaluación comercial debe incluir el reparto de los efectos sobre trabajadores, empresas y consumidores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1511",
+      "from": "idea-0693",
+      "to": "idea-0582",
+      "kind": "ejemplifica",
+      "note": "Identificar un insumo crítico requiere observar dónde un eslabón limita al sistema completo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1512",
+      "from": "idea-0694",
+      "to": "idea-0693",
+      "kind": "matiza",
+      "note": "Relocalizar un eslabón puede cambiar su exposición sin eliminar dependencias de insumos anteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1513",
+      "from": "idea-0695",
+      "to": "idea-0677",
+      "kind": "precisa",
+      "note": "El coste total y la escala son dos indicadores de la capacidad de producción que reclama la estrategia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1514",
+      "from": "idea-0696",
+      "to": "idea-0455",
+      "kind": "relaciona",
+      "note": "Los cambios en la capacidad interna pueden alterar la dependencia de importaciones y la capacidad de abastecer a otros.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1515",
+      "from": "idea-0697",
+      "to": "idea-0680",
+      "kind": "relaciona",
+      "note": "La adopción de prácticas o infraestructuras comunes puede ampliar una influencia que depende de decisiones de terceros.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1516",
+      "from": "idea-0698",
+      "to": "idea-0684",
+      "kind": "ejemplifica",
+      "note": "El apartado regional permite evaluar la tensión entre primacía y autonomía estatal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1517",
+      "from": "idea-0699",
+      "to": "idea-0693",
+      "kind": "precisa",
+      "note": "La localización regional aporta una dimensión al análisis de concentración y sustitución de proveedores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1518",
+      "from": "idea-0700",
+      "to": "idea-0699",
+      "kind": "matiza",
+      "note": "Una red regional reduce ciertas distancias y conserva dependencias contractuales que deben comprobarse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1519",
+      "from": "idea-0701",
+      "to": "idea-0692",
+      "kind": "cuestiona",
+      "note": "El acceso recíproco y la preferencia exclusiva pueden implicar criterios contrapuestos en un mismo mercado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1520",
+      "from": "idea-0702",
+      "to": "idea-0699",
+      "kind": "precisa",
+      "note": "Conocer el origen económico de los componentes permite evaluar mejor la diversificación efectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1521",
+      "from": "idea-0703",
+      "to": "idea-0681",
+      "kind": "precisa",
+      "note": "La relación entre disuasión y recursos pasa por mecanismos económicos que el texto considera recíprocos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1522",
+      "from": "idea-0704",
+      "to": "idea-0690",
+      "kind": "matiza",
+      "note": "Compartir gasto o responsabilidades de defensa no garantiza acuerdo en instrumentos económicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1523",
+      "from": "idea-0705",
+      "to": "idea-0697",
+      "kind": "precisa",
+      "note": "La profundidad financiera puede convertirse en influencia solo a través de mecanismos y contratos observables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1524",
+      "from": "idea-0706",
+      "to": "idea-0693",
+      "kind": "relaciona",
+      "note": "La disponibilidad de transporte es una condición distinta de la existencia de proveedores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1525",
+      "from": "idea-0707",
+      "to": "idea-0686",
+      "kind": "relaciona",
+      "note": "Un promedio regional puede ocultar la distribución sectorial y territorial del cambio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1526",
+      "from": "idea-0708",
+      "to": "idea-0691",
+      "kind": "precisa",
+      "note": "Un acuerdo ofrece un punto de partida y sus efectos dependen de su aplicación posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1527",
+      "from": "idea-0709",
+      "to": "idea-0696",
+      "kind": "matiza",
+      "note": "Una variación en la exposición energética puede modificar prioridades junto con intereses de navegación y alianzas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1528",
+      "from": "idea-0710",
+      "to": "idea-0705",
+      "kind": "ejemplifica",
+      "note": "La combinación de financiación y acceso comercial permite evaluar condiciones y resultados en países concretos.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -53024,6 +54582,68 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 4240 de 4240 segmentos hasta 02:42:17. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F15": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "fbdaadc9fe9a42677e6a3e6e577a443bca603c92ea57f0a21107d775db3c29b4",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 67320,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 7101,
+          "sha256": "1f5867e00872da4b0078865c90bb1f8bcda143b81fc4aff13a22cfec84cbe27c",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive paginado según el PDF oficial. Tramos semiabiertos de caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Se distingue programa declarado, diagnóstico y resultado empírico.",
+          "findings": "Portada, balance político, índice y criterio de coherencia entre fines, medios y prioridades."
+        },
+        {
+          "start": 7101,
+          "end": 15858,
+          "sha256": "e2c54518ce61cdec2f8c6be790171b8a96f7a7115ce33a0fcf9d09001dfa046b",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive paginado según el PDF oficial. Tramos semiabiertos de caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Se distingue programa declarado, diagnóstico y resultado empírico.",
+          "findings": "Objetivos internos y externos, industria, energía, infraestructura, influencia, tecnología y medios disponibles."
+        },
+        {
+          "start": 15858,
+          "end": 27625,
+          "sha256": "a23230d023cdbde26d9a829c178686366a18d514ef85d96cc038496ef2b8df89",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive paginado según el PDF oficial. Tramos semiabiertos de caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Se distingue programa declarado, diagnóstico y resultado empírico.",
+          "findings": "Principios de no intervención, soberanía, disuasión y equilibrio, derechos, competencias y reparto de responsabilidades."
+        },
+        {
+          "start": 27625,
+          "end": 41459,
+          "sha256": "181d189ae0435b22ca732bcc34455222f65607d6ca6ba46ea9f20032167db097",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive paginado según el PDF oficial. Tramos semiabiertos de caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Se distingue programa declarado, diagnóstico y resultado empírico.",
+          "findings": "Mediación, comercio, insumos, reindustrialización, energía y finanzas. Prioridades y asociaciones en el hemisferio occidental."
+        },
+        {
+          "start": 41459,
+          "end": 55728,
+          "sha256": "b1e02df6f974d890d0e570e029e954cde2f708546fe3fa114de76224b20148d3",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive paginado según el PDF oficial. Tramos semiabiertos de caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Se distingue programa declarado, diagnóstico y resultado empírico.",
+          "findings": "Contratación y estrategias en Asia: comercio indirecto, disuasión, alineación económica, acceso a financiación y continuidad marítima."
+        },
+        {
+          "start": 55728,
+          "end": 67320,
+          "sha256": "3b501e3648088f865d9230a09e39451d509f51f560a5f8738bfda0692cfaf7d6",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive paginado según el PDF oficial. Tramos semiabiertos de caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Se distingue programa declarado, diagnóstico y resultado empírico.",
+          "findings": "Europa y Ucrania, reordenación de prioridades en Oriente Medio y propuesta de comercio e inversión en África."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual completa del texto canónico: 67.320 caracteres UTF-16, 33 páginas físicas. Se documenta la estrategia declarada en noviembre de 2025. La ejecución y los resultados de cada medida requieren comprobación propia."
     }
   }
 };
