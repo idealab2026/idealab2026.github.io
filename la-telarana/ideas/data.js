@@ -64053,6 +64053,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La síntesis relaciona la promoción de Atón, el traslado a Ajetatón y la posterior restauración del culto a Amón."
+        },
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48620, 51000)",
+          "characterRange": [
+            48620,
+            51000
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La charla relaciona la reforma del culto de Atón con debates posteriores sobre monoteísmo y memoria."
         }
       ],
       "documentaryReferences": [
@@ -75380,6 +75393,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12750, 13450)",
+          "characterRange": [
+            12750,
+            13450
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas menciona la estela de Merneptah para situar una atestiguación de Israel en el Reino Nuevo."
         }
       ],
       "documentaryReferences": [
@@ -75444,6 +75470,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El entrevistado distingue obligaciones laborales, propiedad sobre una persona y condiciones de distintos trabajadores."
+        },
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6250, 7020)",
+          "characterRange": [
+            6250,
+            7020
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La charla plantea cómo contrastar la condición de trabajadores en Egipto y la identificación que propone el relato."
         }
       ],
       "documentaryReferences": [
@@ -84369,6 +84408,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [39680, 42750)",
+          "characterRange": [
+            39680,
+            42750
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La charla distingue el aspecto de las formas submarinas en una imagen de las pruebas necesarias para identificar la naturaleza de una anomalía."
         }
       ],
       "documentaryReferences": [
@@ -89366,6 +89418,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [47240, 48320)",
+          "characterRange": [
+            47240,
+            48320
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El orador distingue las tradiciones devocionales sobre el contenido del Arca y la identificación de una reliquia auténtica."
         }
       ],
       "documentaryReferences": [
@@ -90786,6 +90851,936 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2054",
+      "title": "Moisés como personaje textual y cuestión biográfica",
+      "statement": "Vivas explica que su afirmación sobre Moisés trata de la falta de una identificación histórica verificable. La existencia de una tradición extensa sobre el personaje permite estudiar su función literaria con independencia de que se establezca una biografía.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2200, 3400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué clase de testimonio independiente y fechable identificaría al personaje e iría más allá de la transmisión del relato?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2200, 3400)",
+          "characterRange": [
+            2200,
+            3400
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Éxodo, capítulos 1–15",
+          "url": "https://www.sefaria.org/Exodus.1-15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2055",
+      "title": "Capas cinematográficas en la identificación popular de Moisés",
+      "statement": "La charla enumera varias versiones cinematográficas y señala cómo fijan rostros, contexto y escenas. La identificación del faraón con Ramsés II es característica de varias recreaciones y merece comparación con lo que expresa el texto.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4340, 6180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué personajes, nombres y relaciones surgen de las adaptaciones y cuáles aparecen en los pasajes citados?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4340, 6180)",
+          "characterRange": [
+            4340,
+            6180
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Éxodo, capítulos 1–15",
+          "url": "https://www.sefaria.org/Exodus.1-15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2056",
+      "title": "Coerción laboral en Egipto y atribución de una población concreta",
+      "statement": "Vivas identifica la esclavización del relato como una hipótesis comprobable solo mediante testimonios que vinculen régimen laboral, origen de trabajadores, obra y periodo. La documentación de otras formas de trabajo forzado tiene un alcance distinto.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6330, 7040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento vincularía una obra, una categoría jurídica y una comunidad identificable?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6330, 7040)",
+          "characterRange": [
+            6330,
+            7040
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Éxodo, capítulos 1–15",
+          "url": "https://www.sefaria.org/Exodus.1-15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2057",
+      "title": "Funciones religiosas diferenciadas por tradición y época",
+      "statement": "Una pregunta del público asocia a Moisés con el papado. Vivas distingue fundador, profeta, personaje de una narración de liberación y oficio eclesiástico posterior. La similitud general de una mediación no fija una equivalencia institucional.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8560, 9540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué autoridad y funciones asigna cada tradición escrita al personaje o al cargo que menciona?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8560, 9540)",
+          "characterRange": [
+            8560,
+            9540
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Éxodo, capítulos 1–15",
+          "url": "https://www.sefaria.org/Exodus.1-15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2058",
+      "title": "Faraón anónimo y toponimia en la datación del relato",
+      "statement": "En la charla se distingue el nombre de la ciudad del nombre del soberano. Éxodo 1 menciona Ramsés como topónimo de una ciudad de almacenaje y el relato del enfrentamiento no identifica al faraón por nombre.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11150, 12550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿El topónimo permite fechar las obras, la forma del relato o momentos diferentes de su transmisión?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11150, 12550)",
+          "characterRange": [
+            11150,
+            12550
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Éxodo, capítulos 1–15",
+          "url": "https://www.sefaria.org/Exodus.1-15"
+        },
+        {
+          "label": "Instituto Arqueológico Austriaco · excavaciones de Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        }
+      ]
+    },
+    {
+      "id": "idea-2059",
+      "title": "Estela de Merneptah y límite de una atestiguación de Israel",
+      "statement": "El invitado usa la estela para situar una mención de Israel en el Reino Nuevo. El contexto de la inscripción corresponde a una campaña en Canaán y permite distinguir ese testimonio de alegaciones sobre una estancia anterior en Egipto.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12850, 14170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué atribución geográfica y signo determinativo emplea la estela, y qué parte de una trayectoria previa continúa abierta?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12850, 14170)",
+          "characterRange": [
+            12850,
+            14170
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Center for Online Judaic Studies · estela y relieves de Merneptah",
+          "url": "https://cojs.org/stelae_and_reliefs_of_pharaoh_merneptah-_c-_1207_bce/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2060",
+      "title": "Mapas de itinerarios bíblicos y alcance de una reconstrucción",
+      "statement": "La charla comenta un mapa que une lugares propuestos en el delta, el Sinaí y Canaán. Un trazado moderno permite evaluar coherencia y distancias una vez se justifican las identificaciones, y sus líneas dependen de esas decisiones.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13440, 15010)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué topónimos se pueden situar arqueológicamente y qué rutas alternativas resultarían de lecturas distintas?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13440, 15010)",
+          "characterRange": [
+            13440,
+            15010
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2061",
+      "title": "Grupo representado en Beni Hasan y cronología de su contexto",
+      "statement": "Vivas compara una procesión del sepulcro de Jnumhotep II con las llegadas asiáticas al delta. El motivo pertenece al Reino Medio y muestra un encuentro concreto con gente de procedencia distinta; identificar a esas personas con una dinastía posterior requeriría continuidad demostrable.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [16130, 18440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indica el texto sobre el grupo, su líder, la finalidad de la visita y la fecha de la pintura?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16130, 18440)",
+          "characterRange": [
+            16130,
+            18440
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Journal of Ancient Egyptian Interconnections · grupo de Shu en la tumba de Jnumhotep II",
+          "url": "https://egyptianexpedition.org/articles/the-aamu-of-shu-in-the-tomb-of-khnumhotep-ii-at-beni-hassan/"
+        },
+        {
+          "label": "Instituto Arqueológico Austriaco · excavaciones de Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        }
+      ]
+    },
+    {
+      "id": "idea-2062",
+      "title": "Movilidad de Avaris y formación del poder hicso",
+      "statement": "Vivas enlaza llegadas al delta con la consolidación de los gobernantes hicsos. El estudio isotópico de Tell el-Dab'a detecta movilidad anterior al ascenso de la dinastía y discute el modelo de una sola invasión.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18550, 21080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pueden distinguir los isótopos sobre residencia y cuándo se necesita otra prueba para atribuir lengua, etnia o autoridad política?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18550, 21080)",
+          "characterRange": [
+            18550,
+            21080
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Arqueológico Austriaco · excavaciones de Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        },
+        {
+          "label": "Stantis y colaboradores · movilidad y estroncio en el Egipto del Segundo Periodo Intermedio",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0235414"
+        }
+      ]
+    },
+    {
+      "id": "idea-2063",
+      "title": "José y las crisis de abastecimiento en el motivo bíblico",
+      "statement": "Vivas resume cómo José interpreta el sueño de las vacas y cómo el relato vincula almacenamiento y ascenso político. La identificación popular de pirámides con graneros requiere un contraste material con su contexto funerario.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21590, 24400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dice el relato sobre el almacenamiento y qué arquitectura documenta el abastecimiento de grano en los lugares excavados?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21590, 24400)",
+          "characterRange": [
+            21590,
+            24400
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Génesis 41",
+          "url": "https://www.sefaria.org/Genesis.41"
+        },
+        {
+          "label": "Instituto Arqueológico Austriaco · excavaciones de Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        }
+      ]
+    },
+    {
+      "id": "idea-2064",
+      "title": "Pintura de estilo egeo y circulación de técnicas en Avaris",
+      "statement": "La charla aproxima fragmentos de estilo egeo en Avaris a otras representaciones de extranjeros. Los contextos de los fragmentos se deben fechar por separado y comparar por técnica, procedencia y espacio donde se usaron.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [24700, 26940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten distinguir artistas itinerantes, intercambio de motivos y una atribución de identidad a quienes encargaron las pinturas?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [24700, 26940)",
+          "characterRange": [
+            24700,
+            26940
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Arqueológico Austriaco · excavaciones de Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        }
+      ]
+    },
+    {
+      "id": "idea-2065",
+      "title": "Escarabeos y diferencia entre atestiguar un nombre e identificar a un patriarca",
+      "statement": "El ponente usa nombres de sellos vinculados a gobernantes del Segundo Periodo Intermedio y reconoce que eso no identifica al Jacob bíblico. La lectura epigráfica, la cronología de los sellos y la transmisión del nombre deben comprobarse por separado.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [26750, 29220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué nombre y titulatura aparecen en cada pieza y qué coincidencias serían normales dentro de los repertorios onomásticos?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26750, 29220)",
+          "characterRange": [
+            26750,
+            29220
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · escarabeo con el nombre del rey hicso Apepi",
+          "url": "https://www.metmuseum.org/art/collection/search/544429"
+        },
+        {
+          "label": "Instituto Arqueológico Austriaco · excavaciones de Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        }
+      ]
+    },
+    {
+      "id": "idea-2066",
+      "title": "Apepi y riesgo de interpretar un nombre por parecido moderno",
+      "statement": "La charla asocia gobernantes llamados Apofis con la serpiente del mito solar mediante la forma usada en traducciones modernas. Conviene distinguir las formas egipcias y los contextos: un escarabeo documenta al gobernante identificado como Apepi, sin acreditar la interpretación política sugerida.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [27480, 28430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué grafías y nombres de trono corresponden al gobernante y al personaje mítico y qué interpreta cada fuente?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27480, 28430)",
+          "characterRange": [
+            27480,
+            28430
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · escarabeo con el nombre del rey hicso Apepi",
+          "url": "https://www.metmuseum.org/art/collection/search/544429"
+        }
+      ]
+    },
+    {
+      "id": "idea-2067",
+      "title": "Disputa de los hipopótamos y género del papiro Sallier I",
+      "statement": "Vivas usa el episodio entre Apepi y Seqenenra para contextualizar tensiones con Tebas. El papiro ramésida transmite un relato literario incompleto sobre esos gobernantes; sus palabras requieren corroboración antes de tratarlas como una carta diplomática conservada.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29720, 31470)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permite datar el manuscrito y qué testimonio contemporáneo apoyaría un intercambio político particular?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29720, 31470)",
+          "characterRange": [
+            29720,
+            31470
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Bibliotheca Alexandrina · papiro Sallier I, disputa de Apofis y Seqenenra",
+          "url": "https://inscriptionslibrary.bibalex.org/presentation/monument.aspx?ins_id=13&lang=en&mon_id=2643"
+        }
+      ]
+    },
+    {
+      "id": "idea-2068",
+      "title": "Tomografía de Seqenenra y reconstrucción del contexto de su muerte",
+      "statement": "La charla usa las lesiones de la momia como evidencia de muerte violenta. El estudio tomográfico ofrece una reconstrucción de posibles circunstancias, con un grado de certeza diferente al de la observación de lesiones óseas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31110, 32480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hipótesis sobre el lugar, la captura y la identidad de quienes causaron las lesiones se pueden contrastar por evidencia independiente?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31110, 32480)",
+          "characterRange": [
+            31110,
+            32480
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Saleem y Hawass · estudio tomográfico de la momia de Seqenenra Taa II",
+          "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2021.637527/full"
+        }
+      ]
+    },
+    {
+      "id": "idea-2069",
+      "title": "Expulsión de gobernantes hicsos e hipótesis de memoria invertida",
+      "statement": "Vivas propone que la derrota y expulsión de los hicsos pudieron ser reelaboradas como relato de liberación. La existencia del conflicto y la identificación de una memoria de ese conflicto en el texto son preguntas independientes; la segunda exige demostrar transmisión y cronología.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31940, 33440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos cronológicos, geográficos o textuales aportarían evidencia para vincular los dos procesos frente a otras posibilidades?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31940, 33440)",
+          "characterRange": [
+            31940,
+            33440
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Arqueológico Austriaco · excavaciones de Tell el-Dab'a y Avaris",
+          "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        },
+        {
+          "label": "Jan Assmann · From Akhenaten to Moses: Ancient Egypt and Religious Change",
+          "url": "https://academic.oup.com/cairo-scholarship-online/book/13404"
+        }
+      ]
+    },
+    {
+      "id": "idea-2070",
+      "title": "Redacción del Éxodo y fecha de sus capas narrativas",
+      "statement": "Vivas sitúa la fijación escrita en el exilio babilónico. Las hipótesis de composición distinguen tradiciones previas, fuentes y redacciones de épocas diferentes; no se puede atribuir a todas un único momento a partir del tema fundacional.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33310, 34700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicios de vocabulario, composición y testimonios manuscritos ayudan a datar cada capa por separado?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33310, 34700)",
+          "characterRange": [
+            33310,
+            34700
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Konrad Schmid · estudios sobre las fuentes del Pentateuco",
+          "url": "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/126776/Schmid_199.pdf?isAllowed=y&sequence=1"
+        }
+      ]
+    },
+    {
+      "id": "idea-2071",
+      "title": "Nombres egipcios con mes y etimologías del nombre de Moisés",
+      "statement": "Vivas compara el elemento egipcio que alude a nacer en nombres teóforos con el nombre de Moisés. Éxodo 2 ofrece su propia asociación hebrea a la extracción del agua; significados lingüísticos, etimologías narrativas e identificación de personas son cuestiones distintas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [34700, 36590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué raíces, grafías y cambios fonéticos apoyan cada propuesta y qué significado le da el narrador?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [34700, 36590)",
+          "characterRange": [
+            34700,
+            36590
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Éxodo, capítulos 1–15",
+          "url": "https://www.sefaria.org/Exodus.1-15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2072",
+      "title": "Infancia de Sargón y cronología del motivo de la cesta",
+      "statement": "Vivas compara dos relatos donde se salva a un niño mediante una cesta en un río. La edición cuneiforme permite examinar un testimonio tardío de la leyenda de Sargón y distinguir la fecha de la tablilla de la del reinado atribuido a Sargón.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [36710, 38160)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué combinaciones de motivos y cronología de la transmisión permitirían argumentar contacto entre relatos?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [36710, 38160)",
+          "characterRange": [
+            36710,
+            38160
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Múnich · edición cuneiforme del fragmento K.3401",
+          "url": "https://www.ebl.lmu.de/library/K.3401"
+        },
+        {
+          "label": "Biblioteca Sefaria · Éxodo, capítulos 1–15",
+          "url": "https://www.sefaria.org/Exodus.1-15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2073",
+      "title": "Separación de aguas en Westcar y comparación de agentes narrativos",
+      "statement": "La charla relaciona el prodigio del Éxodo con un cuento egipcio. En el episodio de recuperar una joya al dividir el agua actúa Djadjaemanj, un personaje distinto del mago Djedi, que aparece en otra narración del papiro Westcar.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38010, 39150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ocurre en cada relato, quién dirige la acción y qué parte de la semejanza se limita al motivo del agua?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38010, 39150)",
+          "characterRange": [
+            38010,
+            39150
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "The Ancient Languages Project · episodio de la separación de aguas en el papiro Westcar",
+          "url": "https://ancientlanguagesproject.com/middle-egyptian/texts/papyrus-westcar/6"
+        },
+        {
+          "label": "Biblioteca Sefaria · Éxodo, capítulos 1–15",
+          "url": "https://www.sefaria.org/Exodus.1-15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2074",
+      "title": "Formación marina fotografiada y atribución de restos de carros",
+      "statement": "El invitado cuestiona la atribución de formas de coral a carros egipcios en documentales. Identificar materiales, documentar procedencia y ubicar los supuestos hallazgos son pruebas independientes de las líneas superpuestas en una imagen.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [39600, 43600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros de inspección y materiales permitirían distinguir un objeto humano de una semejanza visual?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [39600, 43600)",
+          "characterRange": [
+            39600,
+            43600
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2075",
+      "title": "Variantes internas y escalas del relato del Éxodo",
+      "statement": "Vivas distingue escenas de persecución y un largo periodo en el desierto y las relaciona con tradiciones de composición. La coexistencia de escenas o de nombres divinos orienta el análisis del texto, pero su uso aislado no asigna automáticamente cada pasaje a una fuente.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [43210, 44870)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué criterios de trama, estilo y terminología permiten proponer unidades coherentes y qué modelos discrepan?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [43210, 44870)",
+          "characterRange": [
+            43210,
+            44870
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Konrad Schmid · estudios sobre las fuentes del Pentateuco",
+          "url": "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/126776/Schmid_199.pdf?isAllowed=y&sequence=1"
+        },
+        {
+          "label": "Biblioteca Sefaria · Éxodo, capítulos 1–15",
+          "url": "https://www.sefaria.org/Exodus.1-15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2076",
+      "title": "Bastón atribuido a Moisés y continuidad de custodia",
+      "statement": "Ante una pregunta sobre la pieza de Topkapi, Vivas distingue la función devocional de la reliquia y una procedencia que declara desconocer. La historia de una atribución posterior requiere documentos que permitan seguir la custodia.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [45430, 47940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuándo aparece el objeto en un inventario o testimonio y cómo se documenta cada eslabón anterior?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [45430, 47940)",
+          "characterRange": [
+            45430,
+            47940
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2077",
+      "title": "Akenatón, memoria del monoteísmo e identificación de Moisés",
+      "statement": "Vivas discute las semejanzas entre el culto de Atón y algunas tradiciones sobre Moisés. La comparación de Assmann aborda memoria religiosa y cambios de culto; establecer identidad personal, dependencia textual o una fecha común exige pruebas adicionales.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F55",
+        "title": "El Éxodo y Moisés: qué dice la arqueología realmente",
+        "author": "Tito Vivas",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [48230, 51200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué texto permite distinguir la historia de una comparación posterior de la transmisión de una doctrina durante el periodo que se propone?",
+      "evidence": [
+        {
+          "sourceId": "F55",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48230, 51200)",
+          "characterRange": [
+            48230,
+            51200
+          ],
+          "speaker": "Tito Vivas",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Jan Assmann · From Akhenaten to Moses: Ancient Egypt and Religious Change",
+          "url": "https://academic.oup.com/cairo-scholarship-online/book/13404"
         }
       ]
     }
@@ -117061,6 +118056,222 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La convicción sobre la finalidad social puede estudiarse junto al presupuesto y los resultados.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2872",
+      "from": "idea-2054",
+      "to": "idea-1925",
+      "kind": "permite_contrastar",
+      "note": "Un relato transmitido requiere pruebas externas cuando se usa para establecer la existencia y hechos de su protagonista.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2873",
+      "from": "idea-2055",
+      "to": "idea-1997",
+      "kind": "ejemplifica",
+      "note": "Una adaptación puede convertir una reconstrucción visual concreta en la versión más recordada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2874",
+      "from": "idea-2056",
+      "to": "idea-1648",
+      "kind": "precisa",
+      "note": "La existencia de coerción en Egipto no permite atribuir cualquier construcción a una población concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2875",
+      "from": "idea-2057",
+      "to": "idea-2054",
+      "kind": "precisa",
+      "note": "Interpretar al personaje exige usar las categorías que corresponden al texto y a su tradición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2876",
+      "from": "idea-2058",
+      "to": "idea-2055",
+      "kind": "precisa",
+      "note": "La comparación directa permite saber qué identificación incorporó la adaptación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2877",
+      "from": "idea-2059",
+      "to": "idea-1647",
+      "kind": "precisa",
+      "note": "La mención de un grupo en una fuente se debe situar en la fecha y espacio descritos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2878",
+      "from": "idea-2060",
+      "to": "idea-2058",
+      "kind": "precisa",
+      "note": "Ubicar un topónimo antiguo exige una cadena de evidencia independiente de la fecha de la narración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2879",
+      "from": "idea-2061",
+      "to": "idea-2059",
+      "kind": "permite_contrastar",
+      "note": "Una imagen de visitantes y un etnónimo en una estela tienen límites de identificación diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2880",
+      "from": "idea-2062",
+      "to": "idea-2061",
+      "kind": "precisa",
+      "note": "La continuidad hipotética entre llegadas y un cambio político requiere una serie arqueológica prolongada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2881",
+      "from": "idea-2063",
+      "to": "idea-2017",
+      "kind": "precisa",
+      "note": "El papel de la prosperidad en el relato no fija una identificación contemporánea de lugar o personaje.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2882",
+      "from": "idea-2064",
+      "to": "idea-2062",
+      "kind": "relaciona",
+      "note": "La circulación de objetos, convenciones e individuos no exige que todos sigan la misma trayectoria.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2883",
+      "from": "idea-2065",
+      "to": "idea-2058",
+      "kind": "permite_contrastar",
+      "note": "Compartir un nombre o un elemento de nombre no permite fechar todos los hechos que lo usan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2884",
+      "from": "idea-2066",
+      "to": "idea-2065",
+      "kind": "precisa",
+      "note": "Es necesario comparar la lectura de la inscripción antes de deducir un significado político del nombre.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2885",
+      "from": "idea-2067",
+      "to": "idea-2066",
+      "kind": "permite_contrastar",
+      "note": "Una representación literaria y una fórmula en un objeto fechado no sostienen la misma clase de afirmación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2886",
+      "from": "idea-2068",
+      "to": "idea-2067",
+      "kind": "precisa",
+      "note": "El papiro y la momia documentan aspectos distintos y requieren explicitar cómo se vinculan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2887",
+      "from": "idea-2069",
+      "to": "idea-2062",
+      "kind": "permite_contrastar",
+      "note": "La historia comprobable del delta sirve de contexto para evaluar hipótesis sobre memoria cultural.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2888",
+      "from": "idea-2070",
+      "to": "idea-2069",
+      "kind": "presupone",
+      "note": "Una hipótesis de transmisión requiere situar tanto el acontecimiento propuesto como las etapas del texto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2889",
+      "from": "idea-2071",
+      "to": "idea-2065",
+      "kind": "precisa",
+      "note": "El enlace entre formas de nombres no identifica por sí solo a una figura histórica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2890",
+      "from": "idea-2072",
+      "to": "idea-1378",
+      "kind": "ejemplifica",
+      "note": "El parecido formal es un punto de partida para investigar transmisión, y los testimonios deben fecharse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2891",
+      "from": "idea-2073",
+      "to": "idea-2072",
+      "kind": "permite_contrastar",
+      "note": "Dos comparaciones literarias requieren controlar qué elementos coinciden realmente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2892",
+      "from": "idea-2074",
+      "to": "idea-1881",
+      "kind": "ejemplifica",
+      "note": "Un indicio visual o instrumental requiere comprobar las hipótesis rivales de identificación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2893",
+      "from": "idea-2075",
+      "to": "idea-2070",
+      "kind": "precisa",
+      "note": "La datación de capas requiere primero justificar cómo se delimitan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2894",
+      "from": "idea-2076",
+      "to": "idea-1564",
+      "kind": "precisa",
+      "note": "Un objeto de devoción puede contar con historia documentada en un periodo sin haber establecido su atribución original.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2895",
+      "from": "idea-2077",
+      "to": "idea-1376",
+      "kind": "precisa",
+      "note": "Para comparar tradiciones hace falta conservar la cronología y el contexto del cambio de culto egipcio.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -120789,6 +122000,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 101.437 caracteres UTF-16 de los subtítulos recuperados sin minutaje, incluida su cabecera interna. Se registra el título de la fuente y se contrasta su generalización con datos, testimonios situados y documentación sobre los estereotipos antisemitas. Sigue pendiente el cotejo audiovisual."
+    },
+    "F55": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "b40c48381ccc4b26d8375eb96918e2047aa5749badb2f7ca35c6bb1d087fe349",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 52575,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 11000,
+          "sha256": "8fadadab1121116ddd56b7279d726687424ec0283097334e7634f90c16224410",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, contexto de la charla, representaciones audiovisuales e infancia de Moisés."
+        },
+        {
+          "start": 11000,
+          "end": 20900,
+          "sha256": "62ecf1b6d064eb3d477892127d40a4ff9ab4ef5b9ebed5d149d6b7121c10fa4b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Faraón y topónimos, Merneptah, rutas, Beni Hasan y Avaris."
+        },
+        {
+          "start": 20900,
+          "end": 30600,
+          "sha256": "9ff5091ef815ad677be3898da7cc3c598db11f22969aa47dfb4c0b802892f7cf",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Relato de José, hallazgos del delta, escarabeos y comienzo del conflicto entre gobernantes."
+        },
+        {
+          "start": 30600,
+          "end": 39150,
+          "sha256": "c43c687a1f597be0113970165259f4689de70ae7e6644dbc088174f2257b4cda",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Seqenenra, expulsión de los hicsos, composición, nombre de Moisés, Sargón y papiro Westcar."
+        },
+        {
+          "start": 39150,
+          "end": 52575,
+          "sha256": "19e4620c3d4c4c48ff5d759e21441c2924ad964689a777df767cdf17c809e585",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Afirmaciones relativas al mar Rojo, capas del relato, reliquias, propuestas de asociación con Akenatón y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 52.575 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se distingue el relato del Éxodo, los contextos materiales de Egipto y Canaán y las hipótesis de transmisión. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
