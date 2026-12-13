@@ -91436,6 +91436,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Vivas propone un proceso de llegadas al delta y posterior consolidación de gobernantes hicsos."
+        },
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1520, 2390)",
+          "characterRange": [
+            1520,
+            2390
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El guion asocia movilidad desde Canaán y poder hicso en la fase de crisis del Segundo Periodo Intermedio."
         }
       ],
       "documentaryReferences": [
@@ -91491,6 +91504,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El relato de José se comenta como una interpretación narrativa del ascenso de un extranjero en Egipto."
+        },
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2360, 2760)",
+          "characterRange": [
+            2360,
+            2760
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La narración distingue tradiciones asociadas a José y propuestas de movimientos de población."
         }
       ],
       "documentaryReferences": [
@@ -92814,6 +92840,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6700, 8580)",
+          "characterRange": [
+            6700,
+            8580
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El guion ordena la caída de Samaria y Judá y el retorno bajo el gobierno persa."
         }
       ],
       "documentaryReferences": [
@@ -93903,6 +93942,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3610, 4410)",
+          "characterRange": [
+            3610,
+            4410
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El relato usa henoteísmo y monoteísmo para interpretar un cambio de creencias asociado a la ley mosaica."
         }
       ],
       "documentaryReferences": [
@@ -93945,6 +93997,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3990, 4550)",
+          "characterRange": [
+            3990,
+            4550
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se cita a los samaritanos como comunidad diferenciada que sigue una tradición mosaica."
         }
       ],
       "documentaryReferences": [
@@ -94165,6 +94230,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7720, 8450)",
+          "characterRange": [
+            7720,
+            8450
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La narración sitúa en el contexto del exilio de Babilonia paralelos de tradición mesopotámica cuya transmisión requiere contraste."
         }
       ],
       "documentaryReferences": [
@@ -99567,6 +99645,470 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "YIVO · reforma religiosa",
           "url": "https://encyclopedia.yivo.org/article/2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2260",
+      "title": "Topónimos de un relato y fecha de su redacción",
+      "statement": "El guion relaciona nombres de lugares atribuidos a Abraham con etapas diferentes de ocupación. Una denominación puede conservar un dato antiguo, actualizar el nombre de un sitio conocido o señalar una redacción posterior.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [960, 1770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué uso más antiguo se puede fechar para cada topónimo y qué posibilidades subsisten si solo se documenta más tarde?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [960, 1770)",
+          "characterRange": [
+            960,
+            1770
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2261",
+      "title": "Apiru en textos del Bronce Tardío e identificación con los hebreos",
+      "statement": "La narración relaciona los apiru de Amarna con grupos que habrían llegado a Egipto. Las fuentes permiten observar el uso de una denominación para grupos en conflicto con autoridades locales. La semejanza de nombre no fija identidad étnica, continuidad genealógica o religión.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1740, 2710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conductas y contextos sitúan las cartas bajo esa denominación y qué evidencia uniría a esos grupos con un colectivo posterior?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1740, 2710)",
+          "characterRange": [
+            1740,
+            2710
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · las cartas de Amarna",
+          "url": "https://www.metmuseum.org/essays/the-amarna-letters"
+        }
+      ]
+    },
+    {
+      "id": "idea-2262",
+      "title": "Datación de una salida propuesta y alcance de la estela de Merneptah",
+      "statement": "El vídeo plantea una salida en tiempos de Ramsés II y la vincula con Israel en Canaán. La estela de Merneptah atestigua una denominación en un contexto de campaña posterior sin identificar la trayectoria anterior de las personas mencionadas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2770, 3550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fecha tiene cada testimonio y qué clase de fuente daría una cronología independiente del movimiento propuesto?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2770, 3550)",
+          "characterRange": [
+            2770,
+            3550
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Center for Online Judaic Studies · estela y relieves de Merneptah",
+          "url": "https://cojs.org/stelae_and_reliefs_of_pharaoh_merneptah-_c-_1207_bce/"
+        },
+        {
+          "label": "Universidad de Oxford · cronología de Egipto y relaciones de la región",
+          "url": "https://academic.oup.com/edited-volume/43506"
+        }
+      ]
+    },
+    {
+      "id": "idea-2263",
+      "title": "Libro de Jueces y formación de instituciones políticas antiguas",
+      "statement": "La narración toma el periodo de los jueces como una transición de vinculaciones tribales a una monarquía. Para contrastar la secuencia es necesario separar la forma narrativa del texto y cambios arqueológicos de asentamiento, autoridad y relación entre regiones.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4310, 5230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencias permiten reconocer una autoridad supralocal y qué fechas tienen frente a la del texto?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4310, 5230)",
+          "characterRange": [
+            4310,
+            5230
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Jueces",
+          "url": "https://www.sefaria.org/Judges"
+        }
+      ]
+    },
+    {
+      "id": "idea-2264",
+      "title": "Explanada de los santuarios y evidencia para ubicar fases del templo",
+      "statement": "El guion ubica los templos antiguos en un punto preciso y atribuye excavaciones a esa localización. El estudio del recinto y sus fases distingue estructuras observadas, reconstrucciones y tradiciones de ubicación. Un elemento visible de una fase posterior no basta para reconstruir toda planta anterior.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5230, 6140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué sector, estrato y fecha documenta cada informe y qué proyecciones de planta permanecen hipotéticas?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5230, 6140)",
+          "characterRange": [
+            5230,
+            6140
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Yuval Baruch, Ronny Reich y Débora Sandhaus · exploración arqueológica de la Explanada",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/03344355.2018.1412057"
+        }
+      ]
+    },
+    {
+      "id": "idea-2265",
+      "title": "Deportación asiria y alcance de la hipótesis de asimilación total",
+      "statement": "La pieza relaciona la conquista de Samaria con traslados y asimilación de la población. Las inscripciones asirias y el estudio de asentamientos permiten distinguir contingentes trasladados, quienes permanecieron y el alcance de las políticas de reasentamiento.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6830, 7710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cifra y procedencia da cada inscripción y qué signos de continuidad detectan los estudios regionales?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6830, 7710)",
+          "characterRange": [
+            6830,
+            7710
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Pensilvania · fuentes asirias sobre Israel",
+          "url": "https://oracc.museum.upenn.edu/saao/aebp/essentials/countries/israel/index.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2266",
+      "title": "Caída de Nínive y fin escalonado del poder asirio",
+      "statement": "El vídeo emplea 612 a. C. para el fin de Asiria. La toma de Nínive es el hito de ese año. El final del poder asirio incluye actuaciones posteriores y se puede distinguir de la expansión babilónica contra Judá.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7460, 8320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes fechan la caída de los centros asirios y cuándo se documenta el avance sobre Jerusalén?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7460, 8320)",
+          "characterRange": [
+            7460,
+            8320
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · Nínive y su destrucción",
+          "url": "https://www.metmuseum.org/pt/essays/nineveh"
+        }
+      ]
+    },
+    {
+      "id": "idea-2267",
+      "title": "Conquista macedónica y atribución de lealtades locales",
+      "statement": "El vídeo describe la llegada de Alejandro al Levante y presenta una incorporación inmediata de los judíos a su dominio. Los relatos de conquista y una tradición sobre acogida o participación militar requieren cotejo por fecha, localidad y fuente.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8220, 9070)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasos del itinerario están atestiguados y qué testimonios atribuyen una conducta a determinadas comunidades?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8220, 9070)",
+          "characterRange": [
+            8220,
+            9070
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2268",
+      "title": "Guerras sirias y configuración del dominio seléucida",
+      "statement": "El vídeo resume las guerras entre Ptolomeos y Seléucidas en una cifra total poco precisa. La incorporación de Celesiria a la órbita seléucida se relaciona con la quinta guerra siria alrededor de 200 a. C. La fecha del cambio territorial se debe distinguir de las revueltas posteriores.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9130, 10140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fecha y resultado político asignan las fuentes a Panio y a las negociaciones que siguieron?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9130, 10140)",
+          "characterRange": [
+            9130,
+            10140
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Polibio, Historias",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/home.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2269",
+      "title": "Revueltas macabeas y progresión hacia un gobierno asmoneo",
+      "statement": "El guion reúne a Judas, Jonatán y Simón como dirigentes con poder religioso y militar. Las fuentes distinguen el mando de Judas, el nombramiento sacerdotal de Jonatán y el ascenso de Simón antes del reinado de descendientes.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10100, 11240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencia asumió cada dirigente y qué autoridades la reconocen en los pasajes pertinentes?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10100, 11240)",
+          "characterRange": [
+            10100,
+            11240
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Primer libro de los Macabeos",
+          "url": "https://bible.usccb.org/bible/1maccabees/0"
+        },
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Flavio Josefo, Antigüedades judías XIII",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-13.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2270",
+      "title": "Sucesión de Salomé Alejandra y entrada de Pompeyo en Judea",
+      "statement": "El guion vincula la muerte de Salomé Alejandra con la disputa entre sucesores. Josefo documenta la intervención de Pompeyo en un momento posterior, que conviene distinguir de otras transiciones y de los cargos de Antípatro y de sus hijos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11050, 12000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué autoridades tenían poder en cada momento y qué intervención cambió el resultado de la sucesión?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11050, 12000)",
+          "characterRange": [
+            11050,
+            12000
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Flavio Josefo, Antigüedades judías XIII",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-13.html"
+        },
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Flavio Josefo, Antigüedades judías XIV",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-14.html"
+        },
+        {
+          "label": "Wiley Encyclopedia of Ancient History · Salomé Alejandra",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah11207"
+        }
+      ]
+    },
+    {
+      "id": "idea-2271",
+      "title": "Nombramiento romano de Herodes y comienzo del control efectivo",
+      "statement": "La pieza sitúa la designación del Senado en 40 a. C. La toma de Jerusalén y la eliminación de Antígono ocurrieron después. El reconocimiento por Roma, el ejercicio efectivo de poder y las evaluaciones de la legitimidad de Herodes son dimensiones diferentes.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F64",
+        "title": "🕎 HISTORIA de los JUDÍOS ",
+        "author": "Narración de Academia Play con guion de Alberto Garín",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11930, 13020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actos atribuye Josefo al Senado, a quienes participaron en la conquista y a quienes reconocieron el reinado?",
+      "evidence": [
+        {
+          "sourceId": "F64",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11930, 13020)",
+          "characterRange": [
+            11930,
+            13020
+          ],
+          "speaker": "Narración de Academia Play con guion de Alberto Garín",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "LacusCurtius, Universidad de Chicago · Flavio Josefo, Antigüedades judías XIV",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-14.html"
+        },
+        {
+          "label": "UNESCO · Masada",
+          "url": "https://whc.unesco.org/en/list/1040/"
         }
       ]
     }
@@ -127696,6 +128238,114 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El cambio de práctica y el cambio de afiliación requieren identificar movimientos y comunidades concretas.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3078",
+      "from": "idea-2260",
+      "to": "idea-2058",
+      "kind": "permite_contrastar",
+      "note": "Un nombre geográfico posterior puede fechar una capa del relato sin fechar de modo automático todos los episodios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3079",
+      "from": "idea-2261",
+      "to": "idea-2124",
+      "kind": "precisa",
+      "note": "La fecha del testimonio y la función de la categoría son requisitos para comparar nombres antiguos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3080",
+      "from": "idea-2262",
+      "to": "idea-2059",
+      "kind": "precisa",
+      "note": "Una mención en Canaán no documenta por sí sola el lugar de procedencia anterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3081",
+      "from": "idea-2263",
+      "to": "idea-2093",
+      "kind": "precisa",
+      "note": "La escala de la monarquía requiere evidencia regional adicional a una periodización tradicional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3082",
+      "from": "idea-2264",
+      "to": "idea-2100",
+      "kind": "precisa",
+      "note": "La distinción entre Primer y Segundo Templo debe acompañar cualquier atribución de estructuras concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3083",
+      "from": "idea-2265",
+      "to": "idea-2095",
+      "kind": "precisa",
+      "note": "La consecuencia demográfica de una conquista requiere identificar grupos y lugares, además de fecharla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3084",
+      "from": "idea-2266",
+      "to": "idea-2265",
+      "kind": "relaciona",
+      "note": "Caída imperial y consecuencias para otras poblaciones tienen ritmos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3085",
+      "from": "idea-2267",
+      "to": "idea-2266",
+      "kind": "permite_contrastar",
+      "note": "La caída de un imperio no permite deducir una respuesta uniforme de las poblaciones sometidas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3086",
+      "from": "idea-2268",
+      "to": "idea-2096",
+      "kind": "relaciona",
+      "note": "Situar el cambio de dominio permite fechar el contexto previo a la revuelta macabea.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3087",
+      "from": "idea-2269",
+      "to": "idea-2096",
+      "kind": "precisa",
+      "note": "La rededicación del templo, el sacerdocio y la autonomía política tienen cronologías propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3088",
+      "from": "idea-2270",
+      "to": "idea-2097",
+      "kind": "precisa",
+      "note": "La intervención de Pompeyo se puede examinar como fase específica del cambio de dominio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3089",
+      "from": "idea-2271",
+      "to": "idea-2129",
+      "kind": "precisa",
+      "note": "El grado de autonomía de un reino cliente exige distinguir investidura externa y control propio.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -131942,6 +132592,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 12.953 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Las fichas contrastan las tradiciones antiguas, la recepción de los textos, los hitos políticos y las estimaciones de población. Sigue pendiente el cotejo audiovisual."
+    },
+    "F64": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "995b0a44729fb9fc8c272930c07817b22a2530e2d2d0464cc6551bed9aed2979",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 13974,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 3600,
+          "sha256": "33038e0f89d6a515f1f698ca2969744c25c30b9a4530bad67e1432e8dbf66b51",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, tradiciones sobre Abraham, apiru, hicsos, Éxodo y estela de Merneptah."
+        },
+        {
+          "start": 3600,
+          "end": 6500,
+          "sha256": "3156ee3abfb51df44f75be362adb6dd5c19f0dec59b76714a81f952896566b3e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Filisteos, tradición mosaica, jueces, monarquía, templos y división del reino."
+        },
+        {
+          "start": 6500,
+          "end": 9070,
+          "sha256": "5983e8076153e64cec0ca5249f30a6333676eead78e639c9f1b00b7f2bb74ea2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Conquistas asiria y babilónica, diásporas, Ciro y conquista macedónica."
+        },
+        {
+          "start": 9070,
+          "end": 13974,
+          "sha256": "9f424b5a50c6dfcd6ac58e650c0877bc1e154ba4d32a747ce1cb042d6cfb38f3",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Gobiernos helenísticos, Macabeos, asmoneos, intervención romana, Herodes y anuncio final."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 13.974 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se contrastan las hipótesis de identificación, la cronología de cambios de gobierno y la documentación sobre localización de estructuras antiguas. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
