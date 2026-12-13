@@ -40246,6 +40246,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se introducen generalizaciones sobre comunidades y supuestos vínculos con servicios. La ficha distingue pertenencia comunitaria de colaboración demostrada."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [51200, 55300)",
+          "characterRange": [
+            51200,
+            55300
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje vincula religión y supuesta colaboración con un Estado. El caso requiere acreditar conductas concretas."
         }
       ]
     },
@@ -95545,6 +95558,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Jiménez distingue su crítica al dirigente israelí de un juicio sobre personas judías en general."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [189950, 195720)",
+          "characterRange": [
+            189950,
+            195720
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista distingue responsabilizar a un gobierno de imputar colectivamente conductas a su población."
         }
       ],
       "documentaryReferences": [
@@ -98772,6 +98798,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [186250, 189050)",
+          "characterRange": [
+            186250,
+            189050
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se presenta la alianza de Estados Unidos e Israel y se atribuye cooperación adicional a varios Estados."
         }
       ],
       "documentaryReferences": [
@@ -103895,6 +103934,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [32050, 34600)",
+          "characterRange": [
+            32050,
+            34600
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La cifra que ofrece sobre personal y presupuesto abarca categorías que conviene separar de las estimaciones de agentes de campo."
         }
       ]
     },
@@ -103927,6 +103979,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [29000, 32200)",
+          "characterRange": [
+            29000,
+            32200
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado reitera su relato sobre revisiones internas y la intervención del ejecutivo en decisiones letales."
         }
       ]
     },
@@ -103959,6 +104024,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [152550, 157150)",
+          "characterRange": [
+            152550,
+            157150
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista reúne traslados de Beta Israel y mezcla fechas y cifras pertenecientes a momentos distintos."
         }
       ],
       "documentaryReferences": [
@@ -104029,6 +104107,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [85500, 91100)",
+          "characterRange": [
+            85500,
+            91100
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El caso Eichmann vincula la captura, la protesta de Argentina y el proceso judicial en Jerusalén."
         }
       ],
       "documentaryReferences": [
@@ -104158,6 +104249,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [8700, 11200)",
+          "characterRange": [
+            8700,
+            11200
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se atribuye mayor visibilidad a las operaciones descubiertas o a los errores. El pasaje aporta una estimación sin un denominador publicado."
         }
       ]
     },
@@ -104190,6 +104294,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [142700, 147000)",
+          "characterRange": [
+            142700,
+            147000
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se recuerda el error de identificación y se comentan las penas, la indemnización y otras consecuencias alegadas."
         }
       ],
       "documentaryReferences": [
@@ -104228,6 +104345,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [139150, 142880)",
+          "characterRange": [
+            139150,
+            142880
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El caso de Amán se presenta como un coste diplomático derivado de un atentado fallido."
         }
       ],
       "documentaryReferences": [
@@ -104266,6 +104396,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [173400, 174980)",
+          "characterRange": [
+            173400,
+            174980
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La presentadora plantea cómo el acompañamiento de una parte en conflicto limita la perspectiva del corresponsal."
         }
       ]
     },
@@ -104550,6 +104693,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [63400, 72100)",
+          "characterRange": [
+            63400,
+            72100
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se vuelven a comentar las explosiones de dispositivos en Líbano y la previsibilidad de afectar a terceros."
         }
       ],
       "documentaryReferences": [
@@ -104588,6 +104744,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [80200, 85750)",
+          "characterRange": [
+            80200,
+            85750
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje ofrece cifras distintas sobre el impacto de Stuxnet y atribuye participación a varios servicios. Las cifras y el nexo causal requieren contraste."
         }
       ]
     },
@@ -104620,6 +104789,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [72600, 76400)",
+          "characterRange": [
+            72600,
+            76400
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado vincula decisiones y episodios de distintas décadas a un plan que considera continuo."
         }
       ]
     },
@@ -104690,6 +104872,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [103300, 110000)",
+          "characterRange": [
+            103300,
+            110000
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La presentación del archivo se usa para inferir la naturaleza del programa nuclear y plazos futuros."
         }
       ]
     },
@@ -104722,6 +104917,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [37600, 39650)",
+          "characterRange": [
+            37600,
+            39650
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado atribuye a varios servicios una contribución al caso de Sokoa. La documentación de cada contribución debe comprobarse."
         }
       ]
     },
@@ -104754,6 +104962,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [197800, 200500)",
+          "characterRange": [
+            197800,
+            200500
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado repite que hubo avisos previos a la crisis en Ceuta y los contabiliza sin reproducir el expediente."
         }
       ],
       "documentaryReferences": [
@@ -104792,6 +105013,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [198900, 202200)",
+          "characterRange": [
+            198900,
+            202200
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se enlazan rumores con decisiones diplomáticas sin aportar un documento que demuestre causalidad."
         }
       ],
       "documentaryReferences": [
@@ -107532,6 +107766,1334 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Museo Conmemorativo del Holocausto de Estados Unidos · documentación del número de víctimas del Holocausto y de la persecución nazi",
           "url": "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution"
+        }
+      ]
+    },
+    {
+      "id": "idea-2451",
+      "title": "Desclasificación automática y excepciones según nivel y antigüedad",
+      "statement": "Frattini atribuye a Estados Unidos una apertura constitucional automática a los cincuenta años. La orden ejecutiva 13526 establece el régimen general de desclasificación a los veinticinco años para determinados registros permanentes, con excepciones y plazos adicionales. La consulta efectiva también depende de la revisión y del archivo.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [5600, 7530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué plazo y excepción corresponden a un expediente concreto y cuándo se hizo consultable?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [5600, 7530)",
+          "characterRange": [
+            5600,
+            7530
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivos Nacionales de Estados Unidos · Executive Order 13526 sobre clasificación y desclasificación",
+          "url": "https://www.archives.gov/isoo/policy-documents/cnsi-eo.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2452",
+      "title": "Noticia breve y atribución de un suceso a una operación encubierta",
+      "statement": "El invitado explica que parte de notas de prensa y las combina con información de otras fuentes. Que una noticia documente una muerte o detención permite fijar un hecho. Atribuirle carácter, autoría y motivación necesita pruebas que no deriven de la misma versión.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [7010, 9850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información registró la noticia inicial y qué evidencia independiente sostiene las atribuciones adicionales?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [7010, 9850)",
+          "characterRange": [
+            7010,
+            9850
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2453",
+      "title": "Experiencia de defensa civil y límites de caracterizar a una sociedad",
+      "statement": "El invitado reúne recuerdos de avisos públicos, vida cotidiana y comunicación durante la Guerra del Golfo. Estos testimonios permiten formular preguntas sobre movilización y contexto. La extensión de las prácticas se comprueba por periodo, grupos y normativa aplicable.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [13740, 21600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué corresponde a la experiencia recordada y qué datos describen el conjunto de la población?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [13740, 21600)",
+          "characterRange": [
+            13740,
+            21600
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2454",
+      "title": "Adscripción ejecutiva, fiscalización parlamentaria y control judicial de inteligencia",
+      "statement": "La entrevista compara mecanismos de supervisión de varios países. En España la Ley 11/2002 regula, entre otros aspectos, el control parlamentario y la Ley Orgánica 2/2002 el control judicial previo de determinadas medidas. Cada afirmación sobre un servicio extranjero requiere sus propias normas.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [24700, 28610)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones quedan bajo cada control y qué autoridad ejerce el mandato, la supervisión y la revisión?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [24700, 28610)",
+          "characterRange": [
+            24700,
+            28610
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · ley reguladora del Centro Nacional de Inteligencia",
+          "url": "https://www.boe.es/eli/es/l/2002/05/06/11"
+        },
+        {
+          "label": "BOE · Ley Orgánica 2/2002 sobre control judicial previo del CNI",
+          "url": "https://www.boe.es/eli/es/lo/2002/05/06/2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2455",
+      "title": "Ámbito funcional de una agencia y lugar en que puede intervenir",
+      "statement": "Los interlocutores comparan inteligencia exterior, interior y militar y presentan una limitación de la CIA como constitucional. La presentación institucional agrupa funciones y límites específicos. Para hacer una comparación conviene identificar el instrumento jurídico aplicable a cada actividad.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [26510, 28900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué norma delimita las funciones de cada agencia y a qué actividades corresponde cada restricción?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [26510, 28900)",
+          "characterRange": [
+            26510,
+            28900
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CIA · información pública sobre mandato y límites de la agencia",
+          "url": "https://www.cia.gov/faqs/"
+        },
+        {
+          "label": "Mossad · presentación institucional",
+          "url": "https://www.mossad.gov.il/en"
+        }
+      ]
+    },
+    {
+      "id": "idea-2456",
+      "title": "Autorización estatal y obligaciones de protección en una operación letal",
+      "statement": "La entrevista equipara parcialmente una aprobación interna con un juicio. Para evaluar el acto y su responsabilidad se deben distinguir la decisión ejecutiva, las garantías procesales que correspondan y la obligación de distinguir a civiles de combatientes en hostilidades.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [28250, 32380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué régimen jurídico rige un episodio y qué registros sostienen la decisión y la protección de terceros?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [28250, 32380)",
+          "characterRange": [
+            28250,
+            32380
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CICR · conducción de hostilidades y protección de civiles",
+          "url": "https://www.icrc.org/en/law-and-policy/conduct-hostilities-and-protection-civilians"
+        }
+      ]
+    },
+    {
+      "id": "idea-2457",
+      "title": "Contratación de una herramienta y prueba de un uso de datos personales",
+      "statement": "La entrevista atribuye a una administración una compra tecnológica y usos concretos de análisis de datos. Una licitación puede documentar adquisición y finalidad declarada. Acreditar usos efectivos requiere normas, registros de tratamiento y alcance de autorizaciones.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [34440, 37450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué consta en la documentación contractual y qué evidencia probaría el uso concreto alegado?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [34440, 37450)",
+          "characterRange": [
+            34440,
+            37450
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2458",
+      "title": "Resolución de partición, proclamación de Israel y admisión en la ONU",
+      "statement": "Frattini resume la formación de Israel como una declaración de Naciones Unidas. La ONU recomendó una partición en 1947, el establecimiento fue proclamado en 1948 por dirigentes judíos y la admisión en la ONU ocurrió en 1949. Son actos distintos y con autores diferentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [39560, 40580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto corresponde a cada fecha y qué alcance tuvo cada uno?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [39560, 40580)",
+          "characterRange": [
+            39560,
+            40580
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ONU · comunicación diplomática de la proclamación de Israel",
+          "url": "https://www.un.org/unispal/en/document/auto-insert-189917"
+        }
+      ]
+    },
+    {
+      "id": "idea-2459",
+      "title": "Exposición de corresponsales y evidencia de consecuencias profesionales",
+      "statement": "Frattini describe experiencias de colegas y propias al cubrir guerras. Los relatos permiten estudiar condiciones de trabajo y exposición. Estimar consecuencias a escala profesional requiere seguimiento documentado y distinguir la observación directa de hipótesis sobre causas.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [46770, 49860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestran los relatos individuales y qué población se necesita para evaluar un patrón?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [46770, 49860)",
+          "characterRange": [
+            46770,
+            49860
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2460",
+      "title": "Afiliación religiosa y prueba individual de colaboración",
+      "statement": "Los interlocutores atribuyen lealtades y conducta a miembros de comunidades amplias. Una imputación individual exige pruebas de acciones, fechas y destinatarios. Compartir religión u origen, residir en un país o aparecer en un lugar no acredita colaboración con un Estado.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [50700, 56500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia sostiene una atribución concreta sin convertir pertenencia comunitaria en indicio?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [50700, 56500)",
+          "characterRange": [
+            50700,
+            56500
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2461",
+      "title": "Fuentes humanas, medios técnicos y atribución de un fallo de inteligencia",
+      "statement": "Frattini contrapone dos tipos de fuentes y propone que uno explica una sorpresa estratégica de la CIA. Evaluar esa hipótesis exige conocer la cobertura disponible, cómo se integraban los informes y qué alertas llegaron a destinatarios concretos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [56790, 59390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes estaban disponibles, qué comunicaron y cómo se interpretaron en ese momento?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [56790, 59390)",
+          "characterRange": [
+            56790,
+            59390
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2462",
+      "title": "Daño previsible a terceros en la evaluación de un ataque",
+      "statement": "La entrevista discute el impacto de las explosiones de septiembre de 2024 sobre quienes portaban dispositivos y quienes estaban cerca. El Alto Comisionado pidió una investigación. El análisis necesita identificar víctimas, exposición conocida, reglas aplicables y medidas de protección.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [65020, 72070)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información existía antes del ataque y qué pruebas verifican consecuencias por separado?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [65020, 72070)",
+          "characterRange": [
+            65020,
+            72070
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Alto Comisionado de las Naciones Unidas para los Derechos Humanos · declaración sobre las explosiones en Líbano y Siria",
+          "url": "https://lebanon.un.org/en/278971-comment-un-high-commissioner-human-rights-volker-t%C3%BCrk-explosions-across-lebanon-and-syria"
+        },
+        {
+          "label": "CICR · conducción de hostilidades y protección de civiles",
+          "url": "https://www.icrc.org/en/law-and-policy/conduct-hostilities-and-protection-civilians"
+        }
+      ]
+    },
+    {
+      "id": "idea-2463",
+      "title": "Interrupción de servicios esenciales y verificación defensiva de un incidente",
+      "statement": "El invitado atribuye a acciones digitales interrupciones en servicios civiles. Para evaluar un incidente se separan pérdida de disponibilidad, duración, población afectada y evidencia de atribución. Registros operativos, auditorías y reportes independientes permiten comprobar perjuicios.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [78530, 81180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos corroboran afectación a usuarios y qué evidencia sostiene la responsabilidad alegada?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [78530, 81180)",
+          "characterRange": [
+            78530,
+            81180
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2464",
+      "title": "Protesta argentina y alcance jurisdiccional del caso Eichmann",
+      "statement": "La entrevista atribuye a Perón la protesta argentina de 1960. Debe identificarse al gobierno argentino de Arturo Frondizi durante la captura, distinguir la protesta diplomática y la actuación del Consejo de Seguridad y situar el proceso penal posterior en Jerusalén.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [86440, 89960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién representaba a cada Estado en 1960 y qué actuación consta en cada instancia?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [86440, 89960)",
+          "characterRange": [
+            86440,
+            89960
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Yad Vashem · caso Eichmann y cronología de 1960",
+          "url": "https://wwv.yadvashem.org/yv/es/exhibitions/eichmann/operation-eichmann.asp"
+        },
+        {
+          "label": "Consejo de Seguridad de la ONU · resolución 138 (1960)",
+          "url": "https://digitallibrary.un.org/nanna/record/112107/files/S_RES_138%281960%29-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0"
+        }
+      ]
+    },
+    {
+      "id": "idea-2465",
+      "title": "Canal público de empleo e inferencias sobre criterios de selección",
+      "statement": "La conversación cuestiona la utilidad de presentar una candidatura al CNI y atribuye el reclutamiento a determinados perfiles. La institución publica un canal de empleo. Para evaluar cómo se usan sus vías de selección cabe distinguir condiciones públicas, decisiones y estadísticas disponibles.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [93900, 97330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué canales están documentados y qué datos permitirían comparar sus resultados?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [93900, 97330)",
+          "characterRange": [
+            93900,
+            97330
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CNI · canal institucional de información sobre empleo",
+          "url": "https://www.cni.es/trabaja-con-nosotros/trabaja-en-el-cni"
+        }
+      ]
+    },
+    {
+      "id": "idea-2466",
+      "title": "Archivo nuclear exhibido, autenticación e inspección independiente",
+      "statement": "El invitado presenta una colección de documentos como prueba de afirmaciones sobre el programa iraní. La exhibición permite comprobar qué afirmó un gobierno y qué exhibió. Para evaluar el contenido se requiere autenticar piezas, reconstruir su fecha y contrastarlo con verificaciones de salvaguardias.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [104120, 107090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué material se publicó, qué se pudo verificar de forma independiente y qué periodo cubre?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [104120, 107090)",
+          "characterRange": [
+            104120,
+            107090
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OIEA · evaluación final de las cuestiones pendientes sobre el programa de Irán, diciembre de 2015",
+          "url": "https://www.iaea.org/sites/default/files/gov-2015-68.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2467",
+      "title": "Ambigüedad nuclear y alcance de estimaciones externas",
+      "statement": "La entrevista argumenta a partir de una capacidad atribuida a Israel y compara estrategias de disuasión. SIPRI publica estimaciones con la incertidumbre correspondiente. Las estimaciones de arsenal, las declaraciones oficiales y las hipótesis sobre decisiones futuras tienen distinto alcance.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [107630, 109760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se estima, qué se reconoce públicamente y de qué supuestos depende la hipótesis de disuasión?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [107630, 109760)",
+          "characterRange": [
+            107630,
+            109760
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "SIPRI Yearbook 2026 · estimaciones de fuerzas nucleares mundiales",
+          "url": "https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2468",
+      "title": "Decisiones letales, cifras alegadas y mecanismos públicos de rendición",
+      "statement": "El invitado atribuye una lista cerrada y resultados concretos a una política estadounidense. Una orden de 2016 documentó medidas y obligaciones de registro sobre víctimas civiles. Para sostener cifras o atribuciones concretas hacen falta registros del conjunto y decisiones documentadas por caso.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [112400, 115200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué regula el documento público y qué pruebas exigirían las cifras y mecanismos alegados?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [112400, 115200)",
+          "characterRange": [
+            112400,
+            115200
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo de la Casa Blanca · orden ejecutiva de 2016 sobre medidas y víctimas civiles",
+          "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/07/01/executive-order-United-states-policy-pre-and-post-strike-measures"
+        }
+      ]
+    },
+    {
+      "id": "idea-2469",
+      "title": "Interrupción de un vuelo y prueba del alcance de una restricción aérea",
+      "statement": "Frattini usa una demora de viaje al hablar del control del espacio aéreo. El retraso puede documentarse por avisos y horarios. Para atribuir la restricción y conocer su extensión hacen falta disposiciones oficiales con área, periodo y autoridad competente.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [118550, 120520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué explica la demora puntual y qué registros delimitan la restricción?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [118550, 120520)",
+          "characterRange": [
+            118550,
+            120520
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2470",
+      "title": "Relaciones entre Israel e Irán antes y después de 1979",
+      "statement": "La entrevista contrasta contactos anteriores a la revolución iraní y la rivalidad posterior. Algunos expedientes, como los relativos a Irán-Contra, permiten estudiar episodios de contacto en los años ochenta. Cada relación exige identificar instituciones, fechas, fines y continuidad.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [120720, 123820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué vínculos se documentan antes de 1979 y qué contactos constan después en contextos distintos?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [120720, 123820)",
+          "characterRange": [
+            120720,
+            123820
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivos Nacionales de Estados Unidos · expedientes del investigador independiente Lawrence Walsh",
+          "url": "https://www.archives.gov/research/investigations/walsh.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2471",
+      "title": "Autor de un ataque y aportes de información atribuidos a terceros",
+      "statement": "La entrevista usa la muerte de Qasem Soleimani para presentar una autoría compartida. Las actuaciones públicas permiten identificar quién reivindicó y ejecutó la acción. La contribución específica de terceros, el momento y la cadena decisoria requieren pruebas propias.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [125740, 128090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué confirman las fuentes públicas y qué evidencia acreditaría una contribución extranjera?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [125740, 128090)",
+          "characterRange": [
+            125740,
+            128090
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ONU · informe de la relatora especial sobre uso de fuerza letal, A/HRC/44/38",
+          "url": "https://docs.un.org/en/A/HRC/44/38"
+        }
+      ]
+    },
+    {
+      "id": "idea-2472",
+      "title": "Continuidad de un objetivo y efecto de los cambios de liderazgo",
+      "statement": "Los interlocutores distinguen acciones contra dirigentes de resultados políticos en organizaciones que continúan. Una evaluación puede medir sustitución de cargos, capacidad posterior, cambios de política y efectos sobre civiles. La continuidad de objetivos declarados y el resultado material de una acción son cuestiones distintas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [131490, 134300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores permitirían evaluar cambios en capacidad, estrategia y costes a lo largo del tiempo?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [131490, 134300)",
+          "characterRange": [
+            131490,
+            134300
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2473",
+      "title": "Recuento de muertes atribuidas y prueba de una consecuencia estratégica",
+      "statement": "El invitado ofrece cifras sobre científicos iraníes y les atribuye efectos sobre el reclutamiento y el calendario nuclear. Para contrastarlas hacen falta registros por caso y fecha, criterios de inclusión y evidencia independiente de los cambios que se le atribuyen.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [136300, 139050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué víctimas, responsabilidades y consecuencias se pueden verificar por separado?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [136300, 139050)",
+          "characterRange": [
+            136300,
+            139050
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2474",
+      "title": "Lillehammer, condenas y reparación en expedientes distintos",
+      "statement": "El relato reúne detenciones, condenas e indemnización tras la muerte de Ahmed Bouchiki. La comisión noruega ofrece un expediente para contrastar quién fue condenado, las penas y las actuaciones posteriores. Cada aspecto exige cotejar su momento procesal y las partes implicadas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [142740, 146910)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué establece el informe y qué cuestiones requieren documentación diplomática adicional?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [142740, 146910)",
+          "characterRange": [
+            142740,
+            146910
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Gobierno de Noruega · informe de la comisión de investigación del caso Lillehammer",
+          "url": "https://www.regjeringen.no/no/dokumenter/nou-2000-6/id142668/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2475",
+      "title": "Eli Cohen, memoria institucional y reconstrucción audiovisual",
+      "statement": "Frattini usa el caso de Eli Cohen y recomienda una dramatización. Una ficha conmemorativa documenta fechas y formas de recuerdo. Las escenas de una producción audiovisual y las afirmaciones sobre su contribución histórica necesitan evidencias propias.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [150580, 153210)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pertenece a la cronología acreditada y qué episodios proceden de reconstrucciones o relatos posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [150580, 153210)",
+          "characterRange": [
+            150580,
+            153210
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Defensa de Israel · ficha conmemorativa de Eli Cohen",
+          "url": "https://www.izkor.gov.il/%D7%90%D7%9C%D7%99%D7%94%D7%95%20%D7%9B%D7%94%D7%9F/en_710641b305f5af9114d6b84366f33657/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2476",
+      "title": "Advertencia de inteligencia, interpretación y decisión antes del 7 de octubre",
+      "statement": "El invitado formula una hipótesis sobre aviso previo y posible cálculo político. Las investigaciones públicas documentan fallos de preparación y respuesta. Para adjudicar conocimiento concreto o intención hacen falta comunicaciones fechadas, destinatarios, contenido disponible y decisiones observables.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [156560, 161620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se sabía, en qué momento, quién pudo actuar y qué evidencia adicional permitiría atribuir una intención?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [156560, 161620)",
+          "characterRange": [
+            156560,
+            161620
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fuerzas de Defensa de Israel · investigaciones sobre el 7 de octubre de 2023",
+          "url": "https://www.idf.il/en/mini-sites/710-the-inquiries/"
+        },
+        {
+          "label": "Comisión Internacional Independiente de Investigación de la ONU · informe A/HRC/56/26 sobre hechos de 2023 y comienzos de 2024",
+          "url": "https://www.un.org/unispal/document/coi-report-a-hrc-56-26-27may24/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2477",
+      "title": "Corte Penal Internacional y Corte Internacional de Justicia en procedimientos sobre Gaza",
+      "statement": "La entrevista atribuye una calificación de genocidio a la Fiscalía de la Corte Penal Internacional. Las órdenes anunciadas por la CPI en noviembre de 2024 se refieren a crímenes de guerra y de lesa humanidad. La demanda de Sudáfrica contra Israel bajo la Convención sobre Genocidio corresponde a la Corte Internacional de Justicia.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [162050, 164850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes, conductas y resoluciones corresponden a cada procedimiento y fecha?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [162050, 164850)",
+          "characterRange": [
+            162050,
+            164850
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Corte Penal Internacional · comunicado de noviembre de 2024 sobre las órdenes de detención",
+          "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges"
+        },
+        {
+          "label": "Corte Internacional de Justicia · actuaciones de Sudáfrica contra Israel",
+          "url": "https://www.icj-cij.org/case/192"
+        },
+        {
+          "label": "Comisión Internacional Independiente de Investigación de la ONU · informe A/HRC/56/26 sobre hechos de 2023 y comienzos de 2024",
+          "url": "https://www.un.org/unispal/document/coi-report-a-hrc-56-26-27may24/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2478",
+      "title": "Restricciones de ayuda humanitaria e identificación por incidente",
+      "statement": "La entrevista atribuye obstáculos a un único actor. Los informes humanitarios permiten examinar por fecha permisos, capacidad de paso, condiciones de seguridad y distribución. Para evaluar una atribución concreta se debe identificar dónde se produjo la interrupción y qué decisión la provocó.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [167800, 170030)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué etapa de la cadena quedó interrumpida y quién tenía control sobre esa etapa?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [167800, 170030)",
+          "characterRange": [
+            167800,
+            170030
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ONU · informe de septiembre de 2026 sobre política, ayuda y condiciones económicas en Palestina",
+          "url": "https://www.un.org/unispal/document/unsco-report-to-the-ad-hoc-liaison-committee-september-2026/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2479",
+      "title": "Protección de hospitales y condiciones de excepción en el derecho humanitario",
+      "statement": "La entrevista sostiene que alegaciones sobre uso militar explican ataques a instalaciones sanitarias. El CICR describe la protección específica de hospitales y las condiciones que se deben demostrar para perderla, además de las obligaciones aplicables en un ataque. Cada episodio requiere una constatación individual.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [170850, 173740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué uso está comprobado, qué avisos y condiciones se acreditan y qué medidas de protección debían adoptarse?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [170850, 173740)",
+          "characterRange": [
+            170850,
+            173740
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CICR · protección de hospitales durante los conflictos armados",
+          "url": "https://www.icrc.org/en/document/protection-hospitals-during-armed-conflicts-what-law-says"
+        },
+        {
+          "label": "CICR · conducción de hostilidades y protección de civiles",
+          "url": "https://www.icrc.org/en/law-and-policy/conduct-hostilities-and-protection-civilians"
+        }
+      ]
+    },
+    {
+      "id": "idea-2480",
+      "title": "Material audiovisual, identificación individual e inferencia de responsabilidad",
+      "statement": "La conversación atribuye a grabaciones identificaciones y afirma resultados de actuaciones posteriores. Las imágenes pueden documentar presencia, acción o contexto cuando se autentican. Atribuir una conducta o una responsabilidad requiere corroboración y considerar errores de identificación.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [174090, 176780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestra la imagen, cómo se verificó su procedencia y qué prueba independiente acredita la conducta individual?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [174090, 176780)",
+          "characterRange": [
+            174090,
+            176780
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2481",
+      "title": "Exposición al precio del crudo e importación directa por Ormuz",
+      "statement": "El invitado distingue la ruta física del petróleo y el efecto sobre su precio para España. Las series de flujos permiten identificar destinos y periodos. La transmisión a combustibles locales depende también del precio internacional, contratos, márgenes y tributos.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [177300, 180130)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fracción del impacto se explica por flujos físicos y qué datos permiten seguir la transmisión al precio?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [177300, 180130)",
+          "characterRange": [
+            177300,
+            180130
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Agencia de Información Energética de Estados Unidos · flujos por estrechos de tránsito petrolero",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+        }
+      ]
+    },
+    {
+      "id": "idea-2482",
+      "title": "España como sede y copatrocinio de la Conferencia de Madrid",
+      "statement": "Frattini recuerda el papel de España en la conferencia de 1991. La cronología identifica a Madrid como sede y a Estados Unidos y la Unión Soviética como copatrocinadores. Para evaluar influencia conviene distinguir organización, invitaciones, mandato y resultados de las conversaciones.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [182400, 185200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué papel ejerció cada participante y qué acuerdos o diálogos siguieron a la conferencia?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [182400, 185200)",
+          "characterRange": [
+            182400,
+            185200
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina del Historiador de Estados Unidos · Conferencia de Madrid de 1991",
+          "url": "https://history.state.gov/milestones/1989-1992/madrid-conference"
+        }
+      ]
+    },
+    {
+      "id": "idea-2483",
+      "title": "Declaración sobre el Sáhara Occidental y alcance de una atribución causal",
+      "statement": "Los interlocutores conectan rumores con el cambio de posición española. La declaración de 2022 documenta que España considera la iniciativa marroquí de autonomía la base más seria, realista y creíble para resolver el diferendo. Atribuir ese cambio a una presión concreta requiere prueba adicional.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [197790, 202380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estableció el texto oficial y qué documento vincularía la decisión a una presión determinada?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [197790, 202380)",
+          "characterRange": [
+            197790,
+            202380
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "España y Marruecos · declaración conjunta del 7 de abril de 2022",
+          "url": "https://www.lamoncloa.gob.es/presidente/actividades/Documents/2022/070422-declaracion-conjunta-Espana-Marruecos.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2484",
+      "title": "Partido más votado, apoyos parlamentarios y alternancia",
+      "statement": "El invitado equipara ser el partido más votado con el derecho a gobernar. El artículo 99 regula la propuesta de candidatura y las mayorías necesarias para la investidura. El resultado electoral y la formación del gobierno son hechos relacionados que requieren actas distintas.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [204720, 207400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados y apoyos constan y cómo se aplicó la secuencia de investidura?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [204720, 207400)",
+          "characterRange": [
+            204720,
+            207400
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución española, artículos 76 y 99",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2485",
+      "title": "Preferencia partidaria y cambios medibles tras una controversia",
+      "statement": "La entrevista propone que una parte del electorado apenas cambia su intención de voto tras una controversia. Para estimar el efecto se necesita comparar mediciones en el tiempo, identificar la exposición a cada hecho y considerar cambios simultáneos de candidaturas, economía o participación.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [210490, 213850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué serie permite observar el cambio y qué comparación atribuiría una parte a un hecho concreto?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [210490, 213850)",
+          "characterRange": [
+            210490,
+            213850
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2486",
+      "title": "Comparecencia en una comisión de investigación y citación comprobable",
+      "statement": "Frattini describe la ausencia de cargos políticos en reuniones del Senado. El artículo 76 establece la obligación de comparecer a requerimiento de las Cámaras en sus comisiones de investigación. Para atribuir una infracción se debe identificar la clase de comisión, la citación y el expediente de cada caso.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F72",
+        "title": "Experto en espionaje: el Mossad y sus operaciones | Eric Frattini",
+        "author": "Eric Frattini y entrevista de Tiene Sentido",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [213600, 214700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué procedimiento documenta la citación y qué resolución indica si hubo incumplimiento?",
+      "evidence": [
+        {
+          "sourceId": "F72",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [213600, 214700)",
+          "characterRange": [
+            213600,
+            214700
+          ],
+          "speaker": "Eric Frattini y entrevista de Tiene Sentido",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución española, artículos 76 y 99",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
         }
       ]
     }
@@ -137380,6 +138942,330 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El examen de experiencias particulares complementa la documentación histórica del exterminio y su escala.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3269",
+      "from": "idea-2451",
+      "to": "idea-0048",
+      "kind": "precisa",
+      "note": "Una regla de desclasificación no equivale por sí sola a calendario de acceso al documento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3270",
+      "from": "idea-2452",
+      "to": "idea-2361",
+      "kind": "precisa",
+      "note": "Las fuentes que hacen visible un caso pueden documentar el hecho sin resolver su autoría.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3271",
+      "from": "idea-2453",
+      "to": "idea-2371",
+      "kind": "relaciona",
+      "note": "La distancia entre experiencia situada y una conclusión nacional debe quedar visible en ambos casos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3272",
+      "from": "idea-2454",
+      "to": "idea-2355",
+      "kind": "precisa",
+      "note": "El control interno narrado y los controles establecidos legalmente pueden tener finalidades y competencias distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3273",
+      "from": "idea-2455",
+      "to": "idea-2454",
+      "kind": "relaciona",
+      "note": "La adscripción a un ejecutivo y los límites sustantivos del mandato se deben comprobar por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3274",
+      "from": "idea-2456",
+      "to": "idea-2355",
+      "kind": "matiza",
+      "note": "El procedimiento alegado no agota el examen jurídico ni sustituye una revisión independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3275",
+      "from": "idea-2457",
+      "to": "idea-0745",
+      "kind": "ejemplifica",
+      "note": "Una capacidad técnica disponible y su utilización efectiva se verifican con documentos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3276",
+      "from": "idea-2458",
+      "to": "idea-2353",
+      "kind": "relaciona",
+      "note": "Identificar los actos fundacionales y administrativos requiere conservar su autoridad y fecha.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3277",
+      "from": "idea-2459",
+      "to": "idea-2365",
+      "kind": "precisa",
+      "note": "El testimonio localizado informa un caso y requiere procedimientos adicionales para generalizarse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3278",
+      "from": "idea-2460",
+      "to": "idea-0728",
+      "kind": "precisa",
+      "note": "El criterio de atribución debe seguir conductas documentadas y distinguir gobierno, organización y comunidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3279",
+      "from": "idea-2461",
+      "to": "idea-2452",
+      "kind": "relaciona",
+      "note": "La existencia de una fuente de información no demuestra que su contenido llegara a una decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3280",
+      "from": "idea-2462",
+      "to": "idea-2372",
+      "kind": "precisa",
+      "note": "La evaluación de daños posteriores se completa al investigar su previsibilidad en el momento de la decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3281",
+      "from": "idea-2463",
+      "to": "idea-2373",
+      "kind": "relaciona",
+      "note": "La presencia de actividad informática y el daño material documentado son preguntas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3282",
+      "from": "idea-2464",
+      "to": "idea-2358",
+      "kind": "precisa",
+      "note": "Una fuente de memoria se coteja con el expediente internacional para identificar gobiernos y secuencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3283",
+      "from": "idea-2465",
+      "to": "idea-2454",
+      "kind": "relaciona",
+      "note": "La organización de un servicio puede estudiarse con actos publicados y sin inferir prácticas de selección desconocidas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3284",
+      "from": "idea-2466",
+      "to": "idea-2376",
+      "kind": "precisa",
+      "note": "Un conjunto documental y una inspección se pueden comparar si se especifica el periodo y las preguntas de cada uno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3285",
+      "from": "idea-2467",
+      "to": "idea-0332",
+      "kind": "precisa",
+      "note": "La inferencia sobre conducta futura no queda resuelta por una estimación de capacidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3286",
+      "from": "idea-2468",
+      "to": "idea-2456",
+      "kind": "permite_contrastar",
+      "note": "Un marco publicado permite comparar alcance, publicidad y vías de control de decisiones estatales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3287",
+      "from": "idea-2469",
+      "to": "idea-2453",
+      "kind": "relaciona",
+      "note": "Una experiencia personal permite localizar una pregunta que solo se responde con documentación de alcance adecuado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3288",
+      "from": "idea-2470",
+      "to": "idea-2374",
+      "kind": "matiza",
+      "note": "El cambio de régimen y la persistencia de contactos concretos permiten examinar estrategias sin asumir continuidad absoluta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3289",
+      "from": "idea-2471",
+      "to": "idea-2377",
+      "kind": "ejemplifica",
+      "note": "Autorizar, facilitar información y ejecutar son acciones diferentes que requieren atribución por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3290",
+      "from": "idea-2472",
+      "to": "idea-2374",
+      "kind": "precisa",
+      "note": "Que se repitan los objetivos declarados no acredita eficacia acumulada ni continuidad del instrumento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3291",
+      "from": "idea-2473",
+      "to": "idea-2472",
+      "kind": "precisa",
+      "note": "Un recuento de hechos no mide por sí mismo el efecto de largo plazo sobre una organización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3292",
+      "from": "idea-2474",
+      "to": "idea-2362",
+      "kind": "precisa",
+      "note": "Separar tribunal, ejecución de las penas y reparación permite describir con rigor la respuesta institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3293",
+      "from": "idea-2475",
+      "to": "idea-2415",
+      "kind": "permite_contrastar",
+      "note": "Una dramatización sobre un caso secreto se contrasta con registros fechados y de procedencia conocida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3294",
+      "from": "idea-2476",
+      "to": "idea-2461",
+      "kind": "ejemplifica",
+      "note": "La mera existencia de alertas y medios disponibles no demuestra una interpretación compartida ni una decisión deliberada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3295",
+      "from": "idea-2477",
+      "to": "idea-1205",
+      "kind": "precisa",
+      "note": "Una calificación jurídica debe preservar qué órgano se pronunció, en qué fase y con qué alcance.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3296",
+      "from": "idea-2478",
+      "to": "idea-2477",
+      "kind": "relaciona",
+      "note": "La atribución de restricciones exige rastrear hechos y responsabilidades antes de usar una calificación jurídica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3297",
+      "from": "idea-2479",
+      "to": "idea-2462",
+      "kind": "precisa",
+      "note": "La protección civil debe evaluarse sobre las circunstancias de cada ataque, con sus requisitos jurídicos propios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3298",
+      "from": "idea-2480",
+      "to": "idea-2474",
+      "kind": "relaciona",
+      "note": "Los errores de identificación obligan a examinar por separado la evidencia sobre la persona y la decisión posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3299",
+      "from": "idea-2481",
+      "to": "idea-2469",
+      "kind": "relaciona",
+      "note": "Una limitación logística puede tener efectos directos e indirectos que se deben medir por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3300",
+      "from": "idea-2482",
+      "to": "idea-2213",
+      "kind": "precisa",
+      "note": "La comparación diplomática mejora si se identifica qué papel correspondía a cada actor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3301",
+      "from": "idea-2483",
+      "to": "idea-2379",
+      "kind": "precisa",
+      "note": "Una declaración fechada permite distinguir la posición publicada de las explicaciones que se le atribuyen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3302",
+      "from": "idea-2484",
+      "to": "idea-1011",
+      "kind": "precisa",
+      "note": "Reglas de formación del gobierno, decisiones partidistas y preferencias de votantes deben atribuirse por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3303",
+      "from": "idea-2485",
+      "to": "idea-2484",
+      "kind": "relaciona",
+      "note": "El voto expresado puede cambiar por otros factores además de la evaluación de una noticia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3304",
+      "from": "idea-2486",
+      "to": "idea-2454",
+      "kind": "ejemplifica",
+      "note": "El alcance de una herramienta de fiscalización depende de su norma y de cómo se activa en el caso concreto.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -142212,6 +144098,156 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 158.239 caracteres UTF-16 de la transcripción del Google Doc institucional, coincidente con la referencia archivada. Los tiempos del documento son indicativos. Las fichas distinguen registros contemporáneos, testimonios de segunda mano, propaganda e interpretaciones retrospectivas. Sigue pendiente el cotejo audiovisual."
+    },
+    "F72": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "7bd8fddd127d31cb0442911bdf9307b990ef4ff39b759d3433fcab251326f732",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 217722,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 13200,
+          "sha256": "aa7b2581ae1b3eb03fd6a5bd8609574696de6c565961c19f778be6a1b9d728ef",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, investigación bibliográfica, reserva de los registros y evaluación de atribuciones."
+        },
+        {
+          "start": 13200,
+          "end": 24700,
+          "sha256": "c0d25d3bf4a815b0202298c47bb6432b25965f0b4de26fd26f8df8340144dd82",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Defensa civil, recuerdos de corresponsalía, comunicación pública y presentación del Mossad."
+        },
+        {
+          "start": 24700,
+          "end": 37800,
+          "sha256": "4b136e3feb5c020079798f6f13fdc65ddbcff0782c18d4cc7701bbdf3ad31b2e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Mandatos, fiscalización, coordinación institucional, estimaciones, compras públicas y utilización de datos."
+        },
+        {
+          "start": 37800,
+          "end": 49100,
+          "sha256": "0129cc6609e0c56c168b22e6e050a38ffdf852d1ff52514476be8e6a3cb841c7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cooperación alegada sobre ETA, cronología fundacional de Israel, corresponsalía y exposición a violencia."
+        },
+        {
+          "start": 49100,
+          "end": 63100,
+          "sha256": "fab59990cf1f7d52d074d0d6565065bf3c35131ce367eb2f41ad2357e646c0a2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Testimonios sobre armas, atribución por pertenencia, comparaciones entre redes de información y responsabilidad institucional."
+        },
+        {
+          "start": 63100,
+          "end": 73700,
+          "sha256": "92231a119adf63b2eb4ecb9f63b43a7e10dac5ec0b4ceb0faaaa07f1705f8d1e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ataques contra dispositivos, relatos operativos, consecuencias civiles y plan atribuido a dirigentes israelíes."
+        },
+        {
+          "start": 73700,
+          "end": 85900,
+          "sha256": "33c3c5488968aba5d331698553e4b6a7bd2fac9b0000920c48bc5cffc342889c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Continuidad estratégica alegada, riesgos para servicios civiles y atribuciones sobre Stuxnet."
+        },
+        {
+          "start": 85900,
+          "end": 98300,
+          "sha256": "fe6457cc9caab57f32e61afa7c9ebe95a54d63263bc0720fe705c55285cde4dc",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Caso Eichmann, soberanía, publicación de memorias, fuentes de posguerra y reclutamiento institucional."
+        },
+        {
+          "start": 98300,
+          "end": 111400,
+          "sha256": "0ca7f027bc7e5ad7d99ef5b28aad9d5c66c29582a105005bb88c3cb48ceb63a6",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Archivo nuclear presentado por Israel, autenticación del corpus, inspecciones, disuasión y publicidad."
+        },
+        {
+          "start": 111400,
+          "end": 126000,
+          "sha256": "9319432982dfc08ece34a6aa2fc1cdca94c43973d4e32f5472e609a740506370",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Responsabilidad política, afirmaciones sobre decisiones letales, efectos sobre la aviación y relaciones históricas entre Israel e Irán."
+        },
+        {
+          "start": 126000,
+          "end": 139000,
+          "sha256": "1eb95eb727481c79e10302d3586b1709e4d60c3f4dd930a8c9ed3a62b216a4c9",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cooperación alegada, atribuciones sobre muertes, continuidad de objetivos y alcance de cifras."
+        },
+        {
+          "start": 139000,
+          "end": 150300,
+          "sha256": "53bdf1c9b5bb6d1c60789159f6c35b50b2cb1935f0d183c9caa25aa3d1634e3c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Crisis de Amán, Lillehammer, relatos sobre reparación, negociación y detención."
+        },
+        {
+          "start": 150300,
+          "end": 159200,
+          "sha256": "bbf5122fb71f45b7098abbdcf72fbe0177acd024efe84eaac0c13344e357b785",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Eli Cohen y su recepción audiovisual, traslados de Beta Israel e introducción al 7 de octubre."
+        },
+        {
+          "start": 159200,
+          "end": 174500,
+          "sha256": "62c558ad1b3a7fe509a654aae8ae376c5d5564029f774430e44577248b59729c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Advertencias alegadas, categorías jurídicas, ayuda humanitaria, hospitales y condiciones de observación."
+        },
+        {
+          "start": 174500,
+          "end": 187200,
+          "sha256": "d308feecbd1492801e7bb147afb69bd8448606d104287e09e71b4a9b7c54cf40",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Evidencia audiovisual y atribución, flujos de petróleo, diplomacia regional y conferencia de Madrid."
+        },
+        {
+          "start": 187200,
+          "end": 201200,
+          "sha256": "68dce04fc18bf9db8445a1e00b57cce04b32ed3f39c06fa60a2d3778d3e154cf",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Alianzas, condiciones de representación, coaliciones y afirmaciones sobre el CNI, Ceuta y Marruecos."
+        },
+        {
+          "start": 201200,
+          "end": 217722,
+          "sha256": "04a087fc0670dc5ae3eb44094a809b5a06fa2aa263c413bb0a59dc465fc5d8b7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Atribuciones políticas, alternancia, voto partidario, controles parlamentarios, cierre y línea de anotaciones."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 217.722 caracteres UTF-16 de la transcripción del Google Doc institucional, coincidente con la referencia archivada. El identificador del vídeo concuerda con el catálogo, que usa un título editorial distinto. Se atribuyen las alegaciones y se distingue la verificación documental de responsabilidades y consecuencias. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
