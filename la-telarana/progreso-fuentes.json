@@ -11871,10 +11871,10 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 793,
+    "committedVerifiedEvents": 802,
     "fromReviewedSource": 126,
     "fromSourceInReview": 511,
-    "fromBibliography": 149,
+    "fromBibliography": 158,
     "publishedInPages": false,
     "eventsBySource": {
       "1": [
@@ -12814,7 +12814,16 @@
         "study-libro-la-ola-que-viene-acnudh-sinkiang",
         "study-libro-la-ola-que-viene-dma-primera-designacion",
         "study-libro-la-ola-que-viene-von-neumann-tecnologia",
-        "study-libro-la-ola-que-viene-accidente-chornobil"
+        "study-libro-la-ola-que-viene-accidente-chornobil",
+        "study-libro-la-ola-que-viene-propuesta-ia-europea",
+        "study-libro-la-ola-que-viene-ftc-abre-caso-ring",
+        "study-libro-la-ola-que-viene-conferencia-asilomar",
+        "study-libro-la-ola-que-viene-oms-gobernanza-ciencias-vida",
+        "study-libro-la-ola-que-viene-bis-regla-semiconductores",
+        "study-libro-la-ola-que-viene-nist-marco-riesgos-ia",
+        "study-libro-la-ola-que-viene-declaracion-bletchley",
+        "study-libro-la-ola-que-viene-cartwright-patente-telar",
+        "study-libro-la-ola-que-viene-comienzo-protestas-luditas"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",

@@ -5083,6 +5083,149 @@
           515953
         ],
         "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "ring",
+        "name": "Ring",
+        "kind": "Empresa",
+        "note": "13. La contención debe ser viable. Servicio usado en el capítulo para plantear la rapidez de adopción de dispositivos y los cambios de alcance en la recogida de datos.",
+        "characterRange": [
+          548004,
+          548068
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "indice-seguridad-sanitaria",
+        "name": "Global Health Security Index",
+        "kind": "Indicador",
+        "note": "13. La contención debe ser viable. Índice de preparación sanitaria que el capítulo utiliza para discutir la distancia entre capacidad medida y ejecución efectiva.",
+        "characterRange": [
+          551756,
+          551803
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "reglamento-inteligencia-artificial",
+        "name": "Reglamento europeo de inteligencia artificial",
+        "kind": "Norma",
+        "note": "13. La contención debe ser viable. Marco europeo propuesto en 2021 y adoptado como Reglamento (UE) 2024/1689 que establece obligaciones diferenciadas según el sistema, la actividad y el riesgo.",
+        "characterRange": [
+          553416,
+          553480
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "partnership-on-ai",
+        "name": "Partnership on AI",
+        "kind": "Institución",
+        "note": "14. Diez pasos hacia la contención. Organización que reúne a entidades de investigación, empresas y sociedad civil para examinar prácticas y efectos de la IA.",
+        "characterRange": [
+          598171,
+          598214
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "bis",
+        "name": "Bureau of Industry and Security",
+        "kind": "Institución",
+        "note": "14. Diez pasos hacia la contención. Oficina del Departamento de Comercio cuyo paquete de reglas de 2022 sirve de ejemplo de límites en el comercio de tecnología avanzada.",
+        "characterRange": [
+          607702,
+          607749
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "federal-trade-commission",
+        "name": "Federal Trade Commission",
+        "kind": "Institución",
+        "note": "14. Diez pasos hacia la contención. Agencia estadounidense que recibió alertas sobre el impacto de la IA y tramitó el expediente sobre privacidad de Ring.",
+        "characterRange": [
+          674587,
+          674639
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "asml",
+        "name": "ASML",
+        "kind": "Empresa",
+        "note": "14. Diez pasos hacia la contención. Proveedor analizado como ejemplo de especialización y concentración en un segmento de la cadena de semiconductores.",
+        "characterRange": [
+          612707,
+          612756
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "paul-berg",
+        "name": "Paul Berg",
+        "kind": "Persona",
+        "note": "14. Diez pasos hacia la contención. Investigador y presidente del comité que organizó la conferencia de Asilomar, celebrada en febrero de 1975.",
+        "characterRange": [
+          662813,
+          662858
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "asilomar-conferencia",
+        "name": "Conferencia de Asilomar",
+        "kind": "Acontecimiento",
+        "note": "14. Diez pasos hacia la contención. Conferencia en la que se discutieron criterios de seguridad y responsabilidad para la investigación en ADN recombinante. Se distingue de las deliberaciones previas.",
+        "characterRange": [
+          663380,
+          663432
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "james-robinson",
+        "name": "James A. Robinson",
+        "kind": "Persona",
+        "note": "14. Diez pasos hacia la contención. Coautor de The Narrow Corridor, marco citado para examinar el equilibrio entre capacidad estatal y control social.",
+        "characterRange": [
+          680906,
+          680957
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "edmund-cartwright",
+        "name": "Edmund Cartwright",
+        "kind": "Persona",
+        "note": "15. La vida después del Antropoceno. Inventor que obtuvo una patente británica de un telar mecánico en 1785, anterior a la difusión amplia de la tecnología.",
+        "characterRange": [
+          690975,
+          691019
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "luditas",
+        "name": "Luditas",
+        "kind": "Movimiento",
+        "note": "15. La vida después del Antropoceno. Trabajadores textiles movilizados en distintos contextos locales frente a cambios tecnológicos, salarios y condiciones de trabajo.",
+        "characterRange": [
+          693788,
+          693829
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "ned-ludd",
+        "name": "Ned Ludd",
+        "kind": "Personaje",
+        "note": "15. La vida después del Antropoceno. Figura mítica que dio nombre a las protestas luditas. Su función histórica está en los mensajes y en la identidad del movimiento.",
+        "characterRange": [
+          693430,
+          693455
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
       }
     ],
     "canonicalDriveReview": {
@@ -5197,6 +5340,30 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Riesgo sistémico, derechos, estancamiento y opciones de gobernanza. Los escenarios dañinos se tratan en términos de prevención, instituciones y protección de libertades."
+        },
+        {
+          "start": 543271,
+          "end": 577962,
+          "sha256": "2488b86d6f9f393850b32cfa17ed2a1afef141199af40ccaafaef30b371da816",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Regulación por riesgo, capacidad pública, coordinación, evaluación de alternativas y legitimidad. Se distingue el proyecto legislativo europeo del reglamento posterior."
+        },
+        {
+          "start": 577962,
+          "end": 688918,
+          "sha256": "240ecc600810b869bf2c922bfae142e4e4b6b0a78a2acc2d766eab262e852768",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Se recorren los diez ámbitos del capítulo. Contrastados Asilomar, el expediente de semiconductores y ejemplos de coordinación entre empresas, gobiernos y sociedad civil."
+        },
+        {
+          "start": 688918,
+          "end": 701008,
+          "sha256": "26306a416da155fa725f3c80d8467c81ac20a0f54441337a98a2531ea8063031",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Cierre del libro con el telar mecánico, las protestas luditas y los costes y beneficios de las transiciones tecnológicas. Se conserva la distinción entre historia, pronósticos y propuestas."
         }
       ]
     },
@@ -5256,6 +5423,20 @@
         "type": "Coautoría",
         "source": "https://www.journals.uchicago.edu/doi/10.1086/705716",
         "note": "Publicaron conjuntamente el estudio sobre empleo, salarios y exposición local a robots industriales."
+      },
+      {
+        "a": "paul-berg",
+        "b": "asilomar-conferencia",
+        "type": "Organización",
+        "source": "https://cmgm-new.stanford.edu/biochem/PDFs/BergHistory.pdf",
+        "note": "Paul Berg presidió el comité que organizó la conferencia de febrero de 1975."
+      },
+      {
+        "a": "daron-acemoglu",
+        "b": "james-robinson",
+        "type": "Coautoría",
+        "source": "https://www.penguinrandomhouse.com/books/555400/the-narrow-corridor-by-daron-acemoglu-and-james-a-robinson/",
+        "note": "Ambos firman The Narrow Corridor, del que el capítulo toma el concepto de Leviatán encadenado."
       }
     ]
   },

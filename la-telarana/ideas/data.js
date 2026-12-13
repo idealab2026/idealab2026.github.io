@@ -138316,6 +138316,1018 @@ window.IDEALAB_IDEAS_GRAPH = {
           "url": "https://fortune.com/article/can-we-survive-technology/"
         }
       ]
+    },
+    {
+      "id": "idea-3239",
+      "title": "La aplicación de una norma depende de capacidad institucional y técnica",
+      "statement": "La coordinación, la interpretación de casos, el personal especializado y la supervisión condicionan el efecto de una ley. El autor utiliza la regulación del transporte como comparación entre autoridades y niveles de gobierno.",
+      "domain": "Viabilidad y gobernanza",
+      "kind": "tesis",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué entidad puede interpretar, revisar y hacer cumplir la regla cuando cambian la tecnología y sus usos?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "13. La contención debe ser viable",
+          "characterRange": [
+            562370,
+            562428
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La coordinación, la interpretación de casos, el personal especializado y la supervisión condicionan el efecto de una ley. El autor utiliza la regulación del transporte como comparación entre autoridades y niveles de gobierno.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "13. La contención debe ser viable",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3240",
+      "title": "La adopción rápida de un producto puede alterar el problema que se regula",
+      "statement": "El ejemplo de Ring muestra cómo el despliegue de cámaras conectadas cambia el volumen y alcance de datos. El expediente de la FTC permite contrastar problemas concretos de privacidad en ese servicio.",
+      "domain": "Viabilidad y gobernanza",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden actualizar obligaciones y supervisar usos emergentes durante el despliegue?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "13. La contención debe ser viable",
+          "characterRange": [
+            548247,
+            548286
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ejemplo de Ring muestra cómo el despliegue de cámaras conectadas cambia el volumen y alcance de datos. El expediente de la FTC permite contrastar problemas concretos de privacidad en ese servicio.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "13. La contención debe ser viable",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Federal Trade Commission · expediente Ring",
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2023113-ring-llc"
+        }
+      ]
+    },
+    {
+      "id": "idea-3241",
+      "title": "Un índice de preparación requiere seguimiento de la ejecución efectiva",
+      "statement": "La edición inaugural del índice medía distintas capacidades y advertía de debilidades generales. El capítulo usa la experiencia de la pandemia para distinguir preparación medida, decisiones tomadas y resultados dependientes del contexto.",
+      "domain": "Viabilidad y gobernanza",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se evalúan las diferencias entre capacidad declarada, exposición y desempeño observable?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "13. La contención debe ser viable",
+          "characterRange": [
+            551756,
+            551803
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La edición inaugural del índice medía distintas capacidades y advertía de debilidades generales. El capítulo usa la experiencia de la pandemia para distinguir preparación medida, decisiones tomadas y resultados dependientes del contexto.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "13. La contención debe ser viable",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Global Health Security Index · publicación de la edición inaugural",
+          "url": "https://ghsindex.org/articles/inaugural-global-health-security-index-finds-no-country-is-prepared-for-epidemics-or-pandemics/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3242",
+      "title": "La regulación europea de IA establece obligaciones diferenciadas",
+      "statement": "El texto comenta el proyecto de 2021 desde un momento anterior a su adopción. El reglamento de 2024 mantiene un enfoque basado en riesgo, con disposiciones para sistemas de alto riesgo y para modelos de uso general que deben consultarse en la norma vigente.",
+      "domain": "Viabilidad y gobernanza",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué obligación corresponde al sistema y al uso considerado y en qué fecha resulta aplicable?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "13. La contención debe ser viable",
+          "characterRange": [
+            553652,
+            553703
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El texto comenta el proyecto de 2021 desde un momento anterior a su adopción. El reglamento de 2024 mantiene un enfoque basado en riesgo, con disposiciones para sistemas de alto riesgo y para modelos de uso general que deben consultarse en la norma vigente.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "13. La contención debe ser viable",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Parlamento Europeo · expediente 2021/0106(COD)",
+          "url": "https://oeil.europarl.europa.eu/oeil/es/procedure-file?reference=2021%2F0106%28COD%29"
+        },
+        {
+          "label": "EUR-Lex · Reglamento (UE) 2024/1689",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+        }
+      ]
+    },
+    {
+      "id": "idea-3243",
+      "title": "Los debates sectoriales pueden ocultar dependencias compartidas",
+      "statement": "Tratar cada tecnología por separado favorece el detalle de dominio. El capítulo propone sumar una visión común para detectar dependencias, prioridades de prevención y coordinación entre organismos.",
+      "domain": "Viabilidad y gobernanza",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué dependencias deben ponerse en común y cuáles requieren evaluación especializada?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "13. La contención debe ser viable",
+          "characterRange": [
+            549405,
+            549460
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Tratar cada tecnología por separado favorece el detalle de dominio. El capítulo propone sumar una visión común para detectar dependencias, prioridades de prevención y coordinación entre organismos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "13. La contención debe ser viable",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3244",
+      "title": "La capacidad de gobernar debe crecer junto con la capacidad técnica",
+      "statement": "La contención exige medidas que permitan conocer, reducir y corregir daños en diferentes ámbitos. El autor propone revisar si los recursos y facultades de supervisión avanzan a un ritmo comparable al de la adopción.",
+      "domain": "Viabilidad y gobernanza",
+      "kind": "concepto",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo pueden medirse la capacidad técnica y la capacidad de supervisión antes y después del despliegue?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "13. La contención debe ser viable",
+          "characterRange": [
+            564243,
+            564292
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La contención exige medidas que permitan conocer, reducir y corregir daños en diferentes ámbitos. El autor propone revisar si los recursos y facultades de supervisión avanzan a un ritmo comparable al de la adopción.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "13. La contención debe ser viable",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3245",
+      "title": "Contar con alternativas útiles facilita reducir la dependencia de una tecnología",
+      "statement": "El capítulo incluye los sustitutos viables entre las condiciones que facilitan actuar. Completa ese examen con alcance de uso, velocidad de adopción, posibilidad de supervisión y dificultad de sustitución.",
+      "domain": "Viabilidad y gobernanza",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué alternativa ofrece un resultado aceptable y qué costes y riesgos introduce en el ciclo de vida?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "13. La contención debe ser viable",
+          "characterRange": [
+            566916,
+            566944
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo incluye los sustitutos viables entre las condiciones que facilitan actuar. Completa ese examen con alcance de uso, velocidad de adopción, posibilidad de supervisión y dificultad de sustitución.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "13. La contención debe ser viable",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3246",
+      "title": "La gobernanza necesita medidas de riesgo que puedan compararse",
+      "statement": "La analogía climática explora el valor de indicadores aceptados que permitan seguir cambios y discutir prioridades. Para riesgos tecnológicos heterogéneos, el capítulo invita a buscar medidas con un alcance explícito.",
+      "domain": "Viabilidad y gobernanza",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué riesgos se pueden seguir con métricas compartidas y cuáles necesitan indicadores de dominio?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "13. La contención debe ser viable",
+          "characterRange": [
+            572985,
+            573011
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La analogía climática explora el valor de indicadores aceptados que permitan seguir cambios y discutir prioridades. Para riesgos tecnológicos heterogéneos, el capítulo invita a buscar medidas con un alcance explícito.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "13. La contención debe ser viable",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3247",
+      "title": "La seguridad técnica requiere inversión, formación y validación sostenidas",
+      "statement": "Suleyman propone una inversión coordinada en seguridad y bioseguridad comparable en ambición a un programa científico de gran escala. Incluye evaluación temprana, supervisión y capacidad de corregir errores.",
+      "domain": "Medidas de contención",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resultados de seguridad y qué capacidad de supervisión justificarían ese programa?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            586837,
+            586888
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman propone una inversión coordinada en seguridad y bioseguridad comparable en ambición a un programa científico de gran escala. Incluye evaluación temprana, supervisión y capacidad de corregir errores.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3248",
+      "title": "La incertidumbre sobre preferencias favorece corregir decisiones",
+      "statement": "El capítulo recurre a Stuart Russell para explorar sistemas que puedan revisar sus supuestos sobre las preferencias humanas, aceptar correcciones y mantener responsabilidad humana.",
+      "domain": "Medidas de contención",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se comprueba que las personas pueden corregir decisiones importantes y que el sistema incorpora la corrección?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            592348,
+            592394
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo recurre a Stuart Russell para explorar sistemas que puedan revisar sus supuestos sobre las preferencias humanas, aceptar correcciones y mantener responsabilidad humana.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Penguin Random House · Human Compatible, de Stuart Russell",
+          "url": "https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3249",
+      "title": "Una auditoría necesita comprobar garantías y responsabilidades",
+      "statement": "El capítulo propone revisión competente e independiente de decisiones, procedimientos y resultados, con reglas de acceso y mecanismos para informar de incidentes. Un marco voluntario como el de NIST es un ejemplo de responsabilidades organizativas documentables.",
+      "domain": "Medidas de contención",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia necesita el evaluador y cómo se comprueba la corrección de hallazgos?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            596345,
+            596396
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo propone revisión competente e independiente de decisiones, procedimientos y resultados, con reglas de acceso y mecanismos para informar de incidentes. Un marco voluntario como el de NIST es un ejemplo de responsabilidades organizativas documentables.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "NIST · publicación del marco de gestión de riesgos de IA",
+          "url": "https://www.nist.gov/news-events/news/2023/01/nist-risk-management-framework-aims-improve-trustworthiness-artificial"
+        },
+        {
+          "label": "Partnership on AI · presentación institucional",
+          "url": "https://partnershiponai.org/about/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3250",
+      "title": "Una dependencia concentrada puede crear tiempo para reforzar garantías",
+      "statement": "Los controles de comercio ilustran una limitación temporal y sujeta a adaptación. El efecto debe contrastarse con cambios de oferta y medir qué reformas y evaluaciones se completan durante ese tiempo.",
+      "domain": "Medidas de contención",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores permiten comprobar la duración del efecto, los costes y el valor del tiempo ganado?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            611282,
+            611337
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Los controles de comercio ilustran una limitación temporal y sujeta a adaptación. El efecto debe contrastarse con cambios de oferta y medir qué reformas y evaluaciones se completan durante ese tiempo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Federal Register · publicación de la regla de octubre de 2022",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2022-10-13/pdf/FR-2022-10-13.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-3251",
+      "title": "Quienes crean tecnología también definen sus condiciones de seguridad",
+      "statement": "Suleyman propone incorporar especialistas de distintas disciplinas y perspectivas críticas desde el diseño, cuando todavía se pueden revisar finalidades y criterios de despliegue.",
+      "domain": "Medidas de contención",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué personas pueden detener un lanzamiento y ante quién responden?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            624599,
+            624653
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman propone incorporar especialistas de distintas disciplinas y perspectivas críticas desde el diseño, cuando todavía se pueden revisar finalidades y criterios de despliegue.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3252",
+      "title": "El propósito público de una empresa requiere garantías de gobierno verificables",
+      "statement": "El capítulo contrasta la claridad del incentivo accionarial con estructuras que aspiran a proteger beneficios sociales y seguridad. La propuesta se puede examinar por estatutos, potestades, financiación y cumplimiento.",
+      "domain": "Medidas de contención",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se sostienen los compromisos de seguridad cuando cambian los dirigentes o la propiedad?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            630461,
+            630523
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo contrasta la claridad del incentivo accionarial con estructuras que aspiran a proteger beneficios sociales y seguridad. La propuesta se puede examinar por estatutos, potestades, financiación y cumplimiento.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3253",
+      "title": "La gobernanza tecnológica necesita capacidad pública con responsabilidad democrática",
+      "statement": "Se propone reforzar conocimiento público, regulación proporcionada, formación y capacidad de remediación. El análisis incluye el reto fiscal cuando parte del valor se desplaza del trabajo al capital.",
+      "domain": "Medidas de contención",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué competencias, garantías y financiación necesita la autoridad para que exista control público efectivo?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            638397,
+            638469
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Se propone reforzar conocimiento público, regulación proporcionada, formación y capacidad de remediación. El análisis incluye el reto fiscal cuando parte del valor se desplaza del trabajo al capital.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3254",
+      "title": "La coordinación internacional necesita compromisos, revisión y aprendizaje",
+      "statement": "El capítulo presenta alianzas como vía para compartir estándares y abordar riesgos entre jurisdicciones. El marco de la OMS y la declaración de Bletchley sirven para comparar formas publicadas de cooperación con distintos alcances.",
+      "domain": "Medidas de contención",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué información se comparte, quién comprueba el cumplimiento y qué ocurre si un compromiso no se cumple?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            654780,
+            654837
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo presenta alianzas como vía para compartir estándares y abordar riesgos entre jurisdicciones. El marco de la OMS y la declaración de Bletchley sirven para comparar formas publicadas de cooperación con distintos alcances.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OMS · marco de gobernanza para el uso responsable de las ciencias de la vida",
+          "url": "https://www.who.int/publications/i/item/9789240056107"
+        },
+        {
+          "label": "Gobierno del Reino Unido · Declaración de Bletchley",
+          "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023"
+        }
+      ]
+    },
+    {
+      "id": "idea-3255",
+      "title": "Una cultura de seguridad facilita informar y aprender de errores",
+      "statement": "El ejemplo de la aviación sitúa prácticas internas y aprendizaje colectivo junto a las mejoras técnicas. El capítulo invita a evaluar si el personal puede elevar preocupaciones y si las organizaciones comparten conclusiones útiles.",
+      "domain": "Medidas de contención",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué señales distinguen el aprendizaje continuo de un sistema de cumplimiento que desalienta informar?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            659309,
+            659368
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ejemplo de la aviación sitúa prácticas internas y aprendizaje colectivo junto a las mejoras técnicas. El capítulo invita a evaluar si el personal puede elevar preocupaciones y si las organizaciones comparten conclusiones útiles.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3256",
+      "title": "Asilomar de 1975 culminó una secuencia de deliberación científica",
+      "statement": "El capítulo empieza el relato en 1973. El contraste documental distingue la Gordon Conference y su carta de 1973, el llamamiento de un comité en 1974 y la conferencia de Asilomar de febrero de 1975.",
+      "domain": "Medidas de contención",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué efectos se pueden atribuir al compromiso voluntario, a la conferencia y a las directrices posteriores?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            662755,
+            662811
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo empieza el relato en 1973. El contraste documental distingue la Gordon Conference y su carta de 1973, el llamamiento de un comité en 1974 y la conferencia de Asilomar de febrero de 1975.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "National Research Council · cronología de la gobernanza del ADN recombinante",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK235172/"
+        },
+        {
+          "label": "Stanford · relato histórico de Paul Berg",
+          "url": "https://cmgm-new.stanford.edu/biochem/PDFs/BergHistory.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-3257",
+      "title": "La sociedad civil puede sostener la atención y participar en las reglas",
+      "statement": "El autor plantea que asociaciones y comunidades mantienen visibles los daños y las opciones cuando se disipa la atención mediática. Su participación amplía la base de quienes identifican problemas y controlan resultados.",
+      "domain": "Medidas de contención",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se incluye a quienes reciben los efectos y se sostiene su participación a lo largo del proceso?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            672240,
+            672287
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor plantea que asociaciones y comunidades mantienen visibles los daños y las opciones cuando se disipa la atención mediática. Su participación amplía la base de quienes identifican problemas y controlan resultados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3258",
+      "title": "Una capacidad estatal alta necesita contrapesos sociales activos",
+      "statement": "El capítulo toma de Acemoğlu y Robinson el Leviatán encadenado para describir un equilibrio mantenido por instituciones y ciudadanía. La contención se entiende como actividad continua con capacidad de corrección.",
+      "domain": "Medidas de contención",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué instituciones permiten a la sociedad mantener control efectivo a medida que crece el poder técnico del Estado?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            680906,
+            680957
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo toma de Acemoğlu y Robinson el Leviatán encadenado para describir un equilibrio mantenido por instituciones y ciudadanía. La contención se entiende como actividad continua con capacidad de corrección.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Penguin Random House · The Narrow Corridor, de Acemoğlu y Robinson",
+          "url": "https://www.penguinrandomhouse.com/books/555400/the-narrow-corridor-by-daron-acemoglu-and-james-a-robinson/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3259",
+      "title": "Las diez líneas de contención se apoyan unas en otras",
+      "statement": "La síntesis reúne seguridad técnica, auditoría, tiempo, responsabilidad de creadores y empresas, gobiernos, alianzas, cultura y movimientos. Evaluar las medidas en conjunto permite detectar dependencias y vacíos de responsabilidad.",
+      "domain": "Medidas de contención",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tarea queda sin responsable si se elimina una de las líneas y quién debe cubrirla?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "14. Diez pasos hacia la contención",
+          "characterRange": [
+            677578,
+            677630
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La síntesis reúne seguridad técnica, auditoría, tiempo, responsabilidad de creadores y empresas, gobiernos, alianzas, cultura y movimientos. Evaluar las medidas en conjunto permite detectar dependencias y vacíos de responsabilidad.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "14. Diez pasos hacia la contención",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3260",
+      "title": "La fecha de una patente no equivale a la difusión industrial",
+      "statement": "La patente de Cartwright de 1785 fecha un paso de la mecanización. La adopción requirió mejoras posteriores, inversiones y reorganización laboral. La secuencia permite examinar plazos y consecuencias.",
+      "domain": "Adaptación y distribución",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores permiten distinguir patente, mejora productiva y adopción en fábricas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "15. La vida después del Antropoceno",
+          "characterRange": [
+            690975,
+            691019
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La patente de Cartwright de 1785 fecha un paso de la mecanización. La adopción requirió mejoras posteriores, inversiones y reorganización laboral. La secuencia permite examinar plazos y consecuencias.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "15. La vida después del Antropoceno",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Science Museum Group · Edmund Cartwright y la patente de 1785",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp26580/edmund-cartwright"
+        }
+      ]
+    },
+    {
+      "id": "idea-3261",
+      "title": "Las demandas luditas variaron entre lugares y oficios",
+      "statement": "The National Archives identifica conflictos por reducciones salariales y por la sustitución de tareas, entre otras causas. El movimiento permite examinar quién negocia las condiciones bajo las que se adopta una tecnología.",
+      "domain": "Adaptación y distribución",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué diferencias hay entre regiones, oficios y momentos de la protesta?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "15. La vida después del Antropoceno",
+          "characterRange": [
+            693477,
+            693528
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "The National Archives identifica conflictos por reducciones salariales y por la sustitución de tareas, entre otras causas. El movimiento permite examinar quién negocia las condiciones bajo las que se adopta una tecnología.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "15. La vida después del Antropoceno",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "The National Archives · fuentes sobre las protestas luditas",
+          "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/why-did-the-luddites-protest/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3262",
+      "title": "Los costes inmediatos y beneficios posteriores de una transición recaen en grupos distintos",
+      "statement": "El capítulo pone en relación la experiencia de los trabajadores desplazados con los cambios agregados en bienestar a lo largo de generaciones. Propone medir distribución y transición al evaluar el éxito social de una tecnología.",
+      "domain": "Adaptación y distribución",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se calculan y distribuyen los costes durante la transición, incluidos empleo, salarios, salud y autonomía?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "15. La vida después del Antropoceno",
+          "characterRange": [
+            694177,
+            694205
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo pone en relación la experiencia de los trabajadores desplazados con los cambios agregados en bienestar a lo largo de generaciones. Propone medir distribución y transición al evaluar el éxito social de una tecnología.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "15. La vida después del Antropoceno",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3263",
+      "title": "El diseño tecnológico puede incorporar necesidades humanas desde el inicio",
+      "statement": "Suleyman propone valorar el diseño por la capacidad de responder a necesidades humanas y abrir participación. El cierre aplica esta regla a asistentes, servicios y nuevas formas de producción.",
+      "domain": "Adaptación y distribución",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué decisiones de diseño demuestran que las personas conservan control y que sus intereses han sido incorporados?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "15. La vida después del Antropoceno",
+          "characterRange": [
+            698997,
+            699051
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman propone valorar el diseño por la capacidad de responder a necesidades humanas y abrir participación. El cierre aplica esta regla a asistentes, servicios y nuevas formas de producción.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "15. La vida después del Antropoceno",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3264",
+      "title": "Los asistentes de IA podrían mediar una parte creciente de la vida cotidiana",
+      "statement": "El cierre imagina una expansión de los asistentes a ámbitos laborales y personales. La plausibilidad depende de su adopción, calidad, privacidad y del valor que las personas asignen a la interacción humana.",
+      "domain": "Adaptación y distribución",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué observaciones demostrarían un aumento duradero de la intermediación y cuáles serían sus efectos?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "15. La vida después del Antropoceno",
+          "characterRange": [
+            695897,
+            695941
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El cierre imagina una expansión de los asistentes a ámbitos laborales y personales. La plausibilidad depende de su adopción, calidad, privacidad y del valor que las personas asignen a la interacción humana.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "15. La vida después del Antropoceno",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3265",
+      "title": "El Antropoceno funciona en el capítulo como marco cultural",
+      "statement": "El título enmarca cambios en la agencia humana y tecnológica. La declaración estratigráfica de 2024 especifica que se rechazó la propuesta de formalizar el Antropoceno como unidad geológica.",
+      "domain": "Adaptación y distribución",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué fenómenos se analizan con el término cultural y cuáles requieren una definición estratigráfica?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "15. La vida después del Antropoceno",
+          "characterRange": [
+            688959,
+            689014
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El título enmarca cambios en la agencia humana y tecnológica. La declaración estratigráfica de 2024 especifica que se rechazó la propuesta de formalizar el Antropoceno como unidad geológica.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "15. La vida después del Antropoceno",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "International Commission on Stratigraphy · declaración conjunta sobre el Antropoceno",
+          "url": "https://quaternary.stratigraphy.org/working-groups/anthropocene"
+        }
+      ]
+    },
+    {
+      "id": "idea-3266",
+      "title": "El cierre vincula prosperidad segura con deliberación y beneficios distribuidos",
+      "statement": "El objetivo final del libro combina desarrollo, control de daños, deliberación pública y distribución amplia de resultados. La aspiración se puede evaluar por sus efectos sobre grupos concretos y a diferentes plazos.",
+      "domain": "Adaptación y distribución",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resultados de bienestar, seguridad, distribución y libertades medirían esa prosperidad?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "15. La vida después del Antropoceno",
+          "characterRange": [
+            700102,
+            700141
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El objetivo final del libro combina desarrollo, control de daños, deliberación pública y distribución amplia de resultados. La aspiración se puede evaluar por sus efectos sobre grupos concretos y a diferentes plazos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "15. La vida después del Antropoceno",
+        "exactQuote": false
+      }
     }
   ],
   "edges": [
@@ -172757,6 +173769,110 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3236",
       "to": "idea-3235"
+    },
+    {
+      "id": "r-3806",
+      "kind": "mecanismo",
+      "note": "La eficacia de una obligación depende de la capacidad administrativa de convertirla en revisión y respuesta.",
+      "evidence": [],
+      "from": "idea-3239",
+      "to": "idea-3201"
+    },
+    {
+      "id": "r-3807",
+      "kind": "consecuencia",
+      "note": "La gobernanza proporcional depende de que la capacidad pública acompañe a la expansión técnica.",
+      "evidence": [],
+      "from": "idea-3244",
+      "to": "idea-3230"
+    },
+    {
+      "id": "r-3808",
+      "kind": "objecion",
+      "note": "Una métrica previa debe validarse con resultados y decisiones observados durante la crisis.",
+      "evidence": [],
+      "from": "idea-3241",
+      "to": "idea-3246"
+    },
+    {
+      "id": "r-3809",
+      "kind": "requisito_probatorio",
+      "note": "La revisión comprueba si las garantías declaradas se observan durante el desarrollo y la operación.",
+      "evidence": [],
+      "from": "idea-3249",
+      "to": "idea-3247"
+    },
+    {
+      "id": "r-3810",
+      "kind": "mecanismo",
+      "note": "El tiempo ganado puede destinarse a formar equipos, comprobar garantías o adaptar instituciones.",
+      "evidence": [],
+      "from": "idea-3250",
+      "to": "idea-3244"
+    },
+    {
+      "id": "r-3811",
+      "kind": "consecuencia",
+      "note": "Los compromisos organizativos permiten verificar qué responsabilidades tienen los equipos que toman decisiones.",
+      "evidence": [],
+      "from": "idea-3251",
+      "to": "idea-3252"
+    },
+    {
+      "id": "r-3812",
+      "kind": "ejemplo",
+      "note": "La secuencia documenta debates, compromisos y revisión colectiva en etapas diferentes.",
+      "evidence": [],
+      "from": "idea-3256",
+      "to": "idea-3255"
+    },
+    {
+      "id": "r-3813",
+      "kind": "mecanismo",
+      "note": "La participación sostenida ayuda a ejercer el contrapeso social a la concentración de poder.",
+      "evidence": [],
+      "from": "idea-3257",
+      "to": "idea-3258"
+    },
+    {
+      "id": "r-3814",
+      "kind": "consecuencia",
+      "note": "La combinación de medidas busca contener daños graves dentro de un marco con garantías públicas.",
+      "evidence": [],
+      "from": "idea-3259",
+      "to": "idea-3230"
+    },
+    {
+      "id": "r-3815",
+      "kind": "ejemplo",
+      "note": "La diversidad de conflictos locales muestra cómo los mercados de trabajo trasladan de forma desigual los costes del cambio.",
+      "evidence": [],
+      "from": "idea-3261",
+      "to": "idea-3218"
+    },
+    {
+      "id": "r-3816",
+      "kind": "objecion",
+      "note": "Los beneficios de largo plazo informan la evaluación junto con los perjuicios inmediatos y sus responsables.",
+      "evidence": [],
+      "from": "idea-3262",
+      "to": "idea-3235"
+    },
+    {
+      "id": "r-3817",
+      "kind": "consecuencia",
+      "note": "La responsabilidad de quienes crean la tecnología se concreta al incorporar necesidades de sus usuarios al diseño.",
+      "evidence": [],
+      "from": "idea-3263",
+      "to": "idea-3251"
+    },
+    {
+      "id": "r-3818",
+      "kind": "consecuencia",
+      "note": "Los criterios de bienestar y libertad se miden junto con la prevención de daños graves.",
+      "evidence": [],
+      "from": "idea-3266",
+      "to": "idea-3230"
     }
   ],
   "sourceProgress": {
@@ -179121,6 +180237,30 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Capítulo 12. Los escenarios se registran como argumentos, las proyecciones como tales y los hechos históricos con su contraste."
+        },
+        {
+          "start": 543271,
+          "end": 577962,
+          "sha256": "2488b86d6f9f393850b32cfa17ed2a1afef141199af40ccaafaef30b371da816",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 13. La contención se registra como objetivo acumulativo y como criterio de evaluación de medidas técnicas, administrativas y sociales."
+        },
+        {
+          "start": 577962,
+          "end": 688918,
+          "sha256": "240ecc600810b869bf2c922bfae142e4e4b6b0a78a2acc2d766eab262e852768",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 14. Se revisan seguridad, auditoría, ritmo, creadores, empresas, gobiernos, alianzas, cultura, movimientos y equilibrio. Los pasajes de doble uso se analizan desde la gobernanza y la prevención."
+        },
+        {
+          "start": 688918,
+          "end": 701008,
+          "sha256": "26306a416da155fa725f3c80d8467c81ac20a0f54441337a98a2531ea8063031",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 15. El capítulo enlaza transición laboral, derechos, diseño con fines humanos y distribución democrática de los beneficios."
         }
       ]
     },

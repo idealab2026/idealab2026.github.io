@@ -208,9 +208,9 @@
    ["10. Amplificadores de la fragilidad · Transcripción con páginas intercaladas", 383440, 444968],
    ["11. El futuro de las naciones", 445003, 502035],
    ["12. El dilema", 502054, 543271],
-   ["13. La contención debe ser viable", 543310, 577962],
-   ["14. Diez pasos hacia la contención", 578002, 688918],
-   ["15. La vida después del Antropoceno", 688959, 701008]
+   ["13. La contención debe ser viable · Transcripción con pasajes intercalados", 543310, 577962],
+   ["14. Diez pasos hacia la contención · Transcripción con páginas intercaladas", 578002, 688918],
+   ["15. La vida después del Antropoceno · Transcripción con pasajes intercalados", 688959, 701008]
   ]},
   "psicologia-dinero": {sha256: "536343c42199a53b24f8d244f12275d2c51a44e979424dc1bccb70f5e8ec2663", sections: [
    ["1. Nadie está loco", 22, 21889],

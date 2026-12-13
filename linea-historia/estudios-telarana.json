@@ -23618,6 +23618,249 @@
         "bookSourceId": "libro-la-ola-que-viene",
         "methodologicalLimits": "La fecha corresponde al accidente. Las estimaciones de impacto a largo plazo requieren distinguir población, periodo y fuente."
       }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-propuesta-ia-europea",
+      "y": 2021.3013698630136,
+      "t": "La Comisión Europea publica su propuesta de Reglamento de Inteligencia Artificial",
+      "c": "Acontecimientos",
+      "d": "La Comisión Europea presentó en abril de 2021 una propuesta de normas armonizadas para la inteligencia artificial. Es la etapa del expediente legislativo que discute el capítulo, antes de la adopción del reglamento.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2021-04-21",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Parlamento Europeo · expediente 2021/0106(COD)",
+          "url": "https://oeil.europarl.europa.eu/oeil/es/procedure-file?reference=2021%2F0106%28COD%29"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-reglamento-inteligencia-artificial"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El evento fecha la publicación de la propuesta inicial y se distingue de la adopción y la entrada en vigor del Reglamento (UE) 2024/1689."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-ftc-abre-caso-ring",
+      "y": 2023.4109589041095,
+      "t": "La FTC presenta su demanda sobre la privacidad de clientes de Ring",
+      "c": "Acontecimientos",
+      "d": "La Comisión Federal de Comercio de Estados Unidos presentó una demanda contra Ring por cuestiones de privacidad y protección de vídeos de clientes. El expediente público documenta la demanda y el acuerdo posterior.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2023-05-31",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Federal Trade Commission · expediente Ring",
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2023113-ring-llc"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-ring",
+          "libro-la-ola-que-viene-federal-trade-commission"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la presentación de las alegaciones. Se fecha el acto procesal sin extender la conclusión más allá de lo que documentan el expediente y sus resoluciones."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-conferencia-asilomar",
+      "y": 1975.0849315068492,
+      "t": "La conferencia de Asilomar debate la seguridad del ADN recombinante",
+      "c": "Acontecimientos",
+      "d": "La conferencia de febrero de 1975 reunió a investigadores y otros participantes en California para deliberar sobre evaluación de riesgos y responsabilidad en la investigación biológica.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1975-02",
+        "datePrecision": "mes",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "National Research Council · cronología de la gobernanza del ADN recombinante",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK235172/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-asilomar-conferencia",
+          "libro-la-ola-que-viene-paul-berg"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El evento fecha la reunión y se distingue de las deliberaciones de 1973, del llamamiento de 1974 y de las directrices institucionales posteriores."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-oms-gobernanza-ciencias-vida",
+      "y": 2022.6986301369864,
+      "t": "La OMS publica su marco para el uso responsable de las ciencias de la vida",
+      "c": "Acontecimientos",
+      "d": "La OMS difundió un marco global sobre valores, responsabilidades y prevención de riesgos en la investigación de doble uso. Proporciona un contraste institucional para la cooperación que el capítulo propone.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2022-09-13",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "OMS · marco de gobernanza para el uso responsable de las ciencias de la vida",
+          "url": "https://www.who.int/publications/i/item/9789240056107"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la publicación de una guía. Su aplicación exige decisiones y medidas por parte de distintas instituciones."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-bis-regla-semiconductores",
+      "y": 2022.7808219178082,
+      "t": "El Federal Register publica las restricciones estadounidenses sobre tecnología avanzada de semiconductores",
+      "c": "Acontecimientos",
+      "d": "El diario oficial estadounidense publicó la regla de la Oficina de Industria y Seguridad sobre determinados equipos de fabricación y circuitos de computación avanzada en octubre de 2022. El capítulo analiza estas dependencias especializadas como una forma de ganar tiempo.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2022-10-13",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Federal Register · publicación de la regla de octubre de 2022",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2022-10-13/pdf/FR-2022-10-13.pdf"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-bis"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la publicación oficial. Algunas disposiciones comenzaron a aplicarse el 7 de octubre y otras tuvieron fechas diferentes."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-nist-marco-riesgos-ia",
+      "y": 2023.0684931506848,
+      "t": "NIST publica su marco de gestión de riesgos de inteligencia artificial",
+      "c": "Acontecimientos",
+      "d": "El Instituto Nacional de Estándares y Tecnología de Estados Unidos presentó un marco voluntario para integrar la gestión de riesgos en el diseño, desarrollo, despliegue y uso de sistemas de IA.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2023-01-26",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "NIST · publicación del marco de gestión de riesgos de IA",
+          "url": "https://www.nist.gov/news-events/news/2023/01/nist-risk-management-framework-aims-improve-trustworthiness-artificial"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la publicación de la versión 1.0 y se distingue de la adopción efectiva y de la conformidad de sistemas concretos."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-declaracion-bletchley",
+      "y": 2023.8328767123287,
+      "t": "Gobiernos participantes publican la Declaración de Bletchley sobre seguridad de la IA",
+      "c": "Acontecimientos",
+      "d": "Los gobiernos participantes en la cumbre de Bletchley publicaron una declaración conjunta que reconoce riesgos de la IA avanzada y propone cooperación y evaluación. El documento sirve de contraste a la propuesta de alianzas.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2023-11-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Gobierno del Reino Unido · Declaración de Bletchley",
+          "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El evento fecha la publicación de la declaración. Sus compromisos y alcance se leen en el texto y deben distinguirse de un tratado vinculante."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-cartwright-patente-telar",
+      "y": 1785,
+      "t": "Edmund Cartwright obtiene una patente para un telar mecánico",
+      "c": "Acontecimientos",
+      "d": "El inventor británico Edmund Cartwright obtuvo en 1785 una patente para un telar mecánico. La mecanización textil se difundió después, y el capítulo usa ese desfase para describir los cambios en el trabajo.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1785",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Science Museum Group · Edmund Cartwright y la patente de 1785",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp26580/edmund-cartwright"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-edmund-cartwright"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la patente. La puesta en producción y la difusión amplia de telares mecanizados ocurrieron en momentos distintos."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-comienzo-protestas-luditas",
+      "y": 1811,
+      "t": "Comienzan las protestas luditas de Nottinghamshire",
+      "c": "Acontecimientos",
+      "d": "The National Archives sitúa en Nottinghamshire en 1811 los primeros disturbios del movimiento y documenta su posterior difusión. Los conflictos variaron según el lugar, el oficio y las condiciones de trabajo.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1811",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "The National Archives · fuentes sobre las protestas luditas",
+          "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/why-did-the-luddites-protest/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-luditas",
+          "libro-la-ola-que-viene-ned-ludd"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El evento usa precisión anual. Los documentos distinguen la figura mítica de Ned Ludd de los participantes históricos."
+      }
     }
   ]
 }
