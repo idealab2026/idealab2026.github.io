@@ -21703,6 +21703,281 @@
         "bookSourceId": "libro-libertad-igualdad",
         "methodologicalLimits": "La fecha corresponde a la adopción del reglamento. La inversión efectivamente movilizada es una medición distinta."
       }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-publicacion-krueger-rentas",
+      "y": 1974,
+      "t": "Anne Krueger publica su estudio sobre la búsqueda de rentas",
+      "c": "Acontecimientos",
+      "d": "The American Economic Review publicó el trabajo de Anne O. Krueger sobre la competencia por rentas creadas por restricciones económicas. Lacalle lo utiliza en su discusión sobre empresas y reguladores.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1974",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "American Economic Review · Anne Krueger, The Political Economy of the Rent-Seeking Society",
+          "url": "https://ideas.repec.org/a/aea/aecrev/v64y1974i3p291-303.html"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-anne-krueger"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El año corresponde a la publicación del estudio. Los efectos de una barrera concreta requieren un análisis específico."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-fed-anuncio-compras-2008",
+      "y": 2008.8989071038252,
+      "t": "La Reserva Federal anuncia compras de deuda de agencias y valores hipotecarios",
+      "c": "Acontecimientos",
+      "d": "La Reserva Federal anunció compras de obligaciones de entidades vinculadas al mercado hipotecario y de valores respaldados por hipotecas. El comunicado especificó qué obligaciones y valores eran elegibles.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2008-11-25",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Reserva Federal · Anuncio del programa de compras de noviembre de 2008",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081125b.htm"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-reserva-federal"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha el anuncio del programa. Los volúmenes ejecutados y sus efectos se observan en otros registros."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-discurso-xi-davos-2017",
+      "y": 2017.0438356164384,
+      "t": "Xi Jinping interviene en la apertura del Foro de Davos",
+      "c": "Acontecimientos",
+      "d": "El presidente chino pronunció un discurso sobre la globalización económica en la sesión de apertura de Davos. El foro publicó la transcripción e identificó la fecha y el orador.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-01-17",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Foro Económico Mundial · Discurso de Xi Jinping en Davos",
+          "url": "https://www.weforum.org/stories/2017/01/full-text-of-xi-jinping-keynote-at-the-world-economic-forum/"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-xi-jinping",
+          "libro-libertad-igualdad-foro-economico-mundial"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito documenta el discurso. La aplicación de políticas comerciales requiere contrastar decisiones y datos posteriores."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-inicio-aranceles-china-seccion-301",
+      "y": 2018.509589041096,
+      "t": "Entran en vigor los primeros aranceles de la sección 301 a bienes de China",
+      "c": "Acontecimientos",
+      "d": "Estados Unidos comenzó a aplicar un arancel adicional del 25 % a 818 líneas arancelarias de productos chinos. El representante comercial publicó también el procedimiento de exclusión.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2018-07-06",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "USTR · Aplicación de los primeros aranceles de la sección 301 a bienes de China",
+          "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/july/ustr-releases-product-exclusion"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-estados-unidos",
+          "libro-libertad-igualdad-china"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde al primer tramo aplicado. Los efectos sobre distintos sectores se estudian con fuentes de evaluación independientes."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-firma-fase-uno-eeuu-china",
+      "y": 2020.0382513661202,
+      "t": "Estados Unidos y China firman el acuerdo comercial de Fase Uno",
+      "c": "Acontecimientos",
+      "d": "Estados Unidos y China firmaron un acuerdo tras las negociaciones comerciales de 2019. El texto incluyó compromisos sobre tecnología, propiedad intelectual, comercio y servicios financieros.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2020-01-15",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "USTR · Acuerdo comercial de Fase Uno entre Estados Unidos y China",
+          "url": "https://ustr.gov/phase-one"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-estados-unidos",
+          "libro-libertad-igualdad-china"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fija la fecha de firma. La aplicación de compromisos requiere cotejar sus disposiciones y resultados posteriores."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-ley-sucesiones-donaciones-1987",
+      "y": 1987.964383561644,
+      "t": "Publicación de la Ley del Impuesto sobre Sucesiones y Donaciones de 1987",
+      "c": "Acontecimientos",
+      "d": "El BOE publicó la Ley 29/1987, que ordenó el Impuesto sobre Sucesiones y Donaciones. La norma reguló las adquisiciones gravadas, la base y los elementos del cálculo.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1987-12-19",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "BOE · Ley 29/1987 del Impuesto sobre Sucesiones y Donaciones",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-28141"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-impuesto-sucesiones-espana"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha el texto original. Las reformas posteriores y las normas territoriales determinan su aplicación a casos concretos."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-reforma-fiscal-eeuu-2017",
+      "y": 2017.972602739726,
+      "t": "Aprobación de la reforma fiscal federal estadounidense de 2017",
+      "c": "Acontecimientos",
+      "d": "Se aprobó la Ley Pública 115-97. Entre sus disposiciones se incluyeron cambios en la tributación empresarial internacional, estudiados después por la Reserva Federal al analizar la repatriación de beneficios.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-12-22",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "GovInfo · Ley federal 115-97, reforma fiscal de 2017",
+          "url": "https://www.govinfo.gov/app/details/PLAW-115publ97"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-estados-unidos"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde a la aprobación. Los flujos de repatriación y los efectos sobre inversión se observan en estudios posteriores."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-ley-treuhand-rda",
+      "y": 1990.4575342465753,
+      "t": "La Cámara Popular de la RDA aprueba la Ley de la Treuhand",
+      "c": "Acontecimientos",
+      "d": "La Cámara Popular aprobó la norma de privatización y reorganización del antiguo patrimonio estatal. La ley entró en vigor el 1 de julio de 1990 y redefinió el mandato de la Treuhandanstalt.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1990-06-17",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Gobierno federal alemán · Aprobación de la Ley de la Treuhand de 1990",
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/volkskammer-verabschiedet-treuhandgesetz-406354"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-rda",
+          "libro-libertad-igualdad-treuhandanstalt"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha la aprobación de la ley. Los resultados de la privatización se evalúan por separado."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-eleccion-escolar-suecia-1992",
+      "y": 1992,
+      "t": "Reforma sueca de elección escolar y financiación de centros independientes",
+      "c": "Acontecimientos",
+      "d": "Suecia modificó la financiación de los centros independientes y abrió la elección entre escuelas municipales e independientes con fondos públicos. La OCDE sitúa ambas medidas en 1992.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1992",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "OCDE · Descentralización y elección escolar en Suecia",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-sweden-2019_c510039b-en/full-report/component-5.html"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-suecia"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha la reforma. Sus efectos educativos y distributivos requieren examinar datos por periodo, alumno y centro."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-incorporacion-grecia-zona-euro",
+      "y": 2001.0,
+      "t": "Grecia se incorpora a la zona del euro",
+      "c": "Acontecimientos",
+      "d": "Grecia adoptó el euro el 1 de enero de 2001 y se convirtió en el duodécimo miembro de la zona monetaria. El Banco de Grecia pasó a formar parte del Eurosistema.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2001-01-01",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "BCE · Incorporación de Grecia a la zona del euro",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2001/html/pr010102.en.html"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-grecia",
+          "libro-libertad-igualdad-bce"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde a la incorporación monetaria. Los billetes y monedas entraron en circulación en 2002."
+      }
     }
   ]
 }

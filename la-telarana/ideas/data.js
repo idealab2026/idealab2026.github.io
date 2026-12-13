@@ -128826,6 +128826,1180 @@ window.IDEALAB_IDEAS_GRAPH = {
           "url": "https://www.govinfo.gov/app/details/GPO-FCIC"
         }
       ]
+    },
+    {
+      "id": "idea-2973",
+      "title": "Las comparaciones del modelo nórdico requieren perfiles y medidas fiscales equivalentes",
+      "statement": "El capítulo reúne tipos marginales, cuña laboral, IVA y aportaciones a servicios. Una comparación reproducible exige conservar el año, el salario, el tipo de hogar y la base de cada medida, además del alcance de las prestaciones.",
+      "domain": "Incentivos, territorio y creación de dinero",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambia el resultado al estudiar hogares equivalentes y sumar las prestaciones monetarias y los servicios que reciben?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "5. Las soluciones mágicas no funcionan",
+          "characterRange": [
+            140915,
+            140961
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo reúne tipos marginales, cuña laboral, IVA y aportaciones a servicios. Una comparación reproducible exige conservar el año, el salario, el tipo de hogar y la base de cada medida, además del alcance de las prestaciones.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "5. Las soluciones mágicas no funcionan",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Definición y serie de la cuña fiscal",
+          "url": "https://www.oecd.org/en/data/indicators/tax-wedge.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2974",
+      "title": "El gasto coreano en I+D permite distinguir quién financia y quién ejecuta",
+      "statement": "La revisión de la OCDE separa sectores de ejecución y fuentes de financiación. El protagonismo empresarial en una de esas medidas se debe interpretar junto a la otra, al periodo y al gasto total del país.",
+      "domain": "Incentivos, territorio y creación de dinero",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la investigación ejecutada por empresas se financia con fondos propios, ayudas u otras aportaciones?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "5. Las soluciones mágicas no funcionan",
+          "characterRange": [
+            148051,
+            148118
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La revisión de la OCDE separa sectores de ejecución y fuentes de financiación. El protagonismo empresarial en una de esas medidas se debe interpretar junto a la otra, al periodo y al gasto total del país.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "5. Las soluciones mágicas no funcionan",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Revisión de la política de innovación de Corea, composición de la I+D",
+          "url": "https://www.oecd.org/en/publications/oecd-reviews-of-innovation-policy-korea-2023_bdcf9685-en/full-report/component-5.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2975",
+      "title": "Las restricciones de acceso pueden generar competencia por obtener rentas",
+      "statement": "Krueger analiza las rentas asociadas a restricciones como licencias de importación y los recursos empleados en conseguirlas. Lacalle usa el marco para discutir la dependencia de decisiones regulatorias.",
+      "domain": "Incentivos, territorio y creación de dinero",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué barrera o privilegio crea la renta y qué costes supone competir por acceder a ella?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "5. Las soluciones mágicas no funcionan",
+          "characterRange": [
+            160749,
+            160795
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Krueger analiza las rentas asociadas a restricciones como licencias de importación y los recursos empleados en conseguirlas. Lacalle usa el marco para discutir la dependencia de decisiones regulatorias.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "5. Las soluciones mágicas no funcionan",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "American Economic Review · Anne Krueger, The Political Economy of the Rent-Seeking Society",
+          "url": "https://ideas.repec.org/a/aea/aecrev/v64y1974i3p291-303.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2976",
+      "title": "La concentración de un mercado requiere identificar sus barreras de entrada",
+      "statement": "El capítulo atribuye el monopolio a restricciones gubernamentales. Para contrastar esa hipótesis en un mercado se pueden examinar barreras legales junto con escala, costes hundidos, control de insumos y efectos de red.",
+      "domain": "Incentivos, territorio y creación de dinero",
+      "kind": "objecion",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia permite distinguir un privilegio regulatorio de otras fuentes de poder de mercado en un caso concreto?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "5. Las soluciones mágicas no funcionan",
+          "characterRange": [
+            161136,
+            161193
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo atribuye el monopolio a restricciones gubernamentales. Para contrastar esa hipótesis en un mercado se pueden examinar barreras legales junto con escala, costes hundidos, control de insumos y efectos de red.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "5. Las soluciones mágicas no funcionan",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2977",
+      "title": "Los bancos crean depósitos al conceder préstamos bajo restricciones financieras",
+      "statement": "El Banco de Inglaterra explica cómo el préstamo y el depósito se registran simultáneamente. El acceso a financiación, la regulación y el riesgo limitan el proceso. El capítulo compara este mecanismo con la financiación directa de gasto público.",
+      "domain": "Incentivos, territorio y creación de dinero",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué métricas de balance distinguen creación de depósitos, reservas y crédito en un episodio?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "5. Las soluciones mágicas no funcionan",
+          "characterRange": [
+            178987,
+            179047
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El Banco de Inglaterra explica cómo el préstamo y el depósito se registran simultáneamente. El acceso a financiación, la regulación y el riesgo limitan el proceso. El capítulo compara este mecanismo con la financiación directa de gasto público.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "5. Las soluciones mágicas no funcionan",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Banco de Inglaterra · Money Creation in the Modern Economy",
+          "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+        }
+      ]
+    },
+    {
+      "id": "idea-2978",
+      "title": "El estudio de la expansión cuantitativa distingue varios canales de transmisión",
+      "statement": "La evaluación del Banco de Inglaterra identifica señales sobre los tipos futuros, liquidez y reasignación de carteras. Los efectos sobre rendimientos financieros, crédito, gasto, producción e inflación requieren mediciones separadas.",
+      "domain": "Incentivos, territorio y creación de dinero",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la respuesta en cada episodio se observa en los rendimientos, el volumen de crédito y la actividad económica?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "5. Las soluciones mágicas no funcionan",
+          "characterRange": [
+            168147,
+            168212
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La evaluación del Banco de Inglaterra identifica señales sobre los tipos futuros, liquidez y reasignación de carteras. Los efectos sobre rendimientos financieros, crédito, gasto, producción e inflación requieren mediciones separadas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "5. Las soluciones mágicas no funcionan",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Banco de Inglaterra · Evaluación de su programa de expansión cuantitativa",
+          "url": "https://www.bankofengland.co.uk/independent-evaluation-office/ieo-report-january-2021/ieo-evaluation-of-the-bank-of-englands-approach-to-quantitative-easing"
+        },
+        {
+          "label": "Reserva Federal · Anuncio del programa de compras de noviembre de 2008",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081125b.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2979",
+      "title": "Hay impagos contractuales documentados de deuda soberana en moneda local",
+      "statement": "El capítulo cita casos históricos recopilados por David Beers. La actualización conjunta del Banco de Canadá y del Banco de Inglaterra identifica 32 soberanos con impagos en moneda local entre 1960 y 2019. La cifra depende de la definición, la cobertura y el corte.",
+      "domain": "Incentivos, territorio y creación de dinero",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué episodios consisten en incumplimiento, cambio de condiciones o pérdida de poder adquisitivo, y cómo se los clasifica?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "5. Las soluciones mágicas no funcionan",
+          "characterRange": [
+            180548,
+            180616
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo cita casos históricos recopilados por David Beers. La actualización conjunta del Banco de Canadá y del Banco de Inglaterra identifica 32 soberanos con impagos en moneda local entre 1960 y 2019. La cifra depende de la definición, la cobertura y el corte.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "5. Las soluciones mágicas no funcionan",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Banco de Canadá y Banco de Inglaterra · Base de impagos en moneda local",
+          "url": "https://www.bankofcanada.ca/wp-content/uploads/2020/06/BoC-BoE-Sovereign-Default-Database-Local-Currency-Default-Frequency.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2980",
+      "title": "El estudio de la inflación requiere observar dinero, producción, precios y expectativas",
+      "statement": "Lacalle enfatiza el papel de la creación de dinero y su distribución inicial. Las comparaciones entre economías requieren identificar de qué agregado monetario se habla y medir también producción, crédito, costes y régimen cambiario.",
+      "domain": "Incentivos, territorio y creación de dinero",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué datos permiten separar la contribución de la financiación fiscal, los costes de oferta y los movimientos del tipo de cambio?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "5. Las soluciones mágicas no funcionan",
+          "characterRange": [
+            188831,
+            188885
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle enfatiza el papel de la creación de dinero y su distribución inicial. Las comparaciones entre economías requieren identificar de qué agregado monetario se habla y medir también producción, crédito, costes y régimen cambiario.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "5. Las soluciones mágicas no funcionan",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Banco de Inglaterra · Money Creation in the Modern Economy",
+          "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+        }
+      ]
+    },
+    {
+      "id": "idea-2981",
+      "title": "La OCDE identifica a China como socio clave",
+      "statement": "El capítulo agrupa a China y Francia con una formulación que sugiere la misma condición institucional. La OCDE sitúa a China entre sus socios clave desde 2007. Esa condición permite cooperar y se distingue de la membresía.",
+      "domain": "Comercio, deuda soberana y riqueza",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué obligaciones y formas de participación corresponden a un socio clave frente a los miembros de la OCDE?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "6. Proteccionismo, una falsa protección que nos perjudica más",
+          "characterRange": [
+            191442,
+            191481
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo agrupa a China y Francia con una formulación que sugiere la misma condición institucional. La OCDE sitúa a China entre sus socios clave desde 2007. Esa condición permite cooperar y se distingue de la membresía.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "6. Proteccionismo, una falsa protección que nos perjudica más",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Relación institucional con China",
+          "url": "https://www.oecd.org/en/countries/china-people-s-republic-of.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2982",
+      "title": "Xi Jinping pronunció el discurso de apertura de Davos de 2017",
+      "statement": "El capítulo se refiere al primer ministro chino al comentar el discurso sobre globalización. El registro del foro identifica al presidente Xi Jinping como orador el 17 de enero de 2017.",
+      "domain": "Comercio, deuda soberana y riqueza",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué compromisos aparecen en el discurso y qué instrumentos posteriores permiten comprobar su aplicación?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "6. Proteccionismo, una falsa protección que nos perjudica más",
+          "characterRange": [
+            191998,
+            192056
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo se refiere al primer ministro chino al comentar el discurso sobre globalización. El registro del foro identifica al presidente Xi Jinping como orador el 17 de enero de 2017.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "6. Proteccionismo, una falsa protección que nos perjudica más",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Foro Económico Mundial · Discurso de Xi Jinping en Davos",
+          "url": "https://www.weforum.org/stories/2017/01/full-text-of-xi-jinping-keynote-at-the-world-economic-forum/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2983",
+      "title": "La balanza con China citada en el capítulo se refiere al comercio de bienes",
+      "statement": "La serie de Census Bureau registra para 2018 aproximadamente 539.000 millones de dólares de importaciones y 120.000 millones de exportaciones tras el redondeo del libro. Los flujos brutos requieren otras fuentes para distribuir el valor añadido entre países y empresas.",
+      "domain": "Comercio, deuda soberana y riqueza",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte del valor de los bienes exportados corresponde a insumos, propiedad intelectual o servicios de otros países?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "6. Proteccionismo, una falsa protección que nos perjudica más",
+          "characterRange": [
+            194148,
+            194200
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La serie de Census Bureau registra para 2018 aproximadamente 539.000 millones de dólares de importaciones y 120.000 millones de exportaciones tras el redondeo del libro. Los flujos brutos requieren otras fuentes para distribuir el valor añadido entre países y empresas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "6. Proteccionismo, una falsa protección que nos perjudica más",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Census Bureau · Comercio estadounidense de bienes con China, serie de 2018",
+          "url": "https://www.census.gov/foreign-trade/balance/c5700.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2984",
+      "title": "El efecto de los aranceles combina precios, importaciones y producción",
+      "statement": "La evaluación de la USITC estima que los importadores estadounidenses soportaron casi todo el coste de los aranceles de las secciones 232 y 301 entre 2018 y 2021. También registra aumentos de producción en algunos sectores protegidos y costes en industrias usuarias.",
+      "domain": "Comercio, deuda soberana y riqueza",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo varían los efectos entre importadores, productores protegidos, empresas que compran insumos sujetos a arancel y consumidores?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "6. Proteccionismo, una falsa protección que nos perjudica más",
+          "characterRange": [
+            197517,
+            197581
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La evaluación de la USITC estima que los importadores estadounidenses soportaron casi todo el coste de los aranceles de las secciones 232 y 301 entre 2018 y 2021. También registra aumentos de producción en algunos sectores protegidos y costes en industrias usuarias.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "6. Proteccionismo, una falsa protección que nos perjudica más",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "USITC · Evaluación de los aranceles de las secciones 232 y 301, 2018–2021",
+          "url": "https://www.usitc.gov/press_room/news_release/2023/er0315_63679.htm"
+        },
+        {
+          "label": "USTR · Aplicación de los primeros aranceles de la sección 301 a bienes de China",
+          "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/july/ustr-releases-product-exclusion"
+        }
+      ]
+    },
+    {
+      "id": "idea-2985",
+      "title": "El estudio de Borensztein y Panizza estima costes de impago que varían según el episodio",
+      "statement": "El trabajo citado distingue efectos sobre crédito, comercio, reputación y actividad. Señala que algunos efectos sobre el crecimiento y las primas de riesgo parecen de corta duración y dependen de las características del impago.",
+      "domain": "Comercio, deuda soberana y riqueza",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden separar las consecuencias del impago de los problemas que ya afectaban a la economía antes de que ocurriera?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "6. Proteccionismo, una falsa protección que nos perjudica más",
+          "characterRange": [
+            205368,
+            205407
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El trabajo citado distingue efectos sobre crédito, comercio, reputación y actividad. Señala que algunos efectos sobre el crecimiento y las primas de riesgo parecen de corta duración y dependen de las características del impago.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "6. Proteccionismo, una falsa protección que nos perjudica más",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "FMI · Borensztein y Panizza, The Costs of Sovereign Default",
+          "url": "https://www.elibrary.imf.org/view/journals/024/2009/004/article-A001-en.xml"
+        }
+      ]
+    },
+    {
+      "id": "idea-2986",
+      "title": "Piketty presenta el diferencial entre rentabilidad y crecimiento como un factor de la desigualdad",
+      "statement": "El capítulo caracteriza la acumulación como automática e independiente de otros factores. En su respuesta de 2015, Piketty distingue el papel del diferencial en la desigualdad patrimonial de las fuerzas que afectan a los ingresos laborales y subraya el papel de las instituciones y las políticas.",
+      "domain": "Comercio, deuda soberana y riqueza",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué datos permiten evaluar por separado patrimonio, ingresos laborales, herencias y el diferencial entre rentabilidad y crecimiento?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "6. Proteccionismo, una falsa protección que nos perjudica más",
+          "characterRange": [
+            209959,
+            210031
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo caracteriza la acumulación como automática e independiente de otros factores. En su respuesta de 2015, Piketty distingue el papel del diferencial en la desigualdad patrimonial de las fuerzas que afectan a los ingresos laborales y subraya el papel de las instituciones y las políticas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "6. Proteccionismo, una falsa protección que nos perjudica más",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "American Economic Review · Thomas Piketty, About Capital in the Twenty-First Century",
+          "url": "https://pubs.aeaweb.org/doi/abs/10.1257/aer.p20151060"
+        }
+      ]
+    },
+    {
+      "id": "idea-2987",
+      "title": "La valoración del patrimonio y la liquidez inmediata son magnitudes distintas",
+      "statement": "Lacalle plantea que el precio observado de una acción puede diferir del importe realizable al vender una participación grande. Al estimar capacidad de pago se deben identificar deuda, mercado, horizonte y reglas de valoración del activo.",
+      "domain": "Comercio, deuda soberana y riqueza",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué métodos permiten estimar el valor de participaciones poco líquidas y en qué escenarios cambia su importe realizable?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "6. Proteccionismo, una falsa protección que nos perjudica más",
+          "characterRange": [
+            214424,
+            214488
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle plantea que el precio observado de una acción puede diferir del importe realizable al vender una participación grande. Al estimar capacidad de pago se deben identificar deuda, mercado, horizonte y reglas de valoración del activo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "6. Proteccionismo, una falsa protección que nos perjudica más",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · The Role and Design of Net Wealth Taxes in the OECD",
+          "url": "https://www.oecd.org/en/publications/the-role-and-design-of-net-wealth-taxes-in-the-oecd_9789264290303-en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2988",
+      "title": "El recuento de la OCDE se refiere a impuestos recurrentes sobre el patrimonio neto",
+      "statement": "El informe constata un descenso de doce países en 1990 a cuatro en 2017 para esta figura específica. Los impuestos sobre transmisiones, ganancias de capital e inmuebles figuran en categorías relacionadas pero diferentes.",
+      "domain": "Comercio, deuda soberana y riqueza",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambian la recaudación y los incentivos al comparar bases, exenciones y mecanismos de valoración entre países?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "6. Proteccionismo, una falsa protección que nos perjudica más",
+          "characterRange": [
+            224200,
+            224227
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El informe constata un descenso de doce países en 1990 a cuatro en 2017 para esta figura específica. Los impuestos sobre transmisiones, ganancias de capital e inmuebles figuran en categorías relacionadas pero diferentes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "6. Proteccionismo, una falsa protección que nos perjudica más",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · The Role and Design of Net Wealth Taxes in the OECD",
+          "url": "https://www.oecd.org/en/publications/the-role-and-design-of-net-wealth-taxes-in-the-oecd_9789264290303-en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2989",
+      "title": "La salida de una prestación requiere conocer el motivo y la situación posterior",
+      "statement": "Lacalle propone observar cuántas personas dejan de percibir ayudas. Para interpretar esa salida conviene distinguir inserción laboral, cambios de elegibilidad, interrupción administrativa y pérdida de cobertura.",
+      "domain": "Tributación, gasto público e inversión responsable",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué saben los registros sobre empleo, renta y retorno a la prestación después de una salida?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "7. La solución es el capitalismo social, no la igualdad",
+          "characterRange": [
+            229327,
+            229388
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle propone observar cuántas personas dejan de percibir ayudas. Para interpretar esa salida conviene distinguir inserción laboral, cambios de elegibilidad, interrupción administrativa y pérdida de cobertura.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "7. La solución es el capitalismo social, no la igualdad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Luxembourg Income Study · Korpi y Palme, The Paradox of Redistribution and Strategies of Equality",
+          "url": "https://ideas.repec.org/p/lis/liswps/174.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2990",
+      "title": "La reforma de 2017 alteró el tratamiento de los beneficios mantenidos en el exterior",
+      "statement": "Una nota de la Reserva Federal registra 777.000 millones de dólares repatriados en 2018 según balanza de pagos. La cifra mide flujos y el estudio examina por separado recompra de acciones e inversión tras el cambio fiscal.",
+      "domain": "Tributación, gasto público e inversión responsable",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la repatriación se tradujo en flujos hacia accionistas, inversión real o cambios de financiación?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "7. La solución es el capitalismo social, no la igualdad",
+          "characterRange": [
+            236847,
+            236898
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Una nota de la Reserva Federal registra 777.000 millones de dólares repatriados en 2018 según balanza de pagos. La cifra mide flujos y el estudio examina por separado recompra de acciones e inversión tras el cambio fiscal.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "7. La solución es el capitalismo social, no la igualdad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "GovInfo · Ley federal 115-97, reforma fiscal de 2017",
+          "url": "https://www.govinfo.gov/app/details/PLAW-115publ97"
+        },
+        {
+          "label": "Reserva Federal · Repatriación de beneficios de empresas estadounidenses en 2018",
+          "url": "https://www.federalreserve.gov/econres/notes/feds-notes/us-corporations-repatriation-of-offshore-profits-20190806.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2991",
+      "title": "La tarifa estatal de sucesiones es un componente del cálculo de la cuota",
+      "statement": "El capítulo compara tipos máximos. La ley española distingue base liquidable, tarifa y coeficientes vinculados al parentesco y al patrimonio preexistente. También importa la normativa autonómica aplicable en cada circunstancia.",
+      "domain": "Tributación, gasto público e inversión responsable",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué carga resulta al comparar herencias equivalentes con las reducciones, tarifas y bonificaciones aplicables?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "7. La solución es el capitalismo social, no la igualdad",
+          "characterRange": [
+            239941,
+            239999
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo compara tipos máximos. La ley española distingue base liquidable, tarifa y coeficientes vinculados al parentesco y al patrimonio preexistente. También importa la normativa autonómica aplicable en cada circunstancia.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "7. La solución es el capitalismo social, no la igualdad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "BOE · Texto consolidado de la Ley 29/1987",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-28141"
+        }
+      ]
+    },
+    {
+      "id": "idea-2992",
+      "title": "Francia reemplazó el ISF por un impuesto sobre el patrimonio inmobiliario en 2018",
+      "statement": "La fuente presenta la medida como eliminación del impuesto sobre el patrimonio en 2019. El servicio público francés sitúa en 2018 la transición del ISF al IFI, cuyo ámbito se limita al patrimonio inmobiliario.",
+      "domain": "Tributación, gasto público e inversión responsable",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué activos quedaron comprendidos en el nuevo impuesto y cómo se compara su base con la de otros países?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "7. La solución es el capitalismo social, no la igualdad",
+          "characterRange": [
+            243205,
+            243274
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La fuente presenta la medida como eliminación del impuesto sobre el patrimonio en 2019. El servicio público francés sitúa en 2018 la transición del ISF al IFI, cuyo ámbito se limita al patrimonio inmobiliario.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "7. La solución es el capitalismo social, no la igualdad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Servicio Público de Francia · Impuesto sobre el patrimonio inmobiliario",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N20074"
+        },
+        {
+          "label": "OCDE · The Role and Design of Net Wealth Taxes in the OECD",
+          "url": "https://www.oecd.org/en/publications/the-role-and-design-of-net-wealth-taxes-in-the-oecd_9789264290303-en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2993",
+      "title": "El cambio del 4,2 % al 6,2 % en 2013 se aplicó a la cotización del trabajador a la Seguridad Social",
+      "statement": "El libro lo describe como una subida del impuesto sobre la renta. Las instrucciones del IRS de 2013 especifican la retención del trabajador para la Seguridad Social y publican por separado las tablas de retención de renta.",
+      "domain": "Tributación, gasto público e inversión responsable",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué conceptos de retención cambiaron y cómo se aplicó cada uno a la misma nómina?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "7. La solución es el capitalismo social, no la igualdad",
+          "characterRange": [
+            248908,
+            248970
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro lo describe como una subida del impuesto sobre la renta. Las instrucciones del IRS de 2013 especifican la retención del trabajador para la Seguridad Social y publican por separado las tablas de retención de renta.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "7. La solución es el capitalismo social, no la igualdad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "IRS · Instrucciones de retención sobre nóminas para 2013",
+          "url": "https://www.irs.gov/pub/irs-prior/n1036--2012.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2994",
+      "title": "El gasto nominal y la orientación fiscal recogen aspectos diferentes del presupuesto",
+      "statement": "El capítulo compara niveles de gasto a lo largo de la crisis española. Interpretar la orientación fiscal requiere medir precios, población, composición del gasto, ingresos y estabilizadores automáticos, además del nivel nominal total.",
+      "domain": "Tributación, gasto público e inversión responsable",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la variación se mantendría al corregir precios, ciclo económico y partidas no recurrentes?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "7. La solución es el capitalismo social, no la igualdad",
+          "characterRange": [
+            250472,
+            250523
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo compara niveles de gasto a lo largo de la crisis española. Interpretar la orientación fiscal requiere medir precios, población, composición del gasto, ingresos y estabilizadores automáticos, además del nivel nominal total.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "7. La solución es el capitalismo social, no la igualdad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "NBER · Alesina, Favero y Giavazzi, The Output Effect of Fiscal Consolidations",
+          "url": "https://www.nber.org/papers/w18336"
+        }
+      ]
+    },
+    {
+      "id": "idea-2995",
+      "title": "Una comparación de índices de sostenibilidad debe armonizar periodo, cartera y rentabilidad",
+      "statement": "Lacalle cita rendimientos históricos de MSCI KLD 400 y del S&P 500. La selección de empresas, las ponderaciones, los sectores y la inclusión de dividendos afectan a la comparación y a la interpretación de la diferencia.",
+      "domain": "Tributación, gasto público e inversión responsable",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambia la diferencia con el mismo universo, la misma moneda y el mismo tratamiento de dividendos y comisiones?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "7. La solución es el capitalismo social, no la igualdad",
+          "characterRange": [
+            258800,
+            258848
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle cita rendimientos históricos de MSCI KLD 400 y del S&P 500. La selección de empresas, las ponderaciones, los sectores y la inclusión de dividendos afectan a la comparación y a la interpretación de la diferencia.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "7. La solución es el capitalismo social, no la igualdad",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "MSCI · Ficha y metodología del KLD 400 Social Index",
+          "url": "https://www.msci.com/indexes/index/700727/msci-kld-400-social-index"
+        },
+        {
+          "label": "MSCI · Ficha histórica del KLD 400 Social Index",
+          "url": "https://www.msci.com/documents/10199/255599/msci-kld-400-social-index.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2996",
+      "title": "La elección escolar sueca combina financiación municipal y distintos proveedores",
+      "statement": "La OCDE sitúa en 1992 la reforma que permitió elegir entre escuelas municipales e independientes, financiadas con recursos que siguen al alumno. Comparar sus resultados requiere observar acceso, composición social y aprendizaje por zona.",
+      "domain": "Precios, educación y transición económica",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambiaron la matrícula, la segregación y el aprendizaje tras la reforma, teniendo en cuenta otras políticas simultáneas?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+          "characterRange": [
+            269293,
+            269334
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La OCDE sitúa en 1992 la reforma que permitió elegir entre escuelas municipales e independientes, financiadas con recursos que siguen al alumno. Comparar sus resultados requiere observar acceso, composición social y aprendizaje por zona.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Descentralización y elección escolar en Suecia",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-sweden-2019_c510039b-en/full-report/component-5.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2997",
+      "title": "El sistema sueco de ayudas al estudio incluye becas y préstamos",
+      "statement": "El capítulo describe el modelo escandinavo como basado exclusivamente en préstamos. La autoridad sueca publica un sistema que permite solicitar beca y préstamo o únicamente la beca, con reglas según los estudios y la elegibilidad.",
+      "domain": "Precios, educación y transición económica",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué financiación puede recibir cada perfil y cuánto corresponde a préstamo, beca y aportación del estudiante?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+          "characterRange": [
+            268995,
+            269054
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo describe el modelo escandinavo como basado exclusivamente en préstamos. La autoridad sueca publica un sistema que permite solicitar beca y préstamo o únicamente la beca, con reglas según los estudios y la elegibilidad.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Autoridad sueca CSN · Becas y préstamos de estudios",
+          "url": "https://www.csn.se/languages/english/student-grants-and-loans-for-studies-in-sweden.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2998",
+      "title": "La figura de cuña fiscal de 2017 utiliza un perfil laboral definido",
+      "statement": "La edición de 2018 de la OCDE distingue la cuña para un asalariado soltero sin hijos al salario medio, el tipo medio neto y otros perfiles familiares. Cada medida utiliza un denominador y componentes determinados.",
+      "domain": "Precios, educación y transición económica",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué conceptos y qué perfil explican las diferencias entre el tipo medio neto y la cuña laboral en la misma economía?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+          "characterRange": [
+            273795,
+            273871
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La edición de 2018 de la OCDE distingue la cuña para un asalariado soltero sin hijos al salario medio, el tipo medio neto y otros perfiles familiares. Cada medida utiliza un denominador y componentes determinados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Taxing Wages 2018, resumen y perfiles",
+          "url": "https://www.oecd.org/en/publications/taxing-wages-2018_tax_wages-2018-en/full-report/component-3.html"
+        },
+        {
+          "label": "OCDE · Definición y serie de la cuña fiscal",
+          "url": "https://www.oecd.org/en/data/indicators/tax-wedge.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2999",
+      "title": "¿Cómo afectan los copagos al uso y al acceso a un servicio?",
+      "statement": "El capítulo presenta el precio pagado por el usuario como una señal del coste y un incentivo para moderar el uso. Una evaluación debe distinguir uso necesario, uso evitable y cambios en el acceso para hogares con recursos diferentes.",
+      "domain": "Precios, educación y transición económica",
+      "kind": "mecanismo",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué ocurre con la utilización, el gasto de bolsillo y los resultados al variar el copago y sus exenciones?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+          "characterRange": [
+            271572,
+            271627
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo presenta el precio pagado por el usuario como una señal del coste y un incentivo para moderar el uso. Una evaluación debe distinguir uso necesario, uso evitable y cambios en el acceso para hogares con recursos diferentes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3000",
+      "title": "Comparar las economías alemanas requiere identificar precios, moneda y periodo",
+      "statement": "El capítulo emplea brechas de producción y productividad entre los dos territorios. La unión monetaria y la reorganización empresarial modificaron las condiciones de comparación. Las series anteriores y posteriores requieren criterios explícitos de conversión.",
+      "domain": "Precios, educación y transición económica",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resultados se obtienen al aplicar conversiones alternativas y separar productividad, empleo y volumen de producción?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+          "characterRange": [
+            287698,
+            287746
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo emplea brechas de producción y productividad entre los dos territorios. La unión monetaria y la reorganización empresarial modificaron las condiciones de comparación. Las series anteriores y posteriores requieren criterios explícitos de conversión.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Gobierno federal alemán · Aprobación de la Ley de la Treuhand de 1990",
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/volkskammer-verabschiedet-treuhandgesetz-406354"
+        },
+        {
+          "label": "Bundesbank · Historia de la unión monetaria alemana",
+          "url": "https://www.bundesbank.de/en/tasks/topics/german-monetary-union-historical-background-666890"
+        }
+      ]
+    },
+    {
+      "id": "idea-3001",
+      "title": "Un puesto de competitividad se interpreta con sus componentes y su edición",
+      "statement": "Lacalle cita rankings de Grecia y de otras economías. Una posición relativa sintetiza varias medidas y depende de la muestra y el año. Identificar las barreras concretas exige examinar los componentes observados.",
+      "domain": "Precios, educación y transición económica",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambios provienen del indicador de cada país y cuáles de la comparación con otros países y del método usado?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+          "characterRange": [
+            281327,
+            281365
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle cita rankings de Grecia y de otras economías. Una posición relativa sintetiza varias medidas y depende de la muestra y el año. Identificar las barreras concretas exige examinar los componentes observados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3002",
+      "title": "El capítulo distingue la planificación adaptativa de la asignación central obligatoria",
+      "statement": "Lacalle atribuye a los precios y beneficios un papel de señal y defiende que los planes incorporen los cambios observados. Evaluar esta tesis requiere comparar cómo se corrigen errores en instituciones y mercados concretos.",
+      "domain": "Precios, educación y transición económica",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se miden la velocidad de adaptación, los costes y la corrección de decisiones erróneas en cada sistema?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+          "characterRange": [
+            289954,
+            290016
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle atribuye a los precios y beneficios un papel de señal y defiende que los planes incorporen los cambios observados. Evaluar esta tesis requiere comparar cómo se corrigen errores en instituciones y mercados concretos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar",
+        "exactQuote": false
+      }
     }
   ],
   "edges": [
@@ -162243,6 +163417,110 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-2970",
       "to": "idea-2961"
+    },
+    {
+      "id": "r-3678",
+      "kind": "precisa",
+      "note": "Identificar el programa y sus operaciones es necesario para evaluar los canales de transmisión por separado.",
+      "evidence": [],
+      "from": "idea-2978",
+      "to": "idea-2971"
+    },
+    {
+      "id": "r-3679",
+      "kind": "relaciona",
+      "note": "Distinguir depósitos y reservas permite identificar qué expansión monetaria se estudia.",
+      "evidence": [],
+      "from": "idea-2977",
+      "to": "idea-2980"
+    },
+    {
+      "id": "r-3680",
+      "kind": "matiza",
+      "note": "La competencia por privilegios es un riesgo institucional que puede evaluarse al diseñar un proyecto colaborativo.",
+      "evidence": [],
+      "from": "idea-2975",
+      "to": "idea-2961"
+    },
+    {
+      "id": "r-3681",
+      "kind": "relaciona",
+      "note": "Las cadenas de valor permiten rastrear la circulación de insumos y qué empresas asumen inicialmente el arancel.",
+      "evidence": [],
+      "from": "idea-2983",
+      "to": "idea-2984"
+    },
+    {
+      "id": "r-3682",
+      "kind": "precisa",
+      "note": "La moneda, las cláusulas del instrumento y las condiciones de la reestructuración ayudan a identificar episodios comparables.",
+      "evidence": [],
+      "from": "idea-2985",
+      "to": "idea-2979"
+    },
+    {
+      "id": "r-3683",
+      "kind": "precisa",
+      "note": "Las reglas de valoración y la liquidez de cada activo ayudan a interpretar una medida de concentración patrimonial.",
+      "evidence": [],
+      "from": "idea-2987",
+      "to": "idea-2954"
+    },
+    {
+      "id": "r-3684",
+      "kind": "relaciona",
+      "note": "El diseño del impuesto define qué se valora y cómo se trata la capacidad de pago cuando el patrimonio es ilíquido.",
+      "evidence": [],
+      "from": "idea-2988",
+      "to": "idea-2987"
+    },
+    {
+      "id": "r-3685",
+      "kind": "relaciona",
+      "note": "La valoración y liquidez de cada activo ayudan a estudiar cómo se materializa la carga tributaria de la transmisión.",
+      "evidence": [],
+      "from": "idea-2991",
+      "to": "idea-2987"
+    },
+    {
+      "id": "r-3686",
+      "kind": "matiza",
+      "note": "El rendimiento de una cartera y el impacto de las operaciones empresariales requieren evidencia diferente.",
+      "evidence": [],
+      "from": "idea-2995",
+      "to": "idea-2960"
+    },
+    {
+      "id": "r-3687",
+      "kind": "precisa",
+      "note": "El seguimiento de salidas permite examinar si cambios de elegibilidad y empleo se traducen en cambios duraderos de renta.",
+      "evidence": [],
+      "from": "idea-2989",
+      "to": "idea-2956"
+    },
+    {
+      "id": "r-3688",
+      "kind": "ejemplifica",
+      "note": "El informe de 2018 ofrece un perfil concreto para aplicar la definición general de cuña fiscal.",
+      "evidence": [],
+      "from": "idea-2998",
+      "to": "idea-2952"
+    },
+    {
+      "id": "r-3689",
+      "kind": "ejemplifica",
+      "note": "La elección escolar permite observar qué responsabilidades conservan las autoridades y cuáles ejercen los proveedores.",
+      "evidence": [],
+      "from": "idea-2996",
+      "to": "idea-2961"
+    },
+    {
+      "id": "r-3690",
+      "kind": "relaciona",
+      "note": "La experiencia de la RDA se utiliza en el libro para formular preguntas sobre ajuste y productividad.",
+      "evidence": [],
+      "from": "idea-3002",
+      "to": "idea-3000"
     }
   ],
   "sourceProgress": {
@@ -168292,6 +169570,38 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El PDF local de transcripción reproduce las repeticiones y los pasajes alterados del TXT.",
           "findings": "Se conservan los pasajes coherentes sobre cooperación, retos demográficos y relación con grupos interesados. La ficha editorial corrige la autoría de Start-up Nation."
+        },
+        {
+          "start": 136256,
+          "end": 189589,
+          "sha256": "569649df935ba30ddb899e9be9bf0368fc6b0b0d62ceaabdf140a10bcad2c817",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Lectura de comparaciones de impuestos e I+D, mecanismos de creación monetaria, búsqueda de rentas y registros de impago en moneda local."
+        },
+        {
+          "start": 189589,
+          "end": 226906,
+          "sha256": "10f082c33caf33be401cfa98fae4fdbeaa5baeda239f9754ce159401d1c7ace0",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Balanza de bienes, incidencia arancelaria, costes de impago, medición patrimonial y alcance del diferencial de rentabilidad y crecimiento."
+        },
+        {
+          "start": 226906,
+          "end": 263553,
+          "sha256": "2699b994a6de4f0bd871262b5a4f62d906096f1169e780aad392bcd983784ed4",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Balance de transferencias y empleo, alcance de los datos de repatriación, comparaciones fiscales, valoración de inversiones y efectos presupuestarios."
+        },
+        {
+          "start": 263553,
+          "end": 291500,
+          "sha256": "8fbb7b9e567d092fe82de19fbbf11657c743dd5720c678755fe5006dc34dcf9e",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Comparación de la financiación y provisión de servicios, significado de las clasificaciones, reformas históricas y límites de las comparaciones de productividad."
         }
       ],
       "appendices": {

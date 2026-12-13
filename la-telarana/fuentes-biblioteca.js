@@ -2807,6 +2807,314 @@
           48523
         ],
         "archiveSha256": "c6e02c2c42d7cc111e6fc9967fb463cc5304846749036d47054aa0e40dd6e7a6"
+      },
+      {
+        "id": "brian-wesbury",
+        "name": "Brian Wesbury",
+        "kind": "Persona",
+        "note": "5. Las soluciones mágicas no funcionan. El capítulo abre con un epígrafe atribuido a Wesbury sobre creación de dinero.",
+        "characterRange": [
+          136417,
+          136433
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "anne-krueger",
+        "name": "Anne O. Krueger",
+        "kind": "Persona",
+        "note": "5. Las soluciones mágicas no funcionan. El capítulo utiliza su análisis de las rentas generadas por restricciones económicas y la competencia por obtenerlas.",
+        "characterRange": [
+          160820,
+          160845
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "david-beers",
+        "name": "David Beers",
+        "kind": "Persona",
+        "note": "5. Las soluciones mágicas no funcionan. El libro cita la recopilación de casos de impago soberano de deuda en moneda local.",
+        "characterRange": [
+          180484,
+          180530
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "reserva-federal",
+        "name": "Reserva Federal de Estados Unidos",
+        "kind": "Institución",
+        "note": "5. Las soluciones mágicas no funcionan. El capítulo compara sistemas monetarios y debate las compras de activos de bancos centrales.",
+        "characterRange": [
+          187821,
+          187866
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "murray-rothbard",
+        "name": "Murray Rothbard",
+        "kind": "Persona",
+        "note": "5. Las soluciones mágicas no funcionan. Lacalle cita su explicación sobre el origen de la demanda de un activo como medio de intercambio.",
+        "characterRange": [
+          174704,
+          174752
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "corea-del-sur",
+        "name": "Corea del Sur",
+        "kind": "País",
+        "note": "5. Las soluciones mágicas no funcionan. El libro presenta a Corea del Sur como caso de inversión empresarial en investigación y desarrollo.",
+        "characterRange": [
+          147036,
+          147083
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "venezuela",
+        "name": "Venezuela",
+        "kind": "País",
+        "note": "5. Las soluciones mágicas no funcionan. El capítulo analiza la trayectoria económica de Venezuela mediante una explicación centrada en política fiscal, monetaria y productiva.",
+        "characterRange": [
+          150737,
+          150778
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "ludwig-von-mises",
+        "name": "Ludwig von Mises",
+        "kind": "Persona",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. La fuente atribuye a Mises el epígrafe que vincula proteccionismo y conflicto.",
+        "characterRange": [
+          189717,
+          189795
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "henry-george",
+        "name": "Henry George",
+        "kind": "Persona",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. El capítulo cita su analogía entre aranceles y bloqueos para exponer un argumento a favor del libre comercio.",
+        "characterRange": [
+          190100,
+          190155
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "china",
+        "name": "China",
+        "kind": "País",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. El capítulo utiliza el comercio bilateral con Estados Unidos y la política industrial china como caso para analizar barreras comerciales.",
+        "characterRange": [
+          194104,
+          194157
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "estados-unidos",
+        "name": "Estados Unidos",
+        "kind": "País",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. El capítulo examina las importaciones estadounidenses de bienes y la política arancelaria del país.",
+        "characterRange": [
+          194215,
+          194248
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "xi-jinping",
+        "name": "Xi Jinping",
+        "kind": "Persona",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. El capítulo sitúa decisiones sobre apertura económica y comercio en el contexto de la presidencia de Xi.",
+        "characterRange": [
+          201773,
+          201806
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "foro-economico-mundial",
+        "name": "Foro Económico Mundial",
+        "kind": "Institución",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. El libro menciona Davos al analizar la postura pública de China sobre la globalización.",
+        "characterRange": [
+          192068,
+          192104
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "omc",
+        "name": "Organización Mundial del Comercio",
+        "kind": "Institución",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. El capítulo cita el cauce de solución de diferencias comerciales entre Estados Unidos y China.",
+        "characterRange": [
+          202116,
+          202163
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "eduardo-borensztein",
+        "name": "Eduardo Borensztein",
+        "kind": "Persona",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. Lacalle cita el estudio conjunto sobre costes de los impagos soberanos.",
+        "characterRange": [
+          205440,
+          205476
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "ugo-panizza",
+        "name": "Ugo Panizza",
+        "kind": "Persona",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. El ensayo utiliza su estudio para examinar las consecuencias económicas de los impagos soberanos.",
+        "characterRange": [
+          205440,
+          205476
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "thomas-piketty",
+        "name": "Thomas Piketty",
+        "kind": "Persona",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. El capítulo discute sus análisis de desigualdad y sus propuestas de política patrimonial.",
+        "characterRange": [
+          209701,
+          209747
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "capital-siglo-xxi",
+        "name": "El capital en el siglo XXI",
+        "kind": "Documento",
+        "note": "6. Proteccionismo, una falsa protección que nos perjudica más. Lacalle critica la interpretación de la acumulación de patrimonio y la propuesta fiscal que examina Piketty.",
+        "characterRange": [
+          209774,
+          209809
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "winston-churchill",
+        "name": "Winston Churchill",
+        "kind": "Persona",
+        "note": "7. La solución es el capitalismo social, no la igualdad. La transcripción atribuye a Churchill el epígrafe sobre la distribución de los resultados económicos.",
+        "characterRange": [
+          227234,
+          227251
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "ronald-reagan",
+        "name": "Ronald Reagan",
+        "kind": "Persona",
+        "note": "7. La solución es el capitalismo social, no la igualdad. El capítulo utiliza una declaración atribuida a Reagan para formular un criterio de evaluación de programas asistenciales.",
+        "characterRange": [
+          229235,
+          229259
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "impuesto-sucesiones-espana",
+        "name": "Impuesto sobre Sucesiones y Donaciones",
+        "kind": "Documento",
+        "note": "7. La solución es el capitalismo social, no la igualdad. El capítulo discute su diseño, sus efectos distributivos y la relación de la tarifa estatal con la normativa autonómica.",
+        "characterRange": [
+          242858,
+          242937
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "msci-kld-400",
+        "name": "MSCI KLD 400 Social Index",
+        "kind": "Documento",
+        "note": "7. La solución es el capitalismo social, no la igualdad. El capítulo cita este índice de acciones para comparar rendimientos históricos de carteras con criterios de sostenibilidad.",
+        "characterRange": [
+          258752,
+          258799
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "alexis-tocqueville",
+        "name": "Alexis de Tocqueville",
+        "kind": "Persona",
+        "note": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar. El capítulo comienza con una contraposición entre democracia y socialismo atribuida a Tocqueville.",
+        "characterRange": [
+          263998,
+          264019
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "suecia",
+        "name": "Suecia",
+        "kind": "País",
+        "note": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar. La fuente emplea la financiación por estudiante y la elección de escuela en Suecia como ejemplo institucional.",
+        "characterRange": [
+          269254,
+          269324
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "treuhandanstalt",
+        "name": "Treuhandanstalt",
+        "kind": "Institución",
+        "note": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar. Lacalle analiza el papel de la entidad encargada de reorganizar y privatizar empresas anteriormente estatales de Alemania Oriental.",
+        "characterRange": [
+          287794,
+          287835
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "andre-steiner",
+        "name": "André Steiner",
+        "kind": "Persona",
+        "note": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar. El capítulo cita su historia económica de Alemania Oriental para explicar problemas de asignación y productividad.",
+        "characterRange": [
+          286612,
+          286664
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "rda",
+        "name": "República Democrática Alemana",
+        "kind": "País",
+        "note": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar. El capítulo compara la economía de Alemania Oriental con Alemania Occidental y discute los efectos que el autor atribuye al periodo de planificación central.",
+        "characterRange": [
+          286580,
+          286608
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
+      },
+      {
+        "id": "grecia",
+        "name": "Grecia",
+        "kind": "País",
+        "note": "8. Capitalismo social, por qué el precio y los beneficios son esenciales para aumentar el bienestar. El ensayo utiliza Grecia para discutir la evolución del gasto, la deuda y la competitividad antes y después de su entrada en el euro.",
+        "characterRange": [
+          282161,
+          282206
+        ],
+        "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d"
       }
     ],
     "canonicalDriveReview": {
@@ -2849,6 +3157,38 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella. El PDF local de transcripción reproduce las repeticiones y los pasajes alterados del TXT.",
           "findings": "La transcripción presenta a Israel como caso de colaboración y cita Start-up Nation y un estudio de Afonso y Jalles. El PDF local de transcripción también contiene repeticiones y errores de nombres."
+        },
+        {
+          "start": 136256,
+          "end": 189589,
+          "sha256": "569649df935ba30ddb899e9be9bf0368fc6b0b0d62ceaabdf140a10bcad2c817",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Referencias a Brian Wesbury, Anne Krueger, David Beers, Reserva Federal y experiencias de los países nórdicos, Corea, Venezuela y Argentina."
+        },
+        {
+          "start": 189589,
+          "end": 226906,
+          "sha256": "10f082c33caf33be401cfa98fae4fdbeaa5baeda239f9754ce159401d1c7ace0",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Xi Jinping, OMC, aranceles entre Estados Unidos y China, Borensztein y Panizza, Thomas Piketty y los impuestos sobre el patrimonio."
+        },
+        {
+          "start": 226906,
+          "end": 263553,
+          "sha256": "2699b994a6de4f0bd871262b5a4f62d906096f1169e780aad392bcd983784ed4",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Impuesto sobre sucesiones y donaciones, reforma fiscal de Estados Unidos, cotizaciones sociales y MSCI KLD 400."
+        },
+        {
+          "start": 263553,
+          "end": 291500,
+          "sha256": "8fbb7b9e567d092fe82de19fbbf11657c743dd5720c678755fe5006dc34dcf9e",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Marco nórdico, reforma escolar sueca, ejemplos de Grecia y de la transición de la RDA, Treuhandanstalt y André Steiner."
         }
       ],
       "appendices": {
