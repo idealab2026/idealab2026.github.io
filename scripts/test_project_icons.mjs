@@ -7,7 +7,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const html=readFileSync(path.join(root,"index.html"),"utf8");
 const items=[...html.matchAll(/<article class="card"><div class="cardtop with-project-icon"><div class="project-icon-title"><img src="([^"]+)"[^>]+><h3>([^<]+)<\/h3>/g)];
 assert.equal(items.length,7,"All seven project cards must show a logo");
-const names=["España en Datos","LAREALIDAD","PSICOHISTORIA","MIDAS",
+const names=["España en Datos","IDEA LAB en X","PSICOHISTORIA","MIDAS",
   "Línea de la Historia","La Telaraña","La Biblioteca de Montecristo"];
 for(const [i,name] of names.entries()){
  const item=items[i];
@@ -27,5 +27,14 @@ for(const [i,name] of names.entries()){
 }
 assert.match(html,/\.project-icon-title img\{[^}]*width:60px;height:60px/);
 assert.match(html,/@media\(max-width:620px\)/);
-assert.match(html,/<h3>LAREALIDAD<\/h3>[^\n]*href="https:\/\/x\.com\/LARREALIDAD"[^\n]*Visitar el canal en X/,"La Realidad card must link to the institutional X account");
+const channel="https://x.com/IdeaLabES";
+const card=html.match(/<article class="card">[\s\S]*?<\/article>/g)?.find(item=>item.includes("<h3>IDEA LAB en X</h3>"));
+assert.ok(card?.includes("@IdeaLabES"),"Show the X handle on the editorial card");
+const nav=html.match(/<nav\b[\s\S]*?<\/nav>/)?.[0];
+const footer=html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0];
+for(const [name,section] of Object.entries({nav,card,footer})){
+ const links=[...(section??"").matchAll(/href="(https:\/\/x\.com\/[^"]+)"/g)];
+ assert.deepEqual(links.map(link=>link[1]),[channel],name+" must link to the institutional X account");
+}
+assert.ok(html.includes('<meta name="twitter:site" content="@IdeaLabES">'));
 console.log("OK: 7 project icons, institutional X channel, local paths, SVG metadata, responsive styles");
