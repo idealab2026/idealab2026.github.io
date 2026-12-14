@@ -27,3 +27,6 @@ Esta norma se aplica a todas las fuentes y agentes, incluidas las automatizacion
 - Personajes y objetos ficticios con subtipo explícito e identidad delimitada por la obra; no fusionarlos por nombre con referentes reales o de otra obra. Mantener taxonomía general.
 - Distinguir referentes históricos/geográficos, acontecimientos narrativos y declaraciones de personajes. Usar `relacion_narrativa` o `declaracion_en_ficcion` con etiqueta Ficción; jamás `hecho_verificado_independiente` por la sola novela. No incorporar sucesos narrativos fechados a la línea histórica. Identificar notas editoriales y exigir contraste externo independiente para hechos históricos.
 - Procesar capítulos en orden; el TXT F83 termina en el capítulo 100 y no acredita la integridad de la novela.
+
+## Ritmo de análisis literario (14-12-2026)
+- Por decisión del usuario, F83 se procesa en lotes de cinco capítulos consecutivos, con lectura, extracción, rangos y SHA-256 individuales y un commit de conjunto. Reducir lote sólo si la extensión o complejidad impide la revisión efectiva. No inferir el progreso por la cantidad de nodos.

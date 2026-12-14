@@ -41,3 +41,6 @@
 ## Ficción literaria — F83 (14-12-2026)
 - Una escena puede motivar una idea filosófica, psicológica, ética, social o narrativa, no demostrarla. Usar `marco_analitico` para análisis y `interpretacion_literaria` para referencia; distinguir narración, personaje e interpretación. Las generalizaciones requieren contraste independiente. Los vínculos con otras fuentes son ejemplos o analogías, no validación.
 - El encargo específico de F83 permite revisar esta obra por capítulos independientemente de las demás fuentes. Usar `data-f83-review.js` después del grafo base y de otros módulos, IDs `idea-f83-*` y `r-f83-*`.
+
+## Ritmo de análisis de F83 (14-12-2026)
+- Lotes ordinarios de cinco capítulos, cada uno con anclas y hash individuales, deduplicación y ampliación de ideas previas, y un único commit conjunto. No certificar capítulos no leídos.

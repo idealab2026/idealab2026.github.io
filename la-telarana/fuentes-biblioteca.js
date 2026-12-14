@@ -23,20 +23,31 @@
         "name": "Castillo de If",
         "kind": "Fortificación",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Fortificación real en el itinerario inicial; su función histórica se menciona en nota editorial, no se verifica por la escena.",
+        "note": "Capítulo 1 · Fortificación real en el itinerario inicial; su función histórica se menciona en nota editorial, no se verifica por la escena. Capítulo 8 · El castillo de If · Lugar central de la prisión narrativa; clasificación institucional histórica por contrastar.",
         "characterRange": [
           400,
           1800
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 8,
+            "characterRange": [
+              150715,
+              151904
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Lugar central de la prisión narrativa; clasificación institucional histórica por contrastar."
+          }
+        ]
       },
       {
         "id": "morrel",
         "name": "Señor Morrel",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Naviero del Pharaon, empleador de Dantès; favorece su promoción. Capítulo 2 · El padre y el hijo · Su invitación a comer y su protección son discutidas en ausencia. Caderousse recomienda adularlo; Dantès confía en su criterio y espera conseguir el cargo sin hacerlo.",
+        "note": "Capítulo 1 · Naviero del Pharaon, empleador de Dantès; favorece su promoción. Capítulo 2 · El padre y el hijo · Su invitación a comer y su protección son discutidas en ausencia. Caderousse recomienda adularlo; Dantès confía en su criterio y espera conseguir el cargo sin hacerlo. Capítulo 5 · El banquete de compromiso · Apoya el ascenso, intenta interceder por Edmond y autoriza a Danglars a supervisar provisionalmente el barco. Capítulo 7 · El interrogatorio · Intercede por Edmond; Villefort interpreta suspicazmente una expresión colectiva.",
         "characterRange": [
           3000,
           3500
@@ -52,6 +63,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Su invitación a comer y su protección son discutidas en ausencia. Caderousse recomienda adularlo; Dantès confía en su criterio y espera conseguir el cargo sin hacerlo."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              90961,
+              92132
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Apoya el ascenso, intenta interceder por Edmond y autoriza a Danglars a supervisar provisionalmente el barco."
+          },
+          {
+            "chapter": 7,
+            "characterRange": [
+              121780,
+              122943
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Intercede por Edmond; Villefort interpreta suspicazmente una expresión colectiva."
           }
         ]
       },
@@ -60,7 +89,7 @@
         "name": "Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère.",
+        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère. Capítulo 4 · Complot · Objeto de una acusación política que combina datos del viaje y conjeturas. Capítulo 5 · El banquete de compromiso · Celebra el compromiso y es detenido sin conocer el motivo. Confía en corregir el error. Capítulo 7 · El interrogatorio · Declara tener diecinueve años, carecer de opinión política y actuar por obediencia; dice desconocer el contenido de la carta. Capítulo 8 · El castillo de If · Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico.",
         "characterRange": [
           3000,
           6100
@@ -85,6 +114,42 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère."
+          },
+          {
+            "chapter": 4,
+            "characterRange": [
+              63472,
+              64640
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Objeto de una acusación política que combina datos del viaje y conjeturas."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              81112,
+              82293
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Celebra el compromiso y es detenido sin conocer el motivo. Confía en corregir el error."
+          },
+          {
+            "chapter": 7,
+            "characterRange": [
+              124827,
+              125992
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Declara tener diecinueve años, carecer de opinión política y actuar por obediencia; dice desconocer el contenido de la carta."
+          },
+          {
+            "chapter": 8,
+            "characterRange": [
+              162340,
+              163285
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico."
           }
         ]
       },
@@ -93,7 +158,7 @@
         "name": "Danglars",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución.",
+        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución. Capítulo 4 · Complot · Redacta la denuncia política, disimula sus intereses y la presenta como broma; observa que Fernand recupera el papel. Capítulo 5 · El banquete de compromiso · Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional.",
         "characterRange": [
           5600,
           9000
@@ -118,6 +183,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución."
+          },
+          {
+            "chapter": 4,
+            "characterRange": [
+              63472,
+              64640
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Redacta la denuncia política, disimula sus intereses y la presenta como broma; observa que Fernand recupera el papel."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              93504,
+              94187
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional."
           }
         ]
       },
@@ -126,7 +209,7 @@
         "name": "Capitán Leclère",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Capitán del Pharaon fallecido durante el viaje según Dantès; transmite un encargo antes de morir. Capítulo 2 · El padre y el hijo · La muerte del capitán provoca en Dantès ambivalencia moral al reconocer la posibilidad de ascender sin haber deseado la desgracia. Capítulo 3 · Los catalanes · Edmond declara que su viaje previsto a París obedece a una comisión del capitán fallecido; no revela en este pasaje su contenido ni destinatario.",
+        "note": "Capítulo 1 · Capitán del Pharaon fallecido durante el viaje según Dantès; transmite un encargo antes de morir. Capítulo 2 · El padre y el hijo · La muerte del capitán provoca en Dantès ambivalencia moral al reconocer la posibilidad de ascender sin haber deseado la desgracia. Capítulo 3 · Los catalanes · Edmond declara que su viaje previsto a París obedece a una comisión del capitán fallecido; no revela en este pasaje su contenido ni destinatario. Capítulo 7 · El interrogatorio · Dantès relata encargo de una carta para Bertrand y eventual comisión posterior.",
         "characterRange": [
           3100,
           5000
@@ -151,6 +234,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond declara que su viaje previsto a París obedece a una comisión del capitán fallecido; no revela en este pasaje su contenido ni destinatario."
+          },
+          {
+            "chapter": 7,
+            "characterRange": [
+              131931,
+              133103
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Dantès relata encargo de una carta para Bertrand y eventual comisión posterior."
           }
         ]
       },
@@ -159,7 +251,7 @@
         "name": "Padre de Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo. Capítulo 2 · El padre y el hijo · El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos.",
+        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo. Capítulo 2 · El padre y el hijo · El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos. Capítulo 5 · El banquete de compromiso · Suplica al comisario y comparte el dolor con Mercédès. Capítulo 8 · El castillo de If · Edmond teme perder noticias de sus familiares.",
         "characterRange": [
           13300,
           15300
@@ -175,6 +267,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              81624,
+              82787
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Suplica al comisario y comparte el dolor con Mercédès."
+          },
+          {
+            "chapter": 8,
+            "characterRange": [
+              158502,
+              159699
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond teme perder noticias de sus familiares."
           }
         ]
       },
@@ -183,7 +293,7 @@
         "name": "Mercédès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond.",
+        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond. Capítulo 4 · Complot · Su rechazo a la violencia condiciona a Fernand; no participa en el complot. Capítulo 5 · El banquete de compromiso · La alegría se transforma en angustia; vuelve al barrio con Fernand. Capítulo 8 · El castillo de If · Edmond cree distinguir la luz de su vivienda; no se confirma su presencia.",
         "characterRange": [
           14100,
           14900
@@ -208,6 +318,33 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond."
+          },
+          {
+            "chapter": 4,
+            "characterRange": [
+              55680,
+              56856
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Su rechazo a la violencia condiciona a Fernand; no participa en el complot."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              87005,
+              88177
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La alegría se transforma en angustia; vuelve al barrio con Fernand."
+          },
+          {
+            "chapter": 8,
+            "characterRange": [
+              148107,
+              149283
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond cree distinguir la luz de su vivienda; no se confirma su presencia."
           }
         ]
       },
@@ -216,13 +353,24 @@
         "name": "Policar Morrel",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Tío del naviero, capitán según su sobrino. En el diálogo novelesco se le atribuye compartir regimiento con Napoleón.",
+        "note": "Capítulo 1 · Tío del naviero, capitán según su sobrino. En el diálogo novelesco se le atribuye compartir regimiento con Napoleón. Capítulo 5 · El banquete de compromiso · Danglars invoca sus antecedentes y opiniones bonapartistas.",
         "characterRange": [
           10300,
           10725
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 5,
+            "characterRange": [
+              89373,
+              90547
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Danglars invoca sus antecedentes y opiniones bonapartistas."
+          }
+        ]
       },
       {
         "id": "viuda-leclere",
@@ -268,7 +416,7 @@
         "name": "Pharaon",
         "kind": "Embarcación ficticia",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Bergantín de Morrel e hijos. Llega a Marsella el 24 de febrero de 1815 dentro de la ficción. Capítulo 2 · El padre y el hijo · La noticia de su arribada aún no ha llegado al padre de Dantès al iniciarse la escena. Capítulo 3 · Los catalanes · Danglars y Caderousse brindan por una capitanía todavía no otorgada; Edmond insiste en que aún no tiene ese título y se menciona una futura salida del barco.",
+        "note": "Capítulo 1 · Bergantín de Morrel e hijos. Llega a Marsella el 24 de febrero de 1815 dentro de la ficción. Capítulo 2 · El padre y el hijo · La noticia de su arribada aún no ha llegado al padre de Dantès al iniciarse la escena. Capítulo 3 · Los catalanes · Danglars y Caderousse brindan por una capitanía todavía no otorgada; Edmond insiste en que aún no tiene ese título y se menciona una futura salida del barco. Capítulo 5 · El banquete de compromiso · Morrel encarga provisionalmente a Danglars el mando.",
         "characterRange": [
           150,
           800
@@ -293,6 +441,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Danglars y Caderousse brindan por una capitanía todavía no otorgada; Edmond insiste en que aún no tiene ese título y se menciona una futura salida del barco."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              90961,
+              92132
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Morrel encarga provisionalmente a Danglars el mando."
           }
         ]
       },
@@ -314,20 +471,31 @@
         "name": "Paquete de Leclère para Bertrand",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Encargo de Leclère antes de morir; Dantès declara haber cumplido la entrega. Contenido desconocido.",
+        "note": "Capítulo 1 · Encargo de Leclère antes de morir; Dantès declara haber cumplido la entrega. Contenido desconocido. Capítulo 7 · El interrogatorio · Dantès describe el encargo de una carta para Bertrand; no se fusiona con la segunda misiva.",
         "characterRange": [
           9250,
           9600
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              131582,
+              132757
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Dantès describe el encargo de una carta para Bertrand; no se fusiona con la segunda misiva."
+          }
+        ]
       },
       {
         "id": "carta-leclere",
         "name": "Carta observada por Danglars",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Objeto narrativo cuya entrega afirma haber visto Danglars; destinatario y contenido no establecidos en el capítulo. Capítulo 3 · Los catalanes · Danglars infiere que la comisión de París consiste en entregar una carta y piensa en utilizar esa información. La existencia de la carta había sido afirmada por él; el contenido y destinatario no se identifican aquí.",
+        "note": "Capítulo 1 · Objeto narrativo cuya entrega afirma haber visto Danglars; destinatario y contenido no establecidos en el capítulo. Capítulo 3 · Los catalanes · Danglars infiere que la comisión de París consiste en entregar una carta y piensa en utilizar esa información. La existencia de la carta había sido afirmada por él; el contenido y destinatario no se identifican aquí. Capítulo 4 · Complot · La denuncia alega una carta para París; no se confunde con el documento acusatorio ni se acredita destinatario real. Capítulo 7 · El interrogatorio · La carta observada por Danglars en capítulo 1 no se identifica inequívocamente con la segunda misiva de Bertrand.",
         "characterRange": [
           12250,
           13050
@@ -343,6 +511,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Danglars infiere que la comisión de París consiste en entregar una carta y piensa en utilizar esa información. La existencia de la carta había sido afirmada por él; el contenido y destinatario no se identifican aquí."
+          },
+          {
+            "chapter": 4,
+            "characterRange": [
+              63762,
+              64939
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La denuncia alega una carta para París; no se confunde con el documento acusatorio ni se acredita destinatario real."
+          },
+          {
+            "chapter": 7,
+            "characterRange": [
+              132698,
+              133881
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La carta observada por Danglars en capítulo 1 no se identifica inequívocamente con la segunda misiva de Bertrand."
           }
         ]
       },
@@ -364,26 +550,48 @@
         "name": "Napoleón Bonaparte",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Figura histórica real incorporada al diálogo ficticio. Dantès afirma haber hablado con él en Elba; no es evidencia biográfica.",
+        "note": "Capítulo 1 · Figura histórica real incorporada al diálogo ficticio. Dantès afirma haber hablado con él en Elba; no es evidencia biográfica. Capítulo 6 · El sustituto del procurador del rey · Referente central del conflicto político; comparaciones atribuidas a quienes las expresan.",
         "characterRange": [
           9603,
           10725
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 6,
+            "characterRange": [
+              99398,
+              100569
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Referente central del conflicto político; comparaciones atribuidas a quienes las expresan."
+          }
+        ]
       },
       {
         "id": "bertrand",
         "name": "Henri Gatien Bertrand",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Figura histórica nombrada como mariscal Bertrand y desarrollada en nota editorial; su encuentro con Dantès es ficción.",
+        "note": "Capítulo 1 · Figura histórica nombrada como mariscal Bertrand y desarrollada en nota editorial; su encuentro con Dantès es ficción. Capítulo 7 · El interrogatorio · Dantès afirma recibir de él una nueva carta destinada a París; intercambio narrativo.",
         "characterRange": [
           10650,
           11200
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              132698,
+              133881
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Dantès afirma recibir de él una nueva carta destinada a París; intercambio narrativo."
+          }
+        ]
       },
       {
         "id": "francisco-i",
@@ -620,13 +828,24 @@
         "name": "Isla de Elba",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Escenario real de una etapa narrativa; el exilio histórico no convierte en hechos los sucesos inventados.",
+        "note": "Capítulo 1 · Escenario real de una etapa narrativa; el exilio histórico no convierte en hechos los sucesos inventados. Capítulo 6 · El sustituto del procurador del rey · La proximidad de Napoleón se presenta como riesgo político.",
         "characterRange": [
           7300,
           9600
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 6,
+            "characterRange": [
+              104062,
+              105237
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La proximidad de Napoleón se presenta como riesgo político."
+          }
+        ]
       },
       {
         "id": "portoferraio",
@@ -659,7 +878,7 @@
         "name": "Barrio de los Catalans (Marsella)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Escenario geográfico vinculado a la prometida de Dantès. Capítulo 2 · El padre y el hijo · Destino anunciado por Dantès tras visitar a su padre; el establecimiento de Pamphile permite a los otros personajes observar su regreso. Capítulo 3 · Los catalanes · El narrador presenta una colonia de origen español, con continuidad lingüística y matrimonial. No se valida esta descripción etnográfica por la sola novela; allí vive Mercédès.",
+        "note": "Capítulo 1 · Escenario geográfico vinculado a la prometida de Dantès. Capítulo 2 · El padre y el hijo · Destino anunciado por Dantès tras visitar a su padre; el establecimiento de Pamphile permite a los otros personajes observar su regreso. Capítulo 3 · Los catalanes · El narrador presenta una colonia de origen español, con continuidad lingüística y matrimonial. No se valida esta descripción etnográfica por la sola novela; allí vive Mercédès. Capítulo 5 · El banquete de compromiso · Fernand acompaña allí a Mercédès. Capítulo 8 · El castillo de If · Edmond cree que una luz procede de casa de Mercédès.",
         "characterRange": [
           14100,
           14650
@@ -684,6 +903,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "El narrador presenta una colonia de origen español, con continuidad lingüística y matrimonial. No se valida esta descripción etnográfica por la sola novela; allí vive Mercédès."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              88434,
+              89609
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Fernand acompaña allí a Mercédès."
+          },
+          {
+            "chapter": 8,
+            "characterRange": [
+              148107,
+              149283
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond cree que una luz procede de casa de Mercédès."
           }
         ]
       },
@@ -766,13 +1003,24 @@
         "name": "Isla de Santa Elena",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Lugar mencionado en nota editorial sobre Bertrand y Napoleón, no escenario de acción del capítulo.",
+        "note": "Capítulo 1 · Lugar mencionado en nota editorial sobre Bertrand y Napoleón, no escenario de acción del capítulo. Capítulo 6 · El sustituto del procurador del rey · Salvieux afirma que Napoleón sería enviado allí; declaración narrativa.",
         "characterRange": [
           10650,
           11200
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 6,
+            "characterRange": [
+              104635,
+              105800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Salvieux afirma que Napoleón sería enviado allí; declaración narrativa."
+          }
+        ]
       },
       {
         "id": "waterloo",
@@ -818,7 +1066,7 @@
         "name": "Caderousse",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila. Capítulo 3 · Los catalanes · Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia.",
+        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila. Capítulo 3 · Los catalanes · Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia. Capítulo 4 · Complot · Objeta que la acusación es una infamia; la embriaguez debilita su intervención. Capítulo 5 · El banquete de compromiso · Recuerda el complot, quiere revelarlo y es disuadido por temor a parecer cómplice.",
         "characterRange": [
           22450,
           24750
@@ -834,6 +1082,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia."
+          },
+          {
+            "chapter": 4,
+            "characterRange": [
+              64810,
+              65977
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Objeta que la acusación es una infamia; la embriaguez debilita su intervención."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              87468,
+              88639
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Recuerda el complot, quiere revelarlo y es disuadido por temor a parecer cómplice."
           }
         ]
       },
@@ -842,7 +1108,7 @@
         "name": "Fernand",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo.",
+        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo. Capítulo 4 · Complot · Admite su odio, quiere separar a los novios y recoge el documento. No se afirma todavía el envío. Capítulo 5 · El banquete de compromiso · Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente.",
         "characterRange": [
           31530,
           31980
@@ -858,6 +1124,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo."
+          },
+          {
+            "chapter": 4,
+            "characterRange": [
+              60117,
+              61280
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Admite su odio, quiere separar a los novios y recoge el documento. No se afirma todavía el envío."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              84536,
+              85714
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente."
           }
         ],
         "aliases": [
@@ -869,13 +1153,33 @@
         "name": "Compadre Pamphile",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Persona que atiende o se encuentra en el establecimiento de la Reserva y afirma haber visto pasar a Dantès. El texto no precisa su apellido.",
+        "note": "Capítulo 2 · El padre y el hijo · Persona que atiende o se encuentra en el establecimiento de la Reserva y afirma haber visto pasar a Dantès. El texto no precisa su apellido. Capítulo 4 · Complot · Caderousse le pide más vino. Capítulo 5 · El banquete de compromiso · Sirve vino en el banquete.",
         "characterRange": [
           32000,
           32680
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 4,
+            "characterRange": [
+              56731,
+              57903
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Caderousse le pide más vino."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              73926,
+              75108
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Sirve vino en el banquete."
+          }
+        ]
       },
       {
         "id": "deuda-caderousse",
@@ -947,13 +1251,24 @@
         "name": "Fuerte de Saint-Nicolas (Marsella)",
         "kind": "Fortificación",
         "subtitle": "Referente citado en F83 · capítulo 2",
-        "note": "Capítulo 2 · El padre y el hijo · Ciudadela que Caderousse emplea para situar el barrio donde vive Mercédès. Referente geográfico real, sin corroborar por ello la escena.",
+        "note": "Capítulo 2 · El padre y el hijo · Ciudadela que Caderousse emplea para situar el barrio donde vive Mercédès. Referente geográfico real, sin corroborar por ello la escena. Capítulo 4 · Complot · El inicio alude al puerto de Saint-Nicolas.",
         "characterRange": [
           27940,
           28200
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 4,
+            "characterRange": [
+              54594,
+              55746
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El inicio alude al puerto de Saint-Nicolas."
+          }
+        ]
       },
       {
         "id": "senac",
@@ -973,20 +1288,31 @@
         "name": "Vieilles-Infirmeries (Marsella)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 2",
-        "note": "Capítulo 2 · El padre y el hijo · Topónimo que Caderousse menciona al sugerir un disgusto para Edmond. Identificación histórica exacta pendiente.",
+        "note": "Capítulo 2 · El padre y el hijo · Topónimo que Caderousse menciona al sugerir un disgusto para Edmond. Identificación histórica exacta pendiente. Capítulo 4 · Complot · Danglars afirma que Fernand toma ese camino; el narrador lo describe dirigiéndose hacia Pillon.",
         "characterRange": [
           31230,
           31530
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 4,
+            "characterRange": [
+              67234,
+              67750
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Danglars afirma que Fernand toma ese camino; el narrador lo describe dirigiéndose hacia Pillon."
+          }
+        ]
       },
       {
         "id": "establecimiento-reserva",
         "name": "Establecimiento de Pamphile en la Reserva",
         "kind": "Lugar ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Lugar donde Danglars y Caderousse se sientan a esperar noticias de Dantès. Distinto del muelle de la Reserva como referente geográfico. Capítulo 3 · Los catalanes · Danglars y Caderousse conversan con Fernand bajo el emparrado; Edmond anuncia que la comida de boda tendrá lugar en la Reserva.",
+        "note": "Capítulo 2 · El padre y el hijo · Lugar donde Danglars y Caderousse se sientan a esperar noticias de Dantès. Distinto del muelle de la Reserva como referente geográfico. Capítulo 3 · Los catalanes · Danglars y Caderousse conversan con Fernand bajo el emparrado; Edmond anuncia que la comida de boda tendrá lugar en la Reserva. Capítulo 4 · Complot · Escenario del complot y redacción. Capítulo 5 · El banquete de compromiso · Escenario del banquete y la detención.",
         "characterRange": [
           31990,
           32793
@@ -1002,6 +1328,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Danglars y Caderousse conversan con Fernand bajo el emparrado; Edmond anuncia que la comida de boda tendrá lugar en la Reserva."
+          },
+          {
+            "chapter": 4,
+            "characterRange": [
+              61659,
+              62816
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Escenario del complot y redacción."
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              67821,
+              69001
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Escenario del banquete y la detención."
           }
         ]
       },
@@ -1179,13 +1523,1657 @@
         "name": "Boda anunciada de Edmond y Mercédès",
         "kind": "Acontecimiento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 3 · Los catalanes · Edmond anuncia trámites ese mismo día y una celebración prevista para mañana o pasado mañana en la Reserva. Se trata de un proyecto de boda, no de una boda ya celebrada.",
+        "note": "Capítulo 3 · Los catalanes · Edmond anuncia trámites ese mismo día y una celebración prevista para mañana o pasado mañana en la Reserva. Se trata de un proyecto de boda, no de una boda ya celebrada. Capítulo 5 · El banquete de compromiso · Matrimonio civil anunciado para ese día; banquete definitivo para el 2 de marzo. Las fechas discrepan de la secuencia narrativa previa y posterior; no se fuerza una datación.",
         "characterRange": [
           52200,
           53700
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 5,
+            "characterRange": [
+              77297,
+              78477
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Matrimonio civil anunciado para ese día; banquete definitivo para el 2 de marzo. Las fechas discrepan de la secuencia narrativa previa y posterior; no se fuerza una datación."
+          }
+        ]
+      },
+      {
+        "id": "denuncia-dantes",
+        "name": "Denuncia anónima contra Edmond Dantès",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 4 · Complot · Documento acusatorio redactado por Danglars y recogido por Fernand. Las imputaciones son alegaciones dentro de la ficción. Capítulo 5 · El banquete de compromiso · Coincide el motivo del arresto; Danglars especula si Fernand envió el original, sin prueba material aquí. Capítulo 6 · El sustituto del procurador del rey · Villefort lee el documento ante invitados y explica su llegada. Capítulo 7 · El interrogatorio · Villefort muestra el documento y Edmond no reconoce la letra; se distingue de la carta de Elba.",
+        "characterRange": [
+          63472,
+          64640
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 5,
+            "characterRange": [
+              92495,
+              93673
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Coincide el motivo del arresto; Danglars especula si Fernand envió el original, sin prueba material aquí."
+          },
+          {
+            "chapter": 6,
+            "characterRange": [
+              114388,
+              115569
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Villefort lee el documento ante invitados y explica su llegada."
+          },
+          {
+            "chapter": 7,
+            "characterRange": [
+              129813,
+              130982
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Villefort muestra el documento y Edmond no reconoce la letra; se distingue de la carta de Elba."
+          }
+        ]
+      },
+      {
+        "id": "procurador-rey",
+        "name": "Procurador del rey de Marsella (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 4 · Complot · Autoridad judicial destinataria; distinta del sustituto Villefort, no identificada por nombre. Capítulo 6 · El sustituto del procurador del rey · Ausente cuando su secretario abre la denuncia.",
+        "characterRange": [
+          63517,
+          64694
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 6,
+            "characterRange": [
+              115056,
+              116236
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Ausente cuando su secretario abre la denuncia."
+          }
+        ]
+      },
+      {
+        "id": "conspiracion-bonapartista",
+        "name": "Presunta conspiración bonapartista de París (novela)",
+        "kind": "Organización ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 4 · Complot · La denuncia alega una junta destinataria de una carta; no acredita afiliación ni conocimiento de Edmond.",
+        "characterRange": [
+          63762,
+          64939
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
         "ontology": "fiction"
+      },
+      {
+        "id": "murat",
+        "name": "Joachim Murat",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 4",
+        "note": "Capítulo 4 · Complot · Figura histórica citada en denuncia y nota como rey de Nápoles. La misiva alegada no acredita su participación histórica.",
+        "characterRange": [
+          63797,
+          64960
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "caroline-bonaparte",
+        "name": "Caroline Bonaparte",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 4",
+        "note": "Capítulo 4 · Complot · Figura histórica citada por la nota de edición como esposa de Murat.",
+        "characterRange": [
+          63858,
+          65026
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "evangelio-mateo",
+        "name": "Evangelio según Mateo",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 4",
+        "note": "Capítulo 4 · Complot · Referencia evangélica utilizada retóricamente por Danglars y localizada en nota editorial.",
+        "characterRange": [
+          57238,
+          58397
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "evangelio-lucas",
+        "name": "Evangelio según Lucas",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 4",
+        "note": "Capítulo 4 · Complot · Referencia paralela en nota editorial.",
+        "characterRange": [
+          57249,
+          58408
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "noe-biblico",
+        "name": "Noé (referencia bíblica)",
+        "kind": "Personaje bíblico",
+        "subtitle": "Referente citado en F83 · capítulo 4",
+        "note": "Capítulo 4 · Complot · Tradición religiosa evocada en una canción de Caderousse, no suceso acreditado.",
+        "characterRange": [
+          57423,
+          58587
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "campanario-accoules",
+        "name": "Campanario de los Accoules (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 4",
+        "note": "Capítulo 4 · Complot · Topónimo del desafío verbal de Caderousse, reaparece en capítulo 8; identificación histórica por contrastar. Capítulo 8 · El castillo de If · Visible desde entorno judicial según narrador.",
+        "characterRange": [
+          65851,
+          67027
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 8,
+            "characterRange": [
+              141165,
+              142341
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Visible desde entorno judicial según narrador."
+          }
+        ]
+      },
+      {
+        "id": "rive-neuve",
+        "name": "Muelle de la Rive-Neuve (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 4",
+        "note": "Capítulo 4 · Complot · Vía portuaria mencionada en la salida de la Reserva.",
+        "characterRange": [
+          66714,
+          67750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "saint-victor",
+        "name": "Puerta de Saint-Victor (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 4",
+        "note": "Capítulo 4 · Complot · Topónimo de la salida de Danglars y Caderousse.",
+        "characterRange": [
+          66751,
+          67750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "pillon",
+        "name": "Pillon (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 4",
+        "note": "Capítulo 4 · Complot · Lugar de la marcha de Fernand; grafía y posible variante Pilon pendientes de contraste. Capítulo 8 · El castillo de If · Variante Pilon; se conserva identificador anterior hasta contraste cartográfico.",
+        "characterRange": [
+          67003,
+          67750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 8,
+            "characterRange": [
+              145570,
+              146734
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Variante Pilon; se conserva identificador anterior hasta contraste cartográfico."
+          }
+        ]
+      },
+      {
+        "id": "mozo-reserva",
+        "name": "Mozo de La Reserva",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 4 · Complot · Empleado anónimo que proporciona material de escritura; no consta que conozca su finalidad.",
+        "characterRange": [
+          61527,
+          62694
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "complot-dantes",
+        "name": "Complot contra Edmond Dantès",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 4 · Complot · Danglars concibe la denuncia, Fernand recupera el documento y Caderousse objeta; todavía no se muestra el envío.",
+        "characterRange": [
+          64555,
+          65721
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "banquete-compromiso",
+        "name": "Banquete de compromiso de Edmond y Mercédès",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Comida en La Reserva; la boda no llega a celebrarse.",
+        "characterRange": [
+          67821,
+          69001
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "arresto-dantes",
+        "name": "Arresto de Edmond Dantès durante el banquete",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · El comisario ejecuta una orden; Morrel informa después de la acusación política. Capítulo 6 · El sustituto del procurador del rey · Renée corrige culpable por acusado; Villefort atribuye la orden al secretario. Capítulo 7 · El interrogatorio · El interrogatorio no culmina en liberación ni sentencia. Capítulo 8 · El castillo de If · Desemboca en traslado sin nueva audiencia mostrada; la fecha discrepa de secuencia previa.",
+        "characterRange": [
+          81112,
+          82293
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 6,
+            "characterRange": [
+              115290,
+              116462
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Renée corrige culpable por acusado; Villefort atribuye la orden al secretario."
+          },
+          {
+            "chapter": 7,
+            "characterRange": [
+              119241,
+              120441
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El interrogatorio no culmina en liberación ni sentencia."
+          },
+          {
+            "chapter": 8,
+            "characterRange": [
+              142024,
+              143219
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Desemboca en traslado sin nueva audiencia mostrada; la fecha discrepa de secuencia previa."
+          }
+        ]
+      },
+      {
+        "id": "comisario-marsella",
+        "name": "Comisario de policía de Marsella (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Oficial anónimo conocido por Morrel que ejecuta la orden y declara desconocer el motivo. Capítulo 7 · El interrogatorio · Reconoce ignorar la conspiración y comunica información sobre el legajo. Capítulo 8 · El castillo de If · Entrega al preso a la custodia inicial tras el interrogatorio.",
+        "characterRange": [
+          80439,
+          81613
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              119241,
+              120441
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Reconoce ignorar la conspiración y comunica información sobre el legajo."
+          },
+          {
+            "chapter": 8,
+            "characterRange": [
+              140718,
+              141811
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Entrega al preso a la custodia inicial tras el interrogatorio."
+          }
+        ]
+      },
+      {
+        "id": "villefort",
+        "name": "Gérard de Villefort",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Sustituto del procurador realista al que Morrel intenta acudir. Capítulo 6 · El sustituto del procurador del rey · Prometido de Renée, ligado a aristocracia realista; proclama severidad, reconoce ambición y concibe el proceso como combate. Recibe noticia de la denuncia. Capítulo 7 · El interrogatorio · Identificado por nombre completo. Tiene 29 años según narrador; simpatiza inicialmente con Edmond pero cambia al descubrir carta para su padre, teme por su carrera, destruye el documento y exige silencio. Capítulo 8 · El castillo de If · La promesa previa contradice el encierro que experimenta Edmond.",
+        "characterRange": [
+          88919,
+          90087
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 6,
+            "characterRange": [
+              107576,
+              108761
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Prometido de Renée, ligado a aristocracia realista; proclama severidad, reconoce ambición y concibe el proceso como combate. Recibe noticia de la denuncia."
+          },
+          {
+            "chapter": 7,
+            "characterRange": [
+              117852,
+              119021
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Identificado por nombre completo. Tiene 29 años según narrador; simpatiza inicialmente con Edmond pero cambia al descubrir carta para su padre, teme por su carrera, destruye el documento y exige silencio."
+          },
+          {
+            "chapter": 8,
+            "characterRange": [
+              158573,
+              159769
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La promesa previa contradice el encierro que experimenta Edmond."
+          }
+        ],
+        "aliases": [
+          "Señor de Villefort"
+        ]
+      },
+      {
+        "id": "ayuntamiento-marsella",
+        "name": "Ayuntamiento de Marsella",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 5",
+        "note": "Capítulo 5 · El banquete de compromiso · Edmond anuncia que allí espera el alcalde para el matrimonio civil; no acredita una boda celebrada.",
+        "characterRange": [
+          76027,
+          77195
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "alcalde-marsella",
+        "name": "Alcalde de Marsella (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Autoridad anónima que, según Edmond, esperaba a los prometidos.",
+        "characterRange": [
+          75993,
+          77165
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "contrato-matrimonio",
+        "name": "Contrato matrimonial de Edmond y Mercédès",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Edmond afirma que está preparado; ambos poseen pocos bienes.",
+        "characterRange": [
+          76721,
+          77896
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "palacio-justicia",
+        "name": "Palacio de Justicia de Marsella",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 5",
+        "note": "Capítulo 5 · El banquete de compromiso · Destino de Morrel; edificio histórico exacto por contrastar. Capítulo 7 · El interrogatorio · Villefort afirma que mantendrá a Edmond allí temporalmente. Capítulo 8 · El castillo de If · Se describe una cárcel vecina, relación arquitectónica por contrastar.",
+        "characterRange": [
+          91791,
+          92971
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              138282,
+              139457
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Villefort afirma que mantendrá a Edmond allí temporalmente."
+          },
+          {
+            "chapter": 8,
+            "characterRange": [
+              141048,
+              142227
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se describe una cárcel vecina, relación arquitectónica por contrastar."
+          }
+        ]
+      },
+      {
+        "id": "alejandria",
+        "name": "Alejandría",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 5",
+        "note": "Capítulo 5 · El banquete de compromiso · Puerto de origen de algodón según Danglars.",
+        "characterRange": [
+          85692,
+          86863
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "pastret",
+        "name": "Casa Pastret (Alejandría, novela)",
+        "kind": "Empresa ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Casa comercial mencionada por Danglars; existencia histórica no contrastada.",
+        "characterRange": [
+          85717,
+          86882
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pascal",
+        "name": "Casa Pascal (Esmirna, novela)",
+        "kind": "Empresa ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Casa comercial mencionada por Danglars; existencia histórica no contrastada.",
+        "characterRange": [
+          85750,
+          86914
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "jardines-luxemburgo",
+        "name": "Jardines de Luxemburgo (París)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 5",
+        "note": "Capítulo 5 · El banquete de compromiso · Referente histórico de una comparación del aspecto del padre.",
+        "characterRange": [
+          70756,
+          71928
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tuilerias",
+        "name": "Palacio y jardines de las Tullerías",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 5",
+        "note": "Capítulo 5 · El banquete de compromiso · Referente citado en comparación y luego en relatos cortesanos. Capítulo 6 · El sustituto del procurador del rey · Salvieux sitúa allí su supuesta conversación cortesana.",
+        "characterRange": [
+          70781,
+          71947
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 6,
+            "characterRange": [
+              111006,
+              112181
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Salvieux sitúa allí su supuesta conversación cortesana."
+          }
+        ]
+      },
+      {
+        "id": "chipre",
+        "name": "Isla de Chipre",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 5",
+        "note": "Capítulo 5 · El banquete de compromiso · Comparación estética del narrador, no origen de Mercédès.",
+        "characterRange": [
+          71844,
+          73013
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ceos",
+        "name": "Isla de Ceos (Kea)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 5",
+        "note": "Capítulo 5 · El banquete de compromiso · Comparación estética del narrador.",
+        "characterRange": [
+          71844,
+          73013
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "arles",
+        "name": "Arlés",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 5",
+        "note": "Capítulo 5 · El banquete de compromiso · Ciudad evocada en descripción y comida del banquete.",
+        "characterRange": [
+          73445,
+          74616
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "francia",
+        "name": "Francia",
+        "kind": "Estado",
+        "subtitle": "Referente citado en F83 · capítulo 5",
+        "note": "Capítulo 5 · El banquete de compromiso · País citado en la descripción y en el contexto de la acusación.",
+        "characterRange": [
+          68053,
+          69222
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "amigas-mercedes",
+        "name": "Amigas catalanas de Mercédès (grupo)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Cuatro acompañantes sin identificación individual.",
+        "characterRange": [
+          69686,
+          70869
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "marineros-pharaon",
+        "name": "Tripulación del Pharaon",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Los marineros estiman a Edmond y celebran su esperado nombramiento.",
+        "characterRange": [
+          68313,
+          69498
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "marques-saint-meran",
+        "name": "Marqués de Saint-Méran",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Noble realista, padre de Renée y esposo de la marquesa; respalda el matrimonio y carrera de Villefort.",
+        "characterRange": [
+          96117,
+          97296
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "marquesa-saint-meran",
+        "name": "Marquesa de Saint-Méran",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Madre de Renée, realista intransigente; presiona a Villefort para que sea severo.",
+        "characterRange": [
+          96498,
+          97674
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "renee",
+        "name": "Renée de Saint-Méran",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Prometida de Villefort e hija de los marqueses; pide indulgencia y distingue acusado de culpable. Capítulo 7 · El interrogatorio · La boda común y su petición suscitan simpatía inicial; el narrador menciona dote y expectativas familiares.",
+        "characterRange": [
+          98848,
+          100022
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              118425,
+              119612
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La boda común y su petición suscitan simpatía inicial; el narrador menciona dote y expectativas familiares."
+          }
+        ]
+      },
+      {
+        "id": "noirtier",
+        "name": "Noirtier",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Padre de Villefort; antiguo girondino y senador según la conversación. Capítulo 7 · El interrogatorio · Destinatario de la carta y padre de Villefort; el contenido de la misiva no se revela. Capítulo 8 · El castillo de If · Recuerda la exigencia de no revelar el nombre.",
+        "characterRange": [
+          101785,
+          102956
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              136562,
+              137754
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Destinatario de la carta y padre de Villefort; el contenido de la misiva no se revela."
+          },
+          {
+            "chapter": 8,
+            "characterRange": [
+              147291,
+              148471
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Recuerda la exigencia de no revelar el nombre."
+          }
+        ]
+      },
+      {
+        "id": "conde-salvieux",
+        "name": "Conde de Salvieux",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Amigo del marqués y chambelán del conde de Artois, según narrador.",
+        "characterRange": [
+          104356,
+          105523
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "hija-salvieux",
+        "name": "Hija del conde de Salvieux",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Amiga de Renée, sin nombre, desea presenciar procesos políticos.",
+        "characterRange": [
+          105839,
+          107015
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "padre-marquesa",
+        "name": "Padre de la marquesa de Saint-Méran",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Se afirma que murió en el cadalso durante el Terror.",
+        "characterRange": [
+          101416,
+          102589
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "criado-villefort",
+        "name": "Criado del banquete de Villefort",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Mensajero anónimo comunica una noticia al sustituto.",
+        "characterRange": [
+          112964,
+          114129
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "secretario-procurador",
+        "name": "Secretario del procurador del rey (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Según Villefort abre la denuncia y dispone el arresto.",
+        "characterRange": [
+          115088,
+          116271
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "banquete-villefort",
+        "name": "Banquete de compromiso de Villefort y Renée",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Celebración aristocrática paralela a la de Edmond.",
+        "characterRange": [
+          94247,
+          95417
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "grand-cours",
+        "name": "Calle de Grand-Cours (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Topónimo del lugar del banquete.",
+        "characterRange": [
+          94187,
+          95273
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "fuente-medusas",
+        "name": "Fuente de las Medusas (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Referente urbano citado.",
+        "characterRange": [
+          94187,
+          95312
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "puget",
+        "name": "Pierre Puget",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Artista citado por apellido como autor de casas; atribución por contrastar.",
+        "characterRange": [
+          94225,
+          95395
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ejercito-conde",
+        "name": "Ejército de Condé",
+        "kind": "Organización",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Ejército realista de emigrados mencionado por narrador; participación de personajes ficticios no verifica hechos reales.",
+        "characterRange": [
+          94642,
+          95809
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "mediodia-frances",
+        "name": "Mediodía francés",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Sur de Francia, escenario de antagonismos según narrador.",
+        "characterRange": [
+          95031,
+          96191
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "moscu",
+        "name": "Moscú",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Ciudad evocada por militares al criticar a Napoleón.",
+        "characterRange": [
+          95741,
+          96912
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "leipzig",
+        "name": "Leipzig",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Ciudad evocada en relación con derrotas napoleónicas.",
+        "characterRange": [
+          95741,
+          96912
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "josefina",
+        "name": "Josefina de Beauharnais",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Primera esposa de Napoleón según nota; se alude a su divorcio.",
+        "characterRange": [
+          95783,
+          96953
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "orden-saint-louis",
+        "name": "Orden de San Luis",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Orden honorífica francesa citada en la condecoración del marqués.",
+        "characterRange": [
+          96039,
+          97208
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "luis-xviii",
+        "name": "Luis XVIII de Francia",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Monarca real celebrado por invitados; palabras atribuidas sobre Villefort son ficción.",
+        "characterRange": [
+          96099,
+          97263
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "luis-xiv",
+        "name": "Luis XIV de Francia",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Monarca citado en nota sobre la Orden de San Luis.",
+        "characterRange": [
+          97567,
+          98725
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "hartwell",
+        "name": "Hartwell (Buckinghamshire)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Lugar de exilio de Luis XVIII citado en nota.",
+        "characterRange": [
+          96192,
+          97364
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "terror",
+        "name": "El Terror de la Revolución francesa",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Periodo histórico evocado; pérdidas de personajes pertenecen a la ficción.",
+        "characterRange": [
+          96842,
+          98009
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "revolucion-francesa",
+        "name": "Revolución francesa",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Contexto histórico referido en la nota.",
+        "characterRange": [
+          98110,
+          99279
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "mahoma",
+        "name": "Mahoma",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Referente histórico-religioso usado retóricamente por Villefort; no equivalencia factual.",
+        "characterRange": [
+          99413,
+          100582
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "robespierre",
+        "name": "Maximilien Robespierre",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Figura histórica comparada con Napoleón por Villefort.",
+        "characterRange": [
+          99669,
+          100839
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "plaza-luis-xv",
+        "name": "Plaza de Luis XV (París)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Topónimo histórico evocado; denominación precisa por contrastar.",
+        "characterRange": [
+          99868,
+          101034
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "plaza-vendome",
+        "name": "Plaza Vendôme (París)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Lugar histórico usado en contraste retórico.",
+        "characterRange": [
+          99921,
+          101087
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "columna-vendome",
+        "name": "Columna Vendôme",
+        "kind": "Monumento",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Monumento que Villefort contrapone a la guillotina.",
+        "characterRange": [
+          99938,
+          101104
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "termidor",
+        "name": "9 de Termidor (1794)",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Fecha política citada; la nota sobre ejecución y fecha requiere revisión.",
+        "characterRange": [
+          100256,
+          101422
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "abdicacion-1814",
+        "name": "Abdicación de Napoleón en 1814",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Villefort celebra el 4 de abril; nota distingue renuncia y fecha posterior.",
+        "characterRange": [
+          100278,
+          101446
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cromwell",
+        "name": "Oliver Cromwell",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Figura histórica citada como comparación de persistencia de seguidores.",
+        "characterRange": [
+          100548,
+          101706
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "girondinos",
+        "name": "Girondinos",
+        "kind": "Organización",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Grupo político de la Revolución citado por ascendencia de Villefort.",
+        "characterRange": [
+          101098,
+          102268
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gironda",
+        "name": "Gironda",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Departamento al que remite la nota.",
+        "characterRange": [
+          103829,
+          105001
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "asamblea-nacional-fr",
+        "name": "Asamblea Nacional francesa (Revolución)",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Institución histórica mencionada por la nota.",
+        "characterRange": [
+          103731,
+          104898
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "convencion-nacional",
+        "name": "Convención Nacional francesa",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Institución revolucionaria citada en nota.",
+        "characterRange": [
+          103757,
+          104917
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "conde-artois",
+        "name": "Conde de Artois (futuro Carlos X)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Figura histórica de quien Salvieux es chambelán en la ficción.",
+        "characterRange": [
+          104430,
+          105595
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "santa-alianza",
+        "name": "Santa Alianza",
+        "kind": "Organización",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Citada en escena de comienzos de 1815; la nota fecha su firma en septiembre de 1815, posible anacronismo.",
+        "characterRange": [
+          104465,
+          105630
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "duque-enghien",
+        "name": "Duque de Enghien",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Figura histórica cuya ejecución invoca Salvieux al discutir los tratados.",
+        "characterRange": [
+          105250,
+          106416
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tratados-1814",
+        "name": "Tratados de 1814 (referencia de la novela)",
+        "kind": "Documento",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Alusión genérica a tratados que protegerían a Napoleón; instrumento exacto no identificado.",
+        "characterRange": [
+          105056,
+          106222
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "corcega",
+        "name": "Córcega",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Isla natal de Napoleón citada al hablar de Elba.",
+        "characterRange": [
+          104875,
+          106038
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "italia",
+        "name": "Italia (referente geográfico histórico)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Referente geográfico invocado al discutir la posición de Elba.",
+        "characterRange": [
+          104951,
+          106119
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "hijo-napoleon",
+        "name": "Hijo de Napoleón (referencia en F83)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · El diálogo alude a su hijo sin nombrarlo; identidad no ratificada en este capítulo.",
+        "characterRange": [
+          104994,
+          106165
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "imperio-austriaco",
+        "name": "Imperio austríaco",
+        "kind": "Estado",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Austria se menciona en la nota sobre Santa Alianza; nombre histórico del Estado.",
+        "characterRange": [
+          106107,
+          107276
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "imperio-ruso",
+        "name": "Imperio ruso",
+        "kind": "Estado",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Rusia aparece en nota sobre Santa Alianza y conversación bélica.",
+        "characterRange": [
+          106128,
+          107283
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "prusia",
+        "name": "Prusia",
+        "kind": "Estado",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Estado citado en nota de la edición.",
+        "characterRange": [
+          106136,
+          107292
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "esculapio",
+        "name": "Esculapio (referente mitológico)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado en F83 · capítulo 6",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Figura clásica evocada para comparar justicia y medicina; no personaje histórico.",
+        "characterRange": [
+          113521,
+          114694
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "interrogatorio-dantes",
+        "name": "Interrogatorio de Edmond Dantès por Villefort",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 7 · El interrogatorio · El sustituto cambia su valoración al descubrir al destinatario de la carta.",
+        "characterRange": [
+          123028,
+          124205
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carta-elba-noirtier",
+        "name": "Carta de Elba dirigida a Noirtier",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Distinta de la denuncia anónima. Dantès afirma recibirla de Bertrand y desconocer su contenido; Villefort la destruye. Capítulo 8 · El castillo de If · Edmond interpreta su destrucción como garantía de libertad.",
+        "characterRange": [
+          133948,
+          135115
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 8,
+            "characterRange": [
+              147363,
+              148564
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond interpreta su destrucción como garantía de libertad."
+          }
+        ]
+      },
+      {
+        "id": "sortija-leclere",
+        "name": "Sortija entregada por Leclère",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Objeto que Dantès dice recibir del capitán para acceder a Bertrand.",
+        "characterRange": [
+          131931,
+          133103
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "legajo-dantes",
+        "name": "Legajo de papeles incautados a Edmond Dantès",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Documentos reunidos por policía y examinados por Villefort.",
+        "characterRange": [
+          119293,
+          120463
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "despacho-villefort",
+        "name": "Despacho de Villefort (novela)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Lugar del interrogatorio y destrucción de la carta.",
+        "characterRange": [
+          123863,
+          125041
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "juez-instruccion",
+        "name": "Juez de instrucción de Marsella (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Magistrado sin identificar al que Villefort dice necesitar consultar; no se muestra la consulta.",
+        "characterRange": [
+          137360,
+          138547
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "grande-rue",
+        "name": "Grande-Rue (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 7",
+        "note": "Capítulo 7 · El interrogatorio · Calle del encuentro con Morrel, grafía de edición.",
+        "characterRange": [
+          119838,
+          121001
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "rue-conseils",
+        "name": "Calle de los Conseils (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 7",
+        "note": "Capítulo 7 · El interrogatorio · Topónimo del encuentro, identificación pendiente.",
+        "characterRange": [
+          119869,
+          121037
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "coq-heron",
+        "name": "Calle de Coq-Héron (París)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 7",
+        "note": "Capítulo 7 · El interrogatorio · Destino de correspondencia narrativa, no domicilio histórico acreditado.",
+        "characterRange": [
+          133967,
+          135135
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "carcel-marsella",
+        "name": "Cárcel contigua al Palacio de Justicia de Marsella",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Primera custodia de Edmond; identificación histórica exacta del edificio pendiente.",
+        "characterRange": [
+          141048,
+          142227
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "traslado-if",
+        "name": "Traslado de Edmond Dantès al castillo de If",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 8 · El castillo de If · Traslado a la fortaleza sin que el preso conozca inicialmente su destino.",
+        "characterRange": [
+          150715,
+          151904
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "encierro-if",
+        "name": "Encierro de Edmond Dantès en el castillo de If",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 8 · El castillo de If · Reclusión en el castillo y traslado a un calabozo inferior.",
+        "characterRange": [
+          162340,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "gendarme-if",
+        "name": "Gendarme de la escolta de Edmond (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 8 · El castillo de If · Agente anónimo que responde sobre el destino.",
+        "characterRange": [
+          149509,
+          150679
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "guardia-municipal",
+        "name": "Guardia municipal de la escolta de Edmond (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 8 · El castillo de If · Agente anónimo que acompaña el traslado.",
+        "characterRange": [
+          143430,
+          144600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carcelero-if",
+        "name": "Carcelero del castillo de If (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 8 · El castillo de If · Atiende a Edmond, rechaza peticiones y lo clasifica como loco antes de traslado interno.",
+        "characterRange": [
+          154953,
+          156123
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "gobernador-if",
+        "name": "Gobernador del castillo de If (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 8 · El castillo de If · Autoridad anónima a quien Edmond desea ver.",
+        "characterRange": [
+          155157,
+          156340
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "abate-anonimo",
+        "name": "Abate preso en el castillo de If (nombre aún no indicado)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 8 · El castillo de If · Preso referido por carcelero; supuesta locura no diagnosticada. No se anticipa su nombre.",
+        "characterRange": [
+          160510,
+          161687
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "calabozo-superior",
+        "name": "Primer calabozo de Edmond en el castillo de If",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 8 · El castillo de If · Estancia húmeda y oscura de su primera reclusión.",
+        "characterRange": [
+          155093,
+          156281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "calabozo-inferior",
+        "name": "Calabozo subterráneo de Edmond en el castillo de If",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 8 · El castillo de If · Dependencia a la que se lo traslada.",
+        "characterRange": [
+          162376,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "calle-tesoreria",
+        "name": "Calle de la Tesorería (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Topónimo del trayecto narrado.",
+        "characterRange": [
+          144208,
+          145379
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "saint-laurent",
+        "name": "Calle de Saint-Laurent (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Topónimo portuario.",
+        "characterRange": [
+          144262,
+          145434
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "taramis",
+        "name": "Calle de Taramis (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Grafía por contrastar.",
+        "characterRange": [
+          144287,
+          145450
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "consigna-marsella",
+        "name": "La Consigna (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Referente portuario por identificar históricamente.",
+        "characterRange": [
+          144356,
+          145526
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tete-mort",
+        "name": "Tête de Mort (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Referente costero, grafía e identificación por contrastar.",
+        "characterRange": [
+          146370,
+          147535
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "pharo",
+        "name": "Columna del Pharo (Marsella, referencia de la novela)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Referente topográfico por identificar.",
+        "characterRange": [
+          146412,
+          147579
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ratonneau",
+        "name": "Isla de Ratonneau",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Isla real con faro citada en la narración.",
+        "characterRange": [
+          147717,
+          148884
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "genova",
+        "name": "Génova (referencia geográfica)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Evocada en una posibilidad imaginada por Edmond; no se realiza viaje.",
+        "characterRange": [
+          157974,
+          159143
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "toscana",
+        "name": "Toscana",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Comparación lingüística del narrador, no viaje.",
+        "characterRange": [
+          158257,
+          159422
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "castilla",
+        "name": "Castilla",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 8",
+        "note": "Capítulo 8 · El castillo de If · Comparación lingüística del narrador, no viaje.",
+        "characterRange": [
+          158287,
+          159461
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
       }
     ],
     "canonicalDriveReview": {
@@ -1228,6 +3216,46 @@
           "readAt": "2026-12-14",
           "method": "Lectura directa del TXT canónico institucional; SHA-256 de archivo y lote verificados, índices UTF-16, sin minutaje.",
           "findings": "Capítulo 3 completo: identificación de Fernand, descripción narrativa de los Catalans, parentescos, conflicto afectivo, presión de normas comunitarias, reunión de los tres personajes adversos a Dantès y anuncio de la boda y viaje a París."
+        },
+        {
+          "start": 54594,
+          "end": 67750,
+          "sha256": "0e83ff64a7feba1518de8a8637adf470ec91cfb8d70b1d495a794e6f9981927a",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 4 · Complot completo. Denuncia anónima, conspiración narrativa, corresponsabilidad, atribución, objeción moral y motivos divergentes."
+        },
+        {
+          "start": 67750,
+          "end": 94187,
+          "sha256": "a0ead975e5d30573ac491b8456be3614446132fcfe57d8022058943e3e1a84b2",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 5 · El banquete de compromiso completo. Banquete, arresto, sospecha política, silencio bajo presión, desplazamiento de responsabilidad, mando provisional y legitimidad del liderazgo."
+        },
+        {
+          "start": 94187,
+          "end": 117431,
+          "sha256": "f7f61b4608493292a40e05c49b0b6f0c64f41987189eb302205bad5ce7532ab6",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 6 · El sustituto del procurador del rey completo. Familia Saint-Méran, Noirtier, referentes históricos y anacronismo posible, incentivos judiciales, presunción de inocencia, polarización y retórica."
+        },
+        {
+          "start": 117431,
+          "end": 140718,
+          "sha256": "6f13bb3f1f12d9c51fd93a9df2d906f8ad244eba8efd89d76921fcf148f141d9",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 7 · El interrogatorio completo. Interrogatorio, identificación de Gérard de Villefort, destinatario Noirtier, documentos diferenciados, conflictos de interés, destrucción de evidencia y distinción entre posesión e intención."
+        },
+        {
+          "start": 140718,
+          "end": 163285,
+          "sha256": "39476f2c199cd4d1815b46ba675fa738164c6b2fceaad2826a274dad5bb272db",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 8 · El castillo de If completo. Traslado, prisión, autoridades y abate aún anónimo, incertidumbre, confianza, condiciones de custodia, etiquetado y discrepancia de fechas narrativas."
         }
       ]
     },
@@ -1293,28 +3321,52 @@
         "b": "pharaon",
         "type": "Ficción · Sobrecargo",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 1 · Danglars representa los intereses comerciales del naviero.",
+        "note": "Capítulo 1 · Danglars representa los intereses comerciales del naviero. Capítulo 5 · El banquete de compromiso · Morrel le encarga mando provisional.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           5600,
           7200
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 5,
+            "characterRange": [
+              90961,
+              92132
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Morrel le encarga mando provisional.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
       },
       {
         "a": "morrel",
         "b": "edmond-dantes",
         "type": "Ficción · Patronazgo y propuesta de ascenso",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 1 · Morrel lo considera competente y promete favorecer su nombramiento, que depende del socio.",
+        "note": "Capítulo 1 · Morrel lo considera competente y promete favorecer su nombramiento, que depende del socio. Capítulo 7 · El interrogatorio · Morrel defiende su honradez y competencia.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           15500,
           16800
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              120442,
+              121621
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Morrel defiende su honradez y competencia.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
       },
       {
         "a": "danglars",
@@ -1361,7 +3413,7 @@
         "b": "mercedes",
         "type": "Ficción · Compromiso matrimonial",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 1 · Dantès aclara que Mercédès es su prometida. Capítulo 3 · Los catalanes · El regreso confirma la fidelidad de Mercédès y ambos anuncian próximos preparativos de boda.",
+        "note": "Capítulo 1 · Dantès aclara que Mercédès es su prometida. Capítulo 3 · Los catalanes · El regreso confirma la fidelidad de Mercédès y ambos anuncian próximos preparativos de boda. Capítulo 8 · El castillo de If · Desea comunicarle su situación.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
@@ -1378,6 +3430,16 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "El regreso confirma la fidelidad de Mercédès y ambos anuncian próximos preparativos de boda.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 8,
+            "characterRange": [
+              161019,
+              162200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Desea comunicarle su situación.",
             "claimStatus": "relacion_narrativa"
           }
         ]
@@ -1927,7 +3989,7 @@
         "b": "danglars",
         "type": "Ficción · Intercambio de información y hostilidad compartida",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Caderousse informa a Danglars del ascenso esperado, dinero, estado de ánimo y vida privada de Edmond. Danglars propone impedir su ascenso; no se acredita aún un complot ejecutado. Capítulo 3 · Los catalanes · Conversan con Fernand; Caderousse está embriagado y manifiesta envidia. Danglars evalúa a ambos como posibles instrumentos y decide intervenir por su cuenta si es preciso.",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse informa a Danglars del ascenso esperado, dinero, estado de ánimo y vida privada de Edmond. Danglars propone impedir su ascenso; no se acredita aún un complot ejecutado. Capítulo 3 · Los catalanes · Conversan con Fernand; Caderousse está embriagado y manifiesta envidia. Danglars evalúa a ambos como posibles instrumentos y decide intervenir por su cuenta si es preciso. Capítulo 4 · Complot · Danglars desacredita la objeción de Caderousse. Capítulo 5 · El banquete de compromiso · Danglars lo disuade de revelar el complot.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
@@ -1944,6 +4006,26 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Conversan con Fernand; Caderousse está embriagado y manifiesta envidia. Danglars evalúa a ambos como posibles instrumentos y decide intervenir por su cuenta si es preciso.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 4,
+            "characterRange": [
+              64810,
+              65977
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Danglars desacredita la objeción de Caderousse.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              87804,
+              88981
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Danglars lo disuade de revelar el complot.",
             "claimStatus": "relacion_narrativa"
           }
         ]
@@ -1981,7 +4063,7 @@
         "b": "primo-mercedes",
         "type": "Ficción · Parentesco referido",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Caderousse afirma que Mercédès llama primo al joven que la acompaña; se conserva como información narrada por el personaje. Capítulo 3 · Los catalanes · El parentesco queda confirmado por Mercédès: es hijo del hermano de su padre. Ella rechaza el matrimonio y sólo ofrece afecto fraternal. Fernand sigue enamorado de ella.",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse afirma que Mercédès llama primo al joven que la acompaña; se conserva como información narrada por el personaje. Capítulo 3 · Los catalanes · El parentesco queda confirmado por Mercédès: es hijo del hermano de su padre. Ella rechaza el matrimonio y sólo ofrece afecto fraternal. Fernand sigue enamorado de ella. Capítulo 5 · El banquete de compromiso · La acompaña al barrio.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
@@ -1999,6 +4081,16 @@
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "El parentesco queda confirmado por Mercédès: es hijo del hermano de su padre. Ella rechaza el matrimonio y sólo ofrece afecto fraternal. Fernand sigue enamorado de ella.",
             "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 5,
+            "characterRange": [
+              88434,
+              89609
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La acompaña al barrio.",
+            "claimStatus": "relacion_narrativa"
           }
         ],
         "previousClaimStatus": "declaracion_en_ficcion"
@@ -2008,7 +4100,7 @@
         "b": "primo-mercedes",
         "type": "Ficción · Interés por posible rival sentimental",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Danglars pregunta si el joven corteja a Mercédès. Caderousse únicamente lo supone. Capítulo 3 · Los catalanes · Danglars observa y explora los celos de Fernand, finge compadecerlo y evalúa si puede aprovechar su hostilidad. La idea de actuar contra Edmond aún no se concreta.",
+        "note": "Capítulo 2 · El padre y el hijo · Danglars pregunta si el joven corteja a Mercédès. Caderousse únicamente lo supone. Capítulo 3 · Los catalanes · Danglars observa y explora los celos de Fernand, finge compadecerlo y evalúa si puede aprovechar su hostilidad. La idea de actuar contra Edmond aún no se concreta. Capítulo 4 · Complot · Danglars promueve la maniobra y Fernand recupera la denuncia.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
@@ -2025,6 +4117,16 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Danglars observa y explora los celos de Fernand, finge compadecerlo y evalúa si puede aprovechar su hostilidad. La idea de actuar contra Edmond aún no se concreta.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 4,
+            "characterRange": [
+              66930,
+              67750
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Danglars promueve la maniobra y Fernand recupera la denuncia.",
             "claimStatus": "relacion_narrativa"
           }
         ],
@@ -2315,14 +4417,26 @@
         "b": "edmond-dantes",
         "type": "Ficción · Rivalidad sentimental",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 3 · Los catalanes · Fernand reacciona con hostilidad ante el regreso de Edmond, a quien Mercédès ama; el saludo se produce por intervención de ella.",
+        "note": "Capítulo 3 · Los catalanes · Fernand reacciona con hostilidad ante el regreso de Edmond, a quien Mercédès ama; el saludo se produce por intervención de ella. Capítulo 4 · Complot · Fernand declara su odio; el proyecto se orienta a separar a los novios.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           40750,
           44300
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 4,
+            "characterRange": [
+              60117,
+              61280
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Fernand declara su odio; el proyecto se orienta a separar a los novios.",
+            "claimStatus": "declaracion_en_ficcion"
+          }
+        ]
       },
       {
         "a": "primo-mercedes",
@@ -2531,6 +4645,2196 @@
         "characterRange": [
           53500,
           54060
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Autoría",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · Danglars redacta la acusación; su contenido no se toma por verdadero.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          63472,
+          64640
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Recogida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · Fernand recupera el papel; aún no se muestra la entrega.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          66930,
+          67750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Objeción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · Caderousse califica de infamia la denuncia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          64810,
+          65977
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "denuncia-dantes",
+        "b": "edmond-dantes",
+        "type": "Ficción · Acusación no probada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · Se le acusa de actividades bonapartistas.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          63472,
+          64640
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "denuncia-dantes",
+        "b": "procurador-rey",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · El documento se dirige al procurador.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          63517,
+          64694
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "denuncia-dantes",
+        "b": "conspiracion-bonapartista",
+        "type": "Ficción · Imputación política",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · Alegación de afiliación no demostrada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          63762,
+          64939
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "denuncia-dantes",
+        "b": "murat",
+        "type": "Ficción · Remitente alegado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · La denuncia atribuye una misiva a Murat.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          63681,
+          64851
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "denuncia-dantes",
+        "b": "napoleon",
+        "type": "Ficción · Correspondencia alegada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · Atribuye correspondencia a Napoleón; no es prueba histórica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          63714,
+          64881
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "complot-dantes",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Documento central",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · El papel es objeto central del complot.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          64555,
+          65721
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "complot-dantes",
+        "b": "danglars",
+        "type": "Ficción · Promotor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · Su interés es impedir el ascenso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          55824,
+          57007
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "complot-dantes",
+        "b": "primo-mercedes",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · Fernand recupera el documento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          66930,
+          67750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "complot-dantes",
+        "b": "caderousse",
+        "type": "Ficción · Testigo y objetor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · Conoce la discusión y se opone verbalmente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          64810,
+          65977
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "complot-dantes",
+        "b": "edmond-dantes",
+        "type": "Ficción · Objetivo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · La víctima proyectada es Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          55843,
+          57007
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "complot-dantes",
+        "b": "establecimiento-reserva",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · El diálogo ocurre en La Reserva.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          61659,
+          62816
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mozo-reserva",
+        "b": "establecimiento-reserva",
+        "type": "Ficción · Trabajo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · El empleado atiende a los presentes.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          61527,
+          62694
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "murat",
+        "b": "caroline-bonaparte",
+        "type": "Ficción · Matrimonio citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · La nota editorial los identifica como cónyuges; contraste externo pendiente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          63858,
+          65026
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caroline-bonaparte",
+        "b": "napoleon",
+        "type": "Ficción · Parentesco citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 4 · Complot · La nota la identifica como hermana de Napoleón.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          63858,
+          65026
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "establecimiento-reserva",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Se celebra en La Reserva.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          67821,
+          69001
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "boda-prevista",
+        "type": "Ficción · Preparativos",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · El enlace queda interrumpido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          77297,
+          78477
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "edmond-dantes",
+        "type": "Ficción · Prometido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Edmond anuncia matrimonio próximo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          75352,
+          76529
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "mercedes",
+        "type": "Ficción · Prometida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Asiste como prometida.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          69686,
+          70869
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "padre-dantes",
+        "type": "Ficción · Asistencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · El padre se sienta junto a Mercédès.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          72859,
+          74025
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "morrel",
+        "type": "Ficción · Respaldo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Reafirma apoyo al nombramiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          72559,
+          73726
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "danglars",
+        "type": "Ficción · Asistencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Edmond le ofrece un lugar de honor.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          73276,
+          74450
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "primo-mercedes",
+        "type": "Ficción · Asistencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Asiste inquieto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          69847,
+          71026
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "caderousse",
+        "type": "Ficción · Asistencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Participa y comenta lo ocurrido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          70941,
+          72129
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "amigas-mercedes",
+        "type": "Ficción · Acompañamiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Cuatro amigas acompañan a la novia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          69686,
+          70869
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "marineros-pharaon",
+        "type": "Ficción · Asistencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Marineros honran a los novios.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          68313,
+          69498
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-compromiso",
+        "b": "pamphile",
+        "type": "Ficción · Servicio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Sirve vino.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          73926,
+          75108
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arresto-dantes",
+        "b": "edmond-dantes",
+        "type": "Ficción · Detenido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Edmond se entrega.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          81112,
+          82293
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arresto-dantes",
+        "b": "comisario-marsella",
+        "type": "Ficción · Ejecución",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · El comisario ejecuta la orden.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          81112,
+          82293
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arresto-dantes",
+        "b": "banquete-compromiso",
+        "type": "Ficción · Interrupción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Interrumpe el banquete.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          81112,
+          82293
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arresto-dantes",
+        "b": "boda-prevista",
+        "type": "Ficción · Impedimento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · El enlace anunciado no llega a celebrarse.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          81112,
+          82293
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arresto-dantes",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Causa sospechada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · El motivo coincide; no se muestra el envío.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          87005,
+          88177
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arresto-dantes",
+        "b": "conspiracion-bonapartista",
+        "type": "Ficción · Motivo comunicado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Morrel comunica la acusación, no culpabilidad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          87005,
+          88177
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arresto-dantes",
+        "b": "morrel",
+        "type": "Ficción · Intercesión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Busca noticias.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          84041,
+          85221
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arresto-dantes",
+        "b": "padre-dantes",
+        "type": "Ficción · Afectación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · El padre suplica al comisario.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          81624,
+          82787
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arresto-dantes",
+        "b": "mercedes",
+        "type": "Ficción · Afectación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Despide angustiada a Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          83647,
+          84812
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "comisario-marsella",
+        "type": "Ficción · Conocimiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Morrel intenta aclarar el error.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          80605,
+          81770
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "villefort",
+        "type": "Ficción · Intercesión prevista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Se propone hablar con el sustituto. Capítulo 7 · El interrogatorio · Aval del naviero, suspicacia del sustituto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          88919,
+          90087
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              121780,
+              122943
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Aval del naviero, suspicacia del sustituto.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
+      },
+      {
+        "a": "villefort",
+        "b": "procurador-rey",
+        "type": "Ficción · Subordinación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Es el sustituto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          88885,
+          90067
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "boda-prevista",
+        "b": "ayuntamiento-marsella",
+        "type": "Ficción · Lugar previsto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Edmond anuncia el matrimonio civil.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          76027,
+          77195
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "boda-prevista",
+        "b": "alcalde-marsella",
+        "type": "Ficción · Autoridad prevista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · El alcalde supuestamente espera a los novios.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          75993,
+          77165
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "boda-prevista",
+        "b": "contrato-matrimonio",
+        "type": "Ficción · Formalidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Edmond afirma que está preparado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          76721,
+          77896
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "contrato-matrimonio",
+        "b": "edmond-dantes",
+        "type": "Ficción · Parte",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Edmond se refiere a sus escasos bienes.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          76721,
+          77896
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "contrato-matrimonio",
+        "b": "mercedes",
+        "type": "Ficción · Parte",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Se alude a su escasez patrimonial.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          76748,
+          77920
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon",
+        "b": "alejandria",
+        "type": "Ficción · Comercio narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Danglars menciona algodón.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          85692,
+          86863
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pastret",
+        "b": "alejandria",
+        "type": "Ficción · Ubicación referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Casa comercial situada en Alejandría.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          85717,
+          86882
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pascal",
+        "b": "esmirna",
+        "type": "Ficción · Ubicación referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Casa comercial situada en Esmirna.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          85750,
+          86914
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon",
+        "b": "pastret",
+        "type": "Ficción · Proveedor referido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Danglars atribuye algodón a esa casa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          85717,
+          86882
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon",
+        "b": "pascal",
+        "type": "Ficción · Proveedor referido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Danglars atribuye algodón a esa casa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          85750,
+          86914
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marineros-pharaon",
+        "b": "pharaon",
+        "type": "Ficción · Tripulación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Pertenecen al barco en la narración.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          68313,
+          69498
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marineros-pharaon",
+        "b": "edmond-dantes",
+        "type": "Ficción · Reconocimiento del liderazgo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Los subordinados lo aprecian.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          69147,
+          70331
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "morrel",
+        "type": "Ficción · Confianza y mando",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 5 · El banquete de compromiso · Obtiene autorización.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          90961,
+          92132
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marques-saint-meran",
+        "b": "marquesa-saint-meran",
+        "type": "Ficción · Matrimonio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Anfitriones y padres de Renée.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          98848,
+          100022
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marques-saint-meran",
+        "b": "renee",
+        "type": "Ficción · Filiación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Renée es hija del marqués.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          102008,
+          103184
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marquesa-saint-meran",
+        "b": "renee",
+        "type": "Ficción · Filiación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Discrepan sobre severidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          116680,
+          117431
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "renee",
+        "b": "villefort",
+        "type": "Ficción · Compromiso",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Son prometidos; Renée pide indulgencia. Capítulo 7 · El interrogatorio · La petición suscita simpatía inicial.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          115690,
+          116867
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              128077,
+              129259
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La petición suscita simpatía inicial.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
+      },
+      {
+        "a": "villefort",
+        "b": "noirtier",
+        "type": "Ficción · Filiación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Reconoce a su padre y dice distanciarse de su filiación política. Capítulo 7 · El interrogatorio · El parentesco amenaza su posición según el personaje.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          102361,
+          103549
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              136562,
+              137754
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El parentesco amenaza su posición según el personaje.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
+      },
+      {
+        "a": "marquesa-saint-meran",
+        "b": "noirtier",
+        "type": "Ficción · Antagonismo político",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Reprocha su pasado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          101785,
+          102956
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marquesa-saint-meran",
+        "b": "padre-marquesa",
+        "type": "Ficción · Filiación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Se alude a su padre muerto.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          101416,
+          102589
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "padre-marquesa",
+        "b": "terror",
+        "type": "Ficción · Muerte atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Se atribuye al Terror una muerte ficticia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          101416,
+          102589
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "girondinos",
+        "type": "Ficción · Afiliación pasada referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Los personajes lo presentan como antiguo girondino.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          101210,
+          102382
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "marquesa-saint-meran",
+        "type": "Ficción · Presión judicial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · La marquesa exige severidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          102963,
+          104141
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "marques-saint-meran",
+        "type": "Ficción · Patronazgo social",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · El marqués defiende el matrimonio y servicio al rey.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          115581,
+          116762
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "conde-salvieux",
+        "b": "marques-saint-meran",
+        "type": "Ficción · Amistad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · El narrador lo identifica como antiguo amigo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          104375,
+          105563
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "conde-salvieux",
+        "b": "conde-artois",
+        "type": "Ficción · Servicio cortesano",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Vínculo de ficción con referente real.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          104416,
+          105595
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hija-salvieux",
+        "b": "conde-salvieux",
+        "type": "Ficción · Filiación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · El narrador identifica a la joven.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          105839,
+          107015
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hija-salvieux",
+        "b": "renee",
+        "type": "Ficción · Amistad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Amigas en la ficción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          105868,
+          107053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "conde-salvieux",
+        "b": "luis-xviii",
+        "type": "Ficción · Conversación atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Relata comentarios del rey sobre Villefort; no testimonio histórico.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          111755,
+          112918
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "luis-xviii",
+        "type": "Ficción · Apoyo atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Se atribuye apoyo al matrimonio y futuro profesional.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          112026,
+          113193
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marques-saint-meran",
+        "b": "orden-saint-louis",
+        "type": "Ficción · Condecoración",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · El marqués aparece con la cruz.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          96039,
+          97208
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "orden-saint-louis",
+        "b": "luis-xiv",
+        "type": "Ficción · Fundación referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · La nota atribuye el establecimiento a Luis XIV.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          97567,
+          98725
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleon",
+        "b": "josefina",
+        "type": "Ficción · Matrimonio y divorcio citados",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Conversación y nota aluden al divorcio.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          95783,
+          96953
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleon",
+        "b": "robespierre",
+        "type": "Ficción · Comparación retórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Villefort contrapone dos interpretaciones de igualdad, no relación personal probada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          99998,
+          101169
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleon",
+        "b": "mahoma",
+        "type": "Ficción · Comparación retórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Comparación del personaje, no equivalencia factual.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          99413,
+          100582
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleon",
+        "b": "cromwell",
+        "type": "Ficción · Comparación retórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Compara persistencia de seguidores.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          100548,
+          101706
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "santa-alianza",
+        "b": "napoleon",
+        "type": "Ficción · Traslado alegado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Salvieux atribuye traslado proyectado; posible anacronismo según nota.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          104465,
+          105630
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "santa-alianza",
+        "b": "santa-elena",
+        "type": "Ficción · Destino alegado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Afirmación del personaje, no suceso verificado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          104635,
+          105800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-villefort",
+        "b": "villefort",
+        "type": "Ficción · Prometido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Participa hasta recibir la noticia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          94247,
+          95417
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-villefort",
+        "b": "renee",
+        "type": "Ficción · Prometida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Asiste y pide clemencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          115690,
+          116867
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-villefort",
+        "b": "marques-saint-meran",
+        "type": "Ficción · Anfitrión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Brinda por el rey.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          96117,
+          97296
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-villefort",
+        "b": "marquesa-saint-meran",
+        "type": "Ficción · Anfitriona",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Expresa exigencias políticas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          96498,
+          97674
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-villefort",
+        "b": "conde-salvieux",
+        "type": "Ficción · Invitado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Participa en la conversación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          104356,
+          105523
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-villefort",
+        "b": "hija-salvieux",
+        "type": "Ficción · Invitada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Pide presenciar un proceso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          105839,
+          107015
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-villefort",
+        "b": "grand-cours",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Casa aristocrática en esta calle.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          94187,
+          95273
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-villefort",
+        "b": "fuente-medusas",
+        "type": "Ficción · Referencia espacial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Casa junto a la fuente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          94187,
+          95312
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-villefort",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Noticia disruptiva",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Villefort lee la denuncia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          114388,
+          115569
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "criado-villefort",
+        "b": "villefort",
+        "type": "Ficción · Aviso",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Comunica noticia al oído.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          112964,
+          114129
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "secretario-procurador",
+        "b": "procurador-rey",
+        "type": "Ficción · Dependencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Encargado de correspondencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          115088,
+          116271
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "secretario-procurador",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Recepción referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Villefort relata que la abrió.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          115088,
+          116271
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "secretario-procurador",
+        "b": "arresto-dantes",
+        "type": "Ficción · Orden referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Villefort le atribuye la orden.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          115176,
+          116359
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Recepción y lectura",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Lee la acusación ante los invitados.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          114388,
+          115569
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "renee",
+        "b": "edmond-dantes",
+        "type": "Ficción · Intercesión indirecta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Pide indulgencia sin conocerlo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          115290,
+          116462
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marquesa-saint-meran",
+        "b": "arresto-dantes",
+        "type": "Ficción · Aprobación política",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Da por supuesta la culpa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          115227,
+          116413
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "arresto-dantes",
+        "type": "Ficción · Intervención judicial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · El aviso lo lleva a abandonar el banquete. Capítulo 7 · El interrogatorio · Decide no liberar a Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          115524,
+          116685
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 7,
+            "characterRange": [
+              137257,
+              138429
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Decide no liberar a Edmond.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
+      },
+      {
+        "a": "conde-salvieux",
+        "b": "tuilerias",
+        "type": "Ficción · Conversación cortesana referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Sitúa allí su conversación con ministro y rey.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          111006,
+          112181
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interrogatorio-dantes",
+        "b": "edmond-dantes",
+        "type": "Ficción · Interrogado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Responde sobre antecedentes y correspondencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          123028,
+          124205
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interrogatorio-dantes",
+        "b": "villefort",
+        "type": "Ficción · Interrogador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Modifica su decisión tras leer la carta.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          137257,
+          138429
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interrogatorio-dantes",
+        "b": "despacho-villefort",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Tiene lugar en el despacho.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          123863,
+          125041
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interrogatorio-dantes",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Documento acusatorio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Villefort muestra la denuncia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          129654,
+          130825
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interrogatorio-dantes",
+        "b": "carta-elba-noirtier",
+        "type": "Ficción · Evidencia decisiva",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · El destinatario modifica la conducta de Villefort.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          133948,
+          135115
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interrogatorio-dantes",
+        "b": "legajo-dantes",
+        "type": "Ficción · Documentación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Se refiere al conjunto incautado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          119293,
+          120463
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-elba-noirtier",
+        "b": "edmond-dantes",
+        "type": "Ficción · Portador declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Dice haber recibido la carta y desconocer su contenido.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          132698,
+          133881
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-elba-noirtier",
+        "b": "noirtier",
+        "type": "Ficción · Destinatario identificado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Edmond identifica el nombre y Villefort comprueba el documento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          133948,
+          135115
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-elba-noirtier",
+        "b": "bertrand",
+        "type": "Ficción · Remitente narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Dantès afirma recibirla de Bertrand; no prueba histórica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          132698,
+          133881
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-elba-noirtier",
+        "b": "villefort",
+        "type": "Ficción · Destrucción y ocultación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Villefort destruye la carta y exige silencio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          137764,
+          138938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-elba-noirtier",
+        "b": "coq-heron",
+        "type": "Ficción · Destino postal narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Calle parisina indicada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          133967,
+          135135
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-elba-noirtier",
+        "b": "legajo-dantes",
+        "type": "Ficción · Custodia previa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Villefort la encuentra entre los papeles.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          134199,
+          135373
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sortija-leclere",
+        "b": "leclere",
+        "type": "Ficción · Entrega referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Dantès atribuye entrega a Leclère.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          132030,
+          133203
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sortija-leclere",
+        "b": "edmond-dantes",
+        "type": "Ficción · Custodia referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Dantès relata usarla como acreditación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          132559,
+          133736
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sortija-leclere",
+        "b": "bertrand",
+        "type": "Ficción · Acceso referido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Según Dantès permite acceso al mariscal.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          132559,
+          133736
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "legajo-dantes",
+        "b": "edmond-dantes",
+        "type": "Ficción · Incautación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Papeles encontrados al preso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          119293,
+          120463
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "legajo-dantes",
+        "b": "comisario-marsella",
+        "type": "Ficción · Custodia policial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · El comisario informa de los documentos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          119293,
+          120463
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "legajo-dantes",
+        "b": "villefort",
+        "type": "Ficción · Examen",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Consulta el legajo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          134199,
+          135373
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "comisario-marsella",
+        "type": "Ficción · Dirección de custodia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Comunica una orden al terminar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          139239,
+          140422
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "juez-instruccion",
+        "type": "Ficción · Consulta alegada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Afirma que debe consultar, no se muestra que lo haga.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          137360,
+          138547
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "despacho-villefort",
+        "type": "Ficción · Actuación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Interroga allí.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          123863,
+          125041
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "despacho-villefort",
+        "b": "palacio-justicia",
+        "type": "Ficción · Proximidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Su casa se sitúa junto al palacio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          122563,
+          123745
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interrogatorio-dantes",
+        "b": "arresto-dantes",
+        "type": "Ficción · Continuidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · Interrogatorio sigue al arresto y concluye con retención.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          137257,
+          138429
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "grande-rue",
+        "b": "rue-conseils",
+        "type": "Ficción · Referencia espacial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 7 · El interrogatorio · El relato sitúa la desembocadura de una calle en otra.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          119838,
+          121001
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "traslado-if",
+        "b": "edmond-dantes",
+        "type": "Ficción · Persona trasladada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Pasa de custodia judicial a la fortaleza.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          150715,
+          151904
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "traslado-if",
+        "b": "carcel-marsella",
+        "type": "Ficción · Origen",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Sale de la cárcel previa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          141932,
+          143117
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "traslado-if",
+        "b": "castillo-if",
+        "type": "Ficción · Destino",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Reconoce su destino.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          150569,
+          151738
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "traslado-if",
+        "b": "gendarme-if",
+        "type": "Ficción · Escolta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · El agente acompaña y responde.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          149509,
+          150679
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "traslado-if",
+        "b": "guardia-municipal",
+        "type": "Ficción · Escolta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Acompaña la custodia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          143430,
+          144600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "traslado-if",
+        "b": "arresto-dantes",
+        "type": "Ficción · Continuidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Sigue a la detención.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          140718,
+          141772
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "traslado-if",
+        "b": "interrogatorio-dantes",
+        "type": "Ficción · Continuidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · El interrogatorio desemboca en custodia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          140718,
+          141772
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encierro-if",
+        "b": "edmond-dantes",
+        "type": "Ficción · Preso",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Queda preso y se agrava su régimen.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          162340,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encierro-if",
+        "b": "castillo-if",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Reclusión en el castillo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          158464,
+          159634
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encierro-if",
+        "b": "traslado-if",
+        "type": "Ficción · Continuidad narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · El traslado concluye con admisión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          153018,
+          154202
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encierro-if",
+        "b": "carcelero-if",
+        "type": "Ficción · Custodia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · El carcelero atiende al preso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          155093,
+          156281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encierro-if",
+        "b": "gobernador-if",
+        "type": "Ficción · Autoridad referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Se le atribuye orden de traslado interno.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          162340,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encierro-if",
+        "b": "calabozo-superior",
+        "type": "Ficción · Primera reclusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Pasa la primera noche en una estancia húmeda.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          155093,
+          156281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encierro-if",
+        "b": "calabozo-inferior",
+        "type": "Ficción · Reclusión posterior",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Se traslada al subterráneo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          162376,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carcel-marsella",
+        "b": "palacio-justicia",
+        "type": "Ficción · Comunicación narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Edificios contiguos según novela, no prueba histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          141048,
+          142227
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carcel-marsella",
+        "b": "campanario-accoules",
+        "type": "Ficción · Referencia espacial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Se menciona visibilidad desde el edificio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          141165,
+          142341
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "castillo-if",
+        "b": "gobernador-if",
+        "type": "Ficción · Dirección narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Autoridad superior.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          155157,
+          156340
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "castillo-if",
+        "b": "carcelero-if",
+        "type": "Ficción · Empleo narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Atiende a presos de la fortaleza.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          154953,
+          156123
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "castillo-if",
+        "b": "abate-anonimo",
+        "type": "Ficción · Prisión referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · El carcelero menciona otro preso.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          160510,
+          161687
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "calabozo-superior",
+        "b": "castillo-if",
+        "type": "Ficción · Dependencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Estancia del castillo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          155093,
+          156281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "calabozo-inferior",
+        "b": "castillo-if",
+        "type": "Ficción · Dependencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Subterráneo de la prisión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          162376,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "calabozo-superior",
+        "type": "Ficción · Ocupación anterior referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · El carcelero le atribuye ocupación previa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          160510,
+          161687
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "gobernador-if",
+        "type": "Ficción · Petición atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Se relata una solicitud de libertad; no se confirma diagnóstico.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          160453,
+          161634
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "castillo-if",
+        "type": "Ficción · Prisión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Edmond queda preso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          150715,
+          151904
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "carcelero-if",
+        "type": "Ficción · Petición y conflicto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Reclama comunicación y el carcelero se niega.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          158876,
+          160049
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "gobernador-if",
+        "type": "Ficción · Solicitud de audiencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Solicita verlo sin éxito.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          156754,
+          157930
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "gendarme-if",
+        "type": "Ficción · Custodia y comunicación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Pide conocer su destino.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          149509,
+          150679
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "calabozo-superior",
+        "type": "Ficción · Reclusión inicial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Pasa la noche sin dormir según narrador.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          156309,
+          157489
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "calabozo-inferior",
+        "type": "Ficción · Reclusión posterior",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Se ordena traslado interno.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          162340,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "edmond-dantes",
+        "type": "Ficción · Confianza vulnerada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Recuerda las promesas del sustituto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          158573,
+          159769
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carcelero-if",
+        "b": "gobernador-if",
+        "type": "Ficción · Subordinación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · Afirma actuar por orden superior.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          162340,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carcelero-if",
+        "b": "abate-anonimo",
+        "type": "Ficción · Caracterización atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 8 · El castillo de If · El carcelero lo califica de loco, sin diagnóstico.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          160510,
+          161687
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
       }

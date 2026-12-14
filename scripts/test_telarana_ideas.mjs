@@ -134,12 +134,16 @@ const monteChapters=context.window.IdeaLabBookChapters.measure(monte.slug,progre
 assert.equal(monteChapters.sections[0].percent,100,"F83 capítulo 1 conceptual completo");
 assert.equal(monteChapters.sections[1].percent,100,"F83 capítulo 2 conceptual completo");
 assert.equal(monteChapters.sections[2].percent,100,"F83 capítulo 3 conceptual completo");
-assert.equal(monteChapters.sections[3].percent,0,"F83 capítulo 4 no auditado");
+for(let i=3;i<8;i++)assert.equal(monteChapters.sections[i].percent,100,"F83 capítulo "+(i+1)+" conceptual completo");
+assert.equal(monteChapters.sections[8].percent,0,"F83 capítulo 9 no auditado");
 assert.match(monteChapters.sections[1].title,/^2\./);
 assert.equal(progress[monte.id].batches[0].end,3400,"Conservar lote previo F83");
 assert.equal(progress[monte.id].batches[1].end,19056);
 assert.equal(progress[monte.id].batches[2].end,32795);
-assert.equal(progress[monte.id].batches.at(-1).end,54594);
+assert.equal(progress[monte.id].batches[3].end,54594);
+assert.deepEqual(Array.from(progress[monte.id].batches.slice(4).map(b=>b.end)),[67750,94187,117431,140718,163285]);
+assert(graph.nodes.some(n=>n.id==="idea-f83-conflicto-imparcialidad"&&n.evidence.some(e=>e.characterRange[0]>=117431)));
+assert(graph.nodes.some(n=>n.id==="idea-f83-etiquetado-desacuerdo"&&n.evidence.some(e=>e.characterRange[0]>=140718)));
 assert(graph.nodes.some(n=>n.id==="idea-f83-costumbre-ley"&&n.evidence.some(e=>e.characterRange[0]>=32795)));
 assert(graph.nodes.find(n=>n.id==="idea-f83-alianza-hostilidad").evidence.some(e=>e.characterRange[0]>=32795));
 assert(graph.nodes.some(n=>n.id==="idea-f83-gratitud-deuda"&&n.evidence.some(e=>e.characterRange[0]>=19056)));

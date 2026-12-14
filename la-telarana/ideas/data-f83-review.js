@@ -3734,3 +3734,4343 @@ progress.batches.push({
   "findings": "Capítulo 3 completo: autonomía afectiva, costumbre frente a ley, identidad comunitaria, límites de la ayuda, promesas, estatus y rechazo, obligaciones institucionales, rivalidad, honor, instrumentalización de emociones, atención y estados esperados frente a confirmados."
 });progress.lastRead="2026-12-14";
 })();
+
+/* F83 capítulos 4–8: lote editorial, con cinco lecturas canónicas independientes. */
+(function(){
+"use strict";
+const graph=window.IDEALAB_IDEAS_GRAPH;
+const progress=graph.sourceProgress["libro-conde-montecristo"];
+if(!progress||progress.sha256!=="68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"||progress.batches.at(-1).end!==54594)throw Error("F83: lote 4–8 sin cursor reconciliado");
+const nodes=[
+  {
+    "id": "idea-f83-coalicion-motivos",
+    "title": "Una coalición puede surgir de motivaciones personales diferentes",
+    "statement": "Danglars quiere impedir la capitanía y Fernand separar a los novios; cooperar no presupone objetivos finales idénticos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir interés compartido y motivaciones finales distintas?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          55824,
+          57007
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Danglars quiere impedir la capitanía y Fernand separar a los novios; cooperar no presupone objetivos finales idénticos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-denuncia-interesada",
+    "title": "Una denuncia puede combinar hechos parciales con imputaciones no verificadas",
+    "statement": "El itinerario narrado se convierte en acusación política que añade afirmaciones no comprobadas; datos ciertos no validan toda la inferencia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué elementos de una acusación son observaciones y cuáles alegaciones?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          63472,
+          64640
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El itinerario narrado se convierte en acusación política que añade afirmaciones no comprobadas; datos ciertos no validan toda la inferencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-responsabilidad-delegada",
+    "title": "Delegar una acción no elimina la responsabilidad de quien la promueve",
+    "statement": "Danglars redacta y abandona el documento; Fernand lo recoge. Se plantea responsabilidad moral diferenciada, no calificación penal. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo valorar la contribución de quien induce, redacta o facilita un perjuicio?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          66930,
+          67750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Danglars redacta y abandona el documento; Fernand lo recoge. Se plantea responsabilidad moral diferenciada, no calificación penal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-broma-negacion",
+    "title": "Presentar una acción dañina como broma puede funcionar como negación de responsabilidad",
+    "statement": "Danglars caracteriza la denuncia como una broma ante las objeciones; explicación verbal y conducta pueden diferir. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo evaluar una explicación de broma frente a conductas observables?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          64924,
+          66109
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Danglars caracteriza la denuncia como una broma ante las objeciones; explicación verbal y conducta pueden diferir.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-objecion-ineficaz",
+    "title": "La desaprobación moral no equivale a impedir un daño",
+    "statement": "Caderousse reconoce la injusticia pero no evita que el documento quede accesible. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo una objeción verbal exige acciones adicionales?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          64810,
+          65977
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse reconoce la injusticia pero no evita que el documento quede accesible.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riesgo-terceros",
+    "title": "Los intereses de terceros pueden restringir la conducta de un antagonista",
+    "statement": "El temor de Fernand por Mercédès condiciona su rivalidad sin eliminar la hostilidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo cambian las opciones al considerar consecuencias indirectas?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          55680,
+          56856
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El temor de Fernand por Mercédès condiciona su rivalidad sin eliminar la hostilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-anonimato-atribucion",
+    "title": "El anonimato dificulta atribuir la procedencia de una acusación sin determinar su veracidad",
+    "statement": "La denuncia no identifica autor; el lector conoce al redactor. El anonimato no vuelve verdadera o falsa una afirmación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo contrastar una denuncia anónima?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          63472,
+          64640
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La denuncia no identifica autor; el lector conoce al redactor. El anonimato no vuelve verdadera o falsa una afirmación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-poder-palabra",
+    "title": "La comunicación puede producir consecuencias institucionales graves",
+    "statement": "Caderousse reconoce el potencial dañino de una acusación escrita. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué garantías evitan consecuencias irreversibles de imputaciones insuficientemente probadas?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          61907,
+          63091
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse reconoce el potencial dañino de una acusación escrita.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-proyeccion-odio",
+    "title": "La propia hostilidad puede sesgar la atribución de hostilidad a otros",
+    "statement": "Fernand afirma reconocer en los demás el sentimiento propio; no se valida la máxima como regla universal. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo la emoción propia favorece inferencias sesgadas?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          59670,
+          60844
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Fernand afirma reconocer en los demás el sentimiento propio; no se valida la máxima como regla universal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-falsa-compasion",
+    "title": "La compasión fingida puede ocultar un interés propio",
+    "statement": "Danglars declara ayudar por conmiseración mientras el narrador revela su objetivo profesional. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia distingue motivación declarada y conducta?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          59817,
+          60996
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Danglars declara ayudar por conmiseración mientras el narrador revela su objetivo profesional.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-incapacitacion-objecion",
+    "title": "La vulnerabilidad de un testigo puede debilitar su capacidad de oposición",
+    "statement": "El estado de Caderousse deteriora su capacidad de intervenir; se analiza su vulnerabilidad narrativa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 4 · Complot",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo afectan las condiciones de vulnerabilidad a una objeción?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          62342,
+          63520
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El estado de Caderousse deteriora su capacidad de intervenir; se analiza su vulnerabilidad narrativa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-legitimidad-liderazgo",
+    "title": "La legitimidad del liderazgo puede depender de la aceptación de los subordinados",
+    "statement": "Los marineros celebran el respaldo de Morrel a Edmond; el narrador contrapone elección y preferencias de subordinados. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se relacionan competencia, aceptación y legitimidad?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          69147,
+          70331
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los marineros celebran el respaldo de Morrel a Edmond; el narrador contrapone elección y preferencias de subordinados.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-fragilidad-bienestar",
+    "title": "El bienestar inesperado puede generar temor a perderlo",
+    "statement": "Edmond teme la facilidad con que parece obtener felicidad; el lector conoce un peligro ignorado. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo el bienestar percibido produce ansiedad anticipatoria?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          74486,
+          75671
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond teme la facilidad con que parece obtener felicidad; el lector conoce un peligro ignorado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-autoridad-rol",
+    "title": "La autoridad institucional puede limitar la actuación personal del agente",
+    "statement": "El comisario ejecuta una orden que dice desconocer en detalle; cumplir una función no prueba la justicia de la orden. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo conciliar ejecución de órdenes y responsabilidad individual?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          81390,
+          82583
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El comisario ejecuta una orden que dice desconocer en detalle; cumplir una función no prueba la justicia de la orden.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-complicidad-omision",
+    "title": "La omisión de información relevante puede contribuir a una injusticia",
+    "statement": "Caderousse considera revelar el complot pero se retira al temer consecuencias propias. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo el conocimiento de un daño exige actuar?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          87468,
+          88639
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse considera revelar el complot pero se retira al temer consecuencias propias.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-miedo-asociacion",
+    "title": "El miedo a ser asociado con un acusado puede desalentar su defensa",
+    "statement": "Danglars invoca el riesgo de considerar cómplice a quien defienda a Edmond. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo proteger a testigos y defensores ante sospechas por asociación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          87804,
+          88981
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Danglars invoca el riesgo de considerar cómplice a quien defienda a Edmond.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-explicacion-alternativa-interesada",
+    "title": "Una explicación alternativa puede distraer de una causa conocida por quien la propone",
+    "statement": "Danglars sugiere contrabando mientras conoce la denuncia política. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo contrastar explicaciones cuando el informante posee intereses?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          85453,
+          86639
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Danglars sugiere contrabando mientras conoce la denuncia política.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-culpa-desplazada",
+    "title": "Atribuir toda la culpa al último actor puede ocultar contribuciones previas",
+    "statement": "Danglars culpa a Fernand y Caderousse recuerda el consejo que originó el documento. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distribuir responsabilidad entre promotor, ejecutor y testigo?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          85000,
+          86174
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Danglars culpa a Fernand y Caderousse recuerda el consejo que originó el documento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-beneficio-conflicto",
+    "title": "Un beneficio adverso para terceros permite investigar conflictos de interés",
+    "statement": "Danglars consigue mando provisional y celebra el resultado esperado; el beneficio por sí solo no prueba autoría en casos reales. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia adicional permite acreditar un conflicto de intereses?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          93504,
+          94187
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Danglars consigue mando provisional y celebra el resultado esperado; el beneficio por sí solo no prueba autoría en casos reales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-recuerdo-contextual",
+    "title": "Un acontecimiento posterior puede activar recuerdos previamente poco accesibles",
+    "statement": "El arresto hace que Caderousse recuerde la conversación pese a su embriaguez; no es constatación neuropsicológica. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo afectan contexto y estado a la fiabilidad de los recuerdos?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          82397,
+          83581
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El arresto hace que Caderousse recuerde la conversación pese a su embriaguez; no es constatación neuropsicológica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-solidaridad-afliccion",
+    "title": "Una adversidad compartida puede fortalecer la solidaridad",
+    "statement": "Mercédès y el padre se consuelan ante la pérdida común. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo el sufrimiento común favorece apoyo recíproco?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          84439,
+          85625
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Mercédès y el padre se consuelan ante la pérdida común.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-confianza-asimetrica",
+    "title": "La confianza institucional puede persistir frente a indicios de abuso",
+    "statement": "Edmond espera que se corrija el error; Danglars explota la confianza de Morrel. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 5 · El banquete de compromiso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo actualizar confianza cuando aparecen indicios de actuación interesada?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          83214,
+          84391
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond espera que se corrija el error; Danglars explota la confianza de Morrel.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-polarizacion-memoria",
+    "title": "La memoria de agravios políticos puede mantener la polarización",
+    "statement": "Los invitados evocan pérdidas y exilio para exigir severidad contra adversarios. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Sociedad",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo contribuye la memoria de pérdidas a divisiones entre grupos?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          102903,
+          104072
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los invitados evocan pérdidas y exilio para exigir severidad contra adversarios.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-igualdad-retorica",
+    "title": "Un valor político puede recibir interpretaciones opuestas",
+    "statement": "Villefort contrapone igualdad que abate y que eleva; es su retórica, no descripción objetiva de regímenes. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir igualdad de derechos, movilidad y nivelación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          99998,
+          101169
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort contrapone igualdad que abate y que eleva; es su retórica, no descripción objetiva de regímenes.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-culpa-filiacion",
+    "title": "La filiación política familiar no determina responsabilidad individual",
+    "statement": "La marquesa sospecha de Villefort por su padre; él afirma haber adoptado otras ideas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo evaluar responsabilidad sin imputación por parentesco?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          101098,
+          102268
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La marquesa sospecha de Villefort por su padre; él afirma haber adoptado otras ideas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-lealtad-performativa",
+    "title": "La presión por demostrar lealtad puede incentivar exhibición política",
+    "statement": "Se exige a Villefort inflexibilidad debido a su ascendencia política. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo demostrar lealtad se convierte en criterio de promoción?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          103279,
+          104461
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Se exige a Villefort inflexibilidad debido a su ascendencia política.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-patronazgo-matrimonial",
+    "title": "El matrimonio puede entrelazar afectos, posición social e incentivos profesionales",
+    "statement": "El entorno destaca la familia de Renée y apoyo atribuido al rey, sin reducir el afecto a una transacción. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Sociedad",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo influyen redes familiares en oportunidades profesionales?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          111063,
+          112233
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El entorno destaca la familia de Renée y apoyo atribuido al rey, sin reducir el afecto a una transacción.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-justicia-combate",
+    "title": "Concebir un proceso judicial como combate tensiona la búsqueda imparcial de verdad",
+    "statement": "Villefort define la acusación como victoria o derrota; vencer puede entrar en conflicto con evaluar pruebas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué salvaguardas evitan confundir éxito del acusador con condena?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          108088,
+          109272
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort define la acusación como victoria o derrota; vencer puede entrar en conflicto con evaluar pruebas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-incentivos-procesos",
+    "title": "La ambición profesional puede incentivar la preferencia por casos graves",
+    "statement": "Villefort reconoce que desea procesos políticos para su carrera. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué métricas profesionales podrían favorecer sesgos en la valoración de casos?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          107530,
+          108724
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort reconoce que desea procesos políticos para su carrera.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-justicia-espectaculo",
+    "title": "El sufrimiento judicial puede convertirse en espectáculo",
+    "statement": "La hija de Salvieux pide asistir por curiosidad; Villefort describe un drama real. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo afecta el espectáculo a la dignidad del acusado?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          106375,
+          107557
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La hija de Salvieux pide asistir por curiosidad; Villefort describe un drama real.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-presuncion-inocencia",
+    "title": "Distinguir acusado de culpable protege contra el juicio anticipado",
+    "statement": "Renée corrige a su madre; no se presenta como análisis jurídico del derecho de 1815. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo afecta el lenguaje de culpabilidad anticipada a la valoración?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          115290,
+          116462
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Renée corrige a su madre; no se presenta como análisis jurídico del derecho de 1815.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-deshumanizacion-justicia",
+    "title": "Las metáforas de enfermedad o maleza pueden deshumanizar al acusado",
+    "statement": "Renée recuerda que el objeto de esa descripción es una persona. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo el lenguaje despersonalizador facilita decisiones que ignoran dignidad?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          115988,
+          117162
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Renée recuerda que el objeto de esa descripción es una persona.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-venganza-institucional",
+    "title": "La función punitiva puede interpretarse como reparación o venganza",
+    "statement": "Villefort distingue reparar de vengar al hablar de su función. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir reparación, prevención, retribución y venganza?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          105766,
+          106934
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort distingue reparar de vengar al hablar de su función.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-doble-audiencia",
+    "title": "Las promesas pueden adaptarse a audiencias con intereses diferentes",
+    "statement": "Villefort promete severidad ante la marquesa mientras sugiere indulgencia a Renée. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo evaluar compromisos ante expectativas incompatibles?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          116890,
+          117431
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort promete severidad ante la marquesa mientras sugiere indulgencia a Renée.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-severidad-seguridad",
+    "title": "La seguridad del Estado no elimina la exigencia de proporcionalidad",
+    "statement": "La marquesa invoca la estabilidad del trono frente a la petición de clemencia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué garantías deben acompañar medidas justificadas por seguridad?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          116522,
+          117431
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La marquesa invoca la estabilidad del trono frente a la petición de clemencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-anacronismo-interno",
+    "title": "La cronología interna de una fuente literaria puede revelar anacronismos",
+    "statement": "El diálogo menciona la Santa Alianza antes de la fecha de su firma indicada por la propia nota. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 6 · El sustituto del procurador del rey",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo contrastar tiempo narrativo y cronología documental?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          104465,
+          105630
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El diálogo menciona la Santa Alianza antes de la fecha de su firma indicada por la propia nota.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-conflicto-imparcialidad",
+    "title": "Un conflicto de interés personal puede alterar la valoración judicial de una evidencia",
+    "statement": "Villefort cambia su decisión de liberar al acusado cuando descubre que el destinatario es su padre. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué mecanismos de abstención, revisión y trazabilidad protegen la imparcialidad?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          136562,
+          137754
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort cambia su decisión de liberar al acusado cuando descubre que el destinatario es su padre.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-destruccion-prueba",
+    "title": "Destruir evidencia puede impedir revisar independientemente una decisión",
+    "statement": "Villefort destruye el documento decisivo y mantiene al acusado retenido. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo proteger la conservación de documentos necesarios para controlar decisiones?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          137764,
+          138938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort destruye el documento decisivo y mantiene al acusado retenido.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-custodia-evidencia",
+    "title": "La custodia de evidencia requiere distinguir recepción, examen y disposición",
+    "statement": "El comisario informa de documentos incautados y el sustituto localiza y elimina una carta. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué controles permiten reconstruir la trayectoria de una evidencia?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          119293,
+          120463
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El comisario informa de documentos incautados y el sustituto localiza y elimina una carta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-hechos-intencion-politica",
+    "title": "Transportar un documento no demuestra conocer su contenido ni compartir su finalidad",
+    "statement": "Edmond reconoce transporte pero declara desconocer contenido; posesión, conocimiento e intención son cuestiones distintas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué prueba permite inferir conocimiento o intención además de posesión?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          134739,
+          135923
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond reconoce transporte pero declara desconocer contenido; posesión, conocimiento e intención son cuestiones distintas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-sesgo-lenguaje",
+    "title": "Una expresión ambigua puede interpretarse como afiliación cuando existe sesgo previo",
+    "statement": "Villefort toma una expresión colectiva de Morrel como posible indicio de sociedad secreta. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir expresión ordinaria y señal informativa de afiliación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          121825,
+          123015
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort toma una expresión colectiva de Morrel como posible indicio de sociedad secreta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-impresion-prejuicio",
+    "title": "Una regla general de desconfianza puede desplazar indebidamente una valoración inicial",
+    "statement": "Villefort reprime una impresión favorable en nombre de una máxima política; tampoco el aspecto físico prueba inocencia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo evitar que intuiciones y prejuicios sustituyan evidencia verificable?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          123417,
+          124608
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort reprime una impresión favorable en nombre de una máxima política; tampoco el aspecto físico prueba inocencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-empatia-semejanza",
+    "title": "La semejanza biográfica puede aumentar empatía sin garantizar imparcialidad",
+    "statement": "Ambos celebraban su compromiso; la coincidencia favorece simpatía inicial. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo identificarse con otra persona mejora trato y cuándo introduce favoritismo?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          125308,
+          126496
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Ambos celebraban su compromiso; la coincidencia favorece simpatía inicial.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-elocuencia-autoimagen",
+    "title": "La búsqueda de imagen elocuente puede competir con el propósito de una conversación institucional",
+    "statement": "Villefort imagina su discurso social mientras el acusado espera. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo afecta la reputación del decisor a la atención prestada al evaluado?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          125788,
+          126974
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort imagina su discurso social mientras el acusado espera.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-rivalidad-inadvertida",
+    "title": "El éxito personal no garantiza identificar los intereses adversos",
+    "statement": "Edmond minimiza la posibilidad de tener enemigos; Villefort señala la posible envidia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo reconocer conflictos sin caer en desconfianza generalizada?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          128801,
+          129987
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond minimiza la posibilidad de tener enemigos; Villefort señala la posible envidia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-obediencia-limites",
+    "title": "Cumplir un deber profesional no resuelve por sí solo la evaluación de sus consecuencias",
+    "statement": "Edmond entiende la orden como obligación; Villefort inicialmente califica su conducta de imprudencia legítima. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo ponderar deber, conocimiento disponible y consecuencias?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          132248,
+          133429
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond entiende la orden como obligación; Villefort inicialmente califica su conducta de imprudencia legítima.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-secreto-interes",
+    "title": "La confidencialidad puede proteger más al decisor que a quien confía en él",
+    "statement": "Villefort presenta destrucción y silencio como favor mientras teme por su carrera. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo evaluar si una exigencia de confidencialidad protege legítimamente al afectado?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          137986,
+          139161
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort presenta destrucción y silencio como favor mientras teme por su carrera.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-gratitud-dependencia",
+    "title": "La gratitud hacia una autoridad puede reducir la capacidad de cuestionarla",
+    "statement": "Edmond interpreta la destrucción como favor y promete obedecer sin conocer el interés privado del sustituto. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo una percepción de deuda moral desalienta la verificación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          137907,
+          139097
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond interpreta la destrucción como favor y promete obedecer sin conocer el interés privado del sustituto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-crisis-oportunidad",
+    "title": "Una amenaza profesional puede reinterpretarse como oportunidad de carrera",
+    "statement": "Villefort pasa del temor a su ruina a considerar un posible beneficio. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo cambia la gestión de crisis cuando puede generar beneficio personal?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          140234,
+          140718
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Villefort pasa del temor a su ruina a considerar un posible beneficio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-apariencia-inocencia",
+    "title": "El comportamiento afable de un acusado no constituye por sí solo prueba de inocencia",
+    "statement": "La impresión favorable de Villefort se basa en parte en rostro, franqueza y afecto. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 7 · El interrogatorio",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué sesgos aparecen al inferir culpa o inocencia por maneras y expresiones?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          127469,
+          128661
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La impresión favorable de Villefort se basa en parte en rostro, franqueza y afecto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-incertidumbre-custodia",
+    "title": "La incertidumbre sobre el destino puede intensificar el sufrimiento en custodia",
+    "statement": "El traslado ocurre sin explicación suficiente y Edmond pide saber adónde lo llevan. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo afecta la información sobre el procedimiento a percepción de control y bienestar?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          146587,
+          147779
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El traslado ocurre sin explicación suficiente y Edmond pide saber adónde lo llevan.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-informacion-procedimental",
+    "title": "Conocer el fundamento de una medida es distinto de recibir una promesa personal",
+    "statement": "Edmond pregunta por averiguaciones y formalidades mientras el gendarme se limita a comunicar el destino. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué información permite comprender e impugnar una decisión?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          151239,
+          152411
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond pregunta por averiguaciones y formalidades mientras el gendarme se limita a comunicar el destino.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-confianza-vulnerada",
+    "title": "La confianza en una autoridad puede aumentar vulnerabilidad ante su engaño",
+    "statement": "Edmond interpreta las palabras del sustituto como garantía y descubre la contradicción con su encierro. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué controles reducen dependencia excesiva de una garantía personal?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          158573,
+          159769
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond interpreta las palabras del sustituto como garantía y descubre la contradicción con su encierro.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-esperanza-interpretacion",
+    "title": "La esperanza puede sesgar la interpretación de señales ambiguas",
+    "statement": "Edmond interpreta indicios como anuncios posibles de libertad hasta conocer su destino. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo afectan las expectativas positivas a interpretar información ambigua?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          147068,
+          148244
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond interpreta indicios como anuncios posibles de libertad hasta conocer su destino.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-contrafactual-arrepentimiento",
+    "title": "El arrepentimiento retrospectivo puede centrarse en alternativas antes inciertas",
+    "statement": "Edmond imagina lo que habría podido hacer de conocer su destino; se diferencia decisión bajo incertidumbre y retrospectiva. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo evaluar decisiones con la información disponible entonces?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          157600,
+          158785
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond imagina lo que habría podido hacer de conocer su destino; se diferencia decisión bajo incertidumbre y retrospectiva.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-aislamiento-afliccion",
+    "title": "El aislamiento y la incertidumbre pueden agravar la aflicción psicológica",
+    "statement": "El narrador describe insomnio, tristeza y pérdida de contacto familiar; no diagnóstico clínico. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo influyen aislamiento y condiciones materiales en el bienestar?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          156309,
+          157489
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador describe insomnio, tristeza y pérdida de contacto familiar; no diagnóstico clínico.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-burocracia-derechos",
+    "title": "El cumplimiento de reglamentos puede tensionar necesidades y vías de reclamación",
+    "statement": "El carcelero invoca reglamento para negar petición de audiencia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué distingue restricción legítima de obstáculo que deja sin recurso?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          158992,
+          160176
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El carcelero invoca reglamento para negar petición de audiencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-incentivos-carcel",
+    "title": "Los incentivos económicos del custodio pueden influir en el trato al detenido",
+    "statement": "El narrador atribuye al carcelero preocupación por ingresos; no se generaliza a prisiones históricas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo diseñar incentivos compatibles con dignidad y derechos?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          159486,
+          160669
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador atribuye al carcelero preocupación por ingresos; no se generaliza a prisiones históricas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-etiquetado-desacuerdo",
+    "title": "Etiquetar el desacuerdo como incapacidad mental puede justificar más restricciones",
+    "statement": "El carcelero atribuye locura al abate y a Edmond; el traslado sigue a un conflicto. No es diagnóstico. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué controles evitan sustituir evaluación objetiva por etiqueta?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          162486,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El carcelero atribuye locura al abate y a Edmond; el traslado sigue a un conflicto. No es diagnóstico.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-coercion-escalada",
+    "title": "Un conflicto sin canal de resolución puede escalar y producir nuevas restricciones",
+    "statement": "La negativa a atender peticiones incrementa desesperación y conflicto; se agrava la reclusión. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué vías de diálogo y revisión reducen escalada en custodia?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          156736,
+          157900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La negativa a atender peticiones incrementa desesperación y conflicto; se agrava la reclusión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-autoconcepto-rol",
+    "title": "La identidad profesional puede persistir aunque cambie la posición social",
+    "statement": "Edmond apela a su identidad de marino para reclamar trato digno. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo afecta una pérdida abrupta de posición a identidad y trato?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          149054,
+          150224
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond apela a su identidad de marino para reclamar trato digno.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-dignidad-custodia",
+    "title": "Las necesidades de comunicación y dignidad van más allá de la subsistencia material",
+    "statement": "El carcelero ofrece alimento y alojamiento mientras Edmond insiste en comprender y comunicar su situación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 8 · El castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué garantías deben considerarse además de subsistencia?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          155358,
+          156539
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El carcelero ofrece alimento y alojamiento mientras Edmond insiste en comprender y comunicar su situación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  }
+];
+const edges=[
+  {
+    "id": "r-f83-c4-001",
+    "from": "idea-f83-coalicion-motivos",
+    "to": "idea-f83-alianza-hostilidad",
+    "kind": "relaciona",
+    "note": "Distingue intereses convergentes y coordinación observada.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          66930,
+          67750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Distingue intereses convergentes y coordinación observada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-002",
+    "from": "idea-f83-denuncia-interesada",
+    "to": "idea-f83-informacion-selectiva",
+    "kind": "relaciona",
+    "note": "La selección de datos se materializa en imputación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          63472,
+          64640
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La selección de datos se materializa en imputación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-003",
+    "from": "idea-f83-denuncia-interesada",
+    "to": "idea-f83-atribucion-intencion",
+    "kind": "relaciona",
+    "note": "Distingue hechos narrados de atribuciones sobre el fin del viaje.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          63472,
+          64640
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Distingue hechos narrados de atribuciones sobre el fin del viaje.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-004",
+    "from": "idea-f83-anonimato-atribucion",
+    "to": "idea-f83-denuncia-interesada",
+    "kind": "relaciona",
+    "note": "Autoría y validez son cuestiones independientes.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          63472,
+          64640
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Autoría y validez son cuestiones independientes.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-005",
+    "from": "idea-f83-poder-palabra",
+    "to": "idea-f83-denuncia-interesada",
+    "kind": "relaciona",
+    "note": "Una acusación escrita puede activar consecuencias institucionales.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          61907,
+          63091
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una acusación escrita puede activar consecuencias institucionales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-006",
+    "from": "idea-f83-responsabilidad-delegada",
+    "to": "idea-f83-broma-negacion",
+    "kind": "relaciona",
+    "note": "La apariencia de broma no resuelve responsabilidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          64924,
+          66109
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La apariencia de broma no resuelve responsabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-007",
+    "from": "idea-f83-objecion-ineficaz",
+    "to": "idea-f83-incapacitacion-objecion",
+    "kind": "relaciona",
+    "note": "La vulnerabilidad limita la eficacia de la objeción.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          62342,
+          63520
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La vulnerabilidad limita la eficacia de la objeción.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-008",
+    "from": "idea-f83-incapacitacion-objecion",
+    "to": "idea-f83-embriaguez-coordinacion",
+    "kind": "relaciona",
+    "note": "El estado del testigo incide en su intervención.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          62342,
+          63520
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El estado del testigo incide en su intervención.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-009",
+    "from": "idea-f83-riesgo-terceros",
+    "to": "idea-f83-violencia-afecto",
+    "kind": "relaciona",
+    "note": "El perjuicio indirecto esperado restringe la elección.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          55680,
+          56856
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El perjuicio indirecto esperado restringe la elección.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-010",
+    "from": "idea-f83-falsa-compasion",
+    "to": "idea-f83-instrumentalizar-celos",
+    "kind": "relaciona",
+    "note": "La compasión aparente oculta un interés.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          59817,
+          60996
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La compasión aparente oculta un interés.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-011",
+    "from": "idea-f83-proyeccion-odio",
+    "to": "idea-f83-atribucion-intencion",
+    "kind": "relaciona",
+    "note": "La emoción propia no prueba intención ajena.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          59670,
+          60844
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La emoción propia no prueba intención ajena.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c4-012",
+    "from": "idea-f83-coalicion-motivos",
+    "to": "idea-f83-responsabilidad-delegada",
+    "kind": "relaciona",
+    "note": "Los papeles de promotor y ejecutor difieren.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 4 · Complot",
+        "characterRange": [
+          66930,
+          67750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los papeles de promotor y ejecutor difieren.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-001",
+    "from": "idea-f83-complicidad-omision",
+    "to": "idea-f83-objecion-ineficaz",
+    "kind": "relaciona",
+    "note": "La objeción no se traduce en revelación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          87468,
+          88639
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La objeción no se traduce en revelación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-002",
+    "from": "idea-f83-miedo-asociacion",
+    "to": "idea-f83-complicidad-omision",
+    "kind": "relaciona",
+    "note": "El riesgo percibido contribuye al silencio.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          87804,
+          88981
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El riesgo percibido contribuye al silencio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-003",
+    "from": "idea-f83-culpa-desplazada",
+    "to": "idea-f83-responsabilidad-delegada",
+    "kind": "relaciona",
+    "note": "Distingue autoría, inducción y ejecución.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          85000,
+          86174
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Distingue autoría, inducción y ejecución.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-004",
+    "from": "idea-f83-culpa-desplazada",
+    "to": "idea-f83-broma-negacion",
+    "kind": "relaciona",
+    "note": "Son justificaciones diferentes.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          91967,
+          93173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Son justificaciones diferentes.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-005",
+    "from": "idea-f83-explicacion-alternativa-interesada",
+    "to": "idea-f83-denuncia-interesada",
+    "kind": "relaciona",
+    "note": "La hipótesis alternativa distrae del documento.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          85453,
+          86639
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La hipótesis alternativa distrae del documento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-006",
+    "from": "idea-f83-beneficio-conflicto",
+    "to": "idea-f83-rivalidad-estatus",
+    "kind": "relaciona",
+    "note": "Se materializa el beneficio esperado.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          93504,
+          94187
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Se materializa el beneficio esperado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-007",
+    "from": "idea-f83-legitimidad-liderazgo",
+    "to": "idea-f83-merito-antiguedad",
+    "kind": "relaciona",
+    "note": "La aceptación añade una dimensión al mérito.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          69147,
+          70331
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La aceptación añade una dimensión al mérito.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-008",
+    "from": "idea-f83-recuerdo-contextual",
+    "to": "idea-f83-embriaguez-coordinacion",
+    "kind": "relaciona",
+    "note": "Contrasta capacidad disminuida y recuerdo posterior.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          82397,
+          83581
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Contrasta capacidad disminuida y recuerdo posterior.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-009",
+    "from": "idea-f83-solidaridad-afliccion",
+    "to": "idea-f83-deber-familia",
+    "kind": "relaciona",
+    "note": "La adversidad vincula a los familiares.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          84439,
+          85625
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La adversidad vincula a los familiares.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-010",
+    "from": "idea-f83-fragilidad-bienestar",
+    "to": "idea-f83-felicidad-atencion",
+    "kind": "relaciona",
+    "note": "Alegría y temor coexisten.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          74486,
+          75671
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Alegría y temor coexisten.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-011",
+    "from": "idea-f83-autoridad-rol",
+    "to": "idea-f83-denuncia-interesada",
+    "kind": "relaciona",
+    "note": "Ejecutar la orden no valida la denuncia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          81390,
+          82583
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Ejecutar la orden no valida la denuncia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c5-012",
+    "from": "idea-f83-confianza-asimetrica",
+    "to": "idea-f83-beneficio-conflicto",
+    "kind": "relaciona",
+    "note": "El beneficiario recibe la confianza del empleador.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 5 · El banquete de compromiso",
+        "characterRange": [
+          93504,
+          94187
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El beneficiario recibe la confianza del empleador.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-001",
+    "from": "idea-f83-polarizacion-memoria",
+    "to": "idea-f83-severidad-seguridad",
+    "kind": "relaciona",
+    "note": "Los agravios influyen en las exigencias de severidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          102903,
+          104072
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los agravios influyen en las exigencias de severidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-002",
+    "from": "idea-f83-culpa-filiacion",
+    "to": "idea-f83-lealtad-performativa",
+    "kind": "relaciona",
+    "note": "La sospecha familiar intensifica la exhibición.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          103279,
+          104461
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La sospecha familiar intensifica la exhibición.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-003",
+    "from": "idea-f83-culpa-filiacion",
+    "to": "idea-f83-miedo-asociacion",
+    "kind": "relaciona",
+    "note": "Distingue responsabilidad y vínculos con terceros.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          101098,
+          102268
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Distingue responsabilidad y vínculos con terceros.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-004",
+    "from": "idea-f83-patronazgo-matrimonial",
+    "to": "idea-f83-lealtad-performativa",
+    "kind": "relaciona",
+    "note": "El apoyo puede depender de alineamiento.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          111063,
+          112233
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El apoyo puede depender de alineamiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-005",
+    "from": "idea-f83-justicia-combate",
+    "to": "idea-f83-incentivos-procesos",
+    "kind": "relaciona",
+    "note": "El éxito del acusador se asocia a vencer.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          108088,
+          109272
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El éxito del acusador se asocia a vencer.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-006",
+    "from": "idea-f83-incentivos-procesos",
+    "to": "idea-f83-beneficio-conflicto",
+    "kind": "relaciona",
+    "note": "Interés profesional como conflicto potencial.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          107530,
+          108724
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Interés profesional como conflicto potencial.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-007",
+    "from": "idea-f83-presuncion-inocencia",
+    "to": "idea-f83-denuncia-interesada",
+    "kind": "relaciona",
+    "note": "La denuncia no implica culpabilidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          115290,
+          116462
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La denuncia no implica culpabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-008",
+    "from": "idea-f83-presuncion-inocencia",
+    "to": "idea-f83-autoridad-rol",
+    "kind": "relaciona",
+    "note": "La orden no justifica prejuzgar.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          115290,
+          116462
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La orden no justifica prejuzgar.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-009",
+    "from": "idea-f83-deshumanizacion-justicia",
+    "to": "idea-f83-justicia-espectaculo",
+    "kind": "relaciona",
+    "note": "Ambas perspectivas desplazan atención de la persona.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          115988,
+          117162
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Ambas perspectivas desplazan atención de la persona.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-010",
+    "from": "idea-f83-venganza-institucional",
+    "to": "idea-f83-justicia-combate",
+    "kind": "relaciona",
+    "note": "Confrontación y visión vindicativa de la pena.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          105766,
+          106934
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Confrontación y visión vindicativa de la pena.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-011",
+    "from": "idea-f83-doble-audiencia",
+    "to": "idea-f83-lealtad-performativa",
+    "kind": "relaciona",
+    "note": "Se ajustan mensajes a expectativas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          116890,
+          117431
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Se ajustan mensajes a expectativas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-012",
+    "from": "idea-f83-severidad-seguridad",
+    "to": "idea-f83-presuncion-inocencia",
+    "kind": "relaciona",
+    "note": "Seguridad no elimina distinción entre acusado y culpable.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          116522,
+          117431
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Seguridad no elimina distinción entre acusado y culpable.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-013",
+    "from": "idea-f83-igualdad-retorica",
+    "to": "idea-f83-polarizacion-memoria",
+    "kind": "relaciona",
+    "note": "El significado político emerge del antagonismo.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          99998,
+          101169
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El significado político emerge del antagonismo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c6-014",
+    "from": "idea-f83-anacronismo-interno",
+    "to": "idea-f83-titulo-anticipado",
+    "kind": "relaciona",
+    "note": "Las referencias temporales exigen distinguir previsto y efectivo.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+        "characterRange": [
+          104465,
+          105630
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las referencias temporales exigen distinguir previsto y efectivo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-001",
+    "from": "idea-f83-conflicto-imparcialidad",
+    "to": "idea-f83-beneficio-conflicto",
+    "kind": "relaciona",
+    "note": "Aparece interés familiar y profesional del decisor.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          136562,
+          137754
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Aparece interés familiar y profesional del decisor.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-002",
+    "from": "idea-f83-conflicto-imparcialidad",
+    "to": "idea-f83-presuncion-inocencia",
+    "kind": "relaciona",
+    "note": "La decisión requiere separar sospecha y prueba pese a intereses privados.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          137257,
+          138429
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La decisión requiere separar sospecha y prueba pese a intereses privados.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-003",
+    "from": "idea-f83-destruccion-prueba",
+    "to": "idea-f83-custodia-evidencia",
+    "kind": "relaciona",
+    "note": "La eliminación rompe continuidad documental.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          137764,
+          138938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La eliminación rompe continuidad documental.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-004",
+    "from": "idea-f83-destruccion-prueba",
+    "to": "idea-f83-secreto-interes",
+    "kind": "relaciona",
+    "note": "Destrucción y secreto limitan revisión externa.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          137986,
+          139161
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Destrucción y secreto limitan revisión externa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-005",
+    "from": "idea-f83-hechos-intencion-politica",
+    "to": "idea-f83-denuncia-interesada",
+    "kind": "relaciona",
+    "note": "Una carta no prueba todas las afirmaciones de la acusación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          134739,
+          135923
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una carta no prueba todas las afirmaciones de la acusación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-006",
+    "from": "idea-f83-hechos-intencion-politica",
+    "to": "idea-f83-obediencia-limites",
+    "kind": "relaciona",
+    "note": "El conocimiento del fin de la orden importa para valorar responsabilidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          132248,
+          133429
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conocimiento del fin de la orden importa para valorar responsabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-007",
+    "from": "idea-f83-sesgo-lenguaje",
+    "to": "idea-f83-observacion-inferencia",
+    "kind": "relaciona",
+    "note": "Una fórmula ambigua no demuestra afiliación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          121825,
+          123015
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una fórmula ambigua no demuestra afiliación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-008",
+    "from": "idea-f83-impresion-prejuicio",
+    "to": "idea-f83-apariencia-inocencia",
+    "kind": "relaciona",
+    "note": "Ni intuición favorable ni desfavorable sustituye comprobación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          123417,
+          124608
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Ni intuición favorable ni desfavorable sustituye comprobación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-009",
+    "from": "idea-f83-empatia-semejanza",
+    "to": "idea-f83-conflicto-imparcialidad",
+    "kind": "relaciona",
+    "note": "La simpatía inicial no resiste el interés privado.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          125308,
+          126496
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La simpatía inicial no resiste el interés privado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-010",
+    "from": "idea-f83-elocuencia-autoimagen",
+    "to": "idea-f83-justicia-combate",
+    "kind": "relaciona",
+    "note": "La autoimagen puede desplazar el fin del procedimiento.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          125788,
+          126974
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La autoimagen puede desplazar el fin del procedimiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-011",
+    "from": "idea-f83-rivalidad-inadvertida",
+    "to": "idea-f83-rivalidad-estatus",
+    "kind": "relaciona",
+    "note": "La percepción de rivales difiere entre Edmond y Villefort.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          128801,
+          129987
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La percepción de rivales difiere entre Edmond y Villefort.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-012",
+    "from": "idea-f83-secreto-interes",
+    "to": "idea-f83-confianza-asimetrica",
+    "kind": "relaciona",
+    "note": "El acusado ignora la motivación del decisor.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          137986,
+          139161
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El acusado ignora la motivación del decisor.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-013",
+    "from": "idea-f83-gratitud-dependencia",
+    "to": "idea-f83-gratitud-deuda",
+    "kind": "relaciona",
+    "note": "La gratitud puede convertirse en dependencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          137907,
+          139097
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La gratitud puede convertirse en dependencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-014",
+    "from": "idea-f83-crisis-oportunidad",
+    "to": "idea-f83-incentivos-procesos",
+    "kind": "relaciona",
+    "note": "El riesgo para la carrera puede transformarse en incentivo.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          140234,
+          140718
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El riesgo para la carrera puede transformarse en incentivo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c7-015",
+    "from": "idea-f83-obediencia-limites",
+    "to": "idea-f83-deber-riesgo",
+    "kind": "relaciona",
+    "note": "La obediencia de buena fe no elimina riesgo político.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 7 · El interrogatorio",
+        "characterRange": [
+          132248,
+          133429
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La obediencia de buena fe no elimina riesgo político.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-001",
+    "from": "idea-f83-incertidumbre-custodia",
+    "to": "idea-f83-informacion-procedimental",
+    "kind": "relaciona",
+    "note": "Falta de información aumenta incertidumbre.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          146587,
+          147779
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Falta de información aumenta incertidumbre.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-002",
+    "from": "idea-f83-informacion-procedimental",
+    "to": "idea-f83-presuncion-inocencia",
+    "kind": "relaciona",
+    "note": "El detenido necesita conocer el fundamento y revisión.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          151239,
+          152411
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El detenido necesita conocer el fundamento y revisión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-003",
+    "from": "idea-f83-confianza-vulnerada",
+    "to": "idea-f83-confianza-asimetrica",
+    "kind": "relaciona",
+    "note": "Una promesa sin controles crea expectativas erróneas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          158573,
+          159769
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una promesa sin controles crea expectativas erróneas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-004",
+    "from": "idea-f83-confianza-vulnerada",
+    "to": "idea-f83-contrafactual-arrepentimiento",
+    "kind": "relaciona",
+    "note": "La decepción induce reevaluación retrospectiva.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          157600,
+          158785
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La decepción induce reevaluación retrospectiva.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-005",
+    "from": "idea-f83-esperanza-interpretacion",
+    "to": "idea-f83-sesgo-lenguaje",
+    "kind": "relaciona",
+    "note": "Expectativas orientan señales ambiguas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          147068,
+          148244
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Expectativas orientan señales ambiguas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-006",
+    "from": "idea-f83-aislamiento-afliccion",
+    "to": "idea-f83-incertidumbre-custodia",
+    "kind": "relaciona",
+    "note": "Aislamiento y falta de información se acumulan.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          156309,
+          157489
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Aislamiento y falta de información se acumulan.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-007",
+    "from": "idea-f83-burocracia-derechos",
+    "to": "idea-f83-autoridad-rol",
+    "kind": "relaciona",
+    "note": "Invocar reglamento no resuelve legitimidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          158992,
+          160176
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Invocar reglamento no resuelve legitimidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-008",
+    "from": "idea-f83-incentivos-carcel",
+    "to": "idea-f83-beneficio-conflicto",
+    "kind": "relaciona",
+    "note": "Intereses económicos interfieren potencialmente en custodia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          159486,
+          160669
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Intereses económicos interfieren potencialmente en custodia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-009",
+    "from": "idea-f83-etiquetado-desacuerdo",
+    "to": "idea-f83-deshumanizacion-justicia",
+    "kind": "relaciona",
+    "note": "La etiqueta desplaza atención de la situación concreta.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          162486,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La etiqueta desplaza atención de la situación concreta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-010",
+    "from": "idea-f83-coercion-escalada",
+    "to": "idea-f83-burocracia-derechos",
+    "kind": "relaciona",
+    "note": "Ausencia de canal de recurso contribuye a tensión.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          158992,
+          160176
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Ausencia de canal de recurso contribuye a tensión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-011",
+    "from": "idea-f83-coercion-escalada",
+    "to": "idea-f83-etiquetado-desacuerdo",
+    "kind": "relaciona",
+    "note": "El conflicto acaba asociado a agravamiento de encierro.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          162486,
+          163285
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conflicto acaba asociado a agravamiento de encierro.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-012",
+    "from": "idea-f83-autoconcepto-rol",
+    "to": "idea-f83-dignidad-custodia",
+    "kind": "relaciona",
+    "note": "El detenido reclama reconocimiento.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          149054,
+          150224
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El detenido reclama reconocimiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-013",
+    "from": "idea-f83-dignidad-custodia",
+    "to": "idea-f83-aislamiento-afliccion",
+    "kind": "relaciona",
+    "note": "Provisión material y bienestar psicológico son dimensiones distintas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          155358,
+          156539
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Provisión material y bienestar psicológico son dimensiones distintas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c8-014",
+    "from": "idea-f83-contrafactual-arrepentimiento",
+    "to": "idea-f83-conflicto-imparcialidad",
+    "kind": "relaciona",
+    "note": "La pérdida de confianza surge de una decisión con intereses privados.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 8 · El castillo de If",
+        "characterRange": [
+          158573,
+          159769
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La pérdida de confianza surge de una decisión con intereses privados.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  }
+];
+const enrich=[
+  {
+    "id": "idea-f83-alianza-hostilidad",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 4 · Complot",
+      "characterRange": [
+        66930,
+        67750
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La convergencia hostil se transforma en redacción y recogida del documento.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-informacion-selectiva",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 4 · Complot",
+      "characterRange": [
+        63472,
+        64640
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La acusación selecciona datos y añade alegaciones sobre correspondencia.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-instrumentalizar-celos",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 4 · Complot",
+      "characterRange": [
+        55680,
+        56856
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Danglars adapta el discurso al propósito de Fernand.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-embriaguez-coordinacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 4 · Complot",
+      "characterRange": [
+        62342,
+        63520
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Caderousse objeta pero pierde capacidad de intervenir.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-violencia-afecto",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 4 · Complot",
+      "characterRange": [
+        55680,
+        56856
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El temor por Mercédès condiciona las opciones de Fernand.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-atribucion-intencion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 4 · Complot",
+      "characterRange": [
+        63472,
+        64640
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El itinerario no demuestra las intenciones políticas atribuidas.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-responsabilidad-delegada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 5 · El banquete de compromiso",
+      "characterRange": [
+        85000,
+        86174
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Caderousse recuerda la contribución de quien aconseja la acción.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-broma-negacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 5 · El banquete de compromiso",
+      "characterRange": [
+        91967,
+        93173
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La caracterización como broma persiste tras el arresto.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-objecion-ineficaz",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 5 · El banquete de compromiso",
+      "characterRange": [
+        87468,
+        88639
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Considera revelar la verdad pero se abstiene.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-denuncia-interesada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 5 · El banquete de compromiso",
+      "characterRange": [
+        87005,
+        88177
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Coincide el motivo del arresto, sin prueba de culpabilidad.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-rivalidad-estatus",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 5 · El banquete de compromiso",
+      "characterRange": [
+        93504,
+        94187
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Danglars consigue mando provisional.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-merito-antiguedad",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 5 · El banquete de compromiso",
+      "characterRange": [
+        69147,
+        70331
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Los marineros celebran el nombramiento esperado.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-deber-familia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 5 · El banquete de compromiso",
+      "characterRange": [
+        84439,
+        85625
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El padre y Mercédès se apoyan.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-felicidad-atencion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 5 · El banquete de compromiso",
+      "characterRange": [
+        70000,
+        71176
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Los enamorados no advierten la sonrisa de Fernand.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-informacion-selectiva",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 5 · El banquete de compromiso",
+      "characterRange": [
+        85453,
+        86639
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Danglars ofrece otra hipótesis y retiene información.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-autoridad-rol",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+      "characterRange": [
+        103427,
+        104615
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Villefort justifica la severidad por profesión y circunstancias.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-beneficio-conflicto",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+      "characterRange": [
+        107530,
+        108724
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La carrera crea incentivos para recibir asuntos graves.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-adulacion-merito",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+      "characterRange": [
+        111755,
+        112918
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El apoyo social y político a Villefort se mezcla con la evaluación de su talento.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-denuncia-interesada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+      "characterRange": [
+        114388,
+        115569
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Una denuncia anónima activa respuesta institucional.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-miedo-asociacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+      "characterRange": [
+        103279,
+        104461
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El parentesco aumenta presión para demostrar lealtad.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-broma-negacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 6 · El sustituto del procurador del rey",
+      "characterRange": [
+        114388,
+        115569
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La denuncia que Danglars llama broma produce consecuencias institucionales.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-denuncia-interesada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 7 · El interrogatorio",
+      "characterRange": [
+        130573,
+        131741
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La posesión de una carta no acredita todas las imputaciones.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-presuncion-inocencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 7 · El interrogatorio",
+      "characterRange": [
+        119241,
+        120441
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El comisario reconoce desconocer la conspiración pese al arresto.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-beneficio-conflicto",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 7 · El interrogatorio",
+      "characterRange": [
+        140234,
+        140718
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Villefort cambia al aparecer riesgo personal y vislumbra beneficio.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-justicia-combate",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 7 · El interrogatorio",
+      "characterRange": [
+        129504,
+        130692
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La discrecionalidad se vuelve relevante tras descubrir la carta.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-culpa-filiacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 7 · El interrogatorio",
+      "characterRange": [
+        136562,
+        137754
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El parentesco político amenaza la carrera.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-deber-riesgo",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 7 · El interrogatorio",
+      "characterRange": [
+        132248,
+        133429
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El transporte se explica como obediencia a una última orden.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-confianza-asimetrica",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 7 · El interrogatorio",
+      "characterRange": [
+        137907,
+        139097
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Edmond cree recibir un favor sin conocer interés privado.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-observacion-inferencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 7 · El interrogatorio",
+      "characterRange": [
+        121825,
+        123015
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Villefort infiere afiliación a partir de una expresión.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-promesa-limites",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 7 · El interrogatorio",
+      "characterRange": [
+        137257,
+        138429
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La promesa de libertad cambia tras el conflicto de intereses.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-confianza-asimetrica",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 8 · El castillo de If",
+      "characterRange": [
+        158573,
+        159769
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La promesa contrasta con el encierro.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-autoridad-rol",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 8 · El castillo de If",
+      "characterRange": [
+        146587,
+        147779
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Gendarme y carcelero invocan normas para restringir información.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-presuncion-inocencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 8 · El castillo de If",
+      "characterRange": [
+        151239,
+        152411
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El relato muestra prisión sin sentencia narrada.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-promesa-limites",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 8 · El castillo de If",
+      "characterRange": [
+        151369,
+        152563
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Las expectativas derivadas de la promesa no se cumplen.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-destruccion-prueba",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 8 · El castillo de If",
+      "characterRange": [
+        147363,
+        148564
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Edmond confía en la destrucción como garantía, pero no es liberado.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-orgullo-ayuda",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 8 · El castillo de If",
+      "characterRange": [
+        148357,
+        149537
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "No expresa su necesidad de contacto por vergüenza ante los guardias.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-sufrimiento-urgencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 8 · El castillo de If",
+      "characterRange": [
+        158502,
+        159699
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La preocupación familiar se intensifica con la privación de contacto.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  }
+];
+const ids=new Map(graph.nodes.map(n=>[n.id,n]));
+if(nodes.some(n=>ids.has(n.id)))throw Error("F83: idea duplicada");
+for(const n of nodes)ids.set(n.id,n);
+if(edges.some(e=>!ids.has(e.from)||!ids.has(e.to))||enrich.some(e=>!ids.has(e.id)))throw Error("F83: extremo inexistente");
+for(const entry of enrich)ids.get(entry.id).evidence.push(entry.evidence);
+graph.nodes.push(...nodes);graph.edges.push(...edges);
+progress.batches.push(...[
+  {
+    "start": 54594,
+    "end": 67750,
+    "sha256": "0e83ff64a7feba1518de8a8637adf470ec91cfb8d70b1d495a794e6f9981927a",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 4 · Complot completo. Denuncia anónima, conspiración narrativa, corresponsabilidad, atribución, objeción moral y motivos divergentes."
+  },
+  {
+    "start": 67750,
+    "end": 94187,
+    "sha256": "a0ead975e5d30573ac491b8456be3614446132fcfe57d8022058943e3e1a84b2",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 5 · El banquete de compromiso completo. Banquete, arresto, sospecha política, silencio bajo presión, desplazamiento de responsabilidad, mando provisional y legitimidad del liderazgo."
+  },
+  {
+    "start": 94187,
+    "end": 117431,
+    "sha256": "f7f61b4608493292a40e05c49b0b6f0c64f41987189eb302205bad5ce7532ab6",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 6 · El sustituto del procurador del rey completo. Familia Saint-Méran, Noirtier, referentes históricos y anacronismo posible, incentivos judiciales, presunción de inocencia, polarización y retórica."
+  },
+  {
+    "start": 117431,
+    "end": 140718,
+    "sha256": "6f13bb3f1f12d9c51fd93a9df2d906f8ad244eba8efd89d76921fcf148f141d9",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 7 · El interrogatorio completo. Interrogatorio, identificación de Gérard de Villefort, destinatario Noirtier, documentos diferenciados, conflictos de interés, destrucción de evidencia y distinción entre posesión e intención."
+  },
+  {
+    "start": 140718,
+    "end": 163285,
+    "sha256": "39476f2c199cd4d1815b46ba675fa738164c6b2fceaad2826a274dad5bb272db",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 8 · El castillo de If completo. Traslado, prisión, autoridades y abate aún anónimo, incertidumbre, confianza, condiciones de custodia, etiquetado y discrepancia de fechas narrativas."
+  }
+]);progress.lastRead="2026-12-14";
+})();
