@@ -1389,7 +1389,7 @@ function updateAnnualHeader(){
   [1,2,3,6,12].find(function(n){return n*MONTH_PX*zoom>=36}):null;
  for(var year=first;year<=last;year++){
   var x=axisX(year),milestone=year%100===0,decade=year%10===0;
-  var monthly=year>=MONTH_START_YEAR&&year<2031;
+  var monthly=year>=MONTH_START_YEAR;
   var labelYear=year>=MONTH_START_YEAR?year%modernYearLabelEvery===0:year%yearLabelEvery===0;
   if(labelYear){
    var tick=el("div",null,"tick year-tick"+(decade?" year-decade":"")+
@@ -1400,7 +1400,7 @@ function updateAnnualHeader(){
   }
   // Keep the underlying annual/monthly coordinates exact at every zoom.
   if(labelYear)positions.push({x:x,decade:decade,century:milestone,month:false});
-  if(!monthly||!monthLabelEvery)continue;
+  if(!monthly||year>=2031||!monthLabelEvery)continue;
   for(var month=0;month<12;month++){
    var monthX=axisX(year+month/12);
    if(month%monthLabelEvery===0){
