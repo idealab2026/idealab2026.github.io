@@ -2855,4 +2855,47 @@
  for(const n of nodes){if(ids.has(n.id))throw Error('F84: ID duplicado '+n.id);ids.add(n.id);}
  for(const e of edges){if(eids.has(e.id)||!ids.has(e.from)||!ids.has(e.to))throw Error('F84: relación inválida '+e.id);eids.add(e.id);}
  graph.nodes.push(...nodes);graph.edges.push(...edges);
+ // F84, capítulo 2: contraste independiente de nodos base; no duplica identidades.
+ const chapter2Contrasts=[
+  {
+    "id": "idea-2766",
+    "note": "McBrearty y Brooks (2000) proponen una aparición gradual y geográficamente heterogénea de la conducta moderna; esto cuestiona una revolución súbita, sin identificar ni excluir por sí solo mutaciones específicas.",
+    "refs": [
+      {
+        "label": "McBrearty y Brooks (2000), Journal of Human Evolution",
+        "url": "https://doi.org/10.1006/jhev.2000.0435"
+      },
+      {
+        "label": "Jaubert et al. (2016), construcciones neandertales de Bruniquel, Nature",
+        "url": "https://doi.org/10.1038/nature18291"
+      }
+    ]
+  },
+  {
+    "id": "idea-2768",
+    "note": "Dunbar (1992) desarrolló una relación comparativa entre neocórtex y tamaño grupal. Lindenfors et al. (2021) obtienen estimaciones muy sensibles al método y amplios intervalos de incertidumbre; 150 no debe presentarse como techo cognitivo universal.",
+    "refs": [
+      {
+        "label": "Dunbar (1992), Journal of Human Evolution",
+        "url": "https://doi.org/10.1016/0047-2484(92)90081-J"
+      },
+      {
+        "label": "Lindenfors, Wartel y Lind (2021), Biology Letters",
+        "url": "https://doi.org/10.1098/rsbl.2021.0158"
+      }
+    ]
+  },
+  {
+    "id": "idea-2772",
+    "note": "Whiten et al. (1999) identificaron 39 patrones conductuales habituales en unas comunidades de chimpancés y ausentes en otras sin explicación ecológica identificada. La variación cultural no es exclusiva de sapiens; ello no implica equivalencia de escala o complejidad institucional.",
+    "refs": [
+      {
+        "label": "Whiten et al. (1999), Cultures in chimpanzees, Nature",
+        "url": "https://doi.org/10.1038/21415"
+      }
+    ]
+  }
+];
+ for(const patch of chapter2Contrasts){const n=graph.nodes.find(x=>x.id===patch.id);if(!n)throw Error('F84: idea base ausente '+patch.id);if(!n.statement.includes(patch.note))n.statement+=' '+patch.note;const refs=n.documentaryReferences||[];n.documentaryReferences=[...refs,...patch.refs.filter(r=>!refs.some(x=>x.url===r.url))];}
+
 })();
