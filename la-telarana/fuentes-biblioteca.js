@@ -107,7 +107,7 @@
         "name": "Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère. Capítulo 4 · Complot · Objeto de una acusación política que combina datos del viaje y conjeturas. Capítulo 5 · El banquete de compromiso · Celebra el compromiso y es detenido sin conocer el motivo. Confía en corregir el error. Capítulo 7 · El interrogatorio · Declara tener diecinueve años, carecer de opinión política y actuar por obediencia; dice desconocer el contenido de la carta. Capítulo 8 · El castillo de If · Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico. Capítulo 13 · Los Cien Días · Permanece encarcelado sin conocer las alternancias de régimen; no se ejecuta la liberación que espera Morrel.",
+        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère. Capítulo 4 · Complot · Objeto de una acusación política que combina datos del viaje y conjeturas. Capítulo 5 · El banquete de compromiso · Celebra el compromiso y es detenido sin conocer el motivo. Confía en corregir el error. Capítulo 7 · El interrogatorio · Declara tener diecinueve años, carecer de opinión política y actuar por obediencia; dice desconocer el contenido de la carta. Capítulo 8 · El castillo de If · Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico. Capítulo 13 · Los Cien Días · Permanece encarcelado sin conocer las alternancias de régimen; no se ejecuta la liberación que espera Morrel. Capítulo 14 · El preso furioso y el preso loco · Solicita juicio, confía en Villefort, recibe una promesa de examen sin resultado y termina designado número 34. Capítulo 15 · El número 34 y el número 27 · Sufre aislamiento y desesperación, llega a una crisis autodestructiva y recupera la esperanza al detectar a otro preso. Contrasta explicaciones, entabla diálogo y pide compañía. El capítulo ofrece fechas y duraciones internamente discordantes. Capítulo 16 · Un sabio italiano · Admira la perseverancia y el saber de Faria, replantea sus posibilidades y conoce sus límites morales. Capítulo 17 · El calabozo del abate · Comprende la posible conspiración y el motivo del magistrado, desarrolla un deseo de venganza según Faria, recibe educación y decide no abandonar al compañero enfermo. Capítulo 18 · El tesoro · Duda de la historia del tesoro pese a admirar a Faria; lee el fragmento, examina la reconstrucción y pregunta por la legitimidad de la propiedad antes de aceptar.",
         "characterRange": [
           3000,
           6100
@@ -177,6 +177,51 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Permanece encarcelado sin conocer las alternancias de régimen; no se ejecuta la liberación que espera Morrel."
+          },
+          {
+            "chapter": 14,
+            "characterRange": [
+              251400,
+              270442
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Solicita juicio, confía en Villefort, recibe una promesa de examen sin resultado y termina designado número 34."
+          },
+          {
+            "chapter": 15,
+            "characterRange": [
+              270442,
+              308237
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Sufre aislamiento y desesperación, llega a una crisis autodestructiva y recupera la esperanza al detectar a otro preso. Contrasta explicaciones, entabla diálogo y pide compañía. El capítulo ofrece fechas y duraciones internamente discordantes."
+          },
+          {
+            "chapter": 16,
+            "characterRange": [
+              308237,
+              329827
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Admira la perseverancia y el saber de Faria, replantea sus posibilidades y conoce sus límites morales."
+          },
+          {
+            "chapter": 17,
+            "characterRange": [
+              329827,
+              368452
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Comprende la posible conspiración y el motivo del magistrado, desarrolla un deseo de venganza según Faria, recibe educación y decide no abandonar al compañero enfermo."
+          },
+          {
+            "chapter": 18,
+            "characterRange": [
+              368452,
+              395230
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Duda de la historia del tesoro pese a admirar a Faria; lee el fragmento, examina la reconstrucción y pregunta por la legitimidad de la propiedad antes de aceptar."
           }
         ]
       },
@@ -185,7 +230,7 @@
         "name": "Danglars",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución. Capítulo 4 · Complot · Redacta la denuncia política, disimula sus intereses y la presenta como broma; observa que Fernand recupera el papel. Capítulo 5 · El banquete de compromiso · Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional. Capítulo 9 · La noche de compromiso · Se alegra de haber neutralizado a un rival y conservar su empleo, según el narrador. Capítulo 13 · Los Cien Días · Atribuye la coincidencia de su denuncia a la Providencia; teme represalias y parte hacia Madrid.",
+        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución. Capítulo 4 · Complot · Redacta la denuncia política, disimula sus intereses y la presenta como broma; observa que Fernand recupera el papel. Capítulo 5 · El banquete de compromiso · Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional. Capítulo 9 · La noche de compromiso · Se alegra de haber neutralizado a un rival y conservar su empleo, según el narrador. Capítulo 13 · Los Cien Días · Atribuye la coincidencia de su denuncia a la Providencia; teme represalias y parte hacia Madrid. Capítulo 17 · El calabozo del abate · Edmond recuerda el conflicto profesional, posibles irregularidades de cuentas y acceso a información del viaje; Faria lo considera autor de la denuncia.",
         "characterRange": [
           5600,
           9000
@@ -246,6 +291,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Atribuye la coincidencia de su denuncia a la Providencia; teme represalias y parte hacia Madrid."
+          },
+          {
+            "chapter": 17,
+            "characterRange": [
+              339500,
+              346300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond recuerda el conflicto profesional, posibles irregularidades de cuentas y acceso a información del viaje; Faria lo considera autor de la denuncia."
           }
         ]
       },
@@ -296,7 +350,7 @@
         "name": "Padre de Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo. Capítulo 2 · El padre y el hijo · El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos. Capítulo 5 · El banquete de compromiso · Suplica al comisario y comparte el dolor con Mercédès. Capítulo 8 · El castillo de If · Edmond teme perder noticias de sus familiares. Capítulo 9 · La noche de compromiso · Sufre dolor e inquietud ante la desaparición de su hijo. Capítulo 13 · Los Cien Días · Pierde la esperanza y muere en brazos de Mercédès, según el narrador.",
+        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo. Capítulo 2 · El padre y el hijo · El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos. Capítulo 5 · El banquete de compromiso · Suplica al comisario y comparte el dolor con Mercédès. Capítulo 8 · El castillo de If · Edmond teme perder noticias de sus familiares. Capítulo 9 · La noche de compromiso · Sufre dolor e inquietud ante la desaparición de su hijo. Capítulo 13 · Los Cien Días · Pierde la esperanza y muere en brazos de Mercédès, según el narrador. Capítulo 15 · El número 34 y el número 27 · Edmond no sabe si aún vive y ofrece a su compañero un afecto filial.",
         "characterRange": [
           13300,
           15300
@@ -348,6 +402,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Pierde la esperanza y muere en brazos de Mercédès, según el narrador."
+          },
+          {
+            "chapter": 15,
+            "characterRange": [
+              303300,
+              306100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond no sabe si aún vive y ofrece a su compañero un afecto filial."
           }
         ]
       },
@@ -356,7 +419,7 @@
         "name": "Mercédès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond. Capítulo 4 · Complot · Su rechazo a la violencia condiciona a Fernand; no participa en el complot. Capítulo 5 · El banquete de compromiso · La alegría se transforma en angustia; vuelve al barrio con Fernand. Capítulo 8 · El castillo de If · Edmond cree distinguir la luz de su vivienda; no se confirma su presencia. Capítulo 9 · La noche de compromiso · Solicita noticias del detenido y sufre tras la negativa; vuelve acompañada por Fernand. Capítulo 13 · Los Cien Días · Expresa gratitud amistosa hacia Fernand, permanece sola y atiende al padre de Edmond hasta su muerte; la religión actúa como freno moral en el relato.",
+        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond. Capítulo 4 · Complot · Su rechazo a la violencia condiciona a Fernand; no participa en el complot. Capítulo 5 · El banquete de compromiso · La alegría se transforma en angustia; vuelve al barrio con Fernand. Capítulo 8 · El castillo de If · Edmond cree distinguir la luz de su vivienda; no se confirma su presencia. Capítulo 9 · La noche de compromiso · Solicita noticias del detenido y sufre tras la negativa; vuelve acompañada por Fernand. Capítulo 13 · Los Cien Días · Expresa gratitud amistosa hacia Fernand, permanece sola y atiende al padre de Edmond hasta su muerte; la religión actúa como freno moral en el relato. Capítulo 15 · El número 34 y el número 27 · Edmond teme que su prometida haya dejado de recordarlo, sin disponer de noticias.",
         "characterRange": [
           14100,
           14900
@@ -426,6 +489,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Expresa gratitud amistosa hacia Fernand, permanece sola y atiende al padre de Edmond hasta su muerte; la religión actúa como freno moral en el relato."
+          },
+          {
+            "chapter": 15,
+            "characterRange": [
+              303300,
+              306100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond teme que su prometida haya dejado de recordarlo, sin disponer de noticias."
           }
         ]
       },
@@ -631,7 +703,7 @@
         "name": "Napoleón Bonaparte",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Figura histórica real incorporada al diálogo ficticio. Dantès afirma haber hablado con él en Elba; no es evidencia biográfica. Capítulo 6 · El sustituto del procurador del rey · Referente central del conflicto político; comparaciones atribuidas a quienes las expresan. Capítulo 10 · El pequeño gabinete de las Tuileries · Los personajes discuten sus actividades, salud y posibles planes; sus afirmaciones no se verifican por la novela. Capítulo 12 · El padre y el hijo · Noirtier pronostica el apoyo regional y el retorno al poder; su discurso expresa una perspectiva política. Capítulo 13 · Los Cien Días · Su retorno y caída enmarcan la ficción; no se deducen hechos particulares de los personajes del marco histórico.",
+        "note": "Capítulo 1 · Figura histórica real incorporada al diálogo ficticio. Dantès afirma haber hablado con él en Elba; no es evidencia biográfica. Capítulo 6 · El sustituto del procurador del rey · Referente central del conflicto político; comparaciones atribuidas a quienes las expresan. Capítulo 10 · El pequeño gabinete de las Tuileries · Los personajes discuten sus actividades, salud y posibles planes; sus afirmaciones no se verifican por la novela. Capítulo 12 · El padre y el hijo · Noirtier pronostica el apoyo regional y el retorno al poder; su discurso expresa una perspectiva política. Capítulo 13 · Los Cien Días · Su retorno y caída enmarcan la ficción; no se deducen hechos particulares de los personajes del marco histórico. Capítulo 14 · El preso furioso y el preso loco · Su vuelta aparece en las opiniones políticas de Faria y en la acusación registrada contra Dantès.",
         "characterRange": [
           9603,
           10725
@@ -674,6 +746,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Su retorno y caída enmarcan la ficción; no se deducen hechos particulares de los personajes del marco histórico."
+          },
+          {
+            "chapter": 14,
+            "characterRange": [
+              259900,
+              268700
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Su vuelta aparece en las opiniones políticas de Faria y en la acusación registrada contra Dantès."
           }
         ]
       },
@@ -1090,13 +1171,24 @@
         "name": "Isla de Montecristo",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Isla real citada cuando Dantès recuerda su disputa con Danglars.",
+        "note": "Capítulo 1 · Isla real citada cuando Dantès recuerda su disputa con Danglars. Capítulo 18 · El tesoro · Isla a la que el documento reconstruido atribuye el tesoro; la ubicación narrativa no acredita la existencia de un tesoro real.",
         "characterRange": [
           17000,
           17550
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 18,
+            "characterRange": [
+              389000,
+              395230
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Isla a la que el documento reconstruido atribuye el tesoro; la ubicación narrativa no acredita la existencia de un tesoro real."
+          }
+        ]
       },
       {
         "id": "canebiere",
@@ -1225,7 +1317,7 @@
         "name": "Caderousse",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila. Capítulo 3 · Los catalanes · Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia. Capítulo 4 · Complot · Objeta que la acusación es una infamia; la embriaguez debilita su intervención. Capítulo 5 · El banquete de compromiso · Recuerda el complot, quiere revelarlo y es disuadido por temor a parecer cómplice. Capítulo 9 · La noche de compromiso · Trata de ahogar la inquietud mediante el alcohol, sin interceder por Edmond. Capítulo 13 · Los Cien Días · Es llamado a filas y destinado a la costa.",
+        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila. Capítulo 3 · Los catalanes · Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia. Capítulo 4 · Complot · Objeta que la acusación es una infamia; la embriaguez debilita su intervención. Capítulo 5 · El banquete de compromiso · Recuerda el complot, quiere revelarlo y es disuadido por temor a parecer cómplice. Capítulo 9 · La noche de compromiso · Trata de ahogar la inquietud mediante el alcohol, sin interceder por Edmond. Capítulo 13 · Los Cien Días · Es llamado a filas y destinado a la costa. Capítulo 17 · El calabozo del abate · Edmond recuerda su presencia en la reunión previa y su embriaguez.",
         "characterRange": [
           22450,
           24750
@@ -1277,6 +1369,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Es llamado a filas y destinado a la costa."
+          },
+          {
+            "chapter": 17,
+            "characterRange": [
+              345200,
+              346500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond recuerda su presencia en la reunión previa y su embriaguez."
           }
         ]
       },
@@ -1285,7 +1386,7 @@
         "name": "Fernand",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo. Capítulo 4 · Complot · Admite su odio, quiere separar a los novios y recoge el documento. No se afirma todavía el envío. Capítulo 5 · El banquete de compromiso · Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente. Capítulo 9 · La noche de compromiso · Acompaña a Mercédès, que continúa absorta en Edmond. Capítulo 13 · Los Cien Días · Aprovecha la ausencia de Edmond, interpreta la gratitud de Mercédès como esperanza amorosa y es movilizado.",
+        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo. Capítulo 4 · Complot · Admite su odio, quiere separar a los novios y recoge el documento. No se afirma todavía el envío. Capítulo 5 · El banquete de compromiso · Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente. Capítulo 9 · La noche de compromiso · Acompaña a Mercédès, que continúa absorta en Edmond. Capítulo 13 · Los Cien Días · Aprovecha la ausencia de Edmond, interpreta la gratitud de Mercédès como esperanza amorosa y es movilizado. Capítulo 17 · El calabozo del abate · Faria lo identifica como beneficiario del fracaso de la boda; Edmond recuerda haberlo visto con Danglars y Caderousse.",
         "characterRange": [
           31530,
           31980
@@ -1337,6 +1438,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Aprovecha la ausencia de Edmond, interpreta la gratitud de Mercédès como esperanza amorosa y es movilizado."
+          },
+          {
+            "chapter": 17,
+            "characterRange": [
+              344500,
+              346500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria lo identifica como beneficiario del fracaso de la boda; Edmond recuerda haberlo visto con Danglars y Caderousse."
           }
         ],
         "aliases": [
@@ -1742,7 +1852,7 @@
         "name": "Denuncia anónima contra Edmond Dantès",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 4 · Complot · Documento acusatorio redactado por Danglars y recogido por Fernand. Las imputaciones son alegaciones dentro de la ficción. Capítulo 5 · El banquete de compromiso · Coincide el motivo del arresto; Danglars especula si Fernand envió el original, sin prueba material aquí. Capítulo 6 · El sustituto del procurador del rey · Villefort lee el documento ante invitados y explica su llegada. Capítulo 7 · El interrogatorio · Villefort muestra el documento y Edmond no reconoce la letra; se distingue de la carta de Elba.",
+        "note": "Capítulo 4 · Complot · Documento acusatorio redactado por Danglars y recogido por Fernand. Las imputaciones son alegaciones dentro de la ficción. Capítulo 5 · El banquete de compromiso · Coincide el motivo del arresto; Danglars especula si Fernand envió el original, sin prueba material aquí. Capítulo 6 · El sustituto del procurador del rey · Villefort lee el documento ante invitados y explica su llegada. Capítulo 7 · El interrogatorio · Villefort muestra el documento y Edmond no reconoce la letra; se distingue de la carta de Elba. Capítulo 15 · El número 34 y el número 27 · La carta acusatoria reaparece en los recuerdos de Edmond, que desconoce su autoría. Capítulo 17 · El calabozo del abate · Edmond recuerda su contenido; Faria analiza acceso a los datos, incentivos y semejanza caligráfica. La reconstrucción del personaje es una inferencia, no prueba externa.",
         "characterRange": [
           63472,
           64640
@@ -1776,6 +1886,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Villefort muestra el documento y Edmond no reconoce la letra; se distingue de la carta de Elba."
+          },
+          {
+            "chapter": 15,
+            "characterRange": [
+              275900,
+              277600
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La carta acusatoria reaparece en los recuerdos de Edmond, que desconoce su autoría."
+          },
+          {
+            "chapter": 17,
+            "characterRange": [
+              339500,
+              346300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond recuerda su contenido; Faria analiza acceso a los datos, incentivos y semejanza caligráfica. La reconstrucción del personaje es una inferencia, no prueba externa."
           }
         ]
       },
@@ -2083,7 +2211,7 @@
         "name": "Gérard de Villefort",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 5 · El banquete de compromiso · Sustituto del procurador realista al que Morrel intenta acudir. Capítulo 6 · El sustituto del procurador del rey · Prometido de Renée, ligado a aristocracia realista; proclama severidad, reconoce ambición y concibe el proceso como combate. Recibe noticia de la denuncia. Capítulo 7 · El interrogatorio · Identificado por nombre completo. Tiene 29 años según narrador; simpatiza inicialmente con Edmond pero cambia al descubrir carta para su padre, teme por su carrera, destruye el documento y exige silencio. Capítulo 8 · El castillo de If · La promesa previa contradice el encierro que experimenta Edmond. Capítulo 9 · La noche de compromiso · Rechaza informar a Mercédès, experimenta remordimiento ante el daño a un inocente y opta por proseguir su viaje. Capítulo 10 · El pequeño gabinete de las Tuileries · Revela a Blacas solo parte de lo que sabe y presenta al rey una versión que omite el papel de su padre y la carta quemada. Capítulo 11 · El ogro de Córcega · Modera sus méritos para conservar al ministro como aliado, se preocupa por la investigación y recibe una condecoración. Capítulo 12 · El padre y el hijo · Reconoce ante su padre haber quemado la carta; lo alerta de la investigación y oculta sus pertenencias tras la visita. Capítulo 13 · Los Cien Días · Sobrevive a la alternancia, aplaza su boda, retiene la solicitud, preserva el secreto y obtiene el cargo en Toulouse tras la Restauración.",
+        "note": "Capítulo 5 · El banquete de compromiso · Sustituto del procurador realista al que Morrel intenta acudir. Capítulo 6 · El sustituto del procurador del rey · Prometido de Renée, ligado a aristocracia realista; proclama severidad, reconoce ambición y concibe el proceso como combate. Recibe noticia de la denuncia. Capítulo 7 · El interrogatorio · Identificado por nombre completo. Tiene 29 años según narrador; simpatiza inicialmente con Edmond pero cambia al descubrir carta para su padre, teme por su carrera, destruye el documento y exige silencio. Capítulo 8 · El castillo de If · La promesa previa contradice el encierro que experimenta Edmond. Capítulo 9 · La noche de compromiso · Rechaza informar a Mercédès, experimenta remordimiento ante el daño a un inocente y opta por proseguir su viaje. Capítulo 10 · El pequeño gabinete de las Tuileries · Revela a Blacas solo parte de lo que sabe y presenta al rey una versión que omite el papel de su padre y la carta quemada. Capítulo 11 · El ogro de Córcega · Modera sus méritos para conservar al ministro como aliado, se preocupa por la investigación y recibe una condecoración. Capítulo 12 · El padre y el hijo · Reconoce ante su padre haber quemado la carta; lo alerta de la investigación y oculta sus pertenencias tras la visita. Capítulo 13 · Los Cien Días · Sobrevive a la alternancia, aplaza su boda, retiene la solicitud, preserva el secreto y obtiene el cargo en Toulouse tras la Restauración. Capítulo 14 · El preso furioso y el preso loco · Edmond lo identifica como supuesto protector, ignorando su responsabilidad; el inspector confía en documentación previa. Capítulo 17 · El calabozo del abate · Faria reconstruye el posible conflicto de interés a partir del documento quemado y del vínculo paterno con Noirtier.",
         "characterRange": [
           88919,
           90087
@@ -2162,6 +2290,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Sobrevive a la alternancia, aplaza su boda, retiene la solicitud, preserva el secreto y obtiene el cargo en Toulouse tras la Restauración."
+          },
+          {
+            "chapter": 14,
+            "characterRange": [
+              255000,
+              268600
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond lo identifica como supuesto protector, ignorando su responsabilidad; el inspector confía en documentación previa."
+          },
+          {
+            "chapter": 17,
+            "characterRange": [
+              346200,
+              350800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria reconstruye el posible conflicto de interés a partir del documento quemado y del vínculo paterno con Noirtier."
           }
         ],
         "aliases": [
@@ -2487,7 +2633,7 @@
         "name": "Noirtier",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Padre de Villefort; antiguo girondino y senador según la conversación. Capítulo 7 · El interrogatorio · Destinatario de la carta y padre de Villefort; el contenido de la misiva no se revela. Capítulo 8 · El castillo de If · Recuerda la exigencia de no revelar el nombre. Capítulo 10 · El pequeño gabinete de las Tuileries · El rey reconoce su filiación política y juzga que su hijo ambicioso sacrificaría incluso a su padre. Capítulo 11 · El ogro de Córcega · El visitante que coincide con la descripción policial resulta ser su padre, sin resolver la muerte del general. Capítulo 12 · El padre y el hijo · Se identifica, declara ser vicepresidente del club, ofrece su versión de la muerte de Quesnel y defiende pronósticos opuestos a los del régimen. Capítulo 13 · Los Cien Días · El narrador afirma que devuelve a Villefort la protección recibida y evita su destitución bajo Napoleón. Identificación narrativa del visitante investigado: coincide con la descripción y el diálogo posterior; no demuestra autoría en la muerte de Quesnel.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Padre de Villefort; antiguo girondino y senador según la conversación. Capítulo 7 · El interrogatorio · Destinatario de la carta y padre de Villefort; el contenido de la misiva no se revela. Capítulo 8 · El castillo de If · Recuerda la exigencia de no revelar el nombre. Capítulo 10 · El pequeño gabinete de las Tuileries · El rey reconoce su filiación política y juzga que su hijo ambicioso sacrificaría incluso a su padre. Capítulo 11 · El ogro de Córcega · El visitante que coincide con la descripción policial resulta ser su padre, sin resolver la muerte del general. Capítulo 12 · El padre y el hijo · Se identifica, declara ser vicepresidente del club, ofrece su versión de la muerte de Quesnel y defiende pronósticos opuestos a los del régimen. Capítulo 13 · Los Cien Días · El narrador afirma que devuelve a Villefort la protección recibida y evita su destitución bajo Napoleón. Identificación narrativa del visitante investigado: coincide con la descripción y el diálogo posterior; no demuestra autoría en la muerte de Quesnel. Capítulo 17 · El calabozo del abate · Faria afirma conocerlo de la corte de Etruria e identifica su parentesco con Villefort.",
         "characterRange": [
           101785,
           102956
@@ -2548,6 +2694,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "El narrador afirma que devuelve a Villefort la protección recibida y evita su destitución bajo Napoleón."
+          },
+          {
+            "chapter": 17,
+            "characterRange": [
+              347500,
+              350800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria afirma conocerlo de la corte de Etruria e identifica su parentesco con Villefort."
           }
         ]
       },
@@ -2954,26 +3109,48 @@
         "name": "Abdicación de Napoleón en 1814",
         "kind": "Acontecimiento",
         "subtitle": "Referente citado en F83 · capítulo 6",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Villefort celebra el 4 de abril; nota distingue renuncia y fecha posterior.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Villefort celebra el 4 de abril; nota distingue renuncia y fecha posterior. Capítulo 15 · El número 34 y el número 27 · Edmond informa al preso 27 de la abdicación y el destierro a Elba.",
         "characterRange": [
           100278,
           101446
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 15,
+            "characterRange": [
+              300400,
+              302000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond informa al preso 27 de la abdicación y el destierro a Elba."
+          }
+        ]
       },
       {
         "id": "cromwell",
         "name": "Oliver Cromwell",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 6",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Figura histórica citada como comparación de persistencia de seguidores.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Figura histórica citada como comparación de persistencia de seguidores. Capítulo 16 · Un sabio italiano · Faria lo usa en la analogía entre restauraciones francesas e inglesas.",
         "characterRange": [
           100548,
           101706
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 16,
+            "characterRange": [
+              315000,
+              316300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria lo usa en la analogía entre restauraciones francesas e inglesas."
+          }
+        ]
       },
       {
         "id": "girondinos",
@@ -3097,26 +3274,48 @@
         "name": "Italia (referente geográfico histórico)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 6",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Referente geográfico invocado al discutir la posición de Elba.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Referente geográfico invocado al discutir la posición de Elba. Capítulo 16 · Un sabio italiano · Objeto del proyecto de unidad defendido por el personaje, no una descripción histórica verificada.",
         "characterRange": [
           104951,
           106119
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 16,
+            "characterRange": [
+              315800,
+              318000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Objeto del proyecto de unidad defendido por el personaje, no una descripción histórica verificada."
+          }
+        ]
       },
       {
         "id": "hijo-napoleon",
         "name": "Hijo de Napoleón (referencia en F83)",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 6",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · El diálogo alude a su hijo sin nombrarlo; identidad no ratificada en este capítulo.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · El diálogo alude a su hijo sin nombrarlo; identidad no ratificada en este capítulo. Capítulo 16 · Un sabio italiano · El abate menciona al hijo de Napoleón, llamado rey de Roma y después Napoleón II.",
         "characterRange": [
           104994,
           106165
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 16,
+            "characterRange": [
+              314100,
+              315300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El abate menciona al hijo de Napoleón, llamado rey de Roma y después Napoleón II."
+          }
+        ]
       },
       {
         "id": "imperio-austriaco",
@@ -3188,7 +3387,7 @@
         "name": "Carta de Elba dirigida a Noirtier",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 7 · El interrogatorio · Distinta de la denuncia anónima. Dantès afirma recibirla de Bertrand y desconocer su contenido; Villefort la destruye. Capítulo 8 · El castillo de If · Edmond interpreta su destrucción como garantía de libertad. Capítulo 12 · El padre y el hijo · Villefort confiesa haberla interceptado y quemado, y Noirtier vincula el hecho al interés profesional de su hijo.",
+        "note": "Capítulo 7 · El interrogatorio · Distinta de la denuncia anónima. Dantès afirma recibirla de Bertrand y desconocer su contenido; Villefort la destruye. Capítulo 8 · El castillo de If · Edmond interpreta su destrucción como garantía de libertad. Capítulo 12 · El padre y el hijo · Villefort confiesa haberla interceptado y quemado, y Noirtier vincula el hecho al interés profesional de su hijo. Capítulo 17 · El calabozo del abate · Edmond recuerda haber visto a Villefort destruir la carta; Faria relaciona el acto con el destinatario.",
         "characterRange": [
           133948,
           135115
@@ -3213,6 +3412,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Villefort confiesa haberla interceptado y quemado, y Noirtier vincula el hecho al interés profesional de su hijo."
+          },
+          {
+            "chapter": 17,
+            "characterRange": [
+              346500,
+              350800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond recuerda haber visto a Villefort destruir la carta; Faria relaciona el acto con el destinatario."
           }
         ]
       },
@@ -3385,42 +3593,111 @@
       },
       {
         "id": "carcelero-if",
-        "name": "Carcelero del castillo de If (novela)",
+        "name": "Antoine (carcelero del castillo de If)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 8 · El castillo de If · Atiende a Edmond, rechaza peticiones y lo clasifica como loco antes de traslado interno.",
+        "note": "Capítulo 8 · El castillo de If · Atiende a Edmond, rechaza peticiones y lo clasifica como loco antes de traslado interno. Capítulo 14 · El preso furioso y el preso loco · El gobernador lo llama Antoine; posteriormente se traslada con él a Ham. Se conserva su ID narrativo.",
         "characterRange": [
           154953,
           156123
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 14,
+            "characterRange": [
+              248900,
+              270442
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El gobernador lo llama Antoine; posteriormente se traslada con él a Ham. Se conserva su ID narrativo."
+          }
+        ]
       },
       {
         "id": "gobernador-if",
         "name": "Gobernador del castillo de If (novela)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 8 · El castillo de If · Autoridad anónima a quien Edmond desea ver.",
+        "note": "Capítulo 8 · El castillo de If · Autoridad anónima a quien Edmond desea ver. Capítulo 14 · El preso furioso y el preso loco · Atribuye peligrosidad a Edmond y locura a Faria; acompaña al inspector y es trasladado después a Ham.",
         "characterRange": [
           155157,
           156340
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 14,
+            "characterRange": [
+              248000,
+              270442
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Atribuye peligrosidad a Edmond y locura a Faria; acompaña al inspector y es trasladado después a Ham."
+          }
+        ]
       },
       {
         "id": "abate-anonimo",
-        "name": "Abate preso en el castillo de If (nombre aún no indicado)",
+        "name": "Abate Faria (personaje de El conde de Montecristo)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 8 · El castillo de If · Preso referido por carcelero; supuesta locura no diagnosticada. No se anticipa su nombre.",
+        "note": "Capítulo 8 · El castillo de If · Preso referido por carcelero; supuesta locura no diagnosticada. No se anticipa su nombre. Capítulo 14 · El preso furioso y el preso loco · El gobernador lo identifica como el abate Faria, preso número 27. Se declara natural de Roma y antiguo secretario de un cardenal; sostiene conocer un tesoro y ofrece una comprobación. El nombre queda resuelto en el capítulo 14; se mantiene el identificador original para conservar enlaces. La nota editorial sobre José-Custodio de Faria se registra separadamente. Capítulo 15 · El número 34 y el número 27 · Se identifica ante Edmond por el número 27; inicialmente duda de él, escucha su petición y acepta reunirse. Capítulo 16 · Un sabio italiano · Se identifica ante Edmond, refiere tres años previos en Fenestrelle, defiende la unidad italiana, rechaza matar para evadirse y describe sus estudios y lecturas. Capítulo 17 · El calabozo del abate · Muestra su trabajo intelectual, analiza el relato de Edmond, revela la filiación de Villefort y lo educa; sufre una grave crisis y acepta la promesa de compañía. Capítulo 18 · El tesoro · Expone la historia familiar de los Spada, un fragmento documental y su reconstrucción, declara ser heredero y ofrece el tesoro a Edmond como hijo elegido. La cronología de su arresto y la identidad de su antiguo empleador requieren conciliación.",
         "characterRange": [
           160510,
           161687
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 14,
+            "characterRange": [
+              249600,
+              265800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El gobernador lo identifica como el abate Faria, preso número 27. Se declara natural de Roma y antiguo secretario de un cardenal; sostiene conocer un tesoro y ofrece una comprobación."
+          },
+          {
+            "chapter": 15,
+            "characterRange": [
+              300400,
+              308237
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se identifica ante Edmond por el número 27; inicialmente duda de él, escucha su petición y acepta reunirse."
+          },
+          {
+            "chapter": 16,
+            "characterRange": [
+              308237,
+              329827
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se identifica ante Edmond, refiere tres años previos en Fenestrelle, defiende la unidad italiana, rechaza matar para evadirse y describe sus estudios y lecturas."
+          },
+          {
+            "chapter": 17,
+            "characterRange": [
+              329827,
+              368452
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Muestra su trabajo intelectual, analiza el relato de Edmond, revela la filiación de Villefort y lo educa; sufre una grave crisis y acepta la promesa de compañía."
+          },
+          {
+            "chapter": 18,
+            "characterRange": [
+              368452,
+              395230
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Expone la historia familiar de los Spada, un fragmento documental y su reconstrucción, declara ser heredero y ofrece el tesoro a Edmond como hijo elegido. La cronología de su arresto y la identidad de su antiguo empleador requieren conciliación."
+          }
+        ]
       },
       {
         "id": "calabozo-superior",
@@ -3902,13 +4179,24 @@
         "name": "Plutarco (historiador y biógrafo griego)",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 10",
-        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Alusión clásica a la vida de Escipión; nota editorial.",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Alusión clásica a la vida de Escipión; nota editorial. Capítulo 16 · Un sabio italiano · Figura en la lista de autores que el abate declara haber memorizado.",
         "characterRange": [
           183300,
           185460
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 16,
+            "characterRange": [
+              326600,
+              327800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Figura en la lista de autores que el abate declara haber memorizado."
+          }
+        ]
       },
       {
         "id": "escipion-africano",
@@ -4004,13 +4292,33 @@
         "name": "Piombino",
         "kind": "Ciudad",
         "subtitle": "Referente citado en F83 · capítulo 10",
-        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Mencionada en una hipótesis de respuesta ante un desembarco.",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Mencionada en una hipótesis de respuesta ante un desembarco. Capítulo 14 · El preso furioso y el preso loco · Faria lo identifica como lugar de su detención; la cronología requiere conciliación. Capítulo 18 · El tesoro · Faria sitúa nuevamente allí su arresto, vinculado a su viaje tras descubrir el documento.",
         "characterRange": [
           194500,
           195433
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 14,
+            "characterRange": [
+              259900,
+              261000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria lo identifica como lugar de su detención; la cronología requiere conciliación."
+          },
+          {
+            "chapter": 18,
+            "characterRange": [
+              392000,
+              393300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria sitúa nuevamente allí su arresto, vinculado a su viaje tras descubrir el documento."
+          }
+        ]
       },
       {
         "id": "informe-dandre",
@@ -4503,13 +4811,24 @@
         "name": "Fortaleza de Fenestrelle",
         "kind": "Fortificación",
         "subtitle": "Referente citado en F83 · capítulo 13",
-        "note": "Capítulo 13 · Los Cien Días · Villefort la cita como posible destino del preso; la nota aporta información histórica no contrastada.",
+        "note": "Capítulo 13 · Los Cien Días · Villefort la cita como posible destino del preso; la nota aporta información histórica no contrastada. Capítulo 16 · Un sabio italiano · Faria declara haber estado allí tres años antes de su traslado a If.",
         "characterRange": [
           234500,
           237200
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 16,
+            "characterRange": [
+              314100,
+              315000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria declara haber estado allí tres años antes de su traslado a If."
+          }
+        ]
       },
       {
         "id": "pignerol",
@@ -4594,13 +4913,24 @@
         "name": "Registro general de cárceles (referencia administrativa en la novela)",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 13 · Los Cien Días · Registro al que aluden los personajes; la existencia y práctica administrativa real necesitan verificación independiente.",
+        "note": "Capítulo 13 · Los Cien Días · Registro al que aluden los personajes; la existencia y práctica administrativa real necesitan verificación independiente. Capítulo 14 · El preso furioso y el preso loco · El inspector consulta un registro con una acusación añadida en letra y tinta diferentes; no confundir este registro local con la afirmación previa de Villefort sobre el registro general.",
         "characterRange": [
           233000,
           237574
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 14,
+            "characterRange": [
+              267100,
+              268700
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El inspector consulta un registro con una acusación añadida en letra y tinta diferentes; no confundir este registro local con la afirmación previa de Villefort sobre el registro general."
+          }
+        ]
       },
       {
         "id": "diploma-villefort",
@@ -4718,6 +5048,1675 @@
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
         "ontology": "fiction"
+      },
+      {
+        "id": "inspector-carceles",
+        "name": "Inspector general de cárceles (personaje de la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Visita las prisiones, interroga a Dantès y Faria, y desestima sus solicitudes.",
+        "characterRange": [
+          246500,
+          249000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "inspeccion-if-1816",
+        "name": "Inspección del castillo de If (30 de julio de 1816, novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La visita se desarrolla en la fecha que el inspector comunica a Edmond; no constituye evento histórico.",
+        "characterRange": [
+          246500,
+          254400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "nota-registro-dantes",
+        "name": "Nota incriminatoria en el registro de Edmond Dantès",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Acusa a Edmond de bonapartismo activo y ordena vigilancia secreta. El narrador observa diferencia de tinta y letra respecto a otras entradas; no identifica aquí quién la añadió.",
+        "characterRange": [
+          267100,
+          268700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "peticion-juicio-dantes",
+        "name": "Petición de juicio de Edmond al inspector",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Solicita conocer la acusación y ser juzgado, no un indulto.",
+        "characterRange": [
+          251500,
+          256700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "oferta-tesoro-faria",
+        "name": "Oferta del tesoro de Faria al gobierno (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · El abate afirma poseer una fortuna y propone comprobarla; el inspector y el gobernador no acceden.",
+        "characterRange": [
+          256700,
+          265800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "tesoro-faria",
+        "name": "Tesoro que afirma conocer el abate Faria",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · En esta etapa, afirmación de Faria no comprobada por los funcionarios; la explicación se amplía en el capítulo 18. Capítulo 18 · El tesoro · Faria lo atribuye a César Spada, lo sitúa en Montecristo y estima su valor en dos millones de escudos romanos o trece millones de su moneda. Son cantidades de ficción y una valoración afirmada, no patrimonio histórico.",
+        "characterRange": [
+          256700,
+          265800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 18,
+            "characterRange": [
+              368452,
+              395230
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria lo atribuye a César Spada, lo sitúa en Montecristo y estima su valor en dos millones de escudos romanos o trece millones de su moneda. Son cantidades de ficción y una valoración afirmada, no patrimonio histórico."
+          }
+        ]
+      },
+      {
+        "id": "gobernador-if-sucesor",
+        "name": "Nuevo gobernador del castillo de If (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Sustituye al gobernador anterior y asigna números a los presos. Capítulo 15 · El número 34 y el número 27 · Interpreta la solicitud de compañía como posible conspiración y la deniega. Capítulo 18 · El tesoro · Visita al abate tras su enfermedad y subestima la gravedad, según el narrador.",
+        "characterRange": [
+          269700,
+          270442
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 15,
+            "characterRange": [
+              272000,
+              273500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Interpreta la solicitud de compañía como posible conspiración y la deniega."
+          },
+          {
+            "chapter": 18,
+            "characterRange": [
+              372500,
+              374300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Visita al abate tras su enfermedad y subestima la gravedad, según el narrador."
+          }
+        ]
+      },
+      {
+        "id": "numeracion-presos-if",
+        "name": "Sistema de identificación numérica de presos del castillo de If (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Edmond pasa a ser identificado administrativamente por el número 34; Faria es el número 27.",
+        "characterRange": [
+          269700,
+          270442
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "calabozo-faria",
+        "name": "Calabozo número 27 de Faria",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Espacio carcelario del abate identificado por su número. Capítulo 17 · El calabozo del abate · Edmond visita el espacio y observa materiales de estudio y manuscritos.",
+        "characterRange": [
+          256700,
+          259350
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 17,
+            "characterRange": [
+              329827,
+              337000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond visita el espacio y observa materiales de estudio y manuscritos."
+          }
+        ]
+      },
+      {
+        "id": "rospigliosi-secretario",
+        "name": "Cardenal Rospigliosi (referido por Faria como antiguo empleador)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Faria dice haber sido su secretario a los veinte años. Identidad histórica y relación con otros Rospigliosi sin confirmar. Capítulo 18 · El tesoro · En este capítulo Faria dice haber sido secretario del último Spada, no del Rospigliosi mencionado en el capítulo 14. No se decide si se trata de empleos sucesivos o una discordancia textual.",
+        "characterRange": [
+          258700,
+          259600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 18,
+            "characterRange": [
+              375400,
+              387800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "En este capítulo Faria dice haber sido secretario del último Spada, no del Rospigliosi mencionado en el capítulo 14. No se decide si se trata de empleos sucesivos o una discordancia textual."
+          }
+        ]
+      },
+      {
+        "id": "jose-custodio-faria",
+        "name": "José-Custodio de Faria (referente histórico de la nota editorial)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La nota 47 menciona a un clérigo nacido en Goa; no se identifica biográficamente con el personaje de Dumas.",
+        "characterRange": [
+          259300,
+          259900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "goa",
+        "name": "Goa (India, referencia biográfica)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Lugar de nacimiento atribuido por la nota editorial al Faria histórico.",
+        "characterRange": [
+          259300,
+          259900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "charenton",
+        "name": "Charenton (establecimiento citado por el inspector)",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · El inspector afirma haber realizado allí observaciones sobre la conducta de los internos; no se valida su criterio clínico.",
+        "characterRange": [
+          251500,
+          252800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "arquimedes",
+        "name": "Arquímedes",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Comparación con el sabio ocupado en figuras geométricas; la nota remite a su muerte.",
+        "characterRange": [
+          257700,
+          260000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "marcelo-romano",
+        "name": "Marco Claudio Marcelo (referente clásico)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · General romano aludido en la comparación con Arquímedes.",
+        "characterRange": [
+          257700,
+          260000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "siracusa",
+        "name": "Siracusa",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La nota 48 evoca su caída ante Roma.",
+        "characterRange": [
+          259300,
+          260000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "roma",
+        "name": "Roma (ciudad)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Faria se declara natural de Roma, en su autobiografía ficticia. Capítulo 18 · El tesoro · Escenario del palacio, archivos y relato de Faria.",
+        "characterRange": [
+          258700,
+          261700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 18,
+            "characterRange": [
+              375400,
+              389000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Escenario del palacio, archivos y relato de Faria."
+          }
+        ]
+      },
+      {
+        "id": "milan",
+        "name": "Milán",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Faria la cita al especular sobre la organización de Italia.",
+        "characterRange": [
+          259900,
+          261200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "florencia",
+        "name": "Florencia",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Faria la cita al especular sobre Italia; vuelve a aparecer en sus recuerdos. Capítulo 16 · Un sabio italiano · Faria recuerda haber concebido su obra a orillas del Arno. Capítulo 18 · El tesoro · Faria dice haber planeado trasladar su biblioteca y dinero a Florencia.",
+        "characterRange": [
+          259900,
+          261200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 16,
+            "characterRange": [
+              325100,
+              326800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria recuerda haber concebido su obra a orillas del Arno."
+          },
+          {
+            "chapter": 18,
+            "characterRange": [
+              386000,
+              389000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria dice haber planeado trasladar su biblioteca y dinero a Florencia."
+          }
+        ]
+      },
+      {
+        "id": "maquiavelo",
+        "name": "Nicolás Maquiavelo",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Faria lo invoca como antecedente de su aspiración de unidad italiana. Capítulo 16 · Un sabio italiano · Vuelve a formar parte del universo político e intelectual de Faria, y de su lista de lecturas.",
+        "characterRange": [
+          260000,
+          261300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 16,
+            "characterRange": [
+              316000,
+              318000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Vuelve a formar parte del universo político e intelectual de Faria, y de su lista de lecturas."
+          }
+        ]
+      },
+      {
+        "id": "cesar-borgia",
+        "name": "César Borgia",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Referente histórico invocado por Faria en su visión política de Italia. Capítulo 18 · El tesoro · Figura en la historia de la fortuna Spada relatada por Faria; distinguir persona histórica de actuaciones ficticias no contrastadas.",
+        "characterRange": [
+          260000,
+          261300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 18,
+            "characterRange": [
+              376600,
+              386500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Figura en la historia de la fortuna Spada relatada por Faria; distinguir persona histórica de actuaciones ficticias no contrastadas."
+          }
+        ]
+      },
+      {
+        "id": "newton",
+        "name": "Isaac Newton",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Faria afirma que su investigación podría modificar su sistema; se trata de una afirmación del personaje.",
+        "characterRange": [
+          261000,
+          262000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "caligula",
+        "name": "Calígula",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · El narrador lo menciona en una digresión sobre gobernantes y búsqueda de tesoros.",
+        "characterRange": [
+          265700,
+          267150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "neron",
+        "name": "Nerón",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Alusión clásica en la digresión del narrador.",
+        "characterRange": [
+          265700,
+          267150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jupiter",
+        "name": "Júpiter (mitología romana)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Alusión mitológica a los gobernantes que se proclamaban hijos de Júpiter.",
+        "characterRange": [
+          265700,
+          267150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "fortaleza-ham",
+        "name": "Fortaleza de Ham",
+        "kind": "Fortificación",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Destino del anterior gobernador en el relato.",
+        "characterRange": [
+          269700,
+          270442
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "peronne",
+        "name": "Péronne",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 14",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La nota 50 sitúa la prisión de Ham cerca de esta ciudad.",
+        "characterRange": [
+          269700,
+          270442
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "madre-dantes",
+        "name": "Madre de Edmond Dantès (recordada en la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Edmond recuerda las oraciones que le enseñaba; no se da nombre.",
+        "characterRange": [
+          273400,
+          274300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carcelero-if-sucesor",
+        "name": "Carcelero sucesor de Antoine (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Atiende a Edmond tras el traslado del anterior guardián; transmite una solicitud de compañía.",
+        "characterRange": [
+          270600,
+          273500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "solicitud-compania-dantes",
+        "name": "Solicitud de compañía de Edmond en prisión",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · El nuevo carcelero transmite la petición, que el gobernador rechaza por temor a conspiración.",
+        "characterRange": [
+          272000,
+          273500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "primer-contacto-faria",
+        "name": "Primer contacto entre los presos 34 y 27",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Edmond detecta señales de otra persona, recobra la esperanza y establece contacto con el preso número 27.",
+        "characterRange": [
+          284400,
+          308237
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "comunicacion-calabozos",
+        "name": "Comunicación entre los calabozos de Edmond y Faria",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Ambos se identifican y acuerdan reunirse; se evita detallar procedimientos de evasión.",
+        "characterRange": [
+          300400,
+          308237
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "john-martin",
+        "name": "John Martin (pintor inglés)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · El narrador evoca cuadros babilónicos; la nota propone esta identificación.",
+        "characterRange": [
+          274200,
+          276200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "dante-alighieri",
+        "name": "Dante Alighieri",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Alusión al Infierno; la nota cita su obra y al conde Ugolino. Capítulo 16 · Un sabio italiano · Figura en la lista de lecturas de Faria.",
+        "characterRange": [
+          275300,
+          279400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 16,
+            "characterRange": [
+              326600,
+              327800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Figura en la lista de lecturas de Faria."
+          }
+        ]
+      },
+      {
+        "id": "divina-comedia",
+        "name": "La Divina Comedia",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La edición identifica el Infierno como parte de la obra de Dante.",
+        "characterRange": [
+          275300,
+          279400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ugolino",
+        "name": "Conde Ugolino della Gherardesca (referente de Dante)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Comparación con el personaje del Infierno; la nota evoca su historia.",
+        "characterRange": [
+          275300,
+          279400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ruggieri",
+        "name": "Ruggieri degli Ubaldini",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Arzobispo citado en la comparación dantesca y en nota.",
+        "characterRange": [
+          275300,
+          279400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "baltasar-biblico",
+        "name": "Baltasar (referencia del libro de Daniel)",
+        "kind": "Personaje bíblico",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · El narrador alude a la escritura de Baltasar; nota 53 remite a Daniel 5:25.",
+        "characterRange": [
+          276000,
+          279400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "libro-daniel",
+        "name": "Libro de Daniel",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Referencia escritural de la nota 53.",
+        "characterRange": [
+          276000,
+          279400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tantalo",
+        "name": "Tántalo (mitología griega)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Alusión metafórica a la privación y el deseo.",
+        "characterRange": [
+          282400,
+          284100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "fontainebleau",
+        "name": "Fontainebleau",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Edmond refiere la abdicación de Napoleón; relato del personaje.",
+        "characterRange": [
+          300400,
+          302000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "isla-daume",
+        "name": "Isla de Daume (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Isla citada como destino hipotético; identificación geográfica pendiente.",
+        "characterRange": [
+          302000,
+          303500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tiboulen",
+        "name": "Isla de Tiboulen (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Isla mencionada en el diálogo y en nota editorial.",
+        "characterRange": [
+          302000,
+          303500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "lemaire",
+        "name": "Isla de Lemaire (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 15",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La nota 54 la enumera entre las islas próximas a Marsella; identificación pendiente.",
+        "characterRange": [
+          302000,
+          303500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tratado-unidad-italiana",
+        "name": "Tratado sobre la posibilidad de una sola monarquía italiana (obra ficticia de Faria)",
+        "kind": "Obra",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Faria describe su tratado escrito durante la cautividad; no se atribuye al Faria histórico. Capítulo 17 · El calabozo del abate · Faria presenta a Edmond la obra terminada y expresa su expectativa de publicación.",
+        "characterRange": [
+          325100,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 17,
+            "characterRange": [
+              331500,
+              333300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria presenta a Edmond la obra terminada y expresa su expectativa de publicación."
+          }
+        ]
+      },
+      {
+        "id": "biblioteca-faria-roma",
+        "name": "Biblioteca de Faria en Roma (novela)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · El abate afirma haber tenido unos cinco mil volúmenes y haber elegido ciento cincuenta para estudiar repetidamente.",
+        "characterRange": [
+          326400,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "instrumentos-estudio-faria",
+        "name": "Instrumentos de escritura y estudio de Faria (novela)",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Conjunto de materiales improvisados que permiten escribir y estudiar en prisión; sin reproducir instrucciones de fabricación. Capítulo 17 · El calabozo del abate · Edmond examina los materiales de escritura y estudio que antes le describió Faria.",
+        "characterRange": [
+          324400,
+          329827
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 17,
+            "characterRange": [
+              331500,
+              337000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond examina los materiales de escritura y estudio que antes le describió Faria."
+          }
+        ]
+      },
+      {
+        "id": "proyecto-unidad-italia",
+        "name": "Proyecto político de unificación italiana de Faria (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · El abate afirma haber defendido una sola entidad política italiana, atribuyendo su prisión al proyecto.",
+        "characterRange": [
+          315800,
+          318000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "rechazo-violencia-faria",
+        "name": "Rechazo de Faria de la violencia como medio de evasión",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · El abate se niega a matar para recuperar su libertad; expresa una ética de los medios.",
+        "characterRange": [
+          321500,
+          324500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "piamonte",
+        "name": "Piamonte",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Lugar del que afirma haber sido trasladado a Francia.",
+        "characterRange": [
+          314100,
+          315000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "carlos-i-inglaterra",
+        "name": "Carlos I de Inglaterra",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Faria alude a la sucesión política inglesa.",
+        "characterRange": [
+          315000,
+          316300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "carlos-ii-inglaterra",
+        "name": "Carlos II de Inglaterra",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Faria lo cita al comparar restauraciones políticas.",
+        "characterRange": [
+          315000,
+          316300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jacobo-ii-inglaterra",
+        "name": "Jacobo II de Inglaterra",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Referente de la analogía política del abate.",
+        "characterRange": [
+          315000,
+          316300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "principe-orange",
+        "name": "Príncipe de Orange (referencia en la analogía de Faria)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Alusión al sucesor de Jacobo II, sin identificación nominal explícita en el pasaje.",
+        "characterRange": [
+          315000,
+          316300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "estatuder",
+        "name": "Estatúder (cargo político histórico)",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · La nota 55 explica el cargo en las provincias septentrionales de los Países Bajos.",
+        "characterRange": [
+          315000,
+          317100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "alejandro-vi",
+        "name": "Alejandro VI (Rodrigo de Borja)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Faria lo cita como antecedente de la unidad italiana; las valoraciones del personaje requieren contraste. Capítulo 18 · El tesoro · Aparece en el relato retrospectivo y en el documento reconstruido de Faria. Las imputaciones de apropiación y muertes no se presentan como hechos históricos.",
+        "characterRange": [
+          316000,
+          318000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 18,
+            "characterRange": [
+              376600,
+              384500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Aparece en el relato retrospectivo y en el documento reconstruido de Faria. Las imputaciones de apropiación y muertes no se presentan como hechos históricos."
+          }
+        ]
+      },
+      {
+        "id": "clemente-vii",
+        "name": "Clemente VII (papa)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Citado junto a Alejandro VI en el discurso de Faria.",
+        "characterRange": [
+          316000,
+          318000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "duque-beaufort",
+        "name": "Duque de Beaufort (referente citado por Faria)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Alusión a una fuga histórica; identificación y detalles pendientes.",
+        "characterRange": [
+          324000,
+          325300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "vincennes",
+        "name": "Vincennes (fortaleza citada)",
+        "kind": "Fortificación",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Referente citado en una comparación de Faria.",
+        "characterRange": [
+          324000,
+          325300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "abate-dubuquoi",
+        "name": "Abate de Dubuquoi (grafía de la edición)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Faria lo cita en una referencia histórica a presos; identidad por contrastar.",
+        "characterRange": [
+          324000,
+          325300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "for-leveque",
+        "name": "For-l’Évêque (prisión citada)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Referente penitenciario de la comparación.",
+        "characterRange": [
+          324000,
+          325300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "latude",
+        "name": "Latude (referente histórico citado)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Figura citada en relación con la Bastilla; biografía por contrastar.",
+        "characterRange": [
+          324000,
+          325300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "coliseo",
+        "name": "Coliseo de Roma",
+        "kind": "Monumento",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Lugar donde Faria dice haber concebido parte de su tratado.",
+        "characterRange": [
+          325100,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "venecia",
+        "name": "Venecia",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Ciudad mencionada en la génesis del tratado.",
+        "characterRange": [
+          325100,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "columna-san-marcos",
+        "name": "Columna de San Marcos (Venecia)",
+        "kind": "Monumento",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Referente monumental de la autobiografía de Faria.",
+        "characterRange": [
+          325100,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "arno",
+        "name": "Río Arno",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Referencia geográfica a Florencia.",
+        "characterRange": [
+          325100,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "lavoisier",
+        "name": "Antoine-Laurent de Lavoisier",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Faria afirma haberlo conocido; la nota editorial lo identifica como químico.",
+        "characterRange": [
+          326400,
+          328500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cabanis",
+        "name": "Pierre Jean Georges Cabanis",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Faria afirma haber tratado al médico y filósofo; nota biográfica separada de la ficción. Capítulo 17 · El calabozo del abate · Faria atribuye al médico una preparación y un pronóstico. La escena no es consejo médico ni aval histórico de la relación.",
+        "characterRange": [
+          326400,
+          328500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 17,
+            "characterRange": [
+              365800,
+              367200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria atribuye al médico una preparación y un pronóstico. La escena no es consejo médico ni aval histórico de la relación."
+          }
+        ]
+      },
+      {
+        "id": "tucidides",
+        "name": "Tucídides",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Autor que Faria afirma poder recordar casi de memoria.",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jenofonte",
+        "name": "Jenofonte",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Autor incluido en la lista de lecturas de Faria.",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tito-livio",
+        "name": "Tito Livio",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Historiador incluido en la lista de lecturas.",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tacito",
+        "name": "Tácito",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Historiador citado entre los autores estudiados.",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "strada",
+        "name": "Strada (autor citado sin nombre de pila)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Autor de identidad no precisada en el texto; no se fija una identificación externa.",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jornandes",
+        "name": "Jornandès (Jordanes, grafía de la edición)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Autor citado en la lista de lecturas.",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "montaigne",
+        "name": "Michel de Montaigne",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Autor citado por Faria.",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "shakespeare",
+        "name": "William Shakespeare",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Autor citado por Faria.",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "espinosa-filosofo",
+        "name": "Baruch Spinoza (Espinosa en la edición)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Autor citado en la lista de lecturas; no confundir con otros Espinosa.",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "bossuet",
+        "name": "Jacques-Bénigne Bossuet",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 16",
+        "note": "Capítulo 16 · Un sabio italiano · Autor citado por Faria.",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "reloj-solar-faria",
+        "name": "Sistema de medición solar del tiempo de Faria (novela)",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Faria explica cómo estima la hora mediante luz y marcas; no se verifica la precisión que atribuye a su sistema.",
+        "characterRange": [
+          330000,
+          331600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "investigacion-faria-dantes",
+        "name": "Reconstrucción de la denuncia y el encarcelamiento por Faria",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · El abate interroga a Edmond, analiza beneficios, acceso a información y testimonios, e identifica el parentesco de Villefort.",
+        "characterRange": [
+          337300,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "reconstruccion-caligrafica",
+        "name": "Comparación caligráfica de la denuncia por Faria (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Faria reproduce una apariencia de escritura y propone una hipótesis de autoría; la semejanza no prueba identidad.",
+        "characterRange": [
+          342500,
+          345000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "sistema-educacion-dantes",
+        "name": "Sistema de educación de Edmond diseñado con Faria",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Estudian matemáticas, física, historia, lenguas y razonamiento; el narrador representa una transformación intelectual.",
+        "characterRange": [
+          351800,
+          356900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "crisis-salud-faria",
+        "name": "Crisis de salud y parálisis de Faria (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · El abate experimenta una crisis grave y pérdida de movilidad; sus explicaciones médicas son narrativas, no diagnósticos verificados.",
+        "characterRange": [
+          359800,
+          368452
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "promesa-no-abandono",
+        "name": "Promesa de Edmond de no abandonar a Faria",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Edmond renuncia a marcharse solo y reafirma su lealtad pese a que Faria lo libera de su promesa.",
+        "characterRange": [
+          364200,
+          368452
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "madre-familia-faria",
+        "name": "Antecedentes familiares de enfermedad de Faria (padre y abuelo)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Faria atribuye a su padre y abuelo episodios similares; no se confirma herencia médica.",
+        "characterRange": [
+          365800,
+          367200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "reina-etruria",
+        "name": "Antigua reina de Etruria (referencia de Faria)",
+        "kind": "Persona",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · El abate sitúa allí un encuentro anterior con Noirtier; identidad no precisada, no fusionar automáticamente.",
+        "characterRange": [
+          347800,
+          349100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "guzarate",
+        "name": "Guyarat (Guzarate en la edición)",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 17",
+        "note": "Capítulo 17 · El calabozo del abate · Región citada en una comparación con los viajes de Edmond.",
+        "characterRange": [
+          331000,
+          332200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "golconda",
+        "name": "Golconda",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 17",
+        "note": "Capítulo 17 · El calabozo del abate · Referente geográfico asociado a minas en los recuerdos del personaje.",
+        "characterRange": [
+          331000,
+          332200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "india",
+        "name": "India (referencia geográfica en F83)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 17",
+        "note": "Capítulo 17 · El calabozo del abate · Edmond recuerda un viaje a India.",
+        "characterRange": [
+          338000,
+          339500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "descartes",
+        "name": "René Descartes",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 17",
+        "note": "Capítulo 17 · El calabozo del abate · Faria recurre a una analogía con sus mundos y torbellinos.",
+        "characterRange": [
+          339000,
+          341000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ultimo-spada",
+        "name": "Último cardenal o conde Spada (protector de Faria en la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria afirma haber sido su secretario, amigo y heredero; el relato alterna títulos. No identificarlo automáticamente con un cardenal histórico.",
+        "characterRange": [
+          375400,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cesar-spada",
+        "name": "César Spada (cardenal del relato del tesoro)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Personaje del relato retrospectivo de Faria, supuesto titular y testador del tesoro; no acreditar la narración como historia real.",
+        "characterRange": [
+          376600,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "guido-spada",
+        "name": "Guido Spada (sobrino y heredero en el relato de Faria)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Identificado en el documento reconstruido como sobrino y heredero de César Spada.",
+        "characterRange": [
+          380000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "esposa-guido-spada",
+        "name": "Esposa del sobrino de César Spada (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Recibe un mensaje sobre la existencia de un testamento, según el relato de Faria.",
+        "characterRange": [
+          381000,
+          383600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "jean-rospigliosi-1498",
+        "name": "Jean Rospigliosi (cardenal del relato de Faria)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Figura en la narración retrospectiva sobre los Borgia. No confundir con el cardenal al que Faria dice haber servido.",
+        "characterRange": [
+          377000,
+          384400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "familia-spada",
+        "name": "Familia Spada (linaje en el relato del tesoro)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Linaje descrito por Faria, con una fortuna perdida y una transmisión familiar del breviario.",
+        "characterRange": [
+          375400,
+          395230
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "familia-borgia-relato",
+        "name": "Casa de Borgia (como sujeto del relato patrimonial de Faria)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Referencia al relato novelado sobre la familia histórica; las imputaciones no acreditan hechos reales.",
+        "characterRange": [
+          376600,
+          386500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cardenal-caprara-relato",
+        "name": "Cardenal Caprara (mención en el testamento reconstruido)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Referencia del documento ficticio a una supuesta víctima; identidad histórica no verificada.",
+        "characterRange": [
+          389000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cardenal-bentivoglio-relato",
+        "name": "Cardenal Bentivoglio (mención en el testamento reconstruido)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Referencia del documento ficticio a una supuesta víctima; identidad histórica no verificada.",
+        "characterRange": [
+          389000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "breviario-spada",
+        "name": "Breviario de la familia Spada (novela)",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Objeto heredado de generación en generación que contenía el fragmento documental según Faria.",
+        "characterRange": [
+          382000,
+          389000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "testamento-aparente-spada",
+        "name": "Testamento público atribuido a César Spada (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Documento que lega baúles, libros y el breviario; se distingue de la declaración oculta.",
+        "characterRange": [
+          380000,
+          383600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "testamento-fragmento-spada",
+        "name": "Fragmento quemado del testamento de César Spada (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Papel parcialmente legible, fechado 25 de abril de 1498 según la lectura; es un documento de ficción.",
+        "characterRange": [
+          368452,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "testamento-reconstruido-spada",
+        "name": "Reconstrucción del testamento de César Spada por Faria",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Reconstrucción conjetural que completa las partes perdidas y atribuye una fortuna a Guido; no equivale al fragmento original.",
+        "characterRange": [
+          389000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "legado-ultimo-spada",
+        "name": "Legado del último Spada a Faria (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria afirma recibir biblioteca, papeles y breviario con obligaciones conmemorativas e históricas.",
+        "characterRange": [
+          385000,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "archivo-spada",
+        "name": "Archivo de la familia Spada (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Conjunto de títulos y manuscritos examinados repetidamente por el abate.",
+        "characterRange": [
+          375400,
+          388800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "efemerides-borgia",
+        "name": "Efemérides de la casa de Borgia redactadas por Faria (obra ficticia)",
+        "kind": "Obra",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria afirma haberlas redactado para rastrear posibles incrementos patrimoniales.",
+        "characterRange": [
+          385000,
+          387000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "historia-genealogia-spada",
+        "name": "Historia y árbol genealógico de la familia Spada (obras de Faria en la novela)",
+        "kind": "Obra",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Trabajos que afirma haber realizado en cumplimiento de las condiciones del legado.",
+        "characterRange": [
+          386000,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "descubrimiento-documento-spada",
+        "name": "Descubrimiento del documento oculto en el breviario (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria cuenta cómo descubrió escritura antes ilegible y reconstruyó el fragmento dañado; no se incluyen instrucciones materiales.",
+        "characterRange": [
+          386000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "banquete-spada-borgia",
+        "name": "Banquete de los Spada y los Borgia (relato ficticio de Faria)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Relato atribuido por Faria a una crónica: los Borgia habrían intentado apropiarse de una fortuna. No acredita acusaciones históricas; omite mecanismos de daño.",
+        "characterRange": [
+          377000,
+          384500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "ofrecimiento-herencia-edmond",
+        "name": "Ofrecimiento de Faria de compartir el tesoro con Edmond",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · Ofrece la mitad si ambos sobreviven y la totalidad si Edmond sale solo; fundamenta el ofrecimiento en su vínculo filial.",
+        "characterRange": [
+          392300,
+          395230
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "gobierno-if-visita-faria",
+        "name": "Visita del gobernador a Faria tras su crisis (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 18 · El tesoro · El gobernador interpreta su estado como leve; Faria teme ser separado de Edmond.",
+        "characterRange": [
+          372500,
+          374300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "luis-xii-francia",
+        "name": "Luis XII de Francia",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 18",
+        "note": "Capítulo 18 · El tesoro · Faria lo cita en el relato retrospectivo sobre intereses políticos de los Borgia.",
+        "characterRange": [
+          376400,
+          377300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "romana-region",
+        "name": "Romaña (Romagne en la edición)",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 18",
+        "note": "Capítulo 18 · El tesoro · Región mencionada en la crónica que Faria dice haber leído.",
+        "characterRange": [
+          376400,
+          377300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "santa-sede",
+        "name": "Santa Sede",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 18",
+        "note": "Capítulo 18 · El tesoro · Referente institucional de los cargos descritos en el relato ficticio; no acredita compraventas históricas.",
+        "characterRange": [
+          377000,
+          378300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "san-pietro-vincoli",
+        "name": "San Pietro in Vincoli (Saint-Pierre-ès-Liens en la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 18",
+        "note": "Capítulo 18 · El tesoro · Lugar mencionado en la historia del banquete.",
+        "characterRange": [
+          379800,
+          381500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "palatino",
+        "name": "Monte Palatino (Roma)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 18",
+        "note": "Capítulo 18 · El tesoro · Lugar citado en el relato de propiedades de los Spada.",
+        "characterRange": [
+          382800,
+          384300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
       }
     ],
     "canonicalDriveReview": {
@@ -4840,6 +6839,46 @@
           "readAt": "2026-12-14",
           "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
           "findings": "Capítulo 13 · Los Cien Días completo. Alternancia de regímenes, protección recíproca, petición de Morrel retenida, prisión sin solución, traslado y matrimonio de Villefort, cambios vitales de Danglars y Fernand, muerte del padre de Edmond y solidaridad bajo riesgo político."
+        },
+        {
+          "start": 246334,
+          "end": 270442,
+          "sha256": "b295948ee8c18da0025ff10854cd2bc145fd94ea9bf02e029f779274af6c1f5c",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 14 · El preso furioso y el preso loco completo. Inspección penitenciaria, petición de justicia de Edmond, identificación de Faria y Antoine, ofertas de tesoro, registro incriminatorio y reducción administrativa de personas a números."
+        },
+        {
+          "start": 270442,
+          "end": 308237,
+          "sha256": "afbcc5acbf575fe6e0fdee2d3edd29dfcbe28b62dc90bc45c89fefdac15af819",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 15 · El número 34 y el número 27 completo. Desesperación y recuperación de esperanza, contraste de hipótesis ante un ruido, primer diálogo de los presos 34 y 27, confianza incipiente y discrepancias cronológicas."
+        },
+        {
+          "start": 308237,
+          "end": 329827,
+          "sha256": "19fad40d18df90529500430107ed16399b8439efd30c5968edfe6db0aa61db6a",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 16 · Un sabio italiano completo. Autobiografía y tesis política del abate, referentes históricos y autores, aprendizaje autodidacta, resignación, ejemplo y límites éticos de la búsqueda de libertad."
+        },
+        {
+          "start": 329827,
+          "end": 368452,
+          "sha256": "65a118ea9590aaf28a2477bba498a2755596532d62876eb281ca7ab49b36c366",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 17 · El calabozo del abate completo. Instrumentos de estudio, investigación retrospectiva de la denuncia, inferencias y sesgos, descubrimiento del parentesco de Villefort, educación, crisis de salud de Faria y promesa de lealtad."
+        },
+        {
+          "start": 368452,
+          "end": 395230,
+          "sha256": "d5ac2f239128362ec1eb8c42ef48c74fa180faae977038c45cfc95cc2460f360",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 18 · El tesoro completo. Relato de los Spada y los Borgia, documento parcialmente quemado, reconstrucción conjetural, búsqueda patrimonial, estimación del tesoro, legitimidad de la herencia y vínculo filial elegido."
         }
       ]
     },
@@ -8483,14 +10522,26 @@
         "b": "gobernador-if",
         "type": "Ficción · Subordinación",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 8 · El castillo de If · Afirma actuar por orden superior.",
+        "note": "Capítulo 8 · El castillo de If · Afirma actuar por orden superior. Capítulo 14 · El preso furioso y el preso loco · Llama Antoine al llavero.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           162340,
           163285
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 14,
+            "characterRange": [
+              248900,
+              251300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Llama Antoine al llavero.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
       },
       {
         "a": "carcelero-if",
@@ -9931,6 +11982,2112 @@
         "characterRange": [
           245700,
           246334
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspector-carceles",
+        "b": "inspeccion-if-1816",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Visita el castillo e interroga a los presos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          246500,
+          254400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspeccion-if-1816",
+        "b": "castillo-if",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La inspección tiene lugar en el castillo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          246500,
+          254400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gobernador-if",
+        "b": "inspector-carceles",
+        "type": "Ficción · Acompañamiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Orienta la inspección y caracteriza a los presos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          247000,
+          251500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "peticion-juicio-dantes",
+        "type": "Ficción · Solicitante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Pide acceso a un proceso judicial.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          251500,
+          256700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "peticion-juicio-dantes",
+        "b": "inspector-carceles",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · El inspector promete examinar su caso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          251500,
+          256700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspector-carceles",
+        "b": "nota-registro-dantes",
+        "type": "Ficción · Revisión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Lee la acusación y anota que no se puede hacer nada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          267100,
+          268700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "nota-registro-dantes",
+        "b": "edmond-dantes",
+        "type": "Ficción · Acusación documental",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · El registro lo tilda de bonapartista; la novela no acredita su culpabilidad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          267100,
+          268700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "nota-registro-dantes",
+        "b": "registro-carceles",
+        "type": "Ficción · Registro",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La nota se conserva en un registro examinado por el inspector.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          267100,
+          268700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspector-carceles",
+        "b": "villefort",
+        "type": "Ficción · Confianza declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Pregunta si puede fiarse de sus notas; Edmond afirma que sí.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          255000,
+          256700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "calabozo-faria",
+        "type": "Ficción · Reclusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · El gobernador identifica el calabozo 27.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          256700,
+          259350
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "calabozo-faria",
+        "b": "castillo-if",
+        "type": "Ficción · Ubicación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Forma parte de la prisión ficticiamente descrita.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          256700,
+          259350
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "tesoro-faria",
+        "type": "Ficción · Existencia afirmada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Afirma conocer una gran fortuna; no se verifica aquí.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          256700,
+          265800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "oferta-tesoro-faria",
+        "type": "Ficción · Oferta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Propone compartir el tesoro a cambio de libertad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          256700,
+          265800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-tesoro-faria",
+        "b": "inspector-carceles",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · El inspector no acepta comprobar la propuesta.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          256700,
+          265800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-tesoro-faria",
+        "b": "tesoro-faria",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La oferta se refiere al tesoro afirmado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          256700,
+          265800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "rospigliosi-secretario",
+        "type": "Ficción · Empleo declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Afirma haber sido su secretario.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          258700,
+          259600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "jose-custodio-faria",
+        "type": "Ficción · Referente editorial separado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La nota 47 cita a José-Custodio; no acredita identidad entre persona y personaje.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          259300,
+          259900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jose-custodio-faria",
+        "b": "goa",
+        "type": "Ficción · Origen según nota",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La nota editorial sitúa allí su nacimiento.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          259300,
+          259900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "arquimedes",
+        "type": "Ficción · Comparación literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · El narrador compara su concentración geométrica con Arquímedes.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          257700,
+          260000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arquimedes",
+        "b": "marcelo-romano",
+        "type": "Ficción · Alusión en nota editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La comparación remite a la muerte de Arquímedes.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          257700,
+          260000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arquimedes",
+        "b": "siracusa",
+        "type": "Ficción · Contexto citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La nota sitúa la muerte en la caída de Siracusa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          259300,
+          260000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "maquiavelo",
+        "type": "Ficción · Referencia política",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Invoca su proyecto político italiano. Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          260000,
+          261300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 16,
+            "characterRange": [
+              326600,
+              327800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Figura en la lista de autores que Faria afirma haber leído y recordar.",
+            "claimStatus": "declaracion_en_ficcion"
+          }
+        ]
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "cesar-borgia",
+        "type": "Ficción · Referencia política",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Lo cita como antecedente de unidad italiana.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          260000,
+          261300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "newton",
+        "type": "Ficción · Afirmación intelectual",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Afirma que su cálculo podría modificar el sistema de Newton.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          261000,
+          262000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "roma",
+        "type": "Ficción · Origen declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Se declara natural de Roma.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          258700,
+          259600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "piombino",
+        "type": "Ficción · Detención declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Dice haber sido detenido allí.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          259900,
+          261000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspector-carceles",
+        "b": "charenton",
+        "type": "Ficción · Observaciones atribuidas",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Afirma haber observado conductas de internos; no valida sus inferencias.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          251500,
+          252800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gobernador-if",
+        "b": "fortaleza-ham",
+        "type": "Ficción · Traslado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Obtiene su mando.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          269700,
+          270442
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carcelero-if",
+        "b": "fortaleza-ham",
+        "type": "Ficción · Traslado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Acompaña al gobernador anterior.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          269700,
+          270442
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gobernador-if-sucesor",
+        "b": "numeracion-presos-if",
+        "type": "Ficción · Decisión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Sustituye los nombres por números.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          269700,
+          270442
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "numeracion-presos-if",
+        "b": "edmond-dantes",
+        "type": "Ficción · Identificación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Edmond recibe el número 34.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          269700,
+          270442
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "madre-dantes",
+        "type": "Ficción · Parentesco y memoria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Recuerda las enseñanzas religiosas de su madre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          273400,
+          274300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "carcelero-if-sucesor",
+        "type": "Ficción · Custodia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Intenta comunicarse con el nuevo guardián.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          270600,
+          273500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carcelero-if-sucesor",
+        "b": "solicitud-compania-dantes",
+        "type": "Ficción · Intermediación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Transmite la petición al gobernador.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          272000,
+          273500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "solicitud-compania-dantes",
+        "type": "Ficción · Solicitante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Pide tener un compañero de prisión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          272000,
+          273500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gobernador-if-sucesor",
+        "b": "solicitud-compania-dantes",
+        "type": "Ficción · Denegación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La interpreta como riesgo de insurrección.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          272000,
+          273500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "primer-contacto-faria",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La presencia posible de otro preso cambia su estado de ánimo y sus expectativas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          284400,
+          308237
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "primer-contacto-faria",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Se identifica como número 27 y acepta reunirse.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          300400,
+          308237
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primer-contacto-faria",
+        "b": "comunicacion-calabozos",
+        "type": "Ficción · Desarrollo narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La comunicación da paso al encuentro.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          300400,
+          308237
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "comunicacion-calabozos",
+        "b": "calabozo-faria",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Conecta narrativamente los espacios de los presos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          300400,
+          308237
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "comunicacion-calabozos",
+        "b": "calabozo-inferior",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Uno de los espacios es el de Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          300400,
+          308237
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "abate-anonimo",
+        "type": "Ficción · Alianza y compañía",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Ofrece amistad o afecto filial y propone compartir su suerte. Capítulo 17 · El calabozo del abate · La relación se transforma en mentoría, amistad y compromiso filial. Capítulo 18 · El tesoro · Lo reconoce como hijo de su prisión, no como hijo biológico.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          303300,
+          308237
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 17,
+            "characterRange": [
+              351800,
+              368452
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La relación se transforma en mentoría, amistad y compromiso filial.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 18,
+            "characterRange": [
+              394000,
+              395230
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Lo reconoce como hijo de su prisión, no como hijo biológico.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
+      },
+      {
+        "a": "dante-alighieri",
+        "b": "divina-comedia",
+        "type": "Ficción · Obra citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La nota identifica la obra y el pasaje.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          275300,
+          279400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "divina-comedia",
+        "b": "ugolino",
+        "type": "Ficción · Personaje de la obra citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · El narrador emplea el episodio de Ugolino como comparación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          275300,
+          279400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ugolino",
+        "b": "ruggieri",
+        "type": "Ficción · Relación según nota literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La nota describe la traición y el encarcelamiento.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          275300,
+          279400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baltasar-biblico",
+        "b": "libro-daniel",
+        "type": "Ficción · Referencia escritural",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La nota cita Daniel 5:25.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          276000,
+          279400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abdicacion-1814",
+        "b": "fontainebleau",
+        "type": "Ficción · Lugar declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Edmond sitúa allí la abdicación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          300400,
+          302000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "isla-daume",
+        "type": "Ficción · Lugar hipotético",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La menciona como destino hipotético.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          302000,
+          303500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "tiboulen",
+        "type": "Ficción · Lugar hipotético",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La menciona como destino hipotético.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          302000,
+          303500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "fenestrelle",
+        "type": "Ficción · Prisión previa declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Dice haber permanecido allí tres años antes de 1811.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          314100,
+          315000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "proyecto-unidad-italia",
+        "type": "Ficción · Autoría política declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Afirma que su aspiración de unidad motivó su detención.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          315800,
+          318000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "proyecto-unidad-italia",
+        "b": "italia",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Pretende la unificación de los principados italianos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          315800,
+          318000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "alejandro-vi",
+        "type": "Ficción · Referente político",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Lo menciona como antecedente de su proyecto.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          316000,
+          318000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "clemente-vii",
+        "type": "Ficción · Referente político",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Lo menciona como antecedente de su proyecto.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          316000,
+          318000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "rechazo-violencia-faria",
+        "type": "Ficción · Posición ética",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Rechaza quitar una vida para recuperar su libertad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          321500,
+          324500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "rechazo-violencia-faria",
+        "type": "Ficción · Discusión moral",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Edmond propone otro criterio y el abate objeta.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          321500,
+          324500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "tratado-unidad-italiana",
+        "type": "Ficción · Autoría declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Dice haber escrito el tratado en prisión.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          325100,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tratado-unidad-italiana",
+        "b": "proyecto-unidad-italia",
+        "type": "Ficción · Tema",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · El tratado desarrolla la aspiración política italiana.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          315800,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "biblioteca-faria-roma",
+        "type": "Ficción · Propiedad declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Afirma haber poseído una biblioteca de unos cinco mil volúmenes.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326400,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "instrumentos-estudio-faria",
+        "type": "Ficción · Elaboración",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Describe recursos de estudio improvisados.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          324400,
+          329827
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "instrumentos-estudio-faria",
+        "b": "tratado-unidad-italiana",
+        "type": "Ficción · Escritura",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Le permiten redactar el tratado en la ficción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          325100,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "lavoisier",
+        "type": "Ficción · Conocimiento declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Afirma haberlo conocido.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326400,
+          328500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "cabanis",
+        "type": "Ficción · Amistad declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Afirma haberlo tratado personalmente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326400,
+          328500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "tucidides",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "jenofonte",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "plutarco",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "tito-livio",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "tacito",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "strada",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "jornandes",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "dante-alighieri",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "montaigne",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "shakespeare",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "espinosa-filosofo",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "bossuet",
+        "type": "Ficción · Lectura declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Figura en la lista de autores que Faria afirma haber leído y recordar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          326600,
+          327800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "carlos-i-inglaterra",
+        "type": "Ficción · Analogía política",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Lo invoca para comparar la alternancia política inglesa con la francesa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          315000,
+          316300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "cromwell",
+        "type": "Ficción · Analogía política",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Lo invoca para comparar la alternancia política inglesa con la francesa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          315000,
+          316300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "carlos-ii-inglaterra",
+        "type": "Ficción · Analogía política",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Lo invoca para comparar la alternancia política inglesa con la francesa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          315000,
+          316300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "jacobo-ii-inglaterra",
+        "type": "Ficción · Analogía política",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Lo invoca para comparar la alternancia política inglesa con la francesa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          315000,
+          316300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "principe-orange",
+        "type": "Ficción · Analogía política",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Lo invoca para comparar la alternancia política inglesa con la francesa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          315000,
+          316300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duque-beaufort",
+        "b": "vincennes",
+        "type": "Ficción · Alusión histórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Faria los vincula en sus referencias a presos; no constituye verificación histórica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          324000,
+          325300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-dubuquoi",
+        "b": "for-leveque",
+        "type": "Ficción · Alusión histórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Faria los vincula en sus referencias a presos; no constituye verificación histórica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          324000,
+          325300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "latude",
+        "b": "bastilla",
+        "type": "Ficción · Alusión histórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Faria los vincula en sus referencias a presos; no constituye verificación histórica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          324000,
+          325300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tratado-unidad-italiana",
+        "b": "coliseo",
+        "type": "Ficción · Génesis declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Faria recuerda haber concebido su tratado en estos lugares.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          325100,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tratado-unidad-italiana",
+        "b": "columna-san-marcos",
+        "type": "Ficción · Génesis declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Faria recuerda haber concebido su tratado en estos lugares.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          325100,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tratado-unidad-italiana",
+        "b": "arno",
+        "type": "Ficción · Génesis declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 16 · Un sabio italiano · Faria recuerda haber concebido su tratado en estos lugares.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          325100,
+          326800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "reloj-solar-faria",
+        "type": "Ficción · Uso",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Describe un método de estimación horaria.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          330000,
+          331600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reloj-solar-faria",
+        "b": "calabozo-faria",
+        "type": "Ficción · Ubicación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Se encuentra en su calabozo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          330000,
+          331600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "investigacion-faria-dantes",
+        "type": "Ficción · Análisis",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Interroga y propone una explicación de la denuncia y la prisión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          337300,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "investigacion-faria-dantes",
+        "type": "Ficción · Testimonio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Aporta recuerdos y datos de su historia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          337300,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "investigacion-faria-dantes",
+        "b": "danglars",
+        "type": "Ficción · Elemento de reconstrucción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Forma parte de la reconstrucción narrativa de Faria; distinguir inferencia, recuerdo y acontecimientos narrados.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          339000,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "investigacion-faria-dantes",
+        "b": "primo-mercedes",
+        "type": "Ficción · Elemento de reconstrucción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Forma parte de la reconstrucción narrativa de Faria; distinguir inferencia, recuerdo y acontecimientos narrados.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          339000,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "investigacion-faria-dantes",
+        "b": "caderousse",
+        "type": "Ficción · Elemento de reconstrucción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Forma parte de la reconstrucción narrativa de Faria; distinguir inferencia, recuerdo y acontecimientos narrados.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          339000,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "investigacion-faria-dantes",
+        "b": "villefort",
+        "type": "Ficción · Elemento de reconstrucción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Forma parte de la reconstrucción narrativa de Faria; distinguir inferencia, recuerdo y acontecimientos narrados.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          339000,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "investigacion-faria-dantes",
+        "b": "noirtier",
+        "type": "Ficción · Elemento de reconstrucción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Forma parte de la reconstrucción narrativa de Faria; distinguir inferencia, recuerdo y acontecimientos narrados.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          339000,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "investigacion-faria-dantes",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Elemento de reconstrucción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Forma parte de la reconstrucción narrativa de Faria; distinguir inferencia, recuerdo y acontecimientos narrados.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          339000,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "investigacion-faria-dantes",
+        "b": "carta-elba-noirtier",
+        "type": "Ficción · Elemento de reconstrucción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Forma parte de la reconstrucción narrativa de Faria; distinguir inferencia, recuerdo y acontecimientos narrados.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          339000,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "reconstruccion-caligrafica",
+        "type": "Ficción · Autor de comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Propone una explicación de la semejanza de escritura.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          342500,
+          345000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reconstruccion-caligrafica",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Documento examinado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · La comparación se refiere a la denuncia recordada por Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          342500,
+          345000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "descartes",
+        "type": "Ficción · Analogía",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Invoca sus torbellinos al explicar la red de intereses.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          339000,
+          341000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "reina-etruria",
+        "type": "Ficción · Contexto declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Sitúa el conocimiento previo de Noirtier en su corte.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          347800,
+          349100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "noirtier",
+        "type": "Ficción · Conocimiento declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Afirma conocerlo y explica que es padre de Villefort.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          347800,
+          350800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "sistema-educacion-dantes",
+        "type": "Ficción · Maestro",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Organiza con Edmond un aprendizaje integral.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          351800,
+          356900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "sistema-educacion-dantes",
+        "type": "Ficción · Discípulo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Aprende idiomas y principios científicos e históricos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          351800,
+          356900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "crisis-salud-faria",
+        "type": "Ficción · Paciente narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Sufre una crisis que compromete su movilidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          359800,
+          368452
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "crisis-salud-faria",
+        "type": "Ficción · Asistencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Cuida al abate y permanece a su lado; no se reproducen prácticas médicas peligrosas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          359800,
+          368452
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "crisis-salud-faria",
+        "b": "madre-familia-faria",
+        "type": "Ficción · Antecedentes declarados",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Faria afirma que su padre y abuelo sufrieron episodios semejantes.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          365800,
+          367200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "crisis-salud-faria",
+        "b": "cabanis",
+        "type": "Ficción · Pronóstico atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · El abate atribuye al médico un pronóstico; no constituye verificación médica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          365800,
+          367200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "promesa-no-abandono",
+        "type": "Ficción · Compromiso",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Promete permanecer junto a Faria.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          364200,
+          368452
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "promesa-no-abandono",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 17 · El calabozo del abate · Acepta el compromiso y agradece su afecto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          364200,
+          368452
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "ultimo-spada",
+        "type": "Ficción · Servicio y amistad declarados",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria afirma que fue su secretario y amigo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          375400,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ultimo-spada",
+        "b": "familia-spada",
+        "type": "Ficción · Pertenencia narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria lo presenta como último miembro del linaje.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          375400,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cesar-spada",
+        "b": "familia-spada",
+        "type": "Ficción · Pertenencia narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria lo presenta como antepasado del último Spada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          376600,
+          384500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "guido-spada",
+        "b": "cesar-spada",
+        "type": "Ficción · Parentesco narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Es identificado como su sobrino en la reconstrucción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          380000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "guido-spada",
+        "b": "esposa-guido-spada",
+        "type": "Ficción · Parentesco narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · El relato menciona a su mujer.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          381000,
+          383600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cesar-spada",
+        "b": "testamento-aparente-spada",
+        "type": "Ficción · Autoría atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria reproduce el supuesto legado público.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          380000,
+          383600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cesar-spada",
+        "b": "testamento-fragmento-spada",
+        "type": "Ficción · Autoría atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · El fragmento reconstruido se atribuye a César Spada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          389000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testamento-aparente-spada",
+        "b": "breviario-spada",
+        "type": "Ficción · Objeto del legado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · El breviario forma parte de lo legado en el documento narrado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          380000,
+          383600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testamento-fragmento-spada",
+        "b": "breviario-spada",
+        "type": "Ficción · Procedencia declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria afirma haberlo hallado en el breviario.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          386000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testamento-fragmento-spada",
+        "b": "testamento-reconstruido-spada",
+        "type": "Ficción · Reconstrucción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria completa los segmentos perdidos; no son un mismo soporte documental.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          389000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testamento-reconstruido-spada",
+        "b": "guido-spada",
+        "type": "Ficción · Heredero atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · La reconstrucción designa a Guido.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          389000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testamento-reconstruido-spada",
+        "b": "tesoro-faria",
+        "type": "Ficción · Contenido atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Describe una fortuna; no prueba su existencia real.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          389000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tesoro-faria",
+        "b": "monte-cristo",
+        "type": "Ficción · Localización atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · El documento reconstruido sitúa el tesoro en la isla.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          389000,
+          395230
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ultimo-spada",
+        "b": "legado-ultimo-spada",
+        "type": "Ficción · Testador declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria le atribuye el legado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          386000,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "legado-ultimo-spada",
+        "b": "abate-anonimo",
+        "type": "Ficción · Beneficiario declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Faria se considera heredero.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          386000,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "legado-ultimo-spada",
+        "b": "breviario-spada",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · El breviario integra el legado narrado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          386000,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "legado-ultimo-spada",
+        "b": "archivo-spada",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Los papeles familiares forman parte del legado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          386000,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "archivo-spada",
+        "type": "Ficción · Investigación declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Dice haber examinado el archivo durante años.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          375400,
+          388800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "efemerides-borgia",
+        "type": "Ficción · Autoría declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Afirma haberlas escrito para seguir cambios patrimoniales.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          385000,
+          387000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "efemerides-borgia",
+        "b": "familia-borgia-relato",
+        "type": "Ficción · Objeto de estudio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Se centran en los cambios patrimoniales descritos por Faria.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          385000,
+          387000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "historia-genealogia-spada",
+        "type": "Ficción · Autoría declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Afirma haber cumplido las condiciones del legado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          386000,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "historia-genealogia-spada",
+        "b": "familia-spada",
+        "type": "Ficción · Objeto de estudio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Reconstruye la historia y genealogía narrativas del linaje.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          386000,
+          387800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "descubrimiento-documento-spada",
+        "type": "Ficción · Descubrimiento declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Cuenta cómo halló y reconstruyó la evidencia documental.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          386000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "descubrimiento-documento-spada",
+        "b": "testamento-fragmento-spada",
+        "type": "Ficción · Documento descubierto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · El relato distingue fragmento conservado y texto inferido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          386000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "descubrimiento-documento-spada",
+        "b": "breviario-spada",
+        "type": "Ficción · Procedencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · El fragmento se habría encontrado en el breviario.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          386000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-spada-borgia",
+        "b": "cesar-spada",
+        "type": "Ficción · Vinculación en relato atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Figura en la historia contada por Faria; no se acredita un hecho histórico ni una responsabilidad real.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          377000,
+          384500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-spada-borgia",
+        "b": "guido-spada",
+        "type": "Ficción · Vinculación en relato atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Figura en la historia contada por Faria; no se acredita un hecho histórico ni una responsabilidad real.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          377000,
+          384500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-spada-borgia",
+        "b": "jean-rospigliosi-1498",
+        "type": "Ficción · Vinculación en relato atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Figura en la historia contada por Faria; no se acredita un hecho histórico ni una responsabilidad real.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          377000,
+          384500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-spada-borgia",
+        "b": "alejandro-vi",
+        "type": "Ficción · Vinculación en relato atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Figura en la historia contada por Faria; no se acredita un hecho histórico ni una responsabilidad real.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          377000,
+          384500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-spada-borgia",
+        "b": "cesar-borgia",
+        "type": "Ficción · Vinculación en relato atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Figura en la historia contada por Faria; no se acredita un hecho histórico ni una responsabilidad real.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          377000,
+          384500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banquete-spada-borgia",
+        "b": "san-pietro-vincoli",
+        "type": "Ficción · Vinculación en relato atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Figura en la historia contada por Faria; no se acredita un hecho histórico ni una responsabilidad real.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          377000,
+          384500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testamento-reconstruido-spada",
+        "b": "cardenal-caprara-relato",
+        "type": "Ficción · Mención atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · El texto reconstruido menciona a Caprara.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          389000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testamento-reconstruido-spada",
+        "b": "cardenal-bentivoglio-relato",
+        "type": "Ficción · Mención atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · El texto reconstruido menciona a Bentivoglio.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          389000,
+          392800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "ofrecimiento-herencia-edmond",
+        "type": "Ficción · Oferente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Ofrece compartir la fortuna o dejarla a Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          392300,
+          395230
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "ofrecimiento-herencia-edmond",
+        "type": "Ficción · Beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Pregunta por la legitimidad del título y no presume derecho automático.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          392300,
+          395230
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ofrecimiento-herencia-edmond",
+        "b": "tesoro-faria",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Se refiere a la fortuna todavía no recuperada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          392300,
+          395230
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gobernador-if-sucesor",
+        "b": "gobierno-if-visita-faria",
+        "type": "Ficción · Visitante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Evalúa informalmente al preso tras su enfermedad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          372500,
+          374300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "gobierno-if-visita-faria",
+        "type": "Ficción · Visitado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 18 · El tesoro · Teme ser separado de Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          372500,
+          374300
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
       }
