@@ -1913,7 +1913,18 @@
           19650
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 30,
+            "characterRange": [
+              642249,
+              658170
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Lugar asociado a la antigua vivienda Dantès."
+          }
+        ]
       },
       {
         "id": "vivienda-padre",
@@ -7839,6 +7850,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Recibe una embarcación y recursos, realiza el encargo en Marsella y vuelve con las noticias."
+          },
+          {
+            "chapter": 30,
+            "characterRange": [
+              642249,
+              658170
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Acompaña al benefactor al salir de Marsella."
           }
         ]
       },
@@ -9625,7 +9645,7 @@
       },
       {
         "id": "hija-morrel",
-        "name": "Hija del señor Morrel (novela; nombre aún no indicado)",
+        "name": "Julie Morrel",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
         "note": "Capítulo 27 · El relato · Su matrimonio proyectado habría sido rechazado por la familia del pretendiente a causa de la quiebra, según Caderousse.",
@@ -9634,11 +9654,22 @@
           567438
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 29,
+            "characterRange": [
+              597791,
+              605791
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Hija del armador, identificada por nombre."
+          }
+        ]
       },
       {
         "id": "hijo-morrel",
-        "name": "Hijo del señor Morrel (novela; nombre aún no indicado)",
+        "name": "Maximilien Morrel",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
         "note": "Capítulo 27 · El relato · Caderousse lo identifica como militar, sin nombre ni cuerpo concreto.",
@@ -9647,11 +9678,22 @@
           567438
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 30,
+            "characterRange": [
+              626249,
+              634249
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Hijo militar del armador, llamado por su familia."
+          }
+        ]
       },
       {
         "id": "pretendiente-hija-morrel",
-        "name": "Pretendiente de la hija de Morrel (novela; sin nombre)",
+        "name": "Emmanuel Raymond",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
         "note": "Capítulo 27 · El relato · Caderousse afirma que su familia no consiente el matrimonio proyectado.",
@@ -9660,7 +9702,18 @@
           567438
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 29,
+            "characterRange": [
+              597791,
+              605791
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Empleado que permanece por afecto a Julie; identificado por nombre."
+          }
+        ]
       },
       {
         "id": "crisis-morrel",
@@ -10152,7 +10205,18 @@
           589500
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 29,
+            "characterRange": [
+              605791,
+              613791
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Principal de 200.000 francos al 4,5 %, repartido en dos vencimientos."
+          }
+        ]
       },
       {
         "id": "credito-alcalde-morrel",
@@ -10178,7 +10242,18 @@
           587393
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 29,
+            "characterRange": [
+              605791,
+              613791
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Total declarado de 287.500 francos."
+          }
+        ]
       },
       {
         "id": "hija-boville",
@@ -10335,6 +10410,3451 @@
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
         "ontology": "real_reference"
+      },
+      {
+        "id": "cocles",
+        "name": "Coclès",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Cajero fiel durante veinte años; distinto del héroe romano.",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "joyas-familia-morrel",
+        "name": "Joyas y plata de la familia Morrel",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Activos vendidos discretamente para atender pagos.",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "venta-activos-morrel",
+        "name": "Venta de activos familiares",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Busca liquidez evitando rumores sobre la firma.",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "calcuta",
+        "name": "Calcuta",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Puerto de procedencia del Pharaon.",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "retirada-credito-morrel",
+        "name": "Retirada del crédito comercial",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Pérdida de confianza de los financiadores.",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pascal-wild",
+        "name": "Pascal y Wild",
+        "kind": "Empresa ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Casa comercial cuyos efectos forman parte de la exposición.",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "turner",
+        "name": "Turner",
+        "kind": "Empresa ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Casa comercial citada en el desglose.",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "efectos-32500-morrel",
+        "name": "Efectos por 32.500 francos",
+        "kind": "Obligación ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Vencen al final del mes; partida diferenciada.",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "efectos-55000-morrel",
+        "name": "Efectos por 55.000 francos",
+        "kind": "Obligación ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Partida de Pascal y Wild y Turner.",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "gironde-buque",
+        "name": "Gironde (buque)",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Nave que trae a supervivientes; distinta de la región Gironda.",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "gaumard",
+        "name": "Capitán Gaumard",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Capitán del Pharaon, permanece enfermo en Palma.",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "penelon",
+        "name": "Penelon",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Marinero superviviente y portavoz.",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "palma-mallorca",
+        "name": "Palma de Mallorca",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Localidad citada en la noticia sobre Gaumard.",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "naufragio-pharaon",
+        "name": "Naufragio del Pharaon",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Pérdida del último barco, comunicada por Julie y tripulación.",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "testimonio-penelon",
+        "name": "Testimonio de Penelon sobre el naufragio",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Relato de pérdida y salvamento de la tripulación.",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cabo-blanc",
+        "name": "Cabo Blanc",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Referencia geográfica del relato; localización exacta no fijada.",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cabo-boyador",
+        "name": "Cabo Boyador (Bojador)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Referencia geográfica del relato marítimo.",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "montredon",
+        "name": "Montredon",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Topónimo citado; identificación no resuelta.",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "oferta-salarios-tripulacion",
+        "name": "Oferta de reducción de salarios",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Marineros ofrecen aceptar 50 francos de los 200 debidos; Morrel insiste en pagar el total.",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "salarios-marineros-morrel",
+        "name": "Salarios pendientes del Pharaon",
+        "kind": "Obligación ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Doscientos francos por marinero, correspondientes a tres meses según relato.",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "prorroga-thomson-morrel",
+        "name": "Prórroga Thomson y French–Morrel",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Tres meses hasta el 5 de septiembre, sustituyendo efectos.",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "efectos-renovados-morrel",
+        "name": "Efectos renovados de Morrel",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Formalizan la nueva fecha de pago.",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "identidad-simbad",
+        "name": "Simbad el Marino (identidad de Edmond)",
+        "kind": "Identidad ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Alias narrativo del benefactor; distinto del personaje literario homónimo.",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "promesa-julie-simbad",
+        "name": "Promesa de Julie",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Acepta cumplir futura indicación del benefactor.",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "simbad-cuento",
+        "name": "Simbad el Marino (personaje literario)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Personaje tradicional que inspira el alias.",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "mil-y-una-noches",
+        "name": "Las mil y una noches",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 29",
+        "note": "Capítulo 29 · La casa Morrel · Colección de relatos evocada por el alias.",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "negativa-danglars-morrel",
+        "name": "Negativa de Danglars a avalar a Morrel",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Rechaza la garantía pese al apoyo anterior recibido.",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "acreedores-morrel",
+        "name": "Acreedores de la casa Morrel",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Presentan sus efectos a vencimiento y rehúsan nuevas facilidades.",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "ecole-polytechnique",
+        "name": "École Polytechnique",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Institución en que se formó Maximilien según la ficción.",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "regimiento-53-linea",
+        "name": "53.º regimiento de línea",
+        "kind": "Organización ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Unidad militar citada; identificación histórica no validada.",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "nimes",
+        "name": "Nîmes",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Ciudad de guarnición citada.",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ropa-nueva-penelon",
+        "name": "Ropa nueva de Penelon",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Indicio observado, no prueba aislada de su origen.",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pago-gaumard",
+        "name": "Pago de salarios a Gaumard",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Recibe remuneración pendiente cuando vuelve.",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "caja-morrel-septiembre",
+        "name": "Caja disponible de Morrel",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · 14.000 francos frente a 287.500 exigibles; el diálogo redondea luego a 15.000.",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "semaphore-marsella",
+        "name": "Le Sémaphore de Marsella",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Periódico citado; edición concreta no contrastada.",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "circulo-phoceens",
+        "name": "Círculo de los Phocéens",
+        "kind": "Lugar ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Lugar de sociabilidad que Morrel frecuenta según el relato.",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "testamento-morrel",
+        "name": "Testamento de Morrel",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Documento que la familia teme que prepare; indicio de crisis.",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carta-simbad-julie",
+        "name": "Carta de Simbad a Julie",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Mensaje que permite recuperar la ayuda.",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "mensajero-italiano-julie",
+        "name": "Mensajero de Julie",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Intermediario de acento italiano no identificado.",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "consulta-julie-emmanuel",
+        "name": "Consulta de Julie a Emmanuel",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Pide consejo antes de actuar.",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "crisis-familiar-morrel",
+        "name": "Crisis familiar del 5 de septiembre",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · La familia detecta la desesperación del armador.",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cancelacion-deuda-morrel",
+        "name": "Cancelación de deuda de Morrel",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · El benefactor liquida la exposición exigible.",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pagare-cancelado-morrel",
+        "name": "Pagaré cancelado de 287.500 francos",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Prueba narrativa de cancelación.",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "diamante-dote-julie",
+        "name": "Diamante para la dote de Julie",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Joya entregada con finalidad expresa.",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "dote-julie",
+        "name": "Dote de Julie",
+        "kind": "Obligación ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Ayuda patrimonial destinada a la joven.",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pharaon-restituido",
+        "name": "Pharaon restituido",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Nuevo barco equivalente al perdido, no la nave naufragada.",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "restitucion-pharaon",
+        "name": "Restitución del Pharaon",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Llegada del barco y carga.",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carga-pharaon-restituido",
+        "name": "Cochinilla e índigo del nuevo Pharaon",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Mercancía restituida junto con el barco.",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "juramento-venganza-edmond",
+        "name": "Declaración de venganza de Edmond",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 30",
+        "note": "Capítulo 30 · El 5 de setiembre · Expresa intención de castigar; posición del personaje, no justificación moral.",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "franz-epinay",
+        "name": "Franz d’Épinay",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Viajero francés, compañero de Albert.",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pastrini",
+        "name": "Maese Pastrini",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Hotelero romano que gestiona alojamiento y transporte.",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "hotel-londres-roma",
+        "name": "Hotel de Londres (Roma, novela)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Alojamiento de Franz y Albert en Piazza di Spagna.",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "plaza-espana-roma",
+        "name": "Piazza di Spagna",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Plaza romana en que se sitúa el alojamiento.",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "carnaval-roma-1838",
+        "name": "Carnaval romano de 1838 (escenario narrativo)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Marco temporal del viaje, no evento histórico acreditado.",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "medici",
+        "name": "Familia Médici",
+        "kind": "Organización",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Familia histórica evocada en la descripción de Florencia.",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "casines-florencia",
+        "name": "Cascine de Florencia",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Paseo mencionado en la estancia florentina.",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gaetano",
+        "name": "Gaetano",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Patrón de la embarcación de Franz.",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "barca-gaetano",
+        "name": "Embarcación de Gaetano",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Medio de transporte hacia las islas toscanas.",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "viaje-franz-montecristo",
+        "name": "Viaje de Franz a Montecristo",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Excursión marítima con Gaetano.",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cuarentena-livorno",
+        "name": "Cuarentena de seis días (afirmación narrativa)",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Gaetano describe posible restricción; no verificada como norma histórica.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "toma-argel-1830",
+        "name": "Conquista francesa de Argel (referencia)",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Franz invoca el hecho al hablar de piratería; no valida su conclusión.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "james-fenimore-cooper",
+        "name": "James Fenimore Cooper",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Novelista citado en relación con aventuras marítimas.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "frederick-marryat",
+        "name": "Frederick Marryat",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado junto a Cooper.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "leon-xii",
+        "name": "León XII",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Pontífice citado por Gaetano.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "diplomatico-viajeros",
+        "name": "Diplomático francés asaltado (relato de Gaetano)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Ejemplo atribuido; identidad y hecho no corroborados.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "velletri",
+        "name": "Velletri",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Topónimo del relato de asalto.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "bastia",
+        "name": "Bastia",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Ciudad corsa evocada por Gaetano.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "sicilia",
+        "name": "Sicilia",
+        "kind": "Región",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Isla citada en la conversación.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "adamastor",
+        "name": "Adamastor",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura poética empleada como comparación marítima.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "luis-de-camoes",
+        "name": "Luís de Camões",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Autor vinculado a Adamastor.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "vasco-da-gama",
+        "name": "Vasco da Gama",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Navegante evocado en referencia literaria.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "masoneria",
+        "name": "Masonería",
+        "kind": "Organización",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Analogía de reconocimiento; no acredita afiliación.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "contrabandistas-espanoles",
+        "name": "Contrabandistas españoles (novela)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Grupo mencionado por Gaetano.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "bandidos-corsos",
+        "name": "Dos bandidos corsos",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personajes colectivos no identificados.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "honore-balzac",
+        "name": "Honoré de Balzac",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado en nota.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "vendetta-balzac",
+        "name": "La Vendetta",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Obra evocada en contexto de venganza corsa.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "prosper-merimee",
+        "name": "Prosper Mérimée",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado en referencias corsas.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "mateo-falcone",
+        "name": "Mateo Falcone",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Relato citado en nota.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "colomba",
+        "name": "Colomba",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Obra citada en nota.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "guy-maupassant",
+        "name": "Guy de Maupassant",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Autor citado retrospectivamente en nota editorial, no presente en 1838.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "une-vendetta",
+        "name": "Une vendetta",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Referencia editorial posterior a acción novelesca.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "nestor",
+        "name": "Néstor",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura homérica evocada.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ulises",
+        "name": "Ulises",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura homérica aludida.",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "centinela-montecristo",
+        "name": "Centinela de la gruta",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Intermediario de las condiciones de la visita.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cama-piloto",
+        "name": "Cama, piloto del Saint-Ferdinand",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Fuente de versión transmitida por otro marinero.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "saint-ferdinand",
+        "name": "Saint-Ferdinand",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Embarcación citada.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "palacio-pitti",
+        "name": "Palazzo Pitti",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Palacio florentino usado como referencia de lujo.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "moliere",
+        "name": "Molière",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Dramaturgo evocado en comparaciones.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "bourgeois-gentilhomme",
+        "name": "Le Bourgeois gentilhomme",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Comedia citada.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cleonte",
+        "name": "Cléonte",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje de Molière, no de la trama de Dumas.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "covielle",
+        "name": "Covielle",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje de la comedia citada.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "jourdain",
+        "name": "Monsieur Jourdain",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Protagonista de la comedia.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "chambord",
+        "name": "Chambord",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Referencia cultural vinculada a la obra.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gruta-simbad",
+        "name": "Residencia subterránea de Simbad",
+        "kind": "Lugar ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Espacio de recepción de Franz.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "entrevista-franz-simbad",
+        "name": "Entrevista de Franz con Simbad",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Encuentro privado del viajero con anfitrión.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "identidad-aladino-franz",
+        "name": "Aladino (nombre adoptado por Franz)",
+        "kind": "Identidad ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Nombre ficticio empleado ante Simbad.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "aladino-cuento",
+        "name": "Aladino (personaje literario)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje tradicional aludido.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "les-huguenots",
+        "name": "Les Huguenots",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Ópera referida.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "raoul-huguenots",
+        "name": "Raoul de Nangis",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje de la ópera.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "giacomo-meyerbeer",
+        "name": "Giacomo Meyerbeer",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Compositor de la ópera.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "eugene-scribe",
+        "name": "Eugène Scribe",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Libretista mencionado.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "emile-deschamps",
+        "name": "Émile Deschamps",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Libretista mencionado.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "luculo",
+        "name": "Lucio Licinio Lúculo",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura romana evocada como símbolo de opulencia.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ali-criado",
+        "name": "Ali (servidor nubio)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Servidor de Simbad, distinto de Alí Pachá y Alí Babá.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "nubia",
+        "name": "Nubia",
+        "kind": "Región",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Región de procedencia atribuida a Ali.",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "rey-tunez-narrado",
+        "name": "Soberano de Túnez (relato de Simbad)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje no identificado históricamente.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "tunez",
+        "name": "Túnez",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Lugar citado en historia atribuida a Simbad.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "relato-origen-ali",
+        "name": "Relato de Simbad sobre Ali",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Versión del benefactor que revela una relación asimétrica.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "justicia-privada-simbad",
+        "name": "Afirmación de justicia privada",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Se atribuye facultad de juzgar sin instancia superior; no legitima esta pretensión.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "appert",
+        "name": "Appert (referente citado)",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Nota lo identifica con Nicolas Appert; identificación pendiente.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "edme-champion",
+        "name": "Edme Champion",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Referente filantrópico citado.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "hassan-sabbah",
+        "name": "Hasan-i Sabbah",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura histórica evocada en una leyenda; no valida el relato.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "felipe-augusto",
+        "name": "Felipe II Augusto",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Rey evocado en relato histórico-legendario.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "marco-polo",
+        "name": "Marco Polo",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Viajero invocado en el relato; atribución no comprobada.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "abougor",
+        "name": "Abougor (referencia no resuelta)",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Nombre mencionado; identidad no acreditada.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "hebe",
+        "name": "Hebe",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura mitológica evocada.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "peru",
+        "name": "Perú",
+        "kind": "Región",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Referencia geográfica en comparaciones de riqueza.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "george-crabbe",
+        "name": "George Crabbe",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor mencionado en nota cultural.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "samuel-taylor-coleridge",
+        "name": "Samuel Taylor Coleridge",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor mencionado en nota.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "thomas-de-quincey",
+        "name": "Thomas De Quincey",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado en nota.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "john-keats",
+        "name": "John Keats",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Poeta mencionado en nota.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ernest-meissonier",
+        "name": "Ernest Meissonier",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Artista citado en nota.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "theophile-gautier",
+        "name": "Théophile Gautier",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado en nota.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "club-haschischins",
+        "name": "Club des Hashischins",
+        "kind": "Organización",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Grupo histórico-literario citado en nota; no vinculación real con trama.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "charles-baudelaire",
+        "name": "Charles Baudelaire",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Autor citado retrospectivamente.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "paradis-artificiels",
+        "name": "Les Paradis artificiels",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Obra posterior al tiempo narrativo.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "villiers-isle-adam",
+        "name": "Villiers de l’Isle-Adam",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor mencionado en nota.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "arthur-rimbaud",
+        "name": "Arthur Rimbaud",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Poeta citado retrospectivamente.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cairo",
+        "name": "El Cairo",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Destino futuro anunciado, no viaje constatado.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "bagdad",
+        "name": "Bagdad",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Destino anunciado.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "isfahan",
+        "name": "Isfahán",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Destino anunciado.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "icaro",
+        "name": "Ícaro",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Comparación mitológica vinculada a percepción.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "lorelei",
+        "name": "Lorelei",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura legendaria evocada en sueño.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "heinrich-heine",
+        "name": "Heinrich Heine",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Poeta evocado mediante Lorelei.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gerard-de-nerval",
+        "name": "Gérard de Nerval",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor mencionado en nota.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "anfion",
+        "name": "Anfión",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura mitológica evocada.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "circe",
+        "name": "Circe",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura mitológica evocada.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "frine",
+        "name": "Friné",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura griega evocada en descripción onírica.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cleopatra",
+        "name": "Cleopatra",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Reina evocada como imagen de sueño, no presencia histórica.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "mesalina",
+        "name": "Mesalina",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura romana evocada en sueño.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "olimpo",
+        "name": "Olimpo (referencia mitológica)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Imagen mitológica del relato.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "sueno-franz",
+        "name": "Sueño y percepción alterada de Franz",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 31",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Experiencia subjetiva, no prueba externa.",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "despertar-franz",
+        "name": "Despertar de Franz",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Contrasta recuerdos con entorno.",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "busqueda-gruta-simbad",
+        "name": "Búsqueda infructuosa de la residencia",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Intenta reencontrar el espacio sin éxito.",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "giovanni-marinero",
+        "name": "Giovanni",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Marinero nombrado durante el despertar.",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "porto-vecchio",
+        "name": "Porto-Vecchio",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Dirección inferida para el yate, no llegada comprobada.",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "destino-malaga-simbad",
+        "name": "Málaga como destino declarado",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Destino anunciado, distinto del rumbo observado.",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "confirmacion-gaetano",
+        "name": "Confirmación parcial de Gaetano",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Confirma visita y salida, sin corroborar todo lo percibido.",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "plaza-aduana-roma",
+        "name": "Plaza de la Aduana (Roma)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Punto de llegada narrado.",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "huesped-rico-hotel",
+        "name": "Huésped rico del Hotel de Londres",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Persona descrita por el hotelero; identidad y nacionalidad no determinadas.",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "escasez-carruajes-roma",
+        "name": "Escasez de carruajes en Roma",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Pastrini explica falta de vehículos.",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "drake-alquiler",
+        "name": "Drake (referencia de alquiler)",
+        "kind": "Empresa ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Nombre comercial de comparación; identidad incierta.",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "aaron-alquiler",
+        "name": "Aaron (referencia de alquiler)",
+        "kind": "Empresa ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Nombre comercial de comparación no verificado.",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "reencuentro-franz-albert",
+        "name": "Reencuentro en Roma",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 32",
+        "note": "Capítulo 32 · Despertar · Franz llega al alojamiento compartido.",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "palacio-doria-roma",
+        "name": "Palacio Doria",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Edificio citado por oferta de ventana.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "principe-ruso-ventana",
+        "name": "Príncipe ruso anónimo",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Arrendatario citado, sin identificación real.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "ventana-corso",
+        "name": "Ventana al Corso",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Bien escaso con renta diaria de veinte cequíes según Pastrini.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "via-del-corso",
+        "name": "Via del Corso",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Calle de las celebraciones.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "moccoletti",
+        "name": "Moccoletti (celebración)",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Tradición de carnaval citada.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "negociacion-carruaje-franz",
+        "name": "Negociación de carruaje de Franz",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Acuerdo de 12 piastras por tres días frente a 18 solicitadas.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cicerone-roma",
+        "name": "Cicerone romano",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Guía local que ofrece explicaciones y elogios.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "basilica-san-pedro",
+        "name": "Basílica de San Pedro",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Monumento visitado.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "capitolio-roma",
+        "name": "Capitolio de Roma",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Referencia monumental.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "foro-romano",
+        "name": "Foro Romano",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Conjunto monumental contemplado.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "arco-septimio-severo",
+        "name": "Arco de Septimio Severo",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Monumento citado.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "templo-antonino-faustina",
+        "name": "Templo de Antonino y Faustina",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Monumento citado.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "via-sacra",
+        "name": "Via Sacra",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Vía monumental mencionada.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "porta-popolo",
+        "name": "Porta del Popolo",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Puerta de Roma referida.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "porta-san-giovanni",
+        "name": "Porta San Giovanni",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Puerta romana citada.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "paseo-gand",
+        "name": "Paseo de Gand",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Referencia parisina en comparación de ocio.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cafe-paris",
+        "name": "Café de Paris",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Establecimiento evocado.",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "luigi-vampa",
+        "name": "Luigi Vampa",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Bandido ficticio cuya biografía cuenta Pastrini.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "advertencia-vampa",
+        "name": "Advertencia de Pastrini sobre Vampa",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Alerta del peligro; Albert duda.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "decesaris",
+        "name": "Decesaris (Deseraris)",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Bandido mencionado; identificación no corroborada.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gasparone",
+        "name": "Gasparone",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Bandido citado; referente por verificar.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "mastrilla",
+        "name": "Mastrilla",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Precedente del bandolerismo; identificación no resuelta.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "casandra",
+        "name": "Casandra",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Figura mitológica aludida en advertencia no creída.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "marco-curcio",
+        "name": "Marco Curcio",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Figura legendaria romana aludida.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "horacio-cocles",
+        "name": "Horacio Cocles",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Héroe legendario romano, distinto del cajero Coclès.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "terracina",
+        "name": "Terracina",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "acquapendente",
+        "name": "Acquapendente",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "pierre-corneille",
+        "name": "Pierre Corneille",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Dramaturgo mencionado por Horace.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "horace-corneille",
+        "name": "Horace",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Tragedia de Corneille evocada.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "lacryma-christi",
+        "name": "Lacryma Christi",
+        "kind": "Objeto",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Vino citado como referencia cultural.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "vesubio",
+        "name": "Vesubio",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Referente geográfico.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "charles-nodier",
+        "name": "Charles Nodier",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Autor citado.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jean-sbogar",
+        "name": "Jean Sbogar",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Obra literaria citada para comparar bandidos.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "lord-byron",
+        "name": "Lord Byron",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Poeta citado.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "lara-byron",
+        "name": "Lara",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Poema evocado.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ferentino",
+        "name": "Ferentino",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada por Pastrini.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "alatri",
+        "name": "Alatri",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "reloj-breguet-pastrini",
+        "name": "Reloj Breguet de Pastrini",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Objeto mostrado para respaldar historia; no prueba toda la biografía.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "abraham-louis-breguet",
+        "name": "Abraham-Louis Breguet",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Relojero citado.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "louis-antoine-breguet",
+        "name": "Louis-Antoine Breguet",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Relojero citado en nota.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "alejandro-magno",
+        "name": "Alejandro Magno",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Figura histórica en comparación retórica.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "julio-cesar",
+        "name": "Julio César",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Figura histórica en comparación retórica.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "biografia-vampa-pastrini",
+        "name": "Biografía de Vampa narrada por Pastrini",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Relato enmarcado, atribuido al hotelero.",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "conde-san-felice",
+        "name": "Conde de San-Felice",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Propietario que reconoce capacidades del joven pastor.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "quinta-san-felice",
+        "name": "Quinta de San-Felice",
+        "kind": "Lugar ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Propiedad donde trabaja Vampa.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "padre-vampa",
+        "name": "Padre de Luigi Vampa",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Pastor empleado en la propiedad.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "palestrina",
+        "name": "Palestrina",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad vinculada a formación.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "sacerdote-palestrina",
+        "name": "Sacerdote de Palestrina",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Enseña a leer a Vampa, según Pastrini.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "maestro-vampa",
+        "name": "Maestro de escritura de Vampa",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Docente que contribuye al aprendizaje.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "alfabetizacion-vampa",
+        "name": "Alfabetización y formación de Vampa",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Aprendizaje atribuido en juventud.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "giotto",
+        "name": "Giotto di Bondone",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Pintor usado como comparación de talento.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "bartolomeo-pinelli",
+        "name": "Bartolomeo Pinelli",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Artista citado para caracterizar dibujo de Vampa.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "teresa-vampa",
+        "name": "Teresa",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Joven de Valmontone y compañera de Vampa.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "valmontone",
+        "name": "Valmontone",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Procedencia atribuida a Teresa.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "baron-cervetri",
+        "name": "Barón de Cervetri",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Propietario vinculado al empleo de Teresa.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cucumetto",
+        "name": "Cucumetto",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Jefe de bandidos en relato de Pastrini.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "banda-cucumetto",
+        "name": "Banda de Cucumetto",
+        "kind": "Organización ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Organización criminal ficticia.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "montes-lepinos",
+        "name": "Monti Lepini",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Entorno geográfico del relato.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "abruzos",
+        "name": "Abruzos",
+        "kind": "Región",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Región mencionada.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "garigliano",
+        "name": "Río Garigliano",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Referencia geográfica.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "sonnino",
+        "name": "Sonnino",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "juperno",
+        "name": "Juperno (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Grafía textual sin identificación segura.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "amasine",
+        "name": "Amasine (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Grafía textual; identificación pendiente.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "manfred-byron",
+        "name": "Manfred",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Obra usada en comparación.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "frascati",
+        "name": "Frascati",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad mencionada.",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "rita",
+        "name": "Rita",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Víctima de violencia narrada por Pastrini.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carlini",
+        "name": "Carlini",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Miembro de la banda ligado afectivamente a Rita.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "padre-rita",
+        "name": "Padre de Rita",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Agrimensor de Frosinone afectado por tragedia.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "frosinone",
+        "name": "Frosinone",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Lugar asociado a Rita y su padre.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "diavolaccio",
+        "name": "Diavolaccio",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Integrante de la banda.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "agresion-rita",
+        "name": "Agresión a Rita",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Violencia sexual atribuida a Cucumetto; coerción colectiva no legitima abuso.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "muerte-rita",
+        "name": "Muerte de Rita",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Homicidio cometido por Carlini en relato; no se justifica como honor.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "muerte-padre-rita",
+        "name": "Muerte del padre de Rita",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Consecuencia trágica narrada.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "muerte-carlini",
+        "name": "Muerte de Carlini",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Muerte vinculada a traición atribuida.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "normas-banda-cucumetto",
+        "name": "Reglas internas de la banda",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Normas coercitivas descritas; no equivalen a normas legítimas.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "fondi",
+        "name": "Fondi",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "perugia",
+        "name": "Perugia",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "carabinieri-roma",
+        "name": "Carabinieri (referencia del relato)",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Cuerpo citado; alcance histórico no comprobado.",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "auxilio-cucumetto",
+        "name": "Auxilio de Vampa y Teresa a Cucumetto",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Ambos ayudan al fugitivo, sin acreditar alianza estable.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "recompensa-cucumetto",
+        "name": "Recompensa por Cucumetto",
+        "kind": "Obligación ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Oferta atribuida a agentes, distinta del oro ofrecido por fugitivo.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carmela-san-felice",
+        "name": "Carmela",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Hija del conde y referente de comparación social.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "baile-san-felice",
+        "name": "Baile de máscaras de San-Felice",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Escenario de comparación social y aspiraciones.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "vestido-carmela",
+        "name": "Vestido y joyas de Carmela",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Bienes admirados por Teresa.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "incendio-san-felice",
+        "name": "Incendio de San-Felice",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Primero se supone accidente, después se atribuye confesión a Vampa.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "rescate-carmela",
+        "name": "Rescate de Carmela",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Rescate narrado; identidad inicial del rescatador no establecida.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "vestido-teresa",
+        "name": "Vestido obtenido por Teresa",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Bienes que aparecen después del incendio.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "nettuno",
+        "name": "Nettuno",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ariccia",
+        "name": "Ariccia",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "albano",
+        "name": "Albano",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "civita-castellana",
+        "name": "Civita Castellana",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "sora",
+        "name": "Sora",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tivoli",
+        "name": "Tivoli",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Destino preguntado por viajero.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "encuentro-vampa-simbad",
+        "name": "Encuentro de Vampa y Simbad",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Encuentro atribuido a Pastrini; no valida toda su versión.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "regalo-cequies-vampa",
+        "name": "Regalo de dos cequíes",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Regalo aceptado tras rechazar remuneración.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "artesania-vampa",
+        "name": "Pieza artesanal de Vampa",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Objeto ofrecido como contraprestación, de distinta valoración.",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "intento-rapto-teresa",
+        "name": "Intento de rapto de Teresa",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Agresión atribuida a Cucumetto; Vampa interviene.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "muerte-cucumetto",
+        "name": "Muerte de Cucumetto",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Vampa mata al jefe según Pastrini.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "eleccion-vampa",
+        "name": "Elección de Vampa como jefe",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · La banda lo elige tras muerte de Cucumetto; no legitima sus actos.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "banda-vampa",
+        "name": "Banda de Luigi Vampa",
+        "kind": "Organización ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Continuidad del grupo bajo nuevo liderazgo según relator.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "neso",
+        "name": "Neso",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Centauro mitológico citado.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "deyanira",
+        "name": "Deyanira",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Figura mitológica evocada junto a Neso.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jean-pierre-florian",
+        "name": "Jean-Pierre Claris de Florian",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Autor citado en comparación pastoral.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "leopold-robert",
+        "name": "Léopold Robert",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Pintor citado como referente.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jean-victor-schnetz",
+        "name": "Jean-Victor Schnetz",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Pintor citado.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "averno",
+        "name": "Averno",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Referencia literaria infernal.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "rocca-bianca",
+        "name": "Rocca Bianca",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Topónimo de identificación no corroborada.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "romulo",
+        "name": "Rómulo",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Figura fundacional legendaria.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "remo",
+        "name": "Remo",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Figura fundacional legendaria.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tiber",
+        "name": "Tíber",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Río citado.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "red-social-vampa",
+        "name": "Red atribuida a Vampa",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Pastrini afirma que recibe apoyo de diversos grupos; extensión no corroborada.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "ruta-urbana-franz",
+        "name": "Elección de recorrido urbano",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 33",
+        "note": "Capítulo 33 · Bandidos romanos · Franz considera advertencia y elige ruta más segura pese a burlas.",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
       }
     ],
     "canonicalDriveReview": {
@@ -10577,6 +14097,46 @@
           "readAt": "2026-12-14",
           "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
           "findings": "Capítulo 28 · Los registros de las prisiones completo. Exposición crediticia de Morrel, cesión del crédito de Boville a la par, acceso al expediente penitenciario, declaración de muerte equivocada y contraste documental de denuncia, interrogatorio, petición e informe."
+        },
+        {
+          "start": 597791,
+          "end": 626249,
+          "sha256": "4eb795dc7c65080086542c0e228a2d308df1677f696b2eb304abccecf9507f1c",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 29 · La casa Morrel completo. Deterioro comercial, vencimientos, naufragio, lealtad, prórroga y promesa de Julie."
+        },
+        {
+          "start": 626249,
+          "end": 658170,
+          "sha256": "6e4722f4c2766f64f0f3a0bcf36a576f23c55d551a3fd1912bd6b74901d07387",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 30 · El 5 de setiembre completo. Retirada de crédito, negativa de Danglars, crisis familiar, cancelación, dote y restitución."
+        },
+        {
+          "start": 658170,
+          "end": 716830,
+          "sha256": "71e91f02ecd2461d3a8bfdec57fba3ab66f71c32eca9dd42ceb1081f75c83296",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 31 · Italia. Simbad el Marino completo. Viaje de Franz, testimonios, Simbad, Ali, alusiones culturales y percepción alterada."
+        },
+        {
+          "start": 716830,
+          "end": 729603,
+          "sha256": "bf9a86f28bfe4c2af90ed577695b7f040f3d6bdcc9fcfe817aa8ea3ead050ee0",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 32 · Despertar completo. Contraste entre memoria y entorno, búsqueda, Roma y escasez de transporte."
+        },
+        {
+          "start": 729603,
+          "end": 801615,
+          "sha256": "9cf3735f63abc147d1dd9ad5622a4055aa4b26fecd117fefe681b2cbca22bac4",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 33 · Bandidos romanos completo. Escasez turística y relato atribuido a Pastrini sobre Vampa, Teresa y Cucumetto; referencias culturales."
         }
       ]
     },
@@ -21384,6 +24944,5298 @@
         "characterRange": [
           594000,
           597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cocles",
+        "b": "morrel",
+        "type": "Ficción · empleado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Cajero fiel durante veinte años; distinto del héroe romano.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cocles",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · empleado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Cajero fiel durante veinte años; distinto del héroe romano.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pretendiente-hija-morrel",
+        "b": "hija-morrel",
+        "type": "Ficción · pretendiente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Empleado que permanece por afecto a Julie; identificado por nombre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pretendiente-hija-morrel",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · empleado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Empleado que permanece por afecto a Julie; identificado por nombre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hija-morrel",
+        "b": "morrel",
+        "type": "Ficción · hija",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Hija del armador, identificada por nombre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hija-morrel",
+        "b": "esposa-morrel",
+        "type": "Ficción · hija",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Hija del armador, identificada por nombre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "joyas-familia-morrel",
+        "b": "morrel",
+        "type": "Ficción · propiedad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Activos vendidos discretamente para atender pagos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "joyas-familia-morrel",
+        "b": "feria-beaucaire",
+        "type": "Ficción · venta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Activos vendidos discretamente para atender pagos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "venta-activos-morrel",
+        "b": "joyas-familia-morrel",
+        "type": "Ficción · objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Busca liquidez evitando rumores sobre la firma.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "venta-activos-morrel",
+        "b": "crisis-morrel",
+        "type": "Ficción · consecuencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Busca liquidez evitando rumores sobre la firma.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "calcuta",
+        "b": "pharaon",
+        "type": "Ficción · procedencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Puerto de procedencia del Pharaon.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "retirada-credito-morrel",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · afecta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Pérdida de confianza de los financiadores.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "retirada-credito-morrel",
+        "b": "crisis-morrel",
+        "type": "Ficción · agrava",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Pérdida de confianza de los financiadores.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pascal-wild",
+        "b": "exposicion-thomson-morrel",
+        "type": "Ficción · origen de efectos",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Casa comercial cuyos efectos forman parte de la exposición.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "turner",
+        "b": "exposicion-thomson-morrel",
+        "type": "Ficción · origen de efectos",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Casa comercial citada en el desglose.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "efectos-32500-morrel",
+        "b": "morrel",
+        "type": "Ficción · deudor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Vencen al final del mes; partida diferenciada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "efectos-32500-morrel",
+        "b": "exposicion-thomson-morrel",
+        "type": "Ficción · componente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Vencen al final del mes; partida diferenciada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "efectos-55000-morrel",
+        "b": "pascal-wild",
+        "type": "Ficción · origen",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Partida de Pascal y Wild y Turner.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "efectos-55000-morrel",
+        "b": "turner",
+        "type": "Ficción · origen",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Partida de Pascal y Wild y Turner.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "efectos-55000-morrel",
+        "b": "exposicion-thomson-morrel",
+        "type": "Ficción · componente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Partida de Pascal y Wild y Turner.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "credito-boville-morrel",
+        "b": "morrel",
+        "type": "Ficción · deudor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Principal de 200.000 francos al 4,5 %, repartido en dos vencimientos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "exposicion-thomson-morrel",
+        "b": "credito-boville-morrel",
+        "type": "Ficción · componente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Total declarado de 287.500 francos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gironde-buque",
+        "b": "marineros-pharaon",
+        "type": "Ficción · transporte",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Nave que trae a supervivientes; distinta de la región Gironda.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gironde-buque",
+        "b": "pharaon",
+        "type": "Ficción · auxilio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Nave que trae a supervivientes; distinta de la región Gironda.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gaumard",
+        "b": "pharaon",
+        "type": "Ficción · capitán",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Capitán del Pharaon, permanece enfermo en Palma.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "penelon",
+        "b": "pharaon",
+        "type": "Ficción · tripulante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Marinero superviviente y portavoz.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "penelon",
+        "b": "gaumard",
+        "type": "Ficción · subordinado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Marinero superviviente y portavoz.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palma-mallorca",
+        "b": "gaumard",
+        "type": "Ficción · estancia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Localidad citada en la noticia sobre Gaumard.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "naufragio-pharaon",
+        "b": "pharaon",
+        "type": "Ficción · pérdida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Pérdida del último barco, comunicada por Julie y tripulación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "naufragio-pharaon",
+        "b": "hija-morrel",
+        "type": "Ficción · comunica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Pérdida del último barco, comunicada por Julie y tripulación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "naufragio-pharaon",
+        "b": "crisis-morrel",
+        "type": "Ficción · agrava",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Pérdida del último barco, comunicada por Julie y tripulación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testimonio-penelon",
+        "b": "penelon",
+        "type": "Ficción · declarante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Relato de pérdida y salvamento de la tripulación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testimonio-penelon",
+        "b": "naufragio-pharaon",
+        "type": "Ficción · objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Relato de pérdida y salvamento de la tripulación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testimonio-penelon",
+        "b": "gironde-buque",
+        "type": "Ficción · auxilio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Relato de pérdida y salvamento de la tripulación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cabo-blanc",
+        "b": "testimonio-penelon",
+        "type": "Ficción · mención",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Referencia geográfica del relato; localización exacta no fijada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cabo-boyador",
+        "b": "testimonio-penelon",
+        "type": "Ficción · mención",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Referencia geográfica del relato marítimo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "montredon",
+        "b": "testimonio-penelon",
+        "type": "Ficción · mención",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Topónimo citado; identificación no resuelta.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-salarios-tripulacion",
+        "b": "penelon",
+        "type": "Ficción · portavoz",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Marineros ofrecen aceptar 50 francos de los 200 debidos; Morrel insiste en pagar el total.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-salarios-tripulacion",
+        "b": "marineros-pharaon",
+        "type": "Ficción · interesados",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Marineros ofrecen aceptar 50 francos de los 200 debidos; Morrel insiste en pagar el total.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-salarios-tripulacion",
+        "b": "morrel",
+        "type": "Ficción · rechaza",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Marineros ofrecen aceptar 50 francos de los 200 debidos; Morrel insiste en pagar el total.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "salarios-marineros-morrel",
+        "b": "marineros-pharaon",
+        "type": "Ficción · acreedores",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Doscientos francos por marinero, correspondientes a tres meses según relato.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "salarios-marineros-morrel",
+        "b": "morrel",
+        "type": "Ficción · deudor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Doscientos francos por marinero, correspondientes a tres meses según relato.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "prorroga-thomson-morrel",
+        "b": "morrel",
+        "type": "Ficción · beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Tres meses hasta el 5 de septiembre, sustituyendo efectos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "prorroga-thomson-morrel",
+        "b": "identidad-comisionista-thomson",
+        "type": "Ficción · concede",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Tres meses hasta el 5 de septiembre, sustituyendo efectos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "prorroga-thomson-morrel",
+        "b": "exposicion-thomson-morrel",
+        "type": "Ficción · objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Tres meses hasta el 5 de septiembre, sustituyendo efectos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "efectos-renovados-morrel",
+        "b": "prorroga-thomson-morrel",
+        "type": "Ficción · instrumento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Formalizan la nueva fecha de pago.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-simbad",
+        "b": "edmond-dantes",
+        "type": "Ficción · identidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Alias narrativo del benefactor; distinto del personaje literario homónimo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-simbad",
+        "b": "identidad-comisionista-thomson",
+        "type": "Ficción · misma persona",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Alias narrativo del benefactor; distinto del personaje literario homónimo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "promesa-julie-simbad",
+        "b": "hija-morrel",
+        "type": "Ficción · promete",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Acepta cumplir futura indicación del benefactor.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "promesa-julie-simbad",
+        "b": "identidad-simbad",
+        "type": "Ficción · destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Acepta cumplir futura indicación del benefactor.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "simbad-cuento",
+        "b": "identidad-simbad",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Personaje tradicional que inspira el alias.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mil-y-una-noches",
+        "b": "simbad-cuento",
+        "type": "Ficción · personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 29 · La casa Morrel · Colección de relatos evocada por el alias.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hijo-morrel",
+        "b": "morrel",
+        "type": "Ficción · hijo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Hijo militar del armador, llamado por su familia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hijo-morrel",
+        "b": "hija-morrel",
+        "type": "Ficción · hermano",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Hijo militar del armador, llamado por su familia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "negativa-danglars-morrel",
+        "b": "danglars",
+        "type": "Ficción · rechaza",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Rechaza la garantía pese al apoyo anterior recibido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "negativa-danglars-morrel",
+        "b": "morrel",
+        "type": "Ficción · solicitante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Rechaza la garantía pese al apoyo anterior recibido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "negativa-danglars-morrel",
+        "b": "crisis-morrel",
+        "type": "Ficción · agrava",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Rechaza la garantía pese al apoyo anterior recibido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "acreedores-morrel",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · acreedores",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Presentan sus efectos a vencimiento y rehúsan nuevas facilidades.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "acreedores-morrel",
+        "b": "retirada-credito-morrel",
+        "type": "Ficción · participan",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Presentan sus efectos a vencimiento y rehúsan nuevas facilidades.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ecole-polytechnique",
+        "b": "hijo-morrel",
+        "type": "Ficción · formación narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Institución en que se formó Maximilien según la ficción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "regimiento-53-linea",
+        "b": "hijo-morrel",
+        "type": "Ficción · servicio narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Unidad militar citada; identificación histórica no validada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "nimes",
+        "b": "hijo-morrel",
+        "type": "Ficción · destino",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Ciudad de guarnición citada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ropa-nueva-penelon",
+        "b": "penelon",
+        "type": "Ficción · portador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Indicio observado, no prueba aislada de su origen.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pago-gaumard",
+        "b": "gaumard",
+        "type": "Ficción · beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Recibe remuneración pendiente cuando vuelve.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pago-gaumard",
+        "b": "morrel",
+        "type": "Ficción · paga",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Recibe remuneración pendiente cuando vuelve.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caja-morrel-septiembre",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · tesorería",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · 14.000 francos frente a 287.500 exigibles; el diálogo redondea luego a 15.000.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caja-morrel-septiembre",
+        "b": "exposicion-thomson-morrel",
+        "type": "Ficción · contraste",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · 14.000 francos frente a 287.500 exigibles; el diálogo redondea luego a 15.000.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "semaphore-marsella",
+        "b": "morrel",
+        "type": "Ficción · lectura narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Periódico citado; edición concreta no contrastada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "circulo-phoceens",
+        "b": "morrel",
+        "type": "Ficción · frecuenta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Lugar de sociabilidad que Morrel frecuenta según el relato.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testamento-morrel",
+        "b": "morrel",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Documento que la familia teme que prepare; indicio de crisis.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-simbad-julie",
+        "b": "identidad-simbad",
+        "type": "Ficción · remitente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Mensaje que permite recuperar la ayuda.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-simbad-julie",
+        "b": "hija-morrel",
+        "type": "Ficción · destinataria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Mensaje que permite recuperar la ayuda.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-simbad-julie",
+        "b": "promesa-julie-simbad",
+        "type": "Ficción · activa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Mensaje que permite recuperar la ayuda.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mensajero-italiano-julie",
+        "b": "carta-simbad-julie",
+        "type": "Ficción · entrega",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Intermediario de acento italiano no identificado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "consulta-julie-emmanuel",
+        "b": "hija-morrel",
+        "type": "Ficción · consulta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Pide consejo antes de actuar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "consulta-julie-emmanuel",
+        "b": "pretendiente-hija-morrel",
+        "type": "Ficción · aconseja",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Pide consejo antes de actuar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "crisis-familiar-morrel",
+        "b": "morrel",
+        "type": "Ficción · afectado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · La familia detecta la desesperación del armador.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "crisis-familiar-morrel",
+        "b": "esposa-morrel",
+        "type": "Ficción · observa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · La familia detecta la desesperación del armador.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "crisis-familiar-morrel",
+        "b": "hijo-morrel",
+        "type": "Ficción · interviene",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · La familia detecta la desesperación del armador.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cancelacion-deuda-morrel",
+        "b": "identidad-simbad",
+        "type": "Ficción · benefactor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · El benefactor liquida la exposición exigible.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cancelacion-deuda-morrel",
+        "b": "morrel",
+        "type": "Ficción · beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · El benefactor liquida la exposición exigible.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cancelacion-deuda-morrel",
+        "b": "exposicion-thomson-morrel",
+        "type": "Ficción · extingue",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · El benefactor liquida la exposición exigible.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pagare-cancelado-morrel",
+        "b": "cancelacion-deuda-morrel",
+        "type": "Ficción · acredita",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Prueba narrativa de cancelación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pagare-cancelado-morrel",
+        "b": "monedero-morrel",
+        "type": "Ficción · contenido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Prueba narrativa de cancelación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "diamante-dote-julie",
+        "b": "hija-morrel",
+        "type": "Ficción · beneficiaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Joya entregada con finalidad expresa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "diamante-dote-julie",
+        "b": "monedero-morrel",
+        "type": "Ficción · contenido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Joya entregada con finalidad expresa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "dote-julie",
+        "b": "diamante-dote-julie",
+        "type": "Ficción · instrumento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Ayuda patrimonial destinada a la joven.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon-restituido",
+        "b": "pharaon",
+        "type": "Ficción · equivalente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Nuevo barco equivalente al perdido, no la nave naufragada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon-restituido",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · restitución",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Nuevo barco equivalente al perdido, no la nave naufragada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon-restituido",
+        "b": "gaumard",
+        "type": "Ficción · capitán",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Nuevo barco equivalente al perdido, no la nave naufragada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon-restituido",
+        "b": "penelon",
+        "type": "Ficción · tripulante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Nuevo barco equivalente al perdido, no la nave naufragada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "restitucion-pharaon",
+        "b": "pharaon-restituido",
+        "type": "Ficción · objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Llegada del barco y carga.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "restitucion-pharaon",
+        "b": "identidad-simbad",
+        "type": "Ficción · benefactor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Llegada del barco y carga.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "restitucion-pharaon",
+        "b": "morrel",
+        "type": "Ficción · beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Llegada del barco y carga.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carga-pharaon-restituido",
+        "b": "pharaon-restituido",
+        "type": "Ficción · carga",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Mercancía restituida junto con el barco.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacopo",
+        "b": "edmond-dantes",
+        "type": "Ficción · acompaña",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Acompaña al benefactor al salir de Marsella.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "juramento-venganza-edmond",
+        "b": "edmond-dantes",
+        "type": "Ficción · declarante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Expresa intención de castigar; posición del personaje, no justificación moral.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "meilhan",
+        "b": "monedero-morrel",
+        "type": "Ficción · lugar narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 30 · El 5 de setiembre · Lugar asociado a la antigua vivienda Dantès.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "franz-epinay",
+        "b": "albert-morcerf",
+        "type": "Ficción · amigo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Viajero francés, compañero de Albert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "franz-epinay",
+        "b": "florencia",
+        "type": "Ficción · estancia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Viajero francés, compañero de Albert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pastrini",
+        "b": "franz-epinay",
+        "type": "Ficción · cliente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Hotelero romano que gestiona alojamiento y transporte.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pastrini",
+        "b": "albert-morcerf",
+        "type": "Ficción · cliente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Hotelero romano que gestiona alojamiento y transporte.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hotel-londres-roma",
+        "b": "pastrini",
+        "type": "Ficción · gestiona",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Alojamiento de Franz y Albert en Piazza di Spagna.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hotel-londres-roma",
+        "b": "roma",
+        "type": "Ficción · ubicación narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Alojamiento de Franz y Albert en Piazza di Spagna.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "plaza-espana-roma",
+        "b": "hotel-londres-roma",
+        "type": "Ficción · ubicación narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Plaza romana en que se sitúa el alojamiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carnaval-roma-1838",
+        "b": "franz-epinay",
+        "type": "Ficción · asistente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Marco temporal del viaje, no evento histórico acreditado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carnaval-roma-1838",
+        "b": "albert-morcerf",
+        "type": "Ficción · asistente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Marco temporal del viaje, no evento histórico acreditado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "medici",
+        "b": "florencia",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Familia histórica evocada en la descripción de Florencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "casines-florencia",
+        "b": "florencia",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Paseo mencionado en la estancia florentina.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gaetano",
+        "b": "franz-epinay",
+        "type": "Ficción · patrón contratado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Patrón de la embarcación de Franz.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "barca-gaetano",
+        "b": "gaetano",
+        "type": "Ficción · patrón",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Medio de transporte hacia las islas toscanas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "barca-gaetano",
+        "b": "franz-epinay",
+        "type": "Ficción · pasajero",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Medio de transporte hacia las islas toscanas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "viaje-franz-montecristo",
+        "b": "franz-epinay",
+        "type": "Ficción · viajero",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Excursión marítima con Gaetano.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "viaje-franz-montecristo",
+        "b": "monte-cristo",
+        "type": "Ficción · destino",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Excursión marítima con Gaetano.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "viaje-franz-montecristo",
+        "b": "barca-gaetano",
+        "type": "Ficción · transporte",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Excursión marítima con Gaetano.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cuarentena-livorno",
+        "b": "gaetano",
+        "type": "Ficción · declarante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Gaetano describe posible restricción; no verificada como norma histórica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cuarentena-livorno",
+        "b": "livorno",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Gaetano describe posible restricción; no verificada como norma histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "toma-argel-1830",
+        "b": "franz-epinay",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Franz invoca el hecho al hablar de piratería; no valida su conclusión.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "james-fenimore-cooper",
+        "b": "franz-epinay",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Novelista citado en relación con aventuras marítimas.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "frederick-marryat",
+        "b": "franz-epinay",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado junto a Cooper.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leon-xii",
+        "b": "gaetano",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Pontífice citado por Gaetano.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "diplomatico-viajeros",
+        "b": "gaetano",
+        "type": "Ficción · relato",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Ejemplo atribuido; identidad y hecho no corroborados.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "velletri",
+        "b": "diplomatico-viajeros",
+        "type": "Ficción · lugar atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Topónimo del relato de asalto.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "bastia",
+        "b": "corcega",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Ciudad corsa evocada por Gaetano.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sicilia",
+        "b": "gaetano",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Isla citada en la conversación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "adamastor",
+        "b": "gaetano",
+        "type": "Ficción · alusión literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura poética empleada como comparación marítima.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luis-de-camoes",
+        "b": "adamastor",
+        "type": "Ficción · creación literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Autor vinculado a Adamastor.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vasco-da-gama",
+        "b": "adamastor",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Navegante evocado en referencia literaria.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "masoneria",
+        "b": "gaetano",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Analogía de reconocimiento; no acredita afiliación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "contrabandistas-espanoles",
+        "b": "gaetano",
+        "type": "Ficción · relato",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Grupo mencionado por Gaetano.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "contrabandistas-espanoles",
+        "b": "monte-cristo",
+        "type": "Ficción · estancia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Grupo mencionado por Gaetano.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "bandidos-corsos",
+        "b": "gaetano",
+        "type": "Ficción · relato",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personajes colectivos no identificados.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "bandidos-corsos",
+        "b": "corcega",
+        "type": "Ficción · procedencia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personajes colectivos no identificados.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "honore-balzac",
+        "b": "vendetta-balzac",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado en nota.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vendetta-balzac",
+        "b": "corcega",
+        "type": "Ficción · contexto literario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Obra evocada en contexto de venganza corsa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "prosper-merimee",
+        "b": "mateo-falcone",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado en referencias corsas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "prosper-merimee",
+        "b": "colomba",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado en referencias corsas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mateo-falcone",
+        "b": "corcega",
+        "type": "Ficción · contexto literario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Relato citado en nota.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "colomba",
+        "b": "corcega",
+        "type": "Ficción · contexto literario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Obra citada en nota.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "guy-maupassant",
+        "b": "une-vendetta",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Autor citado retrospectivamente en nota editorial, no presente en 1838.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "une-vendetta",
+        "b": "corcega",
+        "type": "Ficción · contexto literario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Referencia editorial posterior a acción novelesca.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "nestor",
+        "b": "gaetano",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura homérica evocada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ulises",
+        "b": "gaetano",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura homérica aludida.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "centinela-montecristo",
+        "b": "identidad-simbad",
+        "type": "Ficción · servidor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Intermediario de las condiciones de la visita.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "centinela-montecristo",
+        "b": "franz-epinay",
+        "type": "Ficción · interlocutor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Intermediario de las condiciones de la visita.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cama-piloto",
+        "b": "gaetano",
+        "type": "Ficción · información indirecta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Fuente de versión transmitida por otro marinero.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "saint-ferdinand",
+        "b": "cama-piloto",
+        "type": "Ficción · piloto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Embarcación citada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palacio-pitti",
+        "b": "florencia",
+        "type": "Ficción · ubicación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Palacio florentino usado como referencia de lujo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "moliere",
+        "b": "bourgeois-gentilhomme",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Dramaturgo evocado en comparaciones.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "bourgeois-gentilhomme",
+        "b": "franz-epinay",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Comedia citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cleonte",
+        "b": "bourgeois-gentilhomme",
+        "type": "Ficción · personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje de Molière, no de la trama de Dumas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "covielle",
+        "b": "bourgeois-gentilhomme",
+        "type": "Ficción · personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje de la comedia citada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jourdain",
+        "b": "bourgeois-gentilhomme",
+        "type": "Ficción · personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Protagonista de la comedia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "chambord",
+        "b": "bourgeois-gentilhomme",
+        "type": "Ficción · contexto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Referencia cultural vinculada a la obra.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gruta-simbad",
+        "b": "grutas-montecristo",
+        "type": "Ficción · ubicación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Espacio de recepción de Franz.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gruta-simbad",
+        "b": "identidad-simbad",
+        "type": "Ficción · anfitrión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Espacio de recepción de Franz.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entrevista-franz-simbad",
+        "b": "franz-epinay",
+        "type": "Ficción · visitante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Encuentro privado del viajero con anfitrión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entrevista-franz-simbad",
+        "b": "identidad-simbad",
+        "type": "Ficción · anfitrión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Encuentro privado del viajero con anfitrión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entrevista-franz-simbad",
+        "b": "gruta-simbad",
+        "type": "Ficción · lugar",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Encuentro privado del viajero con anfitrión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-aladino-franz",
+        "b": "franz-epinay",
+        "type": "Ficción · identidad provisional",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Nombre ficticio empleado ante Simbad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "aladino-cuento",
+        "b": "mil-y-una-noches",
+        "type": "Ficción · personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje tradicional aludido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "aladino-cuento",
+        "b": "identidad-aladino-franz",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje tradicional aludido.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "les-huguenots",
+        "b": "franz-epinay",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Ópera referida.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "raoul-huguenots",
+        "b": "les-huguenots",
+        "type": "Ficción · personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje de la ópera.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "giacomo-meyerbeer",
+        "b": "les-huguenots",
+        "type": "Ficción · compositor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Compositor de la ópera.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "eugene-scribe",
+        "b": "les-huguenots",
+        "type": "Ficción · libreto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Libretista mencionado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "emile-deschamps",
+        "b": "les-huguenots",
+        "type": "Ficción · libreto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Libretista mencionado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luculo",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura romana evocada como símbolo de opulencia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ali-criado",
+        "b": "identidad-simbad",
+        "type": "Ficción · servidor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Servidor de Simbad, distinto de Alí Pachá y Alí Babá.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "nubia",
+        "b": "ali-criado",
+        "type": "Ficción · origen narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Región de procedencia atribuida a Ali.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "rey-tunez-narrado",
+        "b": "ali-criado",
+        "type": "Ficción · relato de origen",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Personaje no identificado históricamente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tunez",
+        "b": "rey-tunez-narrado",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Lugar citado en historia atribuida a Simbad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "relato-origen-ali",
+        "b": "identidad-simbad",
+        "type": "Ficción · declarante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Versión del benefactor que revela una relación asimétrica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "relato-origen-ali",
+        "b": "ali-criado",
+        "type": "Ficción · objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Versión del benefactor que revela una relación asimétrica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "justicia-privada-simbad",
+        "b": "identidad-simbad",
+        "type": "Ficción · declarante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Se atribuye facultad de juzgar sin instancia superior; no legitima esta pretensión.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "appert",
+        "b": "identidad-simbad",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Nota lo identifica con Nicolas Appert; identificación pendiente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edme-champion",
+        "b": "identidad-simbad",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Referente filantrópico citado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hassan-sabbah",
+        "b": "identidad-simbad",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura histórica evocada en una leyenda; no valida el relato.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "felipe-augusto",
+        "b": "hassan-sabbah",
+        "type": "Ficción · referencia narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Rey evocado en relato histórico-legendario.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marco-polo",
+        "b": "hassan-sabbah",
+        "type": "Ficción · tradición atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Viajero invocado en el relato; atribución no comprobada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abougor",
+        "b": "identidad-simbad",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Nombre mencionado; identidad no acreditada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hebe",
+        "b": "identidad-simbad",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura mitológica evocada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "peru",
+        "b": "identidad-simbad",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Referencia geográfica en comparaciones de riqueza.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "george-crabbe",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor mencionado en nota cultural.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "samuel-taylor-coleridge",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor mencionado en nota.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "thomas-de-quincey",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado en nota.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "john-keats",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Poeta mencionado en nota.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ernest-meissonier",
+        "b": "club-haschischins",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Artista citado en nota.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "theophile-gautier",
+        "b": "club-haschischins",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor citado en nota.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "club-haschischins",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Grupo histórico-literario citado en nota; no vinculación real con trama.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "charles-baudelaire",
+        "b": "paradis-artificiels",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Autor citado retrospectivamente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "paradis-artificiels",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Obra posterior al tiempo narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villiers-isle-adam",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor mencionado en nota.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arthur-rimbaud",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Poeta citado retrospectivamente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cairo",
+        "b": "identidad-simbad",
+        "type": "Ficción · destino anunciado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Destino futuro anunciado, no viaje constatado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "bagdad",
+        "b": "identidad-simbad",
+        "type": "Ficción · destino anunciado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Destino anunciado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "isfahan",
+        "b": "identidad-simbad",
+        "type": "Ficción · destino anunciado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Destino anunciado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "icaro",
+        "b": "franz-epinay",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Comparación mitológica vinculada a percepción.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lorelei",
+        "b": "franz-epinay",
+        "type": "Ficción · imagen onírica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura legendaria evocada en sueño.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "heinrich-heine",
+        "b": "lorelei",
+        "type": "Ficción · referencia literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Poeta evocado mediante Lorelei.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gerard-de-nerval",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Escritor mencionado en nota.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "anfion",
+        "b": "franz-epinay",
+        "type": "Ficción · imagen onírica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura mitológica evocada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "circe",
+        "b": "franz-epinay",
+        "type": "Ficción · imagen onírica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura mitológica evocada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "frine",
+        "b": "franz-epinay",
+        "type": "Ficción · imagen onírica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura griega evocada en descripción onírica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cleopatra",
+        "b": "franz-epinay",
+        "type": "Ficción · imagen onírica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Reina evocada como imagen de sueño, no presencia histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mesalina",
+        "b": "franz-epinay",
+        "type": "Ficción · imagen onírica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Figura romana evocada en sueño.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "olimpo",
+        "b": "franz-epinay",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Imagen mitológica del relato.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sueno-franz",
+        "b": "franz-epinay",
+        "type": "Ficción · experimenta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Experiencia subjetiva, no prueba externa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sueno-franz",
+        "b": "entrevista-franz-simbad",
+        "type": "Ficción · precedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Experiencia subjetiva, no prueba externa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "despertar-franz",
+        "b": "franz-epinay",
+        "type": "Ficción · protagonista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Contrasta recuerdos con entorno.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "despertar-franz",
+        "b": "sueno-franz",
+        "type": "Ficción · precedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Contrasta recuerdos con entorno.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "busqueda-gruta-simbad",
+        "b": "franz-epinay",
+        "type": "Ficción · busca",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Intenta reencontrar el espacio sin éxito.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "busqueda-gruta-simbad",
+        "b": "gruta-simbad",
+        "type": "Ficción · objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Intenta reencontrar el espacio sin éxito.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "giovanni-marinero",
+        "b": "gaetano",
+        "type": "Ficción · tripulante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Marinero nombrado durante el despertar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "porto-vecchio",
+        "b": "yate-edmond",
+        "type": "Ficción · rumbo inferido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Dirección inferida para el yate, no llegada comprobada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "destino-malaga-simbad",
+        "b": "malaga",
+        "type": "Ficción · destino declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Destino anunciado, distinto del rumbo observado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "destino-malaga-simbad",
+        "b": "identidad-simbad",
+        "type": "Ficción · atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Destino anunciado, distinto del rumbo observado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "confirmacion-gaetano",
+        "b": "gaetano",
+        "type": "Ficción · declarante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Confirma visita y salida, sin corroborar todo lo percibido.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "confirmacion-gaetano",
+        "b": "despertar-franz",
+        "type": "Ficción · contraste",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Confirma visita y salida, sin corroborar todo lo percibido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "plaza-aduana-roma",
+        "b": "franz-epinay",
+        "type": "Ficción · llegada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Punto de llegada narrado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "huesped-rico-hotel",
+        "b": "hotel-londres-roma",
+        "type": "Ficción · huésped",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Persona descrita por el hotelero; identidad y nacionalidad no determinadas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "escasez-carruajes-roma",
+        "b": "pastrini",
+        "type": "Ficción · informa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Pastrini explica falta de vehículos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "escasez-carruajes-roma",
+        "b": "carnaval-roma-1838",
+        "type": "Ficción · contexto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Pastrini explica falta de vehículos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "drake-alquiler",
+        "b": "escasez-carruajes-roma",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Nombre comercial de comparación; identidad incierta.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "aaron-alquiler",
+        "b": "escasez-carruajes-roma",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Nombre comercial de comparación no verificado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reencuentro-franz-albert",
+        "b": "franz-epinay",
+        "type": "Ficción · participante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Franz llega al alojamiento compartido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reencuentro-franz-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · participante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Franz llega al alojamiento compartido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reencuentro-franz-albert",
+        "b": "hotel-londres-roma",
+        "type": "Ficción · lugar",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 32 · Despertar · Franz llega al alojamiento compartido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palacio-doria-roma",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Edificio citado por oferta de ventana.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "principe-ruso-ventana",
+        "b": "palacio-doria-roma",
+        "type": "Ficción · alquiler narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Arrendatario citado, sin identificación real.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ventana-corso",
+        "b": "principe-ruso-ventana",
+        "type": "Ficción · arrendatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Bien escaso con renta diaria de veinte cequíes según Pastrini.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ventana-corso",
+        "b": "carnaval-roma-1838",
+        "type": "Ficción · contexto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Bien escaso con renta diaria de veinte cequíes según Pastrini.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-del-corso",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Calle de las celebraciones.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "moccoletti",
+        "b": "carnaval-roma-1838",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Tradición de carnaval citada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "negociacion-carruaje-franz",
+        "b": "franz-epinay",
+        "type": "Ficción · negociador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Acuerdo de 12 piastras por tres días frente a 18 solicitadas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "negociacion-carruaje-franz",
+        "b": "pastrini",
+        "type": "Ficción · intermediario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Acuerdo de 12 piastras por tres días frente a 18 solicitadas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cicerone-roma",
+        "b": "franz-epinay",
+        "type": "Ficción · cliente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Guía local que ofrece explicaciones y elogios.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cicerone-roma",
+        "b": "albert-morcerf",
+        "type": "Ficción · cliente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Guía local que ofrece explicaciones y elogios.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "basilica-san-pedro",
+        "b": "franz-epinay",
+        "type": "Ficción · visita narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Monumento visitado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "capitolio-roma",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Referencia monumental.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "foro-romano",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Conjunto monumental contemplado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arco-septimio-severo",
+        "b": "foro-romano",
+        "type": "Ficción · ubicación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Monumento citado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "templo-antonino-faustina",
+        "b": "foro-romano",
+        "type": "Ficción · ubicación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Monumento citado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-sacra",
+        "b": "foro-romano",
+        "type": "Ficción · ubicación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Vía monumental mencionada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "porta-popolo",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Puerta de Roma referida.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "porta-san-giovanni",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Puerta romana citada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "paseo-gand",
+        "b": "paris",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Referencia parisina en comparación de ocio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cafe-paris",
+        "b": "paris",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Establecimiento evocado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luigi-vampa",
+        "b": "pastrini",
+        "type": "Ficción · relator",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Bandido ficticio cuya biografía cuenta Pastrini.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "advertencia-vampa",
+        "b": "pastrini",
+        "type": "Ficción · declarante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Alerta del peligro; Albert duda.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "advertencia-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Alerta del peligro; Albert duda.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "advertencia-vampa",
+        "b": "albert-morcerf",
+        "type": "Ficción · interlocutor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Alerta del peligro; Albert duda.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "decesaris",
+        "b": "advertencia-vampa",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Bandido mencionado; identificación no corroborada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gasparone",
+        "b": "advertencia-vampa",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Bandido citado; referente por verificar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mastrilla",
+        "b": "advertencia-vampa",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Precedente del bandolerismo; identificación no resuelta.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "casandra",
+        "b": "pastrini",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Figura mitológica aludida en advertencia no creída.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marco-curcio",
+        "b": "advertencia-vampa",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Figura legendaria romana aludida.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "horacio-cocles",
+        "b": "cocles",
+        "type": "Ficción · distinción de homónimos",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Héroe legendario romano, distinto del cajero Coclès.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "terracina",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "acquapendente",
+        "b": "advertencia-vampa",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pierre-corneille",
+        "b": "horace-corneille",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Dramaturgo mencionado por Horace.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "horace-corneille",
+        "b": "horacio-cocles",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Tragedia de Corneille evocada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lacryma-christi",
+        "b": "vesubio",
+        "type": "Ficción · procedencia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Vino citado como referencia cultural.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vesubio",
+        "b": "lacryma-christi",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Referente geográfico.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "charles-nodier",
+        "b": "jean-sbogar",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Autor citado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jean-sbogar",
+        "b": "luigi-vampa",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Obra literaria citada para comparar bandidos.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lord-byron",
+        "b": "lara-byron",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Poeta citado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lara-byron",
+        "b": "luigi-vampa",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Poema evocado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ferentino",
+        "b": "pastrini",
+        "type": "Ficción · estancia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada por Pastrini.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alatri",
+        "b": "pastrini",
+        "type": "Ficción · estancia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reloj-breguet-pastrini",
+        "b": "pastrini",
+        "type": "Ficción · poseedor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Objeto mostrado para respaldar historia; no prueba toda la biografía.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reloj-breguet-pastrini",
+        "b": "luigi-vampa",
+        "type": "Ficción · procedencia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Objeto mostrado para respaldar historia; no prueba toda la biografía.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abraham-louis-breguet",
+        "b": "reloj-breguet-pastrini",
+        "type": "Ficción · referente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Relojero citado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "louis-antoine-breguet",
+        "b": "abraham-louis-breguet",
+        "type": "Ficción · familia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Relojero citado en nota.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alejandro-magno",
+        "b": "luigi-vampa",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Figura histórica en comparación retórica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "julio-cesar",
+        "b": "luigi-vampa",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Figura histórica en comparación retórica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "biografia-vampa-pastrini",
+        "b": "pastrini",
+        "type": "Ficción · declarante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Relato enmarcado, atribuido al hotelero.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "biografia-vampa-pastrini",
+        "b": "luigi-vampa",
+        "type": "Ficción · objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Relato enmarcado, atribuido al hotelero.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "conde-san-felice",
+        "b": "luigi-vampa",
+        "type": "Ficción · patrón",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Propietario que reconoce capacidades del joven pastor.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "quinta-san-felice",
+        "b": "conde-san-felice",
+        "type": "Ficción · propietario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Propiedad donde trabaja Vampa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "quinta-san-felice",
+        "b": "luigi-vampa",
+        "type": "Ficción · empleado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Propiedad donde trabaja Vampa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "padre-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · padre",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Pastor empleado en la propiedad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "padre-vampa",
+        "b": "quinta-san-felice",
+        "type": "Ficción · trabajo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Pastor empleado en la propiedad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palestrina",
+        "b": "luigi-vampa",
+        "type": "Ficción · lugar narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad vinculada a formación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sacerdote-palestrina",
+        "b": "luigi-vampa",
+        "type": "Ficción · mentor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Enseña a leer a Vampa, según Pastrini.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "maestro-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · maestro",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Docente que contribuye al aprendizaje.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alfabetizacion-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · aprendiz",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Aprendizaje atribuido en juventud.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alfabetizacion-vampa",
+        "b": "sacerdote-palestrina",
+        "type": "Ficción · mentor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Aprendizaje atribuido en juventud.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alfabetizacion-vampa",
+        "b": "maestro-vampa",
+        "type": "Ficción · docente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Aprendizaje atribuido en juventud.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "giotto",
+        "b": "luigi-vampa",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Pintor usado como comparación de talento.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "bartolomeo-pinelli",
+        "b": "luigi-vampa",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Artista citado para caracterizar dibujo de Vampa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "teresa-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · pareja",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Joven de Valmontone y compañera de Vampa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "valmontone",
+        "b": "teresa-vampa",
+        "type": "Ficción · origen",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Procedencia atribuida a Teresa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baron-cervetri",
+        "b": "teresa-vampa",
+        "type": "Ficción · patrón",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Propietario vinculado al empleo de Teresa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cucumetto",
+        "b": "biografia-vampa-pastrini",
+        "type": "Ficción · personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Jefe de bandidos en relato de Pastrini.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banda-cucumetto",
+        "b": "cucumetto",
+        "type": "Ficción · jefe",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Organización criminal ficticia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "montes-lepinos",
+        "b": "banda-cucumetto",
+        "type": "Ficción · ubicación atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Entorno geográfico del relato.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abruzos",
+        "b": "cucumetto",
+        "type": "Ficción · procedencia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Región mencionada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "garigliano",
+        "b": "cucumetto",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Referencia geográfica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sonnino",
+        "b": "banda-cucumetto",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "juperno",
+        "b": "banda-cucumetto",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Grafía textual sin identificación segura.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "amasine",
+        "b": "banda-cucumetto",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Grafía textual; identificación pendiente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "manfred-byron",
+        "b": "lord-byron",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Obra usada en comparación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "manfred-byron",
+        "b": "cucumetto",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Obra usada en comparación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "frascati",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad mencionada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "rita",
+        "b": "biografia-vampa-pastrini",
+        "type": "Ficción · personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Víctima de violencia narrada por Pastrini.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carlini",
+        "b": "rita",
+        "type": "Ficción · vínculo afectivo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Miembro de la banda ligado afectivamente a Rita.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carlini",
+        "b": "banda-cucumetto",
+        "type": "Ficción · miembro",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Miembro de la banda ligado afectivamente a Rita.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "padre-rita",
+        "b": "rita",
+        "type": "Ficción · padre",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Agrimensor de Frosinone afectado por tragedia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "frosinone",
+        "b": "padre-rita",
+        "type": "Ficción · residencia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Lugar asociado a Rita y su padre.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "diavolaccio",
+        "b": "banda-cucumetto",
+        "type": "Ficción · miembro",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Integrante de la banda.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "agresion-rita",
+        "b": "rita",
+        "type": "Ficción · víctima",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Violencia sexual atribuida a Cucumetto; coerción colectiva no legitima abuso.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "agresion-rita",
+        "b": "cucumetto",
+        "type": "Ficción · responsable atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Violencia sexual atribuida a Cucumetto; coerción colectiva no legitima abuso.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "muerte-rita",
+        "b": "rita",
+        "type": "Ficción · víctima",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Homicidio cometido por Carlini en relato; no se justifica como honor.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "muerte-rita",
+        "b": "carlini",
+        "type": "Ficción · autor atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Homicidio cometido por Carlini en relato; no se justifica como honor.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "muerte-padre-rita",
+        "b": "padre-rita",
+        "type": "Ficción · afectado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Consecuencia trágica narrada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "muerte-padre-rita",
+        "b": "muerte-rita",
+        "type": "Ficción · precedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Consecuencia trágica narrada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "muerte-carlini",
+        "b": "carlini",
+        "type": "Ficción · víctima",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Muerte vinculada a traición atribuida.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "muerte-carlini",
+        "b": "banda-cucumetto",
+        "type": "Ficción · contexto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Muerte vinculada a traición atribuida.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "normas-banda-cucumetto",
+        "b": "banda-cucumetto",
+        "type": "Ficción · reglas",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Normas coercitivas descritas; no equivalen a normas legítimas.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "fondi",
+        "b": "banda-cucumetto",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "perugia",
+        "b": "banda-cucumetto",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carabinieri-roma",
+        "b": "banda-cucumetto",
+        "type": "Ficción · contraparte",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Cuerpo citado; alcance histórico no comprobado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "auxilio-cucumetto",
+        "b": "luigi-vampa",
+        "type": "Ficción · ayuda",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Ambos ayudan al fugitivo, sin acreditar alianza estable.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "auxilio-cucumetto",
+        "b": "teresa-vampa",
+        "type": "Ficción · ayuda",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Ambos ayudan al fugitivo, sin acreditar alianza estable.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "auxilio-cucumetto",
+        "b": "cucumetto",
+        "type": "Ficción · beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Ambos ayudan al fugitivo, sin acreditar alianza estable.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "recompensa-cucumetto",
+        "b": "carabinieri-roma",
+        "type": "Ficción · ofrece",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Oferta atribuida a agentes, distinta del oro ofrecido por fugitivo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "recompensa-cucumetto",
+        "b": "cucumetto",
+        "type": "Ficción · objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Oferta atribuida a agentes, distinta del oro ofrecido por fugitivo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carmela-san-felice",
+        "b": "conde-san-felice",
+        "type": "Ficción · hija",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Hija del conde y referente de comparación social.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carmela-san-felice",
+        "b": "teresa-vampa",
+        "type": "Ficción · comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Hija del conde y referente de comparación social.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baile-san-felice",
+        "b": "quinta-san-felice",
+        "type": "Ficción · lugar",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Escenario de comparación social y aspiraciones.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baile-san-felice",
+        "b": "carmela-san-felice",
+        "type": "Ficción · participante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Escenario de comparación social y aspiraciones.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baile-san-felice",
+        "b": "teresa-vampa",
+        "type": "Ficción · observa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Escenario de comparación social y aspiraciones.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vestido-carmela",
+        "b": "carmela-san-felice",
+        "type": "Ficción · propietaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Bienes admirados por Teresa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vestido-carmela",
+        "b": "teresa-vampa",
+        "type": "Ficción · desea",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Bienes admirados por Teresa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "incendio-san-felice",
+        "b": "quinta-san-felice",
+        "type": "Ficción · afectada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Primero se supone accidente, después se atribuye confesión a Vampa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "incendio-san-felice",
+        "b": "luigi-vampa",
+        "type": "Ficción · responsabilidad atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Primero se supone accidente, después se atribuye confesión a Vampa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "rescate-carmela",
+        "b": "carmela-san-felice",
+        "type": "Ficción · beneficiaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Rescate narrado; identidad inicial del rescatador no establecida.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "rescate-carmela",
+        "b": "incendio-san-felice",
+        "type": "Ficción · contexto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Rescate narrado; identidad inicial del rescatador no establecida.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vestido-teresa",
+        "b": "teresa-vampa",
+        "type": "Ficción · receptora",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Bienes que aparecen después del incendio.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vestido-teresa",
+        "b": "vestido-carmela",
+        "type": "Ficción · correspondencia narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Bienes que aparecen después del incendio.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "nettuno",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ariccia",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "albano",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "civita-castellana",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sora",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Localidad citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tivoli",
+        "b": "identidad-simbad",
+        "type": "Ficción · destino narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Destino preguntado por viajero.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encuentro-vampa-simbad",
+        "b": "luigi-vampa",
+        "type": "Ficción · interlocutor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Encuentro atribuido a Pastrini; no valida toda su versión.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encuentro-vampa-simbad",
+        "b": "identidad-simbad",
+        "type": "Ficción · viajero",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Encuentro atribuido a Pastrini; no valida toda su versión.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "regalo-cequies-vampa",
+        "b": "identidad-simbad",
+        "type": "Ficción · donante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Regalo aceptado tras rechazar remuneración.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "regalo-cequies-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · receptor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Regalo aceptado tras rechazar remuneración.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "artesania-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Objeto ofrecido como contraprestación, de distinta valoración.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "artesania-vampa",
+        "b": "identidad-simbad",
+        "type": "Ficción · receptor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Objeto ofrecido como contraprestación, de distinta valoración.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "intento-rapto-teresa",
+        "b": "teresa-vampa",
+        "type": "Ficción · víctima",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Agresión atribuida a Cucumetto; Vampa interviene.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "intento-rapto-teresa",
+        "b": "cucumetto",
+        "type": "Ficción · autor atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Agresión atribuida a Cucumetto; Vampa interviene.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "intento-rapto-teresa",
+        "b": "luigi-vampa",
+        "type": "Ficción · interviene",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Agresión atribuida a Cucumetto; Vampa interviene.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "muerte-cucumetto",
+        "b": "cucumetto",
+        "type": "Ficción · víctima",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Vampa mata al jefe según Pastrini.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "muerte-cucumetto",
+        "b": "luigi-vampa",
+        "type": "Ficción · autor atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Vampa mata al jefe según Pastrini.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "eleccion-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · elegido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · La banda lo elige tras muerte de Cucumetto; no legitima sus actos.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "eleccion-vampa",
+        "b": "banda-cucumetto",
+        "type": "Ficción · elige",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · La banda lo elige tras muerte de Cucumetto; no legitima sus actos.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "eleccion-vampa",
+        "b": "muerte-cucumetto",
+        "type": "Ficción · precedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · La banda lo elige tras muerte de Cucumetto; no legitima sus actos.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banda-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · jefe",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Continuidad del grupo bajo nuevo liderazgo según relator.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "banda-vampa",
+        "b": "banda-cucumetto",
+        "type": "Ficción · precedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Continuidad del grupo bajo nuevo liderazgo según relator.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "neso",
+        "b": "intento-rapto-teresa",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Centauro mitológico citado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "deyanira",
+        "b": "neso",
+        "type": "Ficción · relación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Figura mitológica evocada junto a Neso.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jean-pierre-florian",
+        "b": "biografia-vampa-pastrini",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Autor citado en comparación pastoral.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leopold-robert",
+        "b": "biografia-vampa-pastrini",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Pintor citado como referente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jean-victor-schnetz",
+        "b": "biografia-vampa-pastrini",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Pintor citado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "averno",
+        "b": "virgilio",
+        "type": "Ficción · alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Referencia literaria infernal.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "rocca-bianca",
+        "b": "banda-vampa",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Topónimo de identificación no corroborada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "romulo",
+        "b": "roma",
+        "type": "Ficción · tradición fundacional",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Figura fundacional legendaria.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "remo",
+        "b": "romulo",
+        "type": "Ficción · hermano",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Figura fundacional legendaria.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tiber",
+        "b": "roma",
+        "type": "Ficción · referencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Río citado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "red-social-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · apoyo atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Pastrini afirma que recibe apoyo de diversos grupos; extensión no corroborada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "red-social-vampa",
+        "b": "pastrini",
+        "type": "Ficción · fuente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Pastrini afirma que recibe apoyo de diversos grupos; extensión no corroborada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ruta-urbana-franz",
+        "b": "franz-epinay",
+        "type": "Ficción · decide",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Franz considera advertencia y elige ruta más segura pese a burlas.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ruta-urbana-franz",
+        "b": "advertencia-vampa",
+        "type": "Ficción · motivo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Franz considera advertencia y elige ruta más segura pese a burlas.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ruta-urbana-franz",
+        "b": "albert-morcerf",
+        "type": "Ficción · discrepa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 33 · Bandidos romanos · Franz considera advertencia y elige ruta más segura pese a burlas.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          789603,
+          801615
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
       }

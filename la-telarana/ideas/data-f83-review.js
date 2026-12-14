@@ -22147,3 +22147,6124 @@ progress.batches.push(...[
   }
 ]);progress.lastRead="2026-12-14";
 })();
+
+(function(){
+"use strict";
+const graph=window.IDEALAB_IDEAS_GRAPH;
+const progress=graph.sourceProgress["libro-conde-montecristo"];
+if(!progress||progress.sha256!=="68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"||progress.batches.at(-1).end!==597791)throw Error("F83: cursor previo no reconciliado");
+const nodes=[
+  {
+    "id": "idea-f83-lealtad-desinteresada-empleo",
+    "title": "La lealtad laboral no siempre responde a incentivos monetarios",
+    "statement": "Coclès y Emmanuel permanecen en la casa Morrel cuando otros empleados se marchan, por lealtad y afecto. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Coclès y Emmanuel permanecen en la casa Morrel cuando otros empleados se marchan, por lealtad y afecto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-reputacion-pagos-solvencia",
+    "title": "La reputación de buen pagador puede ocultar un deterioro financiero",
+    "statement": "Coclès confía en la puntualidad de veinte años, aunque la capacidad de pago se deteriora. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Coclès confía en la puntualidad de veinte años, aunque la capacidad de pago se deteriora.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-liquidacion-activos-senal",
+    "title": "La venta de activos puede ser una señal de dificultades financieras",
+    "statement": "Morrel vende bienes familiares fuera del entorno inmediato para no despertar sospechas sobre su empresa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel vende bienes familiares fuera del entorno inmediato para no despertar sospechas sobre su empresa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-opacidad-fragilidad-credito",
+    "title": "La ocultación de fragilidad puede retrasar la reacción del mercado",
+    "statement": "La discreción sobre ventas y dificultades muestra la tensión entre reputación y transparencia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La discreción sobre ventas y dificultades muestra la tensión entre reputación y transparencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-exposicion-agregada-credito",
+    "title": "La agregación de deudas revela el tamaño de una exposición crediticia",
+    "statement": "El acreedor desglosa 200.000, 32.500 y 55.000 francos hasta alcanzar 287.500; distintos instrumentos deben reconciliarse. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El acreedor desglosa 200.000, 32.500 y 55.000 francos hasta alcanzar 287.500; distintos instrumentos deben reconciliarse.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-concentracion-vencimientos",
+    "title": "La concentración temporal de vencimientos puede agravar una crisis",
+    "statement": "Varias obligaciones coinciden en un periodo corto, incluso si proceden de créditos distintos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Varias obligaciones coinciden en un periodo corto, incluso si proceden de créditos distintos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-dependencia-activo-recuperacion",
+    "title": "La recuperación empresarial puede depender excesivamente de un único activo",
+    "statement": "El regreso del Pharaon era decisivo para la recuperación de Morrel; el naufragio destruye esa expectativa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El regreso del Pharaon era decisivo para la recuperación de Morrel; el naufragio destruye esa expectativa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riesgo-operativo-liquidez",
+    "title": "Una pérdida operativa puede convertirse en una crisis financiera",
+    "statement": "El naufragio conecta la interrupción de la actividad marítima con la falta de recursos para pagar acreedores. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El naufragio conecta la interrupción de la actividad marítima con la falta de recursos para pagar acreedores.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-prioridad-vida-activo",
+    "title": "El valor de una vida no se reduce al valor de un activo",
+    "statement": "Morrel se preocupa por la tripulación antes de atribuir responsabilidades por la pérdida de su barco. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel se preocupa por la tripulación antes de atribuir responsabilidades por la pérdida de su barco.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-responsabilidad-sin-resultado",
+    "title": "Un resultado adverso no demuestra por sí mismo negligencia",
+    "statement": "El relato de Penelon permite distinguir un accidente y la conducta de los marineros. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato de Penelon permite distinguir un accidente y la conducta de los marineros.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-solidaridad-salarial-crisis",
+    "title": "La solidaridad recíproca puede surgir durante una crisis empresarial",
+    "statement": "La tripulación propone aceptar solo parte del salario; Morrel insiste en pagar el total. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La tripulación propone aceptar solo parte del salario; Morrel insiste en pagar el total.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-obligacion-moral-salarios",
+    "title": "El cumplimiento de obligaciones puede tener prioridad moral frente al interés propio",
+    "statement": "Morrel paga los salarios pese a su propia estrechez financiera. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel paga los salarios pese a su propia estrechez financiera.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-testimonio-superviviente-alcance",
+    "title": "El testimonio de un superviviente informa sobre hechos sin eliminar toda incertidumbre",
+    "statement": "Penelon relata el naufragio desde su experiencia; su versión no equivale a una investigación independiente. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Penelon relata el naufragio desde su experiencia; su versión no equivale a una investigación independiente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-prorroga-no-condonacion",
+    "title": "Una prórroga crediticia aplaza la obligación, pero no la elimina",
+    "statement": "La renovación de efectos pospone tres meses el pago de una deuda todavía exigible. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La renovación de efectos pospone tres meses el pago de una deuda todavía exigible.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-valor-tiempo-rescate",
+    "title": "El tiempo adicional puede tener un valor económico decisivo para un deudor",
+    "statement": "Morrel solicita dos meses y recibe tres, ganando margen para reorganizar la tesorería. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel solicita dos meses y recibe tres, ganando margen para reorganizar la tesorería.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-promesa-informacion-futura",
+    "title": "Una promesa sin conocer su contenido futuro implica incertidumbre",
+    "statement": "Julie acepta de antemano una futura indicación de Simbad; el episodio plantea los límites del compromiso. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 29 · La casa Morrel",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Julie acepta de antemano una futura indicación de Simbad; el episodio plantea los límites del compromiso.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-credito-profecia-autocumplida",
+    "title": "La retirada generalizada del crédito puede precipitar la insolvencia que se teme",
+    "statement": "Los acreedores se niegan a renovar facilidades y el pago puntual no restaura la confianza, agravando la crisis. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los acreedores se niegan a renovar facilidades y el pago puntual no restaura la confianza, agravando la crisis.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-solvencia-liquidez-distincion",
+    "title": "Cumplir pagos pasados no garantiza liquidez suficiente para pagos futuros",
+    "statement": "Morrel satisface vencimientos de julio y agosto, pero no dispone de fondos suficientes para septiembre. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel satisface vencimientos de julio y agosto, pero no dispone de fondos suficientes para septiembre.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-garantia-riesgo-tercero",
+    "title": "Avalar a un deudor supone asumir un riesgo contingente",
+    "statement": "Morrel pide a Danglars una garantía; este la rechaza. La relación previa no equivale a un compromiso financiero. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel pide a Danglars una garantía; este la rechaza. La relación previa no equivale a un compromiso financiero.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-gratitud-no-exigible",
+    "title": "El favor previo no garantiza reciprocidad futura",
+    "statement": "Danglars, favorecido antes por Morrel, se niega a respaldarlo. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Danglars, favorecido antes por Morrel, se niega a respaldarlo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riqueza-rumor-verificacion",
+    "title": "Una estimación de fortuna transmitida de oídas no constituye un balance verificado",
+    "statement": "La posición patrimonial de Danglars se estima por rumores, no mediante estados contables. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La posición patrimonial de Danglars se estima por rumores, no mediante estados contables.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-indicio-consumo-no-origen",
+    "title": "Un cambio visible de consumo no prueba el origen del dinero",
+    "statement": "La ropa nueva de Penelon resulta llamativa, pero no identifica por sí sola a quien le ayuda. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La ropa nueva de Penelon resulta llamativa, pero no identifica por sí sola a quien le ayuda.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-brecha-tesoreria",
+    "title": "La brecha de tesorería se calcula comparando fondos disponibles y obligaciones exigibles",
+    "statement": "La estimación de 14.000 francos frente a 287.500 supone un déficit de 273.500; el texto luego redondea la caja a 15.000. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La estimación de 14.000 francos frente a 287.500 supone un déficit de 273.500; el texto luego redondea la caja a 15.000.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-honor-no-solvencia",
+    "title": "La dignidad personal no debe confundirse con la solvencia económica",
+    "statement": "La desesperación del armador muestra los efectos de identificar su valor personal con la reputación financiera; no valida esa identificación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La desesperación del armador muestra los efectos de identificar su valor personal con la reputación financiera; no valida esa identificación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-signales-crisis-no-prueba",
+    "title": "Las señales indirectas de crisis requieren atención y contraste",
+    "statement": "Los cambios de hábitos y el posible testamento preocupan a la familia; cada indicio aislado es insuficiente. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los cambios de hábitos y el posible testamento preocupan a la familia; cada indicio aislado es insuficiente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-consulta-decision-incertidumbre",
+    "title": "Consultar a una persona de confianza puede reducir errores bajo incertidumbre",
+    "statement": "Julie pide consejo a Emmanuel antes de seguir las instrucciones de una carta inesperada. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Julie pide consejo a Emmanuel antes de seguir las instrucciones de una carta inesperada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-autoridad-confianza-intermediario",
+    "title": "La identidad del mensajero no es equivalente a la autenticidad del remitente",
+    "statement": "El intermediario italiano no está identificado; Julie reconoce la conexión con la promesa anterior. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El intermediario italiano no está identificado; Julie reconoce la conexión con la promesa anterior.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-deber-familiar-crisis",
+    "title": "Los vínculos familiares pueden cambiar las prioridades frente a una crisis",
+    "statement": "Maximilien y su familia afrontan la desesperación de Morrel; la interpretación distingue deber familiar y una concepción destructiva del honor. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Maximilien y su familia afrontan la desesperación de Morrel; la interpretación distingue deber familiar y una concepción destructiva del honor.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-preferencia-moral-acreedor",
+    "title": "El orden moral de gratitud no equivale a la prelación jurídica de créditos",
+    "statement": "Morrel prioriza al acreedor que le concedió tiempo; se distingue su intención personal de cualquier regla legal. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel prioriza al acreedor que le concedió tiempo; se distingue su intención personal de cualquier regla legal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-cancelacion-prueba-documental",
+    "title": "La cancelación de una deuda requiere diferenciar declaración y documentación",
+    "statement": "El pagaré cancelado en el monedero sirve en la ficción como prueba de extinción de la obligación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El pagaré cancelado en el monedero sirve en la ficción como prueba de extinción de la obligación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-rescate-balance-actividad",
+    "title": "Un rescate financiero puede necesitar tanto reducir pasivos como recuperar activos productivos",
+    "statement": "La cancelación de la deuda y la restitución de una nave permiten reanudar la actividad, no solo cubrir un vencimiento. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La cancelación de la deuda y la restitución de una nave permiten reanudar la actividad, no solo cubrir un vencimiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-donacion-finalidad",
+    "title": "La finalidad explícita de una donación determina su significado económico y social",
+    "statement": "El diamante se destina específicamente a la dote de Julie, no al pago de deuda empresarial. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El diamante se destina específicamente a la dote de Julie, no al pago de deuda empresarial.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-gratitud-anonima",
+    "title": "La gratitud puede expresarse sin buscar reconocimiento público",
+    "statement": "Edmond auxilia a Morrel sin revelar su identidad, en correspondencia con el apoyo recibido años antes. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond auxilia a Morrel sin revelar su identidad, en correspondencia con el apoyo recibido años antes.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-monedero-memoria-moral",
+    "title": "Un objeto puede representar continuidad moral entre acontecimientos distantes",
+    "statement": "La devolución del monedero conecta el auxilio actual con la ayuda previa a los Dantès. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La devolución del monedero conecta el auxilio actual con la ayuda previa a los Dantès.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-justicia-gratitud-asimetria",
+    "title": "La gratitud y el deseo de venganza pueden coexistir sin legitimarse mutuamente",
+    "statement": "El benefactor pasa de un acto reparador hacia Morrel a expresar intención de castigar a otros; ello no legitima la justicia privada. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 30 · El 5 de setiembre",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El benefactor pasa de un acto reparador hacia Morrel a expresar intención de castigar a otros; ello no legitima la justicia privada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-amistad-viaje-informacion",
+    "title": "La cooperación entre viajeros reduce costes de información y organización",
+    "statement": "Franz y Albert coordinan su encuentro y recurren a Pastrini para el alojamiento y transporte. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz y Albert coordinan su encuentro y recurren a Pastrini para el alojamiento y transporte.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-intermediacion-servicios-escasos",
+    "title": "La intermediación local tiene más valor cuando el visitante desconoce el mercado",
+    "statement": "El hotelero administra el acceso a servicios en el contexto de la afluencia del carnaval. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El hotelero administra el acceso a servicios en el contexto de la afluencia del carnaval.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-contexto-temporal-literario",
+    "title": "La ambientación en una fecha real no convierte una trama en historia documentada",
+    "statement": "El viaje de 1838 combina personajes inventados, lugares reales y referencias culturales. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El viaje de 1838 combina personajes inventados, lugares reales y referencias culturales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riesgo-peligro-percibido",
+    "title": "El peligro percibido depende de información y experiencia previa",
+    "statement": "Franz y Gaetano valoran de modo distinto el riesgo marítimo y criminal, a partir de sus experiencias y supuestos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz y Gaetano valoran de modo distinto el riesgo marítimo y criminal, a partir de sus experiencias y supuestos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-cambio-contexto-no-riesgo-cero",
+    "title": "La transformación política de un territorio no prueba la desaparición de un riesgo",
+    "statement": "Franz relaciona la conquista de Argel con su confianza en el mar; Gaetano cuestiona esa inferencia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz relaciona la conquista de Argel con su confianza en el mar; Gaetano cuestiona esa inferencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-conocimiento-local-vs-general",
+    "title": "El conocimiento local puede contradecir generalizaciones del viajero",
+    "statement": "Gaetano aporta relatos de peligro frente a las expectativas de Franz; ambas perspectivas tienen límites probatorios. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Gaetano aporta relatos de peligro frente a las expectativas de Franz; ambas perspectivas tienen límites probatorios.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-analogia-no-afiliacion",
+    "title": "Una comparación con una organización no acredita pertenencia a ella",
+    "statement": "La alusión a la masonería describe una analogía de reconocimiento, no una prueba de membresía. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La alusión a la masonería describe una analogía de reconocimiento, no una prueba de membresía.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-relato-indirecto-capacidad",
+    "title": "La transmisión indirecta de una historia disminuye la certeza sobre sus detalles",
+    "statement": "Los marineros reproducen ejemplos y noticias no necesariamente presenciados por quien los cuenta. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los marineros reproducen ejemplos y noticias no necesariamente presenciados por quien los cuenta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-regulacion-movilidad-incertidumbre",
+    "title": "Una restricción sanitaria alegada puede condicionar una decisión de movilidad",
+    "statement": "Gaetano menciona una cuarentena de seis días; se distingue la afirmación literaria de una norma histórica comprobada. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Gaetano menciona una cuarentena de seis días; se distingue la afirmación literaria de una norma histórica comprobada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-hospitalidad-condicionada",
+    "title": "La hospitalidad puede estar condicionada a límites de acceso e información",
+    "statement": "Simbad recibe a Franz bajo condiciones de privacidad; estas reflejan asimetría de información entre ambos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Simbad recibe a Franz bajo condiciones de privacidad; estas reflejan asimetría de información entre ambos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riqueza-senal-actividad",
+    "title": "La opulencia observable no demuestra cómo se adquirió la riqueza",
+    "statement": "Franz encuentra un espacio de lujo y recibe versiones incompatibles sobre las actividades del anfitrión. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz encuentra un espacio de lujo y recibe versiones incompatibles sobre las actividades del anfitrión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-identidad-alias-recursiva",
+    "title": "La adopción recíproca de alias dificulta verificar identidades personales",
+    "statement": "Franz y Simbad emplean nombres literarios en su encuentro; distinguir identidad adoptada y persona. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz y Simbad emplean nombres literarios en su encuentro; distinguir identidad adoptada y persona.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-referencia-cultura-comprension",
+    "title": "Las referencias culturales compartidas sirven para interpretar experiencias desconocidas",
+    "statement": "Franz recurre a Molière y la ópera para dar sentido a una visita extraordinaria. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz recurre a Molière y la ópera para dar sentido a una visita extraordinaria.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-inferencia-contradiccion-versiones",
+    "title": "Las versiones contradictorias deben conservarse antes de elegir una explicación",
+    "statement": "Un marinero atribuye al anfitrión actividades distintas de las sugeridas por otro; el lujo no resuelve la contradicción. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Un marinero atribuye al anfitrión actividades distintas de las sugeridas por otro; el lujo no resuelve la contradicción.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-gratitud-dependencia-poder",
+    "title": "La gratitud de una persona dependiente no elimina la asimetría de poder",
+    "statement": "La historia que Simbad cuenta sobre Ali combina auxilio y dominio; su versión no basta para valorar el consentimiento de Ali. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La historia que Simbad cuenta sobre Ali combina auxilio y dominio; su versión no basta para valorar el consentimiento de Ali.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-benefactor-relato-interes",
+    "title": "La descripción de uno mismo como benefactor puede ocultar intereses propios",
+    "statement": "Simbad presenta su intervención sobre Ali y sus acciones como filantropía, sin una versión independiente de los afectados. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Simbad presenta su intervención sobre Ali y sus acciones como filantropía, sin una versión independiente de los afectados.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-justicia-privada-sin-recurso",
+    "title": "La pretensión de impartir justicia sin revisión carece de controles institucionales",
+    "statement": "Simbad afirma que administra su propia justicia; se trata de la posición del personaje y no de una legitimación normativa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Simbad afirma que administra su propia justicia; se trata de la posición del personaje y no de una legitimación normativa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-libertad-movilidad-riqueza",
+    "title": "La riqueza amplía las opciones de movilidad sin garantizar autonomía moral",
+    "statement": "El anfitrión enumera destinos futuros y exhibe medios materiales, pero ello no demuestra la legitimidad de sus acciones. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El anfitrión enumera destinos futuros y exhibe medios materiales, pero ello no demuestra la legitimidad de sus acciones.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-leyenda-no-evidencia-historica",
+    "title": "La autoridad de un relato tradicional no demuestra su historicidad",
+    "statement": "Las alusiones al Viejo de la Montaña y Marco Polo combinan tradición y afirmaciones no contrastadas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las alusiones al Viejo de la Montaña y Marco Polo combinan tradición y afirmaciones no contrastadas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-percepcion-alterada-evidencia",
+    "title": "Una experiencia perceptiva intensa no constituye prueba de hechos externos",
+    "statement": "La experiencia de Franz incorpora imágenes extraordinarias y sueño; la intensidad subjetiva no verifica su realidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La experiencia de Franz incorpora imágenes extraordinarias y sueño; la intensidad subjetiva no verifica su realidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-sugestion-imagineria",
+    "title": "El contenido de una experiencia puede estar condicionado por expectativas y asociaciones culturales",
+    "statement": "Las imágenes oníricas de Franz reutilizan figuras de su repertorio mitológico y literario. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las imágenes oníricas de Franz reutilizan figuras de su repertorio mitológico y literario.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-consentimiento-asimetria-informacion",
+    "title": "La capacidad de decidir puede verse afectada por información incompleta y dependencia",
+    "statement": "La propuesta del anfitrión a Franz y la historia de Ali plantean relaciones de poder diferenciadas; no acreditan consentimiento plenamente informado. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La propuesta del anfitrión a Franz y la historia de Ali plantean relaciones de poder diferenciadas; no acreditan consentimiento plenamente informado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-autodescripcion-no-autoridad",
+    "title": "Las afirmaciones de competencia moral no crean autoridad legítima",
+    "statement": "Simbad se atribuye facultades superiores a las de otros; la autodescripción no aporta una base jurídica. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 31 · Italia. Simbad el Marino",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Simbad se atribuye facultades superiores a las de otros; la autodescripción no aporta una base jurídica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-memoria-contraste-entorno",
+    "title": "Los recuerdos deben contrastarse con evidencias externas",
+    "statement": "Franz intenta reconciliar lo recordado con su entorno al despertar y pide información a Gaetano. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 32 · Despertar",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz intenta reconciliar lo recordado con su entorno al despertar y pide información a Gaetano.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-busqueda-negativa-no-refutacion",
+    "title": "Una búsqueda infructuosa no demuestra necesariamente la inexistencia de lo buscado",
+    "statement": "Franz no encuentra de nuevo el espacio de la visita; la observación admite explicaciones distintas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 32 · Despertar",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz no encuentra de nuevo el espacio de la visita; la observación admite explicaciones distintas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-confirmacion-parcial-testimonio",
+    "title": "La corroboración de una parte de un relato no valida automáticamente todas sus partes",
+    "statement": "Gaetano confirma elementos del encuentro y la salida, no la totalidad de la percepción de Franz. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 32 · Despertar",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Gaetano confirma elementos del encuentro y la salida, no la totalidad de la percepción de Franz.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-destino-intencion-vs-trayectoria",
+    "title": "El destino declarado debe distinguirse del rumbo observado",
+    "statement": "Málaga es el destino comunicado; Franz infiere otra dirección al observar la embarcación, sin comprobar su llegada. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 32 · Despertar",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Málaga es el destino comunicado; Franz infiere otra dirección al observar la embarcación, sin comprobar su llegada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-escasez-oferta-rigida",
+    "title": "Cuando la oferta es rígida, una mayor disposición a pagar no garantiza disponibilidad",
+    "statement": "Pastrini explica que no hay carruajes disponibles durante determinados días del carnaval. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 32 · Despertar",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Pastrini explica que no hay carruajes disponibles durante determinados días del carnaval.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-informacion-comercial-asimetrica",
+    "title": "El proveedor local puede disponer de información que el cliente no puede comprobar inmediatamente",
+    "statement": "Pastrini informa de disponibilidad y tarifas en Roma; los viajeros deben valorar su credibilidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 32 · Despertar",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Pastrini informa de disponibilidad y tarifas en Roma; los viajeros deben valorar su credibilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-identidad-descripcion-ambigua",
+    "title": "Un perfil de riqueza y nacionalidad aparente no permite identificar de forma concluyente a una persona",
+    "statement": "El relato de Pastrini sobre un huésped rico aporta rasgos generales sin identificación suficiente. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 32 · Despertar",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato de Pastrini sobre un huésped rico aporta rasgos generales sin identificación suficiente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-renta-escasez-temporal",
+    "title": "La demanda concentrada temporalmente puede elevar la renta de bienes escasos",
+    "statement": "El alquiler diario de una ventana al Corso durante el carnaval refleja el valor del acceso a una celebración. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El alquiler diario de una ventana al Corso durante el carnaval refleja el valor del acceso a una celebración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-alternativa-negociacion-precio",
+    "title": "Una alternativa comercial creíble mejora la posición negociadora",
+    "statement": "Franz negocia el precio del carruaje utilizando su conocimiento de otras posibilidades de alquiler. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz negocia el precio del carruaje utilizando su conocimiento de otras posibilidades de alquiler.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-precio-paquete-comparacion",
+    "title": "Una oferta debe compararse con el coste total y sus condiciones",
+    "statement": "Franz distingue el precio de tres jornadas respecto a la suma de tarifas inicialmente solicitada. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz distingue el precio de tres jornadas respecto a la suma de tarifas inicialmente solicitada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-adulacion-servicio-incentivo",
+    "title": "La adulación comercial puede responder al incentivo de conservar un cliente",
+    "statement": "El cicerone dirige elogios a viajeros a quienes presta servicios; distinguir cortesía e interés. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El cicerone dirige elogios a viajeros a quienes presta servicios; distinguir cortesía e interés.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-visita-estudio-distincion",
+    "title": "Contemplar un monumento no equivale a conocer su contexto",
+    "statement": "El itinerario romano ofrece ocasiones para distinguir visita turística y estudio histórico de los monumentos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El itinerario romano ofrece ocasiones para distinguir visita turística y estudio histórico de los monumentos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-advertencia-motivo-no-refutacion",
+    "title": "Una advertencia interesada no es necesariamente falsa",
+    "statement": "Albert se burla de las advertencias de Pastrini; que el hotelero tenga motivos comerciales no refuta el peligro alegado. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert se burla de las advertencias de Pastrini; que el hotelero tenga motivos comerciales no refuta el peligro alegado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-objeto-corrobora-alcance",
+    "title": "La posesión de un objeto corrobora solo determinadas afirmaciones",
+    "statement": "Pastrini muestra un reloj Breguet, pero ello no prueba toda la historia sobre su procedencia y Vampa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Pastrini muestra un reloj Breguet, pero ello no prueba toda la historia sobre su procedencia y Vampa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-fama-historica-comparacion",
+    "title": "Comparar un personaje con figuras históricas no establece equivalencia factual",
+    "statement": "La conversación evoca héroes y gobernantes para caracterizar al bandido; las alusiones son retóricas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La conversación evoca héroes y gobernantes para caracterizar al bandido; las alusiones son retóricas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-narrador-enmarcado-atribucion",
+    "title": "Un relato dentro de otro debe atribuirse a su narrador específico",
+    "statement": "La historia de Vampa llega mediante Pastrini; no todas las afirmaciones poseen el mismo grado de corroboración. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La historia de Vampa llega mediante Pastrini; no todas las afirmaciones poseen el mismo grado de corroboración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-escepticismo-prudencia-diferencia",
+    "title": "El escepticismo ante una historia no obliga a desatender sus consecuencias posibles",
+    "statement": "Albert duda y se burla mientras Franz considera la posibilidad de peligro. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert duda y se burla mientras Franz considera la posibilidad de peligro.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-educacion-capital-humano",
+    "title": "La formación puede ampliar capacidades sin determinar por sí sola la conducta moral",
+    "statement": "Vampa aprende a leer y escribir con ayuda de docentes, desarrolla talento y posteriormente toma decisiones dañinas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa aprende a leer y escribir con ayuda de docentes, desarrolla talento y posteriormente toma decisiones dañinas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-mentoria-reconocimiento-talento",
+    "title": "El reconocimiento y la mentoría pueden transformar oportunidades de aprendizaje",
+    "statement": "El sacerdote y el conde de San-Felice contribuyen a la formación del joven pastor. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El sacerdote y el conde de San-Felice contribuyen a la formación del joven pastor.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-talento-virtud-diferencia",
+    "title": "La competencia artística o intelectual no acredita virtud",
+    "statement": "Pastrini atribuye habilidades y capacidades a Vampa, junto con ambiciones y actos violentos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Pastrini atribuye habilidades y capacidades a Vampa, junto con ambiciones y actos violentos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-ambicion-poder-riqueza",
+    "title": "Las aspiraciones de poder y riqueza pueden orientar decisiones de forma distinta",
+    "statement": "Vampa y Teresa desean ascenso y bienes; el narrador atribuido diferencia sus motivaciones. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa y Teresa desean ascenso y bienes; el narrador atribuido diferencia sus motivaciones.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-comparacion-estatus-deseo",
+    "title": "La comparación social puede transformar una diferencia material en aspiración personal",
+    "statement": "La relación de Teresa con el mundo de los propietarios genera expectativas de estatus. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La relación de Teresa con el mundo de los propietarios genera expectativas de estatus.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-reputacion-coercion",
+    "title": "La reputación temida no equivale a autoridad legítima",
+    "statement": "La trayectoria de Cucumetto y de su grupo muestra el contraste entre temor y legitimidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La trayectoria de Cucumetto y de su grupo muestra el contraste entre temor y legitimidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-coercion-colectiva-no-legitimidad",
+    "title": "Una norma interna coercitiva no se vuelve legítima por aceptación del grupo",
+    "statement": "Las reglas de la banda condicionan la conducta y facilitan abusos; se distingue su vigencia interna de su legitimidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las reglas de la banda condicionan la conducta y facilitan abusos; se distingue su vigencia interna de su legitimidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-lealtad-criminal-limites",
+    "title": "La fidelidad a un grupo puede entrar en conflicto con deberes hacia terceros",
+    "statement": "Carlini se enfrenta a las exigencias de la banda en el episodio de Rita; no se justifica la violencia resultante. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Carlini se enfrenta a las exigencias de la banda en el episodio de Rita; no se justifica la violencia resultante.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-honor-violencia-injustificada",
+    "title": "Invocar el honor no justifica la violencia contra la persona supuestamente protegida",
+    "statement": "La muerte de Rita a manos de Carlini cuestiona una concepción posesiva del honor. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La muerte de Rita a manos de Carlini cuestiona una concepción posesiva del honor.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-responsabilidad-agresor-grupo",
+    "title": "La presión del grupo no elimina la responsabilidad individual por una agresión",
+    "statement": "El relato atribuye a Cucumetto y otros miembros conductas coercitivas; la norma del grupo no exime de responsabilidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato atribuye a Cucumetto y otros miembros conductas coercitivas; la norma del grupo no exime de responsabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-traicion-cohesion-fragil",
+    "title": "La confianza interna de un grupo coercitivo puede ser frágil",
+    "statement": "La muerte de Carlini se atribuye a una traición, lo que cuestiona la supuesta solidaridad de la banda. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La muerte de Carlini se atribuye a una traición, lo que cuestiona la supuesta solidaridad de la banda.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-dano-en-cascada",
+    "title": "La violencia puede producir consecuencias trágicas en terceros y vínculos familiares",
+    "statement": "La agresión y muerte de Rita afectan a su padre y a Carlini; el episodio no avala la represalia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La agresión y muerte de Rita afectan a su padre y a Carlini; el episodio no avala la represalia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-ayuda-no-complicidad-estable",
+    "title": "Un auxilio puntual no demuestra una alianza estable entre dos actores",
+    "statement": "Vampa y Teresa ayudan a Cucumetto; este acto aislado no acredita pertenencia previa a su banda. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa y Teresa ayudan a Cucumetto; este acto aislado no acredita pertenencia previa a su banda.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-incentivo-economico-heterogeneo",
+    "title": "Una misma oferta económica puede suscitar reacciones diferentes",
+    "statement": "Vampa rechaza la recompensa ofrecida por el fugitivo y Teresa manifiesta interés por el oro. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa rechaza la recompensa ofrecida por el fugitivo y Teresa manifiesta interés por el oro.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-lujo-comparacion-celos",
+    "title": "El deseo de bienes de estatus puede intensificarse mediante comparación social",
+    "statement": "Teresa observa el vestido y las joyas de Carmela en el baile. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Teresa observa el vestido y las joyas de Carmela en el baile.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-aspiracion-no-justifica-medios",
+    "title": "Las aspiraciones sociales no legitiman medios dañinos para satisfacerlas",
+    "statement": "La obtención del vestido y el incendio atribuido a Vampa muestran una separación entre fines deseados y medios moralmente admisibles. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La obtención del vestido y el incendio atribuido a Vampa muestran una separación entre fines deseados y medios moralmente admisibles.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-hipotesis-incendio-revision",
+    "title": "Una explicación inicial puede quedar desplazada por nueva información",
+    "statement": "El relato pasa de una causa accidental del incendio a una confesión atribuida a Vampa; debe conservarse el origen de cada versión. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato pasa de una causa accidental del incendio a una confesión atribuida a Vampa; debe conservarse el origen de cada versión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-regalo-vs-remuneracion",
+    "title": "Un regalo y una remuneración pueden tener el mismo valor monetario pero distinto significado social",
+    "statement": "Vampa rechaza el pago por orientar al viajero, acepta un regalo y corresponde con una pieza artesanal. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa rechaza el pago por orientar al viajero, acepta un regalo y corresponde con una pieza artesanal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-valor-artesania-disposicion-pago",
+    "title": "El coste de producción y la disposición a pagar por una artesanía pueden divergir",
+    "statement": "Vampa y Simbad valoran de manera distinta la pieza ofrecida como obsequio. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa y Simbad valoran de manera distinta la pieza ofrecida como obsequio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-proteccion-no-dominio",
+    "title": "Proteger a alguien no otorga derechos de dominio sobre esa persona",
+    "statement": "El intento de rapto de Teresa y la respuesta de Vampa se analizan distinguiendo protección, posesión y violencia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El intento de rapto de Teresa y la respuesta de Vampa se analizan distinguiendo protección, posesión y violencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-ascenso-violencia-no-legitimidad",
+    "title": "La capacidad de imponerse en un grupo violento no acredita legitimidad moral",
+    "statement": "Vampa pasa a ser jefe de la banda tras la muerte de Cucumetto, según Pastrini. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa pasa a ser jefe de la banda tras la muerte de Cucumetto, según Pastrini.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-sucesion-institucional-grupo",
+    "title": "La continuidad de una organización puede coexistir con el reemplazo de su liderazgo",
+    "statement": "La banda reconoce a Vampa después de la muerte de su jefe anterior; no implica legitimación externa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La banda reconoce a Vampa después de la muerte de su jefe anterior; no implica legitimación externa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-red-apoyo-atribucion",
+    "title": "La existencia de una red de apoyo debe distinguirse de su alcance supuesto",
+    "statement": "Pastrini atribuye a Vampa respaldo de distintos grupos, sin aportar comprobación independiente de toda la red. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Pastrini atribuye a Vampa respaldo de distintos grupos, sin aportar comprobación independiente de toda la red.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-cautela-no-cobardia",
+    "title": "Elegir una opción más segura no equivale a carecer de valentía",
+    "statement": "Franz elige un recorrido urbano pese a las burlas de Albert; distingue prudencia de imagen social. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz elige un recorrido urbano pese a las burlas de Albert; distingue prudencia de imagen social.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riesgo-consecuencia-decision",
+    "title": "La decisión prudente debe considerar el coste de equivocarse, no solo la probabilidad estimada",
+    "statement": "Franz modifica su elección ante una advertencia no plenamente corroborada porque el perjuicio potencial es relevante. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 33 · Bandidos romanos",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones y evidencia independiente permitirían evaluar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz modifica su elección ante una advertencia no plenamente corroborada porque el perjuicio potencial es relevante.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  }
+];
+const edges=[
+  {
+    "id": "r-f83-c29-001",
+    "from": "idea-f83-lealtad-desinteresada-empleo",
+    "to": "idea-f83-lealtad-coste",
+    "kind": "relaciona",
+    "note": "Coclès y Emmanuel permanecen en la casa Morrel cuando otros empleados se marchan, por lealtad y afecto.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Coclès y Emmanuel permanecen en la casa Morrel cuando otros empleados se marchan, por lealtad y afecto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-002",
+    "from": "idea-f83-reputacion-pagos-solvencia",
+    "to": "idea-f83-reputacion-inercia",
+    "kind": "relaciona",
+    "note": "Coclès confía en la puntualidad de veinte años, aunque la capacidad de pago se deteriora.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Coclès confía en la puntualidad de veinte años, aunque la capacidad de pago se deteriora.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-003",
+    "from": "idea-f83-liquidacion-activos-senal",
+    "to": "idea-f83-patrimonio-liquidez",
+    "kind": "relaciona",
+    "note": "Morrel vende bienes familiares fuera del entorno inmediato para no despertar sospechas sobre su empresa.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel vende bienes familiares fuera del entorno inmediato para no despertar sospechas sobre su empresa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-004",
+    "from": "idea-f83-opacidad-fragilidad-credito",
+    "to": "idea-f83-riesgo-liquidez-vencimientos",
+    "kind": "relaciona",
+    "note": "La discreción sobre ventas y dificultades muestra la tensión entre reputación y transparencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La discreción sobre ventas y dificultades muestra la tensión entre reputación y transparencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-005",
+    "from": "idea-f83-lealtad-coste",
+    "to": "idea-f83-lealtad-desinteresada-empleo",
+    "kind": "relaciona",
+    "note": "Dos empleados permanecen pese al deterioro y el riesgo de no cobrar.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          597791,
+          605791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Dos empleados permanecen pese al deterioro y el riesgo de no cobrar.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-006",
+    "from": "idea-f83-exposicion-agregada-credito",
+    "to": "idea-f83-nominal-valor-credito",
+    "kind": "relaciona",
+    "note": "El acreedor desglosa 200.000, 32.500 y 55.000 francos hasta alcanzar 287.500; distintos instrumentos deben reconciliarse.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El acreedor desglosa 200.000, 32.500 y 55.000 francos hasta alcanzar 287.500; distintos instrumentos deben reconciliarse.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-007",
+    "from": "idea-f83-concentracion-vencimientos",
+    "to": "idea-f83-riesgo-liquidez-vencimientos",
+    "kind": "relaciona",
+    "note": "Varias obligaciones coinciden en un periodo corto, incluso si proceden de créditos distintos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Varias obligaciones coinciden en un periodo corto, incluso si proceden de créditos distintos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-008",
+    "from": "idea-f83-dependencia-activo-recuperacion",
+    "to": "idea-f83-riesgo-concentracion-empresa",
+    "kind": "relaciona",
+    "note": "El regreso del Pharaon era decisivo para la recuperación de Morrel; el naufragio destruye esa expectativa.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El regreso del Pharaon era decisivo para la recuperación de Morrel; el naufragio destruye esa expectativa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-009",
+    "from": "idea-f83-riesgo-operativo-liquidez",
+    "to": "idea-f83-dependencia-activo-recuperacion",
+    "kind": "relaciona",
+    "note": "El naufragio conecta la interrupción de la actividad marítima con la falta de recursos para pagar acreedores.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El naufragio conecta la interrupción de la actividad marítima con la falta de recursos para pagar acreedores.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-010",
+    "from": "idea-f83-riesgo-concentracion-empresa",
+    "to": "idea-f83-dependencia-activo-recuperacion",
+    "kind": "relaciona",
+    "note": "La pérdida de la última nave agrava una concentración de riesgos ya identificada.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          605791,
+          613791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La pérdida de la última nave agrava una concentración de riesgos ya identificada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-011",
+    "from": "idea-f83-prioridad-vida-activo",
+    "to": "idea-f83-valor-afectivo-disposicion-pago",
+    "kind": "relaciona",
+    "note": "Morrel se preocupa por la tripulación antes de atribuir responsabilidades por la pérdida de su barco.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel se preocupa por la tripulación antes de atribuir responsabilidades por la pérdida de su barco.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-012",
+    "from": "idea-f83-responsabilidad-sin-resultado",
+    "to": "idea-f83-fallo-no-traicion",
+    "kind": "relaciona",
+    "note": "El relato de Penelon permite distinguir un accidente y la conducta de los marineros.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato de Penelon permite distinguir un accidente y la conducta de los marineros.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-013",
+    "from": "idea-f83-solidaridad-salarial-crisis",
+    "to": "idea-f83-gratitud-deuda",
+    "kind": "relaciona",
+    "note": "La tripulación propone aceptar solo parte del salario; Morrel insiste en pagar el total.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La tripulación propone aceptar solo parte del salario; Morrel insiste en pagar el total.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-014",
+    "from": "idea-f83-obligacion-moral-salarios",
+    "to": "idea-f83-responsabilidad-protocolo",
+    "kind": "relaciona",
+    "note": "Morrel paga los salarios pese a su propia estrechez financiera.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel paga los salarios pese a su propia estrechez financiera.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-015",
+    "from": "idea-f83-testimonio-superviviente-alcance",
+    "to": "idea-f83-testigo-hechos-juicios",
+    "kind": "relaciona",
+    "note": "Penelon relata el naufragio desde su experiencia; su versión no equivale a una investigación independiente.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          613791,
+          622500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Penelon relata el naufragio desde su experiencia; su versión no equivale a una investigación independiente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-016",
+    "from": "idea-f83-prorroga-no-condonacion",
+    "to": "idea-f83-riesgo-liquidez-vencimientos",
+    "kind": "relaciona",
+    "note": "La renovación de efectos pospone tres meses el pago de una deuda todavía exigible.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La renovación de efectos pospone tres meses el pago de una deuda todavía exigible.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-017",
+    "from": "idea-f83-valor-tiempo-rescate",
+    "to": "idea-f83-prorroga-no-condonacion",
+    "kind": "relaciona",
+    "note": "Morrel solicita dos meses y recibe tres, ganando margen para reorganizar la tesorería.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel solicita dos meses y recibe tres, ganando margen para reorganizar la tesorería.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c29-018",
+    "from": "idea-f83-promesa-informacion-futura",
+    "to": "idea-f83-promesa-limites",
+    "kind": "relaciona",
+    "note": "Julie acepta de antemano una futura indicación de Simbad; el episodio plantea los límites del compromiso.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 29 · La casa Morrel",
+        "characterRange": [
+          622500,
+          626249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Julie acepta de antemano una futura indicación de Simbad; el episodio plantea los límites del compromiso.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-001",
+    "from": "idea-f83-credito-profecia-autocumplida",
+    "to": "idea-f83-reputacion-pagos-solvencia",
+    "kind": "relaciona",
+    "note": "Los acreedores se niegan a renovar facilidades y el pago puntual no restaura la confianza, agravando la crisis.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los acreedores se niegan a renovar facilidades y el pago puntual no restaura la confianza, agravando la crisis.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-002",
+    "from": "idea-f83-solvencia-liquidez-distincion",
+    "to": "idea-f83-concentracion-vencimientos",
+    "kind": "relaciona",
+    "note": "Morrel satisface vencimientos de julio y agosto, pero no dispone de fondos suficientes para septiembre.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel satisface vencimientos de julio y agosto, pero no dispone de fondos suficientes para septiembre.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-003",
+    "from": "idea-f83-garantia-riesgo-tercero",
+    "to": "idea-f83-nominal-valor-credito",
+    "kind": "relaciona",
+    "note": "Morrel pide a Danglars una garantía; este la rechaza. La relación previa no equivale a un compromiso financiero.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel pide a Danglars una garantía; este la rechaza. La relación previa no equivale a un compromiso financiero.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-004",
+    "from": "idea-f83-gratitud-no-exigible",
+    "to": "idea-f83-gratitud-deuda",
+    "kind": "relaciona",
+    "note": "Danglars, favorecido antes por Morrel, se niega a respaldarlo.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Danglars, favorecido antes por Morrel, se niega a respaldarlo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-005",
+    "from": "idea-f83-riqueza-rumor-verificacion",
+    "to": "idea-f83-testimonio-interesado",
+    "kind": "relaciona",
+    "note": "La posición patrimonial de Danglars se estima por rumores, no mediante estados contables.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La posición patrimonial de Danglars se estima por rumores, no mediante estados contables.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-006",
+    "from": "idea-f83-indicio-consumo-no-origen",
+    "to": "idea-f83-hipotesis-compatibles-evidencia",
+    "kind": "relaciona",
+    "note": "La ropa nueva de Penelon resulta llamativa, pero no identifica por sí sola a quien le ayuda.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La ropa nueva de Penelon resulta llamativa, pero no identifica por sí sola a quien le ayuda.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-007",
+    "from": "idea-f83-patrimonio-liquidez",
+    "to": "idea-f83-solvencia-liquidez-distincion",
+    "kind": "relaciona",
+    "note": "Morrel ha vendido activos y satisfecho pagos sin disponer de liquidez para el siguiente vencimiento.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          626249,
+          634249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel ha vendido activos y satisfecho pagos sin disponer de liquidez para el siguiente vencimiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-008",
+    "from": "idea-f83-brecha-tesoreria",
+    "to": "idea-f83-riesgo-liquidez-vencimientos",
+    "kind": "relaciona",
+    "note": "La estimación de 14.000 francos frente a 287.500 supone un déficit de 273.500; el texto luego redondea la caja a 15.000.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La estimación de 14.000 francos frente a 287.500 supone un déficit de 273.500; el texto luego redondea la caja a 15.000.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-009",
+    "from": "idea-f83-honor-no-solvencia",
+    "to": "idea-f83-coste-estigma-quiebra",
+    "kind": "relaciona",
+    "note": "La desesperación del armador muestra los efectos de identificar su valor personal con la reputación financiera; no valida esa identificación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La desesperación del armador muestra los efectos de identificar su valor personal con la reputación financiera; no valida esa identificación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-010",
+    "from": "idea-f83-signales-crisis-no-prueba",
+    "to": "idea-f83-hipotesis-compatibles-evidencia",
+    "kind": "relaciona",
+    "note": "Los cambios de hábitos y el posible testamento preocupan a la familia; cada indicio aislado es insuficiente.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los cambios de hábitos y el posible testamento preocupan a la familia; cada indicio aislado es insuficiente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-011",
+    "from": "idea-f83-consulta-decision-incertidumbre",
+    "to": "idea-f83-promesa-informacion-futura",
+    "kind": "relaciona",
+    "note": "Julie pide consejo a Emmanuel antes de seguir las instrucciones de una carta inesperada.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Julie pide consejo a Emmanuel antes de seguir las instrucciones de una carta inesperada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-012",
+    "from": "idea-f83-autoridad-confianza-intermediario",
+    "to": "idea-f83-identidad-declarada-verificada",
+    "kind": "relaciona",
+    "note": "El intermediario italiano no está identificado; Julie reconoce la conexión con la promesa anterior.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          634249,
+          642249
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El intermediario italiano no está identificado; Julie reconoce la conexión con la promesa anterior.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-013",
+    "from": "idea-f83-deber-familiar-crisis",
+    "to": "idea-f83-honor-no-solvencia",
+    "kind": "relaciona",
+    "note": "Maximilien y su familia afrontan la desesperación de Morrel; la interpretación distingue deber familiar y una concepción destructiva del honor.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Maximilien y su familia afrontan la desesperación de Morrel; la interpretación distingue deber familiar y una concepción destructiva del honor.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-014",
+    "from": "idea-f83-preferencia-moral-acreedor",
+    "to": "idea-f83-prorroga-no-condonacion",
+    "kind": "relaciona",
+    "note": "Morrel prioriza al acreedor que le concedió tiempo; se distingue su intención personal de cualquier regla legal.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Morrel prioriza al acreedor que le concedió tiempo; se distingue su intención personal de cualquier regla legal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-015",
+    "from": "idea-f83-cancelacion-prueba-documental",
+    "to": "idea-f83-evidencia-documental-triangulacion",
+    "kind": "relaciona",
+    "note": "El pagaré cancelado en el monedero sirve en la ficción como prueba de extinción de la obligación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El pagaré cancelado en el monedero sirve en la ficción como prueba de extinción de la obligación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-016",
+    "from": "idea-f83-rescate-balance-actividad",
+    "to": "idea-f83-cancelacion-prueba-documental",
+    "kind": "relaciona",
+    "note": "La cancelación de la deuda y la restitución de una nave permiten reanudar la actividad, no solo cubrir un vencimiento.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La cancelación de la deuda y la restitución de una nave permiten reanudar la actividad, no solo cubrir un vencimiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-017",
+    "from": "idea-f83-donacion-finalidad",
+    "to": "idea-f83-valor-simbolico-objeto",
+    "kind": "relaciona",
+    "note": "El diamante se destina específicamente a la dote de Julie, no al pago de deuda empresarial.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El diamante se destina específicamente a la dote de Julie, no al pago de deuda empresarial.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-018",
+    "from": "idea-f83-gratitud-anonima",
+    "to": "idea-f83-generosidad-discreta",
+    "kind": "relaciona",
+    "note": "Edmond auxilia a Morrel sin revelar su identidad, en correspondencia con el apoyo recibido años antes.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond auxilia a Morrel sin revelar su identidad, en correspondencia con el apoyo recibido años antes.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-019",
+    "from": "idea-f83-monedero-memoria-moral",
+    "to": "idea-f83-valor-simbolico-objeto",
+    "kind": "relaciona",
+    "note": "La devolución del monedero conecta el auxilio actual con la ayuda previa a los Dantès.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La devolución del monedero conecta el auxilio actual con la ayuda previa a los Dantès.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-020",
+    "from": "idea-f83-justicia-gratitud-asimetria",
+    "to": "idea-f83-proposito-justicia-venganza",
+    "kind": "relaciona",
+    "note": "El benefactor pasa de un acto reparador hacia Morrel a expresar intención de castigar a otros; ello no legitima la justicia privada.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El benefactor pasa de un acto reparador hacia Morrel a expresar intención de castigar a otros; ello no legitima la justicia privada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c30-021",
+    "from": "idea-f83-generosidad-discreta",
+    "to": "idea-f83-gratitud-anonima",
+    "kind": "relaciona",
+    "note": "El benefactor preserva el anonimato durante la reparación económica a la familia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 30 · El 5 de setiembre",
+        "characterRange": [
+          642249,
+          658170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El benefactor preserva el anonimato durante la reparación económica a la familia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-001",
+    "from": "idea-f83-amistad-viaje-informacion",
+    "to": "idea-f83-interes-utilidad-confianza",
+    "kind": "relaciona",
+    "note": "Franz y Albert coordinan su encuentro y recurren a Pastrini para el alojamiento y transporte.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz y Albert coordinan su encuentro y recurren a Pastrini para el alojamiento y transporte.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-002",
+    "from": "idea-f83-intermediacion-servicios-escasos",
+    "to": "idea-f83-amistad-viaje-informacion",
+    "kind": "relaciona",
+    "note": "El hotelero administra el acceso a servicios en el contexto de la afluencia del carnaval.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El hotelero administra el acceso a servicios en el contexto de la afluencia del carnaval.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-003",
+    "from": "idea-f83-contexto-temporal-literario",
+    "to": "idea-f83-testigo-hechos-juicios",
+    "kind": "relaciona",
+    "note": "El viaje de 1838 combina personajes inventados, lugares reales y referencias culturales.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          658170,
+          662170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El viaje de 1838 combina personajes inventados, lugares reales y referencias culturales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-004",
+    "from": "idea-f83-riesgo-peligro-percibido",
+    "to": "idea-f83-miedo-percepcion-amenazas",
+    "kind": "relaciona",
+    "note": "Franz y Gaetano valoran de modo distinto el riesgo marítimo y criminal, a partir de sus experiencias y supuestos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz y Gaetano valoran de modo distinto el riesgo marítimo y criminal, a partir de sus experiencias y supuestos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-005",
+    "from": "idea-f83-cambio-contexto-no-riesgo-cero",
+    "to": "idea-f83-riesgo-peligro-percibido",
+    "kind": "relaciona",
+    "note": "Franz relaciona la conquista de Argel con su confianza en el mar; Gaetano cuestiona esa inferencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz relaciona la conquista de Argel con su confianza en el mar; Gaetano cuestiona esa inferencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-006",
+    "from": "idea-f83-conocimiento-local-vs-general",
+    "to": "idea-f83-testimonio-superviviente-alcance",
+    "kind": "relaciona",
+    "note": "Gaetano aporta relatos de peligro frente a las expectativas de Franz; ambas perspectivas tienen límites probatorios.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Gaetano aporta relatos de peligro frente a las expectativas de Franz; ambas perspectivas tienen límites probatorios.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-007",
+    "from": "idea-f83-analogia-no-afiliacion",
+    "to": "idea-f83-identidad-declarada-verificada",
+    "kind": "relaciona",
+    "note": "La alusión a la masonería describe una analogía de reconocimiento, no una prueba de membresía.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La alusión a la masonería describe una analogía de reconocimiento, no una prueba de membresía.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-008",
+    "from": "idea-f83-relato-indirecto-capacidad",
+    "to": "idea-f83-corroboracion-independencia",
+    "kind": "relaciona",
+    "note": "Los marineros reproducen ejemplos y noticias no necesariamente presenciados por quien los cuenta.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los marineros reproducen ejemplos y noticias no necesariamente presenciados por quien los cuenta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-009",
+    "from": "idea-f83-regulacion-movilidad-incertidumbre",
+    "to": "idea-f83-riesgo-peligro-percibido",
+    "kind": "relaciona",
+    "note": "Gaetano menciona una cuarentena de seis días; se distingue la afirmación literaria de una norma histórica comprobada.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          662170,
+          678170
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Gaetano menciona una cuarentena de seis días; se distingue la afirmación literaria de una norma histórica comprobada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-010",
+    "from": "idea-f83-hospitalidad-condicionada",
+    "to": "idea-f83-delegacion-limites-informacion",
+    "kind": "relaciona",
+    "note": "Simbad recibe a Franz bajo condiciones de privacidad; estas reflejan asimetría de información entre ambos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Simbad recibe a Franz bajo condiciones de privacidad; estas reflejan asimetría de información entre ambos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-011",
+    "from": "idea-f83-riqueza-senal-actividad",
+    "to": "idea-f83-riqueza-supuesta-impunidad",
+    "kind": "relaciona",
+    "note": "Franz encuentra un espacio de lujo y recibe versiones incompatibles sobre las actividades del anfitrión.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz encuentra un espacio de lujo y recibe versiones incompatibles sobre las actividades del anfitrión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-012",
+    "from": "idea-f83-identidad-alias-recursiva",
+    "to": "idea-f83-identidad-declarada-verificada",
+    "kind": "relaciona",
+    "note": "Franz y Simbad emplean nombres literarios en su encuentro; distinguir identidad adoptada y persona.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz y Simbad emplean nombres literarios en su encuentro; distinguir identidad adoptada y persona.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-013",
+    "from": "idea-f83-referencia-cultura-comprension",
+    "to": "idea-f83-contexto-temporal-literario",
+    "kind": "relaciona",
+    "note": "Franz recurre a Molière y la ópera para dar sentido a una visita extraordinaria.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz recurre a Molière y la ópera para dar sentido a una visita extraordinaria.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-014",
+    "from": "idea-f83-inferencia-contradiccion-versiones",
+    "to": "idea-f83-hipotesis-compatibles-evidencia",
+    "kind": "relaciona",
+    "note": "Un marinero atribuye al anfitrión actividades distintas de las sugeridas por otro; el lujo no resuelve la contradicción.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Un marinero atribuye al anfitrión actividades distintas de las sugeridas por otro; el lujo no resuelve la contradicción.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-015",
+    "from": "idea-f83-identidad-declarada-verificada",
+    "to": "idea-f83-identidad-alias-recursiva",
+    "kind": "relaciona",
+    "note": "El encuentro emplea dos alias literarios y no proporciona identificación independiente al visitante.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          678170,
+          695500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El encuentro emplea dos alias literarios y no proporciona identificación independiente al visitante.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-016",
+    "from": "idea-f83-gratitud-dependencia-poder",
+    "to": "idea-f83-gratitud-dependencia",
+    "kind": "relaciona",
+    "note": "La historia que Simbad cuenta sobre Ali combina auxilio y dominio; su versión no basta para valorar el consentimiento de Ali.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La historia que Simbad cuenta sobre Ali combina auxilio y dominio; su versión no basta para valorar el consentimiento de Ali.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-017",
+    "from": "idea-f83-benefactor-relato-interes",
+    "to": "idea-f83-testimonio-interesado",
+    "kind": "relaciona",
+    "note": "Simbad presenta su intervención sobre Ali y sus acciones como filantropía, sin una versión independiente de los afectados.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Simbad presenta su intervención sobre Ali y sus acciones como filantropía, sin una versión independiente de los afectados.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-018",
+    "from": "idea-f83-justicia-privada-sin-recurso",
+    "to": "idea-f83-proposito-justicia-venganza",
+    "kind": "relaciona",
+    "note": "Simbad afirma que administra su propia justicia; se trata de la posición del personaje y no de una legitimación normativa.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Simbad afirma que administra su propia justicia; se trata de la posición del personaje y no de una legitimación normativa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-019",
+    "from": "idea-f83-libertad-movilidad-riqueza",
+    "to": "idea-f83-riqueza-capacidad-accion",
+    "kind": "relaciona",
+    "note": "El anfitrión enumera destinos futuros y exhibe medios materiales, pero ello no demuestra la legitimidad de sus acciones.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El anfitrión enumera destinos futuros y exhibe medios materiales, pero ello no demuestra la legitimidad de sus acciones.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-020",
+    "from": "idea-f83-leyenda-no-evidencia-historica",
+    "to": "idea-f83-contexto-temporal-literario",
+    "kind": "relaciona",
+    "note": "Las alusiones al Viejo de la Montaña y Marco Polo combinan tradición y afirmaciones no contrastadas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las alusiones al Viejo de la Montaña y Marco Polo combinan tradición y afirmaciones no contrastadas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-021",
+    "from": "idea-f83-percepcion-alterada-evidencia",
+    "to": "idea-f83-tiempo-subjetivo",
+    "kind": "relaciona",
+    "note": "La experiencia de Franz incorpora imágenes extraordinarias y sueño; la intensidad subjetiva no verifica su realidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La experiencia de Franz incorpora imágenes extraordinarias y sueño; la intensidad subjetiva no verifica su realidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-022",
+    "from": "idea-f83-sugestion-imagineria",
+    "to": "idea-f83-percepcion-alterada-evidencia",
+    "kind": "relaciona",
+    "note": "Las imágenes oníricas de Franz reutilizan figuras de su repertorio mitológico y literario.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las imágenes oníricas de Franz reutilizan figuras de su repertorio mitológico y literario.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-023",
+    "from": "idea-f83-consentimiento-asimetria-informacion",
+    "to": "idea-f83-hospitalidad-condicionada",
+    "kind": "relaciona",
+    "note": "La propuesta del anfitrión a Franz y la historia de Ali plantean relaciones de poder diferenciadas; no acreditan consentimiento plenamente informado.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La propuesta del anfitrión a Franz y la historia de Ali plantean relaciones de poder diferenciadas; no acreditan consentimiento plenamente informado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-024",
+    "from": "idea-f83-autodescripcion-no-autoridad",
+    "to": "idea-f83-justicia-privada-sin-recurso",
+    "kind": "relaciona",
+    "note": "Simbad se atribuye facultades superiores a las de otros; la autodescripción no aporta una base jurídica.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Simbad se atribuye facultades superiores a las de otros; la autodescripción no aporta una base jurídica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c31-025",
+    "from": "idea-f83-testimonio-interesado",
+    "to": "idea-f83-benefactor-relato-interes",
+    "kind": "relaciona",
+    "note": "La historia de Ali es contada por quien ocupa la posición dominante de la relación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+        "characterRange": [
+          695500,
+          716830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La historia de Ali es contada por quien ocupa la posición dominante de la relación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c32-001",
+    "from": "idea-f83-memoria-contraste-entorno",
+    "to": "idea-f83-percepcion-alterada-evidencia",
+    "kind": "relaciona",
+    "note": "Franz intenta reconciliar lo recordado con su entorno al despertar y pide información a Gaetano.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz intenta reconciliar lo recordado con su entorno al despertar y pide información a Gaetano.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c32-002",
+    "from": "idea-f83-busqueda-negativa-no-refutacion",
+    "to": "idea-f83-evidencia-ausencia",
+    "kind": "relaciona",
+    "note": "Franz no encuentra de nuevo el espacio de la visita; la observación admite explicaciones distintas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz no encuentra de nuevo el espacio de la visita; la observación admite explicaciones distintas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c32-003",
+    "from": "idea-f83-confirmacion-parcial-testimonio",
+    "to": "idea-f83-corroboracion-independencia",
+    "kind": "relaciona",
+    "note": "Gaetano confirma elementos del encuentro y la salida, no la totalidad de la percepción de Franz.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Gaetano confirma elementos del encuentro y la salida, no la totalidad de la percepción de Franz.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c32-004",
+    "from": "idea-f83-destino-intencion-vs-trayectoria",
+    "to": "idea-f83-observacion-inferencia",
+    "kind": "relaciona",
+    "note": "Málaga es el destino comunicado; Franz infiere otra dirección al observar la embarcación, sin comprobar su llegada.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Málaga es el destino comunicado; Franz infiere otra dirección al observar la embarcación, sin comprobar su llegada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c32-005",
+    "from": "idea-f83-corroboracion-independencia",
+    "to": "idea-f83-confirmacion-parcial-testimonio",
+    "kind": "relaciona",
+    "note": "Franz combina recuerdos, búsqueda, observación del yate y declaración de Gaetano, con resultados parciales.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          716830,
+          724830
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz combina recuerdos, búsqueda, observación del yate y declaración de Gaetano, con resultados parciales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c32-006",
+    "from": "idea-f83-escasez-oferta-rigida",
+    "to": "idea-f83-intermediacion-servicios-escasos",
+    "kind": "relaciona",
+    "note": "Pastrini explica que no hay carruajes disponibles durante determinados días del carnaval.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Pastrini explica que no hay carruajes disponibles durante determinados días del carnaval.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c32-007",
+    "from": "idea-f83-informacion-comercial-asimetrica",
+    "to": "idea-f83-intermediacion-servicios-escasos",
+    "kind": "relaciona",
+    "note": "Pastrini informa de disponibilidad y tarifas en Roma; los viajeros deben valorar su credibilidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Pastrini informa de disponibilidad y tarifas en Roma; los viajeros deben valorar su credibilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c32-008",
+    "from": "idea-f83-identidad-descripcion-ambigua",
+    "to": "idea-f83-identidad-declarada-verificada",
+    "kind": "relaciona",
+    "note": "El relato de Pastrini sobre un huésped rico aporta rasgos generales sin identificación suficiente.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 32 · Despertar",
+        "characterRange": [
+          724830,
+          729603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato de Pastrini sobre un huésped rico aporta rasgos generales sin identificación suficiente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-001",
+    "from": "idea-f83-renta-escasez-temporal",
+    "to": "idea-f83-escasez-oferta-rigida",
+    "kind": "relaciona",
+    "note": "El alquiler diario de una ventana al Corso durante el carnaval refleja el valor del acceso a una celebración.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El alquiler diario de una ventana al Corso durante el carnaval refleja el valor del acceso a una celebración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-002",
+    "from": "idea-f83-alternativa-negociacion-precio",
+    "to": "idea-f83-informacion-comercial-asimetrica",
+    "kind": "relaciona",
+    "note": "Franz negocia el precio del carruaje utilizando su conocimiento de otras posibilidades de alquiler.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz negocia el precio del carruaje utilizando su conocimiento de otras posibilidades de alquiler.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-003",
+    "from": "idea-f83-precio-paquete-comparacion",
+    "to": "idea-f83-alternativa-negociacion-precio",
+    "kind": "relaciona",
+    "note": "Franz distingue el precio de tres jornadas respecto a la suma de tarifas inicialmente solicitada.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz distingue el precio de tres jornadas respecto a la suma de tarifas inicialmente solicitada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-004",
+    "from": "idea-f83-adulacion-servicio-incentivo",
+    "to": "idea-f83-interes-utilidad-confianza",
+    "kind": "relaciona",
+    "note": "El cicerone dirige elogios a viajeros a quienes presta servicios; distinguir cortesía e interés.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El cicerone dirige elogios a viajeros a quienes presta servicios; distinguir cortesía e interés.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-005",
+    "from": "idea-f83-visita-estudio-distincion",
+    "to": "idea-f83-contexto-temporal-literario",
+    "kind": "relaciona",
+    "note": "El itinerario romano ofrece ocasiones para distinguir visita turística y estudio histórico de los monumentos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          729603,
+          737603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El itinerario romano ofrece ocasiones para distinguir visita turística y estudio histórico de los monumentos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-006",
+    "from": "idea-f83-advertencia-motivo-no-refutacion",
+    "to": "idea-f83-testimonio-interesado",
+    "kind": "relaciona",
+    "note": "Albert se burla de las advertencias de Pastrini; que el hotelero tenga motivos comerciales no refuta el peligro alegado.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert se burla de las advertencias de Pastrini; que el hotelero tenga motivos comerciales no refuta el peligro alegado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-007",
+    "from": "idea-f83-objeto-corrobora-alcance",
+    "to": "idea-f83-confirmacion-parcial-testimonio",
+    "kind": "relaciona",
+    "note": "Pastrini muestra un reloj Breguet, pero ello no prueba toda la historia sobre su procedencia y Vampa.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Pastrini muestra un reloj Breguet, pero ello no prueba toda la historia sobre su procedencia y Vampa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-008",
+    "from": "idea-f83-fama-historica-comparacion",
+    "to": "idea-f83-contexto-temporal-literario",
+    "kind": "relaciona",
+    "note": "La conversación evoca héroes y gobernantes para caracterizar al bandido; las alusiones son retóricas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La conversación evoca héroes y gobernantes para caracterizar al bandido; las alusiones son retóricas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-009",
+    "from": "idea-f83-narrador-enmarcado-atribucion",
+    "to": "idea-f83-testigo-hechos-juicios",
+    "kind": "relaciona",
+    "note": "La historia de Vampa llega mediante Pastrini; no todas las afirmaciones poseen el mismo grado de corroboración.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La historia de Vampa llega mediante Pastrini; no todas las afirmaciones poseen el mismo grado de corroboración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-010",
+    "from": "idea-f83-escepticismo-prudencia-diferencia",
+    "to": "idea-f83-riesgo-peligro-percibido",
+    "kind": "relaciona",
+    "note": "Albert duda y se burla mientras Franz considera la posibilidad de peligro.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert duda y se burla mientras Franz considera la posibilidad de peligro.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-011",
+    "from": "idea-f83-narracion-anidada",
+    "to": "idea-f83-narrador-enmarcado-atribucion",
+    "kind": "relaciona",
+    "note": "La biografía retrospectiva de Vampa está enmarcada en la conversación con el hotelero.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          737603,
+          746500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La biografía retrospectiva de Vampa está enmarcada en la conversación con el hotelero.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-012",
+    "from": "idea-f83-educacion-capital-humano",
+    "to": "idea-f83-educacion-movilidad-identidad",
+    "kind": "relaciona",
+    "note": "Vampa aprende a leer y escribir con ayuda de docentes, desarrolla talento y posteriormente toma decisiones dañinas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa aprende a leer y escribir con ayuda de docentes, desarrolla talento y posteriormente toma decisiones dañinas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-013",
+    "from": "idea-f83-mentoria-reconocimiento-talento",
+    "to": "idea-f83-mentoria-transformacion",
+    "kind": "relaciona",
+    "note": "El sacerdote y el conde de San-Felice contribuyen a la formación del joven pastor.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El sacerdote y el conde de San-Felice contribuyen a la formación del joven pastor.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-014",
+    "from": "idea-f83-talento-virtud-diferencia",
+    "to": "idea-f83-competencia-demostrada",
+    "kind": "relaciona",
+    "note": "Pastrini atribuye habilidades y capacidades a Vampa, junto con ambiciones y actos violentos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Pastrini atribuye habilidades y capacidades a Vampa, junto con ambiciones y actos violentos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-015",
+    "from": "idea-f83-ambicion-poder-riqueza",
+    "to": "idea-f83-aspiracion-movilidad",
+    "kind": "relaciona",
+    "note": "Vampa y Teresa desean ascenso y bienes; el narrador atribuido diferencia sus motivaciones.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa y Teresa desean ascenso y bienes; el narrador atribuido diferencia sus motivaciones.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-016",
+    "from": "idea-f83-comparacion-estatus-deseo",
+    "to": "idea-f83-expectativa-referencia-riqueza",
+    "kind": "relaciona",
+    "note": "La relación de Teresa con el mundo de los propietarios genera expectativas de estatus.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La relación de Teresa con el mundo de los propietarios genera expectativas de estatus.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-017",
+    "from": "idea-f83-reputacion-coercion",
+    "to": "idea-f83-legitimidad-liderazgo",
+    "kind": "relaciona",
+    "note": "La trayectoria de Cucumetto y de su grupo muestra el contraste entre temor y legitimidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          746500,
+          757603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La trayectoria de Cucumetto y de su grupo muestra el contraste entre temor y legitimidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-018",
+    "from": "idea-f83-coercion-colectiva-no-legitimidad",
+    "to": "idea-f83-costumbre-ley",
+    "kind": "relaciona",
+    "note": "Las reglas de la banda condicionan la conducta y facilitan abusos; se distingue su vigencia interna de su legitimidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las reglas de la banda condicionan la conducta y facilitan abusos; se distingue su vigencia interna de su legitimidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-019",
+    "from": "idea-f83-lealtad-criminal-limites",
+    "to": "idea-f83-coercion-colectiva-no-legitimidad",
+    "kind": "relaciona",
+    "note": "Carlini se enfrenta a las exigencias de la banda en el episodio de Rita; no se justifica la violencia resultante.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Carlini se enfrenta a las exigencias de la banda en el episodio de Rita; no se justifica la violencia resultante.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-020",
+    "from": "idea-f83-honor-violencia-injustificada",
+    "to": "idea-f83-autonomia-afectiva",
+    "kind": "relaciona",
+    "note": "La muerte de Rita a manos de Carlini cuestiona una concepción posesiva del honor.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La muerte de Rita a manos de Carlini cuestiona una concepción posesiva del honor.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-021",
+    "from": "idea-f83-responsabilidad-agresor-grupo",
+    "to": "idea-f83-coercion-colectiva-no-legitimidad",
+    "kind": "relaciona",
+    "note": "El relato atribuye a Cucumetto y otros miembros conductas coercitivas; la norma del grupo no exime de responsabilidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato atribuye a Cucumetto y otros miembros conductas coercitivas; la norma del grupo no exime de responsabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-022",
+    "from": "idea-f83-traicion-cohesion-fragil",
+    "to": "idea-f83-confianza-vulnerada",
+    "kind": "relaciona",
+    "note": "La muerte de Carlini se atribuye a una traición, lo que cuestiona la supuesta solidaridad de la banda.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La muerte de Carlini se atribuye a una traición, lo que cuestiona la supuesta solidaridad de la banda.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-023",
+    "from": "idea-f83-dano-en-cascada",
+    "to": "idea-f83-responsabilidad-agresor-grupo",
+    "kind": "relaciona",
+    "note": "La agresión y muerte de Rita afectan a su padre y a Carlini; el episodio no avala la represalia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          757603,
+          773603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La agresión y muerte de Rita afectan a su padre y a Carlini; el episodio no avala la represalia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-024",
+    "from": "idea-f83-ayuda-no-complicidad-estable",
+    "to": "idea-f83-observacion-inferencia",
+    "kind": "relaciona",
+    "note": "Vampa y Teresa ayudan a Cucumetto; este acto aislado no acredita pertenencia previa a su banda.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa y Teresa ayudan a Cucumetto; este acto aislado no acredita pertenencia previa a su banda.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-025",
+    "from": "idea-f83-incentivo-economico-heterogeneo",
+    "to": "idea-f83-interes-utilidad-confianza",
+    "kind": "relaciona",
+    "note": "Vampa rechaza la recompensa ofrecida por el fugitivo y Teresa manifiesta interés por el oro.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa rechaza la recompensa ofrecida por el fugitivo y Teresa manifiesta interés por el oro.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-026",
+    "from": "idea-f83-lujo-comparacion-celos",
+    "to": "idea-f83-comparacion-estatus-deseo",
+    "kind": "relaciona",
+    "note": "Teresa observa el vestido y las joyas de Carmela en el baile.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Teresa observa el vestido y las joyas de Carmela en el baile.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-027",
+    "from": "idea-f83-aspiracion-no-justifica-medios",
+    "to": "idea-f83-limites-morales-medios",
+    "kind": "relaciona",
+    "note": "La obtención del vestido y el incendio atribuido a Vampa muestran una separación entre fines deseados y medios moralmente admisibles.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La obtención del vestido y el incendio atribuido a Vampa muestran una separación entre fines deseados y medios moralmente admisibles.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-028",
+    "from": "idea-f83-hipotesis-incendio-revision",
+    "to": "idea-f83-hipotesis-discriminantes",
+    "kind": "relaciona",
+    "note": "El relato pasa de una causa accidental del incendio a una confesión atribuida a Vampa; debe conservarse el origen de cada versión.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato pasa de una causa accidental del incendio a una confesión atribuida a Vampa; debe conservarse el origen de cada versión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-029",
+    "from": "idea-f83-regalo-vs-remuneracion",
+    "to": "idea-f83-contraprestacion-no-monetaria",
+    "kind": "relaciona",
+    "note": "Vampa rechaza el pago por orientar al viajero, acepta un regalo y corresponde con una pieza artesanal.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa rechaza el pago por orientar al viajero, acepta un regalo y corresponde con una pieza artesanal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-030",
+    "from": "idea-f83-valor-artesania-disposicion-pago",
+    "to": "idea-f83-valor-artistico-intrinseco",
+    "kind": "relaciona",
+    "note": "Vampa y Simbad valoran de manera distinta la pieza ofrecida como obsequio.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa y Simbad valoran de manera distinta la pieza ofrecida como obsequio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-031",
+    "from": "idea-f83-contraprestacion-no-monetaria",
+    "to": "idea-f83-regalo-vs-remuneracion",
+    "kind": "relaciona",
+    "note": "El intercambio de obsequios no se plantea como compra de la indicación del camino.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          773603,
+          789603
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El intercambio de obsequios no se plantea como compra de la indicación del camino.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-032",
+    "from": "idea-f83-proteccion-no-dominio",
+    "to": "idea-f83-autonomia-afectiva",
+    "kind": "relaciona",
+    "note": "El intento de rapto de Teresa y la respuesta de Vampa se analizan distinguiendo protección, posesión y violencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El intento de rapto de Teresa y la respuesta de Vampa se analizan distinguiendo protección, posesión y violencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-033",
+    "from": "idea-f83-ascenso-violencia-no-legitimidad",
+    "to": "idea-f83-reputacion-coercion",
+    "kind": "relaciona",
+    "note": "Vampa pasa a ser jefe de la banda tras la muerte de Cucumetto, según Pastrini.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa pasa a ser jefe de la banda tras la muerte de Cucumetto, según Pastrini.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-034",
+    "from": "idea-f83-sucesion-institucional-grupo",
+    "to": "idea-f83-ascenso-violencia-no-legitimidad",
+    "kind": "relaciona",
+    "note": "La banda reconoce a Vampa después de la muerte de su jefe anterior; no implica legitimación externa.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La banda reconoce a Vampa después de la muerte de su jefe anterior; no implica legitimación externa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-035",
+    "from": "idea-f83-red-apoyo-atribucion",
+    "to": "idea-f83-narrador-enmarcado-atribucion",
+    "kind": "relaciona",
+    "note": "Pastrini atribuye a Vampa respaldo de distintos grupos, sin aportar comprobación independiente de toda la red.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Pastrini atribuye a Vampa respaldo de distintos grupos, sin aportar comprobación independiente de toda la red.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-036",
+    "from": "idea-f83-cautela-no-cobardia",
+    "to": "idea-f83-escepticismo-prudencia-diferencia",
+    "kind": "relaciona",
+    "note": "Franz elige un recorrido urbano pese a las burlas de Albert; distingue prudencia de imagen social.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz elige un recorrido urbano pese a las burlas de Albert; distingue prudencia de imagen social.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c33-037",
+    "from": "idea-f83-riesgo-consecuencia-decision",
+    "to": "idea-f83-cautela-no-cobardia",
+    "kind": "relaciona",
+    "note": "Franz modifica su elección ante una advertencia no plenamente corroborada porque el perjuicio potencial es relevante.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 33 · Bandidos romanos",
+        "characterRange": [
+          789603,
+          801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz modifica su elección ante una advertencia no plenamente corroborada porque el perjuicio potencial es relevante.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  }
+];
+const enrich=[
+  {
+    "id": "idea-f83-lealtad-coste",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 29 · La casa Morrel",
+      "characterRange": [
+        597791,
+        605791
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Dos empleados permanecen pese al deterioro y el riesgo de no cobrar.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-riesgo-concentracion-empresa",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 29 · La casa Morrel",
+      "characterRange": [
+        605791,
+        613791
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La pérdida de la última nave agrava una concentración de riesgos ya identificada.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-patrimonio-liquidez",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 30 · El 5 de setiembre",
+      "characterRange": [
+        626249,
+        634249
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Morrel ha vendido activos y satisfecho pagos sin disponer de liquidez para el siguiente vencimiento.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-generosidad-discreta",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 30 · El 5 de setiembre",
+      "characterRange": [
+        642249,
+        658170
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El benefactor preserva el anonimato durante la reparación económica a la familia.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-identidad-declarada-verificada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+      "characterRange": [
+        678170,
+        695500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El encuentro emplea dos alias literarios y no proporciona identificación independiente al visitante.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-testimonio-interesado",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 31 · Italia. Simbad el Marino",
+      "characterRange": [
+        695500,
+        716830
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La historia de Ali es contada por quien ocupa la posición dominante de la relación.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-corroboracion-independencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 32 · Despertar",
+      "characterRange": [
+        716830,
+        724830
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Franz combina recuerdos, búsqueda, observación del yate y declaración de Gaetano, con resultados parciales.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-narracion-anidada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 33 · Bandidos romanos",
+      "characterRange": [
+        737603,
+        746500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La biografía retrospectiva de Vampa está enmarcada en la conversación con el hotelero.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-contraprestacion-no-monetaria",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 33 · Bandidos romanos",
+      "characterRange": [
+        773603,
+        789603
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El intercambio de obsequios no se plantea como compra de la indicación del camino.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  }
+];
+const ids=new Map(graph.nodes.map(n=>[n.id,n]));
+if(nodes.some(n=>ids.has(n.id)))throw Error("F83: idea duplicada");
+for(const n of nodes)ids.set(n.id,n);
+if(edges.some(e=>!ids.has(e.from)||!ids.has(e.to))||enrich.some(e=>!ids.has(e.id)))throw Error("F83: extremo inexistente");
+for(const entry of enrich)ids.get(entry.id).evidence.push(entry.evidence);
+graph.nodes.push(...nodes);graph.edges.push(...edges);
+progress.batches.push(...[
+  {
+    "start": 597791,
+    "end": 626249,
+    "sha256": "4eb795dc7c65080086542c0e228a2d308df1677f696b2eb304abccecf9507f1c",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 29 · La casa Morrel completo. Deterioro comercial, vencimientos, naufragio, lealtad, prórroga y promesa de Julie."
+  },
+  {
+    "start": 626249,
+    "end": 658170,
+    "sha256": "6e4722f4c2766f64f0f3a0bcf36a576f23c55d551a3fd1912bd6b74901d07387",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 30 · El 5 de setiembre completo. Retirada de crédito, negativa de Danglars, crisis familiar, cancelación, dote y restitución."
+  },
+  {
+    "start": 658170,
+    "end": 716830,
+    "sha256": "71e91f02ecd2461d3a8bfdec57fba3ab66f71c32eca9dd42ceb1081f75c83296",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 31 · Italia. Simbad el Marino completo. Viaje de Franz, testimonios, Simbad, Ali, alusiones culturales y percepción alterada."
+  },
+  {
+    "start": 716830,
+    "end": 729603,
+    "sha256": "bf9a86f28bfe4c2af90ed577695b7f040f3d6bdcc9fcfe817aa8ea3ead050ee0",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 32 · Despertar completo. Contraste entre memoria y entorno, búsqueda, Roma y escasez de transporte."
+  },
+  {
+    "start": 729603,
+    "end": 801615,
+    "sha256": "9cf3735f63abc147d1dd9ad5622a4055aa4b26fecd117fefe681b2cbca22bac4",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 33 · Bandidos romanos completo. Escasez turística y relato atribuido a Pastrini sobre Vampa, Teresa y Cucumetto; referencias culturales."
+  }
+]);progress.lastRead="2026-12-14";
+})();
