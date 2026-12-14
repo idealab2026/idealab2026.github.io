@@ -14,6 +14,7 @@ var periods=[
 var GEO=["Europa","Asia","África","América","Oceanía","Antártida","Mundial"];
 var continent="Todos",country="Todos",countryLinks=Object.create(null),worldGeo=null,worldShapesBuilt=false,worldPaths=new Map(),countryNames=new Map(),mapYearActive=false,mapYear=1900,mapListLimit=60,YEAR_PX=96,yearAxisLayer=null,yearGridLayers=[],yearWindowKey="";
 var MONTH_START_YEAR=2010,MONTH_PX=56,MONTH_YEAR_PX=12*MONTH_PX;
+var MIN_ZOOM=Math.pow(2,-6),MAX_ZOOM=8;
 var MONTH_LABELS=["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"];
 // Before 2010: 96 px/year. From January 2010: twelve legible months/year.
 // Keep a continuous, strictly monotonic coordinate system for ALL categories.
@@ -945,9 +946,9 @@ function grouped(items,c){
    modernMonths===6?yr+" · S"+(1+Math.floor(month/6)):
    modernMonths===3?yr+" · T"+(1+Math.floor(month/3)):
    MONTH_LABELS[month]+" "+yr;
-  else if(zoom===2)sub=yr+" · S"+(1+Math.floor((y-yr)*2+.00001));
-  else if(zoom===4)sub=yr+" · T"+(1+Math.floor((y-yr)*4+.00001));
-  else if(zoom===8)sub=yr+" · mes "+(1+Math.floor((y-yr)*12+.00001));
+  else if(oldStep===.5)sub=yr+" · S"+(1+Math.floor((y-yr)*2+.00001));
+  else if(oldStep===.25)sub=yr+" · T"+(1+Math.floor((y-yr)*4+.00001));
+  else if(oldStep===1/12)sub=yr+" · mes "+(1+Math.floor((y-yr)*12+.00001));
   rows.push({id:"group-"+key+"-"+zoom,t:a[0].t,y:y,c:c,children:a,groupLabel:monthly?sub:sub||String(yr),count:a.length});
  });
  return rows.sort(function(a,b){return sy(a)-sy(b)});
@@ -1290,8 +1291,20 @@ function drawMiniDensity(){
  });
  miniDensityVersion=source.length;
 }
+function updateZoomReadout(){
+ var v=$("viewport"),label=$("zoom-level");
+ if(!v||!label)return;
+ var z=zoom.toLocaleString("es-ES",{maximumFractionDigits:4});
+ var span=v.clientWidth?Math.max(0,yearAt(v.scrollLeft+v.clientWidth)-yearAt(v.scrollLeft)):0;
+ var n=span>=1?Math.round(span):Math.max(1,Math.round(span*12));
+ var length=span>0?n.toLocaleString("es-ES")+" "+(span>=1?(n===1?"año":"años"):(n===1?"mes":"meses")):"";
+ label.textContent="Zoom ×"+z+(length?" · "+length:"");
+ var slider=$("zoom-range");
+ if(slider)slider.setAttribute("aria-valuetext","Zoom ×"+z+(length?", "+length+" visibles":""));
+}
 function updateMinimap(){
  if(viewMode!=="timeline")return;
+ updateZoomReadout();
  var view=$("viewport"),track=$("history-minimap-track");
  if(!track||!view)return;
  if(miniDensityVersion!==base.length+custom.length)drawMiniDensity();
@@ -1345,9 +1358,14 @@ function initMinimap(){
  updateMinimap();
 }
 
+// Integer 1/2/5 steps keep the ruler readable even at overview zoom.
+function rulerYearStep(pixelsPerYear,minGap){
+ var n=Math.max(1,minGap/pixelsPerYear),p=Math.pow(10,Math.floor(Math.log10(n)));
+ return [1,2,5,10].map(function(v){return v*p}).find(function(v){return v>=n})||10*p;
+}
 function updateAnnualHeader(){
  if(viewMode!=="timeline"||!yearAxisLayer)return;
- var viewport=$("viewport"),pad=MONTH_YEAR_PX*zoom*2;
+ var viewport=$("viewport"),pad=Math.max(180,MONTH_YEAR_PX*zoom*2);
  var left=Math.max(axisX(-3000),viewport.scrollLeft-pad);
  var right=Math.min(axisX(2031),viewport.scrollLeft+(viewport.clientWidth||1400)+pad);
  if(right<left){
@@ -1365,14 +1383,14 @@ function updateAnnualHeader(){
  // Month labels and lane dividers use identical axisX coordinates; never
  // create a repeated CSS gradient that can drift from fractional event dates.
  var ticks=[],positions=[];
- // At ×0.125 years before 2010 are only 12px wide: label 1/10 years.
- // Modern years have 84px even at the smallest zoom, so each year stays visible.
- var yearLabelEvery=zoom<=.125?10:zoom<=.25?5:zoom<=.5?2:1;
- var monthLabelEvery=zoom<=.125?6:zoom<=.25?3:zoom<=.5?2:1;
+ var yearLabelEvery=rulerYearStep(YEAR_PX*zoom,88);
+ var modernYearLabelEvery=rulerYearStep(MONTH_YEAR_PX*zoom,48);
+ var monthLabelEvery=modernYearLabelEvery===1?
+  [1,2,3,6,12].find(function(n){return n*MONTH_PX*zoom>=36}):null;
  for(var year=first;year<=last;year++){
   var x=axisX(year),milestone=year%100===0,decade=year%10===0;
   var monthly=year>=MONTH_START_YEAR&&year<2031;
-  var labelYear=monthly||year%yearLabelEvery===0;
+  var labelYear=year>=MONTH_START_YEAR?year%modernYearLabelEvery===0:year%yearLabelEvery===0;
   if(labelYear){
    var tick=el("div",null,"tick year-tick"+(decade?" year-decade":"")+
     (milestone?" year-century":"")+(monthly?" monthly-year-tick":""));
@@ -1382,7 +1400,7 @@ function updateAnnualHeader(){
   }
   // Keep the underlying annual/monthly coordinates exact at every zoom.
   if(labelYear)positions.push({x:x,decade:decade,century:milestone,month:false});
-  if(!monthly)continue;
+  if(!monthly||!monthLabelEvery)continue;
   for(var month=0;month<12;month++){
    var monthX=axisX(year+month/12);
    if(month%monthLabelEvery===0){
@@ -1391,7 +1409,7 @@ function updateAnnualHeader(){
     monthTick.append(el("span",MONTH_LABELS[month]));
     ticks.push(monthTick);
    }
-   if(month>0)positions.push({x:monthX,decade:false,century:false,month:true});
+   if(month>0&&month%monthLabelEvery===0)positions.push({x:monthX,decade:false,century:false,month:true});
   }
  }
  yearAxisLayer.replaceChildren(...ticks);
@@ -1419,8 +1437,9 @@ function render(){
  if(viewMode==="atlas"){window.dispatchEvent(new Event("historia:render"));return;}
  var can=$("canvas");can.replaceChildren();
  $("period-name").textContent="Historia universal · eje continuo · "+yearText(periods[0].a)+" — "+yearText(2026);
- $("zoom-level").textContent="Zoom ×"+String(zoom).replace(".",",");
- $("zoom-out").disabled=zoom<=.125;$("zoom-in").disabled=zoom>=8;
+ var slider=$("zoom-range");
+ if(slider)slider.value=String(Math.log2(zoom));
+ $("zoom-out").disabled=zoom<=MIN_ZOOM;$("zoom-in").disabled=zoom>=MAX_ZOOM;
  var width=canvasWidth();can.style.width=width+"px";
  var regions=el("div",null,"era-strip"),axis=el("div",null,"ticks");
  periods.forEach(function(p){
@@ -1507,8 +1526,12 @@ function jumpToYear(year){
  window.dispatchEvent(new CustomEvent("historia:year",{detail:{year:year}}));
 }
 function setZoom(next){
- var v=$("viewport"),y=yearAt(v.scrollLeft+v.clientWidth/2);
- zoom=Math.max(.125,Math.min(8,next));render();jumpToYear(y);
+ if(!Number.isFinite(next))return;
+ var target=Math.max(MIN_ZOOM,Math.min(MAX_ZOOM,next));
+ if(target===zoom)return;
+ var v=$("viewport"),y=yearAt(v.scrollLeft+v.clientWidth/2),top=v.scrollTop;
+ zoom=target;render();jumpToYear(y);
+ v.scrollTop=top;
 }
 function init(){
  periodUI();categoryUI();initMinimap();initCountryControls();
@@ -1572,6 +1595,10 @@ function init(){
  $("tab-atlas").addEventListener("click",function(){setView("atlas")});
  $("zoom-in").addEventListener("click",function(){setZoom(zoom*2)});
  $("zoom-out").addEventListener("click",function(){setZoom(zoom/2)});
+ var zoomRange=$("zoom-range");
+ if(zoomRange)zoomRange.addEventListener("input",function(){
+  setZoom(Math.pow(2,Number(zoomRange.value)));
+ });
  $("jump-present").addEventListener("click",function(){jumpToYear(2000)});
  function jumpFromInput(){
   var value=$("jump-year").value,year=Number(value);
