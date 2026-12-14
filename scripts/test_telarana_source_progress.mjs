@@ -17,7 +17,28 @@ assert(f92.tracking.docTranscriptionUrl===null&&f92.tracking.timecodedTranscript
 const f93=rows.find(e=>e.order===93),review93=feed.inReview.find(e=>e.order===93);
 assert(f93&&review93&&f93.videoId==='231fdeXwCus'&&f93.tracking.docTranscriptionCreated&&f93.tracking.transcriptContentImported);
 assert(f93.tracking.docTranscriptionUrl===null&&f93.tracking.timecodedTranscriptSegments===711&&!f93.tracking.timecodedTranscriptAudioVerified);
-assert(f93.canonicalDriveReview.readbackVerified&&f93.canonicalDriveReview.totalUnits===711&&f93.canonicalDriveReview.batches.length===0);
+const canonical93=f93.canonicalDriveReview, audit93=f93.analysisCoverage.strictAudit;
+assert(canonical93.readbackVerified&&canonical93.totalUnits===711&&canonical93.unit==="caption_segments");
+assert(canonical93.batches.length>0,"F93 debe incluir los lotes efectivamente auditados");
+let end93=0;
+for(const batch of canonical93.batches){
+ assert.equal(batch.start,end93,"F93: lotes discontinuos o solapados");
+ assert(Number.isInteger(batch.end)&&batch.end>batch.start&&batch.end<=711);
+ assert(/^[a-f0-9]{64}$/.test(batch.sha256),"F93: falta huella de lote");
+ end93=batch.end;
+}
+assert.equal(end93,711,"F93: cobertura canónica incompleta");
+assert.deepEqual(audit93.reviewedRanges,canonical93.batches.map(b=>[b.start,b.end]));
+assert.equal(audit93.reviewedSegments,711);
+assert.equal(audit93.textCoverage,100);
+assert.equal(f93.analysisCoverage.percent,100);
+assert.equal(audit93.sha256,canonical93.sha256);
+assert.equal(audit93.audioVerified,false);
+assert.equal(audit93.strictComplete,false);
+assert.equal(f93.tracking.complete,false,"No confundir cobertura de texto con cierre editorial");
+assert.equal(review93.reviewComplete,false);
+assert(page.includes("fuente-93-espinosa-monteros.js"),"Falta módulo público F93");
+assert(workflow.includes("cp la-telarana/fuente-93-espinosa-monteros.js"),"Falta F93 en la distribución pública");
 const orders=new Set(rows.map(e=>e.order));
 assert.equal(orders.size,84,"Numeración duplicada");
 const reviewed=new Set(feed.reviewed.map(e=>e.order));
