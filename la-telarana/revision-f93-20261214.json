@@ -16,7 +16,7 @@
     "transcriptTimestampedSegments": 711,
     "transcriptLastTimestamp": "01:30:23",
     "transcriptAudioMatched": false,
-    "methodologicalNote": "711 segmentos canónicos auditados en seis lotes; huella del documento e ingestión coinciden. Audio, voces, contraste exhaustivo y QA integral pendientes.",
+    "methodologicalNote": "711 segmentos canónicos auditados en seis lotes; huella del documento e ingestión coinciden. Audio, voces, contraste exhaustivo y QA integral pendientes. Revisión específica de Zapatero: seis pasajes localizados (la introducción repite parte de la entrevista).",
     "editorialQA": {
       "status": "parcial",
       "date": "2026-12-14",
@@ -154,6 +154,22 @@
           "sources": []
         },
         {
+          "id": "f93-c-zapatero-eeuu",
+          "title": "Política exterior de Zapatero hacia Estados Unidos",
+          "timeSec": 1702,
+          "status": "declaracion-atribuida",
+          "finding": "Espinosa de los Monteros critica la política del Gobierno de Zapatero hacia Estados Unidos: considera que esa etapa deterioró la relación bilateral y que España debería recuperar un entendimiento favorable a sus intereses. Es una valoración política atribuida al entrevistado, no una medición independiente de la relación.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-zapatero-diplomacia",
+          "title": "Balance de las relaciones hispanoestadounidenses",
+          "timeSec": 1756,
+          "status": "declaracion-atribuida",
+          "finding": "El entrevistado contrapone la etapa de José María Aznar a las de Zapatero, Rajoy y Sánchez. Atribuye a Zapatero un deterioro de la relación con Estados Unidos, considera insuficiente la recuperación durante Rajoy y critica nuevamente a Sánchez. El juicio comparativo es una opinión; no acredita hechos diplomáticos concretos ni su causalidad.",
+          "sources": []
+        },
+        {
           "id": "f93-c-marruecos",
           "title": "Marruecos, Ceuta y Sáhara",
           "timeSec": 1787,
@@ -229,6 +245,14 @@
           "timeSec": 2472,
           "status": "declaracion-atribuida",
           "finding": "Reducirlas a guerras civiles es simplificador; distinguir conflictos internos, locales e internacionales.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-zapatero-responsabilidad-politica",
+          "title": "Responsabilidad de gobiernos y electorado",
+          "timeSec": 2534,
+          "status": "declaracion-atribuida",
+          "finding": "Al rechazar la idea de que los problemas de España se expliquen principalmente por potencias extranjeras, el entrevistado critica a los gobiernos socialistas de las dos últimas décadas y sostiene que Zapatero y Sánchez fueron elegidos por los españoles. Atribuye responsabilidad política también al electorado. La introducción del vídeo repite parte de esta intervención hacia 00:43.",
           "sources": []
         },
         {
@@ -378,6 +402,14 @@
           ]
         },
         {
+          "id": "f93-c-zapatero-garona",
+          "title": "Garoña: distinción entre gobiernos",
+          "timeSec": 4147,
+          "status": "declaracion-atribuida",
+          "finding": "Espinosa de los Monteros afirma que el cierre de Garoña no correspondió a Zapatero ni a Sánchez, sino al Gobierno de Rajoy, al que critica por no renovar la explotación. Se registra esta distinción expresada por el invitado; las causas del cese y de la denegación de renovación requieren el contraste administrativo de Garoña.",
+          "sources": []
+        },
+        {
           "id": "f93-c-energia",
           "title": "Almacenamiento y SMR",
           "timeSec": 4163,
@@ -479,13 +511,21 @@
         },
         {
           "id": "f93-c-baby",
-          "title": "Cheque bebé",
+          "title": "Cheque bebé: crítica y propuesta de inversión",
           "timeSec": 5203,
           "status": "contraste-documental-del-contexto",
-          "finding": "Ley 35/2007: 2.500 euros, no 3.000.",
+          "finding": "El invitado recuerda el cheque bebé del Gobierno de Zapatero y critica que se destinara al consumo en lugar de capitalizarlo a largo plazo para los niños. Cita una cuantía de 3.000 euros hacia 2006-2007; la Ley 35/2007 estableció 2.500 euros. El efecto de la alternativa de inversión es hipotético y depende de rentabilidad, inflación y costes.",
           "sources": [
             "https://www.boe.es/eli/es/l/2007/11/15/35"
           ]
+        },
+        {
+          "id": "f93-c-zapatero-plan-e",
+          "title": "Crítica al Plan E y al cheque bebé",
+          "timeSec": 5257,
+          "status": "declaracion-atribuida",
+          "finding": "En el cierre de la discusión sobre capitalización a largo plazo, el entrevistado considera que España desaprovechó recursos con el Plan E y el cheque bebé. Es su valoración de esas políticas públicas; no demuestra que todo el gasto fuera improductivo ni cuantifica su impacto.",
+          "sources": []
         },
         {
           "id": "f93-c-papel",
@@ -584,7 +624,7 @@
     "entities": 52,
     "relations": 64,
     "biographies": 0,
-    "statements": 57,
+    "statements": 62,
     "independentChecks": 13,
     "verifiedTimelineEvents": 11,
     "captionSegments": 711
@@ -1147,5 +1187,5 @@
     "study-f81-mocion-censura-2018",
     "study-f30-invasion-2022"
   ],
-  "editorialLimits": "Análisis y contraste selectivo; audio y QA integral pendientes. Revisar identidad de ASML/TSMC y deduplicación global de entidades e ideas antes de publicar. Se reutilizan siete identificadores existentes cuando es posible; la deduplicación completa depende de las pruebas de carga. Revisión de las once descripciones cronológicas para explicar el contexto y el alcance de sus fuentes independientes."
+  "editorialLimits": "Análisis y contraste selectivo; audio y QA integral pendientes. Revisar identidad de ASML/TSMC y deduplicación global de entidades e ideas antes de publicar. Se reutilizan siete identificadores existentes cuando es posible; la deduplicación completa depende de las pruebas de carga. Revisión de las once descripciones cronológicas para explicar el contexto y el alcance de sus fuentes independientes. Revisión focalizada de Zapatero y recuperación de seis declaraciones con anclas textuales; no implica QA exhaustiva del resto de entidades."
 }

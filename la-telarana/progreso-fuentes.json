@@ -11899,7 +11899,7 @@
         "Iván Espinosa de los Monteros"
       ],
       "lastUpdated": "2026-12-14",
-      "qualityNotes": "711/711 segmentos, seis lotes con huella. Contraste selectivo; pendientes cotejo de audio, voces, identidades contextuales, estadísticas no contrastadas y QA integral. No equivale a verificación factual exhaustiva.",
+      "qualityNotes": "711/711 segmentos, seis lotes con huella. Contraste selectivo; pendientes cotejo de audio, voces, identidades contextuales, estadísticas no contrastadas y QA integral. No equivale a verificación factual exhaustiva. Segunda extracción focalizada: seis intervenciones sobre Zapatero; audio pendiente.",
       "sourcePrimaryModule": "la-telarana/fuente-93-espinosa-monteros.js",
       "sourceNodesDocumented": 52,
       "sourceRelationsDocumented": 64,
@@ -33623,7 +33623,7 @@
             "entities": 52,
             "relations": 64,
             "biographies": 0,
-            "statements": 57,
+            "statements": 62,
             "independentChecks": 13,
             "verifiedTimelineEvents": 11,
             "captionSegments": 711

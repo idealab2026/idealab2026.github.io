@@ -321,3 +321,59 @@ assert.equal(inline.length,1,"Script inline principal único");
 new vm.Script(inline[0],{filename:"la-telarana/index.html",timeout:5000});
 console.log("OK: 84 fuentes, selección múltiple/ninguna/todas, provenance de nodos fusionados, no relaciones ajenas, cierre de ficha y sintaxis JS.");
 
+
+/* El cuaderno de investigación debe respetar el mismo filtro que el orbe.
+   Regresión concreta: Zapatero, F93 seleccionada, con informes antiguos de F09/F24. */
+const f93Context={window:{}};
+vm.runInNewContext(fs.readFileSync("la-telarana/fuente-93-espinosa-monteros.js","utf8"),f93Context);
+const review93=f93Context.window.IDEA_TELARANA_F93_REVIEW;
+const zap93=review93.nodes.find(n=>n.id==="on-jose-luis-rodriguez-zapatero");
+assert.equal(zap93.podcastNotes.length,6);
+assert.deepEqual(Array.from(zap93.podcastNotes,n=>n.timeSec),[1702,1756,2534,4147,5203,5257]);
+assert(zap93.podcastNotes.every(n=>n.audioVerified===false&&n.transcriptVerified&&n.transcriptSource.includes("231fdeXwCus")));
+const scopedTrack=mod.createTracker(catalog);
+scopedTrack.register("f93","Fuente 93",review93,[],[],review93.nodes,review93.edges);
+const otherNotes=[
+ {episodeId:"idealab-f24-ejemplo",title:"Nota anterior F24",text:"Nota antigua",source:"https://example.org/otra"},
+ {episodeId:"idealab-f09-ejemplo",title:"Nota anterior F09",text:"Otra nota antigua",source:"https://example.org/otra"}
+];
+const mergedZap={...zap93,podcastNotes:[...otherNotes,...zap93.podcastNotes],archiveNote:"Archivo histórico fuera de selección"};
+assert.equal(scopedTrack.filterEvidence(mergedZap.podcastNotes,new Set(["f93"])).length,6);
+assert.equal(scopedTrack.filterEvidence(mergedZap.podcastNotes,new Set(["f24","f93"])).length,7);
+assert.equal(scopedTrack.filterEvidence(mergedZap.podcastNotes,null).length,8);
+assert.equal(scopedTrack.filterEvidence(mergedZap.podcastNotes,new Set()).length,0);
+assert.equal(scopedTrack.evidenceSourceKey({episodeId:"idealab-f93-aladetres",source:"https://www.boe.es/eli/es/l/2007/11/15/35"}),"f93");
+assert.equal(scopedTrack.evidenceSourceKey({source:"https://www.youtube.com/watch?v=ZZZZZZZZZZZ"}),null);
+let selectedScope=new Set(["f93"]);
+const reports={sources:{"24":[{statement:"Informe antiguo F24"}],"09":[{statement:"Informe antiguo F09"}]}};
+const inspectorContext={
+ window:{IDEA_TELARANA_PERSON_SOURCE_REPORTS:{sourceLabels:{"24":"Otra fuente 24","09":"Otra fuente 9"},sourceUrls:{"24":"https://example.org/24","09":"https://example.org/09"},sourceIds:{"24":"idealab-f24-ejemplo","09":"idealab-f09-ejemplo"}}},
+ sourceTracker:scopedTrack,sourceControls:{keys:()=>selectedScope},personReport:()=>reports,
+ N:(tag,txt,cls)=>{let e=new Elem(tag);e.className=cls||"";e.textContent=txt||"";return e},
+ youtubeTimeLabel:s=>String(s),podcastSourceLink:(parent,url,title)=>{let a=new Elem("a");a.href=url;a.textContent=title;parent.append(a)}
+};
+const inspectorStart=html.indexOf("function activeEvidenceSources(){");
+const inspectorEnd=html.indexOf("function relationStatusLabel(edge){",inspectorStart);
+assert(inspectorStart>=0&&inspectorEnd>inspectorStart);
+vm.runInNewContext(html.slice(inspectorStart,inspectorEnd),inspectorContext);
+function walk(el){return [el,...el.children.flatMap(walk)]}
+let panel93=new Elem();
+inspectorContext.showPersonResearch(panel93,mergedZap);
+let visible93=walk(panel93);
+assert.equal(visible93.filter(x=>x.className==="podcast-entry").length,6);
+assert(visible93.some(x=>x.textContent.includes("F93 · Aladetres")));
+assert(!visible93.some(x=>/Informe antiguo|Archivo histórico|Nota antigua|Otra nota antigua/.test(x.textContent)));
+assert(visible93.some(x=>x.href?.includes("231fdeXwCus&t=5203s")),"El cheque bebé debe enlazar el minuto original además del BOE");
+assert(visible93.some(x=>x.href==="https://www.boe.es/eli/es/l/2007/11/15/35"));
+selectedScope=new Set(["f24"]);panel93=new Elem();inspectorContext.showPersonResearch(panel93,mergedZap);
+assert(walk(panel93).some(x=>x.textContent==="Informe antiguo F24"));
+assert(!walk(panel93).some(x=>x.textContent.includes("Cheque bebé")));
+selectedScope=new Set(["f93","f24"]);panel93=new Elem();inspectorContext.showPersonResearch(panel93,mergedZap);
+assert(walk(panel93).some(x=>x.textContent==="Informe antiguo F24"));
+assert(walk(panel93).some(x=>x.textContent.includes("Cheque bebé")));
+assert(!walk(panel93).some(x=>x.textContent==="Informe antiguo F09"));
+selectedScope=new Set(["f22"]);panel93=new Elem();inspectorContext.showPersonResearch(panel93,mergedZap);
+assert(walk(panel93).some(x=>x.textContent.includes("No hay declaraciones específicas")));
+assert(!walk(panel93).some(x=>x.className==="podcast-entry"));
+assert(html.includes("if(selection)inspect(); // Recalcular cuaderno"));
+console.log("OK: cuaderno por fuentes seleccionadas, seis pasajes Zapatero F93, minuto original y contraste separado.");

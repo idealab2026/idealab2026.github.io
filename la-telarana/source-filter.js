@@ -49,7 +49,38 @@ function createTracker(sourceCatalog,bibliography){
    type:String(s.type||"Tipo por determinar"),creator:s.creator||null,
    participants:Array.isArray(s.participants)?s.participants.filter(function(p){return typeof p==="string"&&p.trim()}):[]}});
  publicSources=publicSources.concat(bibliography||[]);
- var membership=new Map(),labels=new Map(),sourceMeta=new Map(),graphNodes=new Map();
+ var membership=new Map(),labels=new Map(),sourceMeta=new Map(),graphNodes=new Map(),episodeKeys=new Map();
+ function evidenceSourceKey(item){
+  if(!item||typeof item!=="object")return null;
+  var id=String(item.episodeId||""),explicit=Number(item.sourceOrder);
+  if(Number.isInteger(explicit)&&explicit>0&&publicSources.some(function(s){return s.id==="f"+explicit}))return "f"+explicit;
+  if(episodeKeys.has(id))return episodeKeys.get(id);
+  var m=id.match(/^idealab-f(\d+)(?:-|$)/i);
+  if(m&&publicSources.some(function(s){return s.id==="f"+Number(m[1])}))return "f"+Number(m[1]);
+  if(id&&publicSources.some(function(s){return s.id===id}))return id;
+  var link=String(item.transcriptSource||item.source||"");
+  if(!link)return null;
+  // Los identificadores de vídeo deben coincidir: compartir /watch no identifica una fuente.
+  var video=function(v){return String(v||"").match(/(?:youtube\.com\/watch\?(?:[^#]*&)?v=|youtu\.be\/)([A-Za-z0-9_-]{11})/i)};
+  var v=video(link);
+  var matches=publicSources.filter(function(s){
+   if(s.duplicateOf||!s.sourceUrl)return false;
+   var w=video(s.sourceUrl);
+   if(v||w)return Boolean(v&&w&&v[1]===w[1]);
+   return sourceLink(link)&&sourceLink(link)===sourceLink(s.sourceUrl);
+  });
+  return matches.length===1?matches[0].id:null;
+ }
+ function filterEvidence(items,selected){
+  var rows=Array.isArray(items)?items:[];
+  if(selected===null||selected===undefined)return rows.slice();
+  return rows.filter(function(item){var key=evidenceSourceKey(item);return key!==null&&selected.has(key)});
+ }
+ function evidenceLabel(item){
+  var key=evidenceSourceKey(item),s=publicSources.find(function(row){return row.id===key});
+  if(s)return s.order?"F"+String(s.order).padStart(2,"0")+" · "+(s.creator||s.title):s.title;
+  return key&&labels.get(key)||"";
+ }
  function section(key){
   if(!membership.has(key))membership.set(key,{nodes:new Set(),edges:new Set(),claims:new Set(),references:new Set()});
   return membership.get(key);
@@ -57,6 +88,12 @@ function createTracker(sourceCatalog,bibliography){
  function register(key,label,raw,beforeNodeIds,beforeEdgeIds,afterNodes,afterEdges){
   if(!key)return;
   var part=section(key);if(label)labels.set(key,label);
+  // Registrar identidad del episodio, no la mera pertenencia de una entidad a la fuente.
+  if(raw&&raw.metadata){
+   [raw.metadata.id,raw.metadata.episodeId].forEach(function(id){
+    if(typeof id==="string"&&id.trim()&&!episodeKeys.has(id))episodeKeys.set(id,key);
+   });
+  }
   var config=publicSources.find(function(s){return s.id===key});
   if(config&&raw){
    function collect(item){
@@ -158,7 +195,7 @@ function createTracker(sourceCatalog,bibliography){
   activeEdges.forEach(function(e){ids.add(e.a);ids.add(e.b)});
   return {nodes:(nodes||[]).filter(function(n){return ids.has(n.id)}),edges:activeEdges};
  }
- return {register:register,entries:entries,filter:filter,sourceForModule:sourceForModule};
+ return {register:register,entries:entries,filter:filter,sourceForModule:sourceForModule,evidenceSourceKey:evidenceSourceKey,filterEvidence:filterEvidence,evidenceLabel:evidenceLabel};
 }
 function mount(opts){
  var engine=opts.engine,button=opts.button,panel=opts.panel,search=opts.search,

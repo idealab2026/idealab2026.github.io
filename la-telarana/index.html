@@ -779,7 +779,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./layout-seed-v2.js?v=20261109-1"></script>
 <script src="./entity-theme-review.js?v=20261214-f93"></script>
 <script src="./graph-3d.js?v=20261213-integridad"></script>
-<script src="./source-filter.js?v=20261214-f84-audit"></script>
+<script src="./source-filter.js?v=20261214-inspector-scope"></script>
 <script src="./local-relations-2d.js?v=20261208-tipos15"></script>
 <script src="./fuente-76-mario-opazo.js?v=20261206-f76-temas1"></script>
 <script src="./fuente-77-frattini-sabat.js?v=20261207-f77-2"></script>
@@ -789,8 +789,8 @@ body.graph-expanded{overflow:hidden}
 <script src="./marcial-dorado-contexto-20261208.js?v=20261208-1"></script>
 <script src="./fuente-81-sanchez-jordi.js?v=20261208-electoral-f81"></script>
 <script src="./fuente-82-colau-jordi.js?v=20261208-electoral-f82"></script>
-<script src="./fuente-93-espinosa-monteros.js?v=20261214-f93"></script>
-<script src="./source-catalog-public.js?v=20261214-f93-review"></script>
+<script src="./fuente-93-espinosa-monteros.js?v=20261214-zapatero"></script>
+<script src="./source-catalog-public.js?v=20261214-f93-notas"></script>
 <script src="./source-directory.js?v=20261214-f84-audit"></script>
 <script src="./biblioteca-capitulos.js?v=20261214-f84-audit"></script>
 <script src="./fuentes-biblioteca.js?v=20261214-f84-audit"></script>
@@ -815,6 +815,12 @@ function sanitizePodcastNotes(value){
    source:String(n.source||"").slice(0,600),status:String(n.status||"relato").slice(0,80),
    text:String(n.text||"").slice(0,2500)
   };
+  // Conservar el enlace del pasaje incluso si source apunta a un contraste externo.
+  if(Number.isInteger(n.sourceOrder)&&n.sourceOrder>0&&n.sourceOrder<=999)out.sourceOrder=n.sourceOrder;
+  if(typeof n.transcriptSource==="string"&&/^https:\/\/(?:www\.|m\.)?(?:youtube\.com|youtu\.be)\//i.test(n.transcriptSource))
+   out.transcriptSource=n.transcriptSource.slice(0,600);
+  if(n.transcriptLocator&&n.transcriptLocator.unit==="caption_segments"&&Number.isInteger(n.transcriptLocator.segmentIndex)&&n.transcriptLocator.segmentIndex>=0&&typeof n.transcriptLocator.timecode==="string")
+   out.transcriptLocator={unit:"caption_segments",segmentIndex:n.transcriptLocator.segmentIndex,timecode:n.transcriptLocator.timecode.slice(0,20),indexBasis:"zero_based"};
   // La procedencia de la transcripción y el cotejo NO se deben perder al fusionar fuentes.
   if(typeof n.transcriptSearch==="string"&&n.transcriptSearch.trim())out.transcriptSearch=n.transcriptSearch.slice(0,220);
   if(Number.isSafeInteger(n.transcriptCharOffset)&&n.transcriptCharOffset>=0)out.transcriptCharOffset=n.transcriptCharOffset;
@@ -838,7 +844,7 @@ function appendPodcastNotes(target,entries){
   if(prior){
    // Una segunda revisión puede aportar un localizador sin duplicar la declaración.
    for(var k of ["transcriptSearch","transcriptCharOffset","audioVerified","minuteVerified",
-                  "transcriptVerified","temporalStatus","speaker","excerpt"]){
+                  "transcriptVerified","temporalStatus","speaker","excerpt","sourceOrder","transcriptSource","transcriptLocator"]){
     if((prior[k]===undefined||prior[k]===null||prior[k]==="")&&n[k]!==undefined)prior[k]=n[k];
    }
    return;
@@ -1544,12 +1550,43 @@ function showPersonBiography(panel,node){
   note.remove();
  });
 }
+// El alcance del cuaderno coincide con el selector de fuentes. La biografía general se mantiene aparte.
+function activeEvidenceSources(){
+ return typeof sourceControls!=="undefined"&&sourceControls?sourceControls.keys():null;
+}
+function scopedEvidence(items){
+ var rows=Array.isArray(items)?items:[];
+ var keys=activeEvidenceSources();
+ if(keys===null)return rows;
+ return typeof sourceTracker!=="undefined"&&sourceTracker&&sourceTracker.filterEvidence?sourceTracker.filterEvidence(rows,keys):[];
+}
+function sourceEvidenceLabel(item){
+ return typeof sourceTracker!=="undefined"&&sourceTracker&&sourceTracker.evidenceLabel?sourceTracker.evidenceLabel(item):"";
+}
+function scopedRelationRecords(edge){
+ var records=Array.isArray(edge.relationEvidence)&&edge.relationEvidence.length?edge.relationEvidence:[edge];
+ return scopedEvidence(records);
+}
+function displayRelationForScope(edge){
+ if(activeEvidenceSources()===null)return edge;
+ var records=scopedRelationRecords(edge),record=records[0];
+ return Object.assign({},edge,record||{type:"Referencia en las fuentes seleccionadas",note:"",source:"",claimStatus:"",confidence:"hipotesis"},{
+  id:edge.id,a:edge.a,b:edge.b,podcastNotes:scopedEvidence(edge.podcastNotes),relationEvidence:records,
+  relatedTypes:Array.from(new Set(records.slice(1).map(function(r){return r.type}).filter(Boolean)))
+ });
+}
 function showPersonResearch(panel,node){
  var report=typeof personReport==='function'?personReport(node):null,section=N("section",null,"research-section");
  section.append(N("h3","Declaraciones y menciones en las fuentes"));
+ var scope=activeEvidenceSources(),filtered=scope!==null,notes=scopedEvidence(node.podcastNotes);
+ if(filtered){
+  section.append(N("p","Solo declaraciones y menciones de las fuentes seleccionadas.","source-hint"));
+  if(notes.length)showPodcastNotes(section,notes,"Qué dicen las fuentes seleccionadas");
+ }
+ var visibleOrders=report&&report.sources?Object.keys(report.sources).filter(function(order){return !filtered||scope.has("f"+Number(order))}):[];
  if(report&&report.sources){
   var library=window.IDEA_TELARANA_PERSON_SOURCE_REPORTS;
-  Object.keys(report.sources).sort().forEach(function(order){
+  visibleOrders.sort(function(a,b){return Number(a)-Number(b)}).forEach(function(order){
    var group=N("div",null,"source-report");
    group.append(N("h4","Fuente "+order+" · "+((library.sourceLabels||{})[order]||(order==="18"?"Rubén Gisbert y Lorenzo Ramírez":"Referencia documental "+order))));
    report.sources[order].forEach(function(claim){
@@ -1597,14 +1634,14 @@ function showPersonResearch(panel,node){
    link.href=library.sourceUrls[order];link.target="_blank";link.rel="noopener noreferrer";
    group.append(link);section.append(group);
   });
-  if(node.archiveNote){
+  if(node.archiveNote&&(!filtered||scope.has("archive:onenote"))){
    var archive=N("details"),summary=N("summary","Notas anteriores de OneNote");
    archive.append(summary,N("div",node.archiveNote,"original-note"));section.append(archive);
   }
   var reportIds=new Set(Object.keys(report.sources).map(function(order){return library.sourceIds[order]}));
-  var others=(node.podcastNotes||[]).filter(function(n){return !reportIds.has(n.episodeId)});
-  if(others.length)showPodcastNotes(section,others,"Otras fuentes");
- }else{
+  var others=notes.filter(function(n){return !reportIds.has(n.episodeId)});
+  if(!filtered&&others.length)showPodcastNotes(section,others,"Otras fuentes");
+ }else if(!filtered){
   if(node.archiveNote){
    if(node.note)section.append(N("p",node.note,"source-hint"));
    var details=N("details"),summary=N("summary","Consultar texto original de OneNote");
@@ -1618,14 +1655,18 @@ function showPersonResearch(panel,node){
    section.append(N("p","No hay testimonios o documentos procesados para esta persona.","source-hint"));
   }
  }
+ if(filtered&&!notes.length&&!visibleOrders.length&&!(node.archiveNote&&scope.has("archive:onenote")))
+  section.append(N("p","No hay declaraciones específicas extraídas de esta entidad en las fuentes seleccionadas. La presencia en el grafo no acredita una declaración ni relación sustantiva.","source-hint"));
  panel.append(section);
 }
 function showPodcastNotes(panel,notes,heading){
- if(!Array.isArray(notes)||!notes.length)return;
+ notes=scopedEvidence(notes);
+ if(!notes.length)return;
  var section=N("section",null,"podcast-section");
  section.append(N("h3",heading||"Fuentes y aportaciones"));
  notes.forEach(function(note){
-  var entry=N("div",null,"podcast-entry"),title=N("small",(note.title||"Podcast")+" · "+(note.publishedAt||""));
+  var sourceLabel=sourceEvidenceLabel(note),time=note.timeSec==null?"":youtubeTimeLabel(note.timeSec);
+  var entry=N("div",null,"podcast-entry"),title=N("small",[sourceLabel,note.title||"Podcast",time,note.publishedAt].filter(Boolean).join(" · "));
   entry.append(title);
   if(["rumor","alegacion","incierto","fuente-externa","contradiccion","verificacion-externa","resumen-editorial","hecho_verificado_independiente","hecho_documentado_por_portavoz_citado"].includes(note.status))entry.append(N("div",note.status==="rumor"?"Rumor sin verificar":note.status==="incierto"?"Identidad pendiente de cotejo":note.status==="fuente-externa"?"Documento externo (no es la transcripción)":note.status==="resumen-editorial"?"Sinopsis editorial; sin minuto verificado":note.status==="hecho_verificado_independiente"?"Relación corroborada por documento externo":note.status==="hecho_documentado_por_portavoz_citado"?"Declaración oficial recogida por prensa":note.status==="contradiccion"?"Contraste documental: discrepancia":note.status==="verificacion-externa"?"Datos y límites contrastados":"Alegación sin verificación independiente","rumour"));
   var noteText=String(note.text||"");
@@ -1637,10 +1678,15 @@ function showPodcastNotes(panel,notes,heading){
    entry.append(pending);
   }else entry.append(N("p",noteText));
   if(note.transcriptSearch)entry.append(N("div","Localizador en transcripción: «"+note.transcriptSearch+"»","source-claim-caution"));
-  if(note.status==="relato")entry.append(N("div","Versión del entrevistado; no equivale a corroboración independiente","source-claim-caution"));
+  if(note.speaker)entry.append(N("div","Declarante: "+note.speaker,"source-claim-speaker"));
+  if(["relato","opinion_atribuida","declaracion-atribuida"].includes(note.status))entry.append(N("div","Declaración o interpretación atribuida; no equivale a corroboración independiente","source-claim-caution"));
+  if(note.status==="contraste-documental-del-contexto")entry.append(N("div","Declaración contrastada en su contexto documental; no valida todas las conclusiones de la fuente","source-claim-caution"));
+  if(note.audioVerified===false)entry.append(N("div","Audio sin cotejar · minutaje de transcripción","source-claim-caution"));
   var noteVerified=note.minuteVerified===true||note.audioVerified===true;
   var isEpisodeLink=/^https:\/\/(?:www\.|m\.)?(?:youtube\.com|youtu\.be)\//i.test(String(note.source||""));
-  podcastSourceLink(entry,note.source,!isEpisodeLink?"Consultar documentación externa":note.status==="resumen-editorial"?"Consultar sinopsis del episodio":note.timeSec===null||note.timeSec===undefined?"Escuchar episodio · minuto no verificado":(noteVerified?"Escuchar en ":"Abrir cerca de ")+youtubeTimeLabel(note.timeSec));
+  var episodeLink=note.transcriptSource||(isEpisodeLink?note.source:"");
+  if(episodeLink)podcastSourceLink(entry,episodeLink,note.status==="resumen-editorial"?"Consultar sinopsis del episodio":note.timeSec==null?"Escuchar episodio · minuto no verificado":(noteVerified?"Escuchar en ":"Abrir cerca de ")+youtubeTimeLabel(note.timeSec));
+  if(!episodeLink||(!isEpisodeLink&&note.source!==episodeLink))podcastSourceLink(entry,note.source,"Consultar documentación externa");
   section.append(entry)
  });
  panel.append(section)
@@ -1659,8 +1705,9 @@ function relationStatusLabel(edge){
    Solo lectura: este catálogo no puede modificar las entidades del grafo. */
 var timelineHitos=(window.IdeaLabBibliography||[]).map(function(book){return book.timeline});
 function showTimelineForNode(panel,node){
+ var scope=activeEvidenceSources();
  var matches=timelineHitos.filter(function(e){
-  return e.investigation&&(e.investigation.status==="hecho_documentado"||(e.investigation.status==="hecho_documentado_por_prensa"&&e.investigation.sourceOrder===6))&&
+  return e.investigation&&(scope===null||scope.has(e.investigation.bookSourceId||"f"+e.investigation.sourceOrder))&&(e.investigation.status==="hecho_documentado"||(e.investigation.status==="hecho_documentado_por_prensa"&&e.investigation.sourceOrder===6))&&
    Array.isArray(e.investigation.relatedTelarana)&&
    e.investigation.relatedTelarana.includes(node.id);
  }).sort(function(a,b){return Number(a.y)-Number(b.y)});
@@ -1736,6 +1783,7 @@ function showNodeRelationships(panel,node){
   return String(na&&na.name||"").localeCompare(String(nb&&nb.name||""),"es")||String(a.type||"").localeCompare(String(b.type||""),"es")
  });
  function appendRelation(edge,body){
+  edge=displayRelationForScope(edge);
   var other=getNode(edge.a===node.id?edge.b:edge.a);
   var btn=N("button",null,"relation-item");btn.type="button";
   btn.title="Abrir ficha de la relación: "+(edge.type||"Relación");
@@ -1784,8 +1832,8 @@ function showNodeRelationships(panel,node){
  panel.append(section);
 }
 function showRelationshipEvidence(panel,edge){
- var records=Array.isArray(edge.relationEvidence)?edge.relationEvidence:[];
- if(records.length<2)return false;
+ var records=activeEvidenceSources()===null?(Array.isArray(edge.relationEvidence)?edge.relationEvidence:[]):scopedRelationRecords(edge);
+ if(!records.length||(records.length<2&&activeEvidenceSources()===null))return false;
  var section=N("section",null,"podcast-section");
  section.append(N("h3","Procedencia de cada afirmación ("+records.length+")"));
  section.append(N("p","Estas referencias comparten entidades, pero no necesariamente tesis, autoría ni nivel de prueba.","source-hint"));
@@ -1846,8 +1894,8 @@ if(media||legacyPage){
   licenseLink.target="_blank";licenseLink.rel="license noopener noreferrer";credit.append(" · ",licenseLink);
  }
  p.append(credit);
-}}p.append(N("h2",obj.name));var category=window.IdeaLabSourceFilters.entityType(obj);p.append(N("span",category,"badge"));if(obj.kind&&obj.kind!==category)p.append(N("span","Subtipo: "+obj.kind,"badge"));if(obj.subtitle)p.append(N("span",obj.subtitle,"badge"));if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{if(obj.archiveNote){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note){p.append(N("p",obj.note))}showPodcastNotes(p,obj.podcastNotes)}if(obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
-else{p.append(N("h2",obj.type||"Relación"));p.append(N("span",(getNode(obj.a)||{}).name+" ↔ "+(getNode(obj.b)||{}).name,"badge"));p.append(N("span",relationStatusLabel(obj),"badge"));showRelationshipEndpoints(p,obj);var hasEvidence=showRelationshipEvidence(p,obj);if(obj.note&&!hasEvidence)p.append(N("p",obj.note));if(!hasEvidence&&Array.isArray(obj.relatedTypes)&&obj.relatedTypes.length){var tags=N("p","Otros tipos de vínculo descritos: "+obj.relatedTypes.join(" · "),"source-hint");p.append(tags)}showPodcastNotes(p,obj.podcastNotes);if(obj.source&&!hasEvidence){var src=N("p");src.append(N("span","Fuente: "));podcastSourceLink(src,obj.source,/^(https:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//i.test(obj.source)?"Abrir minuto de la relación":"Consultar documento de evidencia");if(!/^https:\/\//.test(obj.source))src.append(N("span",obj.source));p.append(src)}}
+}}p.append(N("h2",obj.name));var category=window.IdeaLabSourceFilters.entityType(obj);p.append(N("span",category,"badge"));if(obj.kind&&obj.kind!==category)p.append(N("span","Subtipo: "+obj.kind,"badge"));if(obj.subtitle)p.append(N("span",obj.subtitle,"badge"));if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{var scope=activeEvidenceSources();if(obj.archiveNote&&(scope===null||scope.has("archive:onenote"))){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note&&scope===null){p.append(N("p",obj.note))}var notes=scopedEvidence(obj.podcastNotes);showPodcastNotes(p,notes,scope===null?undefined:"Qué dicen las fuentes seleccionadas");if(scope!==null&&!notes.length)p.append(N("p","No hay declaraciones específicas extraídas para esta entidad en las fuentes seleccionadas.","source-hint"))}if(activeEvidenceSources()===null&&obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
+else{obj=displayRelationForScope(obj);p.append(N("h2",obj.type||"Relación"));p.append(N("span",(getNode(obj.a)||{}).name+" ↔ "+(getNode(obj.b)||{}).name,"badge"));p.append(N("span",relationStatusLabel(obj),"badge"));showRelationshipEndpoints(p,obj);var hasEvidence=showRelationshipEvidence(p,obj);if(obj.note&&!hasEvidence)p.append(N("p",obj.note));if(!hasEvidence&&Array.isArray(obj.relatedTypes)&&obj.relatedTypes.length){var tags=N("p","Otros tipos de vínculo descritos: "+obj.relatedTypes.join(" · "),"source-hint");p.append(tags)}showPodcastNotes(p,obj.podcastNotes);if(obj.source&&!hasEvidence){var src=N("p");src.append(N("span","Fuente: "));podcastSourceLink(src,obj.source,/^(https:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//i.test(obj.source)?"Abrir minuto de la relación":"Consultar documento de evidencia");if(!/^https:\/\//.test(obj.source))src.append(N("span",obj.source));p.append(src)}}
 }
 // Solo lectura: no existen acciones de editar o eliminar.
 $("mode").addEventListener("click",function(){view=view==="graph"?"gallery":"graph";render()});
@@ -2415,6 +2463,7 @@ function handleGraphFilterChange(){
  var edges=new Set(subset.edges.map(function(e){return e.id}));
  if(selection&&!(selection.kind==="node"?ids.has(selection.id):edges.has(selection.id))){selection=null;inspect()}
  render();
+ if(selection)inspect(); // Recalcular cuaderno aunque la entidad siga visible.
  if(typeControls)typeControls.refresh();
  if(view==="graph"&&dimensionMode==="3d"&&graph3d)graph3d.fit();
  if(view==="graph"&&dimensionMode==="2d")fitVisibleGraph();
