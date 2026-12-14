@@ -134,3 +134,11 @@ Cambio de método: se inicia un control de relectura integral separado de las an
 - Se añadieron referencias externas y cautelas a las fichas de sapiens, erectus y neandertales, preservando los registros de la edición anterior y la fuente original.
 
 **Estado:** capítulo 1 releído y auditado editorialmente en esta pasada. No se certifica que se hayan agotado todas las relaciones posibles o todos los estudios relevantes. La revisión secuencial de los otros 20 apartados sigue abierta.
+
+
+## Sexta pasada: capítulo 2 — El árbol del saber (14-12-2026)
+
+- Se reabrió el TXT institucional de cotejo PDF: longitud devuelta 1.015.975 caracteres y encabezados coherentes con el intervalo [38542, 86536) registrado para el capítulo 2. No se recalculó la huella SHA-256 en esta sesión; no se certifica todavía el cierre integral del apartado.
+- Deduplicación contra los 265 registros de entidades de Sapiens y los nodos base del grafo conceptual: Armand Peugeot, Peugeot, Hombre león y cueva de Stadel, Nueva Irlanda, Nueva Bretaña, Guillermo II, Hohenzollern, República de Weimar ya existen. El umbral de 150, información reputacional, cooperación entre desconocidos, personalidad jurídica, distinción entre ficción compartida y engaño, cambio cultural y transporte/comercio tienen nodos previos. No se crean duplicados.
+- Se actualizaron tres ideas base (idea-2766, idea-2768, idea-2772) mediante el módulo de QA existente, con cinco referencias documentales independientes: https://doi.org/10.1006/jhev.2000.0435 ; https://doi.org/10.1038/nature18291 ; https://doi.org/10.1016/0047-2484(92)90081-J ; https://doi.org/10.1098/rsbl.2021.0158 ; https://doi.org/10.1038/21415 . Los contrastes no modifican el estado epistémico de las tesis de Harari por sí solos.
+- Commit de actualización conceptual: 2f197edfd4d63f7da5b05873f64d8663d5c62c08. Pendientes: verificación de CI y despliegue, inventario residual de entidades, relaciones y cronología, certificación del intervalo por huella y cierre editorial. Sin incremento de contadores ni cobertura en esta iteración.
