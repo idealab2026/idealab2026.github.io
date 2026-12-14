@@ -56,7 +56,7 @@
         "name": "Señor Morrel",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Naviero del Pharaon, empleador de Dantès; favorece su promoción. Capítulo 2 · El padre y el hijo · Su invitación a comer y su protección son discutidas en ausencia. Caderousse recomienda adularlo; Dantès confía en su criterio y espera conseguir el cargo sin hacerlo. Capítulo 5 · El banquete de compromiso · Apoya el ascenso, intenta interceder por Edmond y autoriza a Danglars a supervisar provisionalmente el barco. Capítulo 7 · El interrogatorio · Intercede por Edmond; Villefort interpreta suspicazmente una expresión colectiva. Capítulo 9 · La noche de compromiso · Busca apoyos; el rumor de filiación bonapartista de Edmond desalienta a sus contactos. Capítulo 13 · Los Cien Días · Intercede repetidamente por Edmond, reserva su empleo, confía en la solicitud y cubre los gastos de su padre al morir.",
+        "note": "Capítulo 1 · Naviero del Pharaon, empleador de Dantès; favorece su promoción. Capítulo 2 · El padre y el hijo · Su invitación a comer y su protección son discutidas en ausencia. Caderousse recomienda adularlo; Dantès confía en su criterio y espera conseguir el cargo sin hacerlo. Capítulo 5 · El banquete de compromiso · Apoya el ascenso, intenta interceder por Edmond y autoriza a Danglars a supervisar provisionalmente el barco. Capítulo 7 · El interrogatorio · Intercede por Edmond; Villefort interpreta suspicazmente una expresión colectiva. Capítulo 9 · La noche de compromiso · Busca apoyos; el rumor de filiación bonapartista de Edmond desalienta a sus contactos. Capítulo 13 · Los Cien Días · Intercede repetidamente por Edmond, reserva su empleo, confía en la solicitud y cubre los gastos de su padre al morir. Capítulo 26 · La posada del Pont du Gard · Caderousse niega que hubiera abandonado al anciano. Capítulo 27 · El relato · El testigo lo presenta como protector de Edmond y de su padre, y afirma que atraviesa una grave crisis empresarial. Capítulo 28 · Los registros de las prisiones · Boville declara que Morrel puede incumplir el próximo pago si no regresa el Pharaon.",
         "characterRange": [
           3000,
           3500
@@ -108,6 +108,33 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Intercede repetidamente por Edmond, reserva su empleo, confía en la solicitud y cubre los gastos de su padre al morir."
+          },
+          {
+            "chapter": 26,
+            "characterRange": [
+              545000,
+              549000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Caderousse niega que hubiera abandonado al anciano."
+          },
+          {
+            "chapter": 27,
+            "characterRange": [
+              558000,
+              567438
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El testigo lo presenta como protector de Edmond y de su padre, y afirma que atraviesa una grave crisis empresarial."
+          },
+          {
+            "chapter": 28,
+            "characterRange": [
+              584493,
+              590293
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Boville declara que Morrel puede incumplir el próximo pago si no regresa el Pharaon."
           }
         ]
       },
@@ -116,7 +143,7 @@
         "name": "Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère. Capítulo 4 · Complot · Objeto de una acusación política que combina datos del viaje y conjeturas. Capítulo 5 · El banquete de compromiso · Celebra el compromiso y es detenido sin conocer el motivo. Confía en corregir el error. Capítulo 7 · El interrogatorio · Declara tener diecinueve años, carecer de opinión política y actuar por obediencia; dice desconocer el contenido de la carta. Capítulo 8 · El castillo de If · Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico. Capítulo 13 · Los Cien Días · Permanece encarcelado sin conocer las alternancias de régimen; no se ejecuta la liberación que espera Morrel. Capítulo 14 · El preso furioso y el preso loco · Solicita juicio, confía en Villefort, recibe una promesa de examen sin resultado y termina designado número 34. Capítulo 15 · El número 34 y el número 27 · Sufre aislamiento y desesperación, llega a una crisis autodestructiva y recupera la esperanza al detectar a otro preso. Contrasta explicaciones, entabla diálogo y pide compañía. El capítulo ofrece fechas y duraciones internamente discordantes. Capítulo 16 · Un sabio italiano · Admira la perseverancia y el saber de Faria, replantea sus posibilidades y conoce sus límites morales. Capítulo 17 · El calabozo del abate · Comprende la posible conspiración y el motivo del magistrado, desarrolla un deseo de venganza según Faria, recibe educación y decide no abandonar al compañero enfermo. Capítulo 18 · El tesoro · Duda de la historia del tesoro pese a admirar a Faria; lee el fragmento, examina la reconstrucción y pregunta por la legitimidad de la propiedad antes de aceptar. Capítulo 19 · El tercer acceso · Duda de la permanencia del tesoro, valora el conocimiento adquirido por encima del oro y acompaña a su amigo en su última crisis. Capítulo 20 · El cementerio del castillo de If · Sufre el duelo de Faria, recupera su voluntad de vivir y afronta una oportunidad extremadamente arriesgada para salir del castillo. Capítulo 21 · La isla de Tiboulen · Sobrevive a la salida del castillo, llega a Tiboulen, es rescatado por una tripulación y recupera su actividad marítima. Conoce la fecha narrativa de 1829 y renueva su propósito de venganza. Capítulo 22 · Los contrabandistas · Se reconoce cambiado tras el cautiverio, acepta un empleo temporal, fortalece su amistad con Jacopo y espera una oportunidad para visitar Montecristo. Capítulo 23 · La isla de Monte-Cristo · La expectativa del tesoro altera sus prioridades; asume liderazgo informal, examina indicios y termina solo en Montecristo. La caída aparente no acredita una lesión.",
+        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère. Capítulo 4 · Complot · Objeto de una acusación política que combina datos del viaje y conjeturas. Capítulo 5 · El banquete de compromiso · Celebra el compromiso y es detenido sin conocer el motivo. Confía en corregir el error. Capítulo 7 · El interrogatorio · Declara tener diecinueve años, carecer de opinión política y actuar por obediencia; dice desconocer el contenido de la carta. Capítulo 8 · El castillo de If · Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico. Capítulo 13 · Los Cien Días · Permanece encarcelado sin conocer las alternancias de régimen; no se ejecuta la liberación que espera Morrel. Capítulo 14 · El preso furioso y el preso loco · Solicita juicio, confía en Villefort, recibe una promesa de examen sin resultado y termina designado número 34. Capítulo 15 · El número 34 y el número 27 · Sufre aislamiento y desesperación, llega a una crisis autodestructiva y recupera la esperanza al detectar a otro preso. Contrasta explicaciones, entabla diálogo y pide compañía. El capítulo ofrece fechas y duraciones internamente discordantes. Capítulo 16 · Un sabio italiano · Admira la perseverancia y el saber de Faria, replantea sus posibilidades y conoce sus límites morales. Capítulo 17 · El calabozo del abate · Comprende la posible conspiración y el motivo del magistrado, desarrolla un deseo de venganza según Faria, recibe educación y decide no abandonar al compañero enfermo. Capítulo 18 · El tesoro · Duda de la historia del tesoro pese a admirar a Faria; lee el fragmento, examina la reconstrucción y pregunta por la legitimidad de la propiedad antes de aceptar. Capítulo 19 · El tercer acceso · Duda de la permanencia del tesoro, valora el conocimiento adquirido por encima del oro y acompaña a su amigo en su última crisis. Capítulo 20 · El cementerio del castillo de If · Sufre el duelo de Faria, recupera su voluntad de vivir y afronta una oportunidad extremadamente arriesgada para salir del castillo. Capítulo 21 · La isla de Tiboulen · Sobrevive a la salida del castillo, llega a Tiboulen, es rescatado por una tripulación y recupera su actividad marítima. Conoce la fecha narrativa de 1829 y renueva su propósito de venganza. Capítulo 22 · Los contrabandistas · Se reconoce cambiado tras el cautiverio, acepta un empleo temporal, fortalece su amistad con Jacopo y espera una oportunidad para visitar Montecristo. Capítulo 23 · La isla de Monte-Cristo · La expectativa del tesoro altera sus prioridades; asume liderazgo informal, examina indicios y termina solo en Montecristo. La caída aparente no acredita una lesión. Capítulo 24 · Deslumbramiento · Contrasta hipótesis sobre el tesoro, encuentra el arcón y realiza un primer inventario; oscila entre júbilo, duda y temor. Capítulo 25 · El desconocido · Dispone de parte del tesoro, recompensa a Jacopo y otros marineros, compra un yate y regresa a Marsella. Recibe noticias de su padre y de Mercédès, visita su antigua vivienda y compra la casa como recuerdo. Capítulo 26 · La posada del Pont du Gard · La escena presenta un sacerdote visitante cuya vinculación con Edmond se infiere de la continuidad y el conocimiento personal; todavía no se da el nombre de la identidad. Capítulo 28 · Los registros de las prisiones · El visitante inglés se vincula por continuidad narrativa con Edmond, que contrasta el expediente y confirma dentro de la obra la procedencia de la acusación marginal.",
         "characterRange": [
           3000,
           6100
@@ -276,6 +303,42 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "La expectativa del tesoro altera sus prioridades; asume liderazgo informal, examina indicios y termina solo en Montecristo. La caída aparente no acredita una lesión."
+          },
+          {
+            "chapter": 24,
+            "characterRange": [
+              490150,
+              511185
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Contrasta hipótesis sobre el tesoro, encuentra el arcón y realiza un primer inventario; oscila entre júbilo, duda y temor."
+          },
+          {
+            "chapter": 25,
+            "characterRange": [
+              511185,
+              525183
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Dispone de parte del tesoro, recompensa a Jacopo y otros marineros, compra un yate y regresa a Marsella. Recibe noticias de su padre y de Mercédès, visita su antigua vivienda y compra la casa como recuerdo."
+          },
+          {
+            "chapter": 26,
+            "characterRange": [
+              533000,
+              552938
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La escena presenta un sacerdote visitante cuya vinculación con Edmond se infiere de la continuidad y el conocimiento personal; todavía no se da el nombre de la identidad."
+          },
+          {
+            "chapter": 28,
+            "characterRange": [
+              584493,
+              597791
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El visitante inglés se vincula por continuidad narrativa con Edmond, que contrasta el expediente y confirma dentro de la obra la procedencia de la acusación marginal."
           }
         ]
       },
@@ -284,7 +347,7 @@
         "name": "Danglars",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución. Capítulo 4 · Complot · Redacta la denuncia política, disimula sus intereses y la presenta como broma; observa que Fernand recupera el papel. Capítulo 5 · El banquete de compromiso · Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional. Capítulo 9 · La noche de compromiso · Se alegra de haber neutralizado a un rival y conservar su empleo, según el narrador. Capítulo 13 · Los Cien Días · Atribuye la coincidencia de su denuncia a la Providencia; teme represalias y parte hacia Madrid. Capítulo 17 · El calabozo del abate · Edmond recuerda el conflicto profesional, posibles irregularidades de cuentas y acceso a información del viaje; Faria lo considera autor de la denuncia. Capítulo 21 · La isla de Tiboulen · Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza.",
+        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución. Capítulo 4 · Complot · Redacta la denuncia política, disimula sus intereses y la presenta como broma; observa que Fernand recupera el papel. Capítulo 5 · El banquete de compromiso · Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional. Capítulo 9 · La noche de compromiso · Se alegra de haber neutralizado a un rival y conservar su empleo, según el narrador. Capítulo 13 · Los Cien Días · Atribuye la coincidencia de su denuncia a la Providencia; teme represalias y parte hacia Madrid. Capítulo 17 · El calabozo del abate · Edmond recuerda el conflicto profesional, posibles irregularidades de cuentas y acceso a información del viaje; Faria lo considera autor de la denuncia. Capítulo 21 · La isla de Tiboulen · Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza. Capítulo 26 · La posada del Pont du Gard · Figura como supuesto beneficiario del legado; se anticipa que no era amigo sincero. Capítulo 27 · El relato · Caderousse lo identifica como autor de la denuncia y relata su enriquecimiento y ennoblecimiento como barón; son afirmaciones atribuidas, parcialmente corroboradas dentro de la novela.",
         "characterRange": [
           5600,
           9000
@@ -363,6 +426,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza."
+          },
+          {
+            "chapter": 26,
+            "characterRange": [
+              541000,
+              552938
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Figura como supuesto beneficiario del legado; se anticipa que no era amigo sincero."
+          },
+          {
+            "chapter": 27,
+            "characterRange": [
+              561000,
+              570338
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Caderousse lo identifica como autor de la denuncia y relata su enriquecimiento y ennoblecimiento como barón; son afirmaciones atribuidas, parcialmente corroboradas dentro de la novela."
           }
         ]
       },
@@ -410,10 +491,10 @@
       },
       {
         "id": "padre-dantes",
-        "name": "Padre de Edmond Dantès",
+        "name": "Louis Dantès (padre de Edmond)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo. Capítulo 2 · El padre y el hijo · El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos. Capítulo 5 · El banquete de compromiso · Suplica al comisario y comparte el dolor con Mercédès. Capítulo 8 · El castillo de If · Edmond teme perder noticias de sus familiares. Capítulo 9 · La noche de compromiso · Sufre dolor e inquietud ante la desaparición de su hijo. Capítulo 13 · Los Cien Días · Pierde la esperanza y muere en brazos de Mercédès, según el narrador. Capítulo 15 · El número 34 y el número 27 · Edmond no sabe si aún vive y ofrece a su compañero un afecto filial.",
+        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo. Capítulo 2 · El padre y el hijo · El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos. Capítulo 5 · El banquete de compromiso · Suplica al comisario y comparte el dolor con Mercédès. Capítulo 8 · El castillo de If · Edmond teme perder noticias de sus familiares. Capítulo 9 · La noche de compromiso · Sufre dolor e inquietud ante la desaparición de su hijo. Capítulo 13 · Los Cien Días · Pierde la esperanza y muere en brazos de Mercédès, según el narrador. Capítulo 15 · El número 34 y el número 27 · Edmond no sabe si aún vive y ofrece a su compañero un afecto filial. Capítulo 25 · El desconocido · Edmond lo identifica explícitamente como Louis Dantès en el encargo a Jacopo; se confirma su muerte en el relato. Capítulo 26 · La posada del Pont du Gard · Caderousse afirma que murió aproximadamente un año después de la desaparición del hijo y atribuye su muerte al hambre; se conserva como testimonio, en tensión con el capítulo 13. Capítulo 27 · El relato · Según Caderousse, rechaza mudarse o recibir ayuda, pierde recursos y acaba muriendo. El testigo distingue el diagnóstico médico atribuido de su propia interpretación.",
         "characterRange": [
           13300,
           15300
@@ -474,6 +555,33 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond no sabe si aún vive y ofrece a su compañero un afecto filial."
+          },
+          {
+            "chapter": 25,
+            "characterRange": [
+              514000,
+              525183
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond lo identifica explícitamente como Louis Dantès en el encargo a Jacopo; se confirma su muerte en el relato."
+          },
+          {
+            "chapter": 26,
+            "characterRange": [
+              543000,
+              549000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Caderousse afirma que murió aproximadamente un año después de la desaparición del hijo y atribuye su muerte al hambre; se conserva como testimonio, en tensión con el capítulo 13."
+          },
+          {
+            "chapter": 27,
+            "characterRange": [
+              554000,
+              561638
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Según Caderousse, rechaza mudarse o recibir ayuda, pierde recursos y acaba muriendo. El testigo distingue el diagnóstico médico atribuido de su propia interpretación."
           }
         ]
       },
@@ -482,7 +590,7 @@
         "name": "Mercédès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond. Capítulo 4 · Complot · Su rechazo a la violencia condiciona a Fernand; no participa en el complot. Capítulo 5 · El banquete de compromiso · La alegría se transforma en angustia; vuelve al barrio con Fernand. Capítulo 8 · El castillo de If · Edmond cree distinguir la luz de su vivienda; no se confirma su presencia. Capítulo 9 · La noche de compromiso · Solicita noticias del detenido y sufre tras la negativa; vuelve acompañada por Fernand. Capítulo 13 · Los Cien Días · Expresa gratitud amistosa hacia Fernand, permanece sola y atiende al padre de Edmond hasta su muerte; la religión actúa como freno moral en el relato. Capítulo 15 · El número 34 y el número 27 · Edmond teme que su prometida haya dejado de recordarlo, sin disponer de noticias. Capítulo 21 · La isla de Tiboulen · Edmond se pregunta qué habrá sido de ella durante su ausencia.",
+        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond. Capítulo 4 · Complot · Su rechazo a la violencia condiciona a Fernand; no participa en el complot. Capítulo 5 · El banquete de compromiso · La alegría se transforma en angustia; vuelve al barrio con Fernand. Capítulo 8 · El castillo de If · Edmond cree distinguir la luz de su vivienda; no se confirma su presencia. Capítulo 9 · La noche de compromiso · Solicita noticias del detenido y sufre tras la negativa; vuelve acompañada por Fernand. Capítulo 13 · Los Cien Días · Expresa gratitud amistosa hacia Fernand, permanece sola y atiende al padre de Edmond hasta su muerte; la religión actúa como freno moral en el relato. Capítulo 15 · El número 34 y el número 27 · Edmond teme que su prometida haya dejado de recordarlo, sin disponer de noticias. Capítulo 21 · La isla de Tiboulen · Edmond se pregunta qué habrá sido de ella durante su ausencia. Capítulo 25 · El desconocido · Jacopo comunica que ha desaparecido de su domicilio conocido; Edmond todavía desconoce su paradero. Capítulo 26 · La posada del Pont du Gard · Caderousse afirma que trató de ayudar al padre de Edmond. Capítulo 27 · El relato · El testimonio relata sus cuidados al padre, matrimonio con Fernand, hijo Albert, formación y ayuda a Caderousse. Su felicidad es un juicio del testigo, no un hecho acreditado.",
         "characterRange": [
           14100,
           14900
@@ -570,6 +678,33 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond se pregunta qué habrá sido de ella durante su ausencia."
+          },
+          {
+            "chapter": 25,
+            "characterRange": [
+              514000,
+              525183
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Jacopo comunica que ha desaparecido de su domicilio conocido; Edmond todavía desconoce su paradero."
+          },
+          {
+            "chapter": 26,
+            "characterRange": [
+              543000,
+              549000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Caderousse afirma que trató de ayudar al padre de Edmond."
+          },
+          {
+            "chapter": 27,
+            "characterRange": [
+              554000,
+              581000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El testimonio relata sus cuidados al padre, matrimonio con Fernand, hijo Albert, formación y ayuda a Caderousse. Su felicidad es un juicio del testigo, no un hecho acreditado."
           }
         ]
       },
@@ -641,7 +776,7 @@
         "name": "Pharaon",
         "kind": "Embarcación ficticia",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Bergantín de Morrel e hijos. Llega a Marsella el 24 de febrero de 1815 dentro de la ficción. Capítulo 2 · El padre y el hijo · La noticia de su arribada aún no ha llegado al padre de Dantès al iniciarse la escena. Capítulo 3 · Los catalanes · Danglars y Caderousse brindan por una capitanía todavía no otorgada; Edmond insiste en que aún no tiene ese título y se menciona una futura salida del barco. Capítulo 5 · El banquete de compromiso · Morrel encarga provisionalmente a Danglars el mando.",
+        "note": "Capítulo 1 · Bergantín de Morrel e hijos. Llega a Marsella el 24 de febrero de 1815 dentro de la ficción. Capítulo 2 · El padre y el hijo · La noticia de su arribada aún no ha llegado al padre de Dantès al iniciarse la escena. Capítulo 3 · Los catalanes · Danglars y Caderousse brindan por una capitanía todavía no otorgada; Edmond insiste en que aún no tiene ese título y se menciona una futura salida del barco. Capítulo 5 · El banquete de compromiso · Morrel encarga provisionalmente a Danglars el mando. Capítulo 27 · El relato · Se menciona como esperanza financiera de Morrel, pendiente de su retorno. Capítulo 28 · Los registros de las prisiones · La llegada del barco condiciona la capacidad de reembolso declarada por Boville.",
         "characterRange": [
           150,
           800
@@ -675,6 +810,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Morrel encarga provisionalmente a Danglars el mando."
+          },
+          {
+            "chapter": 27,
+            "characterRange": [
+              565000,
+              567438
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se menciona como esperanza financiera de Morrel, pendiente de su retorno."
+          },
+          {
+            "chapter": 28,
+            "characterRange": [
+              586000,
+              588200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La llegada del barco condiciona la capacidad de reembolso declarada por Boville."
           }
         ]
       },
@@ -683,13 +836,33 @@
         "name": "Casa Morrel e hijos",
         "kind": "Empresa ficticia",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Naviera de ficción vinculada al Pharaon; Morrel y su socio deciden el nombramiento del capitán.",
+        "note": "Capítulo 1 · Naviera de ficción vinculada al Pharaon; Morrel y su socio deciden el nombramiento del capitán. Capítulo 27 · El relato · Según Caderousse, ha sufrido pérdidas de buques y quiebras de contrapartes; depende del regreso del Pharaon. Capítulo 28 · Los registros de las prisiones · Aparecen créditos narrativos de tres acreedores y dificultades para atender vencimientos.",
         "characterRange": [
           9900,
           10700
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              565000,
+              567438
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Según Caderousse, ha sufrido pérdidas de buques y quiebras de contrapartes; depende del regreso del Pharaon."
+          },
+          {
+            "chapter": 28,
+            "characterRange": [
+              584493,
+              590293
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Aparecen créditos narrativos de tres acreedores y dificultades para atender vencimientos."
+          }
+        ]
       },
       {
         "id": "paquete-leclere",
@@ -896,13 +1069,24 @@
         "name": "Marsella",
         "kind": "Ciudad",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Escenario real de la llegada del Pharaon. La antigua Phocée se menciona como designación histórica del mismo lugar.",
+        "note": "Capítulo 1 · Escenario real de la llegada del Pharaon. La antigua Phocée se menciona como designación histórica del mismo lugar. Capítulo 25 · El desconocido · Escenario de su retorno y de la investigación sobre su vida anterior.",
         "characterRange": [
           500,
           850
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 25,
+            "characterRange": [
+              519000,
+              525183
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Escenario de su retorno y de la investigación sobre su vida anterior."
+          }
+        ]
       },
       {
         "id": "notre-dame-garde",
@@ -1274,7 +1458,7 @@
         "name": "Isla de Montecristo",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Isla real citada cuando Dantès recuerda su disputa con Danglars. Capítulo 18 · El tesoro · Isla a la que el documento reconstruido atribuye el tesoro; la ubicación narrativa no acredita la existencia de un tesoro real. Capítulo 19 · El tercer acceso · Edmond afirma conocer la isla y haber hecho escala anteriormente; el capítulo 23 presenta una versión discordante sobre el desembarco. Capítulo 22 · Los contrabandistas · Edmond la avista repetidamente y espera poder visitarla; se convierte en destino del acuerdo narrativo. Capítulo 23 · La isla de Monte-Cristo · La isla es escenario de llegada, búsqueda y expectativa de riqueza. El narrador dice que Edmond nunca había desembarcado antes, en tensión con el capítulo 19.",
+        "note": "Capítulo 1 · Isla real citada cuando Dantès recuerda su disputa con Danglars. Capítulo 18 · El tesoro · Isla a la que el documento reconstruido atribuye el tesoro; la ubicación narrativa no acredita la existencia de un tesoro real. Capítulo 19 · El tercer acceso · Edmond afirma conocer la isla y haber hecho escala anteriormente; el capítulo 23 presenta una versión discordante sobre el desembarco. Capítulo 22 · Los contrabandistas · Edmond la avista repetidamente y espera poder visitarla; se convierte en destino del acuerdo narrativo. Capítulo 23 · La isla de Monte-Cristo · La isla es escenario de llegada, búsqueda y expectativa de riqueza. El narrador dice que Edmond nunca había desembarcado antes, en tensión con el capítulo 19. Capítulo 24 · Deslumbramiento · Escenario del descubrimiento ficticio.",
         "characterRange": [
           17000,
           17550
@@ -1317,6 +1501,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "La isla es escenario de llegada, búsqueda y expectativa de riqueza. El narrador dice que Edmond nunca había desembarcado antes, en tensión con el capítulo 19."
+          },
+          {
+            "chapter": 24,
+            "characterRange": [
+              490150,
+              511185
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Escenario del descubrimiento ficticio."
           }
         ]
       },
@@ -1444,10 +1637,10 @@
       },
       {
         "id": "caderousse",
-        "name": "Caderousse",
+        "name": "Gaspard Caderousse",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila. Capítulo 3 · Los catalanes · Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia. Capítulo 4 · Complot · Objeta que la acusación es una infamia; la embriaguez debilita su intervención. Capítulo 5 · El banquete de compromiso · Recuerda el complot, quiere revelarlo y es disuadido por temor a parecer cómplice. Capítulo 9 · La noche de compromiso · Trata de ahogar la inquietud mediante el alcohol, sin interceder por Edmond. Capítulo 13 · Los Cien Días · Es llamado a filas y destinado a la costa. Capítulo 17 · El calabozo del abate · Edmond recuerda su presencia en la reunión previa y su embriaguez.",
+        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila. Capítulo 3 · Los catalanes · Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia. Capítulo 4 · Complot · Objeta que la acusación es una infamia; la embriaguez debilita su intervención. Capítulo 5 · El banquete de compromiso · Recuerda el complot, quiere revelarlo y es disuadido por temor a parecer cómplice. Capítulo 9 · La noche de compromiso · Trata de ahogar la inquietud mediante el alcohol, sin interceder por Edmond. Capítulo 13 · Los Cien Días · Es llamado a filas y destinado a la costa. Capítulo 17 · El calabozo del abate · Edmond recuerda su presencia en la reunión previa y su embriaguez. Capítulo 25 · El desconocido · El portero informa de que ha pasado a regentar una posada entre Bellegarde y Beaucaire. Capítulo 26 · La posada del Pont du Gard · Se identifica como Gaspard Caderousse, esposo de Madeleine Radelle y antiguo sastre ahora posadero. Accede finalmente a relatar información que podía perjudicarlo, en un contexto de pobreza y expectativa de recibir una joya. Capítulo 27 · El relato · Declara haber presenciado la preparación de la denuncia, admite que calló por miedo y reconoce remordimiento. Aporta observaciones sobre Louis y versiones sobre las carreras de otros personajes. Recibe el diamante y entrega el monedero.",
         "characterRange": [
           22450,
           24750
@@ -1508,15 +1701,42 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond recuerda su presencia en la reunión previa y su embriaguez."
+          },
+          {
+            "chapter": 25,
+            "characterRange": [
+              523000,
+              525183
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El portero informa de que ha pasado a regentar una posada entre Bellegarde y Beaucaire."
+          },
+          {
+            "chapter": 26,
+            "characterRange": [
+              525183,
+              552938
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se identifica como Gaspard Caderousse, esposo de Madeleine Radelle y antiguo sastre ahora posadero. Accede finalmente a relatar información que podía perjudicarlo, en un contexto de pobreza y expectativa de recibir una joya."
+          },
+          {
+            "chapter": 27,
+            "characterRange": [
+              552938,
+              584493
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Declara haber presenciado la preparación de la denuncia, admite que calló por miedo y reconoce remordimiento. Aporta observaciones sobre Louis y versiones sobre las carreras de otros personajes. Recibe el diamante y entrega el monedero."
           }
         ]
       },
       {
         "id": "primo-mercedes",
-        "name": "Fernand",
+        "name": "Fernand (conde de Morcerf)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo. Capítulo 4 · Complot · Admite su odio, quiere separar a los novios y recoge el documento. No se afirma todavía el envío. Capítulo 5 · El banquete de compromiso · Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente. Capítulo 9 · La noche de compromiso · Acompaña a Mercédès, que continúa absorta en Edmond. Capítulo 13 · Los Cien Días · Aprovecha la ausencia de Edmond, interpreta la gratitud de Mercédès como esperanza amorosa y es movilizado. Capítulo 17 · El calabozo del abate · Faria lo identifica como beneficiario del fracaso de la boda; Edmond recuerda haberlo visto con Danglars y Caderousse. Capítulo 21 · La isla de Tiboulen · Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza.",
+        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo. Capítulo 4 · Complot · Admite su odio, quiere separar a los novios y recoge el documento. No se afirma todavía el envío. Capítulo 5 · El banquete de compromiso · Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente. Capítulo 9 · La noche de compromiso · Acompaña a Mercédès, que continúa absorta en Edmond. Capítulo 13 · Los Cien Días · Aprovecha la ausencia de Edmond, interpreta la gratitud de Mercédès como esperanza amorosa y es movilizado. Capítulo 17 · El calabozo del abate · Faria lo identifica como beneficiario del fracaso de la boda; Edmond recuerda haberlo visto con Danglars y Caderousse. Capítulo 21 · La isla de Tiboulen · Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza. Capítulo 26 · La posada del Pont du Gard · Caderousse insinúa que Fernand fue enemigo de Edmond y que ahora posee riqueza y poder. Capítulo 27 · El relato · El testigo lo identifica como quien remitió la denuncia y como conde de Morcerf, esposo de Mercédès. Mantener el ID original.",
         "characterRange": [
           31530,
           31980
@@ -1586,6 +1806,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza."
+          },
+          {
+            "chapter": 26,
+            "characterRange": [
+              546000,
+              552938
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Caderousse insinúa que Fernand fue enemigo de Edmond y que ahora posee riqueza y poder."
+          },
+          {
+            "chapter": 27,
+            "characterRange": [
+              561000,
+              579100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El testigo lo identifica como quien remitió la denuncia y como conde de Morcerf, esposo de Mercédès. Mantener el ID original."
           }
         ],
         "aliases": [
@@ -1682,13 +1920,24 @@
         "name": "Vivienda del padre de Edmond Dantès",
         "kind": "Lugar ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Vivienda en un cuarto piso de una casa junto a las Alamedas de Meilhan, donde se desarrolla el reencuentro. Localización literaria, no domicilio histórico verificado.",
+        "note": "Capítulo 2 · El padre y el hijo · Vivienda en un cuarto piso de una casa junto a las Alamedas de Meilhan, donde se desarrolla el reencuentro. Localización literaria, no domicilio histórico verificado. Capítulo 25 · El desconocido · Edmond visita la habitación donde vivió su padre, ahora ocupada por una pareja, y adquiere el inmueble.",
         "characterRange": [
           19370,
           19900
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 25,
+            "characterRange": [
+              521000,
+              525183
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond visita la habitación donde vivió su padre, ahora ocupada por una pareja, y adquiere el inmueble."
+          }
+        ]
       },
       {
         "id": "saint-nicolas",
@@ -1991,7 +2240,7 @@
         "name": "Denuncia anónima contra Edmond Dantès",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 4 · Complot · Documento acusatorio redactado por Danglars y recogido por Fernand. Las imputaciones son alegaciones dentro de la ficción. Capítulo 5 · El banquete de compromiso · Coincide el motivo del arresto; Danglars especula si Fernand envió el original, sin prueba material aquí. Capítulo 6 · El sustituto del procurador del rey · Villefort lee el documento ante invitados y explica su llegada. Capítulo 7 · El interrogatorio · Villefort muestra el documento y Edmond no reconoce la letra; se distingue de la carta de Elba. Capítulo 15 · El número 34 y el número 27 · La carta acusatoria reaparece en los recuerdos de Edmond, que desconoce su autoría. Capítulo 17 · El calabozo del abate · Edmond recuerda su contenido; Faria analiza acceso a los datos, incentivos y semejanza caligráfica. La reconstrucción del personaje es una inferencia, no prueba externa.",
+        "note": "Capítulo 4 · Complot · Documento acusatorio redactado por Danglars y recogido por Fernand. Las imputaciones son alegaciones dentro de la ficción. Capítulo 5 · El banquete de compromiso · Coincide el motivo del arresto; Danglars especula si Fernand envió el original, sin prueba material aquí. Capítulo 6 · El sustituto del procurador del rey · Villefort lee el documento ante invitados y explica su llegada. Capítulo 7 · El interrogatorio · Villefort muestra el documento y Edmond no reconoce la letra; se distingue de la carta de Elba. Capítulo 15 · El número 34 y el número 27 · La carta acusatoria reaparece en los recuerdos de Edmond, que desconoce su autoría. Capítulo 17 · El calabozo del abate · Edmond recuerda su contenido; Faria analiza acceso a los datos, incentivos y semejanza caligráfica. La reconstrucción del personaje es una inferencia, no prueba externa. Capítulo 27 · El relato · Caderousse atribuye su redacción a Danglars y envío a Fernand; reconoce su presencia y omisión. Capítulo 28 · Los registros de las prisiones · El narrador identifica su redacción por Danglars y un sello postal del 27 de febrero de 1815; la existencia del expediente corrobora parcialmente el testimonio previo dentro de la obra.",
         "characterRange": [
           63472,
           64640
@@ -2043,6 +2292,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond recuerda su contenido; Faria analiza acceso a los datos, incentivos y semejanza caligráfica. La reconstrucción del personaje es una inferencia, no prueba externa."
+          },
+          {
+            "chapter": 27,
+            "characterRange": [
+              561000,
+              564538
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Caderousse atribuye su redacción a Danglars y envío a Fernand; reconoce su presencia y omisión."
+          },
+          {
+            "chapter": 28,
+            "characterRange": [
+              594000,
+              597791
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El narrador identifica su redacción por Danglars y un sello postal del 27 de febrero de 1815; la existencia del expediente corrobora parcialmente el testimonio previo dentro de la obra."
           }
         ]
       },
@@ -2249,13 +2516,24 @@
         "name": "Complot contra Edmond Dantès",
         "kind": "Acontecimiento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 4 · Complot · Danglars concibe la denuncia, Fernand recupera el documento y Caderousse objeta; todavía no se muestra el envío.",
+        "note": "Capítulo 4 · Complot · Danglars concibe la denuncia, Fernand recupera el documento y Caderousse objeta; todavía no se muestra el envío. Capítulo 27 · El relato · El testimonio retrospectivo aporta atribución de responsabilidades y autodefensa de Caderousse.",
         "characterRange": [
           64555,
           65721
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              561000,
+              564538
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El testimonio retrospectivo aporta atribución de responsabilidades y autodefensa de Caderousse."
+          }
+        ]
       },
       {
         "id": "banquete-compromiso",
@@ -2350,7 +2628,7 @@
         "name": "Gérard de Villefort",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 5 · El banquete de compromiso · Sustituto del procurador realista al que Morrel intenta acudir. Capítulo 6 · El sustituto del procurador del rey · Prometido de Renée, ligado a aristocracia realista; proclama severidad, reconoce ambición y concibe el proceso como combate. Recibe noticia de la denuncia. Capítulo 7 · El interrogatorio · Identificado por nombre completo. Tiene 29 años según narrador; simpatiza inicialmente con Edmond pero cambia al descubrir carta para su padre, teme por su carrera, destruye el documento y exige silencio. Capítulo 8 · El castillo de If · La promesa previa contradice el encierro que experimenta Edmond. Capítulo 9 · La noche de compromiso · Rechaza informar a Mercédès, experimenta remordimiento ante el daño a un inocente y opta por proseguir su viaje. Capítulo 10 · El pequeño gabinete de las Tuileries · Revela a Blacas solo parte de lo que sabe y presenta al rey una versión que omite el papel de su padre y la carta quemada. Capítulo 11 · El ogro de Córcega · Modera sus méritos para conservar al ministro como aliado, se preocupa por la investigación y recibe una condecoración. Capítulo 12 · El padre y el hijo · Reconoce ante su padre haber quemado la carta; lo alerta de la investigación y oculta sus pertenencias tras la visita. Capítulo 13 · Los Cien Días · Sobrevive a la alternancia, aplaza su boda, retiene la solicitud, preserva el secreto y obtiene el cargo en Toulouse tras la Restauración. Capítulo 14 · El preso furioso y el preso loco · Edmond lo identifica como supuesto protector, ignorando su responsabilidad; el inspector confía en documentación previa. Capítulo 17 · El calabozo del abate · Faria reconstruye el posible conflicto de interés a partir del documento quemado y del vínculo paterno con Noirtier. Capítulo 21 · La isla de Tiboulen · Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza.",
+        "note": "Capítulo 5 · El banquete de compromiso · Sustituto del procurador realista al que Morrel intenta acudir. Capítulo 6 · El sustituto del procurador del rey · Prometido de Renée, ligado a aristocracia realista; proclama severidad, reconoce ambición y concibe el proceso como combate. Recibe noticia de la denuncia. Capítulo 7 · El interrogatorio · Identificado por nombre completo. Tiene 29 años según narrador; simpatiza inicialmente con Edmond pero cambia al descubrir carta para su padre, teme por su carrera, destruye el documento y exige silencio. Capítulo 8 · El castillo de If · La promesa previa contradice el encierro que experimenta Edmond. Capítulo 9 · La noche de compromiso · Rechaza informar a Mercédès, experimenta remordimiento ante el daño a un inocente y opta por proseguir su viaje. Capítulo 10 · El pequeño gabinete de las Tuileries · Revela a Blacas solo parte de lo que sabe y presenta al rey una versión que omite el papel de su padre y la carta quemada. Capítulo 11 · El ogro de Córcega · Modera sus méritos para conservar al ministro como aliado, se preocupa por la investigación y recibe una condecoración. Capítulo 12 · El padre y el hijo · Reconoce ante su padre haber quemado la carta; lo alerta de la investigación y oculta sus pertenencias tras la visita. Capítulo 13 · Los Cien Días · Sobrevive a la alternancia, aplaza su boda, retiene la solicitud, preserva el secreto y obtiene el cargo en Toulouse tras la Restauración. Capítulo 14 · El preso furioso y el preso loco · Edmond lo identifica como supuesto protector, ignorando su responsabilidad; el inspector confía en documentación previa. Capítulo 17 · El calabozo del abate · Faria reconstruye el posible conflicto de interés a partir del documento quemado y del vínculo paterno con Noirtier. Capítulo 21 · La isla de Tiboulen · Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza. Capítulo 27 · El relato · Caderousse declara no conocer su intervención en el caso; solo refiere matrimonio y marcha de Marsella. Capítulo 28 · Los registros de las prisiones · El examen documental vincula al personaje con la certificación y la nota marginal que perpetúan el encarcelamiento.",
         "characterRange": [
           88919,
           90087
@@ -2456,6 +2734,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza."
+          },
+          {
+            "chapter": 27,
+            "characterRange": [
+              579000,
+              581000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Caderousse declara no conocer su intervención en el caso; solo refiere matrimonio y marcha de Marsella."
+          },
+          {
+            "chapter": 28,
+            "characterRange": [
+              594000,
+              597791
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El examen documental vincula al personaje con la certificación y la nota marginal que perpetúan el encarcelamiento."
           }
         ],
         "aliases": [
@@ -2480,13 +2776,24 @@
         "name": "Alcalde de Marsella (novela)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 5 · El banquete de compromiso · Autoridad anónima que, según Edmond, esperaba a los prometidos.",
+        "note": "Capítulo 5 · El banquete de compromiso · Autoridad anónima que, según Edmond, esperaba a los prometidos. Capítulo 28 · Los registros de las prisiones · El alcalde refiere las dificultades de Morrel y su propio crédito; continuidad institucional, sin atribuir identidad nominal al titular.",
         "characterRange": [
           75993,
           77165
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 28,
+            "characterRange": [
+              584493,
+              587393
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El alcalde refiere las dificultades de Morrel y su propio crédito; continuidad institucional, sin atribuir identidad nominal al titular."
+          }
+        ]
       },
       {
         "id": "contrato-matrimonio",
@@ -3803,7 +4110,7 @@
         "name": "Abate Faria (personaje de El conde de Montecristo)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 8 · El castillo de If · Preso referido por carcelero; supuesta locura no diagnosticada. No se anticipa su nombre. Capítulo 14 · El preso furioso y el preso loco · El gobernador lo identifica como el abate Faria, preso número 27. Se declara natural de Roma y antiguo secretario de un cardenal; sostiene conocer un tesoro y ofrece una comprobación. El nombre queda resuelto en el capítulo 14; se mantiene el identificador original para conservar enlaces. La nota editorial sobre José-Custodio de Faria se registra separadamente. Capítulo 15 · El número 34 y el número 27 · Se identifica ante Edmond por el número 27; inicialmente duda de él, escucha su petición y acepta reunirse. Capítulo 16 · Un sabio italiano · Se identifica ante Edmond, refiere tres años previos en Fenestrelle, defiende la unidad italiana, rechaza matar para evadirse y describe sus estudios y lecturas. Capítulo 17 · El calabozo del abate · Muestra su trabajo intelectual, analiza el relato de Edmond, revela la filiación de Villefort y lo educa; sufre una grave crisis y acepta la promesa de compañía. Capítulo 18 · El tesoro · Expone la historia familiar de los Spada, un fragmento documental y su reconstrucción, declara ser heredero y ofrece el tesoro a Edmond como hijo elegido. La cronología de su arresto y la identidad de su antiguo empleador requieren conciliación. Capítulo 19 · El tercer acceso · Insiste en la fortuna que desea legar, transmite el contenido del documento, sufre una tercera crisis y fallece. Las descripciones médicas y la lateralidad de la parálisis son narrativas.",
+        "note": "Capítulo 8 · El castillo de If · Preso referido por carcelero; supuesta locura no diagnosticada. No se anticipa su nombre. Capítulo 14 · El preso furioso y el preso loco · El gobernador lo identifica como el abate Faria, preso número 27. Se declara natural de Roma y antiguo secretario de un cardenal; sostiene conocer un tesoro y ofrece una comprobación. El nombre queda resuelto en el capítulo 14; se mantiene el identificador original para conservar enlaces. La nota editorial sobre José-Custodio de Faria se registra separadamente. Capítulo 15 · El número 34 y el número 27 · Se identifica ante Edmond por el número 27; inicialmente duda de él, escucha su petición y acepta reunirse. Capítulo 16 · Un sabio italiano · Se identifica ante Edmond, refiere tres años previos en Fenestrelle, defiende la unidad italiana, rechaza matar para evadirse y describe sus estudios y lecturas. Capítulo 17 · El calabozo del abate · Muestra su trabajo intelectual, analiza el relato de Edmond, revela la filiación de Villefort y lo educa; sufre una grave crisis y acepta la promesa de compañía. Capítulo 18 · El tesoro · Expone la historia familiar de los Spada, un fragmento documental y su reconstrucción, declara ser heredero y ofrece el tesoro a Edmond como hijo elegido. La cronología de su arresto y la identidad de su antiguo empleador requieren conciliación. Capítulo 19 · El tercer acceso · Insiste en la fortuna que desea legar, transmite el contenido del documento, sufre una tercera crisis y fallece. Las descripciones médicas y la lateralidad de la parálisis son narrativas. Capítulo 24 · Deslumbramiento · Las descripciones y la enseñanza de Faria orientan la identificación del arcón. Capítulo 28 · Los registros de las prisiones · Boville afirma que Faria murió en febrero y mantiene su caracterización de locura sin comprobar la existencia del tesoro.",
         "characterRange": [
           160510,
           161687
@@ -3864,6 +4171,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Insiste en la fortuna que desea legar, transmite el contenido del documento, sufre una tercera crisis y fallece. Las descripciones médicas y la lateralidad de la parálisis son narrativas."
+          },
+          {
+            "chapter": 24,
+            "characterRange": [
+              498000,
+              511185
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Las descripciones y la enseñanza de Faria orientan la identificación del arcón."
+          },
+          {
+            "chapter": 28,
+            "characterRange": [
+              588000,
+              594500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Boville afirma que Faria murió en febrero y mantiene su caracterización de locura sin comprobar la existencia del tesoro."
           }
         ]
       },
@@ -4000,13 +4325,24 @@
         "name": "Génova (referencia geográfica)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 8",
-        "note": "Capítulo 8 · El castillo de If · Evocada en una posibilidad imaginada por Edmond; no se realiza viaje.",
+        "note": "Capítulo 8 · El castillo de If · Evocada en una posibilidad imaginada por Edmond; no se realiza viaje. Capítulo 25 · El desconocido · Lugar de adquisición del yate.",
         "characterRange": [
           157974,
           159143
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 25,
+            "characterRange": [
+              515500,
+              519000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Lugar de adquisición del yate."
+          }
+        ]
       },
       {
         "id": "toscana",
@@ -4319,13 +4655,24 @@
         "name": "Provenza",
         "kind": "Región",
         "subtitle": "Referente citado en F83 · capítulo 10",
-        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Región citada al solicitar información política.",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Región citada al solicitar información política. Capítulo 26 · La posada del Pont du Gard · Marco de las referencias regionales del narrador.",
         "characterRange": [
           177900,
           179000
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 26,
+            "characterRange": [
+              525183,
+              531000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Marco de las referencias regionales del narrador."
+          }
+        ]
       },
       {
         "id": "dauphine",
@@ -5066,13 +5413,24 @@
         "name": "Petición de Morrel al ministro de Justicia en favor de Edmond",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 13 · Los Cien Días · Villefort dicta, certifica y promete remitir la solicitud, pero el narrador indica que la retiene.",
+        "note": "Capítulo 13 · Los Cien Días · Villefort dicta, certifica y promete remitir la solicitud, pero el narrador indica que la retiene. Capítulo 28 · Los registros de las prisiones · Se fecha explícitamente el 10 de abril de 1815 y se constata la exageración de servicios políticos inducida por Villefort.",
         "characterRange": [
           237000,
           240200
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 28,
+            "characterRange": [
+              594000,
+              596500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se fecha explícitamente el 10 de abril de 1815 y se constata la exageración de servicios políticos inducida por Villefort."
+          }
+        ]
       },
       {
         "id": "entrevista-morrel-cien-dias",
@@ -5092,7 +5450,7 @@
         "name": "Registro general de cárceles (referencia administrativa en la novela)",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 13 · Los Cien Días · Registro al que aluden los personajes; la existencia y práctica administrativa real necesitan verificación independiente. Capítulo 14 · El preso furioso y el preso loco · El inspector consulta un registro con una acusación añadida en letra y tinta diferentes; no confundir este registro local con la afirmación previa de Villefort sobre el registro general.",
+        "note": "Capítulo 13 · Los Cien Días · Registro al que aluden los personajes; la existencia y práctica administrativa real necesitan verificación independiente. Capítulo 14 · El preso furioso y el preso loco · El inspector consulta un registro con una acusación añadida en letra y tinta diferentes; no confundir este registro local con la afirmación previa de Villefort sobre el registro general. Capítulo 28 · Los registros de las prisiones · Boville afirma disponer de libros con entradas, salidas y notas; el visitante consulta documentos asociados al castillo.",
         "characterRange": [
           233000,
           237574
@@ -5108,6 +5466,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "El inspector consulta un registro con una acusación añadida en letra y tinta diferentes; no confundir este registro local con la afirmación previa de Villefort sobre el registro general."
+          },
+          {
+            "chapter": 28,
+            "characterRange": [
+              588000,
+              597791
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Boville afirma disponer de libros con entradas, salidas y notas; el visitante consulta documentos asociados al castillo."
           }
         ]
       },
@@ -5155,13 +5522,24 @@
         "name": "Comerciante español que emplea a Danglars (novela)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 13 · Los Cien Días · Empleador al que Morrel recomienda a Danglars; nombre no indicado.",
+        "note": "Capítulo 13 · Los Cien Días · Empleador al que Morrel recomienda a Danglars; nombre no indicado. Capítulo 27 · El relato · Se describe como banquero y principal de Danglars; nombre no indicado.",
         "characterRange": [
           241300,
           242900
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              567438,
+              570338
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se describe como banquero y principal de Danglars; nombre no indicado."
+          }
+        ]
       },
       {
         "id": "marcha-danglars",
@@ -5207,13 +5585,24 @@
         "name": "Muerte del padre de Edmond Dantès (novela)",
         "kind": "Acontecimiento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 13 · Los Cien Días · Muere cinco meses después del arresto de Edmond, atendido por Mercédès; no es un acontecimiento histórico.",
+        "note": "Capítulo 13 · Los Cien Días · Muere cinco meses después del arresto de Edmond, atendido por Mercédès; no es un acontecimiento histórico. Capítulo 27 · El relato · La causa y duración de su agonía se precisan según Caderousse, no mediante verificación médica independiente.",
         "characterRange": [
           245000,
           246334
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              554000,
+              561638
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La causa y duración de su agonía se precisan según Caderousse, no mediante verificación médica independiente."
+          }
+        ]
       },
       {
         "id": "entierro-padre-dantes",
@@ -5230,16 +5619,27 @@
       },
       {
         "id": "inspector-carceles",
-        "name": "Inspector general de cárceles (personaje de la novela)",
+        "name": "Señor de Boville (inspector de cárceles; identificación narrativa inferida)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 14 · El preso furioso y el preso loco · Visita las prisiones, interroga a Dantès y Faria, y desestima sus solicitudes.",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Visita las prisiones, interroga a Dantès y Faria, y desestima sus solicitudes. Capítulo 28 · Los registros de las prisiones · El señor de Boville afirma haber inspeccionado a Edmond en 1816 o 1817 con escolta, descripción coincidente con el inspector del capítulo 14. Se conserva el identificador, con conciliación inferida, y se registra su situación crediticia y su creencia equivocada en la muerte del preso.",
         "characterRange": [
           246500,
           249000
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 28,
+            "characterRange": [
+              585500,
+              597791
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El señor de Boville afirma haber inspeccionado a Edmond en 1816 o 1817 con escolta, descripción coincidente con el inspector del capítulo 14. Se conserva el identificador, con conciliación inferida, y se registra su situación crediticia y su creencia equivocada en la muerte del preso."
+          }
+        ]
       },
       {
         "id": "inspeccion-if-1816",
@@ -5259,13 +5659,24 @@
         "name": "Nota incriminatoria en el registro de Edmond Dantès",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 14 · El preso furioso y el preso loco · Acusa a Edmond de bonapartismo activo y ordena vigilancia secreta. El narrador observa diferencia de tinta y letra respecto a otras entradas; no identifica aquí quién la añadió.",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Acusa a Edmond de bonapartismo activo y ordena vigilancia secreta. El narrador observa diferencia de tinta y letra respecto a otras entradas; no identifica aquí quién la añadió. Capítulo 28 · Los registros de las prisiones · El visitante concluye por comparación de escritura que la nota marginal es de Villefort; confirmación narrativa, no peritaje histórico.",
         "characterRange": [
           267100,
           268700
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 28,
+            "characterRange": [
+              594000,
+              596500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El visitante concluye por comparación de escritura que la nota marginal es de Villefort; confirmación narrativa, no peritaje histórico."
+          }
+        ]
       },
       {
         "id": "peticion-juicio-dantes",
@@ -5298,7 +5709,7 @@
         "name": "Tesoro que afirma conocer el abate Faria",
         "kind": "Objeto ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 14 · El preso furioso y el preso loco · En esta etapa, afirmación de Faria no comprobada por los funcionarios; la explicación se amplía en el capítulo 18. Capítulo 18 · El tesoro · Faria lo atribuye a César Spada, lo sitúa en Montecristo y estima su valor en dos millones de escudos romanos o trece millones de su moneda. Son cantidades de ficción y una valoración afirmada, no patrimonio histórico. Capítulo 19 · El tercer acceso · Edmond admite que pudo haber existido, pero duda de que haya sobrevivido a los siglos; Faria mantiene su convicción. Capítulo 22 · Los contrabandistas · Se convierte en objetivo de Edmond, aunque distingue libertad ya recuperada y riqueza todavía incierta. Capítulo 23 · La isla de Monte-Cristo · El personaje oscila entre expectativa y duda; todavía no se verifica el hallazgo en el capítulo.",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · En esta etapa, afirmación de Faria no comprobada por los funcionarios; la explicación se amplía en el capítulo 18. Capítulo 18 · El tesoro · Faria lo atribuye a César Spada, lo sitúa en Montecristo y estima su valor en dos millones de escudos romanos o trece millones de su moneda. Son cantidades de ficción y una valoración afirmada, no patrimonio histórico. Capítulo 19 · El tercer acceso · Edmond admite que pudo haber existido, pero duda de que haya sobrevivido a los siglos; Faria mantiene su convicción. Capítulo 22 · Los contrabandistas · Se convierte en objetivo de Edmond, aunque distingue libertad ya recuperada y riqueza todavía incierta. Capítulo 23 · La isla de Monte-Cristo · El personaje oscila entre expectativa y duda; todavía no se verifica el hallazgo en el capítulo. Capítulo 24 · Deslumbramiento · La existencia se confirma dentro de la ficción al abrirse el arcón. No se convierte en hecho histórico. Capítulo 25 · El desconocido · Edmond obtiene liquidez mediante la venta inicial y traslada posteriormente su fortuna, sin reproducir detalles de ocultación.",
         "characterRange": [
           256700,
           265800
@@ -5341,6 +5752,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "El personaje oscila entre expectativa y duda; todavía no se verifica el hallazgo en el capítulo."
+          },
+          {
+            "chapter": 24,
+            "characterRange": [
+              505000,
+              511185
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La existencia se confirma dentro de la ficción al abrirse el arcón. No se convierte en hecho histórico."
+          },
+          {
+            "chapter": 25,
+            "characterRange": [
+              511185,
+              520000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond obtiene liquidez mediante la venta inicial y traslada posteriormente su fortuna, sin reproducir detalles de ocultación."
           }
         ]
       },
@@ -5635,7 +6064,7 @@
         "name": "César Borgia",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 14",
-        "note": "Capítulo 14 · El preso furioso y el preso loco · Referente histórico invocado por Faria en su visión política de Italia. Capítulo 18 · El tesoro · Figura en la historia de la fortuna Spada relatada por Faria; distinguir persona histórica de actuaciones ficticias no contrastadas. Capítulo 19 · El tercer acceso · Edmond lo evoca como ejemplo de un poder que no podría arrebatarle el conocimiento.",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Referente histórico invocado por Faria en su visión política de Italia. Capítulo 18 · El tesoro · Figura en la historia de la fortuna Spada relatada por Faria; distinguir persona histórica de actuaciones ficticias no contrastadas. Capítulo 19 · El tercer acceso · Edmond lo evoca como ejemplo de un poder que no podría arrebatarle el conocimiento. Capítulo 24 · Deslumbramiento · Edmond imagina que Borgia pudo haber encontrado la fortuna antes; hipótesis de un personaje, no hecho histórico.",
         "characterRange": [
           260000,
           261300
@@ -5660,6 +6089,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond lo evoca como ejemplo de un poder que no podría arrebatarle el conocimiento."
+          },
+          {
+            "chapter": 24,
+            "characterRange": [
+              498000,
+              502150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond imagina que Borgia pudo haber encontrado la fortuna antes; hipótesis de un personaje, no hecho histórico."
           }
         ]
       },
@@ -5707,13 +6145,24 @@
         "name": "Júpiter (mitología romana)",
         "kind": "Personaje mitológico",
         "subtitle": "Referente citado en F83 · capítulo 14",
-        "note": "Capítulo 14 · El preso furioso y el preso loco · Alusión mitológica a los gobernantes que se proclamaban hijos de Júpiter.",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Alusión mitológica a los gobernantes que se proclamaban hijos de Júpiter. Capítulo 24 · Deslumbramiento · Aparece en referencias mitológicas a Heracles y los Titanes.",
         "characterRange": [
           265700,
           267150
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 24,
+            "characterRange": [
+              493150,
+              499150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Aparece en referencias mitológicas a Heracles y los Titanes."
+          }
+        ]
       },
       {
         "id": "fortaleza-ham",
@@ -6187,7 +6636,7 @@
         "name": "Alejandro VI (Rodrigo de Borja)",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 16",
-        "note": "Capítulo 16 · Un sabio italiano · Faria lo cita como antecedente de la unidad italiana; las valoraciones del personaje requieren contraste. Capítulo 18 · El tesoro · Aparece en el relato retrospectivo y en el documento reconstruido de Faria. Las imputaciones de apropiación y muertes no se presentan como hechos históricos.",
+        "note": "Capítulo 16 · Un sabio italiano · Faria lo cita como antecedente de la unidad italiana; las valoraciones del personaje requieren contraste. Capítulo 18 · El tesoro · Aparece en el relato retrospectivo y en el documento reconstruido de Faria. Las imputaciones de apropiación y muertes no se presentan como hechos históricos. Capítulo 24 · Deslumbramiento · El narrador describe monedas con su busto; no se verifica un hallazgo numismático histórico.",
         "characterRange": [
           316000,
           318000
@@ -6203,6 +6652,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Aparece en el relato retrospectivo y en el documento reconstruido de Faria. Las imputaciones de apropiación y muertes no se presentan como hechos históricos."
+          },
+          {
+            "chapter": 24,
+            "characterRange": [
+              508000,
+              511185
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El narrador describe monedas con su busto; no se verifica un hallazgo numismático histórico."
           }
         ]
       },
@@ -6532,13 +6990,24 @@
         "name": "Reconstrucción de la denuncia y el encarcelamiento por Faria",
         "kind": "Acontecimiento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 17 · El calabozo del abate · El abate interroga a Edmond, analiza beneficios, acceso a información y testimonios, e identifica el parentesco de Villefort.",
+        "note": "Capítulo 17 · El calabozo del abate · El abate interroga a Edmond, analiza beneficios, acceso a información y testimonios, e identifica el parentesco de Villefort. Capítulo 27 · El relato · El testimonio de Caderousse resulta concordante en parte con la reconstrucción previa de Faria.",
         "characterRange": [
           337300,
           350800
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              561000,
+              564538
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El testimonio de Caderousse resulta concordante en parte con la reconstrucción previa de Faria."
+          }
+        ]
       },
       {
         "id": "reconstruccion-caligrafica",
@@ -6751,13 +7220,24 @@
         "name": "Familia Spada (linaje en el relato del tesoro)",
         "kind": "Colectivo ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 18 · El tesoro · Linaje descrito por Faria, con una fortuna perdida y una transmisión familiar del breviario.",
+        "note": "Capítulo 18 · El tesoro · Linaje descrito por Faria, con una fortuna perdida y una transmisión familiar del breviario. Capítulo 24 · Deslumbramiento · Las armas familiares del arcón coinciden, según Edmond, con la descripción de Faria.",
         "characterRange": [
           375400,
           395230
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 24,
+            "characterRange": [
+              506000,
+              508100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Las armas familiares del arcón coinciden, según Edmond, con la descripción de Faria."
+          }
+        ]
       },
       {
         "id": "familia-borgia-relato",
@@ -7229,7 +7709,7 @@
         "name": "Evasión de Edmond del castillo de If (novela)",
         "kind": "Acontecimiento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 20 · El cementerio del castillo de If · Tras la muerte de Faria, Edmond abandona la prisión en circunstancias de grave peligro. No se reproducen procedimientos. Capítulo 21 · La isla de Tiboulen · El capítulo narra su supervivencia y llegada a tierra; se mantiene como ficción.",
+        "note": "Capítulo 20 · El cementerio del castillo de If · Tras la muerte de Faria, Edmond abandona la prisión en circunstancias de grave peligro. No se reproducen procedimientos. Capítulo 21 · La isla de Tiboulen · El capítulo narra su supervivencia y llegada a tierra; se mantiene como ficción. Capítulo 28 · Los registros de las prisiones · Boville relata retrospectivamente la evasión y supone erróneamente que Edmond murió; la narración anterior acredita su supervivencia ficticia.",
         "characterRange": [
           419200,
           428173
@@ -7245,6 +7725,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "El capítulo narra su supervivencia y llegada a tierra; se mantiene como ficción."
+          },
+          {
+            "chapter": 28,
+            "characterRange": [
+              590000,
+              594500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Boville relata retrospectivamente la evasión y supone erróneamente que Edmond murió; la narración anterior acredita su supervivencia ficticia."
           }
         ]
       },
@@ -7279,13 +7768,24 @@
         "name": "Mistral (viento mediterráneo)",
         "kind": "Fenómeno",
         "subtitle": "Referente citado en F83 · capítulo 20",
-        "note": "Capítulo 20 · El cementerio del castillo de If · Viento identificado por el personaje y explicado en nota 64; no se contrasta la velocidad ni las condiciones.",
+        "note": "Capítulo 20 · El cementerio del castillo de If · Viento identificado por el personaje y explicado en nota 64; no se contrasta la velocidad ni las condiciones. Capítulo 26 · La posada del Pont du Gard · Elemento climático de la descripción de la posada.",
         "characterRange": [
           424000,
           427500
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 26,
+            "characterRange": [
+              525183,
+              527000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Elemento climático de la descripción de la posada."
+          }
+        ]
       },
       {
         "id": "mediterraneo",
@@ -7305,7 +7805,7 @@
         "name": "Jacopo (marinero corso de la novela)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 21 · La isla de Tiboulen · Participa en el rescate de Edmond, le ofrece ayuda y le comunica la fecha; su origen corso se precisa en el capítulo siguiente. Capítulo 22 · Los contrabandistas · Ayuda a Edmond tras resultar herido, rechaza una recompensa monetaria y recibe formación marítima; el narrador precisa que es corso. Capítulo 23 · La isla de Monte-Cristo · Acompaña a Edmond, corre a ayudarle y ofrece quedarse con él renunciando a ganancias.",
+        "note": "Capítulo 21 · La isla de Tiboulen · Participa en el rescate de Edmond, le ofrece ayuda y le comunica la fecha; su origen corso se precisa en el capítulo siguiente. Capítulo 22 · Los contrabandistas · Ayuda a Edmond tras resultar herido, rechaza una recompensa monetaria y recibe formación marítima; el narrador precisa que es corso. Capítulo 23 · La isla de Monte-Cristo · Acompaña a Edmond, corre a ayudarle y ofrece quedarse con él renunciando a ganancias. Capítulo 25 · El desconocido · Recibe una embarcación y recursos, realiza el encargo en Marsella y vuelve con las noticias.",
         "characterRange": [
           443000,
           454999
@@ -7330,6 +7830,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Acompaña a Edmond, corre a ayudarle y ofrece quedarse con él renunciando a ganancias."
+          },
+          {
+            "chapter": 25,
+            "characterRange": [
+              514000,
+              520000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Recibe una embarcación y recursos, realiza el encargo en Marsella y vuelve con las noticias."
           }
         ]
       },
@@ -7338,7 +7847,7 @@
         "name": "Patrón Baldi (Jeune-Amélie, novela)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 21 · La isla de Tiboulen · Evalúa a Edmond y reconoce su habilidad náutica; nombre no indicado todavía en este capítulo. Capítulo 22 · Los contrabandistas · Desconfía inicialmente de Edmond, aprecia sus habilidades y desea retenerlo. Elige Montecristo para una reunión narrativa. Capítulo 23 · La isla de Monte-Cristo · Reconoce la superior competencia del protagonista, muestra disposición a posponer su actividad para ayudarlo y es llamado Baldi explícitamente por Jacopo.",
+        "note": "Capítulo 21 · La isla de Tiboulen · Evalúa a Edmond y reconoce su habilidad náutica; nombre no indicado todavía en este capítulo. Capítulo 22 · Los contrabandistas · Desconfía inicialmente de Edmond, aprecia sus habilidades y desea retenerlo. Elige Montecristo para una reunión narrativa. Capítulo 23 · La isla de Monte-Cristo · Reconoce la superior competencia del protagonista, muestra disposición a posponer su actividad para ayudarlo y es llamado Baldi explícitamente por Jacopo. Capítulo 25 · El desconocido · Trata de retener a Edmond antes de su marcha.",
         "characterRange": [
           445000,
           454999
@@ -7363,6 +7872,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Reconoce la superior competencia del protagonista, muestra disposición a posponer su actividad para ayudarlo y es llamado Baldi explícitamente por Jacopo."
+          },
+          {
+            "chapter": 25,
+            "characterRange": [
+              512000,
+              515500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Trata de retener a Edmond antes de su marcha."
           }
         ]
       },
@@ -7371,7 +7889,7 @@
         "name": "Jeune-Amélie (tartana de la novela)",
         "kind": "Embarcación ficticia",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 21 · La isla de Tiboulen · Embarcación que rescata a Edmond; el capítulo 22 da su nombre. Capítulo 22 · Los contrabandistas · La tartana recibe su nombre explícito; se revela la actividad ilícita de su tripulación. Capítulo 23 · La isla de Monte-Cristo · Llega a Montecristo y vuelve a partir mientras Edmond permanece allí.",
+        "note": "Capítulo 21 · La isla de Tiboulen · Embarcación que rescata a Edmond; el capítulo 22 da su nombre. Capítulo 22 · Los contrabandistas · La tartana recibe su nombre explícito; se revela la actividad ilícita de su tripulación. Capítulo 23 · La isla de Monte-Cristo · Llega a Montecristo y vuelve a partir mientras Edmond permanece allí. Capítulo 25 · El desconocido · Regresa a buscar a Edmond, que abandona la tripulación al concluir su acuerdo.",
         "characterRange": [
           439000,
           454999
@@ -7396,6 +7914,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Llega a Montecristo y vuelve a partir mientras Edmond permanece allí."
+          },
+          {
+            "chapter": 25,
+            "characterRange": [
+              512000,
+              515500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Regresa a buscar a Edmond, que abandona la tripulación al concluir su acuerdo."
           }
         ]
       },
@@ -7513,13 +8040,24 @@
         "name": "Fin de los catorce años de cautiverio de Edmond (28-02-1829, novela)",
         "kind": "Acontecimiento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 21 · La isla de Tiboulen · Jacopo comunica la fecha y el narrador cifra catorce años de prisión; cronología interna.",
+        "note": "Capítulo 21 · La isla de Tiboulen · Jacopo comunica la fecha y el narrador cifra catorce años de prisión; cronología interna. Capítulo 28 · Los registros de las prisiones · La versión oficial del desenlace se revela distinta de la experiencia narrada.",
         "characterRange": [
           452000,
           454999
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 28,
+            "characterRange": [
+              590000,
+              594500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La versión oficial del desenlace se revela distinta de la experiencia narrada."
+          }
+        ]
       },
       {
         "id": "faro-planier",
@@ -7552,13 +8090,24 @@
         "name": "Livorno (Livourne en la edición)",
         "kind": "Ciudad",
         "subtitle": "Referente citado en F83 · capítulo 21",
-        "note": "Capítulo 21 · La isla de Tiboulen · Destino declarado de la tartana.",
+        "note": "Capítulo 21 · La isla de Tiboulen · Destino declarado de la tartana. Capítulo 25 · El desconocido · Escenario de la primera venta narrada de joyas y despedida de la tripulación.",
         "characterRange": [
           448000,
           454999
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 25,
+            "characterRange": [
+              513000,
+              515500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Escenario de la primera venta narrada de joyas y despedida de la tripulación."
+          }
+        ]
       },
       {
         "id": "malta",
@@ -7643,13 +8192,24 @@
         "name": "Acuerdo de incorporación de Edmond a la Jeune-Amélie",
         "kind": "Obligación ficticia",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 22 · Los contrabandistas · Acepta trabajar durante tres meses y recibe un adelanto a cuenta de sus ganancias.",
+        "note": "Capítulo 22 · Los contrabandistas · Acepta trabajar durante tres meses y recibe un adelanto a cuenta de sus ganancias. Capítulo 25 · El desconocido · Termina el periodo de enrolamiento.",
         "characterRange": [
           460000,
           462000
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 25,
+            "characterRange": [
+              514000,
+              515500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Termina el periodo de enrolamiento."
+          }
+        ]
       },
       {
         "id": "expediciones-contrabando",
@@ -7914,39 +8474,72 @@
         "name": "Indicios materiales observados por Edmond en Montecristo (novela)",
         "kind": "Objeto ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 23 · La isla de Monte-Cristo · El personaje interpreta marcas como posible evidencia de una intervención humana; no se acredita su origen ni se detalla su localización.",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · El personaje interpreta marcas como posible evidencia de una intervención humana; no se acredita su origen ni se detalla su localización. Capítulo 24 · Deslumbramiento · Edmond interpreta indicios materiales a la luz de su formación y del relato previo; la constatación final no convierte todas sus inferencias intermedias en hechos.",
         "characterRange": [
           481500,
           484400
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 24,
+            "characterRange": [
+              490150,
+              505150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond interpreta indicios materiales a la luz de su formación y del relato previo; la constatación final no convierte todas sus inferencias intermedias en hechos."
+          }
+        ]
       },
       {
         "id": "busqueda-tesoro-montecristo",
         "name": "Inicio de la búsqueda del tesoro por Edmond en Montecristo",
         "kind": "Acontecimiento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 23 · La isla de Monte-Cristo · Edmond intenta contrastar las referencias del documento; el tesoro todavía no se encuentra en este capítulo.",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Edmond intenta contrastar las referencias del documento; el tesoro todavía no se encuentra en este capítulo. Capítulo 24 · Deslumbramiento · La búsqueda culmina con el hallazgo narrativo; se separan indicios e identificación final.",
         "characterRange": [
           477000,
           490150
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 24,
+            "characterRange": [
+              490150,
+              511185
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La búsqueda culmina con el hallazgo narrativo; se separan indicios e identificación final."
+          }
+        ]
       },
       {
         "id": "aparente-caida-dantes",
         "name": "Aparente caída de Edmond en la isla (novela)",
         "kind": "Acontecimiento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 23 · La isla de Monte-Cristo · Los marineros creen que se ha lesionado; al quedar solo actúa con agilidad, lo que cuestiona la apariencia.",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Los marineros creen que se ha lesionado; al quedar solo actúa con agilidad, lo que cuestiona la apariencia. Capítulo 24 · Deslumbramiento · El narrador confirma que la caída del capítulo anterior fue fingida; no se reconstruye un procedimiento de engaño.",
         "characterRange": [
           484000,
           490150
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 24,
+            "characterRange": [
+              492000,
+              493150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El narrador confirma que la caída del capítulo anterior fue fingida; no se reconstruye un procedimiento de engaño."
+          }
+        ]
       },
       {
         "id": "alibaba",
@@ -8074,6 +8667,1671 @@
         "characterRange": [
           485000,
           487500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "hallazgo-tesoro-montecristo",
+        "name": "Hallazgo del tesoro de los Spada por Edmond (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · Edmond encuentra un arcón que identifica por las armas familiares de Spada y observa su contenido. Confirma la existencia del tesoro dentro de la narración.",
+        "characterRange": [
+          497000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "arcon-spada",
+        "name": "Arcón del tesoro de Spada (novela)",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · Recipiente de la fortuna descrita por el narrador; contiene moneda, lingotes y joyas.",
+        "characterRange": [
+          505000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "armas-spada",
+        "name": "Armas heráldicas de la familia Spada en el arcón (novela)",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · Identificación heráldica que Edmond relaciona con la descripción de Faria; no acredita un objeto histórico.",
+        "characterRange": [
+          506000,
+          508100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "inventario-tesoro-spada",
+        "name": "Inventario narrativo de la fortuna hallada por Edmond",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · El narrador enumera mil barras de oro, monedas y piedras preciosas; cantidades de ficción, sin tasación real completa.",
+        "characterRange": [
+          508000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "grutas-montecristo",
+        "name": "Grutas del tesoro de Montecristo (escenario de ficción)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · Espacio en el que se desarrolla el hallazgo narrativo, no localización arqueológica acreditada.",
+        "characterRange": [
+          497000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "bergantin-operacion-montecristo",
+        "name": "Bergantín de la operación de Montecristo (novela)",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · Buque sin nombre que abandona la isla tras la operación del capítulo anterior.",
+        "characterRange": [
+          490800,
+          493150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "estrecho-bonifacio",
+        "name": "Estrecho de Bonifacio",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · Referencia geográfica del paisaje y de la salida de un buque en el relato.",
+        "characterRange": [
+          490800,
+          493150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "hercules",
+        "name": "Heracles (Hércules)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · Alusión a la fuerza del héroe en la comparación narrativa.",
+        "characterRange": [
+          493150,
+          496150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "alcmena",
+        "name": "Alcmena (mitología griega)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · Nota 73 la menciona como madre de Heracles.",
+        "characterRange": [
+          493150,
+          496150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "sisifo",
+        "name": "Sísifo (mitología griega)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · Comparación con el esfuerzo de Edmond; nota 74 remite a la tradición mítica.",
+        "characterRange": [
+          496150,
+          499150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "titanes",
+        "name": "Titanes (mitología griega)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · Alusión a la lucha mitológica contra Júpiter.",
+        "characterRange": [
+          496150,
+          499150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "homero",
+        "name": "Homero",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · La nota 74 atribuye el relato del castigo de Sísifo a la Odisea.",
+        "characterRange": [
+          497000,
+          499150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "odisea",
+        "name": "Odisea (obra atribuida a Homero)",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · Obra citada por la nota 74.",
+        "characterRange": [
+          497000,
+          499150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "alarico-i",
+        "name": "Alarico I (referente histórico)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · Edmond invoca una tradición funeraria; la nota 75 contiene una datación problemática que no se valida.",
+        "characterRange": [
+          499000,
+          502150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cosenza",
+        "name": "Cosenza",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · Lugar citado en nota 75 sobre Alarico.",
+        "characterRange": [
+          499000,
+          502150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "calabria",
+        "name": "Calabria",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · Región mencionada por la nota 75.",
+        "characterRange": [
+          499000,
+          502150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "busento",
+        "name": "Río Busento",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 24",
+        "note": "Capítulo 24 · Deslumbramiento · Lugar vinculado por una tradición a la sepultura de Alarico; no se afirma como hecho comprobado.",
+        "characterRange": [
+          499000,
+          502150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "venta-diamantes-livorno",
+        "name": "Venta de cuatro diamantes por Edmond en Livorno (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · La narración cifra cuatro piedras a 5.000 francos cada una, 20.000 en total; no acredita precios de mercado históricos.",
+        "characterRange": [
+          513000,
+          515000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "mercader-diamantes-livorno",
+        "name": "Comerciante de diamantes de Livorno (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Comprador anónimo de cuatro diamantes. La descripción religiosa del narrador no permite inferir una conducta general de ningún grupo.",
+        "characterRange": [
+          513000,
+          514800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "barca-jacopo",
+        "name": "Embarcación entregada por Edmond a Jacopo (novela)",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Edmond entrega una embarcación y recursos a Jacopo, encargándole obtener noticias de su familia.",
+        "characterRange": [
+          514000,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "encargo-jacopo-marsella",
+        "name": "Encargo de obtener noticias del padre de Edmond y Mercédès",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Jacopo busca noticias en Marsella y comunica el fallecimiento de Louis y la desaparición de Mercédès.",
+        "characterRange": [
+          514000,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "yate-edmond",
+        "name": "Yate adquirido por Edmond en Génova (novela)",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Embarcación adquirida tras el hallazgo para sus desplazamientos; no se recogen modificaciones orientadas a ocultación.",
+        "characterRange": [
+          515500,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "armador-genoves",
+        "name": "Constructor o armador genovés del yate (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Vende el yate a Edmond por una cantidad superior a la pactada con el cliente inicial.",
+        "characterRange": [
+          515500,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "comprador-ingles-yate",
+        "name": "Cliente inglés inicial del yate (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Había pactado adquirir el yate por 40.000 francos; el constructor calcula que puede satisfacerlo con otro.",
+        "characterRange": [
+          515500,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "compra-yate-genova",
+        "name": "Compra del yate por Edmond en Génova",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Precio narrativo de 60.000 francos frente a los 40.000 del encargo inicial.",
+        "characterRange": [
+          515500,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pasaporte-wilmore",
+        "name": "Pasaporte con el nombre de lord Wilmore (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Documento que Edmond presenta al regresar y cuyo nombre adopta; no acredita identidad real ni se detalla su obtención.",
+        "characterRange": [
+          519000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "identidad-lord-wilmore",
+        "name": "Lord Wilmore (identidad adoptada por Edmond Dantès)",
+        "kind": "Identidad ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · El narrador vincula expresamente este nombre y título al pasaporte que emplea Edmond.",
+        "characterRange": [
+          519000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "regreso-dantes-marsella",
+        "name": "Regreso de Edmond a Marsella tras su cautiverio (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Vuelve bajo otra identidad, busca información y visita los lugares de su vida anterior.",
+        "characterRange": [
+          519000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "marinero-pharaon-reencuentro",
+        "name": "Antiguo marinero del Pharaon encontrado por Edmond (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · No lo reconoce y advierte que ha recibido una moneda de mayor valor del que suponía.",
+        "characterRange": [
+          519500,
+          521300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "portero-casa-meilhan",
+        "name": "Portero de la casa de las Alamedas de Meilhan (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Facilita acceso a la antigua vivienda y comunica el paradero de Caderousse.",
+        "characterRange": [
+          521000,
+          524000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "inquilinos-casa-dantes",
+        "name": "Pareja de inquilinos de la antigua vivienda de Louis Dantès (novela)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Recién casados, permiten al desconocido visitar la habitación y muestran respeto por su tristeza.",
+        "characterRange": [
+          521000,
+          524500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "propietario-casa-meilhan",
+        "name": "Propietario anterior de la casa de las Alamedas de Meilhan (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Vende a Edmond la casa.",
+        "characterRange": [
+          523000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "compra-casa-meilhan",
+        "name": "Compra por Edmond de la casa de las Alamedas de Meilhan",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · La compra se cifra en 25.000 francos; el narrador estima un valor inferior y destaca su motivación afectiva.",
+        "characterRange": [
+          523000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "notario-casa-meilhan",
+        "name": "Notario de la compra de la casa de Meilhan (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Comunica a los inquilinos la propuesta de cambio de vivienda.",
+        "characterRange": [
+          523000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pescadores-catalans-informantes",
+        "name": "Familia de pescadores consultada en los Catalans (novela)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Aporta información a Edmond y recibe una embarcación de pesca como agradecimiento.",
+        "characterRange": [
+          524000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "barca-regalo-pescadores",
+        "name": "Barca de pesca regalada a los informantes de los Catalans (novela)",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 25 · El desconocido · Regalo del desconocido tras su investigación.",
+        "characterRange": [
+          524000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "filoctetes",
+        "name": "Filoctetes (mitología griega)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado en F83 · capítulo 25",
+        "note": "Capítulo 25 · El desconocido · Comparación con el personaje herido de la tradición griega.",
+        "characterRange": [
+          512000,
+          514000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "toulon",
+        "name": "Tolón (Toulon en la edición)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 25",
+        "note": "Capítulo 25 · El desconocido · Referente geográfico del guardacostas descrito por los marineros.",
+        "characterRange": [
+          513000,
+          514000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "suiza",
+        "name": "Suiza (referencia geográfica en F83)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 25",
+        "note": "Capítulo 25 · El desconocido · Destino de viaje del cliente inglés, según la narración.",
+        "characterRange": [
+          515500,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "bellegarde",
+        "name": "Bellegarde (Gard, Francia)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 25",
+        "note": "Capítulo 25 · El desconocido · Localidad de referencia para ubicar la posada de Caderousse. Capítulo 26 · La posada del Pont du Gard · Referencia geográfica de la posada y la llegada del visitante.",
+        "characterRange": [
+          523000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 26,
+            "characterRange": [
+              525183,
+              533000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Referencia geográfica de la posada y la llegada del visitante."
+          }
+        ]
+      },
+      {
+        "id": "beaucaire",
+        "name": "Beaucaire (Gard, Francia)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 25",
+        "note": "Capítulo 25 · El desconocido · Localidad citada en relación con la nueva ocupación de Caderousse. Capítulo 26 · La posada del Pont du Gard · Referencia de localización de la posada y del nuevo canal.",
+        "characterRange": [
+          523000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 26,
+            "characterRange": [
+              525183,
+              531000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Referencia de localización de la posada y del nuevo canal."
+          }
+        ]
+      },
+      {
+        "id": "posada-pont-du-gard",
+        "name": "Posada del Pont du Gard de Caderousse (novela)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Establecimiento de Gaspard Caderousse y Madeleine Radelle; el narrador atribuye su decadencia al cambio del transporte.",
+        "characterRange": [
+          525183,
+          532500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "madeleine-radelle",
+        "name": "Madeleine Radelle, la Carconte (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Esposa de Gaspard Caderousse, enferma en el relato; desconfía de las intenciones del visitante y participa en la discusión del legado. Capítulo 27 · El relato · Duda de la autenticidad del diamante después de la salida del visitante.",
+        "characterRange": [
+          528000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              581938,
+              584493
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Duda de la autenticidad del diamante después de la salida del visitante."
+          }
+        ]
+      },
+      {
+        "id": "trinette",
+        "name": "Trinette (criada de la posada, novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Criada mencionada al describir el establecimiento.",
+        "characterRange": [
+          527500,
+          529000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pacaud",
+        "name": "Pacaud (mozo de la posada, novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Mozo que presta servicio en la posada.",
+        "characterRange": [
+          527500,
+          529000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "margotin",
+        "name": "Margotin (perro de la posada, novela)",
+        "kind": "Animal ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Perro guardián de la posada, llamado por su nombre.",
+        "characterRange": [
+          533000,
+          537000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "identidad-abate-visitante",
+        "name": "Abate visitante de Caderousse (identidad narrativa de Edmond; nombre aún no indicado)",
+        "kind": "Identidad ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El personaje se presenta como sacerdote italiano y supuesto ejecutor de Edmond; los indicios narrativos apuntan a Dantès, pero el nombre no aparece todavía. Capítulo 27 · El relato · El visitante obtiene el testimonio, entrega el diamante y recibe el monedero. Se mantiene la identificación narrativa inferida con Edmond, sin anticipar su nombre.",
+        "characterRange": [
+          533000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              552938,
+              584493
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El visitante obtiene el testimonio, entrega el diamante y recibe el monedero. Se mantiene la identificación narrativa inferida con Edmond, sin anticipar su nombre."
+          }
+        ]
+      },
+      {
+        "id": "entrevista-caderousse-abate",
+        "name": "Entrevista del abate visitante con Caderousse en la posada",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El visitante pide información sobre Edmond, presenta un supuesto legado y provoca que Caderousse acepte relatar los acontecimientos. Se separan versiones y hechos.",
+        "characterRange": [
+          533000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "diamante-caderousse",
+        "name": "Diamante presentado a Caderousse por el abate visitante (novela)",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Joya cuya valoración declarada es de 50.000 francos; su procedencia relatada y tasación no están comprobadas en este capítulo. Capítulo 27 · El relato · El visitante entrega la joya; su autenticidad todavía es puesta en duda por Madeleine.",
+        "characterRange": [
+          540000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              580500,
+              584493
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El visitante entrega la joya; su autenticidad todavía es puesta en duda por Madeleine."
+          }
+        ]
+      },
+      {
+        "id": "supuesto-legado-dantes",
+        "name": "Supuesto legado de Edmond relatado por el abate visitante",
+        "kind": "Declaración ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El visitante atribuye a un supuesto moribundo instrucciones de distribuir un diamante; es una declaración oral, no testamento acreditado.",
+        "characterRange": [
+          540000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pont-du-gard",
+        "name": "Pont du Gard",
+        "kind": "Monumento",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Puente que da nombre y sirve de rótulo a la posada narrativa; no se confunde con el establecimiento ficticio.",
+        "characterRange": [
+          525183,
+          527000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "durance",
+        "name": "Río Durance",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Referente geográfico de una observación irónica del narrador.",
+        "characterRange": [
+          525183,
+          527000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "parlamento-provenza",
+        "name": "Parlamento de Provenza (referencia histórica)",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Alusión del narrador en la descripción regional, sin identificación documental adicional.",
+        "characterRange": [
+          525183,
+          527000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "canal-beaucaire-aigues-mortes",
+        "name": "Canal de Beaucaire a Aigues-Mortes",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Infraestructura cuya apertura habría reducido los viajeros de la posada según el narrador.",
+        "characterRange": [
+          527000,
+          531000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "aigues-mortes",
+        "name": "Aigues-Mortes",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Localidad referida en relación con el canal y las lagunas.",
+        "characterRange": [
+          527000,
+          530500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "rodano",
+        "name": "Río Ródano (Rhône)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Referente hidrográfico citado en relación con el canal.",
+        "characterRange": [
+          527000,
+          529000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "camarga",
+        "name": "Camarga (Camargue)",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Referente geográfico de la descripción de la enfermedad de Madeleine.",
+        "characterRange": [
+          528000,
+          530500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "carconte-localidad",
+        "name": "La Carconte (localidad de origen según la novela)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Topónimo de la edición asociado al sobrenombre de Madeleine; identificación externa pendiente.",
+        "characterRange": [
+          529000,
+          530500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "salon-provenza",
+        "name": "Salon-de-Provence (Salon en la edición)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Referencia geográfica de La Carconte.",
+        "characterRange": [
+          529000,
+          530500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "lambesc",
+        "name": "Lambesc",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Referencia geográfica de La Carconte.",
+        "characterRange": [
+          529000,
+          530500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tarasca",
+        "name": "Tarasca (figura festiva)",
+        "kind": "Objeto",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Alusión a procesiones y costumbres; la nota 79 requiere contextualización histórica.",
+        "characterRange": [
+          530500,
+          533800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "corpus-christi",
+        "name": "Corpus Christi (festividad religiosa)",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La nota 79 la vincula con la figura de la tarasca.",
+        "characterRange": [
+          532000,
+          534000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cahors",
+        "name": "Cahors (referencia vinícola)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Topónimo asociado al vino ofrecido al visitante.",
+        "characterRange": [
+          534000,
+          537000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "impresiones-viaje-midi",
+        "name": "Nouvelles impressions de voyage : Le Midi de la France (obra de Dumas)",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 26",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La nota 78 la atribuye a Dumas y señala publicación en 1841; no se contrasta aquí.",
+        "characterRange": [
+          525183,
+          527000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "testimonio-caderousse",
+        "name": "Testimonio retrospectivo de Gaspard Caderousse sobre Edmond y sus allegados",
+        "kind": "Declaración ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Declaración oral en la posada sobre hechos observados, rumores y opiniones; no es una transcripción histórica ni una declaración judicial.",
+        "characterRange": [
+          552938,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "monedero-morrel",
+        "name": "Monedero de seda encarnada de Morrel (novela)",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse afirma haber conservado la bolsa que Morrel dejó para el padre de Edmond; la entrega al visitante.",
+        "characterRange": [
+          564000,
+          582200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "medico-padre-dantes",
+        "name": "Médico que atiende a Louis Dantès (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse le atribuye un diagnóstico; la causa de muerte no se valida médicamente.",
+        "characterRange": [
+          558500,
+          561638
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "casero-padre-dantes",
+        "name": "Casero de Louis Dantès en la época de su enfermedad (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse afirma que comunicó atrasos y amenazas de desalojo; no se confirma si es el propietario posterior.",
+        "characterRange": [
+          557000,
+          559500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "esposa-morrel",
+        "name": "Esposa del señor Morrel (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse describe su apoyo al esposo durante dificultades financieras; aún no aparece su nombre.",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "hija-morrel",
+        "name": "Hija del señor Morrel (novela; nombre aún no indicado)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Su matrimonio proyectado habría sido rechazado por la familia del pretendiente a causa de la quiebra, según Caderousse.",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "hijo-morrel",
+        "name": "Hijo del señor Morrel (novela; nombre aún no indicado)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse lo identifica como militar, sin nombre ni cuerpo concreto.",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pretendiente-hija-morrel",
+        "name": "Pretendiente de la hija de Morrel (novela; sin nombre)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse afirma que su familia no consiente el matrimonio proyectado.",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "crisis-morrel",
+        "name": "Crisis financiera de Morrel e hijos (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse atribuye la crisis a pérdidas de buques y quiebras de terceros; las cifras y evaluación aún son su testimonio. Capítulo 28 · Los registros de las prisiones · El alcalde y Boville ofrecen información adicional, con variaciones en las cantidades de pérdidas y quiebras.",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 28,
+            "characterRange": [
+              584493,
+              590293
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El alcalde y Boville ofrecen información adicional, con variaciones en las cantidades de pérdidas y quiebras."
+          }
+        ]
+      },
+      {
+        "id": "primera-esposa-danglars",
+        "name": "Primera esposa de Danglars (novela; sin nombre)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse afirma que era hija de su principal y que Danglars enviudó.",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "madame-nargonne",
+        "name": "Madame Nargonne (segunda esposa de Danglars en el relato)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Viuda con la que se casa Danglars según Caderousse; no se añade nombre de pila no citado.",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "senor-servieux",
+        "name": "Señor Servieux (padre de madame Nargonne, según Caderousse)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · El testigo lo describe como canciller; no se identifica con el Salvieux anterior sin prueba.",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "ascenso-danglars",
+        "name": "Ascenso económico y social de Danglars (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse atribuye su riqueza a empleo bancario, aprovisionamiento y operaciones financieras, además de matrimonio y ennoblecimiento.",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "general-protector-fernand",
+        "name": "General protector de Fernand (novela; no identificado)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse lo vincula con el ascenso de Fernand; no se fija una identidad histórica a partir de conjeturas.",
+        "characterRange": [
+          569000,
+          571500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "ascenso-fernand",
+        "name": "Ascenso militar y social de Fernand, conde de Morcerf (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse relata su ascenso, título y supuesta actividad en España y Grecia; la cronología requiere revisión.",
+        "characterRange": [
+          569000,
+          573300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "matrimonio-fernand-mercedes",
+        "name": "Matrimonio de Fernand y Mercédès (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse refiere su celebración en Accoules y la salida posterior de los Catalans.",
+        "characterRange": [
+          573000,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "albert-morcerf",
+        "name": "Albert (hijo de Fernand y Mercédès, novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse lo identifica por su nombre de pila en relación con la educación recibida de su madre.",
+        "characterRange": [
+          577500,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "palacio-danglars",
+        "name": "Residencia de Danglars en la calle de Mont-Blanc (novela)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse describe sus signos de riqueza y residencia parisina.",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "residencia-morcerf",
+        "name": "Residencia de los Morcerf en la calle de Helder (novela)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · El testigo identifica el domicilio de Fernand; no se vincula a una residencia real.",
+        "characterRange": [
+          572000,
+          573300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "entrega-diamante-caderousse",
+        "name": "Entrega del diamante a Caderousse y recepción del monedero",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 27 · El relato · El visitante entrega la joya al posadero y recibe la bolsa de Morrel; el valor todavía se basa en lo declarado.",
+        "characterRange": [
+          580500,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "batalla-ligny",
+        "name": "Batalla de Ligny",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Caderousse la cita en la carrera de Fernand; la nota 80 aporta información histórica no contrastada aquí.",
+        "characterRange": [
+          569000,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "intervencion-francesa-espana-1823",
+        "name": "Intervención francesa en España de 1823",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Marco histórico citado en las carreras de Danglars y Fernand, que son ficticias.",
+        "characterRange": [
+          567438,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "batalla-trocadero",
+        "name": "Batalla del Trocadero",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Referencia de Caderousse al ascenso militar de Fernand y de la nota 82.",
+        "characterRange": [
+          570000,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "trienio-liberal",
+        "name": "Trienio Liberal (1820–1823)",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · La nota 82 lo menciona como contexto histórico de la intervención francesa.",
+        "characterRange": [
+          570000,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "fernando-vii",
+        "name": "Fernando VII",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Monarca citado por la nota 82.",
+        "characterRange": [
+          570000,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "guerra-independencia-griega",
+        "name": "Guerra de independencia griega",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Marco de la supuesta trayectoria de Fernand; la nota 83 aporta fechas que requieren contraste.",
+        "characterRange": [
+          571000,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "grecia-historica",
+        "name": "Grecia (referente histórico de la independencia)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Referente territorial del episodio narrado, sin confundirlo con una entidad financiera moderna.",
+        "characterRange": [
+          571000,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "imperio-otomano-f83",
+        "name": "Imperio otomano (referencia histórica a Turquía en F83)",
+        "kind": "Estado",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Potencia citada en relación con la independencia griega.",
+        "characterRange": [
+          571000,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "atenas",
+        "name": "Atenas (ciudad histórica)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Referencia de la atención europea según Caderousse.",
+        "characterRange": [
+          571000,
+          573238
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ali-pacha",
+        "name": "Alí Pachá de Jánina",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Gobernante histórico citado. La supuesta relación con Fernand es ficción y la cronología de su muerte en la nota contradice la secuencia narrada.",
+        "characterRange": [
+          572000,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "mehmed-ii",
+        "name": "Mehmed II (Mohammed II en la edición)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · La nota 83 lo menciona en su relato del dominio otomano sobre Grecia.",
+        "characterRange": [
+          573238,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "albania",
+        "name": "Albania (referencia histórica en nota 84)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Referente territorial del dominio atribuido a Alí Pachá.",
+        "characterRange": [
+          573238,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tesalia",
+        "name": "Tesalia",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Región mencionada por la nota 84.",
+        "characterRange": [
+          573238,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "epiro",
+        "name": "Epiro",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Región mencionada por la nota 84.",
+        "characterRange": [
+          573238,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "janina",
+        "name": "Jánina (Ioánina)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Ciudad vinculada en la nota editorial con Alí Pachá.",
+        "characterRange": [
+          573238,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "kourchid-pacha",
+        "name": "Kourchid Pachá (grafía de la edición)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · La nota lo menciona en relación con la rendición de Alí Pachá.",
+        "characterRange": [
+          573238,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "hamlet",
+        "name": "Hamlet (obra de William Shakespeare)",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · La nota 85 identifica una cita del visitante; la generalización de género no constituye conclusión válida.",
+        "characterRange": [
+          576000,
+          579038
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "perpignan",
+        "name": "Perpiñán (Perpignan en la edición)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Lugar donde Caderousse dice haber visto a Mercédès con su hijo.",
+        "characterRange": [
+          577000,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "calle-mont-blanc",
+        "name": "Calle de Mont-Blanc (París, referencia histórica de la novela)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Topónimo parisino citado en el relato; identificación histórica por contrastar.",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "calle-helder",
+        "name": "Calle de Helder (París, referencia de la novela)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Topónimo de París citado por el testigo.",
+        "characterRange": [
+          572000,
+          573300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "iglesia-accoules",
+        "name": "Iglesia de los Accoules (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Lugar del matrimonio narrado; distinta del campanario ya registrado.",
+        "characterRange": [
+          576000,
+          579038
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "feria-beaucaire",
+        "name": "Feria de Beaucaire (referencia en F83)",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 27",
+        "note": "Capítulo 27 · El relato · Caderousse menciona la feria para comprobar el valor de la joya; no se acredita la fecha o asistencia histórica.",
+        "characterRange": [
+          582200,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "thomson-french",
+        "name": "Casa Thomson y French (Roma, empresa de la novela)",
+        "kind": "Empresa ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Casa financiera que el comisionista dice representar; no se valida su existencia histórica ni su autorización.",
+        "characterRange": [
+          584493,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "identidad-comisionista-thomson",
+        "name": "Comisionista inglés de Thomson y French (identidad narrativa inferida de Edmond)",
+        "kind": "Identidad ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El narrador lo presenta como representante de la casa. Su reacción y conocimiento del expediente permiten identificarlo narrativamente con Edmond, sin anticipar un nombre no mencionado.",
+        "characterRange": [
+          584493,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "credito-boville-morrel",
+        "name": "Crédito de 200.000 francos de Boville frente a Morrel (novela)",
+        "kind": "Obligación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El acreedor declara dos vencimientos de 100.000 francos; considera incierta su recuperación.",
+        "characterRange": [
+          586000,
+          589500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "credito-alcalde-morrel",
+        "name": "Crédito del alcalde frente a Morrel (novela)",
+        "kind": "Obligación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El alcalde declara ser acreedor por unos 10.000 francos.",
+        "characterRange": [
+          584493,
+          587393
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "exposicion-thomson-morrel",
+        "name": "Exposición crediticia declarada de Thomson y French frente a Morrel",
+        "kind": "Obligación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El visitante declara unos 100.000 francos confiados a Morrel; no se valida el saldo ni la representación.",
+        "characterRange": [
+          584493,
+          587393
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "hija-boville",
+        "name": "Hija del señor de Boville (novela; sin nombre)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Boville afirma que los créditos constituían la dote destinada a su matrimonio.",
+        "characterRange": [
+          586000,
+          588200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cesion-credito-boville",
+        "name": "Cesión del crédito de Boville al comisionista (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Se acuerda pagar los 200.000 francos a la par; Boville realiza endoso y recibo.",
+        "characterRange": [
+          587000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "endoso-boville",
+        "name": "Endoso y recibo del crédito de Boville (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Documento de cesión y constancia del cobro en la escena.",
+        "characterRange": [
+          596000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "acta-defuncion-dantes",
+        "name": "Acta de defunción de Edmond Dantès según Boville (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Boville asegura que existe un acta y cree muerto a Edmond; la afirmación contradice la supervivencia narrada. No se observa materialmente el acta.",
+        "characterRange": [
+          593000,
+          594500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "expediente-penitenciario-dantes",
+        "name": "Expediente penitenciario de Edmond Dantès (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Contiene denuncia, interrogatorio, petición de Morrel e informe; el visitante los examina.",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "expediente-penitenciario-faria",
+        "name": "Expediente penitenciario de Faria (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El visitante solicita información sobre Faria y consulta su registro.",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "acta-interrogatorio-dantes",
+        "name": "Acta del interrogatorio de Edmond (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El documento examinado no menciona a Noirtier; se distingue del acontecimiento del interrogatorio.",
+        "characterRange": [
+          594000,
+          596500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "informe-villefort-dantes",
+        "name": "Informe de Villefort sobre Dantès (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Se menciona entre los documentos conservados en el expediente; no fusionar sin más con otras notas.",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "certificacion-villefort-peticion",
+        "name": "Certificación de Villefort en la solicitud de Morrel (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Corrobora en la solicitud servicios bonapartistas exagerados; sirve al visitante para comparar la letra con la nota marginal.",
+        "characterRange": [
+          594000,
+          596500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "consulta-registros-penitenciarios",
+        "name": "Consulta y contraste del expediente de Edmond y Faria (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El visitante examina registros y documentos y reconoce su correspondencia con los hechos vividos; no se divulgan procedimientos de acceso indebido.",
+        "characterRange": [
+          588000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "drapeau-blanc",
+        "name": "Le Drapeau blanc (periódico ultrarrealista citado)",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 28",
+        "note": "Capítulo 28 · Los registros de las prisiones · El narrador menciona su lectura y la nota 87 aporta datos de publicación; sin contraste independiente.",
+        "characterRange": [
+          596000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "nanquin",
+        "name": "Nankín (referencia textil en nota 86)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 28",
+        "note": "Capítulo 28 · Los registros de las prisiones · La nota editorial vincula la tela denominada nanquín con la localidad china.",
+        "characterRange": [
+          584493,
+          586500
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
         "ontology": "real_reference"
@@ -8279,6 +10537,46 @@
           "readAt": "2026-12-14",
           "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
           "findings": "Capítulo 23 · La isla de Monte-Cristo completo. Llegada a Montecristo, liderazgo informal, incertidumbre y expectativas de riqueza, indicios materiales, solidaridad de la tripulación, identificación de Baldi y permanencia de Edmond en la isla."
+        },
+        {
+          "start": 490150,
+          "end": 511185,
+          "sha256": "ad72f99cff98c41620c2f1681e22e087e7e5af7fe4975475d6e960f86548bfa8",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 24 · Deslumbramiento completo. Hallazgo del tesoro, reconocimiento de la heráldica de Spada, inventario narrativo de activos, contraste de hipótesis y gestión emocional ante la incertidumbre."
+        },
+        {
+          "start": 511185,
+          "end": 525183,
+          "sha256": "38eeb562cf2c627e7d48a674c52f5e466c75b48c7d42ecddc92928518bf6330e",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 25 · El desconocido completo. Conversión parcial del tesoro en liquidez, ayuda a Jacopo, adquisición del yate, regreso a Marsella bajo el nombre de lord Wilmore, duelo y búsqueda de noticias de Mercédès."
+        },
+        {
+          "start": 525183,
+          "end": 552938,
+          "sha256": "5f61e112e1961f7472a063a32441da7722f360b6ffeaafe03ad03f1b97e9ab9c",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 26 · La posada del Pont du Gard completo. Identificación nominal de Gaspard Caderousse y Madeleine Radelle, decadencia económica de la posada, identidad sacerdotal del visitante, oferta del diamante y condiciones que influyen en un testimonio."
+        },
+        {
+          "start": 552938,
+          "end": 584493,
+          "sha256": "480cf04f2a9b36a9c46d97823c345ca6cf87e350db16c53926abea566bdb0588",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 27 · El relato completo. Relato retrospectivo de Caderousse sobre el padre de Edmond, denuncia, omisión, intercesión de Morrel, carreras de Danglars y Fernand, matrimonio y maternidad de Mercédès, entrega del diamante y recuperación del monedero."
+        },
+        {
+          "start": 584493,
+          "end": 597791,
+          "sha256": "d65ced16a9c80bd51971b4fb2da1fba40b7ae4d5a7309b85d42beef3ba8feabd",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 28 · Los registros de las prisiones completo. Exposición crediticia de Morrel, cesión del crédito de Boville a la par, acceso al expediente penitenciario, declaración de muerte equivocada y contraste documental de denuncia, interrogatorio, petición e informe."
         }
       ]
     },
@@ -9706,28 +12004,52 @@
         "b": "denuncia-dantes",
         "type": "Ficción · Autoría",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 4 · Complot · Danglars redacta la acusación; su contenido no se toma por verdadero.",
+        "note": "Capítulo 4 · Complot · Danglars redacta la acusación; su contenido no se toma por verdadero. Capítulo 27 · El relato · Caderousse atribuye a Danglars la redacción.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           63472,
           64640
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              561000,
+              564538
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Caderousse atribuye a Danglars la redacción.",
+            "claimStatus": "declaracion_en_ficcion"
+          }
+        ]
       },
       {
         "a": "primo-mercedes",
         "b": "denuncia-dantes",
         "type": "Ficción · Recogida",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 4 · Complot · Fernand recupera el papel; aún no se muestra la entrega.",
+        "note": "Capítulo 4 · Complot · Fernand recupera el papel; aún no se muestra la entrega. Capítulo 27 · El relato · Caderousse atribuye a Fernand el envío.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           66930,
           67750
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              561000,
+              564538
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Caderousse atribuye a Fernand el envío.",
+            "claimStatus": "declaracion_en_ficcion"
+          }
+        ]
       },
       {
         "a": "caderousse",
@@ -9860,14 +12182,26 @@
         "b": "caderousse",
         "type": "Ficción · Testigo y objetor",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 4 · Complot · Conoce la discusión y se opone verbalmente.",
+        "note": "Capítulo 4 · Complot · Conoce la discusión y se opone verbalmente. Capítulo 27 · El relato · Admite haber callado y alega miedo.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           64810,
           65977
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 27,
+            "characterRange": [
+              561000,
+              564538
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Admite haber callado y alega miedo.",
+            "claimStatus": "declaracion_en_ficcion"
+          }
+        ]
       },
       {
         "a": "complot-dantes",
@@ -16768,6 +19102,2288 @@
         "characterRange": [
           472500,
           490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "hallazgo-tesoro-montecristo",
+        "type": "Ficción · Descubridor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · Encuentra el arcón en la novela.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          497000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hallazgo-tesoro-montecristo",
+        "b": "tesoro-faria",
+        "type": "Ficción · Confirmación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · La fortuna descrita por Faria se encuentra dentro de la ficción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          505000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hallazgo-tesoro-montecristo",
+        "b": "grutas-montecristo",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · El hallazgo ocurre en las grutas narradas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          497000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hallazgo-tesoro-montecristo",
+        "b": "busqueda-tesoro-montecristo",
+        "type": "Ficción · Resultado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · La búsqueda culmina en el descubrimiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          497000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arcon-spada",
+        "b": "tesoro-faria",
+        "type": "Ficción · Contenido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · El arcón contiene la riqueza narrada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          505000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "arcon-spada",
+        "b": "armas-spada",
+        "type": "Ficción · Identificación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · La heráldica permite a Edmond relacionar el arcón con los Spada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          506000,
+          508100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "armas-spada",
+        "b": "familia-spada",
+        "type": "Ficción · Referencia heráldica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · El personaje atribuye las armas al linaje.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          506000,
+          508100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hallazgo-tesoro-montecristo",
+        "b": "arcon-spada",
+        "type": "Ficción · Objeto encontrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · El arcón constituye la evidencia material del hallazgo narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          505000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "grutas-montecristo",
+        "b": "monte-cristo",
+        "type": "Ficción · Ubicación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · Las grutas se sitúan en la isla dentro de la ficción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          497000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "inventario-tesoro-spada",
+        "type": "Ficción · Estimación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · Realiza el recuento inicial de la fortuna.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          508000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inventario-tesoro-spada",
+        "b": "tesoro-faria",
+        "type": "Ficción · Bienes descritos",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · Enumera categorías y cantidades de bienes del tesoro.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          508000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inventario-tesoro-spada",
+        "b": "alejandro-vi",
+        "type": "Ficción · Referencia numismática",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · La narración describe monedas con el busto papal.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          508000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "bergantin-operacion-montecristo",
+        "b": "acuerdo-montecristo",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · El bergantín parte tras la operación narrada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          490800,
+          493150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hercules",
+        "b": "alcmena",
+        "type": "Ficción · Parentesco mitológico citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · La nota 73 la identifica como su madre.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          493150,
+          496150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hercules",
+        "b": "jupiter",
+        "type": "Ficción · Parentesco mitológico citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · La nota identifica a Júpiter como padre.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          493150,
+          496150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sisifo",
+        "b": "odisea",
+        "type": "Ficción · Alusión literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · La nota remite al pasaje del castigo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          496150,
+          499150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "odisea",
+        "b": "homero",
+        "type": "Ficción · Autoría tradicional citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · La nota atribuye la obra a Homero.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          496150,
+          499150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "titanes",
+        "b": "jupiter",
+        "type": "Ficción · Alusión mitológica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · El narrador evoca su enfrentamiento en una comparación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          496150,
+          499150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alarico-i",
+        "b": "cosenza",
+        "type": "Ficción · Lugar de muerte según nota",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · La nota menciona Cosenza; cronología sin validar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          499000,
+          502150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alarico-i",
+        "b": "busento",
+        "type": "Ficción · Tradición funeraria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 24 · Deslumbramiento · La nota refiere una tradición de enterramiento en el río.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          499000,
+          502150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "venta-diamantes-livorno",
+        "type": "Ficción · Vendedor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Vende cuatro diamantes, según el relato.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          513000,
+          515000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "venta-diamantes-livorno",
+        "b": "mercader-diamantes-livorno",
+        "type": "Ficción · Comprador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · El comerciante adquiere las piedras.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          513000,
+          515000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "venta-diamantes-livorno",
+        "b": "tesoro-faria",
+        "type": "Ficción · Realización parcial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · La venta transforma parte de la fortuna en dinero narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          513000,
+          515000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "barca-jacopo",
+        "type": "Ficción · Donación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Entrega la embarcación a Jacopo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          514000,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacopo",
+        "b": "barca-jacopo",
+        "type": "Ficción · Beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Recibe la embarcación y la utiliza en el encargo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          514000,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "encargo-jacopo-marsella",
+        "type": "Ficción · Mandante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Le pide averiguar qué sucedió con su familia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          514000,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacopo",
+        "b": "encargo-jacopo-marsella",
+        "type": "Ficción · Encargado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Obtiene noticias y vuelve a Montecristo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          514000,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encargo-jacopo-marsella",
+        "b": "padre-dantes",
+        "type": "Ficción · Persona buscada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Informa de su muerte.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          514000,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "encargo-jacopo-marsella",
+        "b": "mercedes",
+        "type": "Ficción · Persona buscada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Informa de su desaparición del domicilio conocido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          514000,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "compra-yate-genova",
+        "type": "Ficción · Comprador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Ofrece un precio superior al inicial.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          515500,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "compra-yate-genova",
+        "b": "armador-genoves",
+        "type": "Ficción · Vendedor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · El constructor acepta la operación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          515500,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "compra-yate-genova",
+        "b": "comprador-ingles-yate",
+        "type": "Ficción · Encargo inicial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · El yate estaba destinado a este cliente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          515500,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "compra-yate-genova",
+        "b": "yate-edmond",
+        "type": "Ficción · Activo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Es la embarcación objeto de compra.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          515500,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "yate-edmond",
+        "type": "Ficción · Propiedad narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Lo adquiere y navega en él.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          515500,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "identidad-lord-wilmore",
+        "type": "Ficción · Identidad adoptada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Se presenta con el nombre indicado en el pasaporte.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          519000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-lord-wilmore",
+        "b": "pasaporte-wilmore",
+        "type": "Ficción · Documento asociado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · El nombre y título figuran en el documento narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          519000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "regreso-dantes-marsella",
+        "type": "Ficción · Protagonista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Regresa y busca información.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          519000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "regreso-dantes-marsella",
+        "b": "marsella",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · La ciudad es el lugar de su retorno.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          519000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "regreso-dantes-marsella",
+        "b": "yate-edmond",
+        "type": "Ficción · Embarcación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · El yate llega a Marsella.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          519000,
+          520500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "marinero-pharaon-reencuentro",
+        "type": "Ficción · Encuentro",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · El antiguo marinero no lo reconoce y recibe una recompensa por su honradez.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          519500,
+          521300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marinero-pharaon-reencuentro",
+        "b": "marineros-pharaon",
+        "type": "Ficción · Pertenencia anterior",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · El personaje había servido en el Pharaon.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          519500,
+          521300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "portero-casa-meilhan",
+        "type": "Ficción · Consulta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Solicita visitar la vivienda y pregunta por Caderousse.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          521000,
+          524000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inquilinos-casa-dantes",
+        "b": "vivienda-padre",
+        "type": "Ficción · Ocupación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Habitan la antigua habitación del padre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          521000,
+          524500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "inquilinos-casa-dantes",
+        "type": "Ficción · Visita y reconocimiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Le permiten estar en la habitación y expresan consideración por su duelo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          521000,
+          524500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "compra-casa-meilhan",
+        "type": "Ficción · Comprador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Compra la casa familiar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          523000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "compra-casa-meilhan",
+        "b": "vivienda-padre",
+        "type": "Ficción · Inmueble",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · La operación permite preservar el espacio asociado a su padre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          523000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "compra-casa-meilhan",
+        "b": "propietario-casa-meilhan",
+        "type": "Ficción · Vendedor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · El dueño anterior vende el inmueble.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          523000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "compra-casa-meilhan",
+        "b": "notario-casa-meilhan",
+        "type": "Ficción · Intervención",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · El notario transmite la propuesta de cambio de habitación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          523000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "pescadores-catalans-informantes",
+        "type": "Ficción · Consulta y agradecimiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Obtiene información y recompensa a quienes le atienden.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          524000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pescadores-catalans-informantes",
+        "b": "barca-regalo-pescadores",
+        "type": "Ficción · Beneficiarios",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Reciben la embarcación de pesca.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          524000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "barca-regalo-pescadores",
+        "type": "Ficción · Donación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 25 · El desconocido · Les entrega el bien en agradecimiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          524000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "posada-pont-du-gard",
+        "type": "Ficción · Explotación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Regenta la posada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          525183,
+          532500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "madeleine-radelle",
+        "b": "posada-pont-du-gard",
+        "type": "Ficción · Explotación familiar",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Esposa del posadero y residente del establecimiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          525183,
+          532500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "madeleine-radelle",
+        "type": "Ficción · Matrimonio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El narrador los presenta como esposos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          528000,
+          532500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "madeleine-radelle",
+        "b": "carconte-localidad",
+        "type": "Ficción · Origen atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El narrador explica por ese topónimo su sobrenombre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          529000,
+          530500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "trinette",
+        "b": "posada-pont-du-gard",
+        "type": "Ficción · Servicio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Es la criada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          527500,
+          529000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pacaud",
+        "b": "posada-pont-du-gard",
+        "type": "Ficción · Servicio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Es el mozo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          527500,
+          529000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "margotin",
+        "b": "posada-pont-du-gard",
+        "type": "Ficción · Guarda",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Es el perro del establecimiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          533000,
+          537000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "posada-pont-du-gard",
+        "b": "pont-du-gard",
+        "type": "Ficción · Nombre y rótulo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La posada toma su denominación del puente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          525183,
+          527000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "posada-pont-du-gard",
+        "b": "bellegarde",
+        "type": "Ficción · Referencia de ubicación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El narrador la sitúa entre las dos localidades.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          525183,
+          527000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "posada-pont-du-gard",
+        "b": "beaucaire",
+        "type": "Ficción · Referencia de ubicación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El narrador la sitúa cerca de Beaucaire.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          525183,
+          527000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "canal-beaucaire-aigues-mortes",
+        "b": "posada-pont-du-gard",
+        "type": "Ficción · Impacto económico narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La infraestructura habría reducido el flujo de viajeros hacia la posada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          527000,
+          531000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "canal-beaucaire-aigues-mortes",
+        "b": "beaucaire",
+        "type": "Ficción · Extremo citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La descripción menciona Beaucaire.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          527000,
+          529000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "canal-beaucaire-aigues-mortes",
+        "b": "aigues-mortes",
+        "type": "Ficción · Extremo citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La descripción menciona Aigues-Mortes.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          527000,
+          529000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "canal-beaucaire-aigues-mortes",
+        "b": "rodano",
+        "type": "Ficción · Alimentación según relato",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El narrador vincula el canal con el río.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          527000,
+          529000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tarasca",
+        "b": "corpus-christi",
+        "type": "Ficción · Referencia de nota editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La nota relaciona la figura festiva con la procesión.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          530500,
+          534000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "identidad-abate-visitante",
+        "type": "Ficción · Identidad inferida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La identificación es una inferencia narrativa; el nombre del abate todavía no aparece.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          533000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-abate-visitante",
+        "b": "entrevista-caderousse-abate",
+        "type": "Ficción · Interlocutor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El visitante dirige la conversación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          533000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "entrevista-caderousse-abate",
+        "type": "Ficción · Testigo potencial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Acepta finalmente relatar lo sucedido.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          533000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "madeleine-radelle",
+        "b": "entrevista-caderousse-abate",
+        "type": "Ficción · Intervención",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Expresa dudas y evalúa las consecuencias de hablar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          545000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entrevista-caderousse-abate",
+        "b": "posada-pont-du-gard",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La conversación se desarrolla en la posada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          533000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-abate-visitante",
+        "b": "diamante-caderousse",
+        "type": "Ficción · Presentación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El visitante muestra la joya como parte de su relato.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          540000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "diamante-caderousse",
+        "b": "supuesto-legado-dantes",
+        "type": "Ficción · Bien atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La joya constituye el supuesto legado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          540000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-abate-visitante",
+        "b": "supuesto-legado-dantes",
+        "type": "Ficción · Atribución",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Se declara ejecutor de las supuestas disposiciones de Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          540000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "supuesto-legado-dantes",
+        "b": "caderousse",
+        "type": "Ficción · Beneficiario declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Lo menciona entre los supuestos amigos beneficiarios.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          541000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "supuesto-legado-dantes",
+        "b": "danglars",
+        "type": "Ficción · Beneficiario declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Lo incluye entre los destinatarios aparentes.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          541000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "supuesto-legado-dantes",
+        "b": "primo-mercedes",
+        "type": "Ficción · Beneficiario declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · Lo incluye entre los destinatarios aparentes.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          541000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "supuesto-legado-dantes",
+        "b": "mercedes",
+        "type": "Ficción · Beneficiaria declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · La incluye entre los destinatarios aparentes.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          542000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "supuesto-legado-dantes",
+        "b": "padre-dantes",
+        "type": "Ficción · Beneficiario declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 26 · La posada del Pont du Gard · El fallecimiento del padre se invoca para redistribuir su parte.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          543000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "testimonio-caderousse",
+        "type": "Ficción · Declarante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Relata su versión de los hechos y pide reserva sobre su identidad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          552938,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-abate-visitante",
+        "b": "testimonio-caderousse",
+        "type": "Ficción · Receptor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Escucha y formula preguntas.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          552938,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testimonio-caderousse",
+        "b": "muerte-padre-dantes",
+        "type": "Ficción · Hecho interpretado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Atribuye la muerte al hambre frente al diagnóstico referido.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          554000,
+          561638
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "medico-padre-dantes",
+        "b": "padre-dantes",
+        "type": "Ficción · Atención atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Según Caderousse, un médico lo atiende durante su enfermedad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          558500,
+          561638
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "casero-padre-dantes",
+        "b": "padre-dantes",
+        "type": "Ficción · Arrendamiento atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse menciona atrasos de alquiler.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          557000,
+          559500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "monedero-morrel",
+        "type": "Ficción · Donación atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Según el testigo, deja una bolsa para sufragar necesidades y gastos del anciano.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          558500,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "monedero-morrel",
+        "b": "padre-dantes",
+        "type": "Ficción · Destino atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · La ayuda está destinada al padre.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          558500,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "monedero-morrel",
+        "type": "Ficción · Custodia declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Afirma haber conservado el monedero.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          564000,
+          582200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testimonio-caderousse",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Atribución retrospectiva",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Identifica al autor y a quien remitió la denuncia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          561000,
+          564538
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testimonio-caderousse",
+        "b": "complot-dantes",
+        "type": "Ficción · Reconstrucción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Declara que fue testigo y no impidió el daño.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          561000,
+          564538
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "esposa-morrel",
+        "type": "Ficción · Matrimonio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse la presenta como su esposa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "hija-morrel",
+        "type": "Ficción · Parentesco",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse menciona una hija.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "hijo-morrel",
+        "type": "Ficción · Parentesco",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse menciona un hijo militar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hija-morrel",
+        "b": "pretendiente-hija-morrel",
+        "type": "Ficción · Proyecto matrimonial frustrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Según el testigo, la familia del pretendiente rechaza el matrimonio.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel-e-hijos",
+        "b": "crisis-morrel",
+        "type": "Ficción · Dificultades narradas",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse describe pérdidas y riesgo de ruina.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "crisis-morrel",
+        "type": "Ficción · Afectación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El testigo relata las consecuencias económicas y familiares.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "crisis-morrel",
+        "b": "pharaon",
+        "type": "Ficción · Dependencia económica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Según el testigo, el retorno del barco es decisivo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "primera-esposa-danglars",
+        "type": "Ficción · Matrimonio previo atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse afirma que contrajo matrimonio y enviudó.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primera-esposa-danglars",
+        "b": "comerciante-espanol",
+        "type": "Ficción · Parentesco atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · La presenta como hija de su principal.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "madame-nargonne",
+        "type": "Ficción · Matrimonio atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El testigo relata su segundo matrimonio.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "madame-nargonne",
+        "b": "senor-servieux",
+        "type": "Ficción · Parentesco atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · La identifica como hija del señor Servieux.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "ascenso-danglars",
+        "type": "Ficción · Trayectoria narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Relata su ascenso y título de barón.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ascenso-danglars",
+        "b": "intervencion-francesa-espana-1823",
+        "type": "Ficción · Contexto narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse vincula sus negocios al contexto militar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          567438,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "palacio-danglars",
+        "type": "Ficción · Residencia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El testigo describe su posición patrimonial.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palacio-danglars",
+        "b": "calle-mont-blanc",
+        "type": "Ficción · Ubicación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · La residencia se sitúa en la calle citada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          567438,
+          570338
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "ascenso-fernand",
+        "type": "Ficción · Trayectoria narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse describe su carrera militar y título.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          569000,
+          573300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "general-protector-fernand",
+        "type": "Ficción · Patronazgo atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El testigo lo vincula con la protección de un general.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          569000,
+          571500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ascenso-fernand",
+        "b": "batalla-ligny",
+        "type": "Ficción · Contexto histórico citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse sitúa allí parte de la carrera ficticia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          569000,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ascenso-fernand",
+        "b": "intervencion-francesa-espana-1823",
+        "type": "Ficción · Contexto histórico citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El testigo afirma que participó en esa campaña.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          570000,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ascenso-fernand",
+        "b": "batalla-trocadero",
+        "type": "Ficción · Contexto histórico citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Vincula su ascenso al resultado de la campaña.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          570000,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "batalla-trocadero",
+        "b": "trienio-liberal",
+        "type": "Ficción · Contexto según nota",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · La nota describe su relación histórica; pendiente de contraste.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          570000,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "batalla-trocadero",
+        "b": "fernando-vii",
+        "type": "Ficción · Contexto según nota",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · La nota la vincula con la restauración de su poder.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          570000,
+          573000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ascenso-fernand",
+        "b": "guerra-independencia-griega",
+        "type": "Ficción · Contexto narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse sitúa allí su trayectoria ulterior; secuencia problemática.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          571000,
+          573238
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "ali-pacha",
+        "type": "Ficción · Servicio atribuido en ficción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El testigo afirma que Fernand sirvió a Alí Pachá; no se acredita hecho histórico.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          572000,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ali-pacha",
+        "b": "janina",
+        "type": "Ficción · Referencia biográfica editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · La nota lo vincula a Jánina.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          573238,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ali-pacha",
+        "b": "kourchid-pacha",
+        "type": "Ficción · Referencia biográfica editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · La nota relata su rendición; sin contraste independiente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          573238,
+          576138
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "residencia-morcerf",
+        "type": "Ficción · Residencia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse señala la casa del conde.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          572000,
+          573300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "residencia-morcerf",
+        "b": "calle-helder",
+        "type": "Ficción · Ubicación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El testigo la sitúa en la calle mencionada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          572000,
+          573300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "matrimonio-fernand-mercedes",
+        "type": "Ficción · Contrayente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El matrimonio se relata retrospectivamente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          573000,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "matrimonio-fernand-mercedes",
+        "type": "Ficción · Contrayente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El matrimonio se relata retrospectivamente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          573000,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "matrimonio-fernand-mercedes",
+        "b": "iglesia-accoules",
+        "type": "Ficción · Escenario atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El testigo sitúa la ceremonia en Accoules.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          576000,
+          579038
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "albert-morcerf",
+        "type": "Ficción · Maternidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Caderousse identifica a Albert como su hijo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          577500,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "albert-morcerf",
+        "type": "Ficción · Paternidad narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El niño aparece como hijo de la pareja en el relato.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          577500,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "perpignan",
+        "type": "Ficción · Estancia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El testigo dice haberla visto allí.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          577000,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hamlet",
+        "b": "shakespeare",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · La nota 85 atribuye la obra a Shakespeare.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          576000,
+          579038
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-abate-visitante",
+        "b": "entrega-diamante-caderousse",
+        "type": "Ficción · Entrega",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Da la joya y recibe el monedero.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          580500,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "entrega-diamante-caderousse",
+        "type": "Ficción · Recepción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · Recibe la joya.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          580500,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entrega-diamante-caderousse",
+        "b": "diamante-caderousse",
+        "type": "Ficción · Bien entregado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · La joya se entrega al posadero.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          580500,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entrega-diamante-caderousse",
+        "b": "monedero-morrel",
+        "type": "Ficción · Bien recibido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El visitante obtiene el objeto de Morrel.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          580500,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testimonio-caderousse",
+        "b": "investigacion-faria-dantes",
+        "type": "Ficción · Corroboración narrativa parcial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 27 · El relato · El testimonio coincide con inferencias previas de Faria; no elimina el sesgo del declarante.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          561000,
+          564538
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-comisionista-thomson",
+        "b": "thomson-french",
+        "type": "Ficción · Representación declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El visitante afirma actuar en nombre de la casa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          584493,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "identidad-comisionista-thomson",
+        "type": "Ficción · Identidad inferida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · La continuidad narrativa permite asociarlo a Edmond; no se acredita otro nombre en este capítulo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          584493,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspector-carceles",
+        "b": "credito-boville-morrel",
+        "type": "Ficción · Acreedor declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Boville describe su crédito y vencimientos.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          586000,
+          589500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "credito-boville-morrel",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · Deudor narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Es una obligación atribuida a la casa Morrel.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          586000,
+          589500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "credito-boville-morrel",
+        "b": "hija-boville",
+        "type": "Ficción · Destino declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Boville dice que el dinero estaba destinado a su dote.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          586000,
+          588200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspector-carceles",
+        "b": "hija-boville",
+        "type": "Ficción · Parentesco declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Boville se refiere a su hija.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          586000,
+          588200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alcalde-marsella",
+        "b": "credito-alcalde-morrel",
+        "type": "Ficción · Acreedor declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El alcalde refiere su exposición.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          584493,
+          587393
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "credito-alcalde-morrel",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · Deudor declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · La obligación corresponde a Morrel según el alcalde.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          584493,
+          587393
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "thomson-french",
+        "b": "exposicion-thomson-morrel",
+        "type": "Ficción · Acreedor declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El visitante declara exposición previa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          584493,
+          587393
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "exposicion-thomson-morrel",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · Contraparte declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El visitante identifica la casa deudora.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          584493,
+          587393
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cesion-credito-boville",
+        "b": "credito-boville-morrel",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Se transfiere el crédito por su valor nominal.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          587000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspector-carceles",
+        "b": "cesion-credito-boville",
+        "type": "Ficción · Cedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Boville acepta cederlo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          587000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-comisionista-thomson",
+        "b": "cesion-credito-boville",
+        "type": "Ficción · Adquirente narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El visitante ofrece pagar el nominal.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          587000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cesion-credito-boville",
+        "b": "endoso-boville",
+        "type": "Ficción · Instrumentación documental",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · La escena refiere el endoso y recibo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          596000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspector-carceles",
+        "b": "endoso-boville",
+        "type": "Ficción · Firmante narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Boville realiza el endoso y el recibo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          596000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspector-carceles",
+        "b": "acta-defuncion-dantes",
+        "type": "Ficción · Existencia afirmada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Sostiene que la muerte consta por escrito, sin exhibir el acta en la escena.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          593000,
+          594500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "acta-defuncion-dantes",
+        "b": "edmond-dantes",
+        "type": "Ficción · Defunción atribuida e incorrecta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · La supuesta declaración oficial contradice la supervivencia del protagonista.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          593000,
+          594500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-comisionista-thomson",
+        "b": "consulta-registros-penitenciarios",
+        "type": "Ficción · Consulta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Examina el expediente penitenciario.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          588000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "inspector-carceles",
+        "b": "consulta-registros-penitenciarios",
+        "type": "Ficción · Custodia institucional",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Boville dispone de los registros y permite consultarlos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          588000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "consulta-registros-penitenciarios",
+        "b": "expediente-penitenciario-dantes",
+        "type": "Ficción · Expediente examinado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El expediente permite confrontar las versiones anteriores.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "consulta-registros-penitenciarios",
+        "b": "expediente-penitenciario-faria",
+        "type": "Ficción · Expediente consultado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · La visita se presenta como consulta sobre Faria.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "expediente-penitenciario-dantes",
+        "b": "edmond-dantes",
+        "type": "Ficción · Titular narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El expediente se refiere al protagonista.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "expediente-penitenciario-faria",
+        "b": "abate-anonimo",
+        "type": "Ficción · Titular narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · El expediente se refiere al abate.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "expediente-penitenciario-dantes",
+        "b": "denuncia-dantes",
+        "type": "Ficción · Documento o anotación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Se describe como parte del expediente narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "expediente-penitenciario-dantes",
+        "b": "acta-interrogatorio-dantes",
+        "type": "Ficción · Documento o anotación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Se describe como parte del expediente narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "expediente-penitenciario-dantes",
+        "b": "peticion-morrel",
+        "type": "Ficción · Documento o anotación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Se describe como parte del expediente narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "expediente-penitenciario-dantes",
+        "b": "informe-villefort-dantes",
+        "type": "Ficción · Documento o anotación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Se describe como parte del expediente narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "expediente-penitenciario-dantes",
+        "b": "nota-registro-dantes",
+        "type": "Ficción · Documento o anotación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Se describe como parte del expediente narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "acta-interrogatorio-dantes",
+        "b": "interrogatorio-dantes",
+        "type": "Ficción · Registro del acontecimiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Recoge el interrogatorio; el visitante advierte la ausencia de Noirtier.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          596500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "peticion-morrel",
+        "b": "certificacion-villefort-peticion",
+        "type": "Ficción · Anotación asociada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · Villefort certifica las afirmaciones de la solicitud.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          596500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "certificacion-villefort-peticion",
+        "type": "Ficción · Autoría narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · La certificación se atribuye al magistrado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          596500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "nota-registro-dantes",
+        "type": "Ficción · Autoría inferida por Edmond",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · La comparación de la letra lleva al visitante a atribuirle la anotación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          594000,
+          596500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "nota-registro-dantes",
+        "b": "certificacion-villefort-peticion",
+        "type": "Ficción · Correspondencia gráfica inferida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · La narración presenta una comparación que permite atribuir ambas a Villefort; no equivale a peritaje.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          594000,
+          596500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "consulta-registros-penitenciarios",
+        "b": "testimonio-caderousse",
+        "type": "Ficción · Contraste narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 28 · Los registros de las prisiones · La denuncia conservada concuerda en parte con el relato del testigo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          594000,
+          597791
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
       }

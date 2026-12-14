@@ -18435,3 +18435,3715 @@ progress.batches.push(...[
   }
 ]);progress.lastRead="2026-12-14";
 })();
+
+/* F83 capítulos 24–28: revisión canónica individual. */
+(function(){
+"use strict";
+const graph=window.IDEALAB_IDEAS_GRAPH;
+const progress=graph.sourceProgress["libro-conde-montecristo"];
+if(!progress||progress.sha256!=="68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"||progress.batches.at(-1).end!==490150)throw Error("F83: cursor previo no reconciliado");
+const nodes=[
+  {
+    "id": "idea-f83-duda-ante-confirmacion",
+    "title": "La proximidad de confirmar una expectativa puede aumentar la duda en vez de eliminarla",
+    "statement": "Edmond experimenta mayor angustia al acumular indicios favorables, porque anticipa la pérdida de una esperanza muy valiosa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 24 · Deslumbramiento",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir actualización racional de creencias y temor a una decepción?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          497000,
+          505150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond experimenta mayor angustia al acumular indicios favorables, porque anticipa la pérdida de una esperanza muy valiosa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-pesimismo-defensivo",
+    "title": "Rebajar expectativas antes de conocer un resultado puede funcionar como protección emocional",
+    "statement": "Edmond intenta convencerse de que el tesoro no existe para afrontar el resultado; la estrategia no constituye una evaluación probatoria. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 24 · Deslumbramiento",
+      "exactQuote": false
+    },
+    "inquiry": "¿En qué circunstancias una expectativa conservadora ayuda y cuándo distorsiona la evidencia?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          497000,
+          500500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond intenta convencerse de que el tesoro no existe para afrontar el resultado; la estrategia no constituye una evaluación probatoria.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-conocimiento-aplicado",
+    "title": "La utilidad del conocimiento se manifiesta al aplicarlo a problemas concretos",
+    "statement": "El protagonista interpreta evidencias utilizando principios aprendidos y el relato del maestro, sin que todas sus inferencias sean correctas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 24 · Deslumbramiento",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué distingue una capacidad aplicable de la simple acumulación de información?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          493150,
+          505150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El protagonista interpreta evidencias utilizando principios aprendidos y el relato del maestro, sin que todas sus inferencias sean correctas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-verificacion-material-hipotesis",
+    "title": "Una hipótesis se fortalece cuando predice evidencia material específica",
+    "statement": "La coincidencia del arcón y la heráldica con el relato de Faria precede a la observación directa de la fortuna; es confirmación interna a la novela. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 24 · Deslumbramiento",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué observaciones independientes y específicas diferencian corroboración de coincidencia?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          505000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La coincidencia del arcón y la heráldica con el relato de Faria precede a la observación directa de la fortuna; es confirmación interna a la novela.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-hipotesis-compatibles-evidencia",
+    "title": "Una misma evidencia parcial puede ser compatible con explicaciones alternativas",
+    "statement": "Edmond considera que otro pudo haber encontrado el tesoro antes y que parte del relato pudo ser falsa, sin tener aún confirmación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 24 · Deslumbramiento",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué hechos excluirían cada hipótesis alternativa?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          498000,
+          505150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond considera que otro pudo haber encontrado el tesoro antes y que parte del relato pudo ser falsa, sin tener aún confirmación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-valor-artistico-intrinseco",
+    "title": "El valor de un objeto puede incorporar características artísticas además de sus materiales",
+    "statement": "El narrador distingue el contenido material de las joyas y el valor de su trabajo artesanal. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 24 · Deslumbramiento",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué componentes de valor pueden estimarse separadamente en un activo singular?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          508000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador distingue el contenido material de las joyas y el valor de su trabajo artesanal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-incertidumbre-valor-realizado",
+    "title": "La existencia de activos no equivale a riqueza líquida realizada",
+    "statement": "Edmond encuentra bienes de gran valor estimado, pero todavía no ha transformado la fortuna en capacidad de pago. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 24 · Deslumbramiento",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué restricciones separan valoración, propiedad, realización y disponibilidad de recursos?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          505000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond encuentra bienes de gran valor estimado, pero todavía no ha transformado la fortuna en capacidad de pago.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-emocion-resultado-extremo",
+    "title": "Una noticia extraordinariamente favorable también puede desbordar la regulación emocional",
+    "statement": "La narración presenta a Edmond abrumado y dudando de la realidad de su hallazgo; no se diagnostica al personaje. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 24 · Deslumbramiento",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo influyen magnitud, sorpresa e incertidumbre en la respuesta a una ganancia?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          508000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La narración presenta a Edmond abrumado y dudando de la realidad de su hallazgo; no se diagnostica al personaje.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riqueza-capacidad-accion",
+    "title": "La riqueza se convierte en poder cuando permite actuar y obtener recursos",
+    "statement": "Edmond entiende que su fortuna adquiere utilidad al regresar a la sociedad, financiar adquisiciones y ampliar su capacidad de actuación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 25 · El desconocido",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir riqueza nominal, acceso a recursos y poder de decisión?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          511185,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond entiende que su fortuna adquiere utilidad al regresar a la sociedad, financiar adquisiciones y ampliar su capacidad de actuación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-prima-urgencia",
+    "title": "La urgencia de una compra puede justificar para el comprador pagar una prima",
+    "statement": "La narración contrapone el precio inicialmente acordado por el yate y la oferta superior por disponibilidad inmediata. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 25 · El desconocido",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué factores permiten calcular el valor económico de disponer de un activo antes?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          515500,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La narración contrapone el precio inicialmente acordado por el yate y la oferta superior por disponibilidad inmediata.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-valor-afectivo-disposicion-pago",
+    "title": "El valor afectivo puede elevar la disposición a pagar por encima de una estimación de mercado",
+    "statement": "Edmond compra la casa de su padre por un precio superior al valor estimado por el narrador, debido a su relación con el inmueble. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 25 · El desconocido",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir precio, valor de mercado y utilidad personal no monetaria?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          521000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond compra la casa de su padre por un precio superior al valor estimado por el narrador, debido a su relación con el inmueble.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-reciprocidad-capacidades",
+    "title": "La gratitud puede expresarse proporcionando medios para la autonomía de otra persona",
+    "statement": "Edmond recompensa a Jacopo entregándole una embarcación que puede utilizar para desarrollar una actividad propia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 25 · El desconocido",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencia existe entre compensación puntual y ayuda que amplía capacidades?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          514000,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond recompensa a Jacopo entregándole una embarcación que puede utilizar para desarrollar una actividad propia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-delegacion-limites-informacion",
+    "title": "Delegar una investigación puede aportar datos, pero no sustituye el conocimiento directo cuando el acceso es limitado",
+    "statement": "Jacopo comunica noticias parciales; Edmond considera necesario investigar por sí mismo aspectos que no pueden resolverse con el informe recibido. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Información e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 25 · El desconocido",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué tareas requieren observación directa, acceso específico o corroboración?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          514000,
+          520500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Jacopo comunica noticias parciales; Edmond considera necesario investigar por sí mismo aspectos que no pueden resolverse con el informe recibido.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-memoria-espacial-duelo",
+    "title": "Los lugares asociados a vínculos personales pueden reactivar recuerdos y duelo",
+    "statement": "El regreso a la casa y a las calles de Marsella reactiva la memoria y tristeza de Edmond. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 25 · El desconocido",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo influyen los contextos familiares en la evocación de recuerdos autobiográficos?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          520500,
+          524500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El regreso a la casa y a las calles de Marsella reactiva la memoria y tristeza de Edmond.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-honestidad-sin-recompensa-previa",
+    "title": "Una conducta honesta conserva valor aunque no exista una recompensa pactada",
+    "statement": "El antiguo marinero advierte a Edmond de una aparente equivocación monetaria antes de que este decida recompensarlo. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 25 · El desconocido",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir honestidad espontánea, reciprocidad posterior y conducta incentivada?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          519500,
+          521300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El antiguo marinero advierte a Edmond de una aparente equivocación monetaria antes de que este decida recompensarlo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-duelo-privacidad-empatia",
+    "title": "Respetar la privacidad del duelo puede constituir una forma de empatía",
+    "statement": "La pareja de inquilinos permite al desconocido llorar sin pedir explicaciones. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 25 · El desconocido",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo el apoyo requiere intervención y cuándo basta con ofrecer espacio y disponibilidad?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          521000,
+          524500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La pareja de inquilinos permite al desconocido llorar sin pedir explicaciones.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-precio-interes-procedencia",
+    "title": "Un beneficio comercial esperado puede reducir el interés por examinar la procedencia de un bien",
+    "statement": "El narrador atribuye al comprador de diamantes una omisión de comprobaciones por su margen esperado; es una caracterización individual de ficción, no de un grupo religioso. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 25 · El desconocido",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué controles de diligencia debida separan rentabilidad y legitimidad de una operación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          513000,
+          515000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador atribuye al comprador de diamantes una omisión de comprobaciones por su margen esperado; es una caracterización individual de ficción, no de un grupo religioso.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-disrupcion-infraestructura",
+    "title": "Una infraestructura nueva puede desplazar demanda y perjudicar negocios antes viables",
+    "statement": "El narrador atribuye la pérdida de clientela de la posada al cambio de transporte propiciado por un canal. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 26 · La posada del Pont du Gard",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo medir el impacto de una innovación de infraestructura sobre actividades complementarias y desplazadas?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          525183,
+          531000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador atribuye la pérdida de clientela de la posada al cambio de transporte propiciado por un canal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-pobreza-estatus-apariencias",
+    "title": "La pérdida de recursos puede afectar a la participación social mediante el coste de mantener una imagen",
+    "statement": "Caderousse renuncia a fiestas y apariencias que antes disfrutaba al no poder sostener su antiguo nivel de gasto. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Sociedad",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 26 · La posada del Pont du Gard",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se relacionan posición social percibida, restricciones presupuestarias y aislamiento?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          528000,
+          532500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse renuncia a fiestas y apariencias que antes disfrutaba al no poder sostener su antiguo nivel de gasto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-atribucion-providencial-adversidad",
+    "title": "Atribuir adversidades al destino o a la providencia puede competir con explicaciones causales observables",
+    "statement": "Caderousse invoca la voluntad divina mientras el narrador describe factores económicos y personales. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 26 · La posada del Pont du Gard",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué distingue una interpretación moral o religiosa de una explicación empírica de la adversidad?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          528000,
+          532500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse invoca la voluntad divina mientras el narrador describe factores económicos y personales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-justicia-moral-resultado",
+    "title": "La prosperidad material no demuestra virtud y la desgracia no demuestra culpabilidad",
+    "statement": "El posadero cuestiona que los resultados económicos correspondan automáticamente a la rectitud, mientras el visitante sostiene una tesis sobre recompensa moral. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 26 · La posada del Pont du Gard",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo evitar deducir mérito moral a partir del éxito o del fracaso?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          536000,
+          540183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El posadero cuestiona que los resultados económicos correspondan automáticamente a la rectitud, mientras el visitante sostiene una tesis sobre recompensa moral.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-testimonio-incentivo-patrimonial",
+    "title": "La expectativa de un beneficio económico puede afectar la independencia de un testimonio",
+    "statement": "Caderousse evalúa revelar información a medida que percibe que la distribución de una joya puede depender de sus afirmaciones. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 26 · La posada del Pont du Gard",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué salvaguardas permiten distinguir información fiable de un relato condicionado por una recompensa?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          540000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse evalúa revelar información a medida que percibe que la distribución de una joya puede depender de sus afirmaciones.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-silencio-riesgo-terceros",
+    "title": "El temor a represalias puede inhibir la declaración de un testigo",
+    "statement": "Madeleine advierte que hablar puede acarrear consecuencias de personas poderosas; Caderousse vacila. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 26 · La posada del Pont du Gard",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué mecanismos de protección y verificación permiten obtener información sin exponer indebidamente al testigo?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          545000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Madeleine advierte que hablar puede acarrear consecuencias de personas poderosas; Caderousse vacila.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-autoridad-moral-confianza",
+    "title": "La autoridad simbólica de un rol puede generar confianza sin acreditar las afirmaciones de quien lo representa",
+    "statement": "Caderousse considera que un eclesiástico no lo engañaría; su confianza depende del rol percibido y no de una verificación independiente. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 26 · La posada del Pont du Gard",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir confianza institucional, reputación y prueba de una identidad o afirmación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          533000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse considera que un eclesiástico no lo engañaría; su confianza depende del rol percibido y no de una verificación independiente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-recompensa-criterio-moral",
+    "title": "Distribuir un beneficio por mérito requiere comprobar los criterios de elegibilidad",
+    "statement": "Los interlocutores discuten si personas acusadas de deslealtad deben recibir una recompensa atribuida a la amistad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 26 · La posada del Pont du Gard",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo definir criterios de distribución que no dependan exclusivamente de declaraciones interesadas?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          546000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los interlocutores discuten si personas acusadas de deslealtad deben recibir una recompensa atribuida a la amistad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-causalidad-muerte-testimonio",
+    "title": "Un testimonio sobre las causas de una muerte debe distinguir observación, diagnóstico y atribución",
+    "statement": "Caderousse contrapone el diagnóstico atribuido a médicos con su interpretación de la muerte del anciano; el capítulo 13 ofrece una descripción temporal diferente. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 26 · La posada del Pont du Gard",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué documentos y testimonios permitirían conciliar las versiones?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          543000,
+          549000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse contrapone el diagnóstico atribuido a médicos con su interpretación de la muerte del anciano; el capítulo 13 ofrece una descripción temporal diferente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-comunicacion-omision-responsabilidad",
+    "title": "Declarar que no se participa en una decisión no demuestra ausencia de influencia",
+    "statement": "Madeleine afirma que no quiere intervenir después de expresar opiniones sobre el valor de la joya y las consecuencias de hablar. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 26 · La posada del Pont du Gard",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir influencia, consentimiento, responsabilidad y decisión formal?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          549000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Madeleine afirma que no quiere intervenir después de expresar opiniones sobre el valor de la joya y las consecuencias de hablar.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-corroboracion-independencia",
+    "title": "La coincidencia de relatos aporta distinto valor según su grado de independencia",
+    "statement": "Caderousse confirma partes del complot que Faria había inferido, pero Edmond ya conoce información del episodio y el testigo tiene incentivos propios. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué dependencias entre informantes deben controlarse antes de considerar dos relatos corroboración independiente?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          552938,
+          564538
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse confirma partes del complot que Faria había inferido, pero Edmond ya conoce información del episodio y el testigo tiene incentivos propios.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-autodefensa-omision",
+    "title": "La explicación de una omisión puede combinar justificación contextual y minimización de responsabilidad",
+    "statement": "Caderousse admite haber callado y califica su conducta de cobardía pero no de crimen; esa distinción expresa su autodefensa, no una resolución jurídica. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué criterios permiten evaluar deber de actuar, conocimiento, libertad de decisión y consecuencias?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          561000,
+          564538
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse admite haber callado y califica su conducta de cobardía pero no de crimen; esa distinción expresa su autodefensa, no una resolución jurídica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-remordimiento-expiacion",
+    "title": "Una persona puede interpretar adversidades posteriores como expiación de una falta pasada",
+    "statement": "Caderousse atribuye su infortunio a su conducta contra Edmond; no se demuestra una relación causal entre ambos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir responsabilidad moral de atribuciones retrospectivas sobre la suerte?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          561000,
+          564538
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse atribuye su infortunio a su conducta contra Edmond; no se demuestra una relación causal entre ambos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-vulnerabilidad-pobreza-autonomia",
+    "title": "La pérdida de ingresos y el aislamiento pueden combinarse para aumentar la vulnerabilidad",
+    "statement": "El testimonio describe el deterioro de recursos de Louis, su rechazo de ayuda y su progresivo aislamiento. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Sociedad",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué factores económicos, sociales y personales afectan la capacidad de recibir ayuda?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          554000,
+          561638
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El testimonio describe el deterioro de recursos de Louis, su rechazo de ayuda y su progresivo aislamiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riesgo-concentracion-empresa",
+    "title": "La dependencia de un único resultado puede concentrar el riesgo de una empresa",
+    "statement": "Según Caderousse, tras sucesivas pérdidas Morrel depende de que regrese un barco para evitar su ruina. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué estructura de liquidez, exposición a contrapartes y diversificación reduciría esa dependencia?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Según Caderousse, tras sucesivas pérdidas Morrel depende de que regrese un barco para evitar su ruina.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-coste-estigma-quiebra",
+    "title": "La insolvencia puede generar costes sociales además de pérdidas financieras",
+    "statement": "Caderousse describe el miedo al deshonor y la oposición familiar al matrimonio de la hija de Morrel. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Sociedad",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué costes reputacionales y relacionales acompañan a la insolvencia y cómo se distinguen de la responsabilidad moral?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse describe el miedo al deshonor y la oposición familiar al matrimonio de la hija de Morrel.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riqueza-bienestar-no-equivalentes",
+    "title": "La riqueza y la posición social no permiten deducir directamente la felicidad",
+    "statement": "El diálogo cuestiona si Danglars o Mercédès son felices pese a la prosperidad que les atribuye el testigo. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué indicadores de bienestar no se captan con patrimonio o estatus?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          567438,
+          581000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El diálogo cuestiona si Danglars o Mercédès son felices pese a la prosperidad que les atribuye el testigo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-oportunidad-politica-enriquecimiento",
+    "title": "Los cambios políticos pueden crear oportunidades desiguales de enriquecimiento y ascenso",
+    "statement": "Caderousse atribuye a Danglars y Fernand trayectorias favorecidas por cambios de poder, patronazgo y actividad económica de guerra. Es una reconstrucción narrativa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir mérito, oportunidad, relaciones de poder y aprovechamiento de circunstancias?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          567438,
+          573238
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse atribuye a Danglars y Fernand trayectorias favorecidas por cambios de poder, patronazgo y actividad económica de guerra. Es una reconstrucción narrativa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-testigo-hechos-juicios",
+    "title": "Un testimonio debe separar lo visto de las opiniones sobre estados internos de terceros",
+    "statement": "Caderousse alterna observaciones directas, rumores, atribuciones de motivos y juicios sobre la felicidad de otros personajes. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo etiquetar por separado observación, fuente indirecta, inferencia y opinión?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          552938,
+          581000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse alterna observaciones directas, rumores, atribuciones de motivos y juicios sobre la felicidad de otros personajes.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-dependencia-afectiva-ausencia",
+    "title": "La ausencia prolongada de una persona puede modificar las opciones afectivas percibidas por otra",
+    "statement": "Caderousse relata el aislamiento de Mercédès y su matrimonio posterior con Fernand, sin acceso directo a todas sus motivaciones. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencia existe entre elección autónoma, presión contextual y conjeturas sobre sentimientos ajenos?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          573000,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse relata el aislamiento de Mercédès y su matrimonio posterior con Fernand, sin acceso directo a todas sus motivaciones.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-educacion-movilidad-identidad",
+    "title": "El aprendizaje puede ampliar capacidades y modificar el papel social de una persona",
+    "statement": "El testigo afirma que Mercédès adquiere conocimientos y habilidades conforme cambia su situación social. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Sociedad",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué relación existe entre acceso a educación, agencia personal y movilidad social?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          577000,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El testigo afirma que Mercédès adquiere conocimientos y habilidades conforme cambia su situación social.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-generosidad-discreta",
+    "title": "La ayuda discreta puede coexistir con la ausencia de reconocimiento público",
+    "statement": "Caderousse atribuye a Mercédès una ayuda monetaria realizada sin conversación pública con él. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué distingue ayuda desinteresada, anonimato y deseo de reconocimiento?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          579000,
+          581000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse atribuye a Mercédès una ayuda monetaria realizada sin conversación pública con él.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-juramento-no-verificacion",
+    "title": "Un juramento expresa compromiso declarado, pero no reemplaza la comprobación de un testimonio",
+    "statement": "Caderousse ofrece jurar que su relato es cierto; su convicción expresada no garantiza la exactitud de todos los detalles. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué valor asignar a una garantía verbal frente a evidencia documental independiente?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          581938,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Caderousse ofrece jurar que su relato es cierto; su convicción expresada no garantiza la exactitud de todos los detalles.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-autenticidad-valor-objeto",
+    "title": "Una valoración declarada de un bien no equivale a autenticidad ni precio comprobados",
+    "statement": "Madeleine pone en duda la autenticidad de la joya recibida y Caderousse decide buscar una comprobación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones necesita una tasación independiente y qué incertidumbre subsiste hasta realizarla?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          582000,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Madeleine pone en duda la autenticidad de la joya recibida y Caderousse decide buscar una comprobación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-valor-simbolico-objeto",
+    "title": "Un objeto puede tener valor relacional e histórico para su propietario aunque su valor de mercado sea escaso",
+    "statement": "El visitante solicita el monedero de Morrel a cambio del diamante; el interés del objeto se relaciona con la ayuda prestada al padre de Edmond. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 27 · El relato",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir valor simbólico, procedencia y valor económico?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          580500,
+          582200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El visitante solicita el monedero de Morrel a cambio del diamante; el interés del objeto se relaciona con la ayuda prestada al padre de Edmond.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riesgo-liquidez-vencimientos",
+    "title": "La falta de liquidez en una fecha de vencimiento puede producir impago aunque existan activos o ingresos esperados",
+    "statement": "Boville afirma que Morrel depende de la llegada del Pharaon para reembolsar el próximo vencimiento. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo diferenciar insolvencia patrimonial, déficit temporal de liquidez y riesgo de refinanciación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          586000,
+          589500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Boville afirma que Morrel depende de la llegada del Pharaon para reembolsar el próximo vencimiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-nominal-valor-credito",
+    "title": "El valor nominal de un crédito no equivale a su valor económico cuando existe riesgo de impago",
+    "statement": "Boville considera su crédito perdido; el comprador ofrece el nominal pese a la expectativa de baja recuperación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo valorar una obligación a partir de probabilidad de impago, recuperación y vencimiento?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          587000,
+          590293
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Boville considera su crédito perdido; el comprador ofrece el nominal pese a la expectativa de baja recuperación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-cesion-cambio-acreedor",
+    "title": "La cesión de un crédito cambia al acreedor sin extinguir necesariamente la obligación del deudor",
+    "statement": "El relato describe el pago al cedente y la formalización del endoso; no demuestra que la deuda de Morrel haya quedado condonada. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué derechos, notificación y obligaciones subsisten tras una cesión válida?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          587000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato describe el pago al cedente y la formalización del endoso; no demuestra que la deuda de Morrel haya quedado condonada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-contraprestacion-no-monetaria",
+    "title": "Una operación aparentemente financiera puede incorporar una contraprestación no monetaria",
+    "statement": "El comisionista propone pagar a la par y solicita acceso a información como contraprestación distinta de una comisión monetaria; se analiza el conflicto, no una táctica. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué intereses y restricciones legales deben identificarse al evaluar una operación vinculada a un beneficio no monetario?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          587000,
+          590293
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El comisionista propone pagar a la par y solicita acceso a información como contraprestación distinta de una comisión monetaria; se analiza el conflicto, no una táctica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-conflicto-acceso-informacion",
+    "title": "El interés económico personal de un custodio puede comprometer su imparcialidad al gestionar información",
+    "statement": "El narrador contrapone la preocupación de Boville por recuperar su crédito con la limitada atención que presta al uso de los registros. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Información e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué separación de funciones, autorización y controles de acceso protegen documentos sensibles?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          588000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador contrapone la preocupación de Boville por recuperar su crédito con la limitada atención que presta al uso de los registros.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-registro-oficial-error",
+    "title": "Una declaración oficial puede ser formalmente consistente y materialmente errónea",
+    "statement": "Boville cree muerto a Edmond y afirma que existe un acta de defunción, aunque el lector sabe que sobrevivió. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo conciliar registros administrativos, evidencia independiente y procedimientos de rectificación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          593000,
+          594500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Boville cree muerto a Edmond y afirma que existe un acta de defunción, aunque el lector sabe que sobrevivió.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-evidencia-documental-triangulacion",
+    "title": "Contrastar documentos distintos permite reconstruir la evolución de una decisión",
+    "statement": "La denuncia, el acta de interrogatorio, la solicitud y el informe permiten comparar momentos y versiones de la detención ficticia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo reconstruir una secuencia probatoria sin confundir concordancia textual y autenticidad?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La denuncia, el acta de interrogatorio, la solicitud y el informe permiten comparar momentos y versiones de la detención ficticia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-omision-documental-significativa",
+    "title": "Una ausencia en un documento puede ser relevante cuando contradice evidencia conocida del mismo acontecimiento",
+    "statement": "El visitante advierte que el interrogatorio no menciona al destinatario de la carta, pese a conocer su importancia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo una omisión es una limitación ordinaria de registro y cuándo puede indicar una alteración sustantiva?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          594000,
+          596500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El visitante advierte que el interrogatorio no menciona al destinatario de la carta, pese a conocer su importancia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-reutilizacion-politica-documento",
+    "title": "Un documento elaborado con una finalidad favorable puede reutilizarse en perjuicio de su beneficiario al cambiar el contexto político",
+    "statement": "La petición redactada para liberar a Dantès durante los Cien Días se conserva y adquiere sentido incriminatorio tras la Restauración. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué riesgos surgen cuando una declaración se interpreta fuera de su propósito y contexto originales?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La petición redactada para liberar a Dantès durante los Cien Días se conserva y adquiere sentido incriminatorio tras la Restauración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-archivo-orden-integridad",
+    "title": "El orden formal de un archivo no garantiza integridad, veracidad ni imparcialidad de sus documentos",
+    "statement": "El visitante encuentra un archivo organizado que contiene omisiones y una anotación incriminatoria de procedencia interesada. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Información e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencia existe entre orden documental, control de cambios, autenticidad y validez del contenido?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El visitante encuentra un archivo organizado que contiene omisiones y una anotación incriminatoria de procedencia interesada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-sesgo-confirmacion-institucional",
+    "title": "Una clasificación previa puede mantenerse a pesar de que la interpretación oficial del resultado sea errónea",
+    "statement": "Boville sigue describiendo a Edmond como peligroso y a Faria como loco, al tiempo que da por segura una muerte que no ocurrió en la trama. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 28 · Los registros de las prisiones",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué procedimientos permiten reexaminar categorías institucionales cuando aparecen nuevos datos?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          590000,
+          594500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Boville sigue describiendo a Edmond como peligroso y a Faria como loco, al tiempo que da por segura una muerte que no ocurrió en la trama.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  }
+];
+const edges=[
+  {
+    "id": "r-f83-c24-001",
+    "from": "idea-f83-duda-ante-confirmacion",
+    "to": "idea-f83-ansiedad-anticipatoria",
+    "kind": "ejemplifica",
+    "note": "Una expectativa cercana a su resolución intensifica el temor al desenlace.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          497000,
+          505150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una expectativa cercana a su resolución intensifica el temor al desenlace.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c24-002",
+    "from": "idea-f83-pesimismo-defensivo",
+    "to": "idea-f83-duda-ante-confirmacion",
+    "kind": "relaciona",
+    "note": "La revisión de expectativas puede responder a protección emocional.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          497000,
+          500500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La revisión de expectativas puede responder a protección emocional.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c24-003",
+    "from": "idea-f83-conocimiento-aplicado",
+    "to": "idea-f83-memoria-comprension",
+    "kind": "ejemplifica",
+    "note": "El aprendizaje previo orienta la resolución de un problema.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          493150,
+          505150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El aprendizaje previo orienta la resolución de un problema.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c24-004",
+    "from": "idea-f83-verificacion-material-hipotesis",
+    "to": "idea-f83-convergencia-evidencia",
+    "kind": "ejemplifica",
+    "note": "El hallazgo coincide con referencias documentales previas en la ficción.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          505000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El hallazgo coincide con referencias documentales previas en la ficción.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c24-005",
+    "from": "idea-f83-hipotesis-compatibles-evidencia",
+    "to": "idea-f83-hipotesis-discriminantes",
+    "kind": "relaciona",
+    "note": "La evidencia parcial no discrimina por sí sola todas las alternativas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          498000,
+          505150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La evidencia parcial no discrimina por sí sola todas las alternativas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c24-006",
+    "from": "idea-f83-valor-artistico-intrinseco",
+    "to": "idea-f83-incertidumbre-valor-realizado",
+    "kind": "relaciona",
+    "note": "La composición del valor no determina el precio realizable.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          508000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La composición del valor no determina el precio realizable.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c24-007",
+    "from": "idea-f83-incertidumbre-valor-realizado",
+    "to": "idea-f83-patrimonio-liquidez",
+    "kind": "ejemplifica",
+    "note": "El activo encontrado aún debe transformarse en liquidez.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          508000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El activo encontrado aún debe transformarse en liquidez.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c24-008",
+    "from": "idea-f83-emocion-resultado-extremo",
+    "to": "idea-f83-fragilidad-bienestar",
+    "kind": "relaciona",
+    "note": "Un resultado favorable inesperado puede generar inquietud y temor a perderlo.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 24 · Deslumbramiento",
+        "characterRange": [
+          508000,
+          511185
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Un resultado favorable inesperado puede generar inquietud y temor a perderlo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c25-001",
+    "from": "idea-f83-riqueza-capacidad-accion",
+    "to": "idea-f83-riqueza-medios-fines",
+    "kind": "relaciona",
+    "note": "La riqueza habilita acciones sin determinar por sí sola sus fines.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          511185,
+          517500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La riqueza habilita acciones sin determinar por sí sola sus fines.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c25-002",
+    "from": "idea-f83-prima-urgencia",
+    "to": "idea-f83-valor-afectivo-disposicion-pago",
+    "kind": "relaciona",
+    "note": "La disponibilidad temporal y la utilidad subjetiva pueden afectar a la disposición a pagar.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          515500,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La disponibilidad temporal y la utilidad subjetiva pueden afectar a la disposición a pagar.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c25-003",
+    "from": "idea-f83-reciprocidad-capacidades",
+    "to": "idea-f83-mentoria-cadena",
+    "kind": "relaciona",
+    "note": "La ayuda puede crear capacidades duraderas además de recompensar.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          514000,
+          520000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La ayuda puede crear capacidades duraderas además de recompensar.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c25-004",
+    "from": "idea-f83-delegacion-limites-informacion",
+    "to": "idea-f83-observacion-inferencia",
+    "kind": "relaciona",
+    "note": "El informe parcial no establece por sí solo todos los hechos que se buscan.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          514000,
+          520500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El informe parcial no establece por sí solo todos los hechos que se buscan.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c25-005",
+    "from": "idea-f83-memoria-espacial-duelo",
+    "to": "idea-f83-recuerdo-contextual",
+    "kind": "ejemplifica",
+    "note": "Los lugares familiares reactivan recuerdos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          520500,
+          524500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los lugares familiares reactivan recuerdos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c25-006",
+    "from": "idea-f83-honestidad-sin-recompensa-previa",
+    "to": "idea-f83-ayuda-no-transaccion",
+    "kind": "relaciona",
+    "note": "Una acción valiosa puede preceder a cualquier compensación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          519500,
+          521300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una acción valiosa puede preceder a cualquier compensación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c25-007",
+    "from": "idea-f83-duelo-privacidad-empatia",
+    "to": "idea-f83-empatia-proximidad",
+    "kind": "matiza",
+    "note": "El respeto puede extenderse incluso a personas desconocidas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          521000,
+          524500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El respeto puede extenderse incluso a personas desconocidas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c25-008",
+    "from": "idea-f83-precio-interes-procedencia",
+    "to": "idea-f83-ignorancia-deliberada",
+    "kind": "ejemplifica",
+    "note": "El margen esperado puede entrar en tensión con el deber de indagación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          513000,
+          515000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El margen esperado puede entrar en tensión con el deber de indagación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c25-009",
+    "from": "idea-f83-valor-afectivo-disposicion-pago",
+    "to": "idea-f83-expectativa-referencia-riqueza",
+    "kind": "matiza",
+    "note": "La percepción del valor depende también de preferencias afectivas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 25 · El desconocido",
+        "characterRange": [
+          521000,
+          525183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La percepción del valor depende también de preferencias afectivas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c26-001",
+    "from": "idea-f83-disrupcion-infraestructura",
+    "to": "idea-f83-cambio-valor-relativo",
+    "kind": "relaciona",
+    "note": "Un cambio en las alternativas de transporte altera la demanda del negocio.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          525183,
+          531000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Un cambio en las alternativas de transporte altera la demanda del negocio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c26-002",
+    "from": "idea-f83-pobreza-estatus-apariencias",
+    "to": "idea-f83-reputacion-inercia",
+    "kind": "relaciona",
+    "note": "Las expectativas de estatus pueden sobrevivir al patrimonio.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          528000,
+          532500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las expectativas de estatus pueden sobrevivir al patrimonio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c26-003",
+    "from": "idea-f83-atribucion-providencial-adversidad",
+    "to": "idea-f83-resultado-azar",
+    "kind": "relaciona",
+    "note": "La atribución moral del desenlace debe distinguirse de factores observables.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          528000,
+          532500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La atribución moral del desenlace debe distinguirse de factores observables.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c26-004",
+    "from": "idea-f83-justicia-moral-resultado",
+    "to": "idea-f83-resultado-azar",
+    "kind": "matiza",
+    "note": "El éxito o fracaso no permite por sí solo inferir mérito.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          536000,
+          540183
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El éxito o fracaso no permite por sí solo inferir mérito.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c26-005",
+    "from": "idea-f83-testimonio-incentivo-patrimonial",
+    "to": "idea-f83-testimonio-interesado",
+    "kind": "ejemplifica",
+    "note": "El incentivo económico introduce un posible sesgo en la declaración.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          540000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El incentivo económico introduce un posible sesgo en la declaración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c26-006",
+    "from": "idea-f83-silencio-riesgo-terceros",
+    "to": "idea-f83-miedo-asociacion",
+    "kind": "ejemplifica",
+    "note": "El temor a consecuencias personales puede limitar la cooperación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          545000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El temor a consecuencias personales puede limitar la cooperación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c26-007",
+    "from": "idea-f83-autoridad-moral-confianza",
+    "to": "idea-f83-identidad-declarada-verificada",
+    "kind": "relaciona",
+    "note": "La autoridad percibida no verifica la identidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          533000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La autoridad percibida no verifica la identidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c26-008",
+    "from": "idea-f83-recompensa-criterio-moral",
+    "to": "idea-f83-testimonio-incentivo-patrimonial",
+    "kind": "relaciona",
+    "note": "Condicionar una recompensa a declaraciones puede comprometer su independencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          546000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Condicionar una recompensa a declaraciones puede comprometer su independencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c26-009",
+    "from": "idea-f83-causalidad-muerte-testimonio",
+    "to": "idea-f83-hipotesis-muerte",
+    "kind": "ejemplifica",
+    "note": "Las versiones sobre una muerte deben contrastarse sin asumir su causa.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          543000,
+          549000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las versiones sobre una muerte deben contrastarse sin asumir su causa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c26-010",
+    "from": "idea-f83-comunicacion-omision-responsabilidad",
+    "to": "idea-f83-responsabilidad-delegada",
+    "kind": "matiza",
+    "note": "La posición verbal de no participar no elimina necesariamente una contribución.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 26 · La posada del Pont du Gard",
+        "characterRange": [
+          549000,
+          552938
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La posición verbal de no participar no elimina necesariamente una contribución.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-001",
+    "from": "idea-f83-corroboracion-independencia",
+    "to": "idea-f83-convergencia-evidencia",
+    "kind": "matiza",
+    "note": "La coincidencia de versiones debe evaluarse junto a sus dependencias e incentivos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          552938,
+          564538
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La coincidencia de versiones debe evaluarse junto a sus dependencias e incentivos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-002",
+    "from": "idea-f83-autodefensa-omision",
+    "to": "idea-f83-complicidad-omision",
+    "kind": "ejemplifica",
+    "note": "El reconocimiento del silencio se acompaña de una minimización de responsabilidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          561000,
+          564538
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El reconocimiento del silencio se acompaña de una minimización de responsabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-003",
+    "from": "idea-f83-remordimiento-expiacion",
+    "to": "idea-f83-remordimiento-reparacion",
+    "kind": "matiza",
+    "note": "Interpretar el sufrimiento como expiación no acredita reparación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          561000,
+          564538
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Interpretar el sufrimiento como expiación no acredita reparación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-004",
+    "from": "idea-f83-vulnerabilidad-pobreza-autonomia",
+    "to": "idea-f83-compania-necesidad",
+    "kind": "relaciona",
+    "note": "La privación económica y la soledad pueden reforzarse.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          554000,
+          561638
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La privación económica y la soledad pueden reforzarse.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-005",
+    "from": "idea-f83-riesgo-concentracion-empresa",
+    "to": "idea-f83-patrimonio-liquidez",
+    "kind": "relaciona",
+    "note": "El riesgo de pérdida concentrada puede transformarse en falta de liquidez.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El riesgo de pérdida concentrada puede transformarse en falta de liquidez.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-006",
+    "from": "idea-f83-coste-estigma-quiebra",
+    "to": "idea-f83-pobreza-estatus-apariencias",
+    "kind": "relaciona",
+    "note": "Las dificultades financieras pueden afectar también las relaciones sociales.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          565000,
+          567438
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las dificultades financieras pueden afectar también las relaciones sociales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-007",
+    "from": "idea-f83-riqueza-bienestar-no-equivalentes",
+    "to": "idea-f83-expectativa-referencia-riqueza",
+    "kind": "matiza",
+    "note": "El valor de la riqueza no establece automáticamente bienestar.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          567438,
+          581000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El valor de la riqueza no establece automáticamente bienestar.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-008",
+    "from": "idea-f83-oportunidad-politica-enriquecimiento",
+    "to": "idea-f83-cambio-identidad-poder",
+    "kind": "relaciona",
+    "note": "La alternancia de poder puede modificar los incentivos de carrera.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          567438,
+          573238
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La alternancia de poder puede modificar los incentivos de carrera.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-009",
+    "from": "idea-f83-testigo-hechos-juicios",
+    "to": "idea-f83-testimonio-interesado",
+    "kind": "matiza",
+    "note": "Cada clase de afirmación requiere evidencia distinta.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          552938,
+          581000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Cada clase de afirmación requiere evidencia distinta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-010",
+    "from": "idea-f83-dependencia-afectiva-ausencia",
+    "to": "idea-f83-autonomia-afectiva",
+    "kind": "matiza",
+    "note": "La presión del contexto no autoriza a atribuir sentimientos o negar agencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          573000,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La presión del contexto no autoriza a atribuir sentimientos o negar agencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-011",
+    "from": "idea-f83-educacion-movilidad-identidad",
+    "to": "idea-f83-mentoria-transformacion",
+    "kind": "relaciona",
+    "note": "La educación puede modificar competencias y posibilidades vitales.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          577000,
+          579100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La educación puede modificar competencias y posibilidades vitales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-012",
+    "from": "idea-f83-generosidad-discreta",
+    "to": "idea-f83-ayuda-no-transaccion",
+    "kind": "ejemplifica",
+    "note": "La ayuda no exige necesariamente reconocimiento.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          579000,
+          581000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La ayuda no exige necesariamente reconocimiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-013",
+    "from": "idea-f83-juramento-no-verificacion",
+    "to": "idea-f83-autoridad-moral-confianza",
+    "kind": "matiza",
+    "note": "El compromiso moral declarado no equivale a corroboración.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          581938,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El compromiso moral declarado no equivale a corroboración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-014",
+    "from": "idea-f83-autenticidad-valor-objeto",
+    "to": "idea-f83-verificacion-material-hipotesis",
+    "kind": "relaciona",
+    "note": "Una comprobación material puede evaluar la afirmación de valor.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          582000,
+          584493
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una comprobación material puede evaluar la afirmación de valor.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c27-015",
+    "from": "idea-f83-valor-simbolico-objeto",
+    "to": "idea-f83-valor-afectivo-disposicion-pago",
+    "kind": "relaciona",
+    "note": "La utilidad afectiva puede diferir del precio del objeto.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 27 · El relato",
+        "characterRange": [
+          580500,
+          582200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La utilidad afectiva puede diferir del precio del objeto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-001",
+    "from": "idea-f83-riesgo-liquidez-vencimientos",
+    "to": "idea-f83-riesgo-concentracion-empresa",
+    "kind": "ejemplifica",
+    "note": "La exposición a un retorno incierto condiciona el pago en fechas concretas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          586000,
+          589500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La exposición a un retorno incierto condiciona el pago en fechas concretas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-002",
+    "from": "idea-f83-nominal-valor-credito",
+    "to": "idea-f83-riesgo-liquidez-vencimientos",
+    "kind": "relaciona",
+    "note": "El riesgo de cobro puede separar nominal y valor económico.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          587000,
+          590293
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El riesgo de cobro puede separar nominal y valor económico.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-003",
+    "from": "idea-f83-cesion-cambio-acreedor",
+    "to": "idea-f83-nominal-valor-credito",
+    "kind": "relaciona",
+    "note": "La adquisición de la obligación no determina automáticamente su recuperación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          587000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La adquisición de la obligación no determina automáticamente su recuperación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-004",
+    "from": "idea-f83-contraprestacion-no-monetaria",
+    "to": "idea-f83-conflicto-acceso-informacion",
+    "kind": "relaciona",
+    "note": "Un beneficio distinto del precio puede crear conflictos de interés.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          588000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Un beneficio distinto del precio puede crear conflictos de interés.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-005",
+    "from": "idea-f83-conflicto-acceso-informacion",
+    "to": "idea-f83-conflicto-imparcialidad",
+    "kind": "ejemplifica",
+    "note": "El interés económico personal puede afectar una función institucional.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          588000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El interés económico personal puede afectar una función institucional.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-006",
+    "from": "idea-f83-registro-oficial-error",
+    "to": "idea-f83-sesgo-autoridad-registro",
+    "kind": "ejemplifica",
+    "note": "La forma documental no garantiza la verdad del dato.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          593000,
+          594500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La forma documental no garantiza la verdad del dato.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-007",
+    "from": "idea-f83-evidencia-documental-triangulacion",
+    "to": "idea-f83-corroboracion-independencia",
+    "kind": "relaciona",
+    "note": "Varias fuentes pueden aportar contraste, sujeto a procedencia e independencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Varias fuentes pueden aportar contraste, sujeto a procedencia e independencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-008",
+    "from": "idea-f83-omision-documental-significativa",
+    "to": "idea-f83-omision-version",
+    "kind": "ejemplifica",
+    "note": "La ausencia de un dato decisivo puede cambiar el significado de una versión.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          594000,
+          596500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La ausencia de un dato decisivo puede cambiar el significado de una versión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-009",
+    "from": "idea-f83-reutilizacion-politica-documento",
+    "to": "idea-f83-legalidad-regimen",
+    "kind": "ejemplifica",
+    "note": "La alternancia de régimen modifica el significado atribuido a una misma declaración.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La alternancia de régimen modifica el significado atribuido a una misma declaración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-010",
+    "from": "idea-f83-archivo-orden-integridad",
+    "to": "idea-f83-sesgo-autoridad-registro",
+    "kind": "matiza",
+    "note": "La organización del soporte no acredita la fiabilidad de sus datos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          594000,
+          597791
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La organización del soporte no acredita la fiabilidad de sus datos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c28-011",
+    "from": "idea-f83-sesgo-confirmacion-institucional",
+    "to": "idea-f83-credibilidad-circular",
+    "kind": "ejemplifica",
+    "note": "Las categorías previas se perpetúan sin reconsiderar la evidencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 28 · Los registros de las prisiones",
+        "characterRange": [
+          590000,
+          594500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las categorías previas se perpetúan sin reconsiderar la evidencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  }
+];
+const enrich=[
+  {
+    "id": "idea-f83-convergencia-evidencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 24 · Deslumbramiento",
+      "characterRange": [
+        505000,
+        511185
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El hallazgo material corrobora dentro de la obra parte de las inferencias de Faria.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-persistencia-evidencia-tiempo",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 24 · Deslumbramiento",
+      "characterRange": [
+        505000,
+        511185
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El tesoro sobrevive al paso del tiempo en el desenlace de este capítulo.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-indicios-atribucion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 24 · Deslumbramiento",
+      "characterRange": [
+        493150,
+        508100
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La heráldica y la presencia del arcón ofrecen evidencia adicional, pero la interpretación de marcas anteriores sigue siendo inferencial.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-ansiedad-anticipatoria",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 24 · Deslumbramiento",
+      "characterRange": [
+        497000,
+        505150
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Las pruebas favorables aumentan la ansiedad de Edmond ante la inminencia del resultado.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-hipotesis-preferida-infalibilidad",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 24 · Deslumbramiento",
+      "characterRange": [
+        498000,
+        511185
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La posibilidad de verificar directamente el tesoro permite sustituir la confianza personal por evidencia en el relato.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-patrimonio-liquidez",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 24 · Deslumbramiento",
+      "characterRange": [
+        508000,
+        511185
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El inventario contabiliza objetos valiosos, no efectivo disponible ni una tasación independiente.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-identidad-declarada-verificada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 25 · El desconocido",
+      "characterRange": [
+        519000,
+        525183
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Lord Wilmore es un nombre empleado por Edmond; el uso del documento no acredita la existencia de una persona distinta.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-patrimonio-liquidez",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 25 · El desconocido",
+      "characterRange": [
+        513000,
+        517500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La venta inicial permite a Edmond disponer de efectivo para realizar adquisiciones.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-gratitud-deuda",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 25 · El desconocido",
+      "characterRange": [
+        514000,
+        515500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La recompensa a Jacopo responde a una relación anterior de ayuda.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-recuerdo-contextual",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 25 · El desconocido",
+      "characterRange": [
+        520500,
+        524500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La antigua casa reactiva recuerdos precisos del padre.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-apariencia-conducta-privada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 25 · El desconocido",
+      "characterRange": [
+        519500,
+        521300
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El antiguo marinero no reconoce a Edmond pese a haber trabajado con él.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-solidaridad-afinidad",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 25 · El desconocido",
+      "characterRange": [
+        521000,
+        524500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Los inquilinos muestran compasión por un desconocido.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-testimonio-interesado",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 26 · La posada del Pont du Gard",
+      "characterRange": [
+        540000,
+        552938
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La expectativa del diamante y la necesidad económica son circunstancias que pueden influir en el relato de Caderousse.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-interes-utilidad-confianza",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 26 · La posada del Pont du Gard",
+      "characterRange": [
+        540000,
+        552938
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El beneficio percibido modifica la disposición a cooperar.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-identidad-declarada-verificada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 26 · La posada del Pont du Gard",
+      "characterRange": [
+        533000,
+        540183
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El visitante se presenta como sacerdote sin que Caderousse disponga de confirmación independiente.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-reputacion-inercia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 26 · La posada del Pont du Gard",
+      "characterRange": [
+        528000,
+        532500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La aspiración a conservar apariencias persiste tras el deterioro económico.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-miedo-asociacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 26 · La posada del Pont du Gard",
+      "characterRange": [
+        545000,
+        552938
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La esposa advierte sobre posibles perjuicios por hablar de otras personas.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-anacronismo-interno",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 26 · La posada del Pont du Gard",
+      "characterRange": [
+        543000,
+        545500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La cronología de la muerte del padre que ofrece Caderousse no coincide exactamente con la narración previa.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-complicidad-omision",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 27 · El relato",
+      "characterRange": [
+        561000,
+        564538
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Caderousse reconoce su silencio cuando la acusación tuvo consecuencias.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-remordimiento-reparacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 27 · El relato",
+      "characterRange": [
+        561000,
+        564538
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Expresa arrepentimiento sin que ello establezca por sí mismo la reparación del daño.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-causalidad-muerte-testimonio",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 27 · El relato",
+      "characterRange": [
+        554000,
+        561638
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El testigo añade observaciones y una explicación de la muerte del padre, discrepante respecto a otras formulaciones.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-cui-bono",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 27 · El relato",
+      "characterRange": [
+        561000,
+        564538
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Caderousse atribuye motivaciones afectivas y profesionales diferenciadas a Fernand y Danglars.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-miedo-asociacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 27 · El relato",
+      "characterRange": [
+        561000,
+        564538
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Afirma que temió ser considerado cómplice de la presunta actividad política de Edmond.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-patronazgo-matrimonial",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 27 · El relato",
+      "characterRange": [
+        567438,
+        579100
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Los matrimonios de Danglars y Fernand se vinculan en el relato a cambios sociales y económicos.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-solidaridad-riesgo",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 27 · El relato",
+      "characterRange": [
+        558500,
+        567438
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Morrel y Mercédès aparecen como personas que trataron de ayudar al anciano pese a circunstancias adversas.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-testimonio-incentivo-patrimonial",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 27 · El relato",
+      "characterRange": [
+        552938,
+        584493
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El testimonio se produce bajo expectativa de una recompensa y con temor a represalias.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-legalidad-regimen",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 27 · El relato",
+      "characterRange": [
+        569000,
+        573000
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El testigo relata cómo una conducta militar adquiere una valoración política distinta tras un cambio de régimen.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-anacronismo-interno",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 27 · El relato",
+      "characterRange": [
+        570000,
+        576138
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La secuencia atribuida a Fernand entra en tensión con la fecha de muerte de Alí Pachá consignada en la nota 84.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-riesgo-concentracion-empresa",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 28 · Los registros de las prisiones",
+      "characterRange": [
+        586000,
+        589500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El testimonio de Boville proporciona vencimientos y dependencia del regreso del barco.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-conflicto-imparcialidad",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 28 · Los registros de las prisiones",
+      "characterRange": [
+        588000,
+        597791
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El interés crediticio de un funcionario aparece entrelazado con su gestión de documentación.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-sesgo-autoridad-registro",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 28 · Los registros de las prisiones",
+      "characterRange": [
+        593000,
+        597791
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El expediente contiene una nota incriminatoria y el funcionario sostiene erróneamente que Edmond está muerto.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-opacidad-registro",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 28 · Los registros de las prisiones",
+      "characterRange": [
+        594000,
+        597791
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La consulta muestra documentos y una omisión relevante que no se habían comunicado al preso.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-caligrafia-no-identidad",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 28 · Los registros de las prisiones",
+      "characterRange": [
+        594000,
+        596500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La comparación de escritura se presenta como prueba para Edmond en la ficción; no es una validación pericial independiente.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-corroboracion-independencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 28 · Los registros de las prisiones",
+      "characterRange": [
+        594000,
+        597791
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El expediente aporta una fuente documental adicional a las declaraciones de Caderousse.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-reconstruccion-documental",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 28 · Los registros de las prisiones",
+      "characterRange": [
+        594000,
+        597791
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El visitante compara documentos conservados y ausencias para reconstruir el caso.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-legalidad-regimen",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 28 · Los registros de las prisiones",
+      "characterRange": [
+        594000,
+        597791
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La misma petición adquiere otro significado tras el cambio político.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-anacronismo-interno",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 28 · Los registros de las prisiones",
+      "characterRange": [
+        584493,
+        587393
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El narrador describe al visitante con treinta y dos años, frente a los treinta y tres atribuidos a Edmond tras su evasión.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  }
+];
+const ids=new Map(graph.nodes.map(n=>[n.id,n]));
+if(nodes.some(n=>ids.has(n.id)))throw Error("F83: idea duplicada");
+for(const n of nodes)ids.set(n.id,n);
+if(edges.some(e=>!ids.has(e.from)||!ids.has(e.to))||enrich.some(e=>!ids.has(e.id)))throw Error("F83: extremo inexistente");
+for(const entry of enrich)ids.get(entry.id).evidence.push(entry.evidence);
+graph.nodes.push(...nodes);graph.edges.push(...edges);
+progress.batches.push(...[
+  {
+    "start": 490150,
+    "end": 511185,
+    "sha256": "ad72f99cff98c41620c2f1681e22e087e7e5af7fe4975475d6e960f86548bfa8",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 24 · Deslumbramiento completo. Hallazgo del tesoro, reconocimiento de la heráldica de Spada, inventario narrativo de activos, contraste de hipótesis y gestión emocional ante la incertidumbre."
+  },
+  {
+    "start": 511185,
+    "end": 525183,
+    "sha256": "38eeb562cf2c627e7d48a674c52f5e466c75b48c7d42ecddc92928518bf6330e",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 25 · El desconocido completo. Conversión parcial del tesoro en liquidez, ayuda a Jacopo, adquisición del yate, regreso a Marsella bajo el nombre de lord Wilmore, duelo y búsqueda de noticias de Mercédès."
+  },
+  {
+    "start": 525183,
+    "end": 552938,
+    "sha256": "5f61e112e1961f7472a063a32441da7722f360b6ffeaafe03ad03f1b97e9ab9c",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 26 · La posada del Pont du Gard completo. Identificación nominal de Gaspard Caderousse y Madeleine Radelle, decadencia económica de la posada, identidad sacerdotal del visitante, oferta del diamante y condiciones que influyen en un testimonio."
+  },
+  {
+    "start": 552938,
+    "end": 584493,
+    "sha256": "480cf04f2a9b36a9c46d97823c345ca6cf87e350db16c53926abea566bdb0588",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 27 · El relato completo. Relato retrospectivo de Caderousse sobre el padre de Edmond, denuncia, omisión, intercesión de Morrel, carreras de Danglars y Fernand, matrimonio y maternidad de Mercédès, entrega del diamante y recuperación del monedero."
+  },
+  {
+    "start": 584493,
+    "end": 597791,
+    "sha256": "d65ced16a9c80bd51971b4fb2da1fba40b7ae4d5a7309b85d42beef3ba8feabd",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 28 · Los registros de las prisiones completo. Exposición crediticia de Morrel, cesión del crédito de Boville a la par, acceso al expediente penitenciario, declaración de muerte equivocada y contraste documental de denuncia, interrogatorio, petición e informe."
+  }
+]);progress.lastRead="2026-12-14";
+})();
