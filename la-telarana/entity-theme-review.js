@@ -13910,7 +13910,7 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "libro-conde-montecristo-conspiracion-bonapartista": ["cultura","ficcion: F83 capítulo 4, universo narrativo."],
   "libro-conde-montecristo-murat": ["historia","contexto_historico: F83 capítulo 4, referente citado; no acredita el relato."],
   "libro-conde-montecristo-caroline-bonaparte": ["historia","contexto_historico: F83 capítulo 4, referente citado; no acredita el relato."],
-  "libro-conde-montecristo-evangelio-mateo": ["cultura","contexto_historico: F83 capítulo 4, referente citado; no acredita el relato."],
+  "libro-conde-montecristo-evangelio-mateo": ["historia","contexto_historico: F83 capítulo 4, mismo documento que f58-mateo; se conserva su tema canónico sin acreditar el relato."],
   "libro-conde-montecristo-evangelio-lucas": ["cultura","contexto_historico: F83 capítulo 4, referente citado; no acredita el relato."],
   "libro-conde-montecristo-noe-biblico": ["cultura","contexto_historico: F83 capítulo 4, referente citado; no acredita el relato."],
   "libro-conde-montecristo-campanario-accoules": ["historia","contexto_historico: F83 capítulo 4, referente citado; no acredita el relato."],

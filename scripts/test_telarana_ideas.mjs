@@ -7,6 +7,11 @@ const home = fs.readFileSync("la-telarana/index.html","utf8");
 const ideas = fs.readFileSync("la-telarana/ideas/index.html","utf8");
 const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f83-review.js","utf8");
 const pages = fs.readFileSync(".github/workflows/pages.yml","utf8");
+assert(home.includes('<th scope="col">Infografía</th>')&&ideas.includes('<th scope="col">Infografía</th>'));
+assert(home.includes('src="./source-infographics.js?')&&ideas.includes('src="../source-infographics.js?'));
+assert(ideas.includes('tr.appendChild(window.IdeaLabSourceFilters.infographicCell(s.order))'),"Las dos redes deben enlazar la misma infografía por ID");
+assert(pages.includes("cp la-telarana/source-infographics.js dist/la-telarana/source-infographics.js"));
+assert(pages.includes("cp -R la-telarana/infografias dist/la-telarana/"));
 
 assert(home.includes('id="telarana-redes"'),"Selector principal ausente");
 assert(home.includes("Telaraña de entidades") && home.includes("Telaraña de ideas"),"Se esperan dos bloques independientes");

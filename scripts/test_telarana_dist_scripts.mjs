@@ -14,6 +14,8 @@ for(const ref of refs){
  if(!fs.existsSync(dest)||fs.statSync(dest).size===0)missing.push(ref);
 }
 assert.deepEqual(missing,[],"Scripts de La Telaraña omitidos en la distribución: "+missing.join(", "));
+assert(fs.existsSync("dist/la-telarana/source-infographics.js"),"Falta registro de infografías");
+assert(fs.readFileSync("dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png").equals(fs.readFileSync("la-telarana/infografias/f94-obama-ia-confianza-democratica.png")),"Infografía F94 ausente o alterada");
 const newScript="dist/la-telarana/redes-politicas-verificadas-20261120.js";
 const text=fs.readFileSync(newScript,"utf8");
 assert(text.includes("David Hatchwell Altaras")&&text.includes("IDEA_TELARANA_REDES_POLITICAS_VERIFICADAS"),"No se empaquetaron las nuevas conexiones verificadas");

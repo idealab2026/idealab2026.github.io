@@ -66,7 +66,7 @@ function mount(opts){
   count.textContent=visible.length+" de "+all.length+" entradas del catálogo · "+measured.length+" de "+unique.length+" fuentes únicas con cobertura medida · "+complete.length+" al 100 % · "+(unique.length-measured.length)+" sin medir";
   body.replaceChildren();
   if(!visible.length){var tr=el("tr"),td=el("td","sources-none","No hay fuentes que cumplan esos filtros.");
-   td.colSpan=8;tr.appendChild(td);body.appendChild(tr);return}
+   td.colSpan=9;tr.appendChild(td);body.appendChild(tr);return}
   visible.forEach(function(s){
    var tr=el("tr");
    if(s.duplicateOf)tr.className="sources-is-duplicate";
@@ -113,7 +113,7 @@ function mount(opts){
     anchor.setAttribute("aria-label",s.book?"Abrir ficha de biblioteca: "+s.title:"Abrir fuente original "+label(s));
     linkCell.appendChild(anchor);
    }else linkCell.appendChild(el("span","sources-unknown","Sin URL pública"));
-   tr.appendChild(linkCell);body.appendChild(tr);
+   tr.appendChild(linkCell);tr.appendChild(global.IdeaLabSourceFilters.infographicCell(s.order));body.appendChild(tr);
   });
  }
  [search,type,sort].forEach(function(item){item.addEventListener(item===search?"input":"change",render)});

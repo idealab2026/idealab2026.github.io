@@ -17,6 +17,7 @@ class Elem{
 const document={createElement:tag=>new Elem(tag)};
 const context={window:{},document,Map,Set,Number,Array,String};
 vm.runInNewContext(catalogJs,context,{timeout:7000});
+vm.runInNewContext(fs.readFileSync(root+"source-infographics.js","utf8"),context,{timeout:7000});
 vm.runInNewContext(filterJs,context,{timeout:7000});
 vm.runInNewContext(directoryJs,context,{timeout:7000});
 const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
@@ -178,7 +179,27 @@ assert(opts.count.textContent.includes("85 de 85 entradas"));
 const f75Row=opts.body.children.find(row=>row.children[0].textContent==="F75");
 assert(f75Row.children[2].children.some(element=>element.textContent==="100 % analizado"));
 assert(f75Row.children[2].children.some(element=>element.textContent.includes("1362/1362 segmentos")));
-const first=opts.body.children[0];assert.equal(first.children.length,8);
+const first=opts.body.children[0];assert.equal(first.children.length,9);
+assert.equal(first.children[8].children[0].textContent,"—");
+const infographicRow=opts.body.children.find(row=>row.children[0].textContent==="F94");
+assert.equal(infographicRow.children.length,9);
+const infographicLink=infographicRow.children[8].children[0];
+assert.equal(infographicLink.href,"/la-telarana/infografias/f94-obama-ia-confianza-democratica.png");
+assert.equal(infographicLink.textContent,"Ver infografía ↗");
+assert.equal(infographicLink.target,"_blank");
+assert.equal(infographicLink.rel,"noopener noreferrer");
+assert.equal(infographicLink.attrs["aria-label"],"Ver infografía de F94");
+assert(fs.existsSync("."+infographicLink.href));
+assert.equal(fs.readFileSync("."+infographicLink.href).subarray(0,8).toString("hex"),"89504e470d0a1a0a");
+assert(html.includes('<th scope="col">Infografía</th>'));
+const helper=context.window.IdeaLabSourceFilters;
+assert.equal(helper.infographicPath(93),null);
+const originalPath=context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"];
+for(const invalid of ["https://example.org/f94.png","/la-telarana/infografias/f93-incorrecta.png","/la-telarana/infografias/f94-../a.png"]){
+ context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"]=invalid;
+ assert.equal(helper.infographicPath(94),null);
+}
+context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"]=originalPath;
 assert.equal(first.children[0].textContent,"F01");
 const f01=rows.find(s=>s.order===1);
 assert.equal(f01.progress.textCoverage,100,"El despliegue no puede perder la auditoría F01");
@@ -232,7 +253,7 @@ assert.deepEqual(entityCell.children[0].children.map(n=>n.textContent),["Álvaro
 assert.equal(entityCell.children[1].children[0].textContent,"Ver 1 más");
 assert.equal(entityCell.children[1].children[1].children[0].textContent,"Joaquín");
 opts.search.value="zzz-no-entity-zz";opts.search.emit("input");
-assert.equal(opts.body.children[0].children[0].colSpan,8);
+assert.equal(opts.body.children[0].children[0].colSpan,9);
 const htmlScripts=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(x=>x[1]).filter(x=>x.includes("var DEMO="));
 assert.equal(htmlScripts.length,1);
 new vm.Script(htmlScripts[0],{filename:"la-telarana/index.html"});

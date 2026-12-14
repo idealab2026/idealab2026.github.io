@@ -474,6 +474,10 @@ jobs:
           node scripts/select-central-catalog.mjs dist/la-telarana/source-catalog-public.js dist/la-telarana/source-origin.json
           cp la-telarana/source-filter.js dist/la-telarana/source-filter.js
           cp la-telarana/source-directory.js dist/la-telarana/source-directory.js
+          cp la-telarana/source-infographics.js dist/la-telarana/source-infographics.js
+          cp -R la-telarana/infografias dist/la-telarana/
+          test -s dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png
+          cmp la-telarana/infografias/f94-obama-ia-confianza-democratica.png dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png
           cp la-telarana/fuentes-biblioteca.js dist/la-telarana/fuentes-biblioteca.js
           cp la-telarana/biblioteca-capitulos.js dist/la-telarana/biblioteca-capitulos.js
           test -s dist/la-telarana/fuentes-biblioteca.js

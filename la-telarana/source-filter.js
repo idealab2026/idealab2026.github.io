@@ -2,6 +2,24 @@
 (function(global){
 "use strict";
 function norm(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
+// El material gráfico es una capa editorial independiente de la cobertura y del catálogo central.
+function infographicPath(order){
+ if(!Number.isInteger(order)||order<1||order>999)return null;
+ var path=(global.IDEA_TELARANA_SOURCE_INFOGRAPHICS||{})[String(order)];
+ var prefix="/la-telarana/infografias/f"+String(order).padStart(2,"0")+"-";
+ return typeof path==="string"&&path.startsWith(prefix)&&/^[a-z0-9-]+\.(?:png|webp|jpg)$/.test(path.slice(prefix.length))?path:null;
+}
+function infographicCell(order){
+ var cell=document.createElement("td"),path=infographicPath(order);
+ if(path){
+  var link=document.createElement("a");link.className="sources-open-link";
+  link.textContent="Ver infografía ↗";link.href=path;link.target="_blank";link.rel="noopener noreferrer";
+  link.setAttribute("aria-label","Ver infografía de F"+String(order).padStart(2,"0"));cell.appendChild(link);
+ }else{
+  var empty=document.createElement("span");empty.className="sources-unknown";empty.textContent="—";cell.appendChild(empty);
+ }
+ return cell;
+}
 function sourceForModule(mod){
  var key=String(mod&&mod.key||""),label=String(mod&&mod.label||"");
  if(/F48_EXTERNAL/.test(key))return "extra:f48-external"; // La lectura independiente NO es el PDF F48 original.
@@ -373,5 +391,5 @@ function filterBySelection(nodes,edges,selection){
  return{nodes,edges};
 }
 
-global.IdeaLabSourceFilters={scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,entityTypes:ENTITY_TYPES,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
+global.IdeaLabSourceFilters={infographicPath:infographicPath,infographicCell:infographicCell,scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,entityTypes:ENTITY_TYPES,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
 })(window);
