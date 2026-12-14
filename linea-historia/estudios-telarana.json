@@ -25090,6 +25090,258 @@
         ],
         "methodologicalLimits": "Hito documental de contexto; no valida las interpretaciones de la entrevista."
       }
+    },
+    {
+      "id": "study-f94-cloture-1917",
+      "y": 1917.1808219178083,
+      "t": "El Senado estadounidense adopta la regla de cloture",
+      "c": "Acontecimientos",
+      "d": "La adopción de Rule XXII abrió una vía para cerrar debate mediante un umbral de dos tercios. Es un cambio procedimental, no una modificación constitucional.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1917-03-08",
+        "datePrecision": "dia",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "Senado de Estados Unidos · Historical Highlights",
+          "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/highlights.htm"
+        },
+        "relatedTelarana": [
+          "f94-rule-22",
+          "f94-senado-eeuu",
+          "f94-filibuster"
+        ],
+        "methodologicalLimits": "Hito documental; no acredita las tesis, interpretaciones ni contrafactuales formulados en la entrevista."
+      }
+    },
+    {
+      "id": "study-f94-civil-rights-cloture-1964",
+      "y": 1964.4398907103825,
+      "t": "El Senado cierra el filibuster sobre el proyecto de derechos civiles",
+      "c": "Acontecimientos",
+      "d": "El Senado consiguió por primera vez invocar cloture sobre un proyecto de derechos civiles. El 19 de junio aprobó el proyecto y la ley se promulgó el 2 de julio; el hito de esta ficha es el cierre del debate.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1964-06-10",
+        "datePrecision": "dia",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "Senado de Estados Unidos · Civil Rights Filibuster Ended",
+          "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/civil-rights-filibuster-ended.htm"
+        },
+        "relatedTelarana": [
+          "f94-rule-22",
+          "f94-senado-eeuu",
+          "f94-ley-derechos-civiles-1964"
+        ],
+        "methodologicalLimits": "Hito documental; no acredita las tesis, interpretaciones ni contrafactuales formulados en la entrevista."
+      }
+    },
+    {
+      "id": "study-f94-cloture-reforma-1975",
+      "y": 1975,
+      "t": "El Senado reduce el umbral ordinario de cloture",
+      "c": "Acontecimientos",
+      "d": "La reforma redujo el umbral de dos tercios de senadores votantes a tres quintos de los senadores debidamente elegidos y juramentados. Se distingue cerrar debate de aprobar el proyecto por votación final.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1975",
+        "datePrecision": "año",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "Senado de Estados Unidos · Historical Overview",
+          "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/overview.htm"
+        },
+        "relatedTelarana": [
+          "f94-rule-22",
+          "f94-senado-eeuu",
+          "f94-filibuster"
+        ],
+        "methodologicalLimits": "Hito documental; no acredita las tesis, interpretaciones ni contrafactuales formulados en la entrevista."
+      }
+    },
+    {
+      "id": "study-f94-call-to-renewal-2006",
+      "y": 2006.4876712328767,
+      "t": "Barack Obama pronuncia el discurso de Call to Renewal sobre religión y política",
+      "c": "Acontecimientos",
+      "d": "El entonces senador pronunció un discurso en Washington sobre el papel público de las convicciones religiosas y la relación entre ciudadanos religiosos y seculares. Klein recupera ese discurso en F94.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2006-06-28",
+        "datePrecision": "dia",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "FactCheck.org · discurso y fecha documentados",
+          "url": "https://www.factcheck.org/2008/08/obama-and-the-christian-nation-quote/"
+        },
+        "relatedTelarana": [
+          "f21-obama",
+          "f94-call-to-renewal"
+        ],
+        "methodologicalLimits": "Hito documental; no acredita las tesis, interpretaciones ni contrafactuales formulados en la entrevista."
+      }
+    },
+    {
+      "id": "study-f94-public-opinion-1922",
+      "y": 1922,
+      "t": "Walter Lippmann publica Public Opinion",
+      "c": "Literatura",
+      "d": "La obra analiza la formación de representaciones del mundo y de la opinión pública. Klein la utiliza como antecedente conceptual de la discusión sobre atención y medios personalizados.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1922",
+        "datePrecision": "año",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "University of Pennsylvania · The Online Books Page",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp70373"
+        },
+        "relatedTelarana": [
+          "f94-walter-lippmann",
+          "f94-public-opinion"
+        ],
+        "methodologicalLimits": "Hito documental; no acredita las tesis, interpretaciones ni contrafactuales formulados en la entrevista."
+      }
+    },
+    {
+      "id": "study-f94-fairness-doctrine-1987",
+      "y": 1987,
+      "t": "La FCC abole la Fairness Doctrine",
+      "c": "Acontecimientos",
+      "d": "La FCC dejó sin efecto la política de radiodifusión que exigía abordar cuestiones de interés público y presentar perspectivas contrapuestas. La decisión no prueba por sí sola el origen de la polarización mediática.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1987",
+        "datePrecision": "año",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "Congressional Research Service · R40009",
+          "url": "https://www.everycrsreport.com/reports/R40009.html"
+        },
+        "relatedTelarana": [
+          "f94-fcc",
+          "f94-fairness-doctrine"
+        ],
+        "methodologicalLimits": "Hito documental; no acredita las tesis, interpretaciones ni contrafactuales formulados en la entrevista."
+      }
+    },
+    {
+      "id": "study-f94-telecommunications-act-1996",
+      "y": 1996.103825136612,
+      "t": "Promulgación de la Telecommunications Act de 1996",
+      "c": "Acontecimientos",
+      "d": "La Ley Pública 104-104 incluyó la Communications Decency Act, origen de la disposición posteriormente codificada como 47 USC § 230. La discusión de F94 sobre revisión de la norma es una propuesta, no una reforma consumada.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1996-02-08",
+        "datePrecision": "dia",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "GovInfo · Public Law 104-104",
+          "url": "https://www.govinfo.gov/app/details/PLAW-104publ104/"
+        },
+        "relatedTelarana": [
+          "f94-section-230",
+          "f94-fcc"
+        ],
+        "methodologicalLimits": "Hito documental; no acredita las tesis, interpretaciones ni contrafactuales formulados en la entrevista."
+      }
+    },
+    {
+      "id": "study-f94-warren-pulitzer-1947",
+      "y": 1947,
+      "t": "All the King's Men obtiene el Premio Pulitzer de novela",
+      "c": "Literatura",
+      "d": "El Pulitzer de novela de 1947 distinguió a Robert Penn Warren por All the King's Men. La obra se comenta en F94 como ficción política, no como prueba de hechos atribuidos a Huey Long.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1947",
+        "datePrecision": "año",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "The Pulitzer Prizes · Robert Penn Warren",
+          "url": "https://www.pulitzer.org/winners/robert-penn-warren"
+        },
+        "relatedTelarana": [
+          "f94-robert-penn-warren",
+          "f94-all-kings-men",
+          "f94-pulitzer"
+        ],
+        "methodologicalLimits": "Hito documental; no acredita las tesis, interpretaciones ni contrafactuales formulados en la entrevista."
+      }
     }
   ]
 }

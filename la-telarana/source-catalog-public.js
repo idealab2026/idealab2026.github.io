@@ -2488,7 +2488,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
-    "percent": 56,
+    "percent": 100,
     "percentInherited": false,
     "creator": "The Ezra Klein Show",
     "participants": [
@@ -2500,17 +2500,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 13,
       "targetStatements": 22,
       "targetReferences": 8,
-      "textCoverage": 55.71,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 33,
-      "recordedChecks": 4,
+      "recordedStatements": 69,
+      "recordedChecks": 14,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 205,
+        "reviewedSegments": 368,
         "totalSegments": 368,
         "complete": false
       }

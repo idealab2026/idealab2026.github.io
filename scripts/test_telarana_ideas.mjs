@@ -347,5 +347,8 @@ assert(graph.nodes.some(n=>n.id==='idea-f93-ahorro'&&n.evidence.some(e=>e.source
 assert.equal(graph.sourceProgress.F93.batches.at(-1).end,711,'Cobertura F93 incompleta');
 
 assert(ideas.includes('src="./data-f94-review.js'),"Falta módulo conceptual F94");
-assert(graph.sourceProgress.F94.readbackVerified&&graph.sourceProgress.F94.totalUnits===368&&graph.sourceProgress.F94.batches.at(-1).end>=205);
+assert(graph.sourceProgress.F94.readbackVerified&&graph.sourceProgress.F94.totalUnits===368&&graph.sourceProgress.F94.batches.at(-1).end===368);
 assert(graph.nodes.some(n=>n.id==="idea-f94-alineacion-economica"&&n.evidence.some(e=>e.sourceId==="F94")));
+
+assert.equal(graph.sourceProgress.F94.batches.length,5,"F94: conservar los cinco lotes");
+assert(graph.nodes.some(n=>n.id==="idea-f94-murdoch-atencion"&&n.evidence.some(e=>e.sourceId==="F94")),"F94: falta extracción tramo final");

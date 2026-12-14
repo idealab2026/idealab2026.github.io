@@ -294,4 +294,4 @@ assert(f77.entities.includes("Eric Frattini")&&f77.entities.includes("Uri Sabat"
 assert(f77Graph.edges.every(e=>f77Graph.nodes.some(n=>n.id===e.a)&&f77Graph.nodes.some(n=>n.id===e.b)));
 
 const f94=catalog.find(s=>s.order===94);
-assert(f94&&f94.sourceUrl==='https://www.youtube.com/watch?v=yIUOejRifIQ'&&f94.participants.includes('Barack Obama')&&f94.percent>=56&&f94.progressV2.textCoverage>=55.71);
+assert(f94&&f94.sourceUrl==='https://www.youtube.com/watch?v=yIUOejRifIQ'&&f94.participants.includes('Barack Obama')&&f94.percent===100&&f94.progressV2.textCoverage===100);

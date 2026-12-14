@@ -12017,16 +12017,24 @@
         "Barack Obama"
       ],
       "lastUpdated": "2026-12-14",
-      "qualityNotes": "205/368 segmentos auditados en dos lotes. Cotejo de audio, fecha exacta de publicación, nombres de transcripción automática, cifras y afirmaciones actuales pendientes. No se acredita la veracidad de las opiniones ni se deduce cobertura por duración del vídeo.",
+      "qualityNotes": "368/368 segmentos auditados en cinco lotes con huella. Lectura textual completa; no equivale a verificación factual exhaustiva. Pendientes cotejo de audio y voces, identificación de «Turk», fecha primaria de publicación, exactitud de recuerdos personales, cifras, resultados electorales recientes y alegaciones contemporáneas. Juicios atribuidos, no certificados como hechos.",
       "sourcePrimaryModule": "la-telarana/fuente-94-obama-ezra-klein.js",
-      "sourceNodesDocumented": 47,
-      "sourceRelationsDocumented": 63,
-      "documentaryChecks": 4,
-      "sourceTimelineVerifiedEventsCommitted": 3,
+      "sourceNodesDocumented": 97,
+      "sourceRelationsDocumented": 142,
+      "documentaryChecks": 14,
+      "sourceTimelineVerifiedEventsCommitted": 11,
       "timelineEventIds": [
         "study-f94-reagan-eleccion-1980",
         "study-f94-recovery-act-2009",
-        "study-f94-paris-adopcion-2015"
+        "study-f94-paris-adopcion-2015",
+        "study-f94-cloture-1917",
+        "study-f94-civil-rights-cloture-1964",
+        "study-f94-cloture-reforma-1975",
+        "study-f94-call-to-renewal-2006",
+        "study-f94-public-opinion-1922",
+        "study-f94-fairness-doctrine-1987",
+        "study-f94-telecommunications-act-1996",
+        "study-f94-warren-pulitzer-1947"
       ],
       "crossSourceTimelineReferences": [
         "study-libro-libertad-igualdad-aprobacion-affordable-care-act",
@@ -12062,6 +12070,36 @@
             "readAt": "2026-12-14",
             "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
             "findings": "Regulación de la IA, incentivos y alineación, rivalidad y cooperación con China, pesos abiertos, ACA, Medicare y sostenibilidad fiscal."
+          },
+          {
+            "start": 205,
+            "end": 233,
+            "sha256": "eff92a25a63d0511ef19c90808eb7231faf3f3dfa0bdde82feca7596846f717a",
+            "startSec": 3307,
+            "endSec": 3747,
+            "readAt": "2026-12-14",
+            "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
+            "findings": "Filibuster, frenos constitucionales, costes simétricos del cambio de regla, bloqueo y poder de senadores."
+          },
+          {
+            "start": 233,
+            "end": 299,
+            "sha256": "f3b27485363ae9d37f79e1e9770f922078aefbf94bdd3fe0339339343eb52375",
+            "startSec": 3771,
+            "endSec": 4841,
+            "readAt": "2026-12-14",
+            "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
+            "findings": "Religión y política, moral y valores no monetarios, diseño de IA, comunidad, pertenencia e identidad liberal."
+          },
+          {
+            "start": 299,
+            "end": 368,
+            "sha256": "7763f996c94becb56e4312fbf91818e28c552c8cafa754d8b875ec43cb01f421",
+            "startSec": 4856,
+            "endSec": 5957,
+            "readAt": "2026-12-14",
+            "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
+            "findings": "Atención, Lippmann y Murdoch, libertad de expresión, regulación mediática, lectura, empatía, literatura y populismo."
           }
         ]
       }
@@ -12071,9 +12109,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 841,
+    "committedVerifiedEvents": 849,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 525,
+    "fromSourceInReview": 533,
     "fromBibliography": 183,
     "publishedInPages": false,
     "eventsBySource": {
@@ -12864,7 +12902,15 @@
       "94": [
         "study-f94-reagan-eleccion-1980",
         "study-f94-recovery-act-2009",
-        "study-f94-paris-adopcion-2015"
+        "study-f94-paris-adopcion-2015",
+        "study-f94-cloture-1917",
+        "study-f94-civil-rights-cloture-1964",
+        "study-f94-cloture-reforma-1975",
+        "study-f94-call-to-renewal-2006",
+        "study-f94-public-opinion-1922",
+        "study-f94-fairness-doctrine-1987",
+        "study-f94-telecommunications-act-1996",
+        "study-f94-warren-pulitzer-1947"
       ],
       "libro-sapiens": [
         "study-libro-sapiens-genoma-neandertal",
@@ -33856,18 +33902,18 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 56,
+          "percent": 100,
           "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
           "audioVerified": false,
           "signals": {
-            "entities": 47,
-            "relations": 63,
+            "entities": 97,
+            "relations": 142,
             "biographies": 0,
-            "statements": 33,
-            "independentChecks": 4,
-            "verifiedTimelineEvents": 3,
+            "statements": 69,
+            "independentChecks": 14,
+            "verifiedTimelineEvents": 11,
             "captionSegments": 368
           },
           "strictAudit": {
@@ -33884,19 +33930,31 @@
               [
                 105,
                 205
+              ],
+              [
+                205,
+                233
+              ],
+              [
+                233,
+                299
+              ],
+              [
+                299,
+                368
               ]
             ],
-            "reviewedSegments": 205,
-            "textCoverage": 55.71,
+            "reviewedSegments": 368,
+            "textCoverage": 100,
             "lastReviewed": "2026-12-14",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 205,
+            "nextSegment": 368,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false,
-            "unresolved": "205/368 segmentos auditados en dos lotes. Cotejo de audio, fecha exacta de publicación, nombres de transcripción automática, cifras y afirmaciones actuales pendientes. No se acredita la veracidad de las opiniones ni se deduce cobertura por duración del vídeo."
+            "unresolved": "368/368 segmentos auditados en cinco lotes con huella. Lectura textual completa; no equivale a verificación factual exhaustiva. Pendientes cotejo de audio y voces, identificación de «Turk», fecha primaria de publicación, exactitud de recuerdos personales, cifras, resultados electorales recientes y alegaciones contemporáneas. Juicios atribuidos, no certificados como hechos."
           },
-          "nextAction": "Continuar desde el segmento 205 (00:55:07); cotejar audio, nombres, cifras y hechos pendientes."
+          "nextAction": "Lectura textual completa. Contrastar audio, identidades, fechas, resultados electorales, cifras y afirmaciones contemporáneas; QA editorial integral."
         },
         "canonicalDriveReview": {
           "version": 1,
@@ -33927,6 +33985,36 @@
               "readAt": "2026-12-14",
               "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
               "findings": "Regulación de la IA, incentivos y alineación, rivalidad y cooperación con China, pesos abiertos, ACA, Medicare y sostenibilidad fiscal."
+            },
+            {
+              "start": 205,
+              "end": 233,
+              "sha256": "eff92a25a63d0511ef19c90808eb7231faf3f3dfa0bdde82feca7596846f717a",
+              "startSec": 3307,
+              "endSec": 3747,
+              "readAt": "2026-12-14",
+              "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
+              "findings": "Filibuster, frenos constitucionales, costes simétricos del cambio de regla, bloqueo y poder de senadores."
+            },
+            {
+              "start": 233,
+              "end": 299,
+              "sha256": "f3b27485363ae9d37f79e1e9770f922078aefbf94bdd3fe0339339343eb52375",
+              "startSec": 3771,
+              "endSec": 4841,
+              "readAt": "2026-12-14",
+              "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
+              "findings": "Religión y política, moral y valores no monetarios, diseño de IA, comunidad, pertenencia e identidad liberal."
+            },
+            {
+              "start": 299,
+              "end": 368,
+              "sha256": "7763f996c94becb56e4312fbf91818e28c552c8cafa754d8b875ec43cb01f421",
+              "startSec": 4856,
+              "endSec": 5957,
+              "readAt": "2026-12-14",
+              "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
+              "findings": "Atención, Lippmann y Murdoch, libertad de expresión, regulación mediática, lectura, empatía, literatura y populismo."
             }
           ]
         }

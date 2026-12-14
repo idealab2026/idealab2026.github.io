@@ -194,7 +194,11 @@ assert(inReview.has(31)&&page.includes('fuente-31-revision-inicial.js')&&
 console.log("OK: 85 fuentes, "+reviewed.size+" revisadas, "+inReview.size+" en revisión; textos controlados y seguimiento fuera del sitio");
 
 const f94=rows.find(e=>e.order===94);
-assert(f94&&f94.videoId==='yIUOejRifIQ'&&f94.analysisCoverage.percent>=56&&f94.tracking.transcriptContentImported&&!f94.reviewComplete);
-assert(f94.canonicalDriveReview.totalUnits===368&&f94.canonicalDriveReview.readbackVerified&&f94.analysisCoverage.strictAudit.reviewedSegments>=205);
+assert(f94&&f94.videoId==='yIUOejRifIQ'&&f94.analysisCoverage.percent===100&&f94.tracking.transcriptContentImported&&!f94.reviewComplete);
+assert(f94.canonicalDriveReview.totalUnits===368&&f94.canonicalDriveReview.readbackVerified&&f94.analysisCoverage.strictAudit.reviewedSegments===368);
 assert.equal(f94.analysisCoverage.strictAudit.sha256,f94.canonicalDriveReview.sha256);
 assert.equal(f94.tracking.docTranscriptionUrl,null);
+
+assert.equal(f94.canonicalDriveReview.batches.length,5);
+assert.equal(f94.analysisCoverage.strictAudit.audioVerified,false);
+assert.equal(f94.analysisCoverage.strictAudit.strictComplete,false);
