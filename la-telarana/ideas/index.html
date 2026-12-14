@@ -716,11 +716,12 @@ body.graph-expanded{overflow:hidden}
 <script src="../local-relations-2d.js?v=20261208-ideas-local"></script>
 <script src="../source-catalog-public.js"></script>
 <script src="../source-filter.js?v=20261214-ideas-multiselect"></script>
-<script src="../biblioteca-capitulos.js?v=20261214-f84-audit"></script>
-<script src="../fuentes-biblioteca.js?v=20261214-f84-audit"></script>
+<script src="../biblioteca-capitulos.js?v=20261214-f83-c1"></script>
+<script src="../fuentes-biblioteca.js?v=20261214-f83-c1"></script>
 <script src="./data.js?v=20261213-f88-06"></script>
 <script src="./data-f84-review.js?v=20261214-f84-audit"></script>
 <script src="./data-f93-review.js?v=20261214-f93"></script>
+<script src="./data-f83-review.js?v=20261214-c1"></script>
 <script>
 (function(){
 "use strict";
@@ -857,7 +858,7 @@ function draw(){
  });
 }
 function prop(title,text){var p=dom("div","research-section"),b=dom("h3",null,title),v=dom("p",null,text);p.appendChild(b);p.appendChild(v);return p}
-function appendReference(container,e){var item=dom("div","podcast-entry"),s=sourceById.get(e.sourceId);item.appendChild(dom("small",null,(s?.book?s.title:e.sourceId)+" · "+e.anchor+" · "+(e.speaker||"Interviniente pendiente")));item.appendChild(dom("p",null,e.description||"Referencia textual"));item.appendChild(dom("p","source-hint",e.verifiedFromCanonical?"Pasaje localizado en texto canónico; no equivale a hecho corroborado.":"Pendiente de lectura canónica."));if(s?.sourceUrl&&/^https:\/\//.test(s.sourceUrl)){var a=dom("a","source-link",s.book?"Ver ficha en la Biblioteca":"Ver fuente original");a.href=s.sourceUrl;a.target="_blank";a.rel="noopener noreferrer";item.appendChild(a)}if(s?.book){var event=dom("a","source-link","Ver publicación en la Línea de la Historia");event.href="../../linea-historia/?evento="+encodeURIComponent(s.timeline.id);item.appendChild(event)}container.appendChild(item)}
+function appendReference(container,e){var item=dom("div","podcast-entry"),s=sourceById.get(e.sourceId);item.appendChild(dom("small",null,(s?.book?s.title:e.sourceId)+" · "+e.anchor+" · "+(e.speaker||"Interviniente pendiente")));item.appendChild(dom("p",null,e.description||"Referencia textual"));item.appendChild(dom("p","source-hint",e.role==="interpretacion_literaria"?"Interpretación de una ficción · pasaje localizado; no constituye prueba empírica.":e.verifiedFromCanonical?"Pasaje localizado en texto canónico; no equivale a hecho corroborado.":"Pendiente de lectura canónica."));if(s?.sourceUrl&&/^https:\/\//.test(s.sourceUrl)){var a=dom("a","source-link",s.book?"Ver ficha en la Biblioteca":"Ver fuente original");a.href=s.sourceUrl;a.target="_blank";a.rel="noopener noreferrer";item.appendChild(a)}if(s?.book){var event=dom("a","source-link","Ver publicación en la Línea de la Historia");event.href="../../linea-historia/?evento="+encodeURIComponent(s.timeline.id);item.appendChild(event)}container.appendChild(item)}
 // Esquema de primer grado independiente del modo de representación.
 function initLocal(){
  if(!window.IdeaLabLocalRelations)return;

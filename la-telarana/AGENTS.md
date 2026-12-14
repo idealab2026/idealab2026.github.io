@@ -22,3 +22,8 @@ Esta norma se aplica a todas las fuentes y agentes, incluidas las automatizacion
 - Clasificar por identidad, función y contexto. España se refiere aquí a instituciones, política y asuntos públicos españoles. Política internacional corresponde a relaciones exteriores, diplomacia y cooperación o seguridad internacional. Una mención en una fuente geopolítica por sí sola no determina el tema de una persona.
 - Para un alta o cambio a Política internacional, añadir una justificación específica al criterio después de «: ». Los casos cuya identidad o contexto no permiten una decisión se marcan como `pendiente` con el criterio de la incertidumbre.
 - Ejecutar `node scripts/test_telarana_themes.mjs` antes de publicar fuentes nuevas. El control verifica cobertura, coherencia tras fusionar alias y concentraciones anómalas. El informe de 13/12/2026 explica la distribución y los criterios usados.
+
+## Fuentes de ficción — F83 (14-12-2026)
+- Personajes y objetos ficticios con subtipo explícito e identidad delimitada por la obra; no fusionarlos por nombre con referentes reales o de otra obra. Mantener taxonomía general.
+- Distinguir referentes históricos/geográficos, acontecimientos narrativos y declaraciones de personajes. Usar `relacion_narrativa` o `declaracion_en_ficcion` con etiqueta Ficción; jamás `hecho_verificado_independiente` por la sola novela. No incorporar sucesos narrativos fechados a la línea histórica. Identificar notas editoriales y exigir contraste externo independiente para hechos históricos.
+- Procesar capítulos en orden; el TXT F83 termina en el capítulo 100 y no acredita la integridad de la novela.

@@ -242,6 +242,9 @@
   ]}
  };
 
+ // F83: mostrar capítulos en orden de lectura, no intercalados.
+ index["conde-montecristo"].sections.sort((a,b)=>a[1]-b[1]);
+
  // Auditorías editoriales secuenciales: independientes de la lectura histórica.
  // Cada cierre corresponde a un apartado acreditado en el registro de auditoría.
  const editorialAudits = {

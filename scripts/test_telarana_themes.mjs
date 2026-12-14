@@ -5,6 +5,12 @@ import vm from "node:vm";
 import {loadTelaranaGraph} from "./load-telarana-graph.mjs";
 
 const {nodes, edges, entries, aliases, tracker, window, html} = loadTelaranaGraph();
+const monte=window.IdeaLabBibliography.find(b=>b.slug==="conde-montecristo");
+assert.equal(monte.progress.sections[0].percent,100,"F83 capítulo 1 de entidades completo");
+assert.equal(monte.progress.sections[1].percent,0,"F83 capítulo 2 pendiente");
+assert(nodes.some(n=>n.id==="libro-conde-montecristo-edmond-dantes"&&n.kind==="Personaje ficticio"),"Identidad ficticia de Dantès");
+assert(edges.some(e=>e.claimStatus==="relacion_narrativa"&&e.a==="libro-conde-montecristo-edmond-dantes"),"Vínculo narrativo F83 visible");
+assert(monte.entityGraph.edges.filter(e=>e.type.startsWith("Ficción ·")).every(e=>e.claimStatus!=="hecho_verificado_independiente"),"No confundir ficción con evidencia histórica");
 const graph = window.IdeaLabGraph3D;
 const reviews = window.IDEA_TELARANA_THEME_REVIEW;
 const canonicals = new Set(nodes.map(node => node.id));

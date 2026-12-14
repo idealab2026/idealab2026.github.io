@@ -22,13 +22,599 @@
         "id": "castillo-if",
         "name": "Castillo de If",
         "kind": "Fortificación",
-        "note": "La novela sitúa el paso del práctico junto a la fortificación al comienzo del relato."
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Fortificación real en el itinerario inicial; su función histórica se menciona en nota editorial, no se verifica por la escena.",
+        "characterRange": [
+          400,
+          1800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
       },
       {
         "id": "morrel",
         "name": "Señor Morrel",
         "kind": "Personaje ficticio",
-        "note": "El naviero se acerca al bergantín y pregunta a Edmond por el aspecto de la tripulación y por la carga."
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Naviero del Pharaon, empleador de Dantès; favorece su promoción.",
+        "characterRange": [
+          3000,
+          3500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "edmond-dantes",
+        "name": "Edmond Dantès",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular.",
+        "characterRange": [
+          3000,
+          6100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "danglars",
+        "name": "Danglars",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba.",
+        "characterRange": [
+          5600,
+          9000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "leclere",
+        "name": "Capitán Leclère",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Capitán del Pharaon fallecido durante el viaje según Dantès; transmite un encargo antes de morir.",
+        "characterRange": [
+          3100,
+          5000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "padre-dantes",
+        "name": "Padre de Edmond Dantès",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo.",
+        "characterRange": [
+          13300,
+          15300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "mercedes",
+        "name": "Mercédès",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco.",
+        "characterRange": [
+          14100,
+          14900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "policar-morrel",
+        "name": "Policar Morrel",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Tío del naviero, capitán según su sobrino. En el diálogo novelesco se le atribuye compartir regimiento con Napoleón.",
+        "characterRange": [
+          10300,
+          10725
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "viuda-leclere",
+        "name": "Viuda del capitán Leclère",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Viuda sin nombre; destinataria prevista de los recuerdos personales del capitán.",
+        "characterRange": [
+          4400,
+          4800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "socio-morrel",
+        "name": "Socio del señor Morrel",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Socio sin identificar cuya conformidad se necesita para nombrar capitán a Dantès.",
+        "characterRange": [
+          16100,
+          16700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "comandante-napoles",
+        "name": "Comandante del puerto de Nápoles (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Oficial sin identificar con el que Leclère conversa en Nápoles, según Dantès.",
+        "characterRange": [
+          4050,
+          4600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pharaon",
+        "name": "Pharaon",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Bergantín de Morrel e hijos. Llega a Marsella el 24 de febrero de 1815 dentro de la ficción.",
+        "characterRange": [
+          150,
+          800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "morrel-e-hijos",
+        "name": "Casa Morrel e hijos",
+        "kind": "Empresa ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Naviera de ficción vinculada al Pharaon; Morrel y su socio deciden el nombramiento del capitán.",
+        "characterRange": [
+          9900,
+          10700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "paquete-leclere",
+        "name": "Paquete de Leclère para Bertrand",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Encargo de Leclère antes de morir; Dantès declara haber cumplido la entrega. Contenido desconocido.",
+        "characterRange": [
+          9250,
+          9600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carta-leclere",
+        "name": "Carta observada por Danglars",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Objeto narrativo cuya entrega afirma haber visto Danglars; destinatario y contenido no establecidos en el capítulo.",
+        "characterRange": [
+          12250,
+          13050
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "llegada-pharaon",
+        "name": "Llegada del Pharaon a Marsella (24-02-1815)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 1 · Acontecimiento que abre la ficción; fecha diegética, no hito histórico.",
+        "characterRange": [
+          150,
+          800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "napoleon",
+        "name": "Napoleón Bonaparte",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Figura histórica real incorporada al diálogo ficticio. Dantès afirma haber hablado con él en Elba; no es evidencia biográfica.",
+        "characterRange": [
+          9603,
+          10725
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "bertrand",
+        "name": "Henri Gatien Bertrand",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Figura histórica nombrada como mariscal Bertrand y desarrollada en nota editorial; su encuentro con Dantès es ficción.",
+        "characterRange": [
+          10650,
+          11200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "francisco-i",
+        "name": "Francisco I de Francia",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Monarca histórico identificado en nota editorial sobre el castillo de If; pendiente de contraste documental específico.",
+        "characterRange": [
+          1400,
+          1750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "legion-honor",
+        "name": "Legión de Honor",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Distinción francesa real; la cruz de Leclère es un objeto narrativo. Nota editorial sobre su origen.",
+        "characterRange": [
+          4500,
+          4800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "marsella",
+        "name": "Marsella",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Escenario real de la llegada del Pharaon. La antigua Phocée se menciona como designación histórica del mismo lugar.",
+        "characterRange": [
+          500,
+          850
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "notre-dame-garde",
+        "name": "Nuestra Señora de la Guarda (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Lugar desde el que el vigía anuncia el barco en la escena inicial.",
+        "characterRange": [
+          150,
+          400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "esmirna",
+        "name": "Esmirna",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Puerto real citado entre las escalas anteriores del barco ficticio.",
+        "characterRange": [
+          150,
+          450
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "trieste",
+        "name": "Trieste",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Puerto real citado en la ruta narrativa.",
+        "characterRange": [
+          150,
+          450
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "napoles",
+        "name": "Nápoles",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Puerto real citado en la ruta ficticia y el relato sobre los últimos días de Leclère.",
+        "characterRange": [
+          150,
+          450
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "rion",
+        "name": "Isla de Rion (Riou)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Topónimo del TXT; identificación con Riou plausible, pendiente de cotejo de edición.",
+        "characterRange": [
+          350,
+          550
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "morgiou",
+        "name": "Cabo Morgiou",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Accidente geográfico real citado en la aproximación a Marsella.",
+        "characterRange": [
+          350,
+          550
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "saint-jean",
+        "name": "Fuerte de Saint-Jean (Marsella)",
+        "kind": "Fortificación",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Fortificación desde la cual los curiosos observan el barco ficticio.",
+        "characterRange": [
+          480,
+          850
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "calasareigne",
+        "name": "Isla de Calasareigne (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Topónimo tal como figura en el TXT; identificación cartográfica pendiente.",
+        "characterRange": [
+          850,
+          1200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jaros",
+        "name": "Isla de Jaros (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Topónimo de la edición canónica, pendiente de normalización cartográfica.",
+        "characterRange": [
+          850,
+          1200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "pomegue",
+        "name": "Pomègue",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Topónimo de la aproximación a Marsella; se conserva grafía de la edición.",
+        "characterRange": [
+          900,
+          1300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "muelle-reserva",
+        "name": "Muelle de la Reserva (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Lugar citado en el encuentro ficticio de Morrel con el Pharaon.",
+        "characterRange": [
+          2400,
+          2900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "civitavecchia",
+        "name": "Civitavecchia",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Puerto real cerca del cual Dantès sitúa la muerte del capitán ficticio.",
+        "characterRange": [
+          3100,
+          3500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "giglio",
+        "name": "Isla de Giglio",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Isla real cerca de la cual Dantès sitúa el funeral marítimo de Leclère.",
+        "characterRange": [
+          4100,
+          4800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "elba",
+        "name": "Isla de Elba",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Escenario real de una etapa narrativa; el exilio histórico no convierte en hechos los sucesos inventados.",
+        "characterRange": [
+          7300,
+          9600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "portoferraio",
+        "name": "Portoferraio",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Localidad real nombrada con grafía Porto-Ferrajo en el diálogo de Morrel y Danglars.",
+        "characterRange": [
+          11800,
+          12800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "valence",
+        "name": "Valence",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Ciudad real mencionada en conversación ficticia sobre servicio militar.",
+        "characterRange": [
+          10150,
+          10725
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "catalans",
+        "name": "Barrio de los Catalans (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Escenario geográfico vinculado a la prometida de Dantès.",
+        "characterRange": [
+          14100,
+          14650
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "paris",
+        "name": "París",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Ciudad real a la que Dantès anuncia que viajará; viaje no realizado todavía.",
+        "characterRange": [
+          15300,
+          16000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "monte-cristo",
+        "name": "Isla de Montecristo",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Isla real citada cuando Dantès recuerda su disputa con Danglars.",
+        "characterRange": [
+          17000,
+          17550
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "canebiere",
+        "name": "La Canebière (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Vía de Marsella que aparece en el desembarco del personaje.",
+        "characterRange": [
+          18000,
+          18750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "muelle-orleans",
+        "name": "Muelle de Orléans (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Topónimo portuario de la escena final; identificación contemporánea pendiente.",
+        "characterRange": [
+          18000,
+          18750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "santa-elena",
+        "name": "Isla de Santa Elena",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Lugar mencionado en nota editorial sobre Bertrand y Napoleón, no escenario de acción del capítulo.",
+        "characterRange": [
+          10650,
+          11200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "waterloo",
+        "name": "Batalla de Waterloo (18 junio 1815)",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Acontecimiento histórico mencionado en nota editorial; no forma parte de la acción.",
+        "characterRange": [
+          10650,
+          11200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cien-dias",
+        "name": "Cien Días",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Periodo histórico citado en nota editorial, distinto de la acción ficticia.",
+        "characterRange": [
+          10650,
+          11200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "frioul",
+        "name": "Archipiélago de Frioul",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 1",
+        "note": "Capítulo 1 · Archipiélago identificado en nota editorial sobre el castillo de If.",
+        "characterRange": [
+          1300,
+          1750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
       }
     ],
     "canonicalDriveReview": {
@@ -47,9 +633,495 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Primera extracción de entidades y atribuciones del pasaje: Capítulo I, «Marsella. La llegada»."
+        },
+        {
+          "start": 3400,
+          "end": 19056,
+          "sha256": "7921c1fa397211b589a9e0a5eed59001336b351c439226b7a3111221cab1281e",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y de ambos lotes comprobados; índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 1 completo: personajes, escenarios reales, elementos narrativos, relaciones; se distinguen narración y notas de la edición."
         }
       ]
-    }
+    },
+    "relationships": [
+      {
+        "a": "edmond-dantes",
+        "b": "pharaon",
+        "type": "Ficción · Mando provisional",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Leclère fallece y Dantès dirige las maniobras hasta fondear; no es nombramiento definitivo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          3200,
+          9300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leclere",
+        "b": "pharaon",
+        "type": "Ficción · Capitanía",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Leclère dirigía el bergantín antes de fallecer.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          3100,
+          5000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · Dirección de la naviera",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Morrel representa la casa propietaria y comparte decisiones con su socio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          9500,
+          16650
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon",
+        "b": "morrel-e-hijos",
+        "type": "Ficción · Propiedad del buque",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès identifica el buque como propiedad de la casa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          9900,
+          10500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "pharaon",
+        "type": "Ficción · Sobrecargo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Danglars representa los intereses comerciales del naviero.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          5600,
+          7200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "edmond-dantes",
+        "type": "Ficción · Patronazgo y propuesta de ascenso",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Morrel lo considera competente y promete favorecer su nombramiento, que depende del socio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          15500,
+          16800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "edmond-dantes",
+        "type": "Ficción · Hostilidad y rivalidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · El narrador muestra hostilidad; Danglars cuestiona la autoridad de Dantès.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          6400,
+          9000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "padre-dantes",
+        "type": "Ficción · Filiación y cuidado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès quiere visitar primero a su padre y justifica el ahorro por su pobreza.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          13300,
+          15300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "mercedes",
+        "type": "Ficción · Compromiso matrimonial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès aclara que Mercédès es su prometida.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          14200,
+          14850
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "policar-morrel",
+        "type": "Ficción · Parentesco",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · El naviero identifica a Policar como su tío.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          10300,
+          10725
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "policar-morrel",
+        "b": "napoleon",
+        "type": "Ficción · Servicio militar relatado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · El diálogo atribuye a Policar servicio en el mismo regimiento que Napoleón; no es prueba histórica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          10150,
+          10725
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "socio-morrel",
+        "type": "Ficción · Decisión empresarial compartida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Morrel requiere el segundo voto para confirmar el ascenso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          16200,
+          16700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leclere",
+        "b": "viuda-leclere",
+        "type": "Ficción · Matrimonio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · La cruz y la espada se reservan para la viuda.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          4500,
+          4800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leclere",
+        "b": "comandante-napoles",
+        "type": "Ficción · Conversación referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès cuenta que Leclère habló con el comandante antes de salir de Nápoles.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          4100,
+          4600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leclere",
+        "b": "paquete-leclere",
+        "type": "Ficción · Encargo antes de morir",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès relata que Leclère le confió un paquete.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          9250,
+          9560
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "paquete-leclere",
+        "type": "Ficción · Custodia y entrega referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès afirma haber cumplido las instrucciones de su capitán.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          9250,
+          9600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "paquete-leclere",
+        "b": "bertrand",
+        "type": "Ficción · Destinatario referido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès identifica a Bertrand como destinatario; pertenece a la novela.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          9250,
+          9600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "napoleon",
+        "type": "Ficción · Conversación referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès afirma que Napoleón le preguntó por el barco y su carga; no acredita encuentro histórico.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          9650,
+          10500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "carta-leclere",
+        "type": "Ficción · Observación declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Danglars dice haber visto al capitán entregar una carta; no se establece destinatario ni contenido.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          12250,
+          13050
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leclere",
+        "b": "carta-leclere",
+        "type": "Ficción · Entrega atribuida por Danglars",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Afirmación de un personaje, no constatación independiente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          12250,
+          13050
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "catalans",
+        "type": "Ficción · Residencia narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Morrel sitúa a Mercédès en el barrio de los Catalans.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          14100,
+          14650
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "llegada-pharaon",
+        "b": "pharaon",
+        "type": "Ficción · Buque protagonista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · El barco llega al puerto de Marsella el día indicado por la ficción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          150,
+          790
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "llegada-pharaon",
+        "b": "marsella",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · El acontecimiento literario transcurre en el puerto real de Marsella.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          150,
+          790
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon",
+        "b": "esmirna",
+        "type": "Ficción · Itinerario narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Esmirna se cita entre los puertos de procedencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          150,
+          450
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon",
+        "b": "trieste",
+        "type": "Ficción · Itinerario narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Trieste se cita entre los puertos de procedencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          150,
+          450
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon",
+        "b": "napoles",
+        "type": "Ficción · Itinerario narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Nápoles se cita entre los puertos de procedencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          150,
+          450
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pharaon",
+        "b": "elba",
+        "type": "Ficción · Escala narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Danglars y Dantès reconocen la escala; discrepan sobre su legitimidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          7350,
+          9550
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "portoferraio",
+        "type": "Ficción · Entrega referida en Elba",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Morrel y Danglars hablan del paquete que Dantès dejó en Porto-Ferrajo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          11900,
+          12700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leclere",
+        "b": "civitavecchia",
+        "type": "Ficción · Fallecimiento referido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès sitúa la muerte del capitán a la altura de Civita-Vecchia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          3080,
+          3500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leclere",
+        "b": "giglio",
+        "type": "Ficción · Funeral referido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès describe el funeral marítimo a la altura de Giglio.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          4100,
+          4800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leclere",
+        "b": "legion-honor",
+        "type": "Ficción · Distinción narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès menciona una cruz de la Legión de Honor del capitán ficticio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          4450,
+          4780
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "paris",
+        "type": "Ficción · Proyecto de viaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès anuncia que pedirá licencia para casarse y luego ir a París; intención, no viaje consumado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          15300,
+          16000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "monte-cristo",
+        "type": "Ficción · Disputa referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Recuerda haber propuesto a Danglars resolver a solas una disputa en la isla.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          17000,
+          17550
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "canebiere",
+        "type": "Ficción · Desembarco narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 1 · Dantès se dirige a la Canebière para desembarcar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          18000,
+          18750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      }
+    ]
   },
   {
     "slug": "sapiens",
@@ -7849,7 +8921,7 @@
      note: entity.note, source: sourceUrl, claimStatus: "mencion_en_obra"
     })), ...(book.relationships||[]).map((relation) => ({
      ...relation, id: id + "-" + relation.a + "-" + relation.b, a: id + "-" + relation.a, b: id + "-" + relation.b,
-     confidence: "documentado", claimStatus: "hecho_verificado_independiente"
+     confidence: relation.confidence || "documentado", claimStatus: relation.claimStatus || "hecho_verificado_independiente"
     }))]
    },
    timeline: {

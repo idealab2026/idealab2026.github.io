@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 const home = fs.readFileSync("la-telarana/index.html","utf8");
 const ideas = fs.readFileSync("la-telarana/ideas/index.html","utf8");
-const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8");
+const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f83-review.js","utf8");
 const pages = fs.readFileSync(".github/workflows/pages.yml","utf8");
 
 assert(home.includes('id="telarana-redes"'),"Selector principal ausente");
@@ -129,6 +129,14 @@ const canonical=new Set(catalog.filter(s=>!s.duplicateOf).map(sourceId));
 assert(catalog.length>=82 && canonical.size>=79,"No se puede perder el catálogo de fuentes existente");
 for(const id of bookIds)canonical.add(id);
 const progress=graph.sourceProgress||{};
+const monte=books.find(book=>book.slug==="conde-montecristo");
+const monteChapters=context.window.IdeaLabBookChapters.measure(monte.slug,progress[monte.id]);
+assert.equal(monteChapters.sections[0].percent,100,"F83 capítulo 1 conceptual completo");
+assert.equal(monteChapters.sections[1].percent,0,"F83 capítulo 2 no auditado");
+assert.match(monteChapters.sections[1].title,/^2\./);
+assert.equal(progress[monte.id].batches[0].end,3400,"Conservar lote previo F83");
+assert.equal(progress[monte.id].batches.at(-1).end,19056);
+assert(graph.nodes.filter(n=>n.id.startsWith("idea-f83-")).every(n=>n.status==="marco_analitico"&&n.evidence.every(e=>e.role==="interpretacion_literaria")),"La ficción no se presenta como evidencia empírica");
 const sapiens=books.find(book=>book.slug==="sapiens");
 const measure=context.window.IdeaLabBookChapters.measure;
 const ideasChapters=measure(sapiens.slug,progress[sapiens.id]);

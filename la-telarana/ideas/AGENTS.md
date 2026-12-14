@@ -37,3 +37,7 @@
 ## Módulo de correcciones F84 (13-12-2026)
 - `data.js` sigue siendo el modelo base. `data-f84-review.js` añade los nodos y enlaces de la auditoría retrospectiva de Sapiens al mismo grafo, después de cargar el base. Sus IDs estables usan el prefijo `idea-f84-qa-` / `r-f84-qa-` para evitar colisiones con la secuencia numérica. El módulo se incluye en la web y en las mismas pruebas de integridad; no crea una tercera red ni modifica cobertura. Revisar ambos archivos al deduplicar ideas o consolidar datos.
 - Distinguir cobertura textual de QA de extracción: la primera puede ser 100 % mientras la segunda permanece abierta. No certificar exhaustividad por el número de nodos.
+
+## Ficción literaria — F83 (14-12-2026)
+- Una escena puede motivar una idea filosófica, psicológica, ética, social o narrativa, no demostrarla. Usar `marco_analitico` para análisis y `interpretacion_literaria` para referencia; distinguir narración, personaje e interpretación. Las generalizaciones requieren contraste independiente. Los vínculos con otras fuentes son ejemplos o analogías, no validación.
+- El encargo específico de F83 permite revisar esta obra por capítulos independientemente de las demás fuentes. Usar `data-f83-review.js` después del grafo base y de otros módulos, IDs `idea-f83-*` y `r-f83-*`.

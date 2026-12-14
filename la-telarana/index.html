@@ -777,7 +777,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./archivos-medicos-f71-f74-20261120.js?v=20261120-1"></script>
 <script src="./fuente-37-contrastes-20261124.js?v=20261124-1"></script>
 <script src="./layout-seed-v2.js?v=20261109-1"></script>
-<script src="./entity-theme-review.js?v=20261214-f93"></script>
+<script src="./entity-theme-review.js?v=20261214-f83-c1"></script>
 <script src="./graph-3d.js?v=20261213-integridad"></script>
 <script src="./source-filter.js?v=20261214-inspector-scope"></script>
 <script src="./local-relations-2d.js?v=20261208-tipos15"></script>
@@ -792,8 +792,8 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-93-espinosa-monteros.js?v=20261214-zapatero"></script>
 <script src="./source-catalog-public.js?v=20261214-f93-notas"></script>
 <script src="./source-directory.js?v=20261214-f84-audit"></script>
-<script src="./biblioteca-capitulos.js?v=20261214-f84-audit"></script>
-<script src="./fuentes-biblioteca.js?v=20261214-f84-audit"></script>
+<script src="./biblioteca-capitulos.js?v=20261214-f83-c1"></script>
+<script src="./fuentes-biblioteca.js?v=20261214-f83-c1"></script>
 <script src="./rankings.js?v=20261113-rankings-1"></script>
 <script>
 (function(){
@@ -980,11 +980,12 @@ function mergeNewEpisode(v){
  if(!v||!Array.isArray(v.nodes)||!Array.isArray(v.edges))return{nodes:0,edges:0,notes:0,enrichedRelations:0};
  var aliases={"jose luis corcuera":"jose luis corcuera","juan carlos i":"juan carlos i","cesid":"cesid","centro nacional de inteligencia cni":"centro nacional de inteligencia cni"};
  var byId=new Map(data.nodes.map(function(n){return[n.id,n]}));
- var byName=new Map(data.nodes.map(function(n){return[normalizeEntityName(n.name),n]}));
+ function identityKey(n){var name=normalizeEntityName(n.name);if(!/fictici/i.test(String(n.kind||"")))return name;var scope=String(n.source||"").match(/[?&]libro=([^&]+)/);return "ficcion:"+(scope?scope[1]:n.id)+":"+name;}
+ var byName=new Map(data.nodes.map(function(n){return[identityKey(n),n]}));
  var translated=new Map(),nodeAdded=0,edgeAdded=0,newNotes=0,enriched=0;
  v.nodes.forEach(function(n){
   if(!n||typeof n.id!=="string"||typeof n.name!=="string")return;
-  var key=normalizeEntityName(n.name);
+  var key=identityKey(n);
   var matched=byId.get(n.id)||byName.get(key)||byName.get(aliases[key]||key);
   if(matched){
    translated.set(n.id,matched.id);rememberEpisodeId(n.id,matched.id);
@@ -1692,6 +1693,8 @@ function showPodcastNotes(panel,notes,heading){
  panel.append(section)
 }
 function relationStatusLabel(edge){
+ if(edge.claimStatus==="relacion_narrativa")return "Ficción · relación documentada dentro de la obra";
+ if(edge.claimStatus==="declaracion_en_ficcion")return "Ficción · declaración de personaje, no hecho histórico";
  if(isSourceMentionEdge(edge))return "Mención en la fuente";
  if(Array.isArray(edge.relationEvidence)&&edge.relationEvidence.length>1)
   return edge.relationEvidence.length+" afirmaciones/documentos · ver procedencia";
@@ -1844,7 +1847,7 @@ function showRelationshipEvidence(panel,edge){
   entry.append(N("small",origin+" · "+(item.episodeId||"sin episodio asociado")));
   entry.append(N("strong",item.type||"Relación"));
   var status=String(item.claimStatus||"");
-  var label=status==="hecho_verificado_independiente"?"Evidencia independiente de la entrevista":
+  var label=status==="relacion_narrativa"?"Ficción · relación documentada dentro de la obra":status==="declaracion_en_ficcion"?"Ficción · declaración de personaje":status==="hecho_verificado_independiente"?"Evidencia independiente de la entrevista":
    status==="hecho_documentado_por_portavoz_citado"?"Declaración oficial citada por prensa":
    status==="resolucion_judicial_reportada"?"Resolución judicial referida por prensa":
    status==="alegacion_no_verificada"||/rumor|mencion|relaci[oó]n mencionada|sin cotejo/i.test(status)?"Alegación o mención sin validación independiente":
