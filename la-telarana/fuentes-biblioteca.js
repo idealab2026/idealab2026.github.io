@@ -23,7 +23,7 @@
         "name": "Castillo de If",
         "kind": "Fortificación",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Fortificación real en el itinerario inicial; su función histórica se menciona en nota editorial, no se verifica por la escena. Capítulo 8 · El castillo de If · Lugar central de la prisión narrativa; clasificación institucional histórica por contrastar.",
+        "note": "Capítulo 1 · Fortificación real en el itinerario inicial; su función histórica se menciona en nota editorial, no se verifica por la escena. Capítulo 8 · El castillo de If · Lugar central de la prisión narrativa; clasificación institucional histórica por contrastar. Capítulo 20 · El cementerio del castillo de If · El narrador presenta el mar como cementerio del castillo; no se infiere que corresponda a una práctica documentada.",
         "characterRange": [
           400,
           1800
@@ -39,6 +39,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Lugar central de la prisión narrativa; clasificación institucional histórica por contrastar."
+          },
+          {
+            "chapter": 20,
+            "characterRange": [
+              417281,
+              428173
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El narrador presenta el mar como cementerio del castillo; no se infiere que corresponda a una práctica documentada."
           }
         ]
       },
@@ -107,7 +116,7 @@
         "name": "Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère. Capítulo 4 · Complot · Objeto de una acusación política que combina datos del viaje y conjeturas. Capítulo 5 · El banquete de compromiso · Celebra el compromiso y es detenido sin conocer el motivo. Confía en corregir el error. Capítulo 7 · El interrogatorio · Declara tener diecinueve años, carecer de opinión política y actuar por obediencia; dice desconocer el contenido de la carta. Capítulo 8 · El castillo de If · Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico. Capítulo 13 · Los Cien Días · Permanece encarcelado sin conocer las alternancias de régimen; no se ejecuta la liberación que espera Morrel. Capítulo 14 · El preso furioso y el preso loco · Solicita juicio, confía en Villefort, recibe una promesa de examen sin resultado y termina designado número 34. Capítulo 15 · El número 34 y el número 27 · Sufre aislamiento y desesperación, llega a una crisis autodestructiva y recupera la esperanza al detectar a otro preso. Contrasta explicaciones, entabla diálogo y pide compañía. El capítulo ofrece fechas y duraciones internamente discordantes. Capítulo 16 · Un sabio italiano · Admira la perseverancia y el saber de Faria, replantea sus posibilidades y conoce sus límites morales. Capítulo 17 · El calabozo del abate · Comprende la posible conspiración y el motivo del magistrado, desarrolla un deseo de venganza según Faria, recibe educación y decide no abandonar al compañero enfermo. Capítulo 18 · El tesoro · Duda de la historia del tesoro pese a admirar a Faria; lee el fragmento, examina la reconstrucción y pregunta por la legitimidad de la propiedad antes de aceptar.",
+        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère. Capítulo 4 · Complot · Objeto de una acusación política que combina datos del viaje y conjeturas. Capítulo 5 · El banquete de compromiso · Celebra el compromiso y es detenido sin conocer el motivo. Confía en corregir el error. Capítulo 7 · El interrogatorio · Declara tener diecinueve años, carecer de opinión política y actuar por obediencia; dice desconocer el contenido de la carta. Capítulo 8 · El castillo de If · Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico. Capítulo 13 · Los Cien Días · Permanece encarcelado sin conocer las alternancias de régimen; no se ejecuta la liberación que espera Morrel. Capítulo 14 · El preso furioso y el preso loco · Solicita juicio, confía en Villefort, recibe una promesa de examen sin resultado y termina designado número 34. Capítulo 15 · El número 34 y el número 27 · Sufre aislamiento y desesperación, llega a una crisis autodestructiva y recupera la esperanza al detectar a otro preso. Contrasta explicaciones, entabla diálogo y pide compañía. El capítulo ofrece fechas y duraciones internamente discordantes. Capítulo 16 · Un sabio italiano · Admira la perseverancia y el saber de Faria, replantea sus posibilidades y conoce sus límites morales. Capítulo 17 · El calabozo del abate · Comprende la posible conspiración y el motivo del magistrado, desarrolla un deseo de venganza según Faria, recibe educación y decide no abandonar al compañero enfermo. Capítulo 18 · El tesoro · Duda de la historia del tesoro pese a admirar a Faria; lee el fragmento, examina la reconstrucción y pregunta por la legitimidad de la propiedad antes de aceptar. Capítulo 19 · El tercer acceso · Duda de la permanencia del tesoro, valora el conocimiento adquirido por encima del oro y acompaña a su amigo en su última crisis. Capítulo 20 · El cementerio del castillo de If · Sufre el duelo de Faria, recupera su voluntad de vivir y afronta una oportunidad extremadamente arriesgada para salir del castillo. Capítulo 21 · La isla de Tiboulen · Sobrevive a la salida del castillo, llega a Tiboulen, es rescatado por una tripulación y recupera su actividad marítima. Conoce la fecha narrativa de 1829 y renueva su propósito de venganza. Capítulo 22 · Los contrabandistas · Se reconoce cambiado tras el cautiverio, acepta un empleo temporal, fortalece su amistad con Jacopo y espera una oportunidad para visitar Montecristo. Capítulo 23 · La isla de Monte-Cristo · La expectativa del tesoro altera sus prioridades; asume liderazgo informal, examina indicios y termina solo en Montecristo. La caída aparente no acredita una lesión.",
         "characterRange": [
           3000,
           6100
@@ -222,6 +231,51 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Duda de la historia del tesoro pese a admirar a Faria; lee el fragmento, examina la reconstrucción y pregunta por la legitimidad de la propiedad antes de aceptar."
+          },
+          {
+            "chapter": 19,
+            "characterRange": [
+              395230,
+              417281
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Duda de la permanencia del tesoro, valora el conocimiento adquirido por encima del oro y acompaña a su amigo en su última crisis."
+          },
+          {
+            "chapter": 20,
+            "characterRange": [
+              417281,
+              428173
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Sufre el duelo de Faria, recupera su voluntad de vivir y afronta una oportunidad extremadamente arriesgada para salir del castillo."
+          },
+          {
+            "chapter": 21,
+            "characterRange": [
+              428173,
+              454999
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Sobrevive a la salida del castillo, llega a Tiboulen, es rescatado por una tripulación y recupera su actividad marítima. Conoce la fecha narrativa de 1829 y renueva su propósito de venganza."
+          },
+          {
+            "chapter": 22,
+            "characterRange": [
+              454999,
+              472262
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se reconoce cambiado tras el cautiverio, acepta un empleo temporal, fortalece su amistad con Jacopo y espera una oportunidad para visitar Montecristo."
+          },
+          {
+            "chapter": 23,
+            "characterRange": [
+              472262,
+              490150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La expectativa del tesoro altera sus prioridades; asume liderazgo informal, examina indicios y termina solo en Montecristo. La caída aparente no acredita una lesión."
           }
         ]
       },
@@ -230,7 +284,7 @@
         "name": "Danglars",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución. Capítulo 4 · Complot · Redacta la denuncia política, disimula sus intereses y la presenta como broma; observa que Fernand recupera el papel. Capítulo 5 · El banquete de compromiso · Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional. Capítulo 9 · La noche de compromiso · Se alegra de haber neutralizado a un rival y conservar su empleo, según el narrador. Capítulo 13 · Los Cien Días · Atribuye la coincidencia de su denuncia a la Providencia; teme represalias y parte hacia Madrid. Capítulo 17 · El calabozo del abate · Edmond recuerda el conflicto profesional, posibles irregularidades de cuentas y acceso a información del viaje; Faria lo considera autor de la denuncia.",
+        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución. Capítulo 4 · Complot · Redacta la denuncia política, disimula sus intereses y la presenta como broma; observa que Fernand recupera el papel. Capítulo 5 · El banquete de compromiso · Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional. Capítulo 9 · La noche de compromiso · Se alegra de haber neutralizado a un rival y conservar su empleo, según el narrador. Capítulo 13 · Los Cien Días · Atribuye la coincidencia de su denuncia a la Providencia; teme represalias y parte hacia Madrid. Capítulo 17 · El calabozo del abate · Edmond recuerda el conflicto profesional, posibles irregularidades de cuentas y acceso a información del viaje; Faria lo considera autor de la denuncia. Capítulo 21 · La isla de Tiboulen · Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza.",
         "characterRange": [
           5600,
           9000
@@ -300,6 +354,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond recuerda el conflicto profesional, posibles irregularidades de cuentas y acceso a información del viaje; Faria lo considera autor de la denuncia."
+          },
+          {
+            "chapter": 21,
+            "characterRange": [
+              453800,
+              454999
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza."
           }
         ]
       },
@@ -419,7 +482,7 @@
         "name": "Mercédès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond. Capítulo 4 · Complot · Su rechazo a la violencia condiciona a Fernand; no participa en el complot. Capítulo 5 · El banquete de compromiso · La alegría se transforma en angustia; vuelve al barrio con Fernand. Capítulo 8 · El castillo de If · Edmond cree distinguir la luz de su vivienda; no se confirma su presencia. Capítulo 9 · La noche de compromiso · Solicita noticias del detenido y sufre tras la negativa; vuelve acompañada por Fernand. Capítulo 13 · Los Cien Días · Expresa gratitud amistosa hacia Fernand, permanece sola y atiende al padre de Edmond hasta su muerte; la religión actúa como freno moral en el relato. Capítulo 15 · El número 34 y el número 27 · Edmond teme que su prometida haya dejado de recordarlo, sin disponer de noticias.",
+        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond. Capítulo 4 · Complot · Su rechazo a la violencia condiciona a Fernand; no participa en el complot. Capítulo 5 · El banquete de compromiso · La alegría se transforma en angustia; vuelve al barrio con Fernand. Capítulo 8 · El castillo de If · Edmond cree distinguir la luz de su vivienda; no se confirma su presencia. Capítulo 9 · La noche de compromiso · Solicita noticias del detenido y sufre tras la negativa; vuelve acompañada por Fernand. Capítulo 13 · Los Cien Días · Expresa gratitud amistosa hacia Fernand, permanece sola y atiende al padre de Edmond hasta su muerte; la religión actúa como freno moral en el relato. Capítulo 15 · El número 34 y el número 27 · Edmond teme que su prometida haya dejado de recordarlo, sin disponer de noticias. Capítulo 21 · La isla de Tiboulen · Edmond se pregunta qué habrá sido de ella durante su ausencia.",
         "characterRange": [
           14100,
           14900
@@ -498,6 +561,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond teme que su prometida haya dejado de recordarlo, sin disponer de noticias."
+          },
+          {
+            "chapter": 21,
+            "characterRange": [
+              453800,
+              454999
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond se pregunta qué habrá sido de ella durante su ausencia."
           }
         ]
       },
@@ -889,20 +961,31 @@
         "name": "Isla de Rion (Riou)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Topónimo del TXT; identificación con Riou plausible, pendiente de cotejo de edición.",
+        "note": "Capítulo 1 · Topónimo del TXT; identificación con Riou plausible, pendiente de cotejo de edición. Capítulo 21 · La isla de Tiboulen · Figura en la demostración de conocimientos marítimos.",
         "characterRange": [
           350,
           550
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 21,
+            "characterRange": [
+              448000,
+              452200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Figura en la demostración de conocimientos marítimos."
+          }
+        ]
       },
       {
         "id": "morgiou",
         "name": "Cabo Morgiou",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Accidente geográfico real citado en la aproximación a Marsella. Capítulo 3 · Los catalanes · Mercédès alude a este cabo en una declaración extrema sobre lo que haría si Edmond sufriera una desgracia. Es una expresión narrativa, no un acontecimiento consumado.",
+        "note": "Capítulo 1 · Accidente geográfico real citado en la aproximación a Marsella. Capítulo 3 · Los catalanes · Mercédès alude a este cabo en una declaración extrema sobre lo que haría si Edmond sufriera una desgracia. Es una expresión narrativa, no un acontecimiento consumado. Capítulo 21 · La isla de Tiboulen · Figura en el relato de naufragio que Edmond ofrece al patrón.",
         "characterRange": [
           350,
           550
@@ -918,6 +1001,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Mercédès alude a este cabo en una declaración extrema sobre lo que haría si Edmond sufriera una desgracia. Es una expresión narrativa, no un acontecimiento consumado."
+          },
+          {
+            "chapter": 21,
+            "characterRange": [
+              446000,
+              447500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Figura en el relato de naufragio que Edmond ofrece al patrón."
           }
         ]
       },
@@ -965,13 +1057,24 @@
         "name": "Pomègue",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Topónimo de la aproximación a Marsella; se conserva grafía de la edición.",
+        "note": "Capítulo 1 · Topónimo de la aproximación a Marsella; se conserva grafía de la edición. Capítulo 21 · La isla de Tiboulen · Referencia insular durante la orientación de Edmond y el avistamiento de la tartana.",
         "characterRange": [
           900,
           1300
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 21,
+            "characterRange": [
+              430000,
+              443000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Referencia insular durante la orientación de Edmond y el avistamiento de la tartana."
+          }
+        ]
       },
       {
         "id": "muelle-reserva",
@@ -1171,7 +1274,7 @@
         "name": "Isla de Montecristo",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Isla real citada cuando Dantès recuerda su disputa con Danglars. Capítulo 18 · El tesoro · Isla a la que el documento reconstruido atribuye el tesoro; la ubicación narrativa no acredita la existencia de un tesoro real.",
+        "note": "Capítulo 1 · Isla real citada cuando Dantès recuerda su disputa con Danglars. Capítulo 18 · El tesoro · Isla a la que el documento reconstruido atribuye el tesoro; la ubicación narrativa no acredita la existencia de un tesoro real. Capítulo 19 · El tercer acceso · Edmond afirma conocer la isla y haber hecho escala anteriormente; el capítulo 23 presenta una versión discordante sobre el desembarco. Capítulo 22 · Los contrabandistas · Edmond la avista repetidamente y espera poder visitarla; se convierte en destino del acuerdo narrativo. Capítulo 23 · La isla de Monte-Cristo · La isla es escenario de llegada, búsqueda y expectativa de riqueza. El narrador dice que Edmond nunca había desembarcado antes, en tensión con el capítulo 19.",
         "characterRange": [
           17000,
           17550
@@ -1187,6 +1290,33 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Isla a la que el documento reconstruido atribuye el tesoro; la ubicación narrativa no acredita la existencia de un tesoro real."
+          },
+          {
+            "chapter": 19,
+            "characterRange": [
+              395500,
+              397300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond afirma conocer la isla y haber hecho escala anteriormente; el capítulo 23 presenta una versión discordante sobre el desembarco."
+          },
+          {
+            "chapter": 22,
+            "characterRange": [
+              462000,
+              472262
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond la avista repetidamente y espera poder visitarla; se convierte en destino del acuerdo narrativo."
+          },
+          {
+            "chapter": 23,
+            "characterRange": [
+              472262,
+              490150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La isla es escenario de llegada, búsqueda y expectativa de riqueza. El narrador dice que Edmond nunca había desembarcado antes, en tensión con el capítulo 19."
           }
         ]
       },
@@ -1386,7 +1516,7 @@
         "name": "Fernand",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo. Capítulo 4 · Complot · Admite su odio, quiere separar a los novios y recoge el documento. No se afirma todavía el envío. Capítulo 5 · El banquete de compromiso · Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente. Capítulo 9 · La noche de compromiso · Acompaña a Mercédès, que continúa absorta en Edmond. Capítulo 13 · Los Cien Días · Aprovecha la ausencia de Edmond, interpreta la gratitud de Mercédès como esperanza amorosa y es movilizado. Capítulo 17 · El calabozo del abate · Faria lo identifica como beneficiario del fracaso de la boda; Edmond recuerda haberlo visto con Danglars y Caderousse.",
+        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo. Capítulo 4 · Complot · Admite su odio, quiere separar a los novios y recoge el documento. No se afirma todavía el envío. Capítulo 5 · El banquete de compromiso · Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente. Capítulo 9 · La noche de compromiso · Acompaña a Mercédès, que continúa absorta en Edmond. Capítulo 13 · Los Cien Días · Aprovecha la ausencia de Edmond, interpreta la gratitud de Mercédès como esperanza amorosa y es movilizado. Capítulo 17 · El calabozo del abate · Faria lo identifica como beneficiario del fracaso de la boda; Edmond recuerda haberlo visto con Danglars y Caderousse. Capítulo 21 · La isla de Tiboulen · Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza.",
         "characterRange": [
           31530,
           31980
@@ -1447,6 +1577,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Faria lo identifica como beneficiario del fracaso de la boda; Edmond recuerda haberlo visto con Danglars y Caderousse."
+          },
+          {
+            "chapter": 21,
+            "characterRange": [
+              453800,
+              454999
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza."
           }
         ],
         "aliases": [
@@ -2211,7 +2350,7 @@
         "name": "Gérard de Villefort",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 5 · El banquete de compromiso · Sustituto del procurador realista al que Morrel intenta acudir. Capítulo 6 · El sustituto del procurador del rey · Prometido de Renée, ligado a aristocracia realista; proclama severidad, reconoce ambición y concibe el proceso como combate. Recibe noticia de la denuncia. Capítulo 7 · El interrogatorio · Identificado por nombre completo. Tiene 29 años según narrador; simpatiza inicialmente con Edmond pero cambia al descubrir carta para su padre, teme por su carrera, destruye el documento y exige silencio. Capítulo 8 · El castillo de If · La promesa previa contradice el encierro que experimenta Edmond. Capítulo 9 · La noche de compromiso · Rechaza informar a Mercédès, experimenta remordimiento ante el daño a un inocente y opta por proseguir su viaje. Capítulo 10 · El pequeño gabinete de las Tuileries · Revela a Blacas solo parte de lo que sabe y presenta al rey una versión que omite el papel de su padre y la carta quemada. Capítulo 11 · El ogro de Córcega · Modera sus méritos para conservar al ministro como aliado, se preocupa por la investigación y recibe una condecoración. Capítulo 12 · El padre y el hijo · Reconoce ante su padre haber quemado la carta; lo alerta de la investigación y oculta sus pertenencias tras la visita. Capítulo 13 · Los Cien Días · Sobrevive a la alternancia, aplaza su boda, retiene la solicitud, preserva el secreto y obtiene el cargo en Toulouse tras la Restauración. Capítulo 14 · El preso furioso y el preso loco · Edmond lo identifica como supuesto protector, ignorando su responsabilidad; el inspector confía en documentación previa. Capítulo 17 · El calabozo del abate · Faria reconstruye el posible conflicto de interés a partir del documento quemado y del vínculo paterno con Noirtier.",
+        "note": "Capítulo 5 · El banquete de compromiso · Sustituto del procurador realista al que Morrel intenta acudir. Capítulo 6 · El sustituto del procurador del rey · Prometido de Renée, ligado a aristocracia realista; proclama severidad, reconoce ambición y concibe el proceso como combate. Recibe noticia de la denuncia. Capítulo 7 · El interrogatorio · Identificado por nombre completo. Tiene 29 años según narrador; simpatiza inicialmente con Edmond pero cambia al descubrir carta para su padre, teme por su carrera, destruye el documento y exige silencio. Capítulo 8 · El castillo de If · La promesa previa contradice el encierro que experimenta Edmond. Capítulo 9 · La noche de compromiso · Rechaza informar a Mercédès, experimenta remordimiento ante el daño a un inocente y opta por proseguir su viaje. Capítulo 10 · El pequeño gabinete de las Tuileries · Revela a Blacas solo parte de lo que sabe y presenta al rey una versión que omite el papel de su padre y la carta quemada. Capítulo 11 · El ogro de Córcega · Modera sus méritos para conservar al ministro como aliado, se preocupa por la investigación y recibe una condecoración. Capítulo 12 · El padre y el hijo · Reconoce ante su padre haber quemado la carta; lo alerta de la investigación y oculta sus pertenencias tras la visita. Capítulo 13 · Los Cien Días · Sobrevive a la alternancia, aplaza su boda, retiene la solicitud, preserva el secreto y obtiene el cargo en Toulouse tras la Restauración. Capítulo 14 · El preso furioso y el preso loco · Edmond lo identifica como supuesto protector, ignorando su responsabilidad; el inspector confía en documentación previa. Capítulo 17 · El calabozo del abate · Faria reconstruye el posible conflicto de interés a partir del documento quemado y del vínculo paterno con Noirtier. Capítulo 21 · La isla de Tiboulen · Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza.",
         "characterRange": [
           88919,
           90087
@@ -2308,6 +2447,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Faria reconstruye el posible conflicto de interés a partir del documento quemado y del vínculo paterno con Noirtier."
+          },
+          {
+            "chapter": 21,
+            "characterRange": [
+              453800,
+              454999
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond lo considera uno de los responsables de su cautiverio y renueva su propósito de venganza."
           }
         ],
         "aliases": [
@@ -3261,13 +3409,24 @@
         "name": "Córcega",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 6",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Isla natal de Napoleón citada al hablar de Elba.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Isla natal de Napoleón citada al hablar de Elba. Capítulo 22 · Los contrabandistas · Aparece en el itinerario narrativo y como origen atribuido a Jacopo.",
         "characterRange": [
           104875,
           106038
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 22,
+            "characterRange": [
+              462000,
+              469100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Aparece en el itinerario narrativo y como origen atribuido a Jacopo."
+          }
+        ]
       },
       {
         "id": "italia",
@@ -3644,7 +3803,7 @@
         "name": "Abate Faria (personaje de El conde de Montecristo)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 8 · El castillo de If · Preso referido por carcelero; supuesta locura no diagnosticada. No se anticipa su nombre. Capítulo 14 · El preso furioso y el preso loco · El gobernador lo identifica como el abate Faria, preso número 27. Se declara natural de Roma y antiguo secretario de un cardenal; sostiene conocer un tesoro y ofrece una comprobación. El nombre queda resuelto en el capítulo 14; se mantiene el identificador original para conservar enlaces. La nota editorial sobre José-Custodio de Faria se registra separadamente. Capítulo 15 · El número 34 y el número 27 · Se identifica ante Edmond por el número 27; inicialmente duda de él, escucha su petición y acepta reunirse. Capítulo 16 · Un sabio italiano · Se identifica ante Edmond, refiere tres años previos en Fenestrelle, defiende la unidad italiana, rechaza matar para evadirse y describe sus estudios y lecturas. Capítulo 17 · El calabozo del abate · Muestra su trabajo intelectual, analiza el relato de Edmond, revela la filiación de Villefort y lo educa; sufre una grave crisis y acepta la promesa de compañía. Capítulo 18 · El tesoro · Expone la historia familiar de los Spada, un fragmento documental y su reconstrucción, declara ser heredero y ofrece el tesoro a Edmond como hijo elegido. La cronología de su arresto y la identidad de su antiguo empleador requieren conciliación.",
+        "note": "Capítulo 8 · El castillo de If · Preso referido por carcelero; supuesta locura no diagnosticada. No se anticipa su nombre. Capítulo 14 · El preso furioso y el preso loco · El gobernador lo identifica como el abate Faria, preso número 27. Se declara natural de Roma y antiguo secretario de un cardenal; sostiene conocer un tesoro y ofrece una comprobación. El nombre queda resuelto en el capítulo 14; se mantiene el identificador original para conservar enlaces. La nota editorial sobre José-Custodio de Faria se registra separadamente. Capítulo 15 · El número 34 y el número 27 · Se identifica ante Edmond por el número 27; inicialmente duda de él, escucha su petición y acepta reunirse. Capítulo 16 · Un sabio italiano · Se identifica ante Edmond, refiere tres años previos en Fenestrelle, defiende la unidad italiana, rechaza matar para evadirse y describe sus estudios y lecturas. Capítulo 17 · El calabozo del abate · Muestra su trabajo intelectual, analiza el relato de Edmond, revela la filiación de Villefort y lo educa; sufre una grave crisis y acepta la promesa de compañía. Capítulo 18 · El tesoro · Expone la historia familiar de los Spada, un fragmento documental y su reconstrucción, declara ser heredero y ofrece el tesoro a Edmond como hijo elegido. La cronología de su arresto y la identidad de su antiguo empleador requieren conciliación. Capítulo 19 · El tercer acceso · Insiste en la fortuna que desea legar, transmite el contenido del documento, sufre una tercera crisis y fallece. Las descripciones médicas y la lateralidad de la parálisis son narrativas.",
         "characterRange": [
           160510,
           161687
@@ -3696,6 +3855,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Expone la historia familiar de los Spada, un fragmento documental y su reconstrucción, declara ser heredero y ofrece el tesoro a Edmond como hijo elegido. La cronología de su arresto y la identidad de su antiguo empleador requieren conciliación."
+          },
+          {
+            "chapter": 19,
+            "characterRange": [
+              395230,
+              417281
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Insiste en la fortuna que desea legar, transmite el contenido del documento, sufre una tercera crisis y fallece. Las descripciones médicas y la lateralidad de la parálisis son narrativas."
           }
         ]
       },
@@ -3808,13 +3976,24 @@
         "name": "Isla de Ratonneau",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 8",
-        "note": "Capítulo 8 · El castillo de If · Isla real con faro citada en la narración.",
+        "note": "Capítulo 8 · El castillo de If · Isla real con faro citada en la narración. Capítulo 21 · La isla de Tiboulen · Isla citada entre las opciones próximas al castillo.",
         "characterRange": [
           147717,
           148884
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 21,
+            "characterRange": [
+              430000,
+              431500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Isla citada entre las opciones próximas al castillo."
+          }
+        ]
       },
       {
         "id": "genova",
@@ -5119,7 +5298,7 @@
         "name": "Tesoro que afirma conocer el abate Faria",
         "kind": "Objeto ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 14 · El preso furioso y el preso loco · En esta etapa, afirmación de Faria no comprobada por los funcionarios; la explicación se amplía en el capítulo 18. Capítulo 18 · El tesoro · Faria lo atribuye a César Spada, lo sitúa en Montecristo y estima su valor en dos millones de escudos romanos o trece millones de su moneda. Son cantidades de ficción y una valoración afirmada, no patrimonio histórico.",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · En esta etapa, afirmación de Faria no comprobada por los funcionarios; la explicación se amplía en el capítulo 18. Capítulo 18 · El tesoro · Faria lo atribuye a César Spada, lo sitúa en Montecristo y estima su valor en dos millones de escudos romanos o trece millones de su moneda. Son cantidades de ficción y una valoración afirmada, no patrimonio histórico. Capítulo 19 · El tercer acceso · Edmond admite que pudo haber existido, pero duda de que haya sobrevivido a los siglos; Faria mantiene su convicción. Capítulo 22 · Los contrabandistas · Se convierte en objetivo de Edmond, aunque distingue libertad ya recuperada y riqueza todavía incierta. Capítulo 23 · La isla de Monte-Cristo · El personaje oscila entre expectativa y duda; todavía no se verifica el hallazgo en el capítulo.",
         "characterRange": [
           256700,
           265800
@@ -5135,6 +5314,33 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Faria lo atribuye a César Spada, lo sitúa en Montecristo y estima su valor en dos millones de escudos romanos o trece millones de su moneda. Son cantidades de ficción y una valoración afirmada, no patrimonio histórico."
+          },
+          {
+            "chapter": 19,
+            "characterRange": [
+              395230,
+              401400
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond admite que pudo haber existido, pero duda de que haya sobrevivido a los siglos; Faria mantiene su convicción."
+          },
+          {
+            "chapter": 22,
+            "characterRange": [
+              462000,
+              472262
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se convierte en objetivo de Edmond, aunque distingue libertad ya recuperada y riqueza todavía incierta."
+          },
+          {
+            "chapter": 23,
+            "characterRange": [
+              472262,
+              490150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El personaje oscila entre expectativa y duda; todavía no se verifica el hallazgo en el capítulo."
           }
         ]
       },
@@ -5143,7 +5349,7 @@
         "name": "Nuevo gobernador del castillo de If (novela)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 14 · El preso furioso y el preso loco · Sustituye al gobernador anterior y asigna números a los presos. Capítulo 15 · El número 34 y el número 27 · Interpreta la solicitud de compañía como posible conspiración y la deniega. Capítulo 18 · El tesoro · Visita al abate tras su enfermedad y subestima la gravedad, según el narrador.",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Sustituye al gobernador anterior y asigna números a los presos. Capítulo 15 · El número 34 y el número 27 · Interpreta la solicitud de compañía como posible conspiración y la deniega. Capítulo 18 · El tesoro · Visita al abate tras su enfermedad y subestima la gravedad, según el narrador. Capítulo 19 · El tercer acceso · Ordena comprobar la muerte y dispone el tratamiento funerario conforme a las formalidades de la prisión.",
         "characterRange": [
           269700,
           270442
@@ -5168,6 +5374,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Visita al abate tras su enfermedad y subestima la gravedad, según el narrador."
+          },
+          {
+            "chapter": 19,
+            "characterRange": [
+              410000,
+              417281
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Ordena comprobar la muerte y dispone el tratamiento funerario conforme a las formalidades de la prisión."
           }
         ]
       },
@@ -5302,13 +5517,24 @@
         "name": "Siracusa",
         "kind": "Ciudad",
         "subtitle": "Referente citado en F83 · capítulo 14",
-        "note": "Capítulo 14 · El preso furioso y el preso loco · La nota 48 evoca su caída ante Roma.",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · La nota 48 evoca su caída ante Roma. Capítulo 21 · La isla de Tiboulen · Edmond la cita como supuesto origen de un viaje en su identidad declarada; no se trata de un hecho verificado.",
         "characterRange": [
           259300,
           260000
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 21,
+            "characterRange": [
+              446000,
+              447500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond la cita como supuesto origen de un viaje en su identidad declarada; no se trata de un hecho verificado."
+          }
+        ]
       },
       {
         "id": "roma",
@@ -5409,7 +5635,7 @@
         "name": "César Borgia",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 14",
-        "note": "Capítulo 14 · El preso furioso y el preso loco · Referente histórico invocado por Faria en su visión política de Italia. Capítulo 18 · El tesoro · Figura en la historia de la fortuna Spada relatada por Faria; distinguir persona histórica de actuaciones ficticias no contrastadas.",
+        "note": "Capítulo 14 · El preso furioso y el preso loco · Referente histórico invocado por Faria en su visión política de Italia. Capítulo 18 · El tesoro · Figura en la historia de la fortuna Spada relatada por Faria; distinguir persona histórica de actuaciones ficticias no contrastadas. Capítulo 19 · El tercer acceso · Edmond lo evoca como ejemplo de un poder que no podría arrebatarle el conocimiento.",
         "characterRange": [
           260000,
           261300
@@ -5425,6 +5651,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Figura en la historia de la fortuna Spada relatada por Faria; distinguir persona histórica de actuaciones ficticias no contrastadas."
+          },
+          {
+            "chapter": 19,
+            "characterRange": [
+              398100,
+              399800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond lo evoca como ejemplo de un poder que no podría arrebatarle el conocimiento."
           }
         ]
       },
@@ -5704,39 +5939,72 @@
         "name": "Isla de Daume (topónimo de la edición)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 15",
-        "note": "Capítulo 15 · El número 34 y el número 27 · Isla citada como destino hipotético; identificación geográfica pendiente.",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Isla citada como destino hipotético; identificación geográfica pendiente. Capítulo 21 · La isla de Tiboulen · Se menciona como isla habitada, según el personaje.",
         "characterRange": [
           302000,
           303500
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 21,
+            "characterRange": [
+              430000,
+              431500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se menciona como isla habitada, según el personaje."
+          }
+        ]
       },
       {
         "id": "tiboulen",
         "name": "Isla de Tiboulen (topónimo de la edición)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 15",
-        "note": "Capítulo 15 · El número 34 y el número 27 · Isla mencionada en el diálogo y en nota editorial.",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Isla mencionada en el diálogo y en nota editorial. Capítulo 21 · La isla de Tiboulen · Es el lugar donde Edmond obtiene refugio tras salir del castillo, según la narración.",
         "characterRange": [
           302000,
           303500
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 21,
+            "characterRange": [
+              430000,
+              435500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Es el lugar donde Edmond obtiene refugio tras salir del castillo, según la narración."
+          }
+        ]
       },
       {
         "id": "lemaire",
         "name": "Isla de Lemaire (topónimo de la edición)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 15",
-        "note": "Capítulo 15 · El número 34 y el número 27 · La nota 54 la enumera entre las islas próximas a Marsella; identificación pendiente.",
+        "note": "Capítulo 15 · El número 34 y el número 27 · La nota 54 la enumera entre las islas próximas a Marsella; identificación pendiente. Capítulo 21 · La isla de Tiboulen · Aparece como alternativa geográfica y referencia del naufragio; identificación toponímica sin contraste.",
         "characterRange": [
           302000,
           303500
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 21,
+            "characterRange": [
+              430000,
+              437000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Aparece como alternativa geográfica y referencia del naufragio; identificación toponímica sin contraste."
+          }
+        ]
       },
       {
         "id": "tratado-unidad-italiana",
@@ -5830,13 +6098,24 @@
         "name": "Piamonte",
         "kind": "Región",
         "subtitle": "Referente citado en F83 · capítulo 16",
-        "note": "Capítulo 16 · Un sabio italiano · Lugar del que afirma haber sido trasladado a Francia.",
+        "note": "Capítulo 16 · Un sabio italiano · Lugar del que afirma haber sido trasladado a Francia. Capítulo 23 · La isla de Monte-Cristo · Aparece como referente geográfico en la narración de la actividad de la tripulación.",
         "characterRange": [
           314100,
           315000
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 23,
+            "characterRange": [
+              485000,
+              487500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Aparece como referente geográfico en la narración de la actividad de la tripulación."
+          }
+        ]
       },
       {
         "id": "carlos-i-inglaterra",
@@ -6125,13 +6404,24 @@
         "name": "Tito Livio",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 16",
-        "note": "Capítulo 16 · Un sabio italiano · Historiador incluido en la lista de lecturas.",
+        "note": "Capítulo 16 · Un sabio italiano · Historiador incluido en la lista de lecturas. Capítulo 23 · La isla de Monte-Cristo · La nota editorial remite a su relato sobre Lucio Junio Bruto.",
         "characterRange": [
           326600,
           327800
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 23,
+            "characterRange": [
+              477000,
+              479500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La nota editorial remite a su relato sobre Lucio Junio Bruto."
+          }
+        ]
       },
       {
         "id": "tacito",
@@ -6281,13 +6571,24 @@
         "name": "Crisis de salud y parálisis de Faria (novela)",
         "kind": "Acontecimiento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 17 · El calabozo del abate · El abate experimenta una crisis grave y pérdida de movilidad; sus explicaciones médicas son narrativas, no diagnósticos verificados.",
+        "note": "Capítulo 17 · El calabozo del abate · El abate experimenta una crisis grave y pérdida de movilidad; sus explicaciones médicas son narrativas, no diagnósticos verificados. Capítulo 19 · El tercer acceso · La última crisis da lugar a la muerte de Faria; las acciones de Edmond no se convierten en pautas sanitarias.",
         "characterRange": [
           359800,
           368452
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 19,
+            "characterRange": [
+              401200,
+              410500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La última crisis da lugar a la muerte de Faria; las acciones de Edmond no se convierten en pautas sanitarias."
+          }
+        ]
       },
       {
         "id": "promesa-no-abandono",
@@ -6541,13 +6842,42 @@
         "name": "Reconstrucción del testamento de César Spada por Faria",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 18 · El tesoro · Reconstrucción conjetural que completa las partes perdidas y atribuye una fortuna a Guido; no equivale al fragmento original.",
+        "note": "Capítulo 18 · El tesoro · Reconstrucción conjetural que completa las partes perdidas y atribuye una fortuna a Guido; no equivale al fragmento original. Capítulo 19 · El tercer acceso · Faria hace que Edmond conserve en su memoria el contenido para reducir el riesgo de pérdida; una de las copias se destruye en la narración. Capítulo 22 · Los contrabandistas · Edmond recuerda el texto pero sigue dudando de la existencia actual del tesoro. Capítulo 23 · La isla de Monte-Cristo · Edmond recuerda obsesivamente el documento y sus expectativas antes de llegar a la isla.",
         "characterRange": [
           389000,
           392800
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 19,
+            "characterRange": [
+              399000,
+              401200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Faria hace que Edmond conserve en su memoria el contenido para reducir el riesgo de pérdida; una de las copias se destruye en la narración."
+          },
+          {
+            "chapter": 22,
+            "characterRange": [
+              462000,
+              464200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond recuerda el texto pero sigue dudando de la existencia actual del tesoro."
+          },
+          {
+            "chapter": 23,
+            "characterRange": [
+              472262,
+              474200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond recuerda obsesivamente el documento y sus expectativas antes de llegar a la isla."
+          }
+        ]
       },
       {
         "id": "legado-ultimo-spada",
@@ -6717,6 +7047,1036 @@
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
         "ontology": "real_reference"
+      },
+      {
+        "id": "plano-montecristo-dantes",
+        "name": "Plano narrativo de Montecristo realizado por Edmond",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Edmond representa la isla para Faria; no se reproducen instrucciones de búsqueda.",
+        "characterRange": [
+          395500,
+          397300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "reparacion-castillo-if",
+        "name": "Reparación de la galería del castillo de If (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Las obras eliminan la posibilidad de evasión que los presos habían contemplado.",
+        "characterRange": [
+          397000,
+          398300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "tercer-acceso-faria",
+        "name": "Última crisis de salud de Faria",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Faria sufre una nueva crisis y fallece en presencia de Edmond. Descripción literaria sin diagnóstico ni instrucciones clínicas.",
+        "characterRange": [
+          401200,
+          410500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "muerte-faria",
+        "name": "Muerte del abate Faria (acontecimiento ficticio)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Edmond pierde a su maestro y amigo; las autoridades comprueban la muerte y preparan el traslado. Capítulo 20 · El cementerio del castillo de If · La pérdida desencadena el sentimiento de soledad de Edmond y su decisión posterior.",
+        "characterRange": [
+          405500,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 20,
+            "characterRange": [
+              417281,
+              420281
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La pérdida desencadena el sentimiento de soledad de Edmond y su decisión posterior."
+          }
+        ]
+      },
+      {
+        "id": "medico-castillo-if",
+        "name": "Médico del castillo de If (personaje de la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Acude tras la muerte de Faria, la confirma y aplica las formalidades de la prisión; sus juicios clínicos son narrativos.",
+        "characterRange": [
+          410000,
+          416800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "capellan-castillo-if",
+        "name": "Capellán del castillo de If (personaje de la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 19 · El tercer acceso · El gobernador afirma que se encuentra en Hyères, por lo que no se celebra la misa por Faria.",
+        "characterRange": [
+          415700,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carcelero-faria",
+        "name": "Carcelero encargado de Faria (personaje sin nombre)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Avisa de su muerte y recuerda que el abate nunca le ocasionó quejas; no se identifica con Antoine.",
+        "characterRange": [
+          410000,
+          416500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "sudario-faria",
+        "name": "Sudario funerario de Faria (novela)",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Elemento del tratamiento funerario descrito por el narrador. Capítulo 20 · El cementerio del castillo de If · Forma parte del episodio de evasión, sin registrar detalles operativos.",
+        "characterRange": [
+          410000,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 20,
+            "characterRange": [
+              417281,
+              428173
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Forma parte del episodio de evasión, sin registrar detalles operativos."
+          }
+        ]
+      },
+      {
+        "id": "pianosa",
+        "name": "Isla de Pianosa",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 19",
+        "note": "Capítulo 19 · El tercer acceso · Referencia geográfica junto a Montecristo; distancias narrativas sin contraste. Capítulo 22 · Los contrabandistas · Se menciona entre las referencias insulares del viaje.",
+        "characterRange": [
+          395500,
+          396800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 22,
+            "characterRange": [
+              462000,
+              464200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se menciona entre las referencias insulares del viaje."
+          }
+        ]
+      },
+      {
+        "id": "hyeres",
+        "name": "Hyères",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 19",
+        "note": "Capítulo 19 · El tercer acceso · Destino del capellán según el gobernador.",
+        "characterRange": [
+          415700,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "duelo-dantes-faria",
+        "name": "Duelo de Edmond por la pérdida de Faria",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · Edmond se enfrenta de nuevo a la soledad y oscila entre desesperación y deseo de vivir; se omiten detalles autolesivos.",
+        "characterRange": [
+          417281,
+          420281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "evasion-dantes-if",
+        "name": "Evasión de Edmond del castillo de If (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · Tras la muerte de Faria, Edmond abandona la prisión en circunstancias de grave peligro. No se reproducen procedimientos. Capítulo 21 · La isla de Tiboulen · El capítulo narra su supervivencia y llegada a tierra; se mantiene como ficción.",
+        "characterRange": [
+          419200,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 21,
+            "characterRange": [
+              428173,
+              434500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El capítulo narra su supervivencia y llegada a tierra; se mantiene como ficción."
+          }
+        ]
+      },
+      {
+        "id": "enterradores-castillo-if",
+        "name": "Encargados funerarios del castillo de If (novela)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · Grupo sin identificación nominal que lleva a cabo el traslado funerario.",
+        "characterRange": [
+          423000,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cementerio-maritimo-if",
+        "name": "Cementerio marítimo del castillo de If (descripción de la novela)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · El narrador revela que el mar desempeña la función de cementerio en el episodio; no se verifica como práctica histórica.",
+        "characterRange": [
+          426000,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "mistral",
+        "name": "Mistral (viento mediterráneo)",
+        "kind": "Fenómeno",
+        "subtitle": "Referente citado en F83 · capítulo 20",
+        "note": "Capítulo 20 · El cementerio del castillo de If · Viento identificado por el personaje y explicado en nota 64; no se contrasta la velocidad ni las condiciones.",
+        "characterRange": [
+          424000,
+          427500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "mediterraneo",
+        "name": "Mar Mediterráneo",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 20",
+        "note": "Capítulo 20 · El cementerio del castillo de If · El entorno marítimo de la prisión, citado también en la nota sobre el mistral.",
+        "characterRange": [
+          424000,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jacopo",
+        "name": "Jacopo (marinero corso de la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Participa en el rescate de Edmond, le ofrece ayuda y le comunica la fecha; su origen corso se precisa en el capítulo siguiente. Capítulo 22 · Los contrabandistas · Ayuda a Edmond tras resultar herido, rechaza una recompensa monetaria y recibe formación marítima; el narrador precisa que es corso. Capítulo 23 · La isla de Monte-Cristo · Acompaña a Edmond, corre a ayudarle y ofrece quedarse con él renunciando a ganancias.",
+        "characterRange": [
+          443000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 22,
+            "characterRange": [
+              466000,
+              469100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Ayuda a Edmond tras resultar herido, rechaza una recompensa monetaria y recibe formación marítima; el narrador precisa que es corso."
+          },
+          {
+            "chapter": 23,
+            "characterRange": [
+              477000,
+              490150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Acompaña a Edmond, corre a ayudarle y ofrece quedarse con él renunciando a ganancias."
+          }
+        ]
+      },
+      {
+        "id": "patron-jeune-amelie",
+        "name": "Patrón Baldi (Jeune-Amélie, novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Evalúa a Edmond y reconoce su habilidad náutica; nombre no indicado todavía en este capítulo. Capítulo 22 · Los contrabandistas · Desconfía inicialmente de Edmond, aprecia sus habilidades y desea retenerlo. Elige Montecristo para una reunión narrativa. Capítulo 23 · La isla de Monte-Cristo · Reconoce la superior competencia del protagonista, muestra disposición a posponer su actividad para ayudarlo y es llamado Baldi explícitamente por Jacopo.",
+        "characterRange": [
+          445000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 22,
+            "characterRange": [
+              454999,
+              472262
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Desconfía inicialmente de Edmond, aprecia sus habilidades y desea retenerlo. Elige Montecristo para una reunión narrativa."
+          },
+          {
+            "chapter": 23,
+            "characterRange": [
+              474000,
+              490150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Reconoce la superior competencia del protagonista, muestra disposición a posponer su actividad para ayudarlo y es llamado Baldi explícitamente por Jacopo."
+          }
+        ]
+      },
+      {
+        "id": "jeune-amelie",
+        "name": "Jeune-Amélie (tartana de la novela)",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Embarcación que rescata a Edmond; el capítulo 22 da su nombre. Capítulo 22 · Los contrabandistas · La tartana recibe su nombre explícito; se revela la actividad ilícita de su tripulación. Capítulo 23 · La isla de Monte-Cristo · Llega a Montecristo y vuelve a partir mientras Edmond permanece allí.",
+        "characterRange": [
+          439000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 22,
+            "characterRange": [
+              454999,
+              472262
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La tartana recibe su nombre explícito; se revela la actividad ilícita de su tripulación."
+          },
+          {
+            "chapter": 23,
+            "characterRange": [
+              472262,
+              490150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Llega a Montecristo y vuelve a partir mientras Edmond permanece allí."
+          }
+        ]
+      },
+      {
+        "id": "tripulacion-jeune-amelie",
+        "name": "Tripulación de la tartana genovesa (novela)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Marineros que auxilian a Edmond y aceptan su incorporación. Capítulo 22 · Los contrabandistas · Se identifica como tripulación de contrabando en el relato; participa en viajes y en un enfrentamiento. Capítulo 23 · La isla de Monte-Cristo · Reconoce el liderazgo de Edmond y acude colectivamente en su auxilio al creer que se ha lesionado.",
+        "characterRange": [
+          443000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 22,
+            "characterRange": [
+              454999,
+              472262
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se identifica como tripulación de contrabando en el relato; participa en viajes y en un enfrentamiento."
+          },
+          {
+            "chapter": 23,
+            "characterRange": [
+              474000,
+              490150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Reconoce el liderazgo de Edmond y acude colectivamente en su auxilio al creer que se ha lesionado."
+          }
+        ]
+      },
+      {
+        "id": "naufragio-pesquero",
+        "name": "Naufragio de un barco pesquero observado por Edmond",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Edmond presencia un naufragio durante la tormenta, sin poder intervenir eficazmente; relato ficticio.",
+        "characterRange": [
+          435000,
+          438000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pesquero-naufragado",
+        "name": "Barco pesquero naufragado en la tormenta (novela)",
+        "kind": "Embarcación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Embarcación sin nombre que naufraga mientras Edmond permanece en Tiboulen.",
+        "characterRange": [
+          435000,
+          438000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "rescate-dantes",
+        "name": "Rescate de Edmond por la tartana genovesa",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Jacopo y otros marineros auxilian a Edmond en peligro; el episodio no se toma como guía de salvamento.",
+        "characterRange": [
+          439000,
+          447600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "identidad-maltes-dantes",
+        "name": "Identidad declarada de marinero maltés de Edmond",
+        "kind": "Identidad ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Identidad narrativa declarada verbalmente, no documento material ni prueba de nacionalidad. Capítulo 23 · La isla de Monte-Cristo · La tripulación lo llama el Maltés, denominación ligada a la identidad verbal previa.",
+        "characterRange": [
+          446000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 23,
+            "characterRange": [
+              474000,
+              490150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La tripulación lo llama el Maltés, denominación ligada a la identidad verbal previa."
+          }
+        ]
+      },
+      {
+        "id": "prueba-nautica-dantes",
+        "name": "Demostración de competencia náutica de Edmond ante el patrón",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · El patrón comprueba la habilidad profesional de Edmond y lo considera útil para la tripulación.",
+        "characterRange": [
+          448000,
+          452300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "fin-cautiverio-dantes",
+        "name": "Fin de los catorce años de cautiverio de Edmond (28-02-1829, novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Jacopo comunica la fecha y el narrador cifra catorce años de prisión; cronología interna.",
+        "characterRange": [
+          452000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "faro-planier",
+        "name": "Faro de Planier",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 21",
+        "note": "Capítulo 21 · La isla de Tiboulen · Referente geográfico identificado por Edmond; no se verifican rutas o condiciones históricas.",
+        "characterRange": [
+          430000,
+          431500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cabo-croisille",
+        "name": "Cabo de Croisille (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 21",
+        "note": "Capítulo 21 · La isla de Tiboulen · Referencia geográfica en el episodio del naufragio; identidad geográfica pendiente.",
+        "characterRange": [
+          435000,
+          437500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "livorno",
+        "name": "Livorno (Livourne en la edición)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 21",
+        "note": "Capítulo 21 · La isla de Tiboulen · Destino declarado de la tartana.",
+        "characterRange": [
+          448000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "malta",
+        "name": "Malta",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 21",
+        "note": "Capítulo 21 · La isla de Tiboulen · Nacionalidad afirmada por Edmond como parte de su identidad narrativa; no implica que sea maltés.",
+        "characterRange": [
+          446000,
+          449300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cerdena",
+        "name": "Cerdeña",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 21",
+        "note": "Capítulo 21 · La isla de Tiboulen · Referencia geográfica al interpretar el rumbo de la embarcación.",
+        "characterRange": [
+          442000,
+          443400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "virgen-piedigrotta",
+        "name": "Nuestra Señora de Piedigrotta (referencia devocional)",
+        "kind": "Advocación religiosa",
+        "subtitle": "Referente citado en F83 · capítulo 21",
+        "note": "Capítulo 21 · La isla de Tiboulen · Edmond invoca esta advocación en el relato que ofrece al patrón. Se conserva la mención sin validar su declaración.",
+        "characterRange": [
+          447000,
+          449300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gorro-frigio",
+        "name": "Gorro frigio (referencia cultural de la edición)",
+        "kind": "Objeto",
+        "subtitle": "Referente citado en F83 · capítulo 21",
+        "note": "Capítulo 21 · La isla de Tiboulen · La nota 66 describe esta prenda; el detalle no acredita hechos históricos.",
+        "characterRange": [
+          440000,
+          443200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "barbero-livorno",
+        "name": "Barbero conocido de Edmond en Livorno (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Atiende a Edmond, que observa su transformación física tras años de prisión.",
+        "characterRange": [
+          457500,
+          460800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "transformacion-dantes-livorno",
+        "name": "Transformación y autorreconocimiento de Edmond en Livorno",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Edmond confronta su imagen presente con la que conserva de su juventud.",
+        "characterRange": [
+          457500,
+          461300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "contrato-jeune-amelie",
+        "name": "Acuerdo de incorporación de Edmond a la Jeune-Amélie",
+        "kind": "Obligación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Acepta trabajar durante tres meses y recibe un adelanto a cuenta de sus ganancias.",
+        "characterRange": [
+          460000,
+          462000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "expediciones-contrabando",
+        "name": "Expediciones comerciales ilícitas de la Jeune-Amélie (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · La narración presenta a la tripulación como contrabandista y describe beneficios y riesgos; no se recogen procedimientos.",
+        "characterRange": [
+          461000,
+          469800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "enfrentamiento-aduaneros",
+        "name": "Enfrentamiento entre la tripulación y los aduaneros (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Se produce violencia y Edmond resulta herido; el episodio no acredita hechos históricos.",
+        "characterRange": [
+          465000,
+          467500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "aduaneros-novela",
+        "name": "Aduaneros que se enfrentan a la Jeune-Amélie (novela)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Grupo de funcionarios contrapuesto a la tripulación en el relato.",
+        "characterRange": [
+          465000,
+          467500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "mentoria-jacopo",
+        "name": "Aprendizaje náutico de Jacopo con Edmond",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Edmond transmite a Jacopo conocimientos de navegación y lo anima a considerar la posibilidad de ascender.",
+        "characterRange": [
+          467000,
+          469000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "red-contrabandistas-livorno",
+        "name": "Red de contrabandistas de Livorno (novela)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Marineros que se coordinan para operaciones comerciales ilícitas; no representa una organización histórica verificada.",
+        "characterRange": [
+          469000,
+          472262
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "taberna-oglio",
+        "name": "Taberna de la calle del Oglio en Livorno (novela)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Lugar de reunión de los contrabandistas en la narración.",
+        "characterRange": [
+          469000,
+          472262
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "acuerdo-montecristo",
+        "name": "Acuerdo narrativo para reunirse en Montecristo",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Los participantes eligen la isla para una operación ilícita; Edmond advierte una oportunidad de acercarse al lugar del tesoro. Capítulo 23 · La isla de Monte-Cristo · La reunión prevista se realiza en la ficción.",
+        "characterRange": [
+          470000,
+          472262
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 23,
+            "characterRange": [
+              472262,
+              480000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La reunión prevista se realiza en la ficción."
+          }
+        ]
+      },
+      {
+        "id": "pangloss",
+        "name": "Doctor Pangloss (personaje de Cándido)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Referencia literaria a la sátira de Voltaire, perteneciente a otra obra; no confundir con personajes de Dumas.",
+        "characterRange": [
+          466500,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "tiziano",
+        "name": "Tiziano (Titien en la edición)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 22",
+        "note": "Capítulo 22 · Los contrabandistas · El narrador compara el aspecto de Edmond con cabezas pintadas por Tiziano.",
+        "characterRange": [
+          457500,
+          459200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "paoli",
+        "name": "Pasquale Paoli",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 22",
+        "note": "Capítulo 22 · Los contrabandistas · Referente histórico corso cuya biografía se resume en nota editorial 68.",
+        "characterRange": [
+          462000,
+          464200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gorgona",
+        "name": "Isla de Gorgona",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 22",
+        "note": "Capítulo 22 · Los contrabandistas · Isla mencionada en el viaje narrativo.",
+        "characterRange": [
+          462000,
+          464200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "aleria",
+        "name": "Aléria (Córcega)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 22",
+        "note": "Capítulo 22 · Los contrabandistas · Referente geográfico del viaje, sin registrar logística operativa.",
+        "characterRange": [
+          463900,
+          465300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jerez",
+        "name": "Jerez de la Frontera",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 22",
+        "note": "Capítulo 22 · Los contrabandistas · Topónimo asociado a productos citados; no acredita una operación comercial histórica.",
+        "characterRange": [
+          465000,
+          466300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "malaga",
+        "name": "Málaga",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 22",
+        "note": "Capítulo 22 · Los contrabandistas · Topónimo asociado a productos citados.",
+        "characterRange": [
+          465000,
+          466300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ducado-lucca",
+        "name": "Ducado de Lucca (Lucques en la edición)",
+        "kind": "Estado",
+        "subtitle": "Referente citado en F83 · capítulo 22",
+        "note": "Capítulo 22 · Los contrabandistas · Referente político citado como destino narrativo.",
+        "characterRange": [
+          465000,
+          466300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "voltaire",
+        "name": "Voltaire",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 22",
+        "note": "Capítulo 22 · Los contrabandistas · La nota 70 identifica al autor de Cándido.",
+        "characterRange": [
+          466500,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "candido-voltaire",
+        "name": "Cándido, de Voltaire",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 22",
+        "note": "Capítulo 22 · Los contrabandistas · Obra a la que remite la referencia a Pangloss.",
+        "characterRange": [
+          466500,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "mercurio-mitologia",
+        "name": "Mercurio (mitología romana)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado en F83 · capítulo 22",
+        "note": "Capítulo 22 · Los contrabandistas · Alusión mitológica del narrador en torno a comercio y robo.",
+        "characterRange": [
+          470000,
+          472262
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "llegada-dantes-montecristo",
+        "name": "Llegada de Edmond a la isla de Montecristo (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La tripulación llega a la isla; Edmond permanece allí al final del capítulo.",
+        "characterRange": [
+          472262,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "indicios-rocas-montecristo",
+        "name": "Indicios materiales observados por Edmond en Montecristo (novela)",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · El personaje interpreta marcas como posible evidencia de una intervención humana; no se acredita su origen ni se detalla su localización.",
+        "characterRange": [
+          481500,
+          484400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "busqueda-tesoro-montecristo",
+        "name": "Inicio de la búsqueda del tesoro por Edmond en Montecristo",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Edmond intenta contrastar las referencias del documento; el tesoro todavía no se encuentra en este capítulo.",
+        "characterRange": [
+          477000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "aparente-caida-dantes",
+        "name": "Aparente caída de Edmond en la isla (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Los marineros creen que se ha lesionado; al quedar solo actúa con agilidad, lo que cuestiona la apariencia.",
+        "characterRange": [
+          484000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "alibaba",
+        "name": "Alí Babá (personaje del cuento tradicional)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Alusión literaria a otra tradición narrativa, separada del universo de Dumas.",
+        "characterRange": [
+          472500,
+          474200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "oferta-jacopo-cuidado",
+        "name": "Ofrecimiento de Jacopo de quedarse a cuidar a Edmond",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Jacopo está dispuesto a renunciar a sus ganancias para permanecer con él; Edmond rechaza el ofrecimiento.",
+        "characterRange": [
+          487000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "mareciana",
+        "name": "Mareciana (topónimo de la edición, Elba)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 23",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Referencia geográfica del viaje, identificación precisa pendiente.",
+        "characterRange": [
+          475000,
+          477200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "lucio-junio-bruto",
+        "name": "Lucio Junio Bruto",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 23",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Referente de una comparación; nota 72 remite a la tradición transmitida por Livio.",
+        "characterRange": [
+          477000,
+          479500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tarquinio-referencia",
+        "name": "Tarquinio (referencia a sus hijos en nota 72)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 23",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Referente de la historia del oráculo; la nota no da identificación nominal completa.",
+        "characterRange": [
+          478000,
+          479500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "oraculo-delfos",
+        "name": "Oráculo de Delfos (referente citado en nota 72)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 23",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La nota reproduce una tradición literaria relativa a Bruto y la sucesión del poder.",
+        "characterRange": [
+          478000,
+          479500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "pelion",
+        "name": "Monte Pelión (referencia mitológica y geográfica)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 23",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Comparación literaria con las rocas de Montecristo.",
+        "characterRange": [
+          477000,
+          478300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "montepulciano",
+        "name": "Montepulciano",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 23",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Referencia geográfica asociada a un vino mencionado en la comida narrativa.",
+        "characterRange": [
+          479000,
+          481300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "niza",
+        "name": "Niza",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 23",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Referencia geográfica de la actividad de la tripulación; no se reproducen detalles operativos.",
+        "characterRange": [
+          485000,
+          487500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "frejus",
+        "name": "Fréjus",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 23",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Referencia geográfica citada junto a Niza.",
+        "characterRange": [
+          485000,
+          487500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
       }
     ],
     "canonicalDriveReview": {
@@ -6879,6 +8239,46 @@
           "readAt": "2026-12-14",
           "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
           "findings": "Capítulo 18 · El tesoro completo. Relato de los Spada y los Borgia, documento parcialmente quemado, reconstrucción conjetural, búsqueda patrimonial, estimación del tesoro, legitimidad de la herencia y vínculo filial elegido."
+        },
+        {
+          "start": 395230,
+          "end": 417281,
+          "sha256": "2a51cf6dadb5e5cb2b7f874622e1de455251bd56333a72913ecfc2a1b0adda70",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 19 · El tercer acceso completo. El conocimiento como patrimonio, incertidumbre sobre la permanencia del tesoro, última enfermedad y muerte de Faria, trato institucional y verificación de la muerte."
+        },
+        {
+          "start": 417281,
+          "end": 428173,
+          "sha256": "0aca10f057caf7ddbb55417f9dc4a846621bf39b1c7020a7c9bc5f50b0687d91",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 20 · El cementerio del castillo de If completo. Duelo, transformación de la desesperación en voluntad de vivir, decisión arriesgada y evasión de Edmond; expectativas y realidad."
+        },
+        {
+          "start": 428173,
+          "end": 454999,
+          "sha256": "fc2f86501027151f54139b111b0725015426404d12308e6ee1e1119ea1c2fae7",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 21 · La isla de Tiboulen completo. Supervivencia, naufragio observado, rescate por Jacopo, incorporación a una tripulación, competencia profesional, identidad declarada y datación narrativa del fin del cautiverio."
+        },
+        {
+          "start": 454999,
+          "end": 472262,
+          "sha256": "c7a3183216a65dd9f662831a568d1c76f059188bbc63d104a689c147e0a65a56",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 22 · Los contrabandistas completo. Identificación de la Jeune-Amélie, transformación de identidad, comercio ilícito, remuneración, amistad de Jacopo, aprendizaje y espera estratégica."
+        },
+        {
+          "start": 472262,
+          "end": 490150,
+          "sha256": "107e8e053f55514c4219b6738b174bc6ca661e92b62717b619f19b8cd4063865",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 23 · La isla de Monte-Cristo completo. Llegada a Montecristo, liderazgo informal, incertidumbre y expectativas de riqueza, indicios materiales, solidaridad de la tripulación, identificación de Baldi y permanencia de Edmond en la isla."
         }
       ]
     },
@@ -12576,7 +13976,7 @@
         "b": "abate-anonimo",
         "type": "Ficción · Alianza y compañía",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 15 · El número 34 y el número 27 · Ofrece amistad o afecto filial y propone compartir su suerte. Capítulo 17 · El calabozo del abate · La relación se transforma en mentoría, amistad y compromiso filial. Capítulo 18 · El tesoro · Lo reconoce como hijo de su prisión, no como hijo biológico.",
+        "note": "Capítulo 15 · El número 34 y el número 27 · Ofrece amistad o afecto filial y propone compartir su suerte. Capítulo 17 · El calabozo del abate · La relación se transforma en mentoría, amistad y compromiso filial. Capítulo 18 · El tesoro · Lo reconoce como hijo de su prisión, no como hijo biológico. Capítulo 19 · El tercer acceso · Edmond reconoce el conocimiento y la compañía como su verdadera fortuna.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
@@ -12603,6 +14003,16 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Lo reconoce como hijo de su prisión, no como hijo biológico.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 19,
+            "characterRange": [
+              398100,
+              401400
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond reconoce el conocimiento y la compañía como su verdadera fortuna.",
             "claimStatus": "relacion_narrativa"
           }
         ]
@@ -14088,6 +15498,1276 @@
         "characterRange": [
           372500,
           374300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "plano-montecristo-dantes",
+        "type": "Ficción · Autoría narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Elabora una representación de la isla para Faria.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          395500,
+          397300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "plano-montecristo-dantes",
+        "b": "monte-cristo",
+        "type": "Ficción · Representación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Se refiere a la isla de Montecristo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          395500,
+          397300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reparacion-castillo-if",
+        "b": "castillo-if",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Las obras se sitúan en la fortaleza de la novela.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          397000,
+          398300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "tercer-acceso-faria",
+        "type": "Ficción · Paciente narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Sufre la crisis final.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          401200,
+          410500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "tercer-acceso-faria",
+        "type": "Ficción · Acompañamiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Permanece con su maestro e intenta ayudarle.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          401200,
+          410500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tercer-acceso-faria",
+        "b": "muerte-faria",
+        "type": "Ficción · Desenlace narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · La última crisis termina con el fallecimiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          405500,
+          410500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "abate-anonimo",
+        "b": "muerte-faria",
+        "type": "Ficción · Fallecido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · La muerte se narra y se confirma por las autoridades del castillo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          405500,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "muerte-faria",
+        "type": "Ficción · Testigo y duelo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Asiste a la muerte y escucha la reacción institucional.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          405500,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "medico-castillo-if",
+        "b": "muerte-faria",
+        "type": "Ficción · Certificación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · El médico declara muerto al abate.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          410000,
+          416800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gobernador-if-sucesor",
+        "b": "muerte-faria",
+        "type": "Ficción · Responsabilidad institucional",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Dispone la comprobación y el tratamiento del cadáver.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          410000,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carcelero-faria",
+        "b": "abate-anonimo",
+        "type": "Ficción · Custodia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Recuerda la convivencia y el comportamiento del preso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          410000,
+          416500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carcelero-faria",
+        "b": "muerte-faria",
+        "type": "Ficción · Aviso",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Da aviso del fallecimiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          410000,
+          412100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sudario-faria",
+        "b": "muerte-faria",
+        "type": "Ficción · Tratamiento funerario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Se utiliza en el tratamiento del cuerpo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          410000,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "capellan-castillo-if",
+        "b": "hyeres",
+        "type": "Ficción · Ausencia declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · Según el gobernador, había recibido permiso para ir allí.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          415700,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gobernador-if-sucesor",
+        "b": "capellan-castillo-if",
+        "type": "Ficción · Permiso atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 19 · El tercer acceso · El gobernador afirma haber autorizado la ausencia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          415700,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "duelo-dantes-faria",
+        "type": "Ficción · Experiencia narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · El personaje experimenta la pérdida de su único compañero.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          417281,
+          420281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duelo-dantes-faria",
+        "b": "muerte-faria",
+        "type": "Ficción · Origen narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · La pérdida del abate origina el duelo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          417281,
+          420281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duelo-dantes-faria",
+        "b": "evasion-dantes-if",
+        "type": "Ficción · Transición narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · La decisión de seguir viviendo precede a la tentativa de recuperar la libertad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          418500,
+          421000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "evasion-dantes-if",
+        "type": "Ficción · Protagonista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · Se expone a un grave peligro para escapar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          419200,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "evasion-dantes-if",
+        "b": "castillo-if",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · La salida tiene lugar en el castillo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          419200,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "enterradores-castillo-if",
+        "b": "evasion-dantes-if",
+        "type": "Ficción · Participación involuntaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · Intervienen en el traslado sin conocer la verdadera situación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          423000,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "enterradores-castillo-if",
+        "b": "cementerio-maritimo-if",
+        "type": "Ficción · Servicio narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · El episodio revela el destino funerario.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          426000,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cementerio-maritimo-if",
+        "b": "mediterraneo",
+        "type": "Ficción · Localización narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · La novela identifica el cementerio con el mar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          426000,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "evasion-dantes-if",
+        "b": "cementerio-maritimo-if",
+        "type": "Ficción · Desenlace del capítulo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · El destino final del traslado no coincide con lo anticipado por Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          426000,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "evasion-dantes-if",
+        "b": "mistral",
+        "type": "Ficción · Condición ambiental narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 20 · El cementerio del castillo de If · La escena se desarrolla en condiciones marítimas adversas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          424000,
+          427500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "evasion-dantes-if",
+        "b": "tiboulen",
+        "type": "Ficción · Destino narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Edmond llega a la isla.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          430000,
+          435500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "naufragio-pesquero",
+        "type": "Ficción · Testigo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Presencia el naufragio sin poder auxiliar eficazmente a los ocupantes.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          435000,
+          438000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "naufragio-pesquero",
+        "b": "pesquero-naufragado",
+        "type": "Ficción · Embarcación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · El episodio afecta al pesquero sin nombre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          435000,
+          438000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "naufragio-pesquero",
+        "b": "cabo-croisille",
+        "type": "Ficción · Referencia geográfica narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · El narrador sitúa el episodio en su entorno.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          435000,
+          437500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "rescate-dantes",
+        "type": "Ficción · Rescatado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Recibe auxilio en el mar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          439000,
+          447600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacopo",
+        "b": "rescate-dantes",
+        "type": "Ficción · Rescatador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Jacopo se identifica como el marinero que lo saca del agua.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          443000,
+          447600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tripulacion-jeune-amelie",
+        "b": "rescate-dantes",
+        "type": "Ficción · Auxilio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Participa en el rescate y la atención al recién llegado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          443000,
+          447600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jeune-amelie",
+        "b": "rescate-dantes",
+        "type": "Ficción · Embarcación rescatadora",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Es el barco que presta auxilio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          439000,
+          447600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "patron-jeune-amelie",
+        "b": "jeune-amelie",
+        "type": "Ficción · Mando",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Es el patrón de la tartana.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          445000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "patron-jeune-amelie",
+        "b": "tripulacion-jeune-amelie",
+        "type": "Ficción · Mando",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Dirige a los marineros.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          445000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacopo",
+        "b": "tripulacion-jeune-amelie",
+        "type": "Ficción · Miembro",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Forma parte de la tripulación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          443000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "jacopo",
+        "type": "Ficción · Gratitud y ayuda",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Edmond agradece el rescate y recibe ayuda material. Capítulo 22 · Los contrabandistas · Lo auxilia y rechaza el pago por sus cuidados.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          446000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 22,
+            "characterRange": [
+              466000,
+              469100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Lo auxilia y rechaza el pago por sus cuidados.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "patron-jeune-amelie",
+        "type": "Ficción · Contratación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Se incorpora al barco tras acreditar su competencia. Capítulo 23 · La isla de Monte-Cristo · El patrón llega a considerarlo un posible sucesor.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          448000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 23,
+            "characterRange": [
+              474000,
+              476000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El patrón llega a considerarlo un posible sucesor.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "identidad-maltes-dantes",
+        "type": "Ficción · Identidad declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Se presenta como marinero maltés.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          446000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-maltes-dantes",
+        "b": "malta",
+        "type": "Ficción · Origen declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · La nacionalidad forma parte de su relato verbal.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          446000,
+          449300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "identidad-maltes-dantes",
+        "b": "virgen-piedigrotta",
+        "type": "Ficción · Referencia declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · La advocación aparece en el relato verbal de Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          447000,
+          449300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "prueba-nautica-dantes",
+        "type": "Ficción · Competencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Demuestra conocimientos marítimos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          448000,
+          452300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "patron-jeune-amelie",
+        "b": "prueba-nautica-dantes",
+        "type": "Ficción · Evaluador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Juzga el desempeño del recién llegado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          448000,
+          452300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jeune-amelie",
+        "b": "livorno",
+        "type": "Ficción · Destino declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · La tripulación se dirige a Livorno.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          448000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "fin-cautiverio-dantes",
+        "type": "Ficción · Protagonista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Conoce cuánto tiempo ha pasado desde su arresto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          452000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacopo",
+        "b": "fin-cautiverio-dantes",
+        "type": "Ficción · Fecha comunicada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · Le indica que es 28 de febrero de 1829.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          452000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "fin-cautiverio-dantes",
+        "b": "evasion-dantes-if",
+        "type": "Ficción · Cronología narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 21 · La isla de Tiboulen · La fecha cierra el episodio de cautiverio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          452000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "barbero-livorno",
+        "type": "Ficción · Encuentro",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Acude a su establecimiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          457500,
+          460800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "transformacion-dantes-livorno",
+        "type": "Ficción · Protagonista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Observa los cambios de su rostro y de su identidad percibida.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          457500,
+          461300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "transformacion-dantes-livorno",
+        "b": "livorno",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Tiene lugar en Livorno.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          457500,
+          461300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "contrato-jeune-amelie",
+        "type": "Ficción · Trabajador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Acepta un acuerdo de duración limitada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          460000,
+          462000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "patron-jeune-amelie",
+        "b": "contrato-jeune-amelie",
+        "type": "Ficción · Contratante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Le propone incorporarse y adelanta ganancias.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          460000,
+          462000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "contrato-jeune-amelie",
+        "b": "jeune-amelie",
+        "type": "Ficción · Objeto contractual",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · El acuerdo se refiere al trabajo a bordo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          460000,
+          462000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tripulacion-jeune-amelie",
+        "b": "expediciones-contrabando",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · La tripulación participa en operaciones ilícitas según el narrador.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          461000,
+          469800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "expediciones-contrabando",
+        "b": "jeune-amelie",
+        "type": "Ficción · Embarcación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Se desarrollan a bordo de la tartana.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          461000,
+          469800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "expediciones-contrabando",
+        "type": "Ficción · Participación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · El personaje trabaja con la tripulación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          461000,
+          469800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "expediciones-contrabando",
+        "b": "enfrentamiento-aduaneros",
+        "type": "Ficción · Consecuencia narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Una operación desemboca en un enfrentamiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          465000,
+          467500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "aduaneros-novela",
+        "b": "enfrentamiento-aduaneros",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Intervienen funcionarios de aduanas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          465000,
+          467500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "enfrentamiento-aduaneros",
+        "type": "Ficción · Herido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Edmond resulta herido y observa las consecuencias de la violencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          465000,
+          467500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "mentoria-jacopo",
+        "type": "Ficción · Formador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Comparte los conocimientos que posee.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          467000,
+          469000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacopo",
+        "b": "mentoria-jacopo",
+        "type": "Ficción · Aprendiz",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Recibe formación e incentivo para desarrollar su carrera.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          467000,
+          469000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacopo",
+        "b": "corcega",
+        "type": "Ficción · Origen narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · El narrador indica que es corso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          467000,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "candido-voltaire",
+        "b": "voltaire",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · La nota atribuye la obra a Voltaire.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          466500,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "candido-voltaire",
+        "b": "pangloss",
+        "type": "Ficción · Personaje de la obra",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · La nota identifica a Pangloss como personaje de la sátira.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          466500,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "red-contrabandistas-livorno",
+        "b": "taberna-oglio",
+        "type": "Ficción · Reunión narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Se reúne en ese establecimiento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          469000,
+          472262
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "taberna-oglio",
+        "b": "livorno",
+        "type": "Ficción · Localización narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Se encuentra en Livorno según el narrador.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          469000,
+          472262
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "red-contrabandistas-livorno",
+        "b": "acuerdo-montecristo",
+        "type": "Ficción · Acuerdo narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Los participantes deciden una reunión en la isla.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          470000,
+          472262
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "patron-jeune-amelie",
+        "b": "acuerdo-montecristo",
+        "type": "Ficción · Propuesta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · El patrón propone la isla.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          470000,
+          472262
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "acuerdo-montecristo",
+        "b": "monte-cristo",
+        "type": "Ficción · Lugar escogido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · La isla se convierte en destino del episodio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          470000,
+          472262
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "acuerdo-montecristo",
+        "type": "Ficción · Interés narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 22 · Los contrabandistas · Percibe la posibilidad de acercarse al lugar mencionado por Faria.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          470000,
+          472262
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "llegada-dantes-montecristo",
+        "type": "Ficción · Protagonista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Llega a la isla y permanece allí.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          472262,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jeune-amelie",
+        "b": "llegada-dantes-montecristo",
+        "type": "Ficción · Embarcación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La tartana lleva a Edmond a Montecristo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          472262,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "llegada-dantes-montecristo",
+        "b": "monte-cristo",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La isla es el lugar de la llegada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          472262,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "acuerdo-montecristo",
+        "b": "llegada-dantes-montecristo",
+        "type": "Ficción · Consecuencia narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La reunión acordada permite su llegada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          472262,
+          480000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "busqueda-tesoro-montecristo",
+        "type": "Ficción · Investigador narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Examina la evidencia disponible buscando corroborar el relato de Faria.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          477000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "busqueda-tesoro-montecristo",
+        "b": "tesoro-faria",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La búsqueda se dirige a la fortuna supuestamente legada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          477000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "busqueda-tesoro-montecristo",
+        "b": "indicios-rocas-montecristo",
+        "type": "Ficción · Evidencia interpretada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Edmond interpreta marcas como posibles indicios, sin verificación de su origen.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          481500,
+          484400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "busqueda-tesoro-montecristo",
+        "b": "testamento-reconstruido-spada",
+        "type": "Ficción · Referencia documental",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · El documento orienta sus hipótesis dentro de la ficción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          472262,
+          484400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "aparente-caida-dantes",
+        "type": "Ficción · Protagonista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La escena presenta una caída aparente y después movilidad normal.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          484000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tripulacion-jeune-amelie",
+        "b": "aparente-caida-dantes",
+        "type": "Ficción · Auxilio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Acuden a ayudarle.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          484000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "patron-jeune-amelie",
+        "b": "aparente-caida-dantes",
+        "type": "Ficción · Decisión de cuidado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · El patrón está dispuesto a alterar sus planes para asistirlo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          484000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacopo",
+        "b": "oferta-jacopo-cuidado",
+        "type": "Ficción · Oferente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Ofrece quedarse y asumir el coste de renunciar a ganancias.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          487000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "oferta-jacopo-cuidado",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Rechaza la oferta aunque reconoce su generosidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          487000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-jacopo-cuidado",
+        "b": "aparente-caida-dantes",
+        "type": "Ficción · Motivo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Jacopo cree que necesita cuidados.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          487000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "tripulacion-jeune-amelie",
+        "type": "Ficción · Liderazgo informal",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La tripulación reconoce su competencia y acepta sus órdenes.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          474000,
+          476000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lucio-junio-bruto",
+        "b": "oraculo-delfos",
+        "type": "Ficción · Referencia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La nota remite al relato tradicional del oráculo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          478000,
+          479500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lucio-junio-bruto",
+        "b": "tito-livio",
+        "type": "Ficción · Referencia historiográfica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La nota cita el relato de Livio.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          477000,
+          479500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lucio-junio-bruto",
+        "b": "tarquinio-referencia",
+        "type": "Ficción · Contexto narrado en nota",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · Se menciona a los hijos de Tarquinio en el mismo relato tradicional.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          478000,
+          479500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alibaba",
+        "b": "busqueda-tesoro-montecristo",
+        "type": "Ficción · Analogía literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 23 · La isla de Monte-Cristo · La imaginación del personaje recurre al cuento de Alí Babá.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          472500,
+          490150
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
       }

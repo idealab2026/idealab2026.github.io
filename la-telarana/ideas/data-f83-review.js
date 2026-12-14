@@ -15264,3 +15264,3174 @@ progress.batches.push(...[
   }
 ]);progress.lastRead="2026-12-14";
 })();
+
+/* F83 capítulos 19–23: revisión canónica individual. */
+(function(){
+"use strict";
+const graph=window.IDEALAB_IDEAS_GRAPH;
+const progress=graph.sourceProgress["libro-conde-montecristo"];
+if(!progress||progress.sha256!=="68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"||progress.batches.at(-1).end!==395230)throw Error("F83: cursor previo no reconciliado");
+const nodes=[
+  {
+    "id": "idea-f83-conocimiento-capital-inalienable",
+    "title": "El conocimiento constituye una riqueza que no se reduce a la propiedad material",
+    "statement": "Edmond considera que la formación y el vínculo con Faria valen más que un tesoro incierto y representan capacidades que el poder no puede simplemente confiscar. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 19 · El tercer acceso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué parte del capital humano conserva su valor cuando se pierden recursos materiales?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          398100,
+          400000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond considera que la formación y el vínculo con Faria valen más que un tesoro incierto y representan capacidades que el poder no puede simplemente confiscar.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riqueza-medios-fines",
+    "title": "La riqueza amplía la capacidad de actuar, pero no determina la finalidad moral",
+    "statement": "Faria piensa en los beneficios que una fortuna permitiría aportar a los amigos; Edmond piensa también en el poder que daría sobre los enemigos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 19 · El tercer acceso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir capacidad instrumental y finalidad ética de la riqueza?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          395230,
+          396500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Faria piensa en los beneficios que una fortuna permitiría aportar a los amigos; Edmond piensa también en el poder que daría sobre los enemigos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-persistencia-evidencia-tiempo",
+    "title": "La existencia pasada de un bien no demuestra su permanencia en el presente",
+    "statement": "Edmond distingue la posible existencia original del tesoro de la hipótesis de que siga allí tras varios siglos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 19 · El tercer acceso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué pruebas de continuidad y conservación serían necesarias para inferir la existencia actual?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          396300,
+          397300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond distingue la posible existencia original del tesoro de la hipótesis de que siga allí tras varios siglos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-redundancia-conocimiento",
+    "title": "La preservación de conocimiento crítico requiere redundancia y continuidad",
+    "statement": "Faria intenta asegurar la continuidad del contenido del documento mediante la memoria de Edmond; la destrucción de una copia implica también un coste de trazabilidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Información e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 19 · El tercer acceso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo equilibrar redundancia, confidencialidad, fiabilidad de la memoria y conservación documental?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          399000,
+          401200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Faria intenta asegurar la continuidad del contenido del documento mediante la memoria de Edmond; la destrucción de una copia implica también un coste de trazabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-virtud-eleccion",
+    "title": "El valor moral de una acción puede depender de que existan alternativas reales",
+    "statement": "Edmond observa que la imposibilidad material de escapar le priva incluso de elegir libremente cumplir su promesa de permanecer con Faria. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 19 · El tercer acceso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencia hay entre una conducta voluntaria y el mismo resultado impuesto por las circunstancias?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          397200,
+          398500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond observa que la imposibilidad material de escapar le priva incluso de elegir libremente cumplir su promesa de permanecer con Faria.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-altruismo-final-vida",
+    "title": "El cuidado puede prolongarse como preocupación por el futuro de otra persona",
+    "statement": "Faria centra sus esperanzas en la vida futura de Edmond y en transmitirle su legado. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 19 · El tercer acceso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se distingue el cuidado genuino de la proyección de deseos propios?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          399500,
+          407300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Faria centra sus esperanzas en la vida futura de Edmond y en transmitirle su legado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-responsabilidad-protocolo",
+    "title": "El cumplimiento de formalidades puede responder a la autoprotección del responsable",
+    "statement": "El gobernador insiste en las formalidades de comprobación de la muerte para cubrir su responsabilidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 19 · El tercer acceso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo los procedimientos protegen derechos y cuándo se convierten en defensa burocrática?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          412500,
+          415000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El gobernador insiste en las formalidades de comprobación de la muerte para cubrir su responsabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-empatia-proximidad",
+    "title": "La proximidad afectiva modifica la percepción de una pérdida",
+    "statement": "Edmond experimenta dolor ante la indiferencia y las burlas de los funcionarios, que no compartían su relación con Faria. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 19 · El tercer acceso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué permite mantener el respeto debido a personas con las que no existe un vínculo afectivo?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          410000,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond experimenta dolor ante la indiferencia y las burlas de los funcionarios, que no compartían su relación con Faria.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-apariencia-conducta-privada",
+    "title": "La conducta visible no revela necesariamente las capacidades ni las intenciones privadas",
+    "statement": "El carcelero describe a Faria como inofensivo y supone que nunca habría intentado salir, mientras el lector conoce una historia diferente. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 19 · El tercer acceso",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué límites tiene inferir conductas no observadas a partir de un comportamiento habitual?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          412000,
+          416500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El carcelero describe a Faria como inofensivo y supone que nunca habría intentado salir, mientras el lector conoce una historia diferente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-duelo-sentido",
+    "title": "La pérdida de un vínculo significativo puede alterar el sentido vital y las motivaciones",
+    "statement": "Tras la muerte de Faria, Edmond vuelve a experimentar soledad intensa y posteriormente expresa deseo de recuperar la libertad. Es una representación literaria, no una pauta clínica. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 20 · El cementerio del castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué papel desempeñan los vínculos, el apoyo y las nuevas fuentes de sentido durante el duelo?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          417281,
+          420281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Tras la muerte de Faria, Edmond vuelve a experimentar soledad intensa y posteriormente expresa deseo de recuperar la libertad. Es una representación literaria, no una pauta clínica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-sufrimiento-no-finalidad",
+    "title": "El sufrimiento pasado no obliga a asumir riesgos futuros",
+    "statement": "Edmond invoca los años padecidos para defender su decisión de seguir viviendo; el argumento invita a distinguir sentido personal, costes hundidos y evaluación de alternativas actuales. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 20 · El cementerio del castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo evitar que el pasado determine por sí solo las decisiones presentes?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          418500,
+          420281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond invoca los años padecidos para defender su decisión de seguir viviendo; el argumento invita a distinguir sentido personal, costes hundidos y evaluación de alternativas actuales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riesgo-desesperacion",
+    "title": "La falta de alternativas percibidas puede modificar la tolerancia al riesgo",
+    "statement": "Edmond considera una opción de enorme incertidumbre al percibir que las vías ordinarias están cerradas; no se detallan métodos ni se recomienda imitar su conducta. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 20 · El cementerio del castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué relación existe entre alternativas percibidas, desesperación y valoración de riesgo?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          419200,
+          423200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond considera una opción de enorme incertidumbre al percibir que las vías ordinarias están cerradas; no se detallan métodos ni se recomienda imitar su conducta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-supuesto-operativo-erroneo",
+    "title": "Un plan puede fracasar cuando un supuesto básico sobre el entorno es falso",
+    "statement": "Edmond anticipa un destino funerario distinto del que finalmente encuentra. El caso muestra el coste de basar decisiones en información no comprobada. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 20 · El cementerio del castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué supuestos críticos deben validarse y qué contingencias siguen abiertas?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          420281,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond anticipa un destino funerario distinto del que finalmente encuentra. El caso muestra el coste de basar decisiones en información no comprobada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-rutina-deteccion",
+    "title": "Una rutina repetida puede reducir la atención a señales de cambio",
+    "statement": "La narración muestra que los hábitos previos condicionan las expectativas de los encargados de la prisión. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 20 · El cementerio del castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo diseñar verificaciones proporcionadas que no dependan exclusivamente de la familiaridad?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          421500,
+          423500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La narración muestra que los hábitos previos condicionan las expectativas de los encargados de la prisión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-proposito-justicia-venganza",
+    "title": "Recuperar un propósito no vuelve moralmente legítimo cualquier objetivo",
+    "statement": "Edmond combina el deseo de vivir, agradecer a amigos y castigar a adversarios. La recuperación de agencia no valida la venganza. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 20 · El cementerio del castillo de If",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo orientar un propósito de recuperación hacia justicia y reparación sin justificar daño?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          418500,
+          420281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond combina el deseo de vivir, agradecer a amigos y castigar a adversarios. La recuperación de agencia no valida la venganza.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-competencia-conservada",
+    "title": "Una competencia adquirida previamente puede conservar valor tras una interrupción",
+    "statement": "Edmond comprueba dentro del relato que mantiene capacidades marítimas tras el cautiverio, recordando la importancia de conservarlas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 21 · La isla de Tiboulen",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué distingue capacidades retenidas, deterioro y readaptación después de una interrupción?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          431000,
+          434000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond comprueba dentro del relato que mantiene capacidades marítimas tras el cautiverio, recordando la importancia de conservarlas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-miedo-percepcion-amenazas",
+    "title": "El miedo intenso puede sesgar la percepción hacia amenazas no confirmadas",
+    "statement": "Edmond interpreta elementos ambiguos del entorno como posibles señales de persecución. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 21 · La isla de Tiboulen",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencias permiten diferenciar señales reales de amenaza y expectativas inducidas por miedo?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          431000,
+          434000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond interpreta elementos ambiguos del entorno como posibles señales de persecución.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-recursos-fisicos-decision",
+    "title": "La evaluación de alternativas cambia cuando disminuyen los recursos físicos disponibles",
+    "statement": "El personaje experimenta agotamiento y modifica su evaluación de opciones de auxilio; no se extraen recomendaciones de supervivencia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 21 · La isla de Tiboulen",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo incorporar fatiga, límites físicos y necesidad de ayuda en decisiones bajo presión?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          438000,
+          446200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El personaje experimenta agotamiento y modifica su evaluación de opciones de auxilio; no se extraen recomendaciones de supervivencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-auxilio-prejuicio-apariencia",
+    "title": "La apariencia puede generar prejuicios que obstaculicen una decisión de ayuda",
+    "statement": "Jacopo admite haber dudado por el aspecto de Edmond, pero finalmente lo auxilia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Sociedad",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 21 · La isla de Tiboulen",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo evitar que una impresión superficial sustituya la evaluación de una necesidad de ayuda?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          446000,
+          449300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Jacopo admite haber dudado por el aspecto de Edmond, pero finalmente lo auxilia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-identidad-declarada-verificada",
+    "title": "Una identidad declarada no equivale a una identidad acreditada",
+    "statement": "Edmond adopta una identidad verbal falsa en el relato; la narración distingue la afirmación de su verdadera biografía. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 21 · La isla de Tiboulen",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia independiente permite validar una identidad sin confundir coherencia narrativa con verificación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          446000,
+          449300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond adopta una identidad verbal falsa en el relato; la narración distingue la afirmación de su verdadera biografía.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-competencia-demostrada",
+    "title": "Una prueba de desempeño puede aportar evidencia superior a una promesa de capacidad",
+    "statement": "El patrón deja de depender exclusivamente de las afirmaciones de Edmond cuando observa su competencia marítima. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 21 · La isla de Tiboulen",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué pruebas de desempeño son relevantes para una decisión de contratación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          448000,
+          452300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El patrón deja de depender exclusivamente de las afirmaciones de Edmond cuando observa su competencia marítima.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-equidad-merito-salarial",
+    "title": "La igualdad de remuneración y la retribución según competencia pueden entrar en tensión",
+    "statement": "Edmond propone cobrar lo mismo que sus compañeros, mientras Jacopo sostiene que su mayor competencia merece otra valoración. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 21 · La isla de Tiboulen",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo equilibrar igualdad, aportación marginal y negociación contractual?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          450000,
+          452300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond propone cobrar lo mismo que sus compañeros, mientras Jacopo sostiene que su mayor competencia merece otra valoración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-interes-utilidad-confianza",
+    "title": "La utilidad esperada de una persona puede influir en la disposición a investigar dudas sobre ella",
+    "statement": "El patrón valora positivamente la incorporación de Edmond aun cuando contempla la posibilidad de una identidad diferente. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 21 · La isla de Tiboulen",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo separar utilidad profesional, credibilidad y diligencia debida?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          452000,
+          453500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El patrón valora positivamente la incorporación de Edmond aun cuando contempla la posibilidad de una identidad diferente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-tiempo-identidad-biografica",
+    "title": "La pérdida de referencias temporales puede alterar la continuidad biográfica",
+    "statement": "Edmond necesita conocer la fecha y confronta los catorce años de vida transcurridos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 21 · La isla de Tiboulen",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo afecta el acceso a referencias temporales a la reconstrucción de una historia personal?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          452000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond necesita conocer la fecha y confronta los catorce años de vida transcurridos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-identidad-transformada",
+    "title": "Los cambios prolongados pueden alterar el reconocimiento de la propia identidad",
+    "statement": "Edmond compara su aspecto, su memoria y su carácter actual con la imagen que conservaba de su juventud. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se reconcilian continuidad biográfica y cambios físicos, emocionales o sociales?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          457500,
+          461300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond compara su aspecto, su memoria y su carácter actual con la imagen que conservaba de su juventud.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-ignorancia-deliberada",
+    "title": "Un incentivo puede favorecer la ignorancia deliberada de información inconveniente",
+    "statement": "El narrador plantea que el patrón podría preferir desconocer aspectos del origen de un tripulante útil. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia permite distinguir falta de información, negligencia e ignorancia deliberada?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          455000,
+          458000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador plantea que el patrón podría preferir desconocer aspectos del origen de un tripulante útil.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-comunicacion-linguistica-costes",
+    "title": "El conocimiento de idiomas puede reducir barreras y costes de intermediación",
+    "statement": "El narrador atribuye al patrón una competencia lingüística que facilita la comunicación directa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué costes, errores y dependencias se reducen cuando existe competencia lingüística compartida?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          455000,
+          456300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador atribuye al patrón una competencia lingüística que facilita la comunicación directa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-tolerancia-dolor-moral",
+    "title": "Resistir el dolor físico no equivale a desarrollar fortaleza moral",
+    "statement": "Edmond interpreta su reacción ante una herida como señal de transformación, mientras el narrador observa su creciente indiferencia ante el sufrimiento ajeno. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir tolerancia física, regulación emocional y responsabilidad moral?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          465000,
+          467500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond interpreta su reacción ante una herida como señal de transformación, mientras el narrador observa su creciente indiferencia ante el sufrimiento ajeno.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-ayuda-no-transaccion",
+    "title": "La ayuda desinteresada no tiene por qué convertirse en una transacción económica",
+    "statement": "Jacopo rechaza el pago que Edmond le ofrece por haberlo cuidado. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué motivaciones y obligaciones distinguen reciprocidad, amistad y relación mercantil?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          466000,
+          468400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Jacopo rechaza el pago que Edmond le ofrece por haberlo cuidado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-contraejemplo-generalizacion",
+    "title": "Una experiencia incompatible con una visión absoluta obliga a reconsiderarla",
+    "statement": "El narrador contrapone la visión sombría de Edmond y el optimismo satirizado por Pangloss con una acción altruista de Jacopo. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué observaciones refutan una afirmación universal y qué generalización más limitada quedaría?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          466000,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador contrapone la visión sombría de Edmond y el optimismo satirizado por Pangloss con una acción altruista de Jacopo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-mentoria-cadena",
+    "title": "El conocimiento recibido puede multiplicar su valor al ser transmitido a terceros",
+    "statement": "Edmond reproduce con Jacopo el papel formativo que Faria desempeñó con él. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Sociedad",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué condiciones permiten que una mentoría genere nuevas cadenas de aprendizaje?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          467000,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond reproduce con Jacopo el papel formativo que Faria desempeñó con él.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-aspiracion-movilidad",
+    "title": "El aprendizaje puede ampliar las aspiraciones de movilidad profesional",
+    "statement": "Edmond anima a Jacopo a imaginar una futura posición de capitán mediante el desarrollo de capacidades. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Sociedad",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué barreras estructurales y capacidades individuales condicionan la movilidad?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          467000,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond anima a Jacopo a imaginar una futura posición de capitán mediante el desarrollo de capacidades.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-paciencia-objetivos",
+    "title": "Distinguir objetivos ciertos de expectativas inciertas puede ayudar a ordenar prioridades",
+    "statement": "Edmond reconoce que la libertad ya obtenida tenía valor propio, aunque ahora espere una riqueza no confirmada. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo asignar valor a resultados alcanzados sin subordinarlos a expectativas futuras?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          462000,
+          464200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond reconoce que la libertad ya obtenida tenía valor propio, aunque ahora espere una riqueza no confirmada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riesgo-cero",
+    "title": "Pretender eliminar toda incertidumbre puede paralizar una decisión",
+    "statement": "El narrador presenta a Edmond como extremadamente prudente y consciente de que no toda incertidumbre puede eliminarse. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué incertidumbre residual resulta aceptable y qué condiciones justificarían no actuar?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          468900,
+          470000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador presenta a Edmond como extremadamente prudente y consciente de que no toda incertidumbre puede eliminarse.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-redes-coordinacion",
+    "title": "El poder de una red depende de la capacidad de coordinar voluntades dispersas",
+    "statement": "Edmond observa la red de marineros y reflexiona sobre el poder de quien consiguiera coordinarla. No se extraen técnicas de organización ilícita. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 22 · Los contrabandistas",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencia existe entre autoridad formal, coordinación voluntaria y poder de red?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          469000,
+          471000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond observa la red de marineros y reflexiona sobre el poder de quien consiguiera coordinarla. No se extraen técnicas de organización ilícita.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-adaptacion-aspiraciones",
+    "title": "Al alcanzar un objetivo pueden surgir aspiraciones que reduzcan su valor percibido",
+    "statement": "El narrador observa que Edmond, que antes solo deseaba la libertad, comienza a considerar insuficiente ese logro ante la expectativa de riqueza. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencia hay entre adaptación hedónica, ambición productiva e insatisfacción persistente?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          481000,
+          482500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador observa que Edmond, que antes solo deseaba la libertad, comienza a considerar insuficiente ese logro ante la expectativa de riqueza.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-expectativa-referencia-riqueza",
+    "title": "Una expectativa de ganancia puede cambiar el punto de referencia con que se evalúa la riqueza actual",
+    "statement": "Edmond juzga modestas las ganancias de la tripulación en comparación con el tesoro esperado, y reconoce que podría valorarlas de modo distinto si se desengañara. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo afectan las expectativas y los puntos de referencia a la percepción de riqueza?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          481000,
+          482500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond juzga modestas las ganancias de la tripulación en comparación con el tesoro esperado, y reconoce que podría valorarlas de modo distinto si se desengañara.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-ansiedad-anticipatoria",
+    "title": "La incertidumbre sobre un resultado de gran valor puede aumentar la ansiedad anticipatoria",
+    "statement": "Edmond alterna expectativas y temores e imagina resultados incompatibles antes de llegar a la isla. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir valoración racional de escenarios y rumiación anticipatoria?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          472262,
+          477800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond alterna expectativas y temores e imagina resultados incompatibles antes de llegar a la isla.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-liderazgo-claridad",
+    "title": "La claridad de las instrucciones y la competencia pueden favorecer liderazgo informal",
+    "statement": "El narrador atribuye la disposición de la tripulación a obedecer a la claridad y facilidad de ejecución de las órdenes de Edmond. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo distinguir legitimidad ganada, autoridad formal y aceptación voluntaria?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          474000,
+          476000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador atribuye la disposición de la tripulación a obedecer a la claridad y facilidad de ejecución de las órdenes de Edmond.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-soledad-elegida",
+    "title": "La soledad elegida no tiene el mismo significado que el aislamiento impuesto",
+    "statement": "Tras años de privación de compañía, Edmond busca ocasionalmente momentos voluntarios de reflexión. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué diferencias producen autonomía, contexto y posibilidad de reconexión en la experiencia de la soledad?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          474800,
+          476800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Tras años de privación de compañía, Edmond busca ocasionalmente momentos voluntarios de reflexión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-evidencia-ausencia",
+    "title": "La ausencia de conocimiento sobre un fenómeno no demuestra su inexistencia",
+    "statement": "Jacopo dice no conocer cuevas en la isla; Edmond considera otras explicaciones en lugar de tratar esa respuesta como prueba concluyente. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo una ausencia de observación constituye evidencia negativa y cuándo solo falta de información?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          477000,
+          479500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Jacopo dice no conocer cuevas en la isla; Edmond considera otras explicaciones en lugar de tratar esa respuesta como prueba concluyente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-indicios-atribucion",
+    "title": "Un indicio material requiere distinguir su observación de la atribución de su origen",
+    "statement": "Edmond interpreta ciertas marcas como señales humanas y plantea que pudieron proceder de Spada, pero no tiene aún prueba independiente de autoría. Interpretación de ficción, no evidencia empírica.",
+    "kind": "metodo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencias podrían fechar o atribuir un indicio sin confundir observación e interpretación?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          481500,
+          484400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond interpreta ciertas marcas como señales humanas y plantea que pudieron proceder de Spada, pero no tiene aún prueba independiente de autoría.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-cuidado-coste-oportunidad",
+    "title": "Una decisión de cuidado puede implicar renunciar a ingresos o a planes propios",
+    "statement": "El patrón considera retrasar su actividad y Jacopo ofrece permanecer con Edmond aunque pierda su parte de las ganancias. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo evaluar el coste de oportunidad en acciones de solidaridad sin reducir su significado al dinero?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          484000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El patrón considera retrasar su actividad y Jacopo ofrece permanecer con Edmond aunque pierda su parte de las ganancias.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-confianza-grupo-estigma",
+    "title": "La pertenencia a un grupo estigmatizado no determina la conducta moral individual",
+    "statement": "Los marineros, descritos como contrabandistas, muestran solidaridad hacia un compañero; la escena no legitima su actividad ilícita. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Sociedad",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo valorar una conducta individual sin inferirla de la categoría social o profesional?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          484000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los marineros, descritos como contrabandistas, muestran solidaridad hacia un compañero; la escena no legitima su actividad ilícita.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-conflicto-secreto-afecto",
+    "title": "Preservar un interés secreto puede entrar en tensión con la confianza de quienes ofrecen ayuda",
+    "statement": "Edmond busca permanecer solo y rechaza la ayuda de Jacopo, cuyo gesto interpreta como generoso. El episodio plantea un conflicto ético, no una técnica de engaño. Interpretación de ficción, no evidencia empírica.",
+    "kind": "concepto",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo compatibilizar privacidad, autonomía y deberes hacia quienes actúan de buena fe?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          484000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond busca permanecer solo y rechaza la ayuda de Jacopo, cuyo gesto interpreta como generoso. El episodio plantea un conflicto ético, no una técnica de engaño.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-hipotesis-preferida-infalibilidad",
+    "title": "La confianza en un maestro puede sesgar la evaluación de una hipótesis propia",
+    "statement": "Edmond alterna dudas con la convicción de que Faria no pudo equivocarse; la confianza personal no confirma el origen de los indicios. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Epistemología",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 23 · La isla de Monte-Cristo",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo someter a revisión una hipótesis de una fuente altamente respetada?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          477000,
+          484400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Edmond alterna dudas con la convicción de que Faria no pudo equivocarse; la confianza personal no confirma el origen de los indicios.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  }
+];
+const edges=[
+  {
+    "id": "r-f83-c19-001",
+    "from": "idea-f83-conocimiento-capital-inalienable",
+    "to": "idea-f83-libertad-intelectual",
+    "kind": "ejemplifica",
+    "note": "La formación aparece como una capacidad que permanece durante el encierro.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          398100,
+          400000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La formación aparece como una capacidad que permanece durante el encierro.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c19-002",
+    "from": "idea-f83-riqueza-medios-fines",
+    "to": "idea-f83-reduccion-economica",
+    "kind": "matiza",
+    "note": "La misma riqueza puede emplearse con fines morales opuestos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          395230,
+          396500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La misma riqueza puede emplearse con fines morales opuestos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c19-003",
+    "from": "idea-f83-persistencia-evidencia-tiempo",
+    "to": "idea-f83-convergencia-evidencia",
+    "kind": "matiza",
+    "note": "La evidencia documental antigua no resuelve la continuidad temporal del patrimonio.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          396300,
+          397300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La evidencia documental antigua no resuelve la continuidad temporal del patrimonio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c19-004",
+    "from": "idea-f83-redundancia-conocimiento",
+    "to": "idea-f83-custodia-conocimiento",
+    "kind": "relaciona",
+    "note": "La continuidad requiere preservar información más allá de un soporte.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          399000,
+          401200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La continuidad requiere preservar información más allá de un soporte.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c19-005",
+    "from": "idea-f83-virtud-eleccion",
+    "to": "idea-f83-lealtad-coste",
+    "kind": "matiza",
+    "note": "El sacrificio voluntario se distingue del impuesto por una restricción.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          397200,
+          398500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El sacrificio voluntario se distingue del impuesto por una restricción.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c19-006",
+    "from": "idea-f83-altruismo-final-vida",
+    "to": "idea-f83-familia-elegida",
+    "kind": "ejemplifica",
+    "note": "La preocupación por el futuro expresa el vínculo filial.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          399500,
+          407300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La preocupación por el futuro expresa el vínculo filial.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c19-007",
+    "from": "idea-f83-responsabilidad-protocolo",
+    "to": "idea-f83-auditoria-ritual",
+    "kind": "relaciona",
+    "note": "El procedimiento puede perder su finalidad cuando se centra en el cumplimiento.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          412500,
+          415000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El procedimiento puede perder su finalidad cuando se centra en el cumplimiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c19-008",
+    "from": "idea-f83-empatia-proximidad",
+    "to": "idea-f83-dignidad-custodia",
+    "kind": "relaciona",
+    "note": "La ausencia de un vínculo personal no elimina el deber de trato digno.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          410000,
+          417281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La ausencia de un vínculo personal no elimina el deber de trato digno.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c19-009",
+    "from": "idea-f83-apariencia-conducta-privada",
+    "to": "idea-f83-observacion-inferencia",
+    "kind": "ejemplifica",
+    "note": "La conducta visible es insuficiente para inferir acciones desconocidas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 19 · El tercer acceso",
+        "characterRange": [
+          412000,
+          416500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La conducta visible es insuficiente para inferir acciones desconocidas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c20-001",
+    "from": "idea-f83-duelo-sentido",
+    "to": "idea-f83-compania-necesidad",
+    "kind": "relaciona",
+    "note": "La pérdida del vínculo revela el valor del contacto humano.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          417281,
+          420281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La pérdida del vínculo revela el valor del contacto humano.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c20-002",
+    "from": "idea-f83-sufrimiento-no-finalidad",
+    "to": "idea-f83-compromiso-rigido",
+    "kind": "matiza",
+    "note": "La experiencia previa puede motivar una decisión sin justificar persistencia irreflexiva.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          418500,
+          420281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La experiencia previa puede motivar una decisión sin justificar persistencia irreflexiva.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c20-003",
+    "from": "idea-f83-riesgo-desesperacion",
+    "to": "idea-f83-esperanza-agencia",
+    "kind": "relaciona",
+    "note": "La percepción de alternativas cambia la disposición a actuar.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          419200,
+          423200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La percepción de alternativas cambia la disposición a actuar.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c20-004",
+    "from": "idea-f83-supuesto-operativo-erroneo",
+    "to": "idea-f83-error-acumulado-medicion",
+    "kind": "relaciona",
+    "note": "Ambos ejemplos muestran el efecto de supuestos incorrectos sobre un resultado.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          420281,
+          428173
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Ambos ejemplos muestran el efecto de supuestos incorrectos sobre un resultado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c20-005",
+    "from": "idea-f83-rutina-deteccion",
+    "to": "idea-f83-apariencia-conducta-privada",
+    "kind": "relaciona",
+    "note": "La confianza en hábitos observables puede limitar la evaluación de cambios.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          421500,
+          423500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La confianza en hábitos observables puede limitar la evaluación de cambios.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c20-006",
+    "from": "idea-f83-proposito-justicia-venganza",
+    "to": "idea-f83-limites-morales-medios",
+    "kind": "matiza",
+    "note": "La recuperación de libertad no legitima una represalia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 20 · El cementerio del castillo de If",
+        "characterRange": [
+          418500,
+          420281
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La recuperación de libertad no legitima una represalia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c21-001",
+    "from": "idea-f83-competencia-conservada",
+    "to": "idea-f83-ejemplo-autoeficacia",
+    "kind": "relaciona",
+    "note": "Las capacidades previas pueden sostener la percepción de agencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          431000,
+          434000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las capacidades previas pueden sostener la percepción de agencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c21-002",
+    "from": "idea-f83-miedo-percepcion-amenazas",
+    "to": "idea-f83-observacion-inferencia",
+    "kind": "matiza",
+    "note": "Una percepción ambigua no demuestra que exista una amenaza.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          431000,
+          434000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una percepción ambigua no demuestra que exista una amenaza.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c21-003",
+    "from": "idea-f83-recursos-fisicos-decision",
+    "to": "idea-f83-riesgo-desesperacion",
+    "kind": "relaciona",
+    "note": "La disponibilidad real de recursos condiciona la valoración de alternativas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          438000,
+          446200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La disponibilidad real de recursos condiciona la valoración de alternativas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c21-004",
+    "from": "idea-f83-auxilio-prejuicio-apariencia",
+    "to": "idea-f83-estereotipo-investigacion",
+    "kind": "relaciona",
+    "note": "Una característica percibida no demuestra la conducta individual.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          446000,
+          449300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una característica percibida no demuestra la conducta individual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c21-005",
+    "from": "idea-f83-identidad-declarada-verificada",
+    "to": "idea-f83-testimonio-interesado",
+    "kind": "ejemplifica",
+    "note": "Una versión personal necesita corroboración.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          446000,
+          449300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una versión personal necesita corroboración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c21-006",
+    "from": "idea-f83-competencia-demostrada",
+    "to": "idea-f83-merito-antiguedad",
+    "kind": "ejemplifica",
+    "note": "El desempeño observado aporta evidencia de capacidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          448000,
+          452300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El desempeño observado aporta evidencia de capacidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c21-007",
+    "from": "idea-f83-equidad-merito-salarial",
+    "to": "idea-f83-competencia-demostrada",
+    "kind": "relaciona",
+    "note": "La valoración de una habilidad puede influir en la remuneración.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          450000,
+          452300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La valoración de una habilidad puede influir en la remuneración.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c21-008",
+    "from": "idea-f83-interes-utilidad-confianza",
+    "to": "idea-f83-conflicto-imparcialidad",
+    "kind": "relaciona",
+    "note": "El beneficio esperado puede sesgar la evaluación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          452000,
+          453500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El beneficio esperado puede sesgar la evaluación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c21-009",
+    "from": "idea-f83-tiempo-identidad-biografica",
+    "to": "idea-f83-autoconcepto-rol",
+    "kind": "relaciona",
+    "note": "El personaje debe reconciliar su historia personal con el tiempo perdido.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 21 · La isla de Tiboulen",
+        "characterRange": [
+          452000,
+          454999
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El personaje debe reconciliar su historia personal con el tiempo perdido.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-001",
+    "from": "idea-f83-identidad-transformada",
+    "to": "idea-f83-tiempo-identidad-biografica",
+    "kind": "relaciona",
+    "note": "El reconocimiento de uno mismo exige reconciliar cambios y continuidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          457500,
+          461300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El reconocimiento de uno mismo exige reconciliar cambios y continuidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-002",
+    "from": "idea-f83-ignorancia-deliberada",
+    "to": "idea-f83-interes-utilidad-confianza",
+    "kind": "ejemplifica",
+    "note": "El beneficio esperado puede desincentivar una verificación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          455000,
+          458000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El beneficio esperado puede desincentivar una verificación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-003",
+    "from": "idea-f83-comunicacion-linguistica-costes",
+    "to": "idea-f83-vocabulario-funcional",
+    "kind": "relaciona",
+    "note": "La utilidad comunicativa de un idioma puede reducir intermediación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          455000,
+          456300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La utilidad comunicativa de un idioma puede reducir intermediación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-004",
+    "from": "idea-f83-tolerancia-dolor-moral",
+    "to": "idea-f83-limites-morales-medios",
+    "kind": "matiza",
+    "note": "La resistencia física no legitima la indiferencia hacia otras personas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          465000,
+          467500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La resistencia física no legitima la indiferencia hacia otras personas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-005",
+    "from": "idea-f83-ayuda-no-transaccion",
+    "to": "idea-f83-reduccion-economica",
+    "kind": "objecion",
+    "note": "El gesto altruista no se explica necesariamente por una recompensa.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          466000,
+          468400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El gesto altruista no se explica necesariamente por una recompensa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-006",
+    "from": "idea-f83-contraejemplo-generalizacion",
+    "to": "idea-f83-hipotesis-discriminantes",
+    "kind": "relaciona",
+    "note": "Las observaciones discordantes ayudan a limitar generalizaciones.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          466000,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las observaciones discordantes ayudan a limitar generalizaciones.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-007",
+    "from": "idea-f83-mentoria-cadena",
+    "to": "idea-f83-mentoria-transformacion",
+    "kind": "ejemplifica",
+    "note": "El discípulo se convierte en formador de otra persona.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          467000,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El discípulo se convierte en formador de otra persona.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-008",
+    "from": "idea-f83-aspiracion-movilidad",
+    "to": "idea-f83-ejemplo-autoeficacia",
+    "kind": "relaciona",
+    "note": "La formación y los ejemplos pueden ampliar las expectativas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          467000,
+          469100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La formación y los ejemplos pueden ampliar las expectativas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-009",
+    "from": "idea-f83-paciencia-objetivos",
+    "to": "idea-f83-cambio-valor-relativo",
+    "kind": "relaciona",
+    "note": "La libertad tiene valor propio antes de aspirar a una fortuna.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          462000,
+          464200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La libertad tiene valor propio antes de aspirar a una fortuna.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-010",
+    "from": "idea-f83-riesgo-cero",
+    "to": "idea-f83-espera-oportunidad",
+    "kind": "matiza",
+    "note": "Esperar no elimina necesariamente la incertidumbre residual.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          468900,
+          470000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Esperar no elimina necesariamente la incertidumbre residual.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c22-011",
+    "from": "idea-f83-redes-coordinacion",
+    "to": "idea-f83-legitimidad-liderazgo",
+    "kind": "relaciona",
+    "note": "El poder colectivo depende en parte de coordinar la acción de otros.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 22 · Los contrabandistas",
+        "characterRange": [
+          469000,
+          471000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El poder colectivo depende en parte de coordinar la acción de otros.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c23-001",
+    "from": "idea-f83-adaptacion-aspiraciones",
+    "to": "idea-f83-expectativa-referencia-riqueza",
+    "kind": "relaciona",
+    "note": "Las nuevas expectativas pueden modificar el valor subjetivo de lo ya conseguido.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          481000,
+          482500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las nuevas expectativas pueden modificar el valor subjetivo de lo ya conseguido.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c23-002",
+    "from": "idea-f83-ansiedad-anticipatoria",
+    "to": "idea-f83-esperanza-interpretacion",
+    "kind": "relaciona",
+    "note": "Una expectativa muy valiosa aumenta la atención a posibles señales.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          472262,
+          477800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una expectativa muy valiosa aumenta la atención a posibles señales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c23-003",
+    "from": "idea-f83-liderazgo-claridad",
+    "to": "idea-f83-legitimidad-liderazgo",
+    "kind": "ejemplifica",
+    "note": "La competencia y la claridad generan aceptación del liderazgo.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          474000,
+          476000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La competencia y la claridad generan aceptación del liderazgo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c23-004",
+    "from": "idea-f83-soledad-elegida",
+    "to": "idea-f83-aislamiento-afliccion",
+    "kind": "matiza",
+    "note": "La soledad voluntaria se distingue de una privación coercitiva de contacto.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          474800,
+          476800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La soledad voluntaria se distingue de una privación coercitiva de contacto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c23-005",
+    "from": "idea-f83-evidencia-ausencia",
+    "to": "idea-f83-hipotesis-discriminantes",
+    "kind": "relaciona",
+    "note": "La ausencia observada debe analizarse según el alcance de la búsqueda.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          477000,
+          479500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La ausencia observada debe analizarse según el alcance de la búsqueda.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c23-006",
+    "from": "idea-f83-indicios-atribucion",
+    "to": "idea-f83-observacion-inferencia",
+    "kind": "ejemplifica",
+    "note": "Una marca observada no identifica a su autor.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          481500,
+          484400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Una marca observada no identifica a su autor.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c23-007",
+    "from": "idea-f83-cuidado-coste-oportunidad",
+    "to": "idea-f83-lealtad-coste",
+    "kind": "ejemplifica",
+    "note": "La disposición a asumir un coste expresa solidaridad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          484000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La disposición a asumir un coste expresa solidaridad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c23-008",
+    "from": "idea-f83-confianza-grupo-estigma",
+    "to": "idea-f83-estereotipo-investigacion",
+    "kind": "objecion",
+    "note": "La conducta individual no se deduce de una etiqueta grupal.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          484000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La conducta individual no se deduce de una etiqueta grupal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c23-009",
+    "from": "idea-f83-conflicto-secreto-afecto",
+    "to": "idea-f83-secreto-interes",
+    "kind": "relaciona",
+    "note": "La reserva de información puede tensionar el vínculo de confianza.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          484000,
+          490150
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La reserva de información puede tensionar el vínculo de confianza.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c23-010",
+    "from": "idea-f83-hipotesis-preferida-infalibilidad",
+    "to": "idea-f83-credibilidad-circular",
+    "kind": "matiza",
+    "note": "La confianza en una persona no sustituye la evaluación de su afirmación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+        "characterRange": [
+          477000,
+          484400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La confianza en una persona no sustituye la evaluación de su afirmación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  }
+];
+const enrich=[
+  {
+    "id": "idea-f83-lealtad-coste",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 19 · El tercer acceso",
+      "characterRange": [
+        397000,
+        400000
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Edmond reafirma su vínculo con Faria incluso cuando la fuga parece imposible.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-mentoria-transformacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 19 · El tercer acceso",
+      "characterRange": [
+        398100,
+        400000
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Edmond valora la formación lingüística, científica y moral que ha recibido.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-custodia-conocimiento",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 19 · El tercer acceso",
+      "characterRange": [
+        399000,
+        401200
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Faria busca impedir que la información desaparezca con la pérdida del documento.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-diagnostico-conducta-aislada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 19 · El tercer acceso",
+      "characterRange": [
+        414000,
+        416600
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El médico califica de monomanía la creencia en el tesoro sin verificarla; no se convierte en diagnóstico actual.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-incertidumbre-pronostico",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 19 · El tercer acceso",
+      "characterRange": [
+        401200,
+        410500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El pronóstico fatal de Faria se cumple dentro del relato, sin valor clínico generalizable.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-familia-elegida",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 19 · El tercer acceso",
+      "characterRange": [
+        405500,
+        407300
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Faria vuelve a tratar a Edmond como hijo y le transmite sus deseos para el futuro.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-esperanza-agencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 20 · El cementerio del castillo de If",
+      "characterRange": [
+        417281,
+        420281
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La pérdida de Faria cambia las posibilidades que Edmond percibe; posteriormente recupera un propósito.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-incertidumbre-custodia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 20 · El cementerio del castillo de If",
+      "characterRange": [
+        417281,
+        423200
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La falta de una salida conocida agrava la desesperación del personaje.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-conocimiento-venganza",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 20 · El cementerio del castillo de If",
+      "characterRange": [
+        418500,
+        420281
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El recuerdo de quienes considera responsables reaparece al decidir recuperar su libertad.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-prediccion-condicional",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 20 · El cementerio del castillo de If",
+      "characterRange": [
+        420281,
+        428173
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El desenlace contradice una expectativa central del personaje sobre el traslado.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-merito-antiguedad",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 21 · La isla de Tiboulen",
+      "characterRange": [
+        448000,
+        452300
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El patrón observa la competencia de Edmond antes de valorar su contratación.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-apariencia-inocencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 21 · La isla de Tiboulen",
+      "characterRange": [
+        446000,
+        449300
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El aspecto físico suscita sospechas, sin constituir prueba de conducta.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-gratitud-deuda",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 21 · La isla de Tiboulen",
+      "characterRange": [
+        446000,
+        452300
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Edmond agradece la ayuda de Jacopo y expresa disposición a compensar la ayuda material.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-tiempo-subjetivo",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 21 · La isla de Tiboulen",
+      "characterRange": [
+        452000,
+        454999
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La fecha revelada contrasta el tiempo transcurrido con la percepción del preso.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-conocimiento-venganza",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 21 · La isla de Tiboulen",
+      "characterRange": [
+        453800,
+        454999
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El personaje retoma su deseo de venganza tras salir de prisión.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-identidad-declarada-verificada",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 22 · Los contrabandistas",
+      "characterRange": [
+        455000,
+        458000
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La historia del personaje sigue siendo distinta de la identidad que declara ante la tripulación.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-lealtad-coste",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 22 · Los contrabandistas",
+      "characterRange": [
+        466000,
+        469100
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Jacopo cuida a Edmond sin exigir compensación económica.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-espera-oportunidad",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 22 · Los contrabandistas",
+      "characterRange": [
+        462000,
+        472262
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Edmond distingue impaciencia y espera de condiciones propicias.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-conocimiento-capital-inalienable",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 22 · Los contrabandistas",
+      "characterRange": [
+        467000,
+        469000
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Las competencias recibidas de Faria se transmiten a otro marinero.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-mentoria-transformacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 22 · Los contrabandistas",
+      "characterRange": [
+        467000,
+        469100
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Edmond comienza a ejercer un papel formativo semejante al de su maestro.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-reputacion-informante",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 22 · Los contrabandistas",
+      "characterRange": [
+        455000,
+        458000
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La utilidad y pericia de Edmond influyen en la evaluación del patrón.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-estereotipo-investigacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 22 · Los contrabandistas",
+      "characterRange": [
+        457500,
+        461300
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El narrador describe la interpretación social de la apariencia transformada del protagonista.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-cambio-valor-relativo",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+      "characterRange": [
+        481000,
+        482500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La expectativa de un tesoro cambia la percepción de ganancias que antes podían resultar importantes.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-legitimidad-liderazgo",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+      "characterRange": [
+        474000,
+        476000
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La competencia reconocida de Edmond le permite dirigir a sus compañeros sin ostentar formalmente el mando.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-esperanza-interpretacion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+      "characterRange": [
+        472262,
+        477800
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Las expectativas alternan imágenes de fortuna y de fracaso.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-lealtad-coste",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+      "characterRange": [
+        487000,
+        490150
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Jacopo ofrece sacrificar sus ganancias para ayudar a Edmond.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-convergencia-evidencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+      "characterRange": [
+        477000,
+        484400
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "El personaje busca relacionar las referencias del documento con indicios del entorno.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-anacronismo-interno",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+      "characterRange": [
+        477000,
+        479500
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "La afirmación de que Edmond no había desembarcado antes contradice el capítulo 19; se conserva la discrepancia.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-ayuda-no-transaccion",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+      "characterRange": [
+        487000,
+        490150
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Jacopo no condiciona su ofrecimiento a un pago.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-confianza-delicadeza",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 23 · La isla de Monte-Cristo",
+      "characterRange": [
+        484000,
+        490150
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Edmond aprecia la generosidad de Jacopo aunque mantiene reservado su propósito.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  }
+];
+const ids=new Map(graph.nodes.map(n=>[n.id,n]));
+if(nodes.some(n=>ids.has(n.id)))throw Error("F83: idea duplicada");
+for(const n of nodes)ids.set(n.id,n);
+if(edges.some(e=>!ids.has(e.from)||!ids.has(e.to))||enrich.some(e=>!ids.has(e.id)))throw Error("F83: extremo inexistente");
+for(const entry of enrich)ids.get(entry.id).evidence.push(entry.evidence);
+graph.nodes.push(...nodes);graph.edges.push(...edges);
+progress.batches.push(...[
+  {
+    "start": 395230,
+    "end": 417281,
+    "sha256": "2a51cf6dadb5e5cb2b7f874622e1de455251bd56333a72913ecfc2a1b0adda70",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 19 · El tercer acceso completo. El conocimiento como patrimonio, incertidumbre sobre la permanencia del tesoro, última enfermedad y muerte de Faria, trato institucional y verificación de la muerte."
+  },
+  {
+    "start": 417281,
+    "end": 428173,
+    "sha256": "0aca10f057caf7ddbb55417f9dc4a846621bf39b1c7020a7c9bc5f50b0687d91",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 20 · El cementerio del castillo de If completo. Duelo, transformación de la desesperación en voluntad de vivir, decisión arriesgada y evasión de Edmond; expectativas y realidad."
+  },
+  {
+    "start": 428173,
+    "end": 454999,
+    "sha256": "fc2f86501027151f54139b111b0725015426404d12308e6ee1e1119ea1c2fae7",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 21 · La isla de Tiboulen completo. Supervivencia, naufragio observado, rescate por Jacopo, incorporación a una tripulación, competencia profesional, identidad declarada y datación narrativa del fin del cautiverio."
+  },
+  {
+    "start": 454999,
+    "end": 472262,
+    "sha256": "c7a3183216a65dd9f662831a568d1c76f059188bbc63d104a689c147e0a65a56",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 22 · Los contrabandistas completo. Identificación de la Jeune-Amélie, transformación de identidad, comercio ilícito, remuneración, amistad de Jacopo, aprendizaje y espera estratégica."
+  },
+  {
+    "start": 472262,
+    "end": 490150,
+    "sha256": "107e8e053f55514c4219b6738b174bc6ca661e92b62717b619f19b8cd4063865",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 23 · La isla de Monte-Cristo completo. Llegada a Montecristo, liderazgo informal, incertidumbre y expectativas de riqueza, indicios materiales, solidaridad de la tripulación, identificación de Baldi y permanencia de Edmond en la isla."
+  }
+]);progress.lastRead="2026-12-14";
+})();
