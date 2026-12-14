@@ -11053,13 +11053,24 @@
         "name": "Franz d’Épinay",
         "kind": "Personaje ficticio",
         "subtitle": "Universo narrativo · F83 · capítulo 31",
-        "note": "Capítulo 31 · Italia. Simbad el Marino · Viajero francés, compañero de Albert.",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Viajero francés, compañero de Albert. Capítulo 34 · Apariencia · Tras oír a Pastrini, vincula tentativamente el alias Simbad y las relaciones de Vampa; el razonamiento no demuestra toda la extensión de la red.",
         "characterRange": [
           658170,
           662170
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 34,
+            "characterRange": [
+              801615,
+              810615
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Tras oír a Pastrini, vincula tentativamente el alias Simbad y las relaciones de Vampa; el razonamiento no demuestra toda la extensión de la red."
+          }
+        ]
       },
       {
         "id": "pastrini",
@@ -11430,13 +11441,24 @@
         "name": "Colomba",
         "kind": "Obra",
         "subtitle": "Referente citado · F83 · capítulo 31",
-        "note": "Capítulo 31 · Italia. Simbad el Marino · Obra citada en nota.",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Obra citada en nota. Capítulo 38 · La cita · Albert evoca los bandidos de Colomba; nota 175 fecha su aparición en 1840, posterior a la ambientación de 1838.",
         "characterRange": [
           662170,
           678170
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 38,
+            "characterRange": [
+              979530,
+              985128
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Albert evoca los bandidos de Colomba; nota 175 fecha su aparición en 1840, posterior a la ambientación de 1838."
+          }
+        ]
       },
       {
         "id": "guy-maupassant",
@@ -11755,13 +11777,24 @@
         "name": "Ali (servidor nubio)",
         "kind": "Personaje ficticio",
         "subtitle": "Universo narrativo · F83 · capítulo 31",
-        "note": "Capítulo 31 · Italia. Simbad el Marino · Servidor de Simbad, distinto de Alí Pachá y Alí Babá.",
+        "note": "Capítulo 31 · Italia. Simbad el Marino · Servidor de Simbad, distinto de Alí Pachá y Alí Babá. Capítulo 37 · Las catacumbas de San Sebastián · Franz reconoce a Ali como el servidor visto en la residencia de Montecristo; acompaña al conde y Franz en su intervención.",
         "characterRange": [
           678170,
           695500
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 37,
+            "characterRange": [
+              942053,
+              952553
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Franz reconoce a Ali como el servidor visto en la residencia de Montecristo; acompaña al conde y Franz en su intervención."
+          }
+        ]
       },
       {
         "id": "nubia",
@@ -12350,16 +12383,27 @@
       },
       {
         "id": "huesped-rico-hotel",
-        "name": "Huésped rico del Hotel de Londres",
-        "kind": "Personaje ficticio",
+        "name": "Conde de Montecristo (identidad de Edmond; huésped de Roma)",
+        "kind": "Identidad ficticia",
         "subtitle": "Universo narrativo · F83 · capítulo 32",
-        "note": "Capítulo 32 · Despertar · Persona descrita por el hotelero; identidad y nacionalidad no determinadas.",
+        "note": "Capítulo 32 · Despertar · Persona descrita por el hotelero; identidad y nacionalidad no determinadas. Capítulo 34 · Apariencia · El capítulo culmina al identificar al huésped de Roma con el anfitrión de la isla y el hombre del Coliseo. Se conserva el ID anterior y se resuelve su identidad narrativa.",
         "characterRange": [
           724830,
           729603
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 34,
+            "characterRange": [
+              837615,
+              855409
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El capítulo culmina al identificar al huésped de Roma con el anfitrión de la isla y el hombre del Coliseo. Se conserva el ID anterior y se resuelve su identidad narrativa."
+          }
+        ]
       },
       {
         "id": "escasez-carruajes-roma",
@@ -13855,6 +13899,2602 @@
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
         "ontology": "fiction"
+      },
+      {
+        "id": "via-sixtina",
+        "name": "Via Sistina (Roma)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Vía real citada en el recorrido turístico.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "santa-maria-mayor",
+        "name": "Basílica de Santa María la Mayor",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Monumento que el narrador cita en el trayecto hacia el Coliseo.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "via-urbana",
+        "name": "Via Urbana (Roma)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Topónimo romano citado durante el viaje.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "via-coliseo",
+        "name": "Via del Coliseo (topónimo citado)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Vía evocada por el narrador; nomenclatura histórica no contrastada.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ostia",
+        "name": "Ostia",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Lugar que Franz incluye al inferir la amplitud de las relaciones de Simbad.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gaeta",
+        "name": "Gaeta",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Puerto citado por Franz en esa inferencia.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "palermo",
+        "name": "Palermo",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Ciudad mencionada al imaginar la red mediterránea del anfitrión.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "meta-sudans",
+        "name": "Meta Sudans (monumento citado)",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · La edición escribe Mesa Sudans; referente topográfico de la visita al Coliseo.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "marcial-poeta",
+        "name": "Marco Valerio Marcial",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Poeta latino al que el narrador atribuye el elogio del anfiteatro; no confundir con otros Marcial.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "menfis",
+        "name": "Menfis (Egipto)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Ciudad evocada en la comparación atribuida a Marcial.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "babilonia",
+        "name": "Babilonia",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Ciudad evocada por el elogio literario del anfiteatro.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "flavio-vespasiano",
+        "name": "Vespasiano",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Emperador romano al que el texto asocia el anfiteatro; mención, no prueba histórica independiente.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "vestales",
+        "name": "Vestales (referente romano)",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Sacerdotisas citadas por el narrador y nota 139, al describir los asientos del anfiteatro.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "vesta",
+        "name": "Vesta (mitología romana)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Diosa del hogar citada en nota 139.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "saturno-mitologia",
+        "name": "Saturno (mitología romana)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Figura de la genealogía mitológica de la nota 139.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ops",
+        "name": "Ops (mitología romana)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Diosa citada en la genealogía de Vesta.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "neptuno",
+        "name": "Neptuno (mitología romana)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Figura citada en nota 139.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "pluton-mitologia",
+        "name": "Plutón (mitología romana)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Figura mitológica citada en nota 139.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "juno",
+        "name": "Juno (mitología romana)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Figura mitológica citada en nota 139.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ceres",
+        "name": "Ceres (mitología romana)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Figura mitológica citada en nota 139.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cicerone-coliseo",
+        "name": "Guía particular del Coliseo",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Segundo guía que se suma al cicerone de la fonda, sin nombre.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "visita-coliseo-franz-albert",
+        "name": "Visita de Franz y Albert al Coliseo",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Franz y Albert observan el monumento; Franz se separa de los guías y escucha una conversación ajena.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "san-juan-laterano",
+        "name": "Basílica de San Juan de Letrán",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Referente romano mencionado en la conversación; más adelante aparece en el cartel judicial.",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "reunion-coliseo-simbad-vampa",
+        "name": "Conversación reservada del Coliseo",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Franz escucha a dos hombres discutir la suerte del condenado Peppino; reconoce una voz pero todavía no ve sus rostros con claridad.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "peppino",
+        "name": "Peppino (Rocca Priori)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Pastor que Vampa afirma condenado por haber abastecido a su partida; la equivalencia del alias se confirma en el cartel narrativo. Capítulo 37 · Las catacumbas de San Sebastián · El conde reconoce al mensajero de Vampa como Peppino, salvado previamente; el pastor expresa agradecimiento.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 37,
+            "characterRange": [
+              942053,
+              952553
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El conde reconoce al mensajero de Vampa como Peppino, salvado previamente; el pastor expresa agradecimiento."
+          }
+        ]
+      },
+      {
+        "id": "beppo-informante",
+        "name": "Beppo (informante penitenciario citado)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · El interlocutor lo presenta como empleado de la cárcel que le facilita noticias; no se presupone que sea el Beppo adolescente del capítulo 37.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "castillo-san-angelo",
+        "name": "Castel Sant’Angelo",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · El interlocutor dice venir de esta fortaleza; función carcelaria concreta atribuida a la escena.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gobierno-pontificio",
+        "name": "Gobierno pontificio (referente citado)",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Autoridad que el diálogo asocia a la represión de la banda; no se valida la concreta condena ficticia.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "condena-peppino",
+        "name": "Condena de Peppino",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Los interlocutores discuten la condena capital por supuesta colaboración con la banda; no equiparar la imputación a un hecho histórico.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "compromiso-salvar-peppino",
+        "name": "Compromiso de Simbad de intervenir por Peppino",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · El hombre de la capa se compromete a obtener una medida de gracia por medios económicos; se omiten detalles operativos de corrupción o violencia.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "promesa-vampa-simbad",
+        "name": "Promesa de reciprocidad de Vampa a Simbad",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · El interlocutor promete obediencia futura si se salva Peppino; la promesa revela una relación de influencia, no justificación moral.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "palacio-rospoli",
+        "name": "Palazzo Ruspoli (Rospoli en la edición)",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · El texto sitúa aquí los balcones del anfitrión y una confirmación visual posterior; sin verificar alquiler real.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "acuerdo-confirmacion-peppino",
+        "name": "Acuerdo de confirmación de la gracia",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Los interlocutores acuerdan una confirmación visible del resultado; no se registra el mecanismo operativo.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "plinio",
+        "name": "Plinio (referente clásico sin identificar)",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Albert alude a Plinio en su discurso sobre el anfiteatro; no se determina si se trata del Viejo o el Joven.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "calpurnio",
+        "name": "Calpurnio (referente clásico citado)",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Albert lo invoca junto con Plinio al comentar el Coliseo; identidad exacta por verificar.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "teatro-argentina",
+        "name": "Teatro Argentina (Roma)",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Teatro donde los viajeros asisten a la ópera y Franz vuelve a ver a su anfitrión.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "parisina-donizetti",
+        "name": "Parisina (ópera de Donizetti)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Ópera programada en el teatro Argentina dentro del relato.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "domenico-cosselli",
+        "name": "Domenico Cosselli",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Intérprete citado por Albert y la nota 142; participación concreta en la representación ficticia no contrastada.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "napoleone-moriani",
+        "name": "Napoleone Moriani",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Tenor mencionado por Albert y nota 143.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "spech-cantante",
+        "name": "La Spech (cantante citada)",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Intérprete nombrada sin identificación completa en el texto.",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gaetano-donizetti",
+        "name": "Gaetano Donizetti",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Compositor de Parisina y Lucia di Lammermoor según la nota editorial.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "lucia-lammermoor",
+        "name": "Lucia di Lammermoor",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Ópera citada como referencia de la obra de Donizetti.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "walter-scott",
+        "name": "Walter Scott",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · La nota 141 vincula su novela con Lucia di Lammermoor.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "opera-comique",
+        "name": "Opéra-Comique (París)",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · La nota 144 contextualiza las comparaciones de Albert con los teatros parisinos.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "opera-paris",
+        "name": "Ópera de París",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Institución teatral evocada en el contraste con los teatros italianos.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "theatre-bouffes-parisiens",
+        "name": "Théâtre des Bouffes-Parisiens",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Referente posterior citado en nota 144, no participante de la trama de 1838.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "jacques-offenbach",
+        "name": "Jacques Offenbach",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Figura citada retrospectivamente en nota 144.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "condesa-g",
+        "name": "Condesa G. (personaje de la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Dama veneciana conocida por Franz en París; la nota 146 la relaciona con Guiccioli, sin convertir la escena novelesca en hecho biográfico.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "teresa-guiccioli",
+        "name": "Teresa Guiccioli (referente biográfico de nota 146)",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Persona histórica que la nota propone como referente de la condesa G.; vínculo literario, no identidad probada de toda la escena.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "henriette-sontag",
+        "name": "Henriette Sontag",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Albert la menciona al comparar intérpretes vocales.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "maria-malibran",
+        "name": "María Malibrán",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Cantante citada por Albert junto a Sontag.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "mujer-griega-roma",
+        "name": "Joven griega del teatro Argentina (sin nombre aún)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Franz observa a la mujer con el conde; su origen, parentesco y nombre no se acreditan todavía.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "corsair-byron",
+        "name": "The Corsair (poema de Byron)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Obra que la nota 149 cita en la comparación de la mujer griega con Medora.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "medora-corsair",
+        "name": "Medora (personaje de The Corsair)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Figura literaria que la condesa G. usa como comparación estética.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "henri-coreografo",
+        "name": "Henri (coreógrafo citado)",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · El narrador le atribuye la coreografía de Poliska; identificación completa pendiente.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "poliska-ballet",
+        "name": "Poliska (ballet citado)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Ballet intercalado durante la función de Parisina.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "theatre-nautique",
+        "name": "Théâtre Nautique (París)",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Institución mencionada en nota 150 en relación con Henri.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "salle-ventadour",
+        "name": "Salle Ventadour",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Sala mencionada en nota 150 sobre la trayectoria del Théâtre Nautique.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "azoo-parisina",
+        "name": "Azzo (personaje de Parisina)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Personaje de la ópera que interpreta la revelación amorosa de Parisina.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "hugo-parisina",
+        "name": "Hugo (personaje de Parisina)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Personaje amado por Parisina, citado en la descripción del dúo.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "parisina-personaje",
+        "name": "Parisina (personaje de la ópera)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · El narrador describe la revelación involuntaria de su amor por Hugo; no es una escena histórica verificada.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "lord-ruthwen",
+        "name": "Lord Ruthwen (personaje de El vampiro)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · La condesa compara al desconocido con el personaje; se distingue comparación literaria de identificación.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "el-vampiro-polidori",
+        "name": "El vampiro (relato de Polidori)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Obra mencionada en nota 152, donde aparece Lord Ruthwen.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "john-william-polidori",
+        "name": "John William Polidori",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Autor identificado por nota 152; la supuesta influencia en Dumas queda atribuida a la edición.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "reconocimiento-simbad-teatro",
+        "name": "Reconocimiento del anfitrión en el teatro",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Franz reconoce el rostro de su anfitrión de Montecristo cuando este queda iluminado; vincula provisionalmente la voz oída en el Coliseo.",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "temor-condesa-g",
+        "name": "Temor de la condesa G. ante el desconocido",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · La dama atribuye al hombre una apariencia vampírica, invocando a Byron; Franz duda si su reacción es sincera o teatral.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "blin-textil",
+        "name": "Blin (referencia de sastrería/textil)",
+        "kind": "Empresa ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Albert lo cita como comparación del buen vestir del desconocido; identidad comercial histórica pendiente.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "humann-sastre",
+        "name": "Humann (sastre citado)",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Nombre de sastre que Albert evoca y nota 155 contextualiza; no se identifica proveedor del conde.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "plan-carreta-albert",
+        "name": "Propuesta de carreta para el Carnaval",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Albert plantea un medio de transporte alternativo y una mascarada inspirada en Léopold Robert.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pozzuoli",
+        "name": "Pozzuoli",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Lugar citado al imaginar el disfraz de campesina de la condesa.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "sorrento",
+        "name": "Sorrento",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Lugar aludido como alternativa de inspiración del disfraz.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "familia-borghese",
+        "name": "Familia Borghese",
+        "kind": "Organización",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Pastrini la evoca como comparación de nobleza del huésped; no acredita parentesco.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "oferta-carruaje-conde",
+        "name": "Oferta del conde de Montecristo a Franz y Albert",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Pastrini comunica la oferta de asientos y balcones; dos tarjetas y el criado formalizan la presentación.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "tarjetas-presentacion-conde",
+        "name": "Tarjetas de presentación del conde",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · El criado entrega las tarjetas y transmite su petición de visita.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "giges",
+        "name": "Giges (referencia clásica)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Franz evoca el anillo de invisibilidad; el relato platónico se cita en nota 159, no como poder real.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "anillo-giges",
+        "name": "Anillo de Giges (referente filosófico)",
+        "kind": "Objeto",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Objeto del relato alegórico aludido por Franz.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "platon",
+        "name": "Platón",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · La nota 159 atribuye a Platón el relato de Giges; se conserva como referencia filosófica.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "monte-pincio",
+        "name": "Monte Pincio (Roma)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Lugar citado al hablar del acceso al espectáculo público.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tavoletta-peppino-rondolo",
+        "name": "Tavoletta de Peppino y Andrea Rondolo",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Pastrini presenta el cartel que atribuye dos condenas al tribunal de la Rota; se distingue anuncio de resultado efectivo.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "tribunal-rota",
+        "name": "Tribunal de la Rota (referente citado)",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Tribunal al que el anuncio ficticio atribuye ambas sentencias; jurisdicción histórica por contrastar.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "andrea-rondolo",
+        "name": "Andrea Rondolo",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Condenado ficticio nombrado en la tavoletta por el asesinato de un canónigo; no se identifica con otros Andrea de la novela.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cesar-torlini",
+        "name": "César Torlini (canónigo ficticio)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · El cartel lo identifica como víctima de Rondolo.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "condena-rondolo",
+        "name": "Condena de Andrea Rondolo",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 34",
+        "note": "Capítulo 34 · Apariencia · Condena capital atribuida al tribunal en la novela.",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "entrevista-formal-conde-roma",
+        "name": "Encuentro formal de Franz, Albert y el conde",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Franz calla inicialmente su reconocimiento y acepta la presentación bajo el título del conde.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "bertuccio",
+        "name": "Bertuccio (mayordomo del conde)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Franz lo identifica por parecido con el hombre de la gruta, sin confirmación completa de esa intervención previa.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "lobanieff",
+        "name": "Príncipe Lobanieff (referente de la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Bertuccio afirma haber obtenido una ventana previamente alquilada al príncipe; no se equipara sin prueba al príncipe ruso anterior.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "ventana-popolo-conde",
+        "name": "Ventana adquirida por Bertuccio para el conde",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · El mayordomo declara haber conseguido una ventana pese a la escasez, a un precio que el conde no desea discutir.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cardenal-rospigliosi-roma",
+        "name": "Cardenal Rospigliosi (Roma, mención de 1838)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · El conde afirma haber oído hablar de la gracia en su tertulia; no se fusiona con los Rospigliosi de la historia de Faria.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "henri-talleyrand-chalais",
+        "name": "Henri de Talleyrand, conde de Chalais",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · El conde cita su ejecución como ejemplo histórico; los detalles del relato no se contrastan.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cardenal-richelieu",
+        "name": "Cardenal Richelieu",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Figura histórica evocada en la comparación con Chalais; su responsabilidad precisa requiere contraste externo.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "iroqueses",
+        "name": "Pueblos iroqueses (referente cultural)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · El conde emplea una generalización sobre suplicios; no se valida ni reproduce el estereotipo como hecho sobre el pueblo.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "debate-justicia-venganza",
+        "name": "Debate sobre pena, reparación y venganza",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · El conde defiende una equivalencia de sufrimiento, mientras Franz cuestiona que alguien sea juez en su propia causa; no se valida la venganza.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "tesis-venganza-proporcional",
+        "name": "Tesis del conde sobre equivalencia del sufrimiento",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · El personaje considera insuficiente una muerte rápida para reparar un daño prolongado; la tesis se distingue de una doctrina jurídica o recomendación.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "objecion-franz-justicia",
+        "name": "Objeción de Franz a la justicia privada",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Franz sostiene que odio e ira afectan al juicio y que el particular se expone a consecuencias legales.",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "edme-castaing",
+        "name": "Edme Castaing",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Albert dice haber presenciado su ejecución; la nota añade datos históricos no verificados en esta revisión.",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "almuerzo-conde-roma",
+        "name": "Almuerzo del conde con los viajeros",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · La hospitalidad y las explicaciones del conde modifican las impresiones de ambos invitados.",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "penitente-intermediario-peppino",
+        "name": "Penitente intermediario de la gracia",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Un visitante pide hablar con el conde y más tarde un penitente transmite el documento; la identidad entre ambos se mantiene inferida.",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "confirmacion-gracia-franz",
+        "name": "Confirmación visual que Franz vincula a la promesa",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Franz observa los balcones del conde y concluye que es el interlocutor del Coliseo; la confirmación posterior fortalece la identificación.",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "via-babuino",
+        "name": "Via del Babuino (Roma)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Vía citada por los viajeros al hablar de la plaza del Popolo.",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "via-frattina",
+        "name": "Via Frattina (Roma)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Vía romana citada en la escena previa a la ejecución.",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "palacio-fiano",
+        "name": "Palazzo Fiano",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Palacio citado junto a Rospoli en Roma.",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "via-ripetta",
+        "name": "Via di Ripetta (Roma)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Calle citada en la descripción de la plaza del Popolo.",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "santa-maria-popolo",
+        "name": "Basílica de Santa Maria del Popolo",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Templo real mencionado en la escena ficticia de los condenados.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cofradia-penitentes",
+        "name": "Cofradía de penitentes de la escena romana",
+        "kind": "Organización ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Cofradía narrativa que acompaña a los condenados y comunica la gracia.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "jefe-cofradia",
+        "name": "Jefe de la cofradía de penitentes",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Recibe y lee el documento de gracia dentro del relato.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "verdugo-roma",
+        "name": "Verdugo de la ejecución romana (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Ejecutor anónimo del episodio, sin atribución a una persona histórica.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "ayudantes-verdugo-roma",
+        "name": "Ayudantes del verdugo (novela)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Personajes colectivos de la escena pública.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "sacerdotes-condenados-roma",
+        "name": "Sacerdotes que acompañan a los condenados",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Personajes sin nombre, presentes en el episodio.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "documento-gracia-peppino",
+        "name": "Documento de gracia de Peppino",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · El jefe de la cofradía anuncia que el documento perdona la vida de Peppino; no se extrapola a absolución total o permiso real.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "gracia-peppino",
+        "name": "Gracia de Peppino (acontecimiento ficticio)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · El anuncio deja sin efecto la pena de muerte de Peppino en la escena; no acredita una sentencia histórica.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "ejecucion-rondolo",
+        "name": "Ejecución pública de Andrea Rondolo (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Tras anunciarse la gracia del otro condenado, Rondolo protesta y es ejecutado; se omiten detalles gráficos y operativos.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "publico-ejecucion-roma",
+        "name": "Público de la ejecución romana (novela)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · La multitud presenciada por los viajeros se muestra excitada; es caracterización literaria, no encuesta histórica.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "karl-moor",
+        "name": "Karl Moor (personaje de Schiller)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · El conde lo evoca al expresar una visión misantrópica de la humanidad.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "los-bandidos-schiller",
+        "name": "Los bandidos (obra de Schiller)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Obra citada en nota 167 como origen del personaje.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "friedrich-schiller",
+        "name": "Friedrich Schiller",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 35",
+        "note": "Capítulo 35 · La mazzolata · Escritor citado en nota 167.",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "campana-montecitorio",
+        "name": "Campana de Montecitorio (referente citado)",
+        "kind": "Objeto",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · El narrador la presenta como señal del inicio de la mascarada; las reglas de uso histórico requieren contraste.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "montecitorio",
+        "name": "Montecitorio (Roma)",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Lugar asociado a la campana que marca la transición de la ejecución al Carnaval.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "transicion-ejecucion-carnaval",
+        "name": "Transición de la ejecución a la fiesta",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz y Albert pasan de la conmoción a una celebración bulliciosa; el contraste es narrativo.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carruaje-conde-roma",
+        "name": "Carruaje del conde cedido a Franz y Albert",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · El conde deja el vehículo y sus criados a disposición de los viajeros durante el Carnaval.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "jacques-callot",
+        "name": "Jacques Callot",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Grabador citado en nota 168 y en la comparación del Carnaval con las tentaciones de san Antonio.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tentacion-san-antonio-callot",
+        "name": "La tentación de san Antonio (referencia a Callot)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Referente artístico del tumulto carnavalesco; no se identifica edición concreta.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "astarte",
+        "name": "Astarté (referencia mitológica)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Figura citada en la descripción metafórica de la multitud.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "odry",
+        "name": "Odry (actor citado)",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · El narrador lo menciona como referencia de un disfraz; identificación completa pendiente.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "el-oso-y-el-pacha",
+        "name": "El oso y el pachá (obra citada)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Obra evocada como comparación de un disfraz de Carnaval.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "domino-azul",
+        "name": "Dominó azul del balcón Rospoli",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz supone que oculta a la joven griega, sin observación que establezca su identidad.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "desconocida-carnaval-albert",
+        "name": "Desconocida del Carnaval (Teresa en el cortejo inicial)",
+        "kind": "Identidad ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert cree que la mujer de los ramilletes es aristócrata; capítulo 37 precisa quién participa y distingue el engaño. Capítulo 37 · Las catacumbas de San Sebastián · Peppino identifica a Teresa como participante del cortejo inicial y distingue al adolescente que acudió después a la cita. Se preserva la naturaleza atribuida de la identificación.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 37,
+            "characterRange": [
+              942053,
+              952553
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Peppino identifica a Teresa como participante del cortejo inicial y distingue al adolescente que acudió después a la cita. Se preserva la naturaleza atribuida de la identificación."
+          }
+        ]
+      },
+      {
+        "id": "ramillete-violetas-albert",
+        "name": "Ramilletes de violetas del Carnaval",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert los interpreta como señales de interés y conserva uno como recuerdo.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "interaccion-carnaval-albert",
+        "name": "Interacción de Albert con la desconocida",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Los viajeros interpretan un intercambio de flores y gestos como cortejo, aún sin identidad ni intención comprobadas.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "via-maratte",
+        "name": "Via delle Maratte (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Calle citada al concluir una jornada de Carnaval; grafía histórica pendiente.",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "italiana-argel-rossini",
+        "name": "L’italiana in Algeri (ópera)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Obra a la que Franz y Albert acuden; nota 169 identifica compositor y libretista.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gioachino-rossini",
+        "name": "Gioachino Rossini",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Compositor de la ópera citado en nota 169; distinto de otros Rossini.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "angelo-anelli",
+        "name": "Angelo Anelli",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Libretista mencionado por la nota 169.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "luigi-mosca",
+        "name": "Luigi Mosca",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Compositor de una versión anterior según la nota 169.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "didier-marion-delorme",
+        "name": "Didier (referente teatral)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert lo menciona al comparar el carácter del conde.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "antony-referente-teatral",
+        "name": "Antony (referente teatral)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert lo evoca junto a Didier; la nota 170 presenta ambos como personajes de Marion Delorme, atribución por contrastar.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "marion-delorme",
+        "name": "Marion Delorme (obra de Victor Hugo)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Obra identificada en nota 170; no se verifica la atribución de Antony a ella.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "victor-hugo",
+        "name": "Victor Hugo",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Autor mencionado en la nota 170.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "palco-conde-argentina",
+        "name": "Palco del conde en el Teatro Argentina",
+        "kind": "Objeto ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · El conde cede el palco cuando no lo utiliza; los jóvenes aceptan su hospitalidad.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "gregorio-xvi",
+        "name": "Gregorio XVI",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Papa histórico presentado por el narrador en la audiencia de Franz; la audiencia es ficticia.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "vaticano",
+        "name": "Vaticano (referente citado)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz visita la sede pontificia antes de regresar a la fonda.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "audiencia-franz-papa",
+        "name": "Audiencia pontificia de Franz (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · La embajada comunica una audiencia con el pontífice y Franz describe una experiencia devota.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carta-embajada-franz",
+        "name": "Carta de la embajada a Franz",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Documento por el que se comunica la audiencia.",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carta-desconocida-albert",
+        "name": "Billete de la desconocida a Albert",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert interpreta la respuesta escrita como prueba de interés y alta posición social; se omiten detalles de la cita y del engaño.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "duque-bracciano",
+        "name": "Duque de Bracciano (personaje de la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Anfitrión del baile e identificado con el entorno Torlonia en el relato; referente histórico preciso no contrastado.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "baile-bracciano",
+        "name": "Baile del duque de Bracciano",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Reunión aristocrática a la que los viajeros reciben invitación; sirve de marco a la desaparición de Albert.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "academia-inscripciones",
+        "name": "Académie des Inscriptions et Belles-Lettres",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz la invoca irónicamente al escuchar la renovada afición de Albert por la arqueología.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "teatro-palli",
+        "name": "Teatro Palli (nombre de la edición)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · El conde afirma que irá a este teatro; identificación histórica por contrastar.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cuaresma",
+        "name": "Cuaresma (referente litúrgico)",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · El narrador presenta el final de la mascarada como transición a la Cuaresma; no se acredita la fecha de las fiestas descritas.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "palacio-venecia-roma",
+        "name": "Palazzo Venezia (Roma)",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Palacio citado en la descripción del recorrido y de la festividad.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "barberi-carnaval",
+        "name": "Carreras de barberi (tradición citada)",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Competición que el relato presenta como parte del carnaval; resultado y cifras pertenecen a la narración.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "vendedor-moccoli",
+        "name": "Vendedores de moccoli (colectivo narrativo)",
+        "kind": "Colectivo ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Comerciantes de velas que aparecen durante la celebración.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "eolo",
+        "name": "Eolo (mitología griega)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · El narrador lo menciona al comparar el juego de las velas con el viento.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "aquilon",
+        "name": "Aquilón (personificación del viento del norte)",
+        "kind": "Personaje mitológico",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Figura mitológica citada junto con Eolo.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "iglesia-san-giacomo-roma",
+        "name": "Iglesia de San Giacomo (referencia romana)",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Lugar citado en la cita de Albert; no se reproducen instrucciones de la trampa.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "via-macello",
+        "name": "Via Macello (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz dice haber perdido de vista a su amigo en esta calle; identificación histórica pendiente.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cita-carnaval-albert",
+        "name": "Cita de Albert durante el Carnaval",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz observa a Albert marcharse con una persona a quien toma por la desconocida; no confirma su identidad.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "fin-carnaval-roma",
+        "name": "Final del Carnaval romano (escena narrativa)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 36",
+        "note": "Capítulo 36 · El carnaval de Roma · Las luces y el ruido cesan con la señal colectiva y Franz pasa de la euforia a la inquietud.",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "desaparicion-albert",
+        "name": "Ausencia de Albert tras la cita",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz espera sin noticias y el duque y la condesa expresan preocupación antes de que llegue la carta.",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "duquesa-bracciano",
+        "name": "Duquesa de Bracciano (personaje citado)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El narrador la presenta como heredera de los Colonna y anfitriona de las fiestas romanas.",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "familia-colonna",
+        "name": "Familia Colonna",
+        "kind": "Organización",
+        "subtitle": "Referente citado · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Linaje aristocrático citado por el narrador; no se valida genealogía concreta de la duquesa ficticia.",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "torlonia-hermano",
+        "name": "Señor de Torlonia (hermano del duque en el relato)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Acompaña a la condesa G.; Albert lo menciona como posible fuente de financiación.",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "palacio-bracciano",
+        "name": "Palacio Bracciano (lugar del relato)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Ubicación del baile según el narrador; identificación histórica y residencia exacta por contrastar.",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "plaza-santos-apostoles",
+        "name": "Piazza dei Santi Apostoli",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Lugar mencionado en relación con el palacio Bracciano.",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "carta-rescate-albert",
+        "name": "Carta de Albert y posdata de Vampa",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Carta de Albert con solicitud de fondos y posdata atribuida a Vampa, que exige 4.000 piastras; el testimonio se distingue de la amenaza narrada y no se detalla su ejecución.",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "letra-credito-albert",
+        "name": "Letra de crédito de Albert",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El relato indica un crédito inicial de 6.000 piastras, del que quedan 3.000 tras gastos previos.",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "demanda-rescate-albert",
+        "name": "Demanda de rescate de Albert",
+        "kind": "Obligación ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa exige 4.000 piastras en la ficción; no se afirma equivalencia monetaria histórica.",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "brecha-fondos-franz",
+        "name": "Déficit de fondos para el rescate",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz calcula que con los fondos disponibles todavía faltan entre 700 y 800 piastras, aproximadamente.",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "consulta-franz-conde-rescate",
+        "name": "Consulta de Franz al conde por el secuestro",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz presenta la carta y solicita intervención; el conde ofrece dinero y después decide acudir a Vampa.",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "testimonio-peppino-secuestro",
+        "name": "Relato de Peppino sobre el secuestro",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Peppino atribuye el cortejo inicial a Teresa y la posterior suplantación a Beppo, bajo conocimiento de Vampa; parte del relato es indirecta.",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "beppo-adolescente",
+        "name": "Beppo (adolescente del relato de Peppino)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Personaje de quince años según Peppino, que suplanta a la mujer de la cita; identidad respecto del Beppo informante del capítulo 34 no resuelta.",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "secuestro-albert",
+        "name": "Secuestro de Albert (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Peppino relata cómo la cita aparente desemboca en el cautiverio de Albert; se omiten procedimientos de engaño y captura.",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "catacumbas-san-sebastian",
+        "name": "Catacumbas de San Sebastián (Roma)",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Monumento real que la novela utiliza como escenario del cautiverio y de la liberación.",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "permiso-gobernador-roma",
+        "name": "Permiso del gobernador de Roma (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Documento que el conde presenta para acreditar libertad de entrada y salida de la ciudad; no demuestra un permiso histórico real.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "via-appia",
+        "name": "Vía Apia (Roma)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Calzada real citada en el viaje de los personajes; se omite itinerario operativo del secuestro.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "circo-caracalla",
+        "name": "Circo de Caracalla (nombre de la edición)",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Monumento referido durante la escena; identificación histórica exacta pendiente.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "puerta-san-sebastian",
+        "name": "Porta San Sebastiano",
+        "kind": "Monumento",
+        "subtitle": "Referente citado · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Puerta romana mencionada durante el viaje de los personajes.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "reunion-vampa-conde-catacumbas",
+        "name": "Encuentro del conde con Vampa en las catacumbas",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz presencia el reconocimiento del conde por Vampa y su reclamación de la libertad de Albert.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pacto-proteccion-vampa",
+        "name": "Pacto previo de Vampa con Montecristo",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El conde afirma que Vampa se comprometió a respetar a sus amigos y Vampa acepta que ha incumplido el pacto.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "liberacion-albert",
+        "name": "Liberación de Albert sin pago del rescate",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa acepta la reclamación del conde y Albert queda libre; el relato vincula el desenlace al pacto previo.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "gratitud-albert-conde",
+        "name": "Declaración de gratitud de Albert al conde",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Albert agradece los servicios y la liberación, y ofrece reciprocidad; Franz observa una vacilación del conde.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "comentarios-cesar",
+        "name": "Comentarios de César (obra citada)",
+        "kind": "Obra",
+        "subtitle": "Referente citado · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa afirma que es su libro predilecto; no se identifica cuál de los Comentarios en concreto.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "galop-danza",
+        "name": "Galop (danza citada)",
+        "kind": "Objeto",
+        "subtitle": "Referente citado · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Baile que Albert menciona antes de regresar al salón; nota 174 contiene una posible errata sobre su evolución.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "retorno-albert-baile",
+        "name": "Regreso de Albert al baile de Bracciano",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 37",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Tras la liberación, los amigos regresan al baile y Franz observa el contraste entre gratitud y reacción del conde.",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "oferta-reciprocidad-albert",
+        "name": "Oferta de reciprocidad y contactos de Albert",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Albert ofrece ayuda personal y la de su familia; el conde declara haber esperado esa oportunidad.",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "introduccion-conde-paris",
+        "name": "Compromiso de introducción de Montecristo en París",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · El conde solicita acceso al círculo social de Albert y este acepta; sus proyectos concretos aún no se conocen.",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carta-familia-albert",
+        "name": "Carta que llama a Albert a París",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Albert anuncia una carta sobre una alianza matrimonial con una familia prestigiosa; no identifica a la prometida en este capítulo.",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "alianza-matrimonial-albert",
+        "name": "Proyecto de matrimonio de Albert",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Albert afirma que su familia prepara una alianza de prestigio; no se anticipa la identidad de la futura esposa.",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cita-paris-montecristo",
+        "name": "Cita parisina del 21 de mayo (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Albert y el conde acuerdan reunirse el 21 de mayo; la fecha previa de 21 de febrero contradice el anuncio del capítulo 34 que databa la ejecución el 22. No se convierte en acontecimiento histórico.",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pabellon-albert-paris",
+        "name": "Pabellón de Albert en la residencia de Morcerf",
+        "kind": "Lugar ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Albert describe una vivienda separada en el palacio paterno en la calle de Helder.",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "relato-franz-albert",
+        "name": "Relato de Franz a Albert sobre Montecristo",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Franz reúne recuerdos de la isla, el Coliseo, Peppino y la liberación para explicar su inquietud; distingue observación y reconstrucción.",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "portsmouth",
+        "name": "Portsmouth",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Albert lo menciona al explicar la posesión de yates por personas ricas; no se valida su argumento como prueba del origen de la fortuna.",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "southampton",
+        "name": "Southampton",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Segundo puerto inglés citado en la explicación alternativa.",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "interpretacion-albert-conde",
+        "name": "Interpretación favorable de Albert sobre Montecristo",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Albert propone explicaciones benignas para riqueza, yate y vínculos y reconoce que el beneficio recibido influye en su evaluación.",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "dudas-franz-fortuna-conde",
+        "name": "Preguntas de Franz sobre identidad y fortuna del conde",
+        "kind": "Declaración ficticia",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Franz pregunta por nacionalidad, origen patrimonial, biografía y motivos; Albert opone su gratitud y el deber de corresponder.",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "baron-monthyon",
+        "name": "Jean-Baptiste-Antoine Auget de Montyon",
+        "kind": "Persona",
+        "subtitle": "Referente citado · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · La nota 176 identifica al filántropo citado por Albert; la comparación es irónica.",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "premio-monthyon",
+        "name": "Premio Montyon (referente filantrópico)",
+        "kind": "Institución",
+        "subtitle": "Referente citado · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Albert bromea con que el conde aspira al premio; no acredita una candidatura.",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tarjeta-recordatorio-cita",
+        "name": "Tarjeta de Albert recordando la cita",
+        "kind": "Documento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Albert deja una tarjeta al mozo de la fonda para reiterar el encuentro acordado.",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "separacion-viajeros-roma",
+        "name": "Separación de Franz y Albert tras el viaje romano",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Universo narrativo · F83 · capítulo 38",
+        "note": "Capítulo 38 · La cita · Albert parte hacia París y Franz hacia Venecia, al terminar esta etapa de la novela.",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
       }
     ],
     "canonicalDriveReview": {
@@ -14137,6 +16777,46 @@
           "readAt": "2026-12-14",
           "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
           "findings": "Capítulo 33 · Bandidos romanos completo. Escasez turística y relato atribuido a Pastrini sobre Vampa, Teresa y Cucumetto; referencias culturales."
+        },
+        {
+          "start": 801615,
+          "end": 855409,
+          "sha256": "a900b399b3081f531d346c220ab4eddf666928abfa424543ea0b9e8b00348b28",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 34 · Apariencia completo. Reconocimiento de Simbad en Roma, conversación del Coliseo, teatro Argentina, percepción de la condesa G., invitación y documentos judiciales."
+        },
+        {
+          "start": 855409,
+          "end": 890042,
+          "sha256": "93b8d5c0002e88e31f05976dced68f8b92e1364d7836f0502bc758a178ee95e2",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 35 · La mazzolata completo. Encuentro formal, Bertuccio, discusión sobre castigo, confirmación de identidad, gracia de Peppino y ejecución pública ficticia."
+        },
+        {
+          "start": 890042,
+          "end": 933053,
+          "sha256": "32364a967e3f2611ac40222f9ce062af28379e01aee13f9d8cbb176c355473da",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 36 · El carnaval de Roma completo. Transición emocional, anonimato carnavalesco, hospitalidad, cortejo aparente, audiencia pontificia y cita de Albert."
+        },
+        {
+          "start": 933053,
+          "end": 970530,
+          "sha256": "c169cb3746894668c6b39adec5ee2e773322ff57a7d1bfbf166ecf5602c8f063",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 37 · Las catacumbas de San Sebastián completo. Desaparición y secuestro de Albert, demanda de rescate, testimonio de Peppino, pacto previo con Vampa y liberación sin pago."
+        },
+        {
+          "start": 970530,
+          "end": 985128,
+          "sha256": "7579c91d114f3cbc6d3b5434377eabf43c45b93ce4b20b047c0784bae92c6bb9",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 38 · La cita completo. Reciprocidad, acceso a salones parisinos, cita futura, discrepancias entre Franz y Albert, incertidumbre sobre origen y fortuna del conde."
         }
       ]
     },
@@ -30236,6 +32916,4472 @@
         "characterRange": [
           789603,
           801615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "franz-epinay",
+        "b": "red-social-vampa",
+        "type": "Ficción · Hipótesis",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Tras oír a Pastrini, vincula tentativamente el alias Simbad y las relaciones de Vampa; el razonamiento no demuestra toda la extensión de la red.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-sixtina",
+        "b": "roma",
+        "type": "Ficción · Referencia geográfica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Vía real citada en el recorrido turístico.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "santa-maria-mayor",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Monumento que el narrador cita en el trayecto hacia el Coliseo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-urbana",
+        "b": "roma",
+        "type": "Ficción · Referencia geográfica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Topónimo romano citado durante el viaje.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-coliseo",
+        "b": "coliseo",
+        "type": "Ficción · Referencia espacial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Vía evocada por el narrador; nomenclatura histórica no contrastada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ostia",
+        "b": "identidad-simbad",
+        "type": "Ficción · Ámbito conjeturado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Lugar que Franz incluye al inferir la amplitud de las relaciones de Simbad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gaeta",
+        "b": "identidad-simbad",
+        "type": "Ficción · Ámbito conjeturado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Puerto citado por Franz en esa inferencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palermo",
+        "b": "identidad-simbad",
+        "type": "Ficción · Ámbito conjeturado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Ciudad mencionada al imaginar la red mediterránea del anfitrión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "meta-sudans",
+        "b": "coliseo",
+        "type": "Ficción · Contexto arqueológico",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · La edición escribe Mesa Sudans; referente topográfico de la visita al Coliseo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marcial-poeta",
+        "b": "coliseo",
+        "type": "Ficción · Alusión literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Poeta latino al que el narrador atribuye el elogio del anfiteatro; no confundir con otros Marcial.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "menfis",
+        "b": "marcial-poeta",
+        "type": "Ficción · Alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Ciudad evocada en la comparación atribuida a Marcial.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "babilonia",
+        "b": "marcial-poeta",
+        "type": "Ficción · Alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Ciudad evocada por el elogio literario del anfiteatro.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "flavio-vespasiano",
+        "b": "coliseo",
+        "type": "Ficción · Referencia histórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Emperador romano al que el texto asocia el anfiteatro; mención, no prueba histórica independiente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vestales",
+        "b": "coliseo",
+        "type": "Ficción · Contexto citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Sacerdotisas citadas por el narrador y nota 139, al describir los asientos del anfiteatro.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vesta",
+        "b": "vestales",
+        "type": "Ficción · Referencia religiosa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Diosa del hogar citada en nota 139.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "saturno-mitologia",
+        "b": "vesta",
+        "type": "Ficción · Alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Figura de la genealogía mitológica de la nota 139.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ops",
+        "b": "vesta",
+        "type": "Ficción · Alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Diosa citada en la genealogía de Vesta.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "neptuno",
+        "b": "vesta",
+        "type": "Ficción · Alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Figura citada en nota 139.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pluton-mitologia",
+        "b": "vesta",
+        "type": "Ficción · Alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Figura mitológica citada en nota 139.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "juno",
+        "b": "vesta",
+        "type": "Ficción · Alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Figura mitológica citada en nota 139.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ceres",
+        "b": "vesta",
+        "type": "Ficción · Alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Figura mitológica citada en nota 139.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cicerone-coliseo",
+        "b": "cicerone-roma",
+        "type": "Ficción · Colegas",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Segundo guía que se suma al cicerone de la fonda, sin nombre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cicerone-coliseo",
+        "b": "coliseo",
+        "type": "Ficción · Servicio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Segundo guía que se suma al cicerone de la fonda, sin nombre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "visita-coliseo-franz-albert",
+        "b": "franz-epinay",
+        "type": "Ficción · Participante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz y Albert observan el monumento; Franz se separa de los guías y escucha una conversación ajena.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "visita-coliseo-franz-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Participante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz y Albert observan el monumento; Franz se separa de los guías y escucha una conversación ajena.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "visita-coliseo-franz-albert",
+        "b": "coliseo",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz y Albert observan el monumento; Franz se separa de los guías y escucha una conversación ajena.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "san-juan-laterano",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Referente romano mencionado en la conversación; más adelante aparece en el cartel judicial.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reunion-coliseo-simbad-vampa",
+        "b": "franz-epinay",
+        "type": "Ficción · Testigo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz escucha a dos hombres discutir la suerte del condenado Peppino; reconoce una voz pero todavía no ve sus rostros con claridad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reunion-coliseo-simbad-vampa",
+        "b": "identidad-simbad",
+        "type": "Ficción · Identidad inferida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz escucha a dos hombres discutir la suerte del condenado Peppino; reconoce una voz pero todavía no ve sus rostros con claridad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reunion-coliseo-simbad-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · Identidad inferida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz escucha a dos hombres discutir la suerte del condenado Peppino; reconoce una voz pero todavía no ve sus rostros con claridad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reunion-coliseo-simbad-vampa",
+        "b": "coliseo",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz escucha a dos hombres discutir la suerte del condenado Peppino; reconoce una voz pero todavía no ve sus rostros con claridad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "peppino",
+        "b": "banda-vampa",
+        "type": "Ficción · Complicidad imputada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Pastor que Vampa afirma condenado por haber abastecido a su partida; la equivalencia del alias se confirma en el cartel narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "peppino",
+        "b": "luigi-vampa",
+        "type": "Ficción · Intercesión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Pastor que Vampa afirma condenado por haber abastecido a su partida; la equivalencia del alias se confirma en el cartel narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "beppo-informante",
+        "b": "reunion-coliseo-simbad-vampa",
+        "type": "Ficción · Referencia en diálogo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El interlocutor lo presenta como empleado de la cárcel que le facilita noticias; no se presupone que sea el Beppo adolescente del capítulo 37.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "castillo-san-angelo",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El interlocutor dice venir de esta fortaleza; función carcelaria concreta atribuida a la escena.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "castillo-san-angelo",
+        "b": "beppo-informante",
+        "type": "Ficción · Vínculo declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El interlocutor dice venir de esta fortaleza; función carcelaria concreta atribuida a la escena.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gobierno-pontificio",
+        "b": "banda-vampa",
+        "type": "Ficción · Conflicto narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Autoridad que el diálogo asocia a la represión de la banda; no se valida la concreta condena ficticia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "condena-peppino",
+        "b": "peppino",
+        "type": "Ficción · Condenado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Los interlocutores discuten la condena capital por supuesta colaboración con la banda; no equiparar la imputación a un hecho histórico.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "condena-peppino",
+        "b": "gobierno-pontificio",
+        "type": "Ficción · Autoridad narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Los interlocutores discuten la condena capital por supuesta colaboración con la banda; no equiparar la imputación a un hecho histórico.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "compromiso-salvar-peppino",
+        "b": "identidad-simbad",
+        "type": "Ficción · Compromiso",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El hombre de la capa se compromete a obtener una medida de gracia por medios económicos; se omiten detalles operativos de corrupción o violencia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "compromiso-salvar-peppino",
+        "b": "condena-peppino",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El hombre de la capa se compromete a obtener una medida de gracia por medios económicos; se omiten detalles operativos de corrupción o violencia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "compromiso-salvar-peppino",
+        "b": "luigi-vampa",
+        "type": "Ficción · Intercesor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El hombre de la capa se compromete a obtener una medida de gracia por medios económicos; se omiten detalles operativos de corrupción o violencia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "promesa-vampa-simbad",
+        "b": "luigi-vampa",
+        "type": "Ficción · Promesa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El interlocutor promete obediencia futura si se salva Peppino; la promesa revela una relación de influencia, no justificación moral.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "promesa-vampa-simbad",
+        "b": "identidad-simbad",
+        "type": "Ficción · Beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El interlocutor promete obediencia futura si se salva Peppino; la promesa revela una relación de influencia, no justificación moral.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "promesa-vampa-simbad",
+        "b": "compromiso-salvar-peppino",
+        "type": "Ficción · Condición",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El interlocutor promete obediencia futura si se salva Peppino; la promesa revela una relación de influencia, no justificación moral.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palacio-rospoli",
+        "b": "roma",
+        "type": "Ficción · Referencia espacial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El texto sitúa aquí los balcones del anfitrión y una confirmación visual posterior; sin verificar alquiler real.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "acuerdo-confirmacion-peppino",
+        "b": "compromiso-salvar-peppino",
+        "type": "Ficción · Confirmación prevista",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Los interlocutores acuerdan una confirmación visible del resultado; no se registra el mecanismo operativo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "acuerdo-confirmacion-peppino",
+        "b": "palacio-rospoli",
+        "type": "Ficción · Contexto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Los interlocutores acuerdan una confirmación visible del resultado; no se registra el mecanismo operativo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "plinio",
+        "b": "coliseo",
+        "type": "Ficción · Referencia literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Albert alude a Plinio en su discurso sobre el anfiteatro; no se determina si se trata del Viejo o el Joven.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "calpurnio",
+        "b": "coliseo",
+        "type": "Ficción · Referencia literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Albert lo invoca junto con Plinio al comentar el Coliseo; identidad exacta por verificar.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "teatro-argentina",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Teatro donde los viajeros asisten a la ópera y Franz vuelve a ver a su anfitrión.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "parisina-donizetti",
+        "b": "teatro-argentina",
+        "type": "Ficción · Representación narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Ópera programada en el teatro Argentina dentro del relato.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "domenico-cosselli",
+        "b": "parisina-donizetti",
+        "type": "Ficción · Intérprete citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Intérprete citado por Albert y la nota 142; participación concreta en la representación ficticia no contrastada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleone-moriani",
+        "b": "parisina-donizetti",
+        "type": "Ficción · Intérprete citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Tenor mencionado por Albert y nota 143.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "spech-cantante",
+        "b": "parisina-donizetti",
+        "type": "Ficción · Intérprete citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Intérprete nombrada sin identificación completa en el texto.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gaetano-donizetti",
+        "b": "parisina-donizetti",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Compositor de Parisina y Lucia di Lammermoor según la nota editorial.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lucia-lammermoor",
+        "b": "gaetano-donizetti",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Ópera citada como referencia de la obra de Donizetti.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "walter-scott",
+        "b": "lucia-lammermoor",
+        "type": "Ficción · Fuente literaria citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · La nota 141 vincula su novela con Lucia di Lammermoor.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "opera-comique",
+        "b": "albert-morcerf",
+        "type": "Ficción · Referencia cultural",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · La nota 144 contextualiza las comparaciones de Albert con los teatros parisinos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "opera-paris",
+        "b": "albert-morcerf",
+        "type": "Ficción · Referencia cultural",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Institución teatral evocada en el contraste con los teatros italianos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "theatre-bouffes-parisiens",
+        "b": "opera-comique",
+        "type": "Ficción · Contexto editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Referente posterior citado en nota 144, no participante de la trama de 1838.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacques-offenbach",
+        "b": "theatre-bouffes-parisiens",
+        "type": "Ficción · Contexto editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Figura citada retrospectivamente en nota 144.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "condesa-g",
+        "b": "franz-epinay",
+        "type": "Ficción · Conocida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Dama veneciana conocida por Franz en París; la nota 146 la relaciona con Guiccioli, sin convertir la escena novelesca en hecho biográfico.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "condesa-g",
+        "b": "albert-morcerf",
+        "type": "Ficción · Presentación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Dama veneciana conocida por Franz en París; la nota 146 la relaciona con Guiccioli, sin convertir la escena novelesca en hecho biográfico.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "teresa-guiccioli",
+        "b": "condesa-g",
+        "type": "Ficción · Identificación editorial propuesta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Persona histórica que la nota propone como referente de la condesa G.; vínculo literario, no identidad probada de toda la escena.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "teresa-guiccioli",
+        "b": "lord-byron",
+        "type": "Ficción · Referencia biográfica citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Persona histórica que la nota propone como referente de la condesa G.; vínculo literario, no identidad probada de toda la escena.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "henriette-sontag",
+        "b": "parisina-donizetti",
+        "type": "Ficción · Comparación artística",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Albert la menciona al comparar intérpretes vocales.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "maria-malibran",
+        "b": "parisina-donizetti",
+        "type": "Ficción · Comparación artística",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Cantante citada por Albert junto a Sontag.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mujer-griega-roma",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Acompañante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz observa a la mujer con el conde; su origen, parentesco y nombre no se acreditan todavía.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mujer-griega-roma",
+        "b": "teatro-argentina",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz observa a la mujer con el conde; su origen, parentesco y nombre no se acreditan todavía.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "corsair-byron",
+        "b": "lord-byron",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Obra que la nota 149 cita en la comparación de la mujer griega con Medora.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "medora-corsair",
+        "b": "corsair-byron",
+        "type": "Ficción · Personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Figura literaria que la condesa G. usa como comparación estética.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "medora-corsair",
+        "b": "mujer-griega-roma",
+        "type": "Ficción · Comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Figura literaria que la condesa G. usa como comparación estética.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "henri-coreografo",
+        "b": "poliska-ballet",
+        "type": "Ficción · Autoría atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El narrador le atribuye la coreografía de Poliska; identificación completa pendiente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "poliska-ballet",
+        "b": "teatro-argentina",
+        "type": "Ficción · Representación narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Ballet intercalado durante la función de Parisina.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "theatre-nautique",
+        "b": "henri-coreografo",
+        "type": "Ficción · Contexto editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Institución mencionada en nota 150 en relación con Henri.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "salle-ventadour",
+        "b": "theatre-nautique",
+        "type": "Ficción · Contexto editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Sala mencionada en nota 150 sobre la trayectoria del Théâtre Nautique.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "azoo-parisina",
+        "b": "parisina-donizetti",
+        "type": "Ficción · Personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Personaje de la ópera que interpreta la revelación amorosa de Parisina.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hugo-parisina",
+        "b": "parisina-donizetti",
+        "type": "Ficción · Personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Personaje amado por Parisina, citado en la descripción del dúo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "parisina-personaje",
+        "b": "parisina-donizetti",
+        "type": "Ficción · Personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El narrador describe la revelación involuntaria de su amor por Hugo; no es una escena histórica verificada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "parisina-personaje",
+        "b": "hugo-parisina",
+        "type": "Ficción · Vínculo narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El narrador describe la revelación involuntaria de su amor por Hugo; no es una escena histórica verificada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "parisina-personaje",
+        "b": "azoo-parisina",
+        "type": "Ficción · Vínculo narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El narrador describe la revelación involuntaria de su amor por Hugo; no es una escena histórica verificada.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lord-ruthwen",
+        "b": "condesa-g",
+        "type": "Ficción · Comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · La condesa compara al desconocido con el personaje; se distingue comparación literaria de identificación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lord-ruthwen",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Símil",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · La condesa compara al desconocido con el personaje; se distingue comparación literaria de identificación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "el-vampiro-polidori",
+        "b": "lord-ruthwen",
+        "type": "Ficción · Personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Obra mencionada en nota 152, donde aparece Lord Ruthwen.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "john-william-polidori",
+        "b": "el-vampiro-polidori",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Autor identificado por nota 152; la supuesta influencia en Dumas queda atribuida a la edición.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reconocimiento-simbad-teatro",
+        "b": "franz-epinay",
+        "type": "Ficción · Observador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz reconoce el rostro de su anfitrión de Montecristo cuando este queda iluminado; vincula provisionalmente la voz oída en el Coliseo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reconocimiento-simbad-teatro",
+        "b": "identidad-simbad",
+        "type": "Ficción · Identidad reconocida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz reconoce el rostro de su anfitrión de Montecristo cuando este queda iluminado; vincula provisionalmente la voz oída en el Coliseo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reconocimiento-simbad-teatro",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Identidad relacionada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz reconoce el rostro de su anfitrión de Montecristo cuando este queda iluminado; vincula provisionalmente la voz oída en el Coliseo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "temor-condesa-g",
+        "b": "condesa-g",
+        "type": "Ficción · Reacción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · La dama atribuye al hombre una apariencia vampírica, invocando a Byron; Franz duda si su reacción es sincera o teatral.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "temor-condesa-g",
+        "b": "lord-ruthwen",
+        "type": "Ficción · Analogía",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · La dama atribuye al hombre una apariencia vampírica, invocando a Byron; Franz duda si su reacción es sincera o teatral.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "temor-condesa-g",
+        "b": "reconocimiento-simbad-teatro",
+        "type": "Ficción · Contexto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · La dama atribuye al hombre una apariencia vampírica, invocando a Byron; Franz duda si su reacción es sincera o teatral.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "blin-textil",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Albert lo cita como comparación del buen vestir del desconocido; identidad comercial histórica pendiente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "humann-sastre",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Comparación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Nombre de sastre que Albert evoca y nota 155 contextualiza; no se identifica proveedor del conde.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "plan-carreta-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Propuesta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Albert plantea un medio de transporte alternativo y una mascarada inspirada en Léopold Robert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "plan-carreta-albert",
+        "b": "escasez-carruajes-roma",
+        "type": "Ficción · Respuesta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Albert plantea un medio de transporte alternativo y una mascarada inspirada en Léopold Robert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "plan-carreta-albert",
+        "b": "leopold-robert",
+        "type": "Ficción · Inspiración",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Albert plantea un medio de transporte alternativo y una mascarada inspirada en Léopold Robert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pozzuoli",
+        "b": "plan-carreta-albert",
+        "type": "Ficción · Referencia cultural",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Lugar citado al imaginar el disfraz de campesina de la condesa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sorrento",
+        "b": "plan-carreta-albert",
+        "type": "Ficción · Referencia cultural",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Lugar aludido como alternativa de inspiración del disfraz.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "familia-borghese",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Comparación atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Pastrini la evoca como comparación de nobleza del huésped; no acredita parentesco.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-carruaje-conde",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Oferente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Pastrini comunica la oferta de asientos y balcones; dos tarjetas y el criado formalizan la presentación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-carruaje-conde",
+        "b": "franz-epinay",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Pastrini comunica la oferta de asientos y balcones; dos tarjetas y el criado formalizan la presentación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-carruaje-conde",
+        "b": "albert-morcerf",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Pastrini comunica la oferta de asientos y balcones; dos tarjetas y el criado formalizan la presentación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-carruaje-conde",
+        "b": "palacio-rospoli",
+        "type": "Ficción · Lugar narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Pastrini comunica la oferta de asientos y balcones; dos tarjetas y el criado formalizan la presentación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tarjetas-presentacion-conde",
+        "b": "oferta-carruaje-conde",
+        "type": "Ficción · Formalización",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El criado entrega las tarjetas y transmite su petición de visita.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "giges",
+        "b": "franz-epinay",
+        "type": "Ficción · Analogía",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Franz evoca el anillo de invisibilidad; el relato platónico se cita en nota 159, no como poder real.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "anillo-giges",
+        "b": "giges",
+        "type": "Ficción · Relato",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Objeto del relato alegórico aludido por Franz.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "platon",
+        "b": "anillo-giges",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · La nota 159 atribuye a Platón el relato de Giges; se conserva como referencia filosófica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "monte-pincio",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Lugar citado al hablar del acceso al espectáculo público.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tavoletta-peppino-rondolo",
+        "b": "condena-peppino",
+        "type": "Ficción · Anuncio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Pastrini presenta el cartel que atribuye dos condenas al tribunal de la Rota; se distingue anuncio de resultado efectivo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tavoletta-peppino-rondolo",
+        "b": "peppino",
+        "type": "Ficción · Nombre y alias",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Pastrini presenta el cartel que atribuye dos condenas al tribunal de la Rota; se distingue anuncio de resultado efectivo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tavoletta-peppino-rondolo",
+        "b": "tribunal-rota",
+        "type": "Ficción · Autoridad declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Pastrini presenta el cartel que atribuye dos condenas al tribunal de la Rota; se distingue anuncio de resultado efectivo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tribunal-rota",
+        "b": "gobierno-pontificio",
+        "type": "Ficción · Contexto institucional",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Tribunal al que el anuncio ficticio atribuye ambas sentencias; jurisdicción histórica por contrastar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "andrea-rondolo",
+        "b": "tavoletta-peppino-rondolo",
+        "type": "Ficción · Condenado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Condenado ficticio nombrado en la tavoletta por el asesinato de un canónigo; no se identifica con otros Andrea de la novela.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cesar-torlini",
+        "b": "andrea-rondolo",
+        "type": "Ficción · Víctima atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El cartel lo identifica como víctima de Rondolo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cesar-torlini",
+        "b": "san-juan-laterano",
+        "type": "Ficción · Ministerio narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El cartel lo identifica como víctima de Rondolo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "condena-rondolo",
+        "b": "andrea-rondolo",
+        "type": "Ficción · Condenado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Condena capital atribuida al tribunal en la novela.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "condena-rondolo",
+        "b": "tavoletta-peppino-rondolo",
+        "type": "Ficción · Anuncio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · Condena capital atribuida al tribunal en la novela.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "huesped-rico-hotel",
+        "b": "edmond-dantes",
+        "type": "Ficción · Identidad adoptada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El capítulo culmina al identificar al huésped de Roma con el anfitrión de la isla y el hombre del Coliseo. Se conserva el ID anterior y se resuelve su identidad narrativa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "huesped-rico-hotel",
+        "b": "identidad-simbad",
+        "type": "Ficción · Misma persona",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El capítulo culmina al identificar al huésped de Roma con el anfitrión de la isla y el hombre del Coliseo. Se conserva el ID anterior y se resuelve su identidad narrativa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "huesped-rico-hotel",
+        "b": "reunion-coliseo-simbad-vampa",
+        "type": "Ficción · Participación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 34 · Apariencia · El capítulo culmina al identificar al huésped de Roma con el anfitrión de la isla y el hombre del Coliseo. Se conserva el ID anterior y se resuelve su identidad narrativa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entrevista-formal-conde-roma",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Anfitrión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Franz calla inicialmente su reconocimiento y acepta la presentación bajo el título del conde.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entrevista-formal-conde-roma",
+        "b": "franz-epinay",
+        "type": "Ficción · Invitado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Franz calla inicialmente su reconocimiento y acepta la presentación bajo el título del conde.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entrevista-formal-conde-roma",
+        "b": "albert-morcerf",
+        "type": "Ficción · Invitado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Franz calla inicialmente su reconocimiento y acepta la presentación bajo el título del conde.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "bertuccio",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Mayordomo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Franz lo identifica por parecido con el hombre de la gruta, sin confirmación completa de esa intervención previa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "bertuccio",
+        "b": "gruta-simbad",
+        "type": "Ficción · Reconocimiento probable",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Franz lo identifica por parecido con el hombre de la gruta, sin confirmación completa de esa intervención previa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "lobanieff",
+        "b": "bertuccio",
+        "type": "Ficción · Negociación narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Bertuccio afirma haber obtenido una ventana previamente alquilada al príncipe; no se equipara sin prueba al príncipe ruso anterior.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ventana-popolo-conde",
+        "b": "bertuccio",
+        "type": "Ficción · Gestión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El mayordomo declara haber conseguido una ventana pese a la escasez, a un precio que el conde no desea discutir.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ventana-popolo-conde",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El mayordomo declara haber conseguido una ventana pese a la escasez, a un precio que el conde no desea discutir.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cardenal-rospigliosi-roma",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Fuente alegada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El conde afirma haber oído hablar de la gracia en su tertulia; no se fusiona con los Rospigliosi de la historia de Faria.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "henri-talleyrand-chalais",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Alusión histórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El conde cita su ejecución como ejemplo histórico; los detalles del relato no se contrastan.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cardenal-richelieu",
+        "b": "henri-talleyrand-chalais",
+        "type": "Ficción · Referencia citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Figura histórica evocada en la comparación con Chalais; su responsabilidad precisa requiere contraste externo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "iroqueses",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Alusión atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El conde emplea una generalización sobre suplicios; no se valida ni reproduce el estereotipo como hecho sobre el pueblo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "debate-justicia-venganza",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Tesis",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El conde defiende una equivalencia de sufrimiento, mientras Franz cuestiona que alguien sea juez en su propia causa; no se valida la venganza.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "debate-justicia-venganza",
+        "b": "franz-epinay",
+        "type": "Ficción · Objeción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El conde defiende una equivalencia de sufrimiento, mientras Franz cuestiona que alguien sea juez en su propia causa; no se valida la venganza.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "debate-justicia-venganza",
+        "b": "albert-morcerf",
+        "type": "Ficción · Interlocutor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El conde defiende una equivalencia de sufrimiento, mientras Franz cuestiona que alguien sea juez en su propia causa; no se valida la venganza.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tesis-venganza-proporcional",
+        "b": "debate-justicia-venganza",
+        "type": "Ficción · Tesis atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El personaje considera insuficiente una muerte rápida para reparar un daño prolongado; la tesis se distingue de una doctrina jurídica o recomendación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tesis-venganza-proporcional",
+        "b": "justicia-privada-simbad",
+        "type": "Ficción · Continuidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El personaje considera insuficiente una muerte rápida para reparar un daño prolongado; la tesis se distingue de una doctrina jurídica o recomendación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "objecion-franz-justicia",
+        "b": "debate-justicia-venganza",
+        "type": "Ficción · Contraste",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Franz sostiene que odio e ira afectan al juicio y que el particular se expone a consecuencias legales.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "objecion-franz-justicia",
+        "b": "franz-epinay",
+        "type": "Ficción · Autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Franz sostiene que odio e ira afectan al juicio y que el particular se expone a consecuencias legales.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edme-castaing",
+        "b": "albert-morcerf",
+        "type": "Ficción · Testimonio atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Albert dice haber presenciado su ejecución; la nota añade datos históricos no verificados en esta revisión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "almuerzo-conde-roma",
+        "b": "entrevista-formal-conde-roma",
+        "type": "Ficción · Continuidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · La hospitalidad y las explicaciones del conde modifican las impresiones de ambos invitados.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "almuerzo-conde-roma",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Anfitrión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · La hospitalidad y las explicaciones del conde modifican las impresiones de ambos invitados.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "penitente-intermediario-peppino",
+        "b": "compromiso-salvar-peppino",
+        "type": "Ficción · Intermediación narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Un visitante pide hablar con el conde y más tarde un penitente transmite el documento; la identidad entre ambos se mantiene inferida.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "confirmacion-gracia-franz",
+        "b": "acuerdo-confirmacion-peppino",
+        "type": "Ficción · Contraste",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Franz observa los balcones del conde y concluye que es el interlocutor del Coliseo; la confirmación posterior fortalece la identificación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "confirmacion-gracia-franz",
+        "b": "reunion-coliseo-simbad-vampa",
+        "type": "Ficción · Identificación reforzada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Franz observa los balcones del conde y concluye que es el interlocutor del Coliseo; la confirmación posterior fortalece la identificación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-babuino",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Vía citada por los viajeros al hablar de la plaza del Popolo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-frattina",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Vía romana citada en la escena previa a la ejecución.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palacio-fiano",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Palacio citado junto a Rospoli en Roma.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-ripetta",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Calle citada en la descripción de la plaza del Popolo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "santa-maria-popolo",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Templo real mencionado en la escena ficticia de los condenados.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cofradia-penitentes",
+        "b": "condena-peppino",
+        "type": "Ficción · Intervención",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Cofradía narrativa que acompaña a los condenados y comunica la gracia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jefe-cofradia",
+        "b": "cofradia-penitentes",
+        "type": "Ficción · Jefatura",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Recibe y lee el documento de gracia dentro del relato.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "verdugo-roma",
+        "b": "condena-rondolo",
+        "type": "Ficción · Intervención",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Ejecutor anónimo del episodio, sin atribución a una persona histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ayudantes-verdugo-roma",
+        "b": "verdugo-roma",
+        "type": "Ficción · Asistencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Personajes colectivos de la escena pública.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sacerdotes-condenados-roma",
+        "b": "condena-rondolo",
+        "type": "Ficción · Acompañamiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Personajes sin nombre, presentes en el episodio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "sacerdotes-condenados-roma",
+        "b": "condena-peppino",
+        "type": "Ficción · Acompañamiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Personajes sin nombre, presentes en el episodio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "documento-gracia-peppino",
+        "b": "jefe-cofradia",
+        "type": "Ficción · Lectura",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El jefe de la cofradía anuncia que el documento perdona la vida de Peppino; no se extrapola a absolución total o permiso real.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "documento-gracia-peppino",
+        "b": "peppino",
+        "type": "Ficción · Beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El jefe de la cofradía anuncia que el documento perdona la vida de Peppino; no se extrapola a absolución total o permiso real.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "documento-gracia-peppino",
+        "b": "compromiso-salvar-peppino",
+        "type": "Ficción · Cumplimiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El jefe de la cofradía anuncia que el documento perdona la vida de Peppino; no se extrapola a absolución total o permiso real.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gracia-peppino",
+        "b": "documento-gracia-peppino",
+        "type": "Ficción · Fundamento narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El anuncio deja sin efecto la pena de muerte de Peppino en la escena; no acredita una sentencia histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gracia-peppino",
+        "b": "condena-peppino",
+        "type": "Ficción · Modificación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El anuncio deja sin efecto la pena de muerte de Peppino en la escena; no acredita una sentencia histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gracia-peppino",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Intercesión atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El anuncio deja sin efecto la pena de muerte de Peppino en la escena; no acredita una sentencia histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ejecucion-rondolo",
+        "b": "andrea-rondolo",
+        "type": "Ficción · Persona condenada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Tras anunciarse la gracia del otro condenado, Rondolo protesta y es ejecutado; se omiten detalles gráficos y operativos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ejecucion-rondolo",
+        "b": "condena-rondolo",
+        "type": "Ficción · Resultado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Tras anunciarse la gracia del otro condenado, Rondolo protesta y es ejecutado; se omiten detalles gráficos y operativos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ejecucion-rondolo",
+        "b": "gracia-peppino",
+        "type": "Ficción · Contraste",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Tras anunciarse la gracia del otro condenado, Rondolo protesta y es ejecutado; se omiten detalles gráficos y operativos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "publico-ejecucion-roma",
+        "b": "ejecucion-rondolo",
+        "type": "Ficción · Espectadores",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · La multitud presenciada por los viajeros se muestra excitada; es caracterización literaria, no encuesta histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "karl-moor",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Referencia literaria",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · El conde lo evoca al expresar una visión misantrópica de la humanidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "los-bandidos-schiller",
+        "b": "karl-moor",
+        "type": "Ficción · Personaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Obra citada en nota 167 como origen del personaje.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "friedrich-schiller",
+        "b": "los-bandidos-schiller",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 35 · La mazzolata · Escritor citado en nota 167.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "campana-montecitorio",
+        "b": "carnaval-roma-1838",
+        "type": "Ficción · Señal narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El narrador la presenta como señal del inicio de la mascarada; las reglas de uso histórico requieren contraste.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "montecitorio",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Lugar asociado a la campana que marca la transición de la ejecución al Carnaval.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "transicion-ejecucion-carnaval",
+        "b": "ejecucion-rondolo",
+        "type": "Ficción · Antecedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz y Albert pasan de la conmoción a una celebración bulliciosa; el contraste es narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "transicion-ejecucion-carnaval",
+        "b": "carnaval-roma-1838",
+        "type": "Ficción · Contexto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz y Albert pasan de la conmoción a una celebración bulliciosa; el contraste es narrativo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carruaje-conde-roma",
+        "b": "oferta-carruaje-conde",
+        "type": "Ficción · Cumplimiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El conde deja el vehículo y sus criados a disposición de los viajeros durante el Carnaval.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carruaje-conde-roma",
+        "b": "albert-morcerf",
+        "type": "Ficción · Usuario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El conde deja el vehículo y sus criados a disposición de los viajeros durante el Carnaval.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carruaje-conde-roma",
+        "b": "franz-epinay",
+        "type": "Ficción · Usuario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El conde deja el vehículo y sus criados a disposición de los viajeros durante el Carnaval.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jacques-callot",
+        "b": "carnaval-roma-1838",
+        "type": "Ficción · Símil",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Grabador citado en nota 168 y en la comparación del Carnaval con las tentaciones de san Antonio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tentacion-san-antonio-callot",
+        "b": "jacques-callot",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Referente artístico del tumulto carnavalesco; no se identifica edición concreta.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "astarte",
+        "b": "tentacion-san-antonio-callot",
+        "type": "Ficción · Símil",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Figura citada en la descripción metafórica de la multitud.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "odry",
+        "b": "el-oso-y-el-pacha",
+        "type": "Ficción · Referencia teatral",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El narrador lo menciona como referencia de un disfraz; identificación completa pendiente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "el-oso-y-el-pacha",
+        "b": "carnaval-roma-1838",
+        "type": "Ficción · Referencia cultural",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Obra evocada como comparación de un disfraz de Carnaval.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "domino-azul",
+        "b": "mujer-griega-roma",
+        "type": "Ficción · Identificación conjeturada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz supone que oculta a la joven griega, sin observación que establezca su identidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "domino-azul",
+        "b": "palacio-rospoli",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz supone que oculta a la joven griega, sin observación que establezca su identidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "desconocida-carnaval-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Interacción narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert cree que la mujer de los ramilletes es aristócrata; capítulo 37 precisa quién participa y distingue el engaño.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ramillete-violetas-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Interpretación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert los interpreta como señales de interés y conserva uno como recuerdo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ramillete-violetas-albert",
+        "b": "desconocida-carnaval-albert",
+        "type": "Ficción · Remitente aparente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert los interpreta como señales de interés y conserva uno como recuerdo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interaccion-carnaval-albert",
+        "b": "ramillete-violetas-albert",
+        "type": "Ficción · Señales",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Los viajeros interpretan un intercambio de flores y gestos como cortejo, aún sin identidad ni intención comprobadas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interaccion-carnaval-albert",
+        "b": "desconocida-carnaval-albert",
+        "type": "Ficción · Participante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Los viajeros interpretan un intercambio de flores y gestos como cortejo, aún sin identidad ni intención comprobadas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-maratte",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Calle citada al concluir una jornada de Carnaval; grafía histórica pendiente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "italiana-argel-rossini",
+        "b": "teatro-argentina",
+        "type": "Ficción · Representación narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Obra a la que Franz y Albert acuden; nota 169 identifica compositor y libretista.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gioachino-rossini",
+        "b": "italiana-argel-rossini",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Compositor de la ópera citado en nota 169; distinto de otros Rossini.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "angelo-anelli",
+        "b": "italiana-argel-rossini",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Libretista mencionado por la nota 169.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luigi-mosca",
+        "b": "italiana-argel-rossini",
+        "type": "Ficción · Referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Compositor de una versión anterior según la nota 169.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "didier-marion-delorme",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Símil",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert lo menciona al comparar el carácter del conde.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "antony-referente-teatral",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Símil",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert lo evoca junto a Didier; la nota 170 presenta ambos como personajes de Marion Delorme, atribución por contrastar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marion-delorme",
+        "b": "didier-marion-delorme",
+        "type": "Ficción · Referencia editorial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Obra identificada en nota 170; no se verifica la atribución de Antony a ella.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "victor-hugo",
+        "b": "marion-delorme",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Autor mencionado en la nota 170.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palco-conde-argentina",
+        "b": "teatro-argentina",
+        "type": "Ficción · Ubicación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El conde cede el palco cuando no lo utiliza; los jóvenes aceptan su hospitalidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palco-conde-argentina",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Cesión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El conde cede el palco cuando no lo utiliza; los jóvenes aceptan su hospitalidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palco-conde-argentina",
+        "b": "albert-morcerf",
+        "type": "Ficción · Beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El conde cede el palco cuando no lo utiliza; los jóvenes aceptan su hospitalidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gregorio-xvi",
+        "b": "franz-epinay",
+        "type": "Ficción · Encuentro narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Papa histórico presentado por el narrador en la audiencia de Franz; la audiencia es ficticia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vaticano",
+        "b": "gregorio-xvi",
+        "type": "Ficción · Referencia espacial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz visita la sede pontificia antes de regresar a la fonda.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "audiencia-franz-papa",
+        "b": "franz-epinay",
+        "type": "Ficción · Visitante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · La embajada comunica una audiencia con el pontífice y Franz describe una experiencia devota.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "audiencia-franz-papa",
+        "b": "gregorio-xvi",
+        "type": "Ficción · Recepción narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · La embajada comunica una audiencia con el pontífice y Franz describe una experiencia devota.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-embajada-franz",
+        "b": "audiencia-franz-papa",
+        "type": "Ficción · Anuncio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Documento por el que se comunica la audiencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-desconocida-albert",
+        "b": "interaccion-carnaval-albert",
+        "type": "Ficción · Continuidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert interpreta la respuesta escrita como prueba de interés y alta posición social; se omiten detalles de la cita y del engaño.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-desconocida-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Albert interpreta la respuesta escrita como prueba de interés y alta posición social; se omiten detalles de la cita y del engaño.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duque-bracciano",
+        "b": "albert-morcerf",
+        "type": "Ficción · Invitación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Anfitrión del baile e identificado con el entorno Torlonia en el relato; referente histórico preciso no contrastado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duque-bracciano",
+        "b": "franz-epinay",
+        "type": "Ficción · Invitación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Anfitrión del baile e identificado con el entorno Torlonia en el relato; referente histórico preciso no contrastado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baile-bracciano",
+        "b": "duque-bracciano",
+        "type": "Ficción · Anfitrión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Reunión aristocrática a la que los viajeros reciben invitación; sirve de marco a la desaparición de Albert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baile-bracciano",
+        "b": "franz-epinay",
+        "type": "Ficción · Invitado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Reunión aristocrática a la que los viajeros reciben invitación; sirve de marco a la desaparición de Albert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baile-bracciano",
+        "b": "albert-morcerf",
+        "type": "Ficción · Invitado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Reunión aristocrática a la que los viajeros reciben invitación; sirve de marco a la desaparición de Albert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "academia-inscripciones",
+        "b": "albert-morcerf",
+        "type": "Ficción · Alusión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz la invoca irónicamente al escuchar la renovada afición de Albert por la arqueología.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "teatro-palli",
+        "b": "palco-conde-argentina",
+        "type": "Ficción · Motivo declarado de cesión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El conde afirma que irá a este teatro; identificación histórica por contrastar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cuaresma",
+        "b": "carnaval-roma-1838",
+        "type": "Ficción · Contexto cultural",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El narrador presenta el final de la mascarada como transición a la Cuaresma; no se acredita la fecha de las fiestas descritas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palacio-venecia-roma",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Palacio citado en la descripción del recorrido y de la festividad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "barberi-carnaval",
+        "b": "carnaval-roma-1838",
+        "type": "Ficción · Actividad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Competición que el relato presenta como parte del carnaval; resultado y cifras pertenecen a la narración.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vendedor-moccoli",
+        "b": "moccoletti",
+        "type": "Ficción · Actividad narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Comerciantes de velas que aparecen durante la celebración.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "eolo",
+        "b": "moccoletti",
+        "type": "Ficción · Símil",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · El narrador lo menciona al comparar el juego de las velas con el viento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "aquilon",
+        "b": "eolo",
+        "type": "Ficción · Símil",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Figura mitológica citada junto con Eolo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "iglesia-san-giacomo-roma",
+        "b": "roma",
+        "type": "Ficción · Referencia espacial",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Lugar citado en la cita de Albert; no se reproducen instrucciones de la trampa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-macello",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz dice haber perdido de vista a su amigo en esta calle; identificación histórica pendiente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cita-carnaval-albert",
+        "b": "carta-desconocida-albert",
+        "type": "Ficción · Antecedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz observa a Albert marcharse con una persona a quien toma por la desconocida; no confirma su identidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cita-carnaval-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Participante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz observa a Albert marcharse con una persona a quien toma por la desconocida; no confirma su identidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cita-carnaval-albert",
+        "b": "franz-epinay",
+        "type": "Ficción · Observador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Franz observa a Albert marcharse con una persona a quien toma por la desconocida; no confirma su identidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "fin-carnaval-roma",
+        "b": "carnaval-roma-1838",
+        "type": "Ficción · Final narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Las luces y el ruido cesan con la señal colectiva y Franz pasa de la euforia a la inquietud.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "fin-carnaval-roma",
+        "b": "cita-carnaval-albert",
+        "type": "Ficción · Contexto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 36 · El carnaval de Roma · Las luces y el ruido cesan con la señal colectiva y Franz pasa de la euforia a la inquietud.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "desaparicion-albert",
+        "b": "cita-carnaval-albert",
+        "type": "Ficción · Antecedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz espera sin noticias y el duque y la condesa expresan preocupación antes de que llegue la carta.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "desaparicion-albert",
+        "b": "baile-bracciano",
+        "type": "Ficción · Contexto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz espera sin noticias y el duque y la condesa expresan preocupación antes de que llegue la carta.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duquesa-bracciano",
+        "b": "duque-bracciano",
+        "type": "Ficción · Matrimonio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El narrador la presenta como heredera de los Colonna y anfitriona de las fiestas romanas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "familia-colonna",
+        "b": "duquesa-bracciano",
+        "type": "Ficción · Filiación declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Linaje aristocrático citado por el narrador; no se valida genealogía concreta de la duquesa ficticia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "torlonia-hermano",
+        "b": "duque-bracciano",
+        "type": "Ficción · Parentesco narrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Acompaña a la condesa G.; Albert lo menciona como posible fuente de financiación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "torlonia-hermano",
+        "b": "condesa-g",
+        "type": "Ficción · Acompañamiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Acompaña a la condesa G.; Albert lo menciona como posible fuente de financiación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "palacio-bracciano",
+        "b": "baile-bracciano",
+        "type": "Ficción · Lugar",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Ubicación del baile según el narrador; identificación histórica y residencia exacta por contrastar.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "plaza-santos-apostoles",
+        "b": "roma",
+        "type": "Ficción · Referencia geográfica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Lugar mencionado en relación con el palacio Bracciano.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-rescate-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Autor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Carta de Albert con solicitud de fondos y posdata atribuida a Vampa, que exige 4.000 piastras; el testimonio se distingue de la amenaza narrada y no se detalla su ejecución.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-rescate-albert",
+        "b": "luigi-vampa",
+        "type": "Ficción · Posdata",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Carta de Albert con solicitud de fondos y posdata atribuida a Vampa, que exige 4.000 piastras; el testimonio se distingue de la amenaza narrada y no se detalla su ejecución.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-rescate-albert",
+        "b": "franz-epinay",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Carta de Albert con solicitud de fondos y posdata atribuida a Vampa, que exige 4.000 piastras; el testimonio se distingue de la amenaza narrada y no se detalla su ejecución.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "letra-credito-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Titular",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El relato indica un crédito inicial de 6.000 piastras, del que quedan 3.000 tras gastos previos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "letra-credito-albert",
+        "b": "carta-rescate-albert",
+        "type": "Ficción · Financiación solicitada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El relato indica un crédito inicial de 6.000 piastras, del que quedan 3.000 tras gastos previos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "demanda-rescate-albert",
+        "b": "carta-rescate-albert",
+        "type": "Ficción · Documento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa exige 4.000 piastras en la ficción; no se afirma equivalencia monetaria histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "demanda-rescate-albert",
+        "b": "luigi-vampa",
+        "type": "Ficción · Exigencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa exige 4.000 piastras en la ficción; no se afirma equivalencia monetaria histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "demanda-rescate-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Afectado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa exige 4.000 piastras en la ficción; no se afirma equivalencia monetaria histórica.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "brecha-fondos-franz",
+        "b": "letra-credito-albert",
+        "type": "Ficción · Componente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz calcula que con los fondos disponibles todavía faltan entre 700 y 800 piastras, aproximadamente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "brecha-fondos-franz",
+        "b": "demanda-rescate-albert",
+        "type": "Ficción · Necesidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz calcula que con los fondos disponibles todavía faltan entre 700 y 800 piastras, aproximadamente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "brecha-fondos-franz",
+        "b": "franz-epinay",
+        "type": "Ficción · Cálculo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz calcula que con los fondos disponibles todavía faltan entre 700 y 800 piastras, aproximadamente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "consulta-franz-conde-rescate",
+        "b": "franz-epinay",
+        "type": "Ficción · Solicitud",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz presenta la carta y solicita intervención; el conde ofrece dinero y después decide acudir a Vampa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "consulta-franz-conde-rescate",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Intervención",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz presenta la carta y solicita intervención; el conde ofrece dinero y después decide acudir a Vampa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "consulta-franz-conde-rescate",
+        "b": "demanda-rescate-albert",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz presenta la carta y solicita intervención; el conde ofrece dinero y después decide acudir a Vampa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "peppino",
+        "b": "gracia-peppino",
+        "type": "Ficción · Antecedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El conde reconoce al mensajero de Vampa como Peppino, salvado previamente; el pastor expresa agradecimiento.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "peppino",
+        "b": "carta-rescate-albert",
+        "type": "Ficción · Portador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El conde reconoce al mensajero de Vampa como Peppino, salvado previamente; el pastor expresa agradecimiento.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testimonio-peppino-secuestro",
+        "b": "peppino",
+        "type": "Ficción · Informante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Peppino atribuye el cortejo inicial a Teresa y la posterior suplantación a Beppo, bajo conocimiento de Vampa; parte del relato es indirecta.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testimonio-peppino-secuestro",
+        "b": "luigi-vampa",
+        "type": "Ficción · Atribución",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Peppino atribuye el cortejo inicial a Teresa y la posterior suplantación a Beppo, bajo conocimiento de Vampa; parte del relato es indirecta.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "testimonio-peppino-secuestro",
+        "b": "albert-morcerf",
+        "type": "Ficción · Víctima",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Peppino atribuye el cortejo inicial a Teresa y la posterior suplantación a Beppo, bajo conocimiento de Vampa; parte del relato es indirecta.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "beppo-adolescente",
+        "b": "testimonio-peppino-secuestro",
+        "type": "Ficción · Identificación atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Personaje de quince años según Peppino, que suplanta a la mujer de la cita; identidad respecto del Beppo informante del capítulo 34 no resuelta.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "beppo-adolescente",
+        "b": "desconocida-carnaval-albert",
+        "type": "Ficción · Suplantación narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Personaje de quince años según Peppino, que suplanta a la mujer de la cita; identidad respecto del Beppo informante del capítulo 34 no resuelta.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "desconocida-carnaval-albert",
+        "b": "teresa-vampa",
+        "type": "Ficción · Identidad inicial atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Peppino identifica a Teresa como participante del cortejo inicial y distingue al adolescente que acudió después a la cita. Se preserva la naturaleza atribuida de la identificación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "secuestro-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Víctima",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Peppino relata cómo la cita aparente desemboca en el cautiverio de Albert; se omiten procedimientos de engaño y captura.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "secuestro-albert",
+        "b": "banda-vampa",
+        "type": "Ficción · Autoría atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Peppino relata cómo la cita aparente desemboca en el cautiverio de Albert; se omiten procedimientos de engaño y captura.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "secuestro-albert",
+        "b": "demanda-rescate-albert",
+        "type": "Ficción · Consecuencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Peppino relata cómo la cita aparente desemboca en el cautiverio de Albert; se omiten procedimientos de engaño y captura.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "secuestro-albert",
+        "b": "testimonio-peppino-secuestro",
+        "type": "Ficción · Fuente narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Peppino relata cómo la cita aparente desemboca en el cautiverio de Albert; se omiten procedimientos de engaño y captura.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "catacumbas-san-sebastian",
+        "b": "secuestro-albert",
+        "type": "Ficción · Escenario ficticio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Monumento real que la novela utiliza como escenario del cautiverio y de la liberación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ali-criado",
+        "b": "consulta-franz-conde-rescate",
+        "type": "Ficción · Colaboración narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz reconoce a Ali como el servidor visto en la residencia de Montecristo; acompaña al conde y Franz en su intervención.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "permiso-gobernador-roma",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Titular",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Documento que el conde presenta para acreditar libertad de entrada y salida de la ciudad; no demuestra un permiso histórico real.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "via-appia",
+        "b": "roma",
+        "type": "Ficción · Referencia geográfica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Calzada real citada en el viaje de los personajes; se omite itinerario operativo del secuestro.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "circo-caracalla",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Monumento referido durante la escena; identificación histórica exacta pendiente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "puerta-san-sebastian",
+        "b": "roma",
+        "type": "Ficción · Lugar citado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Puerta romana mencionada durante el viaje de los personajes.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reunion-vampa-conde-catacumbas",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Reclamante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz presencia el reconocimiento del conde por Vampa y su reclamación de la libertad de Albert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reunion-vampa-conde-catacumbas",
+        "b": "luigi-vampa",
+        "type": "Ficción · Interlocutor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz presencia el reconocimiento del conde por Vampa y su reclamación de la libertad de Albert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reunion-vampa-conde-catacumbas",
+        "b": "franz-epinay",
+        "type": "Ficción · Testigo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz presencia el reconocimiento del conde por Vampa y su reclamación de la libertad de Albert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reunion-vampa-conde-catacumbas",
+        "b": "catacumbas-san-sebastian",
+        "type": "Ficción · Escenario ficticio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Franz presencia el reconocimiento del conde por Vampa y su reclamación de la libertad de Albert.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pacto-proteccion-vampa",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Parte",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El conde afirma que Vampa se comprometió a respetar a sus amigos y Vampa acepta que ha incumplido el pacto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pacto-proteccion-vampa",
+        "b": "luigi-vampa",
+        "type": "Ficción · Parte",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El conde afirma que Vampa se comprometió a respetar a sus amigos y Vampa acepta que ha incumplido el pacto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pacto-proteccion-vampa",
+        "b": "promesa-vampa-simbad",
+        "type": "Ficción · Antecedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · El conde afirma que Vampa se comprometió a respetar a sus amigos y Vampa acepta que ha incumplido el pacto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "liberacion-albert",
+        "b": "secuestro-albert",
+        "type": "Ficción · Resolución",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa acepta la reclamación del conde y Albert queda libre; el relato vincula el desenlace al pacto previo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "liberacion-albert",
+        "b": "pacto-proteccion-vampa",
+        "type": "Ficción · Fundamento declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa acepta la reclamación del conde y Albert queda libre; el relato vincula el desenlace al pacto previo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "liberacion-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa acepta la reclamación del conde y Albert queda libre; el relato vincula el desenlace al pacto previo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "liberacion-albert",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Intercesor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa acepta la reclamación del conde y Albert queda libre; el relato vincula el desenlace al pacto previo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gratitud-albert-conde",
+        "b": "liberacion-albert",
+        "type": "Ficción · Antecedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Albert agradece los servicios y la liberación, y ofrece reciprocidad; Franz observa una vacilación del conde.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gratitud-albert-conde",
+        "b": "albert-morcerf",
+        "type": "Ficción · Declarante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Albert agradece los servicios y la liberación, y ofrece reciprocidad; Franz observa una vacilación del conde.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "gratitud-albert-conde",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Albert agradece los servicios y la liberación, y ofrece reciprocidad; Franz observa una vacilación del conde.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "comentarios-cesar",
+        "b": "julio-cesar",
+        "type": "Ficción · Autoría citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa afirma que es su libro predilecto; no se identifica cuál de los Comentarios en concreto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "comentarios-cesar",
+        "b": "luigi-vampa",
+        "type": "Ficción · Lectura atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Vampa afirma que es su libro predilecto; no se identifica cuál de los Comentarios en concreto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "galop-danza",
+        "b": "baile-bracciano",
+        "type": "Ficción · Actividad narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Baile que Albert menciona antes de regresar al salón; nota 174 contiene una posible errata sobre su evolución.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "retorno-albert-baile",
+        "b": "liberacion-albert",
+        "type": "Ficción · Consecuencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Tras la liberación, los amigos regresan al baile y Franz observa el contraste entre gratitud y reacción del conde.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "retorno-albert-baile",
+        "b": "baile-bracciano",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 37 · Las catacumbas de San Sebastián · Tras la liberación, los amigos regresan al baile y Franz observa el contraste entre gratitud y reacción del conde.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-reciprocidad-albert",
+        "b": "gratitud-albert-conde",
+        "type": "Ficción · Continuidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert ofrece ayuda personal y la de su familia; el conde declara haber esperado esa oportunidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "oferta-reciprocidad-albert",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert ofrece ayuda personal y la de su familia; el conde declara haber esperado esa oportunidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "introduccion-conde-paris",
+        "b": "oferta-reciprocidad-albert",
+        "type": "Ficción · Acuerdo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · El conde solicita acceso al círculo social de Albert y este acepta; sus proyectos concretos aún no se conocen.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "introduccion-conde-paris",
+        "b": "albert-morcerf",
+        "type": "Ficción · Intermediario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · El conde solicita acceso al círculo social de Albert y este acepta; sus proyectos concretos aún no se conocen.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "introduccion-conde-paris",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Beneficiario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · El conde solicita acceso al círculo social de Albert y este acepta; sus proyectos concretos aún no se conocen.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "introduccion-conde-paris",
+        "b": "paris",
+        "type": "Ficción · Destino",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · El conde solicita acceso al círculo social de Albert y este acepta; sus proyectos concretos aún no se conocen.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "carta-familia-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert anuncia una carta sobre una alianza matrimonial con una familia prestigiosa; no identifica a la prometida en este capítulo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alianza-matrimonial-albert",
+        "b": "carta-familia-albert",
+        "type": "Ficción · Antecedente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert afirma que su familia prepara una alianza de prestigio; no se anticipa la identidad de la futura esposa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "alianza-matrimonial-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Interesado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert afirma que su familia prepara una alianza de prestigio; no se anticipa la identidad de la futura esposa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cita-paris-montecristo",
+        "b": "introduccion-conde-paris",
+        "type": "Ficción · Formalización",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert y el conde acuerdan reunirse el 21 de mayo; la fecha previa de 21 de febrero contradice el anuncio del capítulo 34 que databa la ejecución el 22. No se convierte en acontecimiento histórico.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cita-paris-montecristo",
+        "b": "albert-morcerf",
+        "type": "Ficción · Compromiso",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert y el conde acuerdan reunirse el 21 de mayo; la fecha previa de 21 de febrero contradice el anuncio del capítulo 34 que databa la ejecución el 22. No se convierte en acontecimiento histórico.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cita-paris-montecristo",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Compromiso",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert y el conde acuerdan reunirse el 21 de mayo; la fecha previa de 21 de febrero contradice el anuncio del capítulo 34 que databa la ejecución el 22. No se convierte en acontecimiento histórico.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pabellon-albert-paris",
+        "b": "residencia-morcerf",
+        "type": "Ficción · Dependencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert describe una vivienda separada en el palacio paterno en la calle de Helder.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pabellon-albert-paris",
+        "b": "albert-morcerf",
+        "type": "Ficción · Residencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert describe una vivienda separada en el palacio paterno en la calle de Helder.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "relato-franz-albert",
+        "b": "franz-epinay",
+        "type": "Ficción · Narrador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Franz reúne recuerdos de la isla, el Coliseo, Peppino y la liberación para explicar su inquietud; distingue observación y reconstrucción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "relato-franz-albert",
+        "b": "albert-morcerf",
+        "type": "Ficción · Receptor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Franz reúne recuerdos de la isla, el Coliseo, Peppino y la liberación para explicar su inquietud; distingue observación y reconstrucción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "relato-franz-albert",
+        "b": "identidad-simbad",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Franz reúne recuerdos de la isla, el Coliseo, Peppino y la liberación para explicar su inquietud; distingue observación y reconstrucción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "relato-franz-albert",
+        "b": "gracia-peppino",
+        "type": "Ficción · Evidencia narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Franz reúne recuerdos de la isla, el Coliseo, Peppino y la liberación para explicar su inquietud; distingue observación y reconstrucción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "portsmouth",
+        "b": "albert-morcerf",
+        "type": "Ficción · Analogía",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert lo menciona al explicar la posesión de yates por personas ricas; no se valida su argumento como prueba del origen de la fortuna.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "southampton",
+        "b": "albert-morcerf",
+        "type": "Ficción · Analogía",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Segundo puerto inglés citado en la explicación alternativa.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "colomba",
+        "b": "albert-morcerf",
+        "type": "Ficción · Referencia literaria anacrónica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert evoca los bandidos de Colomba; nota 175 fecha su aparición en 1840, posterior a la ambientación de 1838.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interpretacion-albert-conde",
+        "b": "albert-morcerf",
+        "type": "Ficción · Tesis",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert propone explicaciones benignas para riqueza, yate y vínculos y reconoce que el beneficio recibido influye en su evaluación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "interpretacion-albert-conde",
+        "b": "relato-franz-albert",
+        "type": "Ficción · Respuesta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert propone explicaciones benignas para riqueza, yate y vínculos y reconoce que el beneficio recibido influye en su evaluación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "dudas-franz-fortuna-conde",
+        "b": "franz-epinay",
+        "type": "Ficción · Preguntas",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Franz pregunta por nacionalidad, origen patrimonial, biografía y motivos; Albert opone su gratitud y el deber de corresponder.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "dudas-franz-fortuna-conde",
+        "b": "interpretacion-albert-conde",
+        "type": "Ficción · Contraste",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Franz pregunta por nacionalidad, origen patrimonial, biografía y motivos; Albert opone su gratitud y el deber de corresponder.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baron-monthyon",
+        "b": "premio-monthyon",
+        "type": "Ficción · Fundación citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · La nota 176 identifica al filántropo citado por Albert; la comparación es irónica.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "premio-monthyon",
+        "b": "huesped-rico-hotel",
+        "type": "Ficción · Comparación atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert bromea con que el conde aspira al premio; no acredita una candidatura.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tarjeta-recordatorio-cita",
+        "b": "cita-paris-montecristo",
+        "type": "Ficción · Recordatorio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert deja una tarjeta al mozo de la fonda para reiterar el encuentro acordado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "tarjeta-recordatorio-cita",
+        "b": "albert-morcerf",
+        "type": "Ficción · Remitente",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert deja una tarjeta al mozo de la fonda para reiterar el encuentro acordado.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "separacion-viajeros-roma",
+        "b": "albert-morcerf",
+        "type": "Ficción · Viaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert parte hacia París y Franz hacia Venecia, al terminar esta etapa de la novela.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "separacion-viajeros-roma",
+        "b": "franz-epinay",
+        "type": "Ficción · Viaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert parte hacia París y Franz hacia Venecia, al terminar esta etapa de la novela.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "separacion-viajeros-roma",
+        "b": "venecia",
+        "type": "Ficción · Destino declarado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 38 · La cita · Albert parte hacia París y Franz hacia Venecia, al terminar esta etapa de la novela.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          979530,
+          985128
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
       }

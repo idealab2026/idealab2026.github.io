@@ -28268,3 +28268,5104 @@ progress.batches.push(...[
   }
 ]);progress.lastRead="2026-12-14";
 })();
+
+/* F83 capítulos 34–38: revisión conceptual con trazabilidad literaria. */
+(function(){
+"use strict";
+const graph=window.IDEALAB_IDEAS_GRAPH;
+const progress=graph.sourceProgress["libro-conde-montecristo"];
+if(!progress||progress.sha256!=="68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"||progress.batches.at(-1).end!==801615)throw Error("F83: cursor previo no reconciliado");
+const nodes=[
+  {
+    "id": "idea-f83-inferencia-red-alcance",
+    "title": "Compartir contactos no demuestra controlar toda una red",
+    "statement": "Franz extrapola desde el alias Simbad y las relaciones de Vampa a un ámbito mediterráneo muy extenso; se distinguen hechos observados y alcance inferido. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz extrapola desde el alias Simbad y las relaciones de Vampa a un ámbito mediterráneo muy extenso; se distinguen hechos observados y alcance inferido.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-percepcion-contraste-entorno",
+    "title": "El contexto de observación cambia la percepción de un objeto",
+    "statement": "Franz organiza la aproximación al Coliseo para que Albert perciba su magnitud sin comparaciones previas; el efecto estético depende del contexto. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz organiza la aproximación al Coliseo para que Albert perciba su magnitud sin comparaciones previas; el efecto estético depende del contexto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-intermediacion-monopolio-local",
+    "title": "Una intermediación obligatoria puede disminuir la libertad de elección",
+    "statement": "El narrador describe la presencia casi inevitable de guías y atribuye a estos determinados privilegios; la escena no verifica el régimen real de Roma. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador describe la presencia casi inevitable de guías y atribuye a estos determinados privilegios; la escena no verifica el régimen real de Roma.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-senal-ambigua-intencion",
+    "title": "La conducta observable admite varias interpretaciones de intención",
+    "statement": "Franz pasa de considerar al desconocido un turista a sospechar una reunión reservada al observar su conducta; la primera hipótesis no queda descartada solo por una señal. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz pasa de considerar al desconocido un turista a sospechar una reunión reservada al observar su conducta; la primera hipótesis no queda descartada solo por una señal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-vestimenta-estatus-inferencia",
+    "title": "La apariencia de riqueza no prueba pertenencia a una clase social",
+    "statement": "Franz infiere la posición social del desconocido a partir de su ropa y calzado, sin acreditación de su título ni patrimonio. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz infiere la posición social del desconocido a partir de su ropa y calzado, sin acreditación de su título ni patrimonio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-responsabilidad-colaborador-indirecto",
+    "title": "La responsabilidad del colaborador debe distinguirse de la del autor principal",
+    "statement": "Vampa afirma que Peppino solo abastecía a su banda; el diálogo cuestiona el alcance de la complicidad y de la pena impuesta, sin verificar la conducta histórica. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa afirma que Peppino solo abastecía a su banda; el diálogo cuestiona el alcance de la complicidad y de la pena impuesta, sin verificar la conducta histórica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-castigo-ejemplar-proporcionalidad",
+    "title": "El castigo ejemplarizante puede entrar en tensión con la proporcionalidad",
+    "statement": "El interlocutor interpreta la condena como demostración de fuerza del gobierno frente al bandolerismo; la finalidad disuasoria no basta para justificar cualquier pena. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El interlocutor interpreta la condena como demostración de fuerza del gobierno frente al bandolerismo; la finalidad disuasoria no basta para justificar cualquier pena.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-corrupcion-acceso-institucional",
+    "title": "El acceso privado a decisiones públicas crea riesgo de corrupción",
+    "statement": "Los personajes describen acceso privilegiado a información penitenciaria y la pretensión de influir económicamente en una resolución; se analiza la asimetría institucional, no procedimientos de elusión. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los personajes describen acceso privilegiado a información penitenciaria y la pretensión de influir económicamente en una resolución; se analiza la asimetría institucional, no procedimientos de elusión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-riqueza-influencia-no-legitimidad",
+    "title": "La influencia económica no acredita legitimidad",
+    "statement": "El desconocido afirma que su oro es más eficaz que la fuerza; esa pretensión revela una distribución desigual del poder, no una justificación de la corrupción. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El desconocido afirma que su oro es más eficaz que la fuerza; esa pretensión revela una distribución desigual del poder, no una justificación de la corrupción.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-favor-compromiso-futuro",
+    "title": "Un favor puede crear una obligación social futura no formalizada",
+    "statement": "Vampa promete obediencia si se salva Peppino y el desconocido advierte que podría recordar esa promesa; el caso muestra reciprocidad potencialmente asimétrica. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa promete obediencia si se salva Peppino y el desconocido advierte que podría recordar esa promesa; el caso muestra reciprocidad potencialmente asimétrica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-reputacion-asociacion",
+    "title": "La asociación con un actor estigmatizado puede afectar a la reputación",
+    "statement": "El desconocido reconoce que mostrarse públicamente unido a Vampa podría perjudicar su crédito; la reputación no prueba una conducta concreta. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El desconocido reconoce que mostrarse públicamente unido a Vampa podría perjudicar su crédito; la reputación no prueba una conducta concreta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-identidad-voz-reconocimiento",
+    "title": "Reconocer una voz constituye un indicio de identidad, no una identificación definitiva",
+    "statement": "Franz atribuye la voz a Simbad pero no ve bien el rostro del interlocutor; la certeza debe distinguirse de la intensidad del recuerdo. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz atribuye la voz a Simbad pero no ve bien el rostro del interlocutor; la certeza debe distinguirse de la intensidad del recuerdo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-estatus-espectaculo-social",
+    "title": "Un espacio cultural puede funcionar también como espacio de reconocimiento social",
+    "statement": "En el teatro los espectadores conversan y visitan palcos además de escuchar la ópera; Albert busca notoriedad y contactos, no solamente experiencia artística. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "En el teatro los espectadores conversan y visitan palcos además de escuchar la ópera; Albert busca notoriedad y contactos, no solamente experiencia artística.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-introductores-capital-social",
+    "title": "Una presentación personal facilita el acceso a círculos sociales",
+    "statement": "Franz presenta a Albert a la condesa mediante su relación previa; la intermediación reduce la distancia social pero no implica intimidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz presenta a Albert a la condesa mediante su relación previa; la intermediación reduce la distancia social pero no implica intimidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-normas-cortesia-contexto",
+    "title": "Los gestos de cortesía no tienen el mismo significado en todos los entornos",
+    "statement": "Franz advierte a Albert contra interpretar el saludo de la condesa según convenciones parisinas; el relato no valida estereotipos nacionales. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz advierte a Albert contra interpretar el saludo de la condesa según convenciones parisinas; el relato no valida estereotipos nacionales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-corroboracion-multimodal-identidad",
+    "title": "Los indicios de distintas modalidades pueden reforzar una identificación",
+    "statement": "Al observar la cara iluminada del huésped, Franz combina el reconocimiento visual con recuerdos de voz y presencia; ello no verifica todos los hechos que le atribuye. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Al observar la cara iluminada del huésped, Franz combina el reconocimiento visual con recuerdos de voz y presencia; ello no verifica todos los hechos que le atribuye.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-emocion-opera-interpretacion",
+    "title": "Una representación artística puede intensificar la lectura emocional de otra escena",
+    "statement": "El dúo de Parisina sobre celos y revelación amorosa acompaña el reconocimiento de Simbad; el contexto dramático puede influir en la interpretación de Franz. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El dúo de Parisina sobre celos y revelación amorosa acompaña el reconocimiento de Simbad; el contexto dramático puede influir en la interpretación de Franz.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-supersticion-apariencia",
+    "title": "La superstición puede convertir un rasgo físico en una explicación causal",
+    "statement": "La condesa interpreta la palidez del conde mediante el arquetipo de Lord Ruthwen y una anécdota atribuida a Byron, sin prueba de un fenómeno sobrenatural. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La condesa interpreta la palidez del conde mediante el arquetipo de Lord Ruthwen y una anécdota atribuida a Byron, sin prueba de un fenómeno sobrenatural.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-consenso-no-confirmacion-independiente",
+    "title": "Compartir una impresión no equivale a corroborar su causa",
+    "statement": "Franz toma el temor de la condesa como refuerzo de su propia impresión, aunque ambos se apoyan en asociaciones literarias y apariencias. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz toma el temor de la condesa como refuerzo de su propia impresión, aunque ambos se apoyan en asociaciones literarias y apariencias.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-alteridad-estigma-supersticion",
+    "title": "La diferencia cultural puede ser utilizada como señal infundada de peligro",
+    "statement": "La condesa relaciona la condición extranjera y religiosa de la mujer griega con su temor al conde; se analiza críticamente ese prejuicio, no se acepta. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La condesa relaciona la condición extranjera y religiosa de la mujer griega con su temor al conde; se analiza críticamente ese prejuicio, no se acepta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-percepcion-perspectivas-divergentes",
+    "title": "Dos observadores pueden atribuir significados opuestos a la misma apariencia",
+    "statement": "Albert ve elegancia y distinción donde Franz y la condesa perciben algo inquietante; la interpretación depende de experiencias previas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert ve elegancia y distinción donde Franz y la condesa perciben algo inquietante; la interpretación depende de experiencias previas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-creatividad-restriccion-oferta",
+    "title": "Una restricción de oferta puede estimular la búsqueda de sustitutos",
+    "statement": "Albert propone una carreta y un disfraz inspirado en pintura al no encontrar carruaje; la idea ilustra adaptación creativa, no creación automática de capacidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert propone una carreta y un disfraz inspirado en pintura al no encontrar carruaje; la idea ilustra adaptación creativa, no creación automática de capacidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-formalidad-senal-cortesia",
+    "title": "Las formalidades pueden reducir la incertidumbre de una primera interacción",
+    "statement": "La tarjeta y la solicitud expresa de visita satisfacen las reservas de Franz sobre una oferta transmitida por terceros; no demuestran la intención última del conde. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La tarjeta y la solicitud expresa de visita satisfacen las reservas de Franz sobre una oferta transmitida por terceros; no demuestran la intención última del conde.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-documento-oficial-vs-resultado",
+    "title": "Un anuncio oficial informa de una decisión, no garantiza su ejecución futura",
+    "statement": "Franz contrasta la conversación del Coliseo con el cartel de condena; la posterior gracia muestra por qué se debe distinguir anuncio, decisión vigente y resultado. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz contrasta la conversación del Coliseo con el cartel de condena; la posterior gracia muestra por qué se debe distinguir anuncio, decisión vigente y resultado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-corroboracion-independiente",
+    "title": "Corroboración independiente de una afirmación",
+    "statement": "Franz obtiene del cartel los nombres y la acusación que ya había oído; la coincidencia respalda partes de la conversación, no el conjunto de intenciones atribuidas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz obtiene del cartel los nombres y la acusación que ya había oído; la coincidencia respalda partes de la conversación, no el conjunto de intenciones atribuidas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-lujo-origen-indeterminado",
+    "title": "El lujo admite varias explicaciones patrimoniales incompatibles entre sí",
+    "statement": "Al ver la residencia, Albert imagina un agente de cambio o un príncipe incógnito; ninguna hipótesis queda demostrada por el mobiliario. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 34 · Apariencia",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Al ver la residencia, Albert imagina un agente de cambio o un príncipe incógnito; ninguna hipótesis queda demostrada por el mobiliario.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-informacion-asimetrica-conversacion",
+    "title": "Saber más de un interlocutor puede alterar la dinámica de una conversación",
+    "statement": "Franz cree que conservar el conocimiento de la visita previa le da ventaja, pero desconoce las intenciones del conde; la información asimétrica no asegura control. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz cree que conservar el conocimiento de la visita previa le da ventaja, pero desconoce las intenciones del conde; la información asimétrica no asegura control.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-pregunta-indirecta-contraste",
+    "title": "Una pregunta indirecta permite explorar una hipótesis sin darla por demostrada",
+    "statement": "Franz introduce el asunto de la ejecución para contrastar su interpretación del Coliseo; evita afirmar una identidad todavía incierta. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz introduce el asunto de la ejecución para contrastar su interpretación del Coliseo; evita afirmar una identidad todavía incierta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-precio-prioridad-disponibilidad",
+    "title": "La urgencia y la prioridad de un objetivo pueden reducir la sensibilidad al precio",
+    "statement": "Bertuccio obtiene una ventana y el conde interrumpe el detalle del coste; la capacidad económica no hace irrelevantes los costes de oportunidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Bertuccio obtiene una ventana y el conde interrumpe el detalle del coste; la capacidad económica no hace irrelevantes los costes de oportunidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-habituacion-espectaculo-violento",
+    "title": "La exposición repetida puede modificar la reacción subjetiva ante la violencia",
+    "statement": "El conde describe un tránsito de repugnancia a indiferencia y curiosidad; es una autodescripción literaria, no una ley psicológica universal. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde describe un tránsito de repugnancia a indiferencia y curiosidad; es una autodescripción literaria, no una ley psicológica universal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-pena-no-reparacion",
+    "title": "Una pena no equivale necesariamente a reparar el daño causado a una víctima",
+    "statement": "El conde cuestiona que una muerte breve compense años de sufrimiento y Franz reconoce límites de la justicia; se distingue reparación, pena y represalia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde cuestiona que una muerte breve compense años de sufrimiento y Franz reconoce límites de la justicia; se distingue reparación, pena y represalia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-sufrimiento-inconmensurable",
+    "title": "Los daños morales y físicos no tienen una unidad de medida común evidente",
+    "statement": "El conde compara años de padecimiento con la duración de una pena; su argumento muestra el problema de medir sufrimiento, sin validar represalias equivalentes. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde compara años de padecimiento con la duración de una pena; su argumento muestra el problema de medir sufrimiento, sin validar represalias equivalentes.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-venganza-no-justicia",
+    "title": "La equivalencia de dolor no constituye por sí misma un criterio de justicia",
+    "statement": "El conde defiende devolver un sufrimiento semejante al recibido; esa tesis no acredita legitimidad ni elimina exigencias de proporcionalidad, derechos y revisión. Interpretación de ficción, no evidencia empírica.",
+    "kind": "objecion",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde defiende devolver un sufrimiento semejante al recibido; esa tesis no acredita legitimidad ni elimina exigencias de proporcionalidad, derechos y revisión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-juez-propia-causa-conflicto",
+    "title": "Ser juez en causa propia introduce un conflicto de interés",
+    "statement": "Franz objeta que odio e ira afectan al juicio de quien pretende vengarse; la separación entre víctima y juez protege la imparcialidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "objecion",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz objeta que odio e ira afectan al juicio de quien pretende vengarse; la separación entre víctima y juez protege la imparcialidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-impunidad-riqueza-no-justicia",
+    "title": "La posibilidad de eludir sanciones no legitima una conducta",
+    "statement": "El conde sostiene que riqueza y habilidad reducen el riesgo legal; esta afirmación revela su pretensión de impunidad y no valida su razonamiento. Interpretación de ficción, no evidencia empírica.",
+    "kind": "objecion",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde sostiene que riqueza y habilidad reducen el riesgo legal; esta afirmación revela su pretensión de impunidad y no valida su razonamiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-duelo-capacidad-vs-reparacion",
+    "title": "Vencer en un duelo no demuestra tener razón ni repara un daño",
+    "statement": "El conde diferencia el duelo por un insulto de su idea de venganza por daños prolongados; la habilidad física y la justicia pertenecen a planos distintos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde diferencia el duelo por un insulto de su idea de venganza por daños prolongados; la habilidad física y la justicia pertenecen a planos distintos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-hospitalidad-efecto-halo",
+    "title": "La hospitalidad puede producir una evaluación global favorable del anfitrión",
+    "statement": "Albert juzga al conde por sus modales y servicios, mientras Franz da peso a sus declaraciones sobre el castigo; el buen trato no prueba virtud general. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert juzga al conde por sus modales y servicios, mientras Franz da peso a sus declaraciones sobre el castigo; el buen trato no prueba virtud general.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-normalizacion-cultural-violencia",
+    "title": "Que un espectáculo sea habitual no lo convierte en éticamente aceptable",
+    "statement": "El conde invoca espectáculos de otros países y la Antigüedad para persuadir a Franz y Albert de asistir a la ejecución; la analogía no la justifica. Interpretación de ficción, no evidencia empírica.",
+    "kind": "objecion",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde invoca espectáculos de otros países y la Antigüedad para persuadir a Franz y Albert de asistir a la ejecución; la analogía no la justifica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-corroboracion-prediccion-observada",
+    "title": "Una predicción previa que se cumple puede reforzar una hipótesis concreta",
+    "statement": "Franz observa una confirmación visual previamente anunciada y atribuye al conde la conversación del Coliseo; el hecho no prueba todos sus motivos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz observa una confirmación visual previamente anunciada y atribuye al conde la conversación del Coliseo; el hecho no prueba todos sus motivos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-espectaculo-castigo-colectivo",
+    "title": "El castigo público puede adquirir la función de espectáculo colectivo",
+    "statement": "El relato contrapone la condena de una persona con el entusiasmo del público; no constituye una descripción comprobada de toda la sociedad romana. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato contrapone la condena de una persona con el entusiasmo del público; no constituye una descripción comprobada de toda la sociedad romana.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-comparacion-sufrimiento-relativo",
+    "title": "El juicio sobre una desgracia puede cambiar al compararse con la suerte ajena",
+    "statement": "Rondolo pasa de una resignación aparente a protestar al conocer la gracia de Peppino; el episodio sugiere comparación relativa sin demostrar su universalidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Rondolo pasa de una resignación aparente a protestar al conocer la gracia de Peppino; el episodio sugiere comparación relativa sin demostrar su universalidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-generalizacion-misantropia",
+    "title": "Una conducta individual no autoriza una condena de toda la humanidad",
+    "statement": "Montecristo generaliza la reacción de Rondolo a la especie humana; un caso narrativo no demuestra egoísmo universal. Interpretación de ficción, no evidencia empírica.",
+    "kind": "objecion",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Montecristo generaliza la reacción de Rondolo a la especie humana; un caso narrativo no demuestra egoísmo universal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-gracia-no-absolucion",
+    "title": "Una medida de gracia no implica necesariamente absolución",
+    "statement": "El anuncio deja sin efecto la pena de muerte de Peppino, pero no acredita que se revoque toda condena o responsabilidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El anuncio deja sin efecto la pena de muerte de Peppino, pero no acredita que se revoque toda condena o responsabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-compasion-responsabilidad-compatible",
+    "title": "La compasión por un condenado es compatible con reconocer su responsabilidad",
+    "statement": "Franz manifiesta repugnancia ante la ejecución pese a la imputación de asesinato; rechazar la crueldad no obliga a negar el delito. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 35 · La mazzolata",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz manifiesta repugnancia ante la ejecución pese a la imputación de asesinato; rechazar la crueldad no obliga a negar el delito.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-contagio-emocional-colectivo",
+    "title": "El estado emocional colectivo puede modificar la vivencia individual",
+    "statement": "Franz y Albert pasan de la conmoción a la participación en el Carnaval, impulsados por el ambiente y sus compañeros; no se infiere que desaparezca todo malestar. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz y Albert pasan de la conmoción a la participación en el Carnaval, impulsados por el ambiente y sus compañeros; no se infiere que desaparezca todo malestar.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-presion-social-expresion-emocion",
+    "title": "La presión del entorno puede alterar la expresión pública del malestar",
+    "statement": "Franz se disfraza para no parecer ridículo ante sus compañeros; su conducta externa no acredita que haya superado la conmoción. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz se disfraza para no parecer ridículo ante sus compañeros; su conducta externa no acredita que haya superado la conmoción.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-atencion-distraccion-malestar",
+    "title": "Una actividad intensa puede desplazar temporalmente la atención del malestar",
+    "statement": "El ruido y las diversiones ocupan la atención de los viajeros después de la ejecución; el relato distingue distracción momentánea y elaboración emocional. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El ruido y las diversiones ocupan la atención de los viajeros después de la ejecución; el relato distingue distracción momentánea y elaboración emocional.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-caracter-situacion-limite",
+    "title": "Una conducta en situación extrema no agota el carácter de una persona",
+    "statement": "El conde sostiene que la muerte revela el verdadero rostro; la afirmación confunde una respuesta condicionada por el contexto con una personalidad completa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "objecion",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde sostiene que la muerte revela el verdadero rostro; la afirmación confunde una respuesta condicionada por el contexto con una personalidad completa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-anonimato-normas-temporales",
+    "title": "El anonimato y las normas festivas pueden modificar la interacción social",
+    "statement": "Las máscaras permiten formas de intercambio que no se presentarían igual en la vida cotidiana; no eliminan la necesidad de consentimiento ni seguridad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las máscaras permiten formas de intercambio que no se presentarían igual en la vida cotidiana; no eliminan la necesidad de consentimiento ni seguridad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-senal-interes-no-intencion",
+    "title": "Una señal de aparente interés no demuestra la intención del otro",
+    "statement": "Albert interpreta flores y gestos como señales románticas, aunque desconoce la identidad y los fines de la otra persona. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert interpreta flores y gestos como señales románticas, aunque desconoce la identidad y los fines de la otra persona.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-reciprocidad-no-confirmacion-identidad",
+    "title": "El intercambio recíproco no confirma identidad ni sinceridad",
+    "statement": "La devolución de ramilletes y los aplausos refuerzan la confianza de Albert; esos gestos no identifican a la persona ni sus motivos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La devolución de ramilletes y los aplausos refuerzan la confianza de Albert; esos gestos no identifican a la persona ni sus motivos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-consumo-prestigio-posicion",
+    "title": "El consumo visible puede actuar como señal de posición económica",
+    "statement": "La condesa estima el coste de los balcones y deduce la fortuna del conde; el precio supuesto no revela el origen del patrimonio. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La condesa estima el coste de los balcones y deduce la fortuna del conde; el precio supuesto no revela el origen del patrimonio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-servicio-capacidad-ociosa",
+    "title": "Ceder un recurso que no se va a utilizar puede beneficiar a otra persona con un coste marginal menor",
+    "statement": "El conde ofrece su palco para una noche en que afirma tener otro plan; se distingue la utilidad para el receptor y el coste del oferente. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde ofrece su palco para una noche en que afirma tener otro plan; se distingue la utilidad para el receptor y el coste del oferente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-autonomia-hospitalidad",
+    "title": "Dar libertad de uso puede aumentar el valor subjetivo de un favor",
+    "statement": "El conde presta un carruaje durante varios días sin imponer su compañía; la autonomía añade valor al servicio sin demostrar su motivo último. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde presta un carruaje durante varios días sin imponer su compañía; la autonomía añade valor al servicio sin demostrar su motivo último.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-relato-devocion-emocion",
+    "title": "Un mismo entorno urbano puede suscitar experiencias emocionales diferentes",
+    "statement": "Franz contrapone su audiencia religiosa con la diversión carnavalesca y evita volver de inmediato a la fiesta; es una valoración del personaje. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz contrapone su audiencia religiosa con la diversión carnavalesca y evita volver de inmediato a la fiesta; es una valoración del personaje.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-indicio-linguistico-estatus",
+    "title": "La ortografía y el estilo no permiten determinar de forma concluyente la clase social",
+    "statement": "Albert interpreta la carta bien escrita como prueba de origen aristocrático; se trata de una inferencia vulnerable a información incompleta. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert interpreta la carta bien escrita como prueba de origen aristocrático; se trata de una inferencia vulnerable a información incompleta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-privilegio-confirmacion-deseo",
+    "title": "Las expectativas favorables pueden sesgar la interpretación de señales ambiguas",
+    "statement": "Albert atribuye la apertura de la máscara y otros gestos a su éxito amoroso; las alternativas no se descartan con independencia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert atribuye la apertura de la máscara y otros gestos a su éxito amoroso; las alternativas no se descartan con independencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-adaptacion-preferencias-interes",
+    "title": "Un interés personal puede alterar la valoración declarada de otras actividades",
+    "statement": "Albert afirma que permanecería más tiempo en Roma y que le gusta la arqueología al anticipar una relación; Franz percibe el cambio con ironía. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert afirma que permanecería más tiempo en Roma y que le gusta la arqueología al anticipar una relación; Franz percibe el cambio con ironía.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-confianza-deseo-aprobacion",
+    "title": "La aprobación social puede reforzar una creencia sin añadir evidencia independiente",
+    "statement": "Franz y la condesa felicitan a Albert por su aparente aventura; sus reacciones no verifican las intenciones de la desconocida. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz y la condesa felicitan a Albert por su aparente aventura; sus reacciones no verifican las intenciones de la desconocida.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-coordinacion-convenciones-compartidas",
+    "title": "Las convenciones colectivas pueden facilitar la coordinación sin instrucciones individuales",
+    "statement": "El narrador presenta a los participantes adaptando su conducta a señales comunes durante la fiesta; es una descripción literaria, no una medición de eficiencia. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador presenta a los participantes adaptando su conducta a señales comunes durante la fiesta; es una descripción literaria, no una medición de eficiencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-igualdad-ritual-temporal",
+    "title": "La suspensión ritual de jerarquías no implica igualdad social permanente",
+    "statement": "El narrador afirma que durante los moccoli se mezclan príncipes y trabajadores; la interacción festiva no elimina las desigualdades estructurales. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador afirma que durante los moccoli se mezclan príncipes y trabajadores; la interacción festiva no elimina las desigualdades estructurales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-identidad-aparente-cita",
+    "title": "La continuidad de una apariencia no garantiza la continuidad de identidad",
+    "statement": "Franz observa a Albert marcharse con una figura enmascarada y cree que es la misma mujer de antes; el capítulo siguiente cuestiona esa identificación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 36 · El carnaval de Roma",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz observa a Albert marcharse con una figura enmascarada y cree que es la misma mujer de antes; el capítulo siguiente cuestiona esa identificación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-ausencia-esperada-senal-alerta",
+    "title": "Una desviación de un comportamiento esperado puede activar una alerta",
+    "statement": "Franz espera a Albert y su retraso adquiere importancia al combinarse con el desconocimiento del lugar y las advertencias de otros personajes. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz espera a Albert y su retraso adquiere importancia al combinarse con el desconocimiento del lugar y las advertencias de otros personajes.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-convergencia-preocupacion-no-hecho",
+    "title": "Varias preocupaciones coincidentes pueden justificar prudencia sin demostrar un hecho",
+    "statement": "El duque y la condesa comparten la inquietud por la ausencia; antes de recibir la carta, ninguno conoce el paradero de Albert. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El duque y la condesa comparten la inquietud por la ausencia; antes de recibir la carta, ninguno conoce el paradero de Albert.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-documento-firma-autoridad",
+    "title": "La autoría y el contenido de un documento requieren comprobaciones distintas",
+    "statement": "Franz reconoce la escritura de Albert y observa una posdata firmada por Vampa; el documento identifica afirmaciones que todavía requieren contraste. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz reconoce la escritura de Albert y observa una posdata firmada por Vampa; el documento identifica afirmaciones que todavía requieren contraste.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-liquidez-urgencia-fondos",
+    "title": "Una necesidad urgente de fondos exige distinguir saldo disponible y capacidad de financiación",
+    "statement": "La letra de crédito y los fondos de Franz resultan insuficientes para la suma exigida; el episodio se interpreta como una restricción de liquidez narrativa. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La letra de crédito y los fondos de Franz resultan insuficientes para la suma exigida; el episodio se interpreta como una restricción de liquidez narrativa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-capital-social-alternativa-dinero",
+    "title": "El capital social puede resolver problemas que el dinero por sí solo no resuelve",
+    "statement": "Franz solicita la ayuda del conde porque infiere que mantiene una relación con Vampa; el desenlace posterior no depende de desembolsar la suma solicitada. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz solicita la ayuda del conde porque infiere que mantiene una relación con Vampa; el desenlace posterior no depende de desembolsar la suma solicitada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-confianza-tercero-legitimacion",
+    "title": "La confianza de un intermediario puede facilitar una conversación entre desconocidos",
+    "statement": "Peppino acepta hablar delante de Franz después de que Montecristo lo identifique como amigo; la escena muestra confianza transferida, no acreditación general de fiabilidad. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Peppino acepta hablar delante de Franz después de que Montecristo lo identifique como amigo; la escena muestra confianza transferida, no acreditación general de fiabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-engaño-confirmacion-afectiva",
+    "title": "La expectativa afectiva puede reducir el escrutinio de una identidad",
+    "statement": "El testimonio de Peppino revela que Albert interpretó una situación engañosa como cortejo; se analiza la diferencia entre señales de interés y autenticidad, sin describir técnicas de captación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El testimonio de Peppino revela que Albert interpretó una situación engañosa como cortejo; se analiza la diferencia entre señales de interés y autenticidad, sin describir técnicas de captación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-gratitud-persistencia-vinculo",
+    "title": "La gratitud expresada puede persistir y condicionar interacciones futuras",
+    "statement": "Peppino reconoce al conde como quien intervino en su favor y expresa agradecimiento; una declaración no garantiza conducta indefinida. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Peppino reconoce al conde como quien intervino en su favor y expresa agradecimiento; una declaración no garantiza conducta indefinida.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-pacto-proteccion-informacion",
+    "title": "Un acuerdo puede incumplirse por falta de información sobre su alcance",
+    "statement": "Vampa reconoce que ignoraba la amistad de Albert con el conde y repara el incumplimiento del pacto que ambos declaran; no se valida la legitimidad del grupo. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Derecho e instituciones",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa reconoce que ignoraba la amistad de Albert con el conde y repara el incumplimiento del pacto que ambos declaran; no se valida la legitimidad del grupo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-poder-relacional-sin-cargo",
+    "title": "La influencia informal puede existir sin una posición institucional explícita",
+    "statement": "Franz observa cómo Vampa reconoce autoridad personal al conde, pese a no conocer el fundamento completo de esa relación. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz observa cómo Vampa reconoce autoridad personal al conde, pese a no conocer el fundamento completo de esa relación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-rectificacion-cumplimiento-pacto",
+    "title": "Rectificar una infracción puede mostrar compromiso con un acuerdo, no bondad general",
+    "statement": "Vampa libera a Albert al reconocer el pacto, pero ese acto no justifica el secuestro ni la actividad de la banda. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa libera a Albert al reconocer el pacto, pero ese acto no justifica el secuestro ni la actividad de la banda.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-serenidad-no-ausencia-riesgo",
+    "title": "La serenidad observable no demuestra ausencia de peligro o miedo",
+    "statement": "Albert duerme y mantiene el humor durante su liberación; su conducta no elimina el riesgo que había sufrido ni prueba cómo se sentía en todo momento. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert duerme y mantiene el humor durante su liberación; su conducta no elimina el riesgo que había sufrido ni prueba cómo se sentía en todo momento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-reparacion-no-borra-antecedente",
+    "title": "Resolver favorablemente un daño no borra el hecho de que se produjo",
+    "statement": "Los personajes agradecen la liberación y retoman la vida social; el desenlace no anula la existencia del secuestro ni la responsabilidad de quienes lo ejecutaron. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los personajes agradecen la liberación y retoman la vida social; el desenlace no anula la existencia del secuestro ni la responsabilidad de quienes lo ejecutaron.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-reciprocidad-servicio-esperado",
+    "title": "Un favor aparentemente altruista puede estar vinculado a una expectativa de reciprocidad",
+    "statement": "Montecristo admite que esperaba el ofrecimiento de Albert y que ya pensaba solicitar un servicio; ello no prueba todos sus motivos anteriores. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Montecristo admite que esperaba el ofrecimiento de Albert y que ya pensaba solicitar un servicio; ello no prueba todos sus motivos anteriores.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-capital-social-vs-financiero",
+    "title": "La riqueza financiera no sustituye automáticamente a las relaciones sociales",
+    "statement": "El conde se declara capaz de competir con los banqueros más ricos pero solicita una introducción al mundo parisino; distingue patrimonio y acceso social. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde se declara capaz de competir con los banqueros más ricos pero solicita una introducción al mundo parisino; distingue patrimonio y acceso social.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-favor-acceso-red-terceros",
+    "title": "Un favor a un individuo puede abrir acceso a su red de relaciones",
+    "statement": "Albert ofrece sus contactos y los de su familia; el conde acepta una introducción que conecta redes antes separadas. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert ofrece sus contactos y los de su familia; el conde acepta una introducción que conecta redes antes separadas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-alianza-matrimonio-capital-social",
+    "title": "Una alianza matrimonial puede tener una dimensión de posición y conexiones sociales",
+    "statement": "Albert presenta su futuro matrimonio como vínculo con una familia prestigiosa; el relato no acredita motivos de otros interesados. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert presenta su futuro matrimonio como vínculo con una familia prestigiosa; el relato no acredita motivos de otros interesados.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-compromiso-especifico-verificable",
+    "title": "Concretar un compromiso permite distinguir intención vaga de acuerdo verificable",
+    "statement": "El conde acuerda fecha para visitar a Albert en París y la registra; la concreción no garantiza cumplimiento futuro. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde acuerda fecha para visitar a Albert en París y la registra; la concreción no garantiza cumplimiento futuro.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-confidencialidad-y-advertencia",
+    "title": "La confidencialidad puede entrar en tensión con el deber de advertir a un amigo",
+    "statement": "Franz solicita una promesa de reserva antes de contar su experiencia con el conde, porque desea informar a Albert sin difundirla públicamente. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz solicita una promesa de reserva antes de contar su experiencia con el conde, porque desea informar a Albert sin difundirla públicamente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-beneficio-sesgo-evaluacion",
+    "title": "Beneficiarse de una conducta puede sesgar la evaluación moral de su autor",
+    "statement": "Albert admite que la influencia del conde le ha favorecido y por eso no quiere juzgarla con severidad; el beneficio recibido no resuelve las dudas sobre los medios. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert admite que la influencia del conde le ha favorecido y por eso no quiere juzgarla con severidad; el beneficio recibido no resuelve las dudas sobre los medios.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-hipotesis-benigna-no-verificacion",
+    "title": "Una explicación benigna plausible no equivale a una explicación verificada",
+    "statement": "Albert propone que el yate, la gruta y la isla responden a caprichos de un rico viajero; las hipótesis no acreditan el origen de la fortuna. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert propone que el yate, la gruta y la isla responden a caprichos de un rico viajero; las hipótesis no acreditan el origen de la fortuna.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-gratitud-no-renuncia-escrutinio",
+    "title": "La gratitud no obliga a renunciar al examen crítico de una relación",
+    "statement": "Albert invoca la reciprocidad para defender su compromiso con el conde, mientras Franz mantiene dudas razonables sobre su biografía. Interpretación de ficción, no evidencia empírica.",
+    "kind": "objecion",
+    "domain": "Filosofía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert invoca la reciprocidad para defender su compromiso con el conde, mientras Franz mantiene dudas razonables sobre su biografía.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-diligencia-debida-identidad",
+    "title": "La diligencia sobre una persona distingue identidad, patrimonio, vínculos e intenciones",
+    "statement": "Franz pregunta de dónde procede el conde, cómo obtuvo su fortuna y qué busca en París; su investigación permanece abierta. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Economía",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz pregunta de dónde procede el conde, cómo obtuvo su fortuna y qué busca en París; su investigación permanece abierta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-asimetria-favor-contraprestacion",
+    "title": "La equivalencia aparente de dos favores no demuestra ausencia de intereses ocultos",
+    "statement": "Albert considera pequeña la introducción social frente a su liberación; el valor para Montecristo y sus fines todavía no son conocidos. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert considera pequeña la introducción social frente a su liberación; el valor para Montecristo y sus fines todavía no son conocidos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  },
+  {
+    "id": "idea-f83-anacronismo-referencia-literaria",
+    "title": "Una referencia posterior a la ambientación puede revelar un anacronismo narrativo",
+    "statement": "La nota fecha Colomba en 1840 pese a que la acción romana se sitúa en 1838; esto exige cautela al extraer cronologías de una novela. Interpretación de ficción, no evidencia empírica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "desglose_editorial",
+    "source": {
+      "sourceId": "libro-conde-montecristo",
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "location": "Capítulo 38 · La cita",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia y qué condiciones permitirían contrastar esta interpretación fuera de la novela?",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La nota fecha Colomba en 1840 pese a que la acción romana se sitúa en 1838; esto exige cautela al extraer cronologías de una novela.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ],
+    "ontology": "literary_interpretation"
+  }
+];
+const edges=[
+  {
+    "id": "r-f83-c34-001",
+    "from": "idea-f83-inferencia-red-alcance",
+    "to": "idea-f83-red-apoyo-atribucion",
+    "kind": "relaciona",
+    "note": "Franz extrapola desde el alias Simbad y las relaciones de Vampa a un ámbito mediterráneo muy extenso; se distinguen hechos observados y alcance inferido.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz extrapola desde el alias Simbad y las relaciones de Vampa a un ámbito mediterráneo muy extenso; se distinguen hechos observados y alcance inferido.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-002",
+    "from": "idea-f83-percepcion-contraste-entorno",
+    "to": "idea-f83-referencia-cultura-comprension",
+    "kind": "relaciona",
+    "note": "Franz organiza la aproximación al Coliseo para que Albert perciba su magnitud sin comparaciones previas; el efecto estético depende del contexto.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz organiza la aproximación al Coliseo para que Albert perciba su magnitud sin comparaciones previas; el efecto estético depende del contexto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-003",
+    "from": "idea-f83-intermediacion-monopolio-local",
+    "to": "idea-f83-intermediacion-servicios-escasos",
+    "kind": "relaciona",
+    "note": "El narrador describe la presencia casi inevitable de guías y atribuye a estos determinados privilegios; la escena no verifica el régimen real de Roma.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador describe la presencia casi inevitable de guías y atribuye a estos determinados privilegios; la escena no verifica el régimen real de Roma.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-004",
+    "from": "idea-f83-senal-ambigua-intencion",
+    "to": "idea-f83-inferencia-contradiccion-versiones",
+    "kind": "relaciona",
+    "note": "Franz pasa de considerar al desconocido un turista a sospechar una reunión reservada al observar su conducta; la primera hipótesis no queda descartada solo por una señal.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz pasa de considerar al desconocido un turista a sospechar una reunión reservada al observar su conducta; la primera hipótesis no queda descartada solo por una señal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-005",
+    "from": "idea-f83-vestimenta-estatus-inferencia",
+    "to": "idea-f83-riqueza-senal-actividad",
+    "kind": "relaciona",
+    "note": "Franz infiere la posición social del desconocido a partir de su ropa y calzado, sin acreditación de su título ni patrimonio.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          801615,
+          810615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz infiere la posición social del desconocido a partir de su ropa y calzado, sin acreditación de su título ni patrimonio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-006",
+    "from": "idea-f83-responsabilidad-colaborador-indirecto",
+    "to": "idea-f83-lealtad-criminal-limites",
+    "kind": "relaciona",
+    "note": "Vampa afirma que Peppino solo abastecía a su banda; el diálogo cuestiona el alcance de la complicidad y de la pena impuesta, sin verificar la conducta histórica.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa afirma que Peppino solo abastecía a su banda; el diálogo cuestiona el alcance de la complicidad y de la pena impuesta, sin verificar la conducta histórica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-007",
+    "from": "idea-f83-castigo-ejemplar-proporcionalidad",
+    "to": "idea-f83-responsabilidad-colaborador-indirecto",
+    "kind": "relaciona",
+    "note": "El interlocutor interpreta la condena como demostración de fuerza del gobierno frente al bandolerismo; la finalidad disuasoria no basta para justificar cualquier pena.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El interlocutor interpreta la condena como demostración de fuerza del gobierno frente al bandolerismo; la finalidad disuasoria no basta para justificar cualquier pena.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-008",
+    "from": "idea-f83-corrupcion-acceso-institucional",
+    "to": "idea-f83-justicia-privada-sin-recurso",
+    "kind": "relaciona",
+    "note": "Los personajes describen acceso privilegiado a información penitenciaria y la pretensión de influir económicamente en una resolución; se analiza la asimetría institucional, no procedimientos de elusión.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los personajes describen acceso privilegiado a información penitenciaria y la pretensión de influir económicamente en una resolución; se analiza la asimetría institucional, no procedimientos de elusión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-009",
+    "from": "idea-f83-riqueza-influencia-no-legitimidad",
+    "to": "idea-f83-libertad-movilidad-riqueza",
+    "kind": "relaciona",
+    "note": "El desconocido afirma que su oro es más eficaz que la fuerza; esa pretensión revela una distribución desigual del poder, no una justificación de la corrupción.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El desconocido afirma que su oro es más eficaz que la fuerza; esa pretensión revela una distribución desigual del poder, no una justificación de la corrupción.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-010",
+    "from": "idea-f83-favor-compromiso-futuro",
+    "to": "idea-f83-gratitud-dependencia-poder",
+    "kind": "relaciona",
+    "note": "Vampa promete obediencia si se salva Peppino y el desconocido advierte que podría recordar esa promesa; el caso muestra reciprocidad potencialmente asimétrica.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa promete obediencia si se salva Peppino y el desconocido advierte que podría recordar esa promesa; el caso muestra reciprocidad potencialmente asimétrica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-011",
+    "from": "idea-f83-reputacion-asociacion",
+    "to": "idea-f83-ayuda-no-complicidad-estable",
+    "kind": "relaciona",
+    "note": "El desconocido reconoce que mostrarse públicamente unido a Vampa podría perjudicar su crédito; la reputación no prueba una conducta concreta.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El desconocido reconoce que mostrarse públicamente unido a Vampa podría perjudicar su crédito; la reputación no prueba una conducta concreta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-012",
+    "from": "idea-f83-identidad-voz-reconocimiento",
+    "to": "idea-f83-identidad-descripcion-ambigua",
+    "kind": "relaciona",
+    "note": "Franz atribuye la voz a Simbad pero no ve bien el rostro del interlocutor; la certeza debe distinguirse de la intensidad del recuerdo.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          810615,
+          819615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz atribuye la voz a Simbad pero no ve bien el rostro del interlocutor; la certeza debe distinguirse de la intensidad del recuerdo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-013",
+    "from": "idea-f83-estatus-espectaculo-social",
+    "to": "idea-f83-comparacion-estatus-deseo",
+    "kind": "relaciona",
+    "note": "En el teatro los espectadores conversan y visitan palcos además de escuchar la ópera; Albert busca notoriedad y contactos, no solamente experiencia artística.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "En el teatro los espectadores conversan y visitan palcos además de escuchar la ópera; Albert busca notoriedad y contactos, no solamente experiencia artística.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-014",
+    "from": "idea-f83-introductores-capital-social",
+    "to": "idea-f83-amistad-viaje-informacion",
+    "kind": "relaciona",
+    "note": "Franz presenta a Albert a la condesa mediante su relación previa; la intermediación reduce la distancia social pero no implica intimidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz presenta a Albert a la condesa mediante su relación previa; la intermediación reduce la distancia social pero no implica intimidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-015",
+    "from": "idea-f83-normas-cortesia-contexto",
+    "to": "idea-f83-referencia-cultura-comprension",
+    "kind": "relaciona",
+    "note": "Franz advierte a Albert contra interpretar el saludo de la condesa según convenciones parisinas; el relato no valida estereotipos nacionales.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz advierte a Albert contra interpretar el saludo de la condesa según convenciones parisinas; el relato no valida estereotipos nacionales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-016",
+    "from": "idea-f83-corroboracion-multimodal-identidad",
+    "to": "idea-f83-identidad-voz-reconocimiento",
+    "kind": "relaciona",
+    "note": "Al observar la cara iluminada del huésped, Franz combina el reconocimiento visual con recuerdos de voz y presencia; ello no verifica todos los hechos que le atribuye.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Al observar la cara iluminada del huésped, Franz combina el reconocimiento visual con recuerdos de voz y presencia; ello no verifica todos los hechos que le atribuye.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-017",
+    "from": "idea-f83-emocion-opera-interpretacion",
+    "to": "idea-f83-percepcion-contraste-entorno",
+    "kind": "relaciona",
+    "note": "El dúo de Parisina sobre celos y revelación amorosa acompaña el reconocimiento de Simbad; el contexto dramático puede influir en la interpretación de Franz.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El dúo de Parisina sobre celos y revelación amorosa acompaña el reconocimiento de Simbad; el contexto dramático puede influir en la interpretación de Franz.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-018",
+    "from": "idea-f83-supersticion-apariencia",
+    "to": "idea-f83-leyenda-no-evidencia-historica",
+    "kind": "relaciona",
+    "note": "La condesa interpreta la palidez del conde mediante el arquetipo de Lord Ruthwen y una anécdota atribuida a Byron, sin prueba de un fenómeno sobrenatural.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La condesa interpreta la palidez del conde mediante el arquetipo de Lord Ruthwen y una anécdota atribuida a Byron, sin prueba de un fenómeno sobrenatural.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-019",
+    "from": "idea-f83-consenso-no-confirmacion-independiente",
+    "to": "idea-f83-confirmacion-parcial-testimonio",
+    "kind": "relaciona",
+    "note": "Franz toma el temor de la condesa como refuerzo de su propia impresión, aunque ambos se apoyan en asociaciones literarias y apariencias.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz toma el temor de la condesa como refuerzo de su propia impresión, aunque ambos se apoyan en asociaciones literarias y apariencias.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-020",
+    "from": "idea-f83-alteridad-estigma-supersticion",
+    "to": "idea-f83-supersticion-apariencia",
+    "kind": "relaciona",
+    "note": "La condesa relaciona la condición extranjera y religiosa de la mujer griega con su temor al conde; se analiza críticamente ese prejuicio, no se acepta.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          819615,
+          837615
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La condesa relaciona la condición extranjera y religiosa de la mujer griega con su temor al conde; se analiza críticamente ese prejuicio, no se acepta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-021",
+    "from": "idea-f83-percepcion-perspectivas-divergentes",
+    "to": "idea-f83-consenso-no-confirmacion-independiente",
+    "kind": "relaciona",
+    "note": "Albert ve elegancia y distinción donde Franz y la condesa perciben algo inquietante; la interpretación depende de experiencias previas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert ve elegancia y distinción donde Franz y la condesa perciben algo inquietante; la interpretación depende de experiencias previas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-022",
+    "from": "idea-f83-creatividad-restriccion-oferta",
+    "to": "idea-f83-escasez-oferta-rigida",
+    "kind": "relaciona",
+    "note": "Albert propone una carreta y un disfraz inspirado en pintura al no encontrar carruaje; la idea ilustra adaptación creativa, no creación automática de capacidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert propone una carreta y un disfraz inspirado en pintura al no encontrar carruaje; la idea ilustra adaptación creativa, no creación automática de capacidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-023",
+    "from": "idea-f83-formalidad-senal-cortesia",
+    "to": "idea-f83-autoridad-confianza-intermediario",
+    "kind": "relaciona",
+    "note": "La tarjeta y la solicitud expresa de visita satisfacen las reservas de Franz sobre una oferta transmitida por terceros; no demuestran la intención última del conde.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La tarjeta y la solicitud expresa de visita satisfacen las reservas de Franz sobre una oferta transmitida por terceros; no demuestran la intención última del conde.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-024",
+    "from": "idea-f83-documento-oficial-vs-resultado",
+    "to": "idea-f83-reconstruccion-documental",
+    "kind": "relaciona",
+    "note": "Franz contrasta la conversación del Coliseo con el cartel de condena; la posterior gracia muestra por qué se debe distinguir anuncio, decisión vigente y resultado.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz contrasta la conversación del Coliseo con el cartel de condena; la posterior gracia muestra por qué se debe distinguir anuncio, decisión vigente y resultado.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-025",
+    "from": "idea-f83-corroboracion-independiente",
+    "to": "idea-f83-documento-oficial-vs-resultado",
+    "kind": "relaciona",
+    "note": "Franz obtiene del cartel los nombres y la acusación que ya había oído; la coincidencia respalda partes de la conversación, no el conjunto de intenciones atribuidas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz obtiene del cartel los nombres y la acusación que ya había oído; la coincidencia respalda partes de la conversación, no el conjunto de intenciones atribuidas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c34-026",
+    "from": "idea-f83-lujo-origen-indeterminado",
+    "to": "idea-f83-riqueza-senal-actividad",
+    "kind": "relaciona",
+    "note": "Al ver la residencia, Albert imagina un agente de cambio o un príncipe incógnito; ninguna hipótesis queda demostrada por el mobiliario.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 34 · Apariencia",
+        "characterRange": [
+          837615,
+          855409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Al ver la residencia, Albert imagina un agente de cambio o un príncipe incógnito; ninguna hipótesis queda demostrada por el mobiliario.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-001",
+    "from": "idea-f83-informacion-asimetrica-conversacion",
+    "to": "idea-f83-hospitalidad-condicionada",
+    "kind": "relaciona",
+    "note": "Franz cree que conservar el conocimiento de la visita previa le da ventaja, pero desconoce las intenciones del conde; la información asimétrica no asegura control.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz cree que conservar el conocimiento de la visita previa le da ventaja, pero desconoce las intenciones del conde; la información asimétrica no asegura control.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-002",
+    "from": "idea-f83-pregunta-indirecta-contraste",
+    "to": "idea-f83-corroboracion-multimodal-identidad",
+    "kind": "relaciona",
+    "note": "Franz introduce el asunto de la ejecución para contrastar su interpretación del Coliseo; evita afirmar una identidad todavía incierta.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz introduce el asunto de la ejecución para contrastar su interpretación del Coliseo; evita afirmar una identidad todavía incierta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-003",
+    "from": "idea-f83-precio-prioridad-disponibilidad",
+    "to": "idea-f83-renta-escasez-temporal",
+    "kind": "relaciona",
+    "note": "Bertuccio obtiene una ventana y el conde interrumpe el detalle del coste; la capacidad económica no hace irrelevantes los costes de oportunidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Bertuccio obtiene una ventana y el conde interrumpe el detalle del coste; la capacidad económica no hace irrelevantes los costes de oportunidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-004",
+    "from": "idea-f83-habituacion-espectaculo-violento",
+    "to": "idea-f83-percepcion-alterada-evidencia",
+    "kind": "relaciona",
+    "note": "El conde describe un tránsito de repugnancia a indiferencia y curiosidad; es una autodescripción literaria, no una ley psicológica universal.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde describe un tránsito de repugnancia a indiferencia y curiosidad; es una autodescripción literaria, no una ley psicológica universal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-005",
+    "from": "idea-f83-pena-no-reparacion",
+    "to": "idea-f83-castigo-ejemplar-proporcionalidad",
+    "kind": "relaciona",
+    "note": "El conde cuestiona que una muerte breve compense años de sufrimiento y Franz reconoce límites de la justicia; se distingue reparación, pena y represalia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde cuestiona que una muerte breve compense años de sufrimiento y Franz reconoce límites de la justicia; se distingue reparación, pena y represalia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-006",
+    "from": "idea-f83-sufrimiento-inconmensurable",
+    "to": "idea-f83-pena-no-reparacion",
+    "kind": "relaciona",
+    "note": "El conde compara años de padecimiento con la duración de una pena; su argumento muestra el problema de medir sufrimiento, sin validar represalias equivalentes.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde compara años de padecimiento con la duración de una pena; su argumento muestra el problema de medir sufrimiento, sin validar represalias equivalentes.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-007",
+    "from": "idea-f83-venganza-no-justicia",
+    "to": "idea-f83-justicia-privada-sin-recurso",
+    "kind": "cuestiona",
+    "note": "El conde defiende devolver un sufrimiento semejante al recibido; esa tesis no acredita legitimidad ni elimina exigencias de proporcionalidad, derechos y revisión.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          855409,
+          866409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde defiende devolver un sufrimiento semejante al recibido; esa tesis no acredita legitimidad ni elimina exigencias de proporcionalidad, derechos y revisión.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-008",
+    "from": "idea-f83-juez-propia-causa-conflicto",
+    "to": "idea-f83-venganza-no-justicia",
+    "kind": "cuestiona",
+    "note": "Franz objeta que odio e ira afectan al juicio de quien pretende vengarse; la separación entre víctima y juez protege la imparcialidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz objeta que odio e ira afectan al juicio de quien pretende vengarse; la separación entre víctima y juez protege la imparcialidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-009",
+    "from": "idea-f83-impunidad-riqueza-no-justicia",
+    "to": "idea-f83-riqueza-influencia-no-legitimidad",
+    "kind": "cuestiona",
+    "note": "El conde sostiene que riqueza y habilidad reducen el riesgo legal; esta afirmación revela su pretensión de impunidad y no valida su razonamiento.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde sostiene que riqueza y habilidad reducen el riesgo legal; esta afirmación revela su pretensión de impunidad y no valida su razonamiento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-010",
+    "from": "idea-f83-duelo-capacidad-vs-reparacion",
+    "to": "idea-f83-honor-violencia-injustificada",
+    "kind": "relaciona",
+    "note": "El conde diferencia el duelo por un insulto de su idea de venganza por daños prolongados; la habilidad física y la justicia pertenecen a planos distintos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde diferencia el duelo por un insulto de su idea de venganza por daños prolongados; la habilidad física y la justicia pertenecen a planos distintos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-011",
+    "from": "idea-f83-hospitalidad-efecto-halo",
+    "to": "idea-f83-percepcion-perspectivas-divergentes",
+    "kind": "relaciona",
+    "note": "Albert juzga al conde por sus modales y servicios, mientras Franz da peso a sus declaraciones sobre el castigo; el buen trato no prueba virtud general.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert juzga al conde por sus modales y servicios, mientras Franz da peso a sus declaraciones sobre el castigo; el buen trato no prueba virtud general.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-012",
+    "from": "idea-f83-normalizacion-cultural-violencia",
+    "to": "idea-f83-coercion-colectiva-no-legitimidad",
+    "kind": "cuestiona",
+    "note": "El conde invoca espectáculos de otros países y la Antigüedad para persuadir a Franz y Albert de asistir a la ejecución; la analogía no la justifica.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde invoca espectáculos de otros países y la Antigüedad para persuadir a Franz y Albert de asistir a la ejecución; la analogía no la justifica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-013",
+    "from": "idea-f83-corroboracion-prediccion-observada",
+    "to": "idea-f83-corroboracion-multimodal-identidad",
+    "kind": "relaciona",
+    "note": "Franz observa una confirmación visual previamente anunciada y atribuye al conde la conversación del Coliseo; el hecho no prueba todos sus motivos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          866409,
+          877409
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz observa una confirmación visual previamente anunciada y atribuye al conde la conversación del Coliseo; el hecho no prueba todos sus motivos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-014",
+    "from": "idea-f83-espectaculo-castigo-colectivo",
+    "to": "idea-f83-normalizacion-cultural-violencia",
+    "kind": "relaciona",
+    "note": "El relato contrapone la condena de una persona con el entusiasmo del público; no constituye una descripción comprobada de toda la sociedad romana.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El relato contrapone la condena de una persona con el entusiasmo del público; no constituye una descripción comprobada de toda la sociedad romana.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-015",
+    "from": "idea-f83-comparacion-sufrimiento-relativo",
+    "to": "idea-f83-comparacion-estatus-deseo",
+    "kind": "relaciona",
+    "note": "Rondolo pasa de una resignación aparente a protestar al conocer la gracia de Peppino; el episodio sugiere comparación relativa sin demostrar su universalidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Rondolo pasa de una resignación aparente a protestar al conocer la gracia de Peppino; el episodio sugiere comparación relativa sin demostrar su universalidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-016",
+    "from": "idea-f83-generalizacion-misantropia",
+    "to": "idea-f83-comparacion-sufrimiento-relativo",
+    "kind": "cuestiona",
+    "note": "Montecristo generaliza la reacción de Rondolo a la especie humana; un caso narrativo no demuestra egoísmo universal.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Montecristo generaliza la reacción de Rondolo a la especie humana; un caso narrativo no demuestra egoísmo universal.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-017",
+    "from": "idea-f83-gracia-no-absolucion",
+    "to": "idea-f83-documento-oficial-vs-resultado",
+    "kind": "relaciona",
+    "note": "El anuncio deja sin efecto la pena de muerte de Peppino, pero no acredita que se revoque toda condena o responsabilidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El anuncio deja sin efecto la pena de muerte de Peppino, pero no acredita que se revoque toda condena o responsabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c35-018",
+    "from": "idea-f83-compasion-responsabilidad-compatible",
+    "to": "idea-f83-pena-no-reparacion",
+    "kind": "relaciona",
+    "note": "Franz manifiesta repugnancia ante la ejecución pese a la imputación de asesinato; rechazar la crueldad no obliga a negar el delito.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 35 · La mazzolata",
+        "characterRange": [
+          877409,
+          890042
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz manifiesta repugnancia ante la ejecución pese a la imputación de asesinato; rechazar la crueldad no obliga a negar el delito.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-001",
+    "from": "idea-f83-contagio-emocional-colectivo",
+    "to": "idea-f83-habituacion-espectaculo-violento",
+    "kind": "relaciona",
+    "note": "Franz y Albert pasan de la conmoción a la participación en el Carnaval, impulsados por el ambiente y sus compañeros; no se infiere que desaparezca todo malestar.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz y Albert pasan de la conmoción a la participación en el Carnaval, impulsados por el ambiente y sus compañeros; no se infiere que desaparezca todo malestar.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-002",
+    "from": "idea-f83-presion-social-expresion-emocion",
+    "to": "idea-f83-contagio-emocional-colectivo",
+    "kind": "relaciona",
+    "note": "Franz se disfraza para no parecer ridículo ante sus compañeros; su conducta externa no acredita que haya superado la conmoción.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz se disfraza para no parecer ridículo ante sus compañeros; su conducta externa no acredita que haya superado la conmoción.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-003",
+    "from": "idea-f83-atencion-distraccion-malestar",
+    "to": "idea-f83-presion-social-expresion-emocion",
+    "kind": "relaciona",
+    "note": "El ruido y las diversiones ocupan la atención de los viajeros después de la ejecución; el relato distingue distracción momentánea y elaboración emocional.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El ruido y las diversiones ocupan la atención de los viajeros después de la ejecución; el relato distingue distracción momentánea y elaboración emocional.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-004",
+    "from": "idea-f83-caracter-situacion-limite",
+    "to": "idea-f83-generalizacion-misantropia",
+    "kind": "cuestiona",
+    "note": "El conde sostiene que la muerte revela el verdadero rostro; la afirmación confunde una respuesta condicionada por el contexto con una personalidad completa.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde sostiene que la muerte revela el verdadero rostro; la afirmación confunde una respuesta condicionada por el contexto con una personalidad completa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-005",
+    "from": "idea-f83-anonimato-normas-temporales",
+    "to": "idea-f83-consentimiento-asimetria-informacion",
+    "kind": "relaciona",
+    "note": "Las máscaras permiten formas de intercambio que no se presentarían igual en la vida cotidiana; no eliminan la necesidad de consentimiento ni seguridad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Las máscaras permiten formas de intercambio que no se presentarían igual en la vida cotidiana; no eliminan la necesidad de consentimiento ni seguridad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-006",
+    "from": "idea-f83-senal-interes-no-intencion",
+    "to": "idea-f83-senal-ambigua-intencion",
+    "kind": "relaciona",
+    "note": "Albert interpreta flores y gestos como señales románticas, aunque desconoce la identidad y los fines de la otra persona.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert interpreta flores y gestos como señales románticas, aunque desconoce la identidad y los fines de la otra persona.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-007",
+    "from": "idea-f83-reciprocidad-no-confirmacion-identidad",
+    "to": "idea-f83-senal-interes-no-intencion",
+    "kind": "relaciona",
+    "note": "La devolución de ramilletes y los aplausos refuerzan la confianza de Albert; esos gestos no identifican a la persona ni sus motivos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          890042,
+          903542
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La devolución de ramilletes y los aplausos refuerzan la confianza de Albert; esos gestos no identifican a la persona ni sus motivos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-008",
+    "from": "idea-f83-consumo-prestigio-posicion",
+    "to": "idea-f83-lujo-origen-indeterminado",
+    "kind": "relaciona",
+    "note": "La condesa estima el coste de los balcones y deduce la fortuna del conde; el precio supuesto no revela el origen del patrimonio.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La condesa estima el coste de los balcones y deduce la fortuna del conde; el precio supuesto no revela el origen del patrimonio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-009",
+    "from": "idea-f83-servicio-capacidad-ociosa",
+    "to": "idea-f83-favor-compromiso-futuro",
+    "kind": "relaciona",
+    "note": "El conde ofrece su palco para una noche en que afirma tener otro plan; se distingue la utilidad para el receptor y el coste del oferente.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde ofrece su palco para una noche en que afirma tener otro plan; se distingue la utilidad para el receptor y el coste del oferente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-010",
+    "from": "idea-f83-autonomia-hospitalidad",
+    "to": "idea-f83-servicio-capacidad-ociosa",
+    "kind": "relaciona",
+    "note": "El conde presta un carruaje durante varios días sin imponer su compañía; la autonomía añade valor al servicio sin demostrar su motivo último.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde presta un carruaje durante varios días sin imponer su compañía; la autonomía añade valor al servicio sin demostrar su motivo último.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-011",
+    "from": "idea-f83-relato-devocion-emocion",
+    "to": "idea-f83-percepcion-contraste-entorno",
+    "kind": "relaciona",
+    "note": "Franz contrapone su audiencia religiosa con la diversión carnavalesca y evita volver de inmediato a la fiesta; es una valoración del personaje.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz contrapone su audiencia religiosa con la diversión carnavalesca y evita volver de inmediato a la fiesta; es una valoración del personaje.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-012",
+    "from": "idea-f83-indicio-linguistico-estatus",
+    "to": "idea-f83-vestimenta-estatus-inferencia",
+    "kind": "relaciona",
+    "note": "Albert interpreta la carta bien escrita como prueba de origen aristocrático; se trata de una inferencia vulnerable a información incompleta.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert interpreta la carta bien escrita como prueba de origen aristocrático; se trata de una inferencia vulnerable a información incompleta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-013",
+    "from": "idea-f83-privilegio-confirmacion-deseo",
+    "to": "idea-f83-senal-interes-no-intencion",
+    "kind": "relaciona",
+    "note": "Albert atribuye la apertura de la máscara y otros gestos a su éxito amoroso; las alternativas no se descartan con independencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          903542,
+          916000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert atribuye la apertura de la máscara y otros gestos a su éxito amoroso; las alternativas no se descartan con independencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-014",
+    "from": "idea-f83-adaptacion-preferencias-interes",
+    "to": "idea-f83-privilegio-confirmacion-deseo",
+    "kind": "relaciona",
+    "note": "Albert afirma que permanecería más tiempo en Roma y que le gusta la arqueología al anticipar una relación; Franz percibe el cambio con ironía.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert afirma que permanecería más tiempo en Roma y que le gusta la arqueología al anticipar una relación; Franz percibe el cambio con ironía.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-015",
+    "from": "idea-f83-confianza-deseo-aprobacion",
+    "to": "idea-f83-consenso-no-confirmacion-independiente",
+    "kind": "relaciona",
+    "note": "Franz y la condesa felicitan a Albert por su aparente aventura; sus reacciones no verifican las intenciones de la desconocida.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz y la condesa felicitan a Albert por su aparente aventura; sus reacciones no verifican las intenciones de la desconocida.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-016",
+    "from": "idea-f83-coordinacion-convenciones-compartidas",
+    "to": "idea-f83-anonimato-normas-temporales",
+    "kind": "relaciona",
+    "note": "El narrador presenta a los participantes adaptando su conducta a señales comunes durante la fiesta; es una descripción literaria, no una medición de eficiencia.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador presenta a los participantes adaptando su conducta a señales comunes durante la fiesta; es una descripción literaria, no una medición de eficiencia.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-017",
+    "from": "idea-f83-igualdad-ritual-temporal",
+    "to": "idea-f83-estatus-espectaculo-social",
+    "kind": "relaciona",
+    "note": "El narrador afirma que durante los moccoli se mezclan príncipes y trabajadores; la interacción festiva no elimina las desigualdades estructurales.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El narrador afirma que durante los moccoli se mezclan príncipes y trabajadores; la interacción festiva no elimina las desigualdades estructurales.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c36-018",
+    "from": "idea-f83-identidad-aparente-cita",
+    "to": "idea-f83-identidad-descripcion-ambigua",
+    "kind": "relaciona",
+    "note": "Franz observa a Albert marcharse con una figura enmascarada y cree que es la misma mujer de antes; el capítulo siguiente cuestiona esa identificación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 36 · El carnaval de Roma",
+        "characterRange": [
+          916000,
+          933053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz observa a Albert marcharse con una figura enmascarada y cree que es la misma mujer de antes; el capítulo siguiente cuestiona esa identificación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-001",
+    "from": "idea-f83-ausencia-esperada-senal-alerta",
+    "to": "idea-f83-signales-crisis-no-prueba",
+    "kind": "relaciona",
+    "note": "Franz espera a Albert y su retraso adquiere importancia al combinarse con el desconocimiento del lugar y las advertencias de otros personajes.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz espera a Albert y su retraso adquiere importancia al combinarse con el desconocimiento del lugar y las advertencias de otros personajes.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-002",
+    "from": "idea-f83-convergencia-preocupacion-no-hecho",
+    "to": "idea-f83-riesgo-consecuencia-decision",
+    "kind": "relaciona",
+    "note": "El duque y la condesa comparten la inquietud por la ausencia; antes de recibir la carta, ninguno conoce el paradero de Albert.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El duque y la condesa comparten la inquietud por la ausencia; antes de recibir la carta, ninguno conoce el paradero de Albert.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-003",
+    "from": "idea-f83-documento-firma-autoridad",
+    "to": "idea-f83-cancelacion-prueba-documental",
+    "kind": "relaciona",
+    "note": "Franz reconoce la escritura de Albert y observa una posdata firmada por Vampa; el documento identifica afirmaciones que todavía requieren contraste.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz reconoce la escritura de Albert y observa una posdata firmada por Vampa; el documento identifica afirmaciones que todavía requieren contraste.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-004",
+    "from": "idea-f83-liquidez-urgencia-fondos",
+    "to": "idea-f83-brecha-tesoreria",
+    "kind": "relaciona",
+    "note": "La letra de crédito y los fondos de Franz resultan insuficientes para la suma exigida; el episodio se interpreta como una restricción de liquidez narrativa.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          933053,
+          942053
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La letra de crédito y los fondos de Franz resultan insuficientes para la suma exigida; el episodio se interpreta como una restricción de liquidez narrativa.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-005",
+    "from": "idea-f83-capital-social-alternativa-dinero",
+    "to": "idea-f83-introductores-capital-social",
+    "kind": "relaciona",
+    "note": "Franz solicita la ayuda del conde porque infiere que mantiene una relación con Vampa; el desenlace posterior no depende de desembolsar la suma solicitada.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz solicita la ayuda del conde porque infiere que mantiene una relación con Vampa; el desenlace posterior no depende de desembolsar la suma solicitada.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-006",
+    "from": "idea-f83-confianza-tercero-legitimacion",
+    "to": "idea-f83-autoridad-confianza-intermediario",
+    "kind": "relaciona",
+    "note": "Peppino acepta hablar delante de Franz después de que Montecristo lo identifique como amigo; la escena muestra confianza transferida, no acreditación general de fiabilidad.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Peppino acepta hablar delante de Franz después de que Montecristo lo identifique como amigo; la escena muestra confianza transferida, no acreditación general de fiabilidad.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-007",
+    "from": "idea-f83-engaño-confirmacion-afectiva",
+    "to": "idea-f83-privilegio-confirmacion-deseo",
+    "kind": "relaciona",
+    "note": "El testimonio de Peppino revela que Albert interpretó una situación engañosa como cortejo; se analiza la diferencia entre señales de interés y autenticidad, sin describir técnicas de captación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El testimonio de Peppino revela que Albert interpretó una situación engañosa como cortejo; se analiza la diferencia entre señales de interés y autenticidad, sin describir técnicas de captación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-008",
+    "from": "idea-f83-relato-indirecto-capacidad",
+    "to": "idea-f83-narrador-enmarcado-atribucion",
+    "kind": "relaciona",
+    "note": "Peppino explica el secuestro y distingue en parte lo que ha oído de lo que conoce; su pertenencia al grupo y gratitud hacia el conde afectan al contexto del testimonio.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Peppino explica el secuestro y distingue en parte lo que ha oído de lo que conoce; su pertenencia al grupo y gratitud hacia el conde afectan al contexto del testimonio.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-009",
+    "from": "idea-f83-gratitud-persistencia-vinculo",
+    "to": "idea-f83-gratitud-no-exigible",
+    "kind": "relaciona",
+    "note": "Peppino reconoce al conde como quien intervino en su favor y expresa agradecimiento; una declaración no garantiza conducta indefinida.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          942053,
+          952553
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Peppino reconoce al conde como quien intervino en su favor y expresa agradecimiento; una declaración no garantiza conducta indefinida.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-010",
+    "from": "idea-f83-pacto-proteccion-informacion",
+    "to": "idea-f83-favor-compromiso-futuro",
+    "kind": "relaciona",
+    "note": "Vampa reconoce que ignoraba la amistad de Albert con el conde y repara el incumplimiento del pacto que ambos declaran; no se valida la legitimidad del grupo.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa reconoce que ignoraba la amistad de Albert con el conde y repara el incumplimiento del pacto que ambos declaran; no se valida la legitimidad del grupo.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-011",
+    "from": "idea-f83-poder-relacional-sin-cargo",
+    "to": "idea-f83-capital-social-alternativa-dinero",
+    "kind": "relaciona",
+    "note": "Franz observa cómo Vampa reconoce autoridad personal al conde, pese a no conocer el fundamento completo de esa relación.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz observa cómo Vampa reconoce autoridad personal al conde, pese a no conocer el fundamento completo de esa relación.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-012",
+    "from": "idea-f83-rectificacion-cumplimiento-pacto",
+    "to": "idea-f83-proteccion-no-dominio",
+    "kind": "relaciona",
+    "note": "Vampa libera a Albert al reconocer el pacto, pero ese acto no justifica el secuestro ni la actividad de la banda.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa libera a Albert al reconocer el pacto, pero ese acto no justifica el secuestro ni la actividad de la banda.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-013",
+    "from": "idea-f83-serenidad-no-ausencia-riesgo",
+    "to": "idea-f83-caracter-situacion-limite",
+    "kind": "relaciona",
+    "note": "Albert duerme y mantiene el humor durante su liberación; su conducta no elimina el riesgo que había sufrido ni prueba cómo se sentía en todo momento.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert duerme y mantiene el humor durante su liberación; su conducta no elimina el riesgo que había sufrido ni prueba cómo se sentía en todo momento.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-014",
+    "from": "idea-f83-talento-virtud-diferencia",
+    "to": "idea-f83-coercion-colectiva-no-legitimidad",
+    "kind": "relaciona",
+    "note": "Vampa afirma que los Comentarios de César son su lectura favorita; su cultura literaria no convierte en legítima la violencia que se le atribuye.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Vampa afirma que los Comentarios de César son su lectura favorita; su cultura literaria no convierte en legítima la violencia que se le atribuye.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c37-015",
+    "from": "idea-f83-reparacion-no-borra-antecedente",
+    "to": "idea-f83-rectificacion-cumplimiento-pacto",
+    "kind": "relaciona",
+    "note": "Los personajes agradecen la liberación y retoman la vida social; el desenlace no anula la existencia del secuestro ni la responsabilidad de quienes lo ejecutaron.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+        "characterRange": [
+          952553,
+          970530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Los personajes agradecen la liberación y retoman la vida social; el desenlace no anula la existencia del secuestro ni la responsabilidad de quienes lo ejecutaron.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-001",
+    "from": "idea-f83-reciprocidad-servicio-esperado",
+    "to": "idea-f83-favor-compromiso-futuro",
+    "kind": "relaciona",
+    "note": "Montecristo admite que esperaba el ofrecimiento de Albert y que ya pensaba solicitar un servicio; ello no prueba todos sus motivos anteriores.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Montecristo admite que esperaba el ofrecimiento de Albert y que ya pensaba solicitar un servicio; ello no prueba todos sus motivos anteriores.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-002",
+    "from": "idea-f83-capital-social-vs-financiero",
+    "to": "idea-f83-introductores-capital-social",
+    "kind": "relaciona",
+    "note": "El conde se declara capaz de competir con los banqueros más ricos pero solicita una introducción al mundo parisino; distingue patrimonio y acceso social.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde se declara capaz de competir con los banqueros más ricos pero solicita una introducción al mundo parisino; distingue patrimonio y acceso social.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-003",
+    "from": "idea-f83-favor-acceso-red-terceros",
+    "to": "idea-f83-capital-social-vs-financiero",
+    "kind": "relaciona",
+    "note": "Albert ofrece sus contactos y los de su familia; el conde acepta una introducción que conecta redes antes separadas.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert ofrece sus contactos y los de su familia; el conde acepta una introducción que conecta redes antes separadas.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-004",
+    "from": "idea-f83-alianza-matrimonio-capital-social",
+    "to": "idea-f83-comparacion-estatus-deseo",
+    "kind": "relaciona",
+    "note": "Albert presenta su futuro matrimonio como vínculo con una familia prestigiosa; el relato no acredita motivos de otros interesados.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert presenta su futuro matrimonio como vínculo con una familia prestigiosa; el relato no acredita motivos de otros interesados.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-005",
+    "from": "idea-f83-compromiso-especifico-verificable",
+    "to": "idea-f83-promesa-informacion-futura",
+    "kind": "relaciona",
+    "note": "El conde acuerda fecha para visitar a Albert en París y la registra; la concreción no garantiza cumplimiento futuro.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "El conde acuerda fecha para visitar a Albert en París y la registra; la concreción no garantiza cumplimiento futuro.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-006",
+    "from": "idea-f83-confidencialidad-y-advertencia",
+    "to": "idea-f83-lealtad-criminal-limites",
+    "kind": "relaciona",
+    "note": "Franz solicita una promesa de reserva antes de contar su experiencia con el conde, porque desea informar a Albert sin difundirla públicamente.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          970530,
+          979530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz solicita una promesa de reserva antes de contar su experiencia con el conde, porque desea informar a Albert sin difundirla públicamente.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-007",
+    "from": "idea-f83-beneficio-sesgo-evaluacion",
+    "to": "idea-f83-hospitalidad-efecto-halo",
+    "kind": "relaciona",
+    "note": "Albert admite que la influencia del conde le ha favorecido y por eso no quiere juzgarla con severidad; el beneficio recibido no resuelve las dudas sobre los medios.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert admite que la influencia del conde le ha favorecido y por eso no quiere juzgarla con severidad; el beneficio recibido no resuelve las dudas sobre los medios.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-008",
+    "from": "idea-f83-hipotesis-benigna-no-verificacion",
+    "to": "idea-f83-lujo-origen-indeterminado",
+    "kind": "relaciona",
+    "note": "Albert propone que el yate, la gruta y la isla responden a caprichos de un rico viajero; las hipótesis no acreditan el origen de la fortuna.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert propone que el yate, la gruta y la isla responden a caprichos de un rico viajero; las hipótesis no acreditan el origen de la fortuna.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-009",
+    "from": "idea-f83-gratitud-no-renuncia-escrutinio",
+    "to": "idea-f83-beneficio-sesgo-evaluacion",
+    "kind": "cuestiona",
+    "note": "Albert invoca la reciprocidad para defender su compromiso con el conde, mientras Franz mantiene dudas razonables sobre su biografía.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert invoca la reciprocidad para defender su compromiso con el conde, mientras Franz mantiene dudas razonables sobre su biografía.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-010",
+    "from": "idea-f83-diligencia-debida-identidad",
+    "to": "idea-f83-hipotesis-benigna-no-verificacion",
+    "kind": "relaciona",
+    "note": "Franz pregunta de dónde procede el conde, cómo obtuvo su fortuna y qué busca en París; su investigación permanece abierta.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Franz pregunta de dónde procede el conde, cómo obtuvo su fortuna y qué busca en París; su investigación permanece abierta.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-011",
+    "from": "idea-f83-asimetria-favor-contraprestacion",
+    "to": "idea-f83-reciprocidad-servicio-esperado",
+    "kind": "relaciona",
+    "note": "Albert considera pequeña la introducción social frente a su liberación; el valor para Montecristo y sus fines todavía no son conocidos.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "Albert considera pequeña la introducción social frente a su liberación; el valor para Montecristo y sus fines todavía no son conocidos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  },
+  {
+    "id": "r-f83-c38-012",
+    "from": "idea-f83-anacronismo-referencia-literaria",
+    "to": "idea-f83-contexto-temporal-literario",
+    "kind": "relaciona",
+    "note": "La nota fecha Colomba en 1840 pese a que la acción romana se sitúa en 1838; esto exige cautela al extraer cronologías de una novela.",
+    "evidence": [
+      {
+        "sourceId": "libro-conde-montecristo",
+        "anchor": "Capítulo 38 · La cita",
+        "characterRange": [
+          979530,
+          985128
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "readAt": "2026-12-14",
+        "role": "interpretacion_literaria",
+        "description": "La nota fecha Colomba en 1840 pese a que la acción romana se sitúa en 1838; esto exige cautela al extraer cronologías de una novela.",
+        "verifiedFromCanonical": true,
+        "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+      }
+    ]
+  }
+];
+const enrich=[
+  {
+    "id": "idea-f83-relato-indirecto-capacidad",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "characterRange": [
+        942053,
+        952553
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Peppino explica el secuestro y distingue en parte lo que ha oído de lo que conoce; su pertenencia al grupo y gratitud hacia el conde afectan al contexto del testimonio.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  },
+  {
+    "id": "idea-f83-talento-virtud-diferencia",
+    "evidence": {
+      "sourceId": "libro-conde-montecristo",
+      "anchor": "Capítulo 37 · Las catacumbas de San Sebastián",
+      "characterRange": [
+        952553,
+        970530
+      ],
+      "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+      "readAt": "2026-12-14",
+      "role": "interpretacion_literaria",
+      "description": "Vampa afirma que los Comentarios de César son su lectura favorita; su cultura literaria no convierte en legítima la violencia que se le atribuye.",
+      "verifiedFromCanonical": true,
+      "speaker": "Narrador y personajes de la novela de Alejandro Dumas"
+    }
+  }
+];
+const ids=new Map(graph.nodes.map(n=>[n.id,n]));
+if(nodes.some(n=>ids.has(n.id)))throw Error("F83: idea duplicada");
+for(const n of nodes)ids.set(n.id,n);
+if(edges.some(e=>!ids.has(e.from)||!ids.has(e.to))||enrich.some(e=>!ids.has(e.id)))throw Error("F83: extremo inexistente");
+for(const entry of enrich)ids.get(entry.id).evidence.push(entry.evidence);
+graph.nodes.push(...nodes);graph.edges.push(...edges);
+progress.batches.push(...[
+  {
+    "start": 801615,
+    "end": 855409,
+    "sha256": "a900b399b3081f531d346c220ab4eddf666928abfa424543ea0b9e8b00348b28",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 34 · Apariencia completo. Reconocimiento de Simbad en Roma, conversación del Coliseo, teatro Argentina, percepción de la condesa G., invitación y documentos judiciales."
+  },
+  {
+    "start": 855409,
+    "end": 890042,
+    "sha256": "93b8d5c0002e88e31f05976dced68f8b92e1364d7836f0502bc758a178ee95e2",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 35 · La mazzolata completo. Encuentro formal, Bertuccio, discusión sobre castigo, confirmación de identidad, gracia de Peppino y ejecución pública ficticia."
+  },
+  {
+    "start": 890042,
+    "end": 933053,
+    "sha256": "32364a967e3f2611ac40222f9ce062af28379e01aee13f9d8cbb176c355473da",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 36 · El carnaval de Roma completo. Transición emocional, anonimato carnavalesco, hospitalidad, cortejo aparente, audiencia pontificia y cita de Albert."
+  },
+  {
+    "start": 933053,
+    "end": 970530,
+    "sha256": "c169cb3746894668c6b39adec5ee2e773322ff57a7d1bfbf166ecf5602c8f063",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 37 · Las catacumbas de San Sebastián completo. Desaparición y secuestro de Albert, demanda de rescate, testimonio de Peppino, pacto previo con Vampa y liberación sin pago."
+  },
+  {
+    "start": 970530,
+    "end": 985128,
+    "sha256": "7579c91d114f3cbc6d3b5434377eabf43c45b93ce4b20b047c0784bae92c6bb9",
+    "readAt": "2026-12-14",
+    "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+    "findings": "Capítulo 38 · La cita completo. Reciprocidad, acceso a salones parisinos, cita futura, discrepancias entre Franz y Albert, incertidumbre sobre origen y fortuna del conde."
+  }
+]);progress.lastRead="2026-12-14";
+})();
