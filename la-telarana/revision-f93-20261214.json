@@ -1,0 +1,1151 @@
+{
+  "sourceOrder": 93,
+  "metadata": {
+    "id": "idealab-f93-aladetres",
+    "title": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+    "url": "https://www.youtube.com/watch?v=231fdeXwCus",
+    "publishedAt": "2026-12-10",
+    "sourceOrder": 93,
+    "channel": "Aladetres",
+    "guest": "Iván Espinosa de los Monteros",
+    "episodeNumber": 213,
+    "durationSeconds": 5423,
+    "reviewStage": "lectura_textual_completa_con_contraste_selectivo",
+    "transcriptAvailable": true,
+    "transcriptTimecodesAvailable": true,
+    "transcriptTimestampedSegments": 711,
+    "transcriptLastTimestamp": "01:30:23",
+    "transcriptAudioMatched": false,
+    "methodologicalNote": "711 segmentos canónicos auditados en seis lotes; huella del documento e ingestión coinciden. Audio, voces, contraste exhaustivo y QA integral pendientes.",
+    "editorialQA": {
+      "status": "parcial",
+      "date": "2026-12-14",
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "checks": [
+        {
+          "id": "f93-c-productividad",
+          "title": "Productividad española",
+          "timeSec": 106,
+          "status": "declaracion-atribuida",
+          "finding": "Sostiene dos décadas perdidas; falta indicador, período y comparador. Contrastar PIB real por hora.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-tecnologia",
+          "title": "Tecnología y capital humano",
+          "timeSec": 157,
+          "status": "declaracion-atribuida",
+          "finding": "Propone tecnología y formación como motores de productividad; no cuantifica causalidad.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-gestion",
+          "title": "Eficiencia pública y privada",
+          "timeSec": 259,
+          "status": "declaracion-atribuida",
+          "finding": "Afirma superioridad privada general; comparar calidad, selección y coste total.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-atenea",
+          "title": "Atenea e instituciones",
+          "timeSec": 369,
+          "status": "declaracion-atribuida",
+          "finding": "Presenta la iniciativa y separación de poderes como reforma institucional; valoración normativa.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-multipolar",
+          "title": "Multipolaridad",
+          "timeSec": 547,
+          "status": "declaracion-atribuida",
+          "finding": "Distinguir capacidad económica, militar, demográfica y diplomática.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-salvador",
+          "title": "Seguridad en El Salvador",
+          "timeSec": 596,
+          "status": "declaracion-atribuida",
+          "finding": "Evaluar seguridad y garantías procesales conjuntamente; no trasladar causalidad automáticamente.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-capitalizacion",
+          "title": "Capitalización frente al PIB",
+          "timeSec": 644,
+          "status": "declaracion-atribuida",
+          "finding": "La capitalización bursátil es stock y el PIB flujo anual; su comparación no acredita que una empresa produzca más que un Estado.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-robotica",
+          "title": "Robótica humanoide",
+          "timeSec": 703,
+          "status": "declaracion-atribuida",
+          "finding": "Predicciones sobre unidades y plazos de Tesla no equivalen a ventas observadas.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-rejuvenecimiento",
+          "title": "Reprogramación celular",
+          "timeSec": 763,
+          "status": "contraste-documental-del-contexto",
+          "finding": "No está acreditado rejuvenecimiento de veinte años en un mes. ER-100 es un programa temprano para neuropatías ópticas, no cura universal.",
+          "sources": [
+            "https://www.lifebiosciences.com/life-biosciences-announces-fda-clearance-of-ind-application-for-er-100-in-optic-neuropathies/"
+          ]
+        },
+        {
+          "id": "f93-c-ia",
+          "title": "Capas de IA",
+          "timeSec": 958,
+          "status": "declaracion-atribuida",
+          "finding": "Marco de energía, centros de datos, chips, modelos y aplicaciones; no taxonomía exclusiva.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-chips",
+          "title": "Semiconductores",
+          "timeSec": 1030,
+          "status": "declaracion-atribuida",
+          "finding": "NVIDIA y fabricación asiática ilustran dependencias; ASML y TSMC son identificaciones contextuales pendientes de audio; cifra de subsidios no verificada.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-modelos",
+          "title": "Modelos de lenguaje",
+          "timeSec": 1196,
+          "status": "declaracion-atribuida",
+          "finding": "LLM significa large language model, no lenguaje de programación.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-talento",
+          "title": "Emigración cualificada",
+          "timeSec": 1302,
+          "status": "declaracion-atribuida",
+          "finding": "Un millón de jóvenes requiere definición, serie y período; no confundir residentes y emigraciones.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-ormuz",
+          "title": "Vulnerabilidad energética",
+          "timeSec": 1469,
+          "status": "declaracion-atribuida",
+          "finding": "Ormuz, gas y petróleo ejemplifican choques de suministro; el efecto depende de sustitución, inventarios y demanda.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-ceramica",
+          "title": "Dependencias industriales",
+          "timeSec": 1590,
+          "status": "declaracion-atribuida",
+          "finding": "Cerámica de Castellón como ejemplo de dependencia de insumos y energía; magnitudes pendientes.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-alianzas",
+          "title": "Alianzas internacionales",
+          "timeSec": 1665,
+          "status": "declaracion-atribuida",
+          "finding": "Valoraciones sobre Trump y OTAN; declaraciones exactas de dirigentes requieren fuentes primarias.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-marruecos",
+          "title": "Marruecos, Ceuta y Sáhara",
+          "timeSec": 1787,
+          "status": "declaracion-atribuida",
+          "finding": "Presenta prioridades de seguridad; no acredita operaciones, planes de invasión ni acuerdos secretos.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-seguridad",
+          "title": "Seguridad nacional integral",
+          "timeSec": 1842,
+          "status": "declaracion-atribuida",
+          "finding": "Defiende integrar defensa, industria, energía, infraestructuras e instituciones.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-escala",
+          "title": "Escala empresarial",
+          "timeSec": 1899,
+          "status": "contraste-documental-del-contexto",
+          "finding": "La fragmentación puede reducir competitividad; también evaluar poder de mercado. Draghi aporta contexto.",
+          "sources": [
+            "https://commission.europa.eu/topics/competitiveness/draghi-report_en"
+          ]
+        },
+        {
+          "id": "f93-c-fusion",
+          "title": "Orange–MásMóvil",
+          "timeSec": 1962,
+          "status": "contraste-documental-del-contexto",
+          "finding": "Comisión autorizó concentración condicionada el 20/02/2024; Yoigo no era el otro contratante directo.",
+          "sources": [
+            "https://eur-lex.europa.eu/eli/C/2024/4549/oj/eng"
+          ]
+        },
+        {
+          "id": "f93-c-draghi",
+          "title": "Informe Draghi",
+          "timeSec": 2042,
+          "status": "contraste-documental-del-contexto",
+          "finding": "Publicado el 09/09/2024; no prueba cada diagnóstico de F93.",
+          "sources": [
+            "https://commission.europa.eu/topics/competitiveness/draghi-report_en"
+          ]
+        },
+        {
+          "id": "f93-c-riqueza",
+          "title": "Creación y distribución de riqueza",
+          "timeSec": 2187,
+          "status": "declaracion-atribuida",
+          "finding": "Dimensiones interdependientes a través de productividad, incentivos, fiscalidad y transferencias.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-defensa",
+          "title": "Defensa y adversarios políticos",
+          "timeSec": 2260,
+          "status": "declaracion-atribuida",
+          "finding": "Caracterizaciones políticas son opiniones; la referencia electoral requiere verificación.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-cocaina",
+          "title": "Criminalidad",
+          "timeSec": 2392,
+          "status": "declaracion-atribuida",
+          "finding": "Cifras sobre tráfico de cocaína necesitan estadísticas oficiales y definición de indicador.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-independencia",
+          "title": "Independencias hispanoamericanas",
+          "timeSec": 2472,
+          "status": "declaracion-atribuida",
+          "finding": "Reducirlas a guerras civiles es simplificador; distinguir conflictos internos, locales e internacionales.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-mocion",
+          "title": "Moción de censura de 2018",
+          "timeSec": 2551,
+          "status": "declaracion-atribuida",
+          "finding": "Referencia ya documentada en F81; no duplicar hito.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-once-m",
+          "title": "Insinuaciones sobre el 11-M",
+          "timeSec": 2586,
+          "status": "declaracion-atribuida",
+          "finding": "No hay evidencia aportada de intervención estatal externa; no crear vínculo de autoría.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-idioma",
+          "title": "Dimensión internacional del español",
+          "timeSec": 2656,
+          "status": "declaracion-atribuida",
+          "finding": "Distinguir nativos, competencia limitada y estudiantes; cifras requieren fuente.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-softpower",
+          "title": "Poder cultural",
+          "timeSec": 2689,
+          "status": "declaracion-atribuida",
+          "finding": "Música, lengua e instituciones culturales pueden contribuir al poder blando; no es medición directa.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-fronteras",
+          "title": "Orden europeo tras Guerra Fría",
+          "timeSec": 2877,
+          "status": "declaracion-atribuida",
+          "finding": "Muro, reunificación alemana, disolución soviética y Yugoslavia son procesos diferentes.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-ucrania",
+          "title": "Ucrania y seguridad europea",
+          "timeSec": 2970,
+          "status": "declaracion-atribuida",
+          "finding": "Invasión rusa de 2022 ya consta en F30; separar hecho y evaluación de amenazas.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-hibrida",
+          "title": "Guerra híbrida",
+          "timeSec": 3095,
+          "status": "declaracion-atribuida",
+          "finding": "Ciberataques, desinformación y coerción; atribución de cada operación requiere pruebas.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-fund",
+          "title": "Financiación de partidos",
+          "timeSec": 3148,
+          "status": "contraste-documental-del-contexto",
+          "finding": "LO 8/2007 limita donaciones y prohíbe financiación de gobiernos y organismos públicos extranjeros; no hay excepción general para préstamos.",
+          "sources": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13022"
+          ]
+        },
+        {
+          "id": "f93-c-huawei",
+          "title": "Inteligencia y proveedores",
+          "timeSec": 3282,
+          "status": "declaracion-atribuida",
+          "finding": "Sospechas sobre Marruecos y Huawei no acreditan espionaje universal ni operación individualizada.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-infra",
+          "title": "Infraestructuras y productividad",
+          "timeSec": 3417,
+          "status": "declaracion-atribuida",
+          "finding": "Evaluar demanda, conservación, externalidades y costes.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-puertos",
+          "title": "Obras y puertos internacionales",
+          "timeSec": 3515,
+          "status": "declaracion-atribuida",
+          "finding": "Canal de Panamá, AVE La Meca, Algeciras y Tánger Med ilustran capacidad y competencia logística; cifras pendientes.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-concesiones",
+          "title": "Concesiones privadas",
+          "timeSec": 3695,
+          "status": "declaracion-atribuida",
+          "finding": "La financiación privada puede repartir riesgos, pero no elimina costes, tarifas ni garantías.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-agua",
+          "title": "Política hidráulica",
+          "timeSec": 3820,
+          "status": "contraste-documental-del-contexto",
+          "finding": "Antecedente de 1933, anteproyecto de 1967 e inicio de explotación de 1979. Carlos III reinó en el XVIII, no el XVI.",
+          "sources": [
+            "https://www.miteco.gob.es/es/agua/temas/concesiones-y-autorizaciones/trasvase-tajo-segura.html"
+          ]
+        },
+        {
+          "id": "f93-c-murcia",
+          "title": "Regadío y renta regional",
+          "timeSec": 3884,
+          "status": "contraste-documental-del-contexto",
+          "finding": "INE, avance 2024 publicado en 2025: Murcia 26.572 euros por habitante frente a 32.633 nacional; crecimiento real 4,5%. No demuestra efecto causal del trasvase.",
+          "sources": [
+            "https://www.ine.es/dyngs/Prensa/avCRE2024.htm"
+          ]
+        },
+        {
+          "id": "f93-c-dana",
+          "title": "Riesgo de inundación",
+          "timeSec": 4001,
+          "status": "declaracion-atribuida",
+          "finding": "La tesis sobre falta de infraestructura no acredita causalidad específica ni responsabilidad penal.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-lemoniz",
+          "title": "Lemóniz y ETA",
+          "timeSec": 4080,
+          "status": "contraste-documental-del-contexto",
+          "finding": "Asesinato de José María Ryan el 6/02/1981, no en los setenta; no reducir política nuclear a un solo hecho.",
+          "sources": [
+            "https://www.rtve.es/memoriadevida/detalle.php?id=324"
+          ]
+        },
+        {
+          "id": "f93-c-garona",
+          "title": "Garoña",
+          "timeSec": 4138,
+          "status": "contraste-documental-del-contexto",
+          "finding": "Cese en 2013, denegación de renovación hasta 2031 en 2017; no solicitud de cincuenta años adicionales.",
+          "sources": [
+            "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-9250"
+          ]
+        },
+        {
+          "id": "f93-c-energia",
+          "title": "Almacenamiento y SMR",
+          "timeSec": 4163,
+          "status": "declaracion-atribuida",
+          "finding": "Comparar madurez, coste, capacidad y tiempos. Las baterías también almacenan energía.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-sanidad",
+          "title": "Conciertos sanitarios",
+          "timeSec": 4223,
+          "status": "declaracion-atribuida",
+          "finding": "Comparar coste completo y resultados ajustados por riesgo y selección de pacientes.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-inmigracion",
+          "title": "Inmigración y cualificación",
+          "timeSec": 4358,
+          "status": "declaracion-atribuida",
+          "finding": "Propuesta normativa de selección cualificada; no constatación de que la población inmigrante sea innecesaria.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-empleo",
+          "title": "Automatización y empleo",
+          "timeSec": 4399,
+          "status": "declaracion-atribuida",
+          "finding": "Desaparición universal de empleos poco cualificados no demostrada; evaluar tareas y complementariedad.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-natalidad",
+          "title": "Natalidad y demografía",
+          "timeSec": 4430,
+          "status": "declaracion-atribuida",
+          "finding": "Distinguir valor social y financiación de pensiones; comparaciones internacionales pendientes.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-reparto",
+          "title": "Pensiones de reparto",
+          "timeSec": 4590,
+          "status": "declaracion-atribuida",
+          "finding": "Cotizaciones actuales financian prestaciones actuales; importan empleo, salarios, demografía, jubilación y transferencias.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-nocional",
+          "title": "Cuentas nocionales",
+          "timeSec": 4628,
+          "status": "declaracion-atribuida",
+          "finding": "Registro contable de derechos dentro del reparto; no equivale a capitalización con activos.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-deuda",
+          "title": "Deuda soberana",
+          "timeSec": 4812,
+          "status": "declaracion-atribuida",
+          "finding": "Tipos del 6–7% no implican impago; importan coste medio, vencimientos, crecimiento nominal y saldo primario.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-mixto",
+          "title": "Sistema mixto",
+          "timeSec": 4914,
+          "status": "declaracion-atribuida",
+          "finding": "La transición exige financiar derechos adquiridos y asumir riesgo de inversión.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-ahorro",
+          "title": "Capitalización desde nacimiento",
+          "timeSec": 4940,
+          "status": "declaracion-atribuida",
+          "finding": "3.000 euros al 7,6% nominal durante 67 años = 406.016 euros nominales. Con inflación del 2%, 107.729 euros reales; amortización a 25 años con misma rentabilidad real, unos 652 euros reales mensuales antes de costes. No acredita 3.000 euros reales garantizados.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-trump",
+          "title": "Trump Accounts",
+          "timeSec": 5086,
+          "status": "contraste-documental-del-contexto",
+          "finding": "Aportación federal piloto de 1.000 dólares a menores elegibles nacidos entre 2025 y 2028, no todos los niños.",
+          "sources": [
+            "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-for-trump-accounts-contribution-pilot-program-treasury-department-to-deposit-1000-into-the-account-of-each-eligible-child"
+          ]
+        },
+        {
+          "id": "f93-c-dell",
+          "title": "Filantropía Dell",
+          "timeSec": 5117,
+          "status": "contraste-documental-del-contexto",
+          "finding": "Compromiso de 6.250 millones de dólares para 25 millones de menores elegibles (250 por menor); no universal. Supuesta aportación SpaceX de Musk sin confirmar.",
+          "sources": [
+            "https://www.govinfo.gov/content/pkg/DCPD-202501156/html/DCPD-202501156.htm"
+          ]
+        },
+        {
+          "id": "f93-c-baby",
+          "title": "Cheque bebé",
+          "timeSec": 5203,
+          "status": "contraste-documental-del-contexto",
+          "finding": "Ley 35/2007: 2.500 euros, no 3.000.",
+          "sources": [
+            "https://www.boe.es/eli/es/l/2007/11/15/35"
+          ]
+        },
+        {
+          "id": "f93-c-papel",
+          "title": "España potencia media",
+          "timeSec": 5262,
+          "status": "declaracion-atribuida",
+          "finding": "Estrategia de reforzar posición europea, iberoamericana y africana; no clasificación cuantitativa.",
+          "sources": []
+        },
+        {
+          "id": "f93-c-bio",
+          "title": "Trayectoria de Espinosa de los Monteros",
+          "timeSec": 5364,
+          "status": "contraste-documental-del-contexto",
+          "finding": "Congreso acredita ICADE, Kellogg, experiencia profesional y trayectoria parlamentaria.",
+          "sources": [
+            "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=83&idLegislatura=XIV&mostrarAgenda=false"
+          ]
+        }
+      ]
+    }
+  },
+  "canonicalDriveReview": {
+    "version": 1,
+    "source": "IDEA_LAB_DRIVE_CANONICAL",
+    "hashBasis": "texto_UTF8_devuelto_por_Drive",
+    "sha256": "fdaba8ea1051c500ecef5d3ab2eb2352c3f0b806098dcb7f44e915f0c7c8c178",
+    "unit": "caption_segments",
+    "totalUnits": 711,
+    "readbackVerified": true,
+    "lastRead": "2026-12-14",
+    "batches": [
+      {
+        "start": 0,
+        "end": 130,
+        "sha256": "1fa400757f7c3b3e425edffe48ef0121c5fa4806fd343af43b81ec8be574e339",
+        "startSec": 0,
+        "endSec": 986,
+        "readAt": "2026-12-14",
+        "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+        "findings": "Productividad, gestión, instituciones, multipolaridad, robótica y reprogramación celular."
+      },
+      {
+        "start": 130,
+        "end": 260,
+        "sha256": "8723dfe112b8c5801e701bb2b628a44617649030425b7d812096dba0085a2acd",
+        "startSec": 990,
+        "endSec": 1975,
+        "readAt": "2026-12-14",
+        "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+        "findings": "IA, chips, energía, talento, Ormuz, alianzas y seguridad."
+      },
+      {
+        "start": 260,
+        "end": 390,
+        "sha256": "c3473d8f141c5a66a5df36431dcebcecb4a19a8282c14293e247b26a9c07253f",
+        "startSec": 1983,
+        "endSec": 2941,
+        "readAt": "2026-12-14",
+        "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+        "findings": "Fusiones, Draghi, creación y distribución, defensa, historia, poder blando y Guerra Fría."
+      },
+      {
+        "start": 390,
+        "end": 520,
+        "sha256": "71a075882e7a52812041d9d7524cbe3615755f381a6810bc4675b15a7ce93382",
+        "startSec": 2949,
+        "endSec": 3931,
+        "readAt": "2026-12-14",
+        "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+        "findings": "Ucrania, guerra híbrida, financiación política, inteligencia, infraestructuras y política hidráulica."
+      },
+      {
+        "start": 520,
+        "end": 650,
+        "sha256": "6f5b901b103b3af67612c4ff39290e3e1141a641c5da872a87c3b72360979c99",
+        "startSec": 3938,
+        "endSec": 4956,
+        "readAt": "2026-12-14",
+        "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+        "findings": "Murcia, inundaciones, energía nuclear, sanidad, inmigración, empleo y pensiones."
+      },
+      {
+        "start": 650,
+        "end": 711,
+        "sha256": "22e8acef645e5cb01523c4a1051806bdb57cdd733d09edb19e63f867fa7eeccb",
+        "startSec": 4963,
+        "endSec": 5423,
+        "readAt": "2026-12-14",
+        "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+        "findings": "Capitalización, cuentas infantiles, cheque bebé, papel internacional y biografía."
+      }
+    ]
+  },
+  "signals": {
+    "entities": 52,
+    "relations": 64,
+    "biographies": 0,
+    "statements": 57,
+    "independentChecks": 13,
+    "verifiedTimelineEvents": 11,
+    "captionSegments": 711
+  },
+  "conceptual": {
+    "nodes": 49,
+    "edges": 34
+  },
+  "themes": [
+    [
+      "f93-episodio",
+      "espana"
+    ],
+    [
+      "f93-ivan-espinosa-monteros",
+      "espana"
+    ],
+    [
+      "f93-atenea",
+      "espana"
+    ],
+    [
+      "f18-china",
+      "global"
+    ],
+    [
+      "f93-estados-unidos",
+      "global"
+    ],
+    [
+      "f93-rusia",
+      "global"
+    ],
+    [
+      "f93-india",
+      "global"
+    ],
+    [
+      "f93-brasil",
+      "global"
+    ],
+    [
+      "f93-el-salvador",
+      "global"
+    ],
+    [
+      "on-elon-musk",
+      "tecnologia"
+    ],
+    [
+      "f93-tesla",
+      "tecnologia"
+    ],
+    [
+      "f93-david-sinclair",
+      "ciencia"
+    ],
+    [
+      "f75-nvidia",
+      "tecnologia"
+    ],
+    [
+      "libro-la-ola-que-viene-asml",
+      "tecnologia"
+    ],
+    [
+      "f32-taiwan",
+      "global"
+    ],
+    [
+      "f93-tsmc",
+      "tecnologia"
+    ],
+    [
+      "f93-chatgpt",
+      "tecnologia"
+    ],
+    [
+      "f93-claude",
+      "tecnologia"
+    ],
+    [
+      "f93-ormuz",
+      "oriente"
+    ],
+    [
+      "f93-argelia",
+      "global"
+    ],
+    [
+      "on-donald-trump",
+      "global"
+    ],
+    [
+      "rv145-marruecos",
+      "global"
+    ],
+    [
+      "f16-ceuta",
+      "espana"
+    ],
+    [
+      "libro-sapiens-union-europea",
+      "global"
+    ],
+    [
+      "f93-orange",
+      "finanzas"
+    ],
+    [
+      "f93-masmovil",
+      "finanzas"
+    ],
+    [
+      "f75-mario-draghi",
+      "finanzas"
+    ],
+    [
+      "f93-informe-draghi-2024",
+      "finanzas"
+    ],
+    [
+      "on-pedro-sanchez",
+      "espana"
+    ],
+    [
+      "cv26-rajoy",
+      "espana"
+    ],
+    [
+      "on-jose-luis-rodriguez-zapatero",
+      "espana"
+    ],
+    [
+      "f93-rae",
+      "cultura"
+    ],
+    [
+      "f93-instituto-cervantes",
+      "cultura"
+    ],
+    [
+      "f75-ucrania",
+      "global"
+    ],
+    [
+      "f93-huawei",
+      "tecnologia"
+    ],
+    [
+      "f93-canal-panama",
+      "historia"
+    ],
+    [
+      "f93-tanger-med",
+      "finanzas"
+    ],
+    [
+      "f93-algeciras",
+      "finanzas"
+    ],
+    [
+      "f93-plan-hidraulico-1933",
+      "espana"
+    ],
+    [
+      "f93-trasvase-tajo-segura",
+      "espana"
+    ],
+    [
+      "f93-murcia",
+      "espana"
+    ],
+    [
+      "cv26-eta",
+      "espana"
+    ],
+    [
+      "f93-jose-maria-ryan",
+      "historia"
+    ],
+    [
+      "f93-lemoniz",
+      "espana"
+    ],
+    [
+      "f93-garona",
+      "espana"
+    ],
+    [
+      "f93-daniel-lacalle",
+      "finanzas"
+    ],
+    [
+      "f80-seguridad-social",
+      "espana"
+    ],
+    [
+      "f93-trump-accounts",
+      "finanzas"
+    ],
+    [
+      "f93-michael-dell",
+      "finanzas"
+    ],
+    [
+      "f93-susan-dell",
+      "finanzas"
+    ],
+    [
+      "f93-ley-cheque-bebe-2007",
+      "espana"
+    ],
+    [
+      "f93-ley-financiacion-partidos",
+      "espana"
+    ]
+  ],
+  "timelineEvents": [
+    {
+      "id": "study-f93-plan-1933",
+      "y": 1933,
+      "t": "El Plan Nacional de Obras Hidráulicas plantea antecedentes del futuro trasvase Tajo-Segura",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "MITECO documenta el antecedente planificador, no la ejecución del trasvase.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1933",
+        "datePrecision": "año",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "MITECO",
+          "url": "https://www.miteco.gob.es/es/agua/temas/concesiones-y-autorizaciones/trasvase-tajo-segura.html"
+        },
+        "relatedTelarana": [
+          "f93-plan-hidraulico-1933",
+          "f93-trasvase-tajo-segura"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-anteproyecto-1967",
+      "y": 1967,
+      "t": "Anteproyecto del aprovechamiento conjunto Tajo-Segura",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "El ministerio sitúa en 1967 el anteproyecto.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1967",
+        "datePrecision": "año",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "MITECO",
+          "url": "https://www.miteco.gob.es/es/agua/temas/concesiones-y-autorizaciones/trasvase-tajo-segura.html"
+        },
+        "relatedTelarana": [
+          "f93-trasvase-tajo-segura"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-trasvase-1979",
+      "y": 1979,
+      "t": "Comienza la explotación del trasvase Tajo-Segura",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "El MITECO sitúa el comienzo de explotación en 1979.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1979",
+        "datePrecision": "año",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "MITECO",
+          "url": "https://www.miteco.gob.es/es/agua/temas/concesiones-y-autorizaciones/trasvase-tajo-segura.html"
+        },
+        "relatedTelarana": [
+          "f93-trasvase-tajo-segura",
+          "f93-murcia"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-ryan-1981",
+      "y": 1981.0986301369862,
+      "t": "ETA asesina al ingeniero José María Ryan",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "Archivo de víctimas de RTVE fecha el asesinato en 1981.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1981-02-06",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "RTVE · Memoria de vida",
+          "url": "https://www.rtve.es/memoriadevida/detalle.php?id=324"
+        },
+        "relatedTelarana": [
+          "f93-jose-maria-ryan",
+          "f93-lemoniz",
+          "cv26-eta"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-financiacion-2007",
+      "y": 2007.504109589041,
+      "t": "Ley Orgánica 8/2007 de financiación de partidos políticos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "Regula fuentes y prohíbe financiación de gobiernos y organismos públicos extranjeros.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2007-07-04",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "BOE · LO 8/2007",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13022"
+        },
+        "relatedTelarana": [
+          "f93-ley-financiacion-partidos"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-cheque-bebe-2007",
+      "y": 2007.8712328767124,
+      "t": "Ley 35/2007 establece prestación de 2.500 euros por nacimiento o adopción",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "Texto legal acredita la cuantía.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2007-11-15",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "BOE · Ley 35/2007",
+          "url": "https://www.boe.es/eli/es/l/2007/11/15/35"
+        },
+        "relatedTelarana": [
+          "f93-ley-cheque-bebe-2007",
+          "on-jose-luis-rodriguez-zapatero"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-garona-2013",
+      "y": 2013.509589041096,
+      "t": "Cese definitivo de explotación de Santa María de Garoña",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "Orden de 2017 recoge el cese definitivo de explotación.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2013-07-06",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "BOE · Orden ETU/754/2017",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-9250"
+        },
+        "relatedTelarana": [
+          "f93-garona",
+          "cv26-rajoy"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-garona-2017",
+      "y": 2017.5808219178082,
+      "t": "Denegada la renovación de explotación de Santa María de Garoña",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "Denegación de solicitud hasta 2031.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-08-01",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "BOE · Orden ETU/754/2017",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-9250"
+        },
+        "relatedTelarana": [
+          "f93-garona",
+          "cv26-rajoy"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-orange-masmovil-2024",
+      "y": 2024.136612021858,
+      "t": "Comisión Europea autoriza condicionadamente la concentración Orange–MásMóvil",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "Decisión con compromisos; no establece efectos posteriores.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2024-02-20",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "EUR-Lex · decisión M.10896",
+          "url": "https://eur-lex.europa.eu/eli/C/2024/4549/oj/eng"
+        },
+        "relatedTelarana": [
+          "f93-orange",
+          "f93-masmovil"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-draghi-2024",
+      "y": 2024.688524590164,
+      "t": "Publicación del informe Draghi sobre competitividad europea",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "Publicación oficial de la Comisión Europea.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2024-09-09",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "Comisión Europea",
+          "url": "https://commission.europa.eu/topics/competitiveness/draghi-report_en"
+        },
+        "relatedTelarana": [
+          "f75-mario-draghi",
+          "f93-informe-draghi-2024",
+          "libro-sapiens-union-europea"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-trump-accounts-2025",
+      "y": 2025.504109589041,
+      "t": "Ley que establece las Trump Accounts",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "Cuentas infantiles y programa piloto federal con requisitos de elegibilidad.",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2025-07-04",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "IRS · programa piloto",
+          "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-for-trump-accounts-contribution-pilot-program-treasury-department-to-deposit-1000-into-the-account-of-each-eligible-child"
+        },
+        "relatedTelarana": [
+          "f93-trump-accounts",
+          "on-donald-trump"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    }
+  ],
+  "crossSourceTimelineReferences": [
+    "study-f81-mocion-censura-2018",
+    "study-f30-invasion-2022"
+  ],
+  "editorialLimits": "Análisis y contraste selectivo; audio y QA integral pendientes. Revisar identidad de ASML/TSMC y deduplicación global de entidades e ideas antes de publicar."
+}
