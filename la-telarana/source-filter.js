@@ -238,7 +238,7 @@ function mount(opts){
    titleLine.appendChild(title);titleLine.appendChild(percent);
    var detail=document.createElement("small");
    detail.textContent=source.available?
-    source.nodes+" "+itemNoun+" · "+source.edges+" "+linkLabel+":
+    source.nodes+" "+itemNoun+" · "+source.edges+" "+linkLabel:
     source.duplicateOf?"Entrada duplicada de F"+String(source.duplicateOf).padStart(2,"0")+" · sin representación separada":
      "Sin "+itemNoun+" representadas todavía";
    caption.appendChild(titleLine);caption.appendChild(detail);
