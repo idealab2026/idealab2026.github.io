@@ -60,7 +60,7 @@
         "name": "Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender.",
+        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère.",
         "characterRange": [
           3000,
           6100
@@ -76,6 +76,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender."
+          },
+          {
+            "chapter": 3,
+            "characterRange": [
+              41150,
+              54300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère."
           }
         ]
       },
@@ -84,7 +93,7 @@
         "name": "Danglars",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva.",
+        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución.",
         "characterRange": [
           5600,
           9000
@@ -100,6 +109,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva."
+          },
+          {
+            "chapter": 3,
+            "characterRange": [
+              44400,
+              54400
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución."
           }
         ]
       },
@@ -108,7 +126,7 @@
         "name": "Capitán Leclère",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Capitán del Pharaon fallecido durante el viaje según Dantès; transmite un encargo antes de morir. Capítulo 2 · El padre y el hijo · La muerte del capitán provoca en Dantès ambivalencia moral al reconocer la posibilidad de ascender sin haber deseado la desgracia.",
+        "note": "Capítulo 1 · Capitán del Pharaon fallecido durante el viaje según Dantès; transmite un encargo antes de morir. Capítulo 2 · El padre y el hijo · La muerte del capitán provoca en Dantès ambivalencia moral al reconocer la posibilidad de ascender sin haber deseado la desgracia. Capítulo 3 · Los catalanes · Edmond declara que su viaje previsto a París obedece a una comisión del capitán fallecido; no revela en este pasaje su contenido ni destinatario.",
         "characterRange": [
           3100,
           5000
@@ -124,6 +142,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "La muerte del capitán provoca en Dantès ambivalencia moral al reconocer la posibilidad de ascender sin haber deseado la desgracia."
+          },
+          {
+            "chapter": 3,
+            "characterRange": [
+              53500,
+              54060
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Edmond declara que su viaje previsto a París obedece a una comisión del capitán fallecido; no revela en este pasaje su contenido ni destinatario."
           }
         ]
       },
@@ -156,7 +183,7 @@
         "name": "Mercédès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella.",
+        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond.",
         "characterRange": [
           14100,
           14900
@@ -172,6 +199,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella."
+          },
+          {
+            "chapter": 3,
+            "characterRange": [
+              35700,
+              44100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond."
           }
         ]
       },
@@ -232,7 +268,7 @@
         "name": "Pharaon",
         "kind": "Embarcación ficticia",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Bergantín de Morrel e hijos. Llega a Marsella el 24 de febrero de 1815 dentro de la ficción. Capítulo 2 · El padre y el hijo · La noticia de su arribada aún no ha llegado al padre de Dantès al iniciarse la escena.",
+        "note": "Capítulo 1 · Bergantín de Morrel e hijos. Llega a Marsella el 24 de febrero de 1815 dentro de la ficción. Capítulo 2 · El padre y el hijo · La noticia de su arribada aún no ha llegado al padre de Dantès al iniciarse la escena. Capítulo 3 · Los catalanes · Danglars y Caderousse brindan por una capitanía todavía no otorgada; Edmond insiste en que aún no tiene ese título y se menciona una futura salida del barco.",
         "characterRange": [
           150,
           800
@@ -248,6 +284,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "La noticia de su arribada aún no ha llegado al padre de Dantès al iniciarse la escena."
+          },
+          {
+            "chapter": 3,
+            "characterRange": [
+              48500,
+              53500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Danglars y Caderousse brindan por una capitanía todavía no otorgada; Edmond insiste en que aún no tiene ese título y se menciona una futura salida del barco."
           }
         ]
       },
@@ -282,13 +327,24 @@
         "name": "Carta observada por Danglars",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Objeto narrativo cuya entrega afirma haber visto Danglars; destinatario y contenido no establecidos en el capítulo.",
+        "note": "Capítulo 1 · Objeto narrativo cuya entrega afirma haber visto Danglars; destinatario y contenido no establecidos en el capítulo. Capítulo 3 · Los catalanes · Danglars infiere que la comisión de París consiste en entregar una carta y piensa en utilizar esa información. La existencia de la carta había sido afirmada por él; el contenido y destinatario no se identifican aquí.",
         "characterRange": [
           12250,
           13050
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              53800,
+              54400
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Danglars infiere que la comisión de París consiste en entregar una carta y piensa en utilizar esa información. La existencia de la carta había sido afirmada por él; el contenido y destinatario no se identifican aquí."
+          }
+        ]
       },
       {
         "id": "llegada-pharaon",
@@ -438,13 +494,24 @@
         "name": "Cabo Morgiou",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Accidente geográfico real citado en la aproximación a Marsella.",
+        "note": "Capítulo 1 · Accidente geográfico real citado en la aproximación a Marsella. Capítulo 3 · Los catalanes · Mercédès alude a este cabo en una declaración extrema sobre lo que haría si Edmond sufriera una desgracia. Es una expresión narrativa, no un acontecimiento consumado.",
         "characterRange": [
           350,
           550
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              43260,
+              43610
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Mercédès alude a este cabo en una declaración extrema sobre lo que haría si Edmond sufriera una desgracia. Es una expresión narrativa, no un acontecimiento consumado."
+          }
+        ]
       },
       {
         "id": "saint-jean",
@@ -592,7 +659,7 @@
         "name": "Barrio de los Catalans (Marsella)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Escenario geográfico vinculado a la prometida de Dantès. Capítulo 2 · El padre y el hijo · Destino anunciado por Dantès tras visitar a su padre; el establecimiento de Pamphile permite a los otros personajes observar su regreso.",
+        "note": "Capítulo 1 · Escenario geográfico vinculado a la prometida de Dantès. Capítulo 2 · El padre y el hijo · Destino anunciado por Dantès tras visitar a su padre; el establecimiento de Pamphile permite a los otros personajes observar su regreso. Capítulo 3 · Los catalanes · El narrador presenta una colonia de origen español, con continuidad lingüística y matrimonial. No se valida esta descripción etnográfica por la sola novela; allí vive Mercédès.",
         "characterRange": [
           14100,
           14650
@@ -608,6 +675,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Destino anunciado por Dantès tras visitar a su padre; el establecimiento de Pamphile permite a los otros personajes observar su regreso."
+          },
+          {
+            "chapter": 3,
+            "characterRange": [
+              33190,
+              37580
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El narrador presenta una colonia de origen español, con continuidad lingüística y matrimonial. No se valida esta descripción etnográfica por la sola novela; allí vive Mercédès."
           }
         ]
       },
@@ -616,13 +692,24 @@
         "name": "París",
         "kind": "Ciudad",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Ciudad real a la que Dantès anuncia que viajará; viaje no realizado todavía.",
+        "note": "Capítulo 1 · Ciudad real a la que Dantès anuncia que viajará; viaje no realizado todavía. Capítulo 3 · Los catalanes · Destino de un viaje aún previsto por Edmond, esta vez explicado como comisión de Leclère.",
         "characterRange": [
           15300,
           16000
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              53500,
+              54060
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Destino de un viaje aún previsto por Edmond, esta vez explicado como comisión de Leclère."
+          }
+        ]
       },
       {
         "id": "monte-cristo",
@@ -731,26 +818,51 @@
         "name": "Caderousse",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila.",
+        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila. Capítulo 3 · Los catalanes · Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia.",
         "characterRange": [
           22450,
           24750
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              44400,
+              51700
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia."
+          }
+        ]
       },
       {
         "id": "primo-mercedes",
-        "name": "Primo de Mercédès (nombre aún no indicado)",
+        "name": "Fernand",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo.",
+        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo.",
         "characterRange": [
           31530,
           31980
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              35650,
+              44080
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo."
+          }
+        ],
+        "aliases": [
+          "Primo de Mercédès (nombre aún no indicado)"
+        ]
       },
       {
         "id": "pamphile",
@@ -874,13 +986,24 @@
         "name": "Establecimiento de Pamphile en la Reserva",
         "kind": "Lugar ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Lugar donde Danglars y Caderousse se sientan a esperar noticias de Dantès. Distinto del muelle de la Reserva como referente geográfico.",
+        "note": "Capítulo 2 · El padre y el hijo · Lugar donde Danglars y Caderousse se sientan a esperar noticias de Dantès. Distinto del muelle de la Reserva como referente geográfico. Capítulo 3 · Los catalanes · Danglars y Caderousse conversan con Fernand bajo el emparrado; Edmond anuncia que la comida de boda tendrá lugar en la Reserva.",
         "characterRange": [
           31990,
           32793
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              44400,
+              52810
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Danglars y Caderousse conversan con Fernand bajo el emparrado; Edmond anuncia que la comida de boda tendrá lugar en la Reserva."
+          }
+        ]
       },
       {
         "id": "la-malgue",
@@ -894,6 +1017,175 @@
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
         "ontology": "real_reference"
+      },
+      {
+        "id": "colonia-catalans",
+        "name": "Comunidad de los Catalans (según la novela)",
+        "kind": "Comunidad ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 3 · Los catalanes · Colectividad descrita por el narrador como descendiente de emigrantes españoles, con lengua y endogamia propias. Es una representación literaria de una comunidad histórica: origen, fechas y generalizaciones etnográficas no están contrastados.",
+        "characterRange": [
+          33190,
+          34500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "jefe-colonia-catalans",
+        "name": "Jefe de la colonia de los Catalans (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 3 · Los catalanes · Dirigente anónimo al que la narración atribuye solicitar a la municipalidad permiso para asentarse en el promontorio.",
+        "characterRange": [
+          33200,
+          33880
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "municipalidad-marsella",
+        "name": "Municipalidad de Marsella",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 3",
+        "note": "Capítulo 3 · Los catalanes · Autoridad municipal citada en el relato de origen de los Catalans; la concesión del asentamiento no queda históricamente acreditada por la novela.",
+        "characterRange": [
+          33250,
+          33880
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "espana",
+        "name": "España",
+        "kind": "Estado",
+        "subtitle": "Referente citado en F83 · capítulo 3",
+        "note": "Capítulo 3 · Los catalanes · País al que el narrador atribuye la procedencia de la colonia. No se acredita la historia migratoria por esta mención.",
+        "characterRange": [
+          33190,
+          34480
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "madre-mercedes",
+        "name": "Madre de Mercédès",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 3 · Los catalanes · Madre sin nombre, fallecida un año antes según Mercédès; Fernand afirma que aprobaba su amor, pero no hay corroboración narrativa independiente de esa afirmación.",
+        "characterRange": [
+          35850,
+          37560
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "padre-mercedes",
+        "name": "Padre de Mercédès",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 3 · Los catalanes · Padre fallecido antes de la acción; Mercédès identifica a Fernand como hijo del hermano de su padre y señala la cabaña y las redes como herencia de sus progenitores.",
+        "characterRange": [
+          36900,
+          37580
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "padre-fernand",
+        "name": "Padre de Fernand",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 3 · Los catalanes · Hermano del padre de Mercédès, conforme al parentesco que ella explica. No se indica su nombre.",
+        "characterRange": [
+          37180,
+          37430
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "cabana-mercedes",
+        "name": "Cabaña de Mercédès",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 3 · Los catalanes · Vivienda modesta heredada de sus padres, en los Catalans. Allí tienen lugar la negativa a Fernand y el reencuentro de los prometidos.",
+        "characterRange": [
+          34500,
+          44400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "venus-arles",
+        "name": "Venus de Arles",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 3",
+        "note": "Capítulo 3 · Los catalanes · Escultura real citada en una comparación estética del narrador. Una nota editorial describe su ubicación y cronología; estos detalles requieren contraste independiente.",
+        "characterRange": [
+          34950,
+          35120
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "museo-louvre",
+        "name": "Museo del Louvre",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 3",
+        "note": "Capítulo 3 · Los catalanes · Museo identificado en la nota editorial como lugar donde se conserva la Venus de Arles. Referente real, sin incorporar la nota como hecho independiente verificado.",
+        "characterRange": [
+          37570,
+          37820
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "himeto",
+        "name": "Monte Himeto",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 3",
+        "note": "Capítulo 3 · Los catalanes · Referente geográfico citado en la nota sobre el mármol de la Venus de Arles; la atribución material de la nota no ha sido contrastada.",
+        "characterRange": [
+          37570,
+          37820
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "reencuentro-mercedes",
+        "name": "Reencuentro de Edmond y Mercédès",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 3 · Los catalanes · Llegada de Edmond a casa de su prometida, tras la negativa de ella a Fernand. Consolida el conflicto entre los tres personajes.",
+        "characterRange": [
+          40750,
+          44300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "boda-prevista",
+        "name": "Boda anunciada de Edmond y Mercédès",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 3 · Los catalanes · Edmond anuncia trámites ese mismo día y una celebración prevista para mañana o pasado mañana en la Reserva. Se trata de un proyecto de boda, no de una boda ya celebrada.",
+        "characterRange": [
+          52200,
+          53700
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
       }
     ],
     "canonicalDriveReview": {
@@ -928,6 +1220,14 @@
           "readAt": "2026-12-14",
           "method": "Lectura directa del TXT canónico institucional; SHA-256 de archivo y lote verificados, índices UTF-16, sin minutaje.",
           "findings": "Capítulo 2 completo: reencuentro familiar, deuda, pobreza, Caderousse, el primo aún anónimo de Mercédès, conversaciones, alianzas incipientes y lugares citados."
+        },
+        {
+          "start": 32795,
+          "end": 54594,
+          "sha256": "1af9a043c8e0060e9924d2d51fbd14d129a7aeb549c4284db3bf80e3b2713968",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 de archivo y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 3 completo: identificación de Fernand, descripción narrativa de los Catalans, parentescos, conflicto afectivo, presión de normas comunitarias, reunión de los tres personajes adversos a Dantès y anuncio de la boda y viaje a París."
         }
       ]
     },
@@ -1021,14 +1321,26 @@
         "b": "edmond-dantes",
         "type": "Ficción · Hostilidad y rivalidad",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 1 · El narrador muestra hostilidad; Danglars cuestiona la autoridad de Dantès.",
+        "note": "Capítulo 1 · El narrador muestra hostilidad; Danglars cuestiona la autoridad de Dantès. Capítulo 3 · Los catalanes · Al oír lo del viaje a París, Danglars sospecha que Dantès lleva una carta de Leclère y concibe una idea. No se revela aún su ejecución.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           6400,
           9000
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              53500,
+              54400
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Al oír lo del viaje a París, Danglars sospecha que Dantès lleva una carta de Leclère y concibe una idea. No se revela aún su ejecución.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
       },
       {
         "a": "edmond-dantes",
@@ -1049,14 +1361,26 @@
         "b": "mercedes",
         "type": "Ficción · Compromiso matrimonial",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 1 · Dantès aclara que Mercédès es su prometida.",
+        "note": "Capítulo 1 · Dantès aclara que Mercédès es su prometida. Capítulo 3 · Los catalanes · El regreso confirma la fidelidad de Mercédès y ambos anuncian próximos preparativos de boda.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           14200,
           14850
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              40750,
+              53300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El regreso confirma la fidelidad de Mercédès y ambos anuncian próximos preparativos de boda.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
       },
       {
         "a": "morrel",
@@ -1189,14 +1513,26 @@
         "b": "carta-leclere",
         "type": "Ficción · Observación declarada",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 1 · Danglars dice haber visto al capitán entregar una carta; no se establece destinatario ni contenido.",
+        "note": "Capítulo 1 · Danglars dice haber visto al capitán entregar una carta; no se establece destinatario ni contenido. Capítulo 3 · Los catalanes · Danglars relaciona la carta que había mencionado con la comisión de París; el contenido y destinatario siguen sin establecerse.",
         "confidence": "documentado",
         "claimStatus": "declaracion_en_ficcion",
         "characterRange": [
           12250,
           13050
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              53800,
+              54400
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Danglars relaciona la carta que había mencionado con la comisión de París; el contenido y destinatario siguen sin establecerse.",
+            "claimStatus": "declaracion_en_ficcion"
+          }
+        ]
       },
       {
         "a": "leclere",
@@ -1217,14 +1553,26 @@
         "b": "catalans",
         "type": "Ficción · Residencia narrativa",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 1 · Morrel sitúa a Mercédès en el barrio de los Catalans.",
+        "note": "Capítulo 1 · Morrel sitúa a Mercédès en el barrio de los Catalans. Capítulo 3 · Los catalanes · Mercédès explica que la endogamia es una costumbre, no ley, y rechaza su aplicación como obligación de casarse.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           14100,
           14650
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              36300,
+              37580
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Mercédès explica que la endogamia es una costumbre, no ley, y rechaza su aplicación como obligación de casarse.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
       },
       {
         "a": "llegada-pharaon",
@@ -1371,14 +1719,26 @@
         "b": "paris",
         "type": "Ficción · Proyecto de viaje",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 1 · Dantès anuncia que pedirá licencia para casarse y luego ir a París; intención, no viaje consumado.",
+        "note": "Capítulo 1 · Dantès anuncia que pedirá licencia para casarse y luego ir a París; intención, no viaje consumado. Capítulo 3 · Los catalanes · El viaje sigue siendo futuro; Dantès revela que lo motiva una comisión de Leclère.",
         "confidence": "documentado",
         "claimStatus": "declaracion_en_ficcion",
         "characterRange": [
           15300,
           16000
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              53500,
+              54060
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El viaje sigue siendo futuro; Dantès revela que lo motiva una comisión de Leclère.",
+            "claimStatus": "declaracion_en_ficcion"
+          }
+        ]
       },
       {
         "a": "edmond-dantes",
@@ -1567,14 +1927,26 @@
         "b": "danglars",
         "type": "Ficción · Intercambio de información y hostilidad compartida",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Caderousse informa a Danglars del ascenso esperado, dinero, estado de ánimo y vida privada de Edmond. Danglars propone impedir su ascenso; no se acredita aún un complot ejecutado.",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse informa a Danglars del ascenso esperado, dinero, estado de ánimo y vida privada de Edmond. Danglars propone impedir su ascenso; no se acredita aún un complot ejecutado. Capítulo 3 · Los catalanes · Conversan con Fernand; Caderousse está embriagado y manifiesta envidia. Danglars evalúa a ambos como posibles instrumentos y decide intervenir por su cuenta si es preciso.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           29830,
           31980
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              44400,
+              51600
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Conversan con Fernand; Caderousse está embriagado y manifiesta envidia. Danglars evalúa a ambos como posibles instrumentos y decide intervenir por su cuenta si es preciso.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
       },
       {
         "a": "caderousse",
@@ -1609,28 +1981,54 @@
         "b": "primo-mercedes",
         "type": "Ficción · Parentesco referido",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Caderousse afirma que Mercédès llama primo al joven que la acompaña; se conserva como información narrada por el personaje.",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse afirma que Mercédès llama primo al joven que la acompaña; se conserva como información narrada por el personaje. Capítulo 3 · Los catalanes · El parentesco queda confirmado por Mercédès: es hijo del hermano de su padre. Ella rechaza el matrimonio y sólo ofrece afecto fraternal. Fernand sigue enamorado de ella.",
         "confidence": "documentado",
-        "claimStatus": "declaracion_en_ficcion",
+        "claimStatus": "relacion_narrativa",
         "characterRange": [
           31530,
           31980
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              35650,
+              44100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El parentesco queda confirmado por Mercédès: es hijo del hermano de su padre. Ella rechaza el matrimonio y sólo ofrece afecto fraternal. Fernand sigue enamorado de ella.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ],
+        "previousClaimStatus": "declaracion_en_ficcion"
       },
       {
         "a": "danglars",
         "b": "primo-mercedes",
         "type": "Ficción · Interés por posible rival sentimental",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Danglars pregunta si el joven corteja a Mercédès. Caderousse únicamente lo supone.",
+        "note": "Capítulo 2 · El padre y el hijo · Danglars pregunta si el joven corteja a Mercédès. Caderousse únicamente lo supone. Capítulo 3 · Los catalanes · Danglars observa y explora los celos de Fernand, finge compadecerlo y evalúa si puede aprovechar su hostilidad. La idea de actuar contra Edmond aún no se concreta.",
         "confidence": "documentado",
-        "claimStatus": "declaracion_en_ficcion",
+        "claimStatus": "relacion_narrativa",
         "characterRange": [
           31530,
           31980
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 3,
+            "characterRange": [
+              44400,
+              51600
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Danglars observa y explora los celos de Fernand, finge compadecerlo y evalúa si puede aprovechar su hostilidad. La idea de actuar contra Edmond aún no se concreta.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ],
+        "previousClaimStatus": "declaracion_en_ficcion"
       },
       {
         "a": "danglars",
@@ -1755,6 +2153,384 @@
         "characterRange": [
           27940,
           28200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "colonia-catalans",
+        "b": "catalans",
+        "type": "Ficción · Asentamiento según el narrador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · El narrador atribuye a la colonia la construcción del poblado; relato de origen no contrastado históricamente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          33190,
+          34500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "colonia-catalans",
+        "b": "espana",
+        "type": "Ficción · Procedencia según el narrador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · La narración atribuye a la comunidad un origen español sin acreditar lugar preciso ni fecha.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          33190,
+          34500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jefe-colonia-catalans",
+        "b": "colonia-catalans",
+        "type": "Ficción · Representación del grupo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Un jefe anónimo solicita un terreno para establecer la colonia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          33200,
+          33880
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "jefe-colonia-catalans",
+        "b": "municipalidad-marsella",
+        "type": "Ficción · Solicitud de terreno narrada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · El narrador relata una solicitud y concesión municipal; no se verifica como acontecimiento histórico.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          33200,
+          33880
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "municipalidad-marsella",
+        "b": "catalans",
+        "type": "Ficción · Concesión narrada de terreno",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · La novela atribuye a la autoridad local la aceptación de la solicitud, sin contraste histórico independiente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          33200,
+          33880
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "madre-mercedes",
+        "type": "Ficción · Filiación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Mercédès declara que su madre murió un año antes.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          36900,
+          37300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "padre-mercedes",
+        "type": "Ficción · Filiación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Menciona la herencia de sus padres e identifica el parentesco paterno de Fernand.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          36900,
+          37580
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "padre-fernand",
+        "b": "padre-mercedes",
+        "type": "Ficción · Fraternidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Mercédès dice que Fernand es hijo del hermano de su padre.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          37180,
+          37430
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "padre-fernand",
+        "type": "Ficción · Filiación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Fernand es identificado por Mercédès como hijo de su tío paterno.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          37180,
+          37430
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "cabana-mercedes",
+        "type": "Ficción · Residencia narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Mercédès vive en la cabaña heredada de sus padres.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          34500,
+          37580
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cabana-mercedes",
+        "b": "catalans",
+        "type": "Ficción · Ubicación narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · La casa se sitúa en el pequeño barrio descrito por el narrador.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          33190,
+          34580
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "edmond-dantes",
+        "type": "Ficción · Rivalidad sentimental",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Fernand reacciona con hostilidad ante el regreso de Edmond, a quien Mercédès ama; el saludo se produce por intervención de ella.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          40750,
+          44300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "caderousse",
+        "type": "Ficción · Encuentro y provocación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Caderousse ridiculiza el rechazo de Fernand e invoca su reputación de vengativo; no se acredita un acuerdo ejecutado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          44400,
+          47550
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "establecimiento-reserva",
+        "type": "Ficción · Encuentro narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Fernand se reúne con los otros dos personajes en el lugar donde bebían.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          44300,
+          45900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reencuentro-mercedes",
+        "b": "mercedes",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Mercédès recibe a Edmond con alegría y reafirma su vínculo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          40750,
+          42550
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reencuentro-mercedes",
+        "b": "edmond-dantes",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Edmond llega y abraza a Mercédès.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          40750,
+          42550
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reencuentro-mercedes",
+        "b": "primo-mercedes",
+        "type": "Ficción · Presencia en la escena",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Fernand presencia el reencuentro y manifiesta su descontento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          41150,
+          44300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reencuentro-mercedes",
+        "b": "cabana-mercedes",
+        "type": "Ficción · Escenario narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · El reencuentro tiene lugar en la casa de Mercédès.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          40750,
+          44300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "morgiou",
+        "type": "Ficción · Declaración afectiva extrema",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Mercédès menciona el cabo al expresar las consecuencias que tendría para ella una desgracia de Edmond; no se registra como acción realizada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          43260,
+          43610
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "boda-prevista",
+        "b": "mercedes",
+        "type": "Ficción · Prometida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Edmond anuncia una boda próxima, todavía no celebrada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          52200,
+          53300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "boda-prevista",
+        "b": "edmond-dantes",
+        "type": "Ficción · Prometido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Edmond anuncia los preparativos de la boda y su fecha aproximada.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          52200,
+          53300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "boda-prevista",
+        "b": "establecimiento-reserva",
+        "type": "Ficción · Lugar previsto de celebración",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Se anuncia la comida de boda en la Reserva; el texto no identifica inequívocamente un local concreto.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          52200,
+          52810
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "boda-prevista",
+        "b": "danglars",
+        "type": "Ficción · Invitación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Edmond invita a Danglars a la celebración prevista.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          52200,
+          52810
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "boda-prevista",
+        "b": "caderousse",
+        "type": "Ficción · Invitación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Edmond invita a Caderousse a la celebración prevista.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          52200,
+          52810
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "boda-prevista",
+        "b": "primo-mercedes",
+        "type": "Ficción · Invitación extendida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Edmond afirma que la ausencia del primo sería dolorosa, tratándolo como hermano de su futura esposa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          52700,
+          53100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "boda-prevista",
+        "b": "padre-dantes",
+        "type": "Ficción · Preparativos en casa del padre",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Edmond anuncia los trámites matrimoniales ese día en casa de su padre.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          52200,
+          52600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "leclere",
+        "b": "paris",
+        "type": "Ficción · Comisión referida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 3 · Los catalanes · Edmond atribuye a Leclère la comisión que motiva el viaje a París, sin explicar su contenido.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          53500,
+          54060
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
       }

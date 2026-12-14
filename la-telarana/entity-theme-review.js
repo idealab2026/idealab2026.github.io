@@ -13891,5 +13891,18 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "libro-conde-montecristo-senac": ["historia","contexto_historico: F83 capítulo 2, topónimo citado."],
   "libro-conde-montecristo-vieilles-infirmeries": ["historia","contexto_historico: F83 capítulo 2, topónimo citado."],
   "libro-conde-montecristo-establecimiento-reserva": ["cultura","ficcion: F83 capítulo 2, universo narrativo."],
-  "libro-conde-montecristo-la-malgue": ["historia","contexto_historico: F83 capítulo 2, topónimo citado."]
+  "libro-conde-montecristo-la-malgue": ["historia","contexto_historico: F83 capítulo 2, topónimo citado."],
+  "libro-conde-montecristo-colonia-catalans": ["cultura","ficcion: F83 capítulo 3, universo narrativo."],
+  "libro-conde-montecristo-jefe-colonia-catalans": ["cultura","ficcion: F83 capítulo 3, universo narrativo."],
+  "libro-conde-montecristo-municipalidad-marsella": ["sociedad","contexto_historico: F83 capítulo 3, referente citado sin acreditar el relato."],
+  "libro-conde-montecristo-espana": ["espana","contexto_historico: F83 capítulo 3, referente citado sin acreditar el relato."],
+  "libro-conde-montecristo-madre-mercedes": ["cultura","ficcion: F83 capítulo 3, universo narrativo."],
+  "libro-conde-montecristo-padre-mercedes": ["cultura","ficcion: F83 capítulo 3, universo narrativo."],
+  "libro-conde-montecristo-padre-fernand": ["cultura","ficcion: F83 capítulo 3, universo narrativo."],
+  "libro-conde-montecristo-cabana-mercedes": ["cultura","ficcion: F83 capítulo 3, universo narrativo."],
+  "libro-conde-montecristo-venus-arles": ["cultura","contexto_historico: F83 capítulo 3, referente citado sin acreditar el relato."],
+  "libro-conde-montecristo-museo-louvre": ["cultura","contexto_historico: F83 capítulo 3, referente citado sin acreditar el relato."],
+  "libro-conde-montecristo-himeto": ["historia","contexto_historico: F83 capítulo 3, referente citado sin acreditar el relato."],
+  "libro-conde-montecristo-reencuentro-mercedes": ["cultura","ficcion: F83 capítulo 3, universo narrativo."],
+  "libro-conde-montecristo-boda-prevista": ["cultura","ficcion: F83 capítulo 3, universo narrativo."]
 };
