@@ -688,7 +688,7 @@ body.graph-expanded{overflow:hidden}
 <label>Tipo <select id="sources-dir-type" aria-label="Filtrar tipo de fuente"><option value="todas">Todos los tipos</option><option value="Podcast / entrevista">Podcast / entrevista</option><option value="Vídeo">Vídeo</option><option value="Artículo o web">Artículo o web</option><option value="Documento PDF">Documento PDF</option><option value="Libro">Libro</option><option value="Tipo no determinado">Sin determinar</option></select></label>
 <label>Orden <select id="sources-dir-sort" aria-label="Ordenar fuentes"><option value="order-asc">Número ↑</option><option value="order-desc">Número ↓</option><option value="percent-desc">Más analizadas</option><option value="percent-asc">Menos analizadas</option></select></label>
 </div>
-<p class="sources-dir-note">El <strong>% analizado</strong> mide la cobertura textual revisada buscando ideas, de forma independiente de la red de entidades. Las referencias acreditan la atribución textual, no su veracidad ni la comprobación del audio. Las entradas duplicadas heredan la cobertura canónica.</p>
+<p class="sources-dir-note">El <strong>% analizado</strong> mide la auditoría editorial por apartados cuando existe un registro específico que incluye las ideas; para el resto, la cobertura textual revisada buscando ideas. Las referencias acreditan la atribución textual, no su veracidad ni la comprobación del audio. Las entradas duplicadas heredan la cobertura canónica.</p>
 <div class="sources-dir-table-wrap" role="region" aria-label="Tabla de fuentes de La Telaraña" tabindex="0">
 <table class="sources-table"><thead><tr><th scope="col">N.º</th><th scope="col">Fuente</th><th scope="col">% analizado</th><th scope="col">Tipo</th><th scope="col">Creador / canal</th><th scope="col">Intervienen</th><th scope="col">Ideas</th><th scope="col">Enlace</th></tr></thead><tbody id="sources-dir-body"></tbody></table>
 </div><p class="sources-dir-count" id="sources-dir-count" aria-live="polite"></p></div></details>
@@ -714,10 +714,10 @@ body.graph-expanded{overflow:hidden}
 <script src="../graph-3d.js?v=20261213-temas1"></script>
 <script src="../local-relations-2d.js?v=20261208-ideas-local"></script>
 <script src="../source-catalog-public.js"></script>
-<script src="../biblioteca-capitulos.js?v=20261213-f88-06"></script>
-<script src="../fuentes-biblioteca.js?v=20261213-f84-qa04"></script>
+<script src="../biblioteca-capitulos.js?v=20261214-f84-audit"></script>
+<script src="../fuentes-biblioteca.js?v=20261214-f84-audit"></script>
 <script src="./data.js?v=20261213-f88-06"></script>
-<script src="./data-f84-review.js?v=20261213-qa04"></script>
+<script src="./data-f84-review.js?v=20261214-f84-audit"></script>
 <script src="./data-f93-review.js?v=20261214-f93"></script>
 <script>
 (function(){
@@ -944,7 +944,7 @@ function drawSearch(){
  found.slice(0,24).forEach(n=>{var b=dom("button","search-result"+(n.id===state.selected?" is-selected":""));b.type="button";b.appendChild(dom("span","search-result-badge",(n.title||"?").charAt(0)));var t=dom("span");t.appendChild(dom("strong","search-result-name",n.title));t.appendChild(dom("small","search-result-sub",(category[n.kind]||n.kind)+" · "+n.domain));b.appendChild(t);b.addEventListener("click",()=>{state.search="";search.value="";state.focus=true;select(n.id);if(is3d()&&!listMode)graph3d.focusNode(n.id)});row.appendChild(b)});
 }
 var chapterProgress=new Map(bibliography.map(function(book){return[book.id,window.IdeaLabBookChapters?.measure(book.slug,progress[book.id])]}));
-function coverage(id){var chapters=chapterProgress.get(id);if(chapters)return chapters.textCoverage;var p=progress[id];if(!p||!p.totalUnits)return 0;var end=(p.batches||[]).reduce(function(x,b){return x+(b.end-b.start)},0);return Math.round(10000*end/p.totalUnits)/100}
+function coverage(id){var chapters=chapterProgress.get(id);if(chapters)return chapters.analysisCoverage??chapters.textCoverage;var p=progress[id];if(!p||!p.totalUnits)return 0;var end=(p.batches||[]).reduce(function(x,b){return x+(b.end-b.start)},0);return Math.round(10000*end/p.totalUnits)/100}
 
 function selectSource(id){state.source=id;sourceFilter.value=id;state.selected=null;edgeSelection=null;state.focus=false;resetCamera();render()}
 function drawSources(){
@@ -965,7 +965,8 @@ function drawSources(){
   }else title.appendChild(button);
   if(s.duplicateOf)title.appendChild(dom("small","sources-duplicate","Duplicado de "+id));tr.appendChild(title);
   var cell=dom("td","sources-coverage");cell.appendChild(dom("strong",null,p.toLocaleString("es-ES",{maximumFractionDigits:2})+" %"));var bar=dom("div","sources-progress-bar"),fill=dom("span");fill.style.width=p+"%";bar.appendChild(fill);cell.appendChild(bar);
-  if(chapters)cell.appendChild(dom("small",null,chapters.reviewedUnits+" / "+chapters.totalUnits+" caracteres del texto disponible"));
+  if(chapters?.editorialAudit)cell.appendChild(dom("small",null,chapters.editorialAudit.completed+" / "+chapters.editorialAudit.total+" apartados auditados · lectura histórica: "+chapters.textCoverage+" %"));
+  else if(chapters)cell.appendChild(dom("small",null,chapters.reviewedUnits+" / "+chapters.totalUnits+" caracteres del texto disponible"));
   else if(progress[id])cell.appendChild(dom("small",null,progress[id].batches.at(-1).end+" / "+progress[id].totalUnits+" unidades"));
   tr.appendChild(cell);
   tr.appendChild(dom("td","sources-type",s.type||"—"));tr.appendChild(dom("td","sources-creator",s.creator||"—"));tr.appendChild(dom("td",null,(s.participants||[]).join(", ")||"—"));

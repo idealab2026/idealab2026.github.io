@@ -194,8 +194,9 @@ function mount(opts){
    var titleLine=document.createElement("div");titleLine.className="source-filter-title-line";
    var title=document.createElement("strong");title.textContent=(number?number+" · ":"")+source.title;
    var percent=document.createElement("span");percent.className="source-filter-percent";
-   percent.textContent=Number.isFinite(source.progress?.textCoverage)?source.progress.textCoverage+" % analizado":"Sin medir";
-   percent.title="Cobertura textual medida. No indica veracidad ni cierre audiovisual.";
+   var measured=source.progress?.analysisCoverage??source.progress?.textCoverage;
+   percent.textContent=Number.isFinite(measured)?measured+" % analizado":"Sin medir";
+   percent.title=source.progress?.editorialAudit?"Apartados auditados editorialmente / apartados totales. Lectura histórica: "+source.progress.textCoverage+" %.":"Cobertura textual medida. No indica veracidad ni cierre audiovisual.";
    titleLine.appendChild(title);titleLine.appendChild(percent);
    var detail=document.createElement("small");
    detail.textContent=source.available?

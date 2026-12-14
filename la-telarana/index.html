@@ -653,7 +653,7 @@ body.graph-expanded{overflow:hidden}
 <label>Tipo <select id="sources-dir-type" aria-label="Filtrar tipo de fuente"><option value="todas">Todos los tipos</option><option value="Podcast / entrevista">Podcast / entrevista</option><option value="Vídeo">Vídeo</option><option value="Artículo o web">Artículo o web</option><option value="Documento PDF">Documento PDF</option><option value="Libro">Libro</option><option value="Tipo no determinado">Sin determinar</option></select></label>
 <label>Orden <select id="sources-dir-sort" aria-label="Ordenar fuentes"><option value="order-asc">Número ↑</option><option value="order-desc">Número ↓</option><option value="percent-desc">Más analizadas</option><option value="percent-asc">Menos analizadas</option></select></label>
 </div>
-<p class="sources-dir-note">El <strong>% analizado</strong> mide la cobertura textual revisada de cada fuente, no la veracidad de las declaraciones ni el cierre audiovisual. «Sin medir» indica que todavía no existe una medición de cobertura fiable. Las entradas duplicadas heredan el porcentaje de la fuente canónica.</p>
+<p class="sources-dir-note">El <strong>% analizado</strong> mide la auditoría editorial por apartados cuando existe un registro específico; en las demás fuentes, la cobertura textual revisada. No acredita la veracidad de las declaraciones ni el cierre audiovisual. «Sin medir» indica que todavía no existe una medición de cobertura fiable. Las entradas duplicadas heredan el porcentaje de la fuente canónica.</p>
 <div class="sources-dir-table-wrap" role="region" aria-label="Tabla de fuentes de La Telaraña" tabindex="0">
 <table class="sources-table"><thead><tr><th scope="col">N.º</th><th scope="col">Fuente</th><th scope="col">% analizado</th><th scope="col">Tipo</th><th scope="col">Creador / canal</th><th scope="col">Intervienen</th><th scope="col">Entidades</th><th scope="col">Enlace</th></tr></thead><tbody id="sources-dir-body"></tbody></table>
 </div><p class="sources-dir-count" id="sources-dir-count" aria-live="polite"></p></div></details>
@@ -779,7 +779,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./layout-seed-v2.js?v=20261109-1"></script>
 <script src="./entity-theme-review.js?v=20261214-f93"></script>
 <script src="./graph-3d.js?v=20261213-integridad"></script>
-<script src="./source-filter.js?v=20261213-numeracion"></script>
+<script src="./source-filter.js?v=20261214-f84-audit"></script>
 <script src="./local-relations-2d.js?v=20261208-tipos15"></script>
 <script src="./fuente-76-mario-opazo.js?v=20261206-f76-temas1"></script>
 <script src="./fuente-77-frattini-sabat.js?v=20261207-f77-2"></script>
@@ -791,9 +791,9 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-82-colau-jordi.js?v=20261208-electoral-f82"></script>
 <script src="./fuente-93-espinosa-monteros.js?v=20261214-f93"></script>
 <script src="./source-catalog-public.js?v=20261214-f93-review"></script>
-<script src="./source-directory.js?v=20261213-numeracion"></script>
-<script src="./biblioteca-capitulos.js?v=20261213-f88-06"></script>
-<script src="./fuentes-biblioteca.js?v=20261213-f84-qa04"></script>
+<script src="./source-directory.js?v=20261214-f84-audit"></script>
+<script src="./biblioteca-capitulos.js?v=20261214-f84-audit"></script>
+<script src="./fuentes-biblioteca.js?v=20261214-f84-audit"></script>
 <script src="./rankings.js?v=20261113-rankings-1"></script>
 <script>
 (function(){

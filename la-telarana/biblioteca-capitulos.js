@@ -242,25 +242,45 @@
   ]}
  };
 
+ // Auditorías editoriales secuenciales: independientes de la lectura histórica.
+ // Cada cierre corresponde a un apartado acreditado en el registro de auditoría.
+ const editorialAudits = {
+  sapiens: {
+   sha256: index.sapiens.sha256,
+   completed: [
+    {section: 0, start: 0, end: 38542},
+    {section: 1, start: 38542, end: 86536},
+    {section: 2, start: 86536, end: 142340}
+   ],
+   updatedAt: "2026-12-14",
+   log: "f84-auditoria-extraccion-20261213.md"
+  }
+ };
  const percentage = (reviewed, total) => reviewed === total ? 100 : Math.min(99.99, Math.round(10000 * reviewed / total) / 100);
  const format = new Intl.NumberFormat("es-ES", {maximumFractionDigits: 2});
 
  function measure(slug, review) {
   const book = index[slug];
   if (!book || !review?.readbackVerified || review.sha256 !== book.sha256) return null;
-  const sections = book.sections.map(([title, start, end, appendix, sha256]) => {
+  const editorial = editorialAudits[slug];
+  const audited = editorial && editorial.sha256 === review.sha256
+   ? new Set(editorial.completed.filter(r => Number.isInteger(r.section) && book.sections[r.section] && r.start <= book.sections[r.section][1] && r.end >= book.sections[r.section][2]).map(r => r.section))
+   : null;
+  const sections = book.sections.map(([title, start, end, appendix, sha256], section) => {
    const audit = appendix ? review.appendices?.[appendix] : review;
    const batches = audit?.readbackVerified && (!appendix || audit.sha256 === sha256) ? audit.batches : [];
    const reviewed = batches.reduce((sum, range) => sum + Math.max(0, Math.min(end, range.end) - Math.max(start, range.start)), 0);
    const total = end - start;
-   return {title, reviewed, total, appendix: Boolean(appendix), percent: percentage(reviewed, total)};
+   return {title, reviewed, total, appendix: Boolean(appendix), percent: percentage(reviewed, total), editorialComplete: audited ? audited.has(section) : null};
   });
   const reviewedUnits = sections.reduce((sum, chapter) => sum + chapter.reviewed, 0);
   const totalUnits = sections.reduce((sum, chapter) => sum + chapter.total, 0);
   return {
    sections, reviewedUnits, totalUnits,
    supplementalSections: sections.filter(chapter => chapter.appendix && chapter.reviewed < chapter.total).length,
-   textCoverage: percentage(reviewedUnits, totalUnits)
+   textCoverage: percentage(reviewedUnits, totalUnits),
+   analysisCoverage: audited ? percentage(audited.size, sections.length) : percentage(reviewedUnits, totalUnits),
+   editorialAudit: audited ? {completed: audited.size, total: sections.length, updatedAt: editorial.updatedAt, log: editorial.log} : null
   };
  }
 
@@ -279,8 +299,8 @@
    name.textContent = chapter.title;
    if (chapter.appendix) name.textContent += " · OCR";
    const value = document.createElement("strong");
-   value.textContent = (chapter.percent === 0 && chapter.reviewed > 0 ? "< 0,01" : format.format(chapter.percent)) + " %";
-   value.title = format.format(chapter.reviewed) + " / " + format.format(chapter.total) + " caracteres revisados";
+   value.textContent = progress.editorialAudit ? (chapter.editorialComplete ? "Auditado" : "Pendiente") : (chapter.percent === 0 && chapter.reviewed > 0 ? "< 0,01" : format.format(chapter.percent)) + " %";
+   value.title = (progress.editorialAudit ? "Auditoría editorial: " + (chapter.editorialComplete ? "cerrada" : "pendiente") + ". Lectura histórica: " : "") + format.format(chapter.reviewed) + " / " + format.format(chapter.total) + " caracteres revisados";
    row.appendChild(name);
    row.appendChild(value);
    list.appendChild(row);

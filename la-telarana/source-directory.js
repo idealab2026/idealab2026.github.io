@@ -2,7 +2,7 @@
 (function(global){
 "use strict";
 function norm(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
-function score(s){var v=s.progress?.textCoverage;return Number.isFinite(v)&&v>=0&&v<=100?v:null}
+function score(s){var v=s.progress?.analysisCoverage??s.progress?.textCoverage;return Number.isFinite(v)&&v>=0&&v<=100?v:null}
 function label(s){return "F"+String(s.order).padStart(2,"0")}
 function rowsFor(sources,search,type,sort){
  var query=norm(search),shown=(sources||[]).filter(function(s){
@@ -85,7 +85,8 @@ function mount(opts){
     fill.style.width=Math.min(100,Math.max(0,score(s)))+"%";bar.appendChild(fill);coverage.appendChild(bar);
    }else coverage.appendChild(el("strong","sources-unknown","Sin medir"));
    if(s.book&&s.progress){
-    coverage.appendChild(el("small",null,s.progress.reviewedUnits+" / "+s.progress.totalUnits+" caracteres del texto disponible"));
+    if(s.progress.editorialAudit)coverage.appendChild(el("small",null,s.progress.editorialAudit.completed+" / "+s.progress.editorialAudit.total+" apartados auditados · lectura histórica: "+s.progress.textCoverage+" %"));
+    else coverage.appendChild(el("small",null,s.progress.reviewedUnits+" / "+s.progress.totalUnits+" caracteres del texto disponible"));
     if(s.progress.supplementalSections)coverage.appendChild(el("small",null,"Anexos OCR pendientes de revisión: "+s.progress.supplementalSections));
    }else if(s.progress){
      var p=s.progress,b=p.parts;
