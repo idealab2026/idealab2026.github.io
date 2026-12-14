@@ -1,16 +1,16 @@
 {
   "version": 2,
   "updatedAt": "2026-12-14",
-  "scope": "85 entradas audiovisuales y documentales; 82 fuentes distintas y tres referencias duplicadas. F92 y F93 conservan en Drive institucional las transcripciones automáticas íntegras mostradas por YouTube (638 y 711 segmentos), sin cotejo del audio ni revisión de afirmaciones. El registro privado y los textos no se publican en la web. F94: entrevista de Ezra Klein a Barack Obama, alta documental pendiente de recuperar y verificar la transcripción.",
-  "total": 85,
+  "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92 y F93 conservan en Drive institucional las transcripciones automáticas íntegras mostradas por YouTube (638 y 711 segmentos), sin cotejo del audio ni revisión de afirmaciones. El registro privado y los textos no se publican en la web. F94: transcripción recuperada y auditoría textual registrada. F95–F97: alta de catálogo; documentos privados creados, transcripciones pendientes y sin análisis.",
+  "total": 88,
   "counts": {
     "reviewedPublished": 3,
     "inReview": 79,
-    "notStarted": 3,
-    "pending": 82,
+    "notStarted": 6,
+    "pending": 85,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 82
+    "uniqueSources": 85
   },
   "reviewed": [
     {
@@ -13160,7 +13160,41 @@
     "expandedNotebookEntryTotal": 67
   },
   "originalCatalogTotal": 33,
-  "pendingSources": [],
+  "pendingSources": [
+    {
+      "order": 95,
+      "videoId": "TEfTVozgiNs",
+      "title": "Alex Karp On The Future Of AI And Building A Multi Billion-Dollar Company",
+      "sourceUrl": "https://www.youtube.com/watch?v=TEfTVozgiNs",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": false,
+      "transcriptDocHasFullText": false,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "order": 96,
+      "videoId": "vV7YgnPUxcU",
+      "title": "A.I., Mars and Immortality: Are We Dreaming Big Enough? | Interesting Times with Ross Douthat",
+      "sourceUrl": "https://www.youtube.com/watch?v=vV7YgnPUxcU",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": false,
+      "transcriptDocHasFullText": false,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "order": 97,
+      "videoId": "ZNk047sMs04",
+      "title": "Tucker Carlson Interviews Iran’s Foreign Minister Abbas Araghchi",
+      "sourceUrl": "https://www.youtube.com/watch?v=ZNk047sMs04",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": false,
+      "transcriptDocHasFullText": false,
+      "lastUpdated": "2026-12-14"
+    }
+  ],
   "inventory": {
     "identifiedOn": "2026-11-09",
     "source": "Inventario exportado desde NotebookLM, respaldado por CSV local en Descargas del Mac",
@@ -34018,6 +34052,132 @@
             }
           ]
         }
+      },
+      {
+        "order": 95,
+        "notebook": null,
+        "title": "Alex Karp On The Future Of AI And Building A Multi Billion-Dollar Company",
+        "sourceUrl": "https://www.youtube.com/watch?v=TEfTVozgiNs",
+        "originalUrl": "https://www.youtube.com/watch?v=TEfTVozgiNs",
+        "videoId": "TEfTVozgiNs",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": false,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": false,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-14",
+          "driveReadbackVerified": false,
+          "timecodedTranscriptReadbackVerified": false,
+          "timecodedTranscriptAudioVerified": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_transcripcion_manual",
+          "readyForDeepReview": false,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 0
+          },
+          "nextAction": "Recibir la transcripción original en el documento de Drive institucional, verificar su contenido por lectura de vuelta y registrar la huella antes del análisis."
+        }
+      },
+      {
+        "order": 96,
+        "notebook": null,
+        "title": "A.I., Mars and Immortality: Are We Dreaming Big Enough? | Interesting Times with Ross Douthat",
+        "sourceUrl": "https://www.youtube.com/watch?v=vV7YgnPUxcU",
+        "originalUrl": "https://www.youtube.com/watch?v=vV7YgnPUxcU",
+        "videoId": "vV7YgnPUxcU",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": false,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": false,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-14",
+          "driveReadbackVerified": false,
+          "timecodedTranscriptReadbackVerified": false,
+          "timecodedTranscriptAudioVerified": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_transcripcion_manual",
+          "readyForDeepReview": false,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 0
+          },
+          "nextAction": "Recibir la transcripción original en el documento de Drive institucional, verificar su contenido por lectura de vuelta y registrar la huella antes del análisis."
+        }
+      },
+      {
+        "order": 97,
+        "notebook": null,
+        "title": "Tucker Carlson Interviews Iran’s Foreign Minister Abbas Araghchi",
+        "sourceUrl": "https://www.youtube.com/watch?v=ZNk047sMs04",
+        "originalUrl": "https://www.youtube.com/watch?v=ZNk047sMs04",
+        "videoId": "ZNk047sMs04",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": false,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": false,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-14",
+          "driveReadbackVerified": false,
+          "timecodedTranscriptReadbackVerified": false,
+          "timecodedTranscriptAudioVerified": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_transcripcion_manual",
+          "readyForDeepReview": false,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 0
+          },
+          "nextAction": "Recibir la transcripción original en el documento de Drive institucional, verificar su contenido por lectura de vuelta y registrar la huella antes del análisis."
+        }
       }
     ]
   },
@@ -35109,6 +35269,30 @@
         "titleVerified": true,
         "manualTextCharacters": 150603,
         "manualTimeMarkers": 1019,
+        "needsAudioVerification": true
+      },
+      {
+        "sourceOrder": 95,
+        "videoId": "TEfTVozgiNs",
+        "document": null,
+        "state": "awaiting_manual_transcription",
+        "titleVerified": true,
+        "needsAudioVerification": true
+      },
+      {
+        "sourceOrder": 96,
+        "videoId": "vV7YgnPUxcU",
+        "document": null,
+        "state": "awaiting_manual_transcription",
+        "titleVerified": true,
+        "needsAudioVerification": true
+      },
+      {
+        "sourceOrder": 97,
+        "videoId": "ZNk047sMs04",
+        "document": null,
+        "state": "awaiting_manual_transcription",
+        "titleVerified": true,
         "needsAudioVerification": true
       }
     ]
