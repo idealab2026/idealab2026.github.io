@@ -1,4 +1,4 @@
-/* Registro editorial interno: inventario 84, controles dinámicos y privacidad. */
+/* Registro editorial interno: inventario 85, controles dinámicos y privacidad. */
 import assert from "node:assert/strict";
 import fs from "node:fs";
 const feed=JSON.parse(fs.readFileSync("la-telarana/progreso-fuentes.json","utf8"));
@@ -9,8 +9,8 @@ const rows=feed.sourceCatalog.entries;
 const next=rows.find(e=>e.order===feed.nextSource?.order);
 assert(next && next.videoId===feed.nextSource.videoId,"La siguiente fuente no corresponde al catálogo");
 assert.equal(feed.originalCatalogTotal,33);
-assert.equal(feed.total,84);
-assert.equal(rows.length,84);
+assert.equal(feed.total,85);
+assert.equal(rows.length,85);
 const f92=rows.find(e=>e.order===92),review92=feed.inReview.find(e=>e.order===92);
 assert(f92&&review92&&f92.videoId==='gfoj5hBq-Rs'&&f92.tracking.docTranscriptionCreated&&f92.tracking.transcriptContentImported);
 assert(f92.tracking.docTranscriptionUrl===null&&f92.tracking.timecodedTranscriptSegments===638&&!f92.tracking.timecodedTranscriptAudioVerified);
@@ -40,7 +40,7 @@ assert.equal(review93.reviewComplete,false);
 assert(page.includes("fuente-93-espinosa-monteros.js"),"Falta módulo público F93");
 assert(workflow.includes("cp la-telarana/fuente-93-espinosa-monteros.js"),"Falta F93 en la distribución pública");
 const orders=new Set(rows.map(e=>e.order));
-assert.equal(orders.size,84,"Numeración duplicada");
+assert.equal(orders.size,85,"Numeración duplicada");
 const reviewed=new Set(feed.reviewed.map(e=>e.order));
 const inReview=new Set(feed.inReview.map(e=>e.order));
 assert.equal(reviewed.size,feed.reviewed.length);
@@ -49,11 +49,11 @@ for(const id of reviewed)assert(!inReview.has(id),"Fuente simultáneamente termi
 for(const id of [...reviewed,...inReview])assert(orders.has(id),"ID fuera del catálogo");
 assert.equal(feed.counts.reviewedPublished,reviewed.size);
 assert.equal(feed.counts.inReview,inReview.size);
-assert.equal(feed.counts.notStarted,84-reviewed.size-inReview.size);
-assert.equal(feed.counts.pending,84-reviewed.size);
+assert.equal(feed.counts.notStarted,85-reviewed.size-inReview.size);
+assert.equal(feed.counts.pending,85-reviewed.size);
 assert.equal(feed.counts.missingOriginalUrl,rows.filter(e=>!e.originalUrl).length);
 assert.equal(feed.counts.duplicateEntries,rows.filter(e=>e.duplicateOf!==null).length);
-assert.equal(feed.counts.uniqueSources,81);
+assert.equal(feed.counts.uniqueSources,82);
 assert.equal(feed.inventory.notebooks.length,8);
 assert.equal(feed.inventory.notebooks.reduce((n,x)=>n+x.count,0),67);
 assert.equal(feed.inventory.recoveredOriginalEntries,33);
@@ -191,4 +191,7 @@ for(const i of [8,26,27,28,29,30,31,75]){
 assert(inReview.has(31)&&page.includes('fuente-31-revision-inicial.js')&&
  workflow.includes('cp la-telarana/fuente-31-revision-inicial.js dist/'),
  "F31 debe figurar abierta y distribuida en Pages");
-console.log("OK: 84 fuentes, "+reviewed.size+" revisadas, "+inReview.size+" en revisión; textos controlados y seguimiento fuera del sitio");
+console.log("OK: 85 fuentes, "+reviewed.size+" revisadas, "+inReview.size+" en revisión; textos controlados y seguimiento fuera del sitio");
+
+const f94=rows.find(e=>e.order===94);
+assert(f94&&f94.videoId==='yIUOejRifIQ'&&f94.analysisCoverage.percent===0&&!f94.tracking.transcriptContentImported&&!f94.reviewComplete);

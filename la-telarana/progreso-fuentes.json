@@ -1,16 +1,16 @@
 {
   "version": 2,
   "updatedAt": "2026-12-14",
-  "scope": "84 entradas audiovisuales y documentales; 81 fuentes distintas y tres referencias duplicadas. F92 y F93 conservan en Drive institucional las transcripciones automáticas íntegras mostradas por YouTube (638 y 711 segmentos), sin cotejo del audio ni revisión de afirmaciones. El registro privado y los textos no se publican en la web.",
-  "total": 84,
+  "scope": "85 entradas audiovisuales y documentales; 82 fuentes distintas y tres referencias duplicadas. F92 y F93 conservan en Drive institucional las transcripciones automáticas íntegras mostradas por YouTube (638 y 711 segmentos), sin cotejo del audio ni revisión de afirmaciones. El registro privado y los textos no se publican en la web. F94: entrevista de Ezra Klein a Barack Obama, alta documental pendiente de recuperar y verificar la transcripción.",
+  "total": 85,
   "counts": {
     "reviewedPublished": 3,
     "inReview": 78,
-    "notStarted": 3,
-    "pending": 81,
+    "notStarted": 4,
+    "pending": 82,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 81
+    "uniqueSources": 82
   },
   "reviewed": [
     {
@@ -13044,7 +13044,19 @@
     "expandedNotebookEntryTotal": 67
   },
   "originalCatalogTotal": 33,
-  "pendingSources": [],
+  "pendingSources": [
+    {
+      "order": 94,
+      "videoId": "yIUOejRifIQ",
+      "title": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+      "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": false,
+      "transcriptDocHasFullText": false,
+      "lastUpdated": "2026-12-14"
+    }
+  ],
   "inventory": {
     "identifiedOn": "2026-11-09",
     "source": "Inventario exportado desde NotebookLM, respaldado por CSV local en Descargas del Mac",
@@ -13129,7 +13141,7 @@
   },
   "sourceCatalog": {
     "provenance": "TSV NotebookLM del 09/11/2026 + fuentes remitidas por el usuario, cinco nuevas el 13/11/2026; títulos de estas cinco por verificar.",
-    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026. F93: entrevista Aladetres 213 con Iván Espinosa de los Monteros, incorporada el 13/12/2026.",
+    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026. F93: entrevista Aladetres 213 con Iván Espinosa de los Monteros, incorporada el 13/12/2026. F94: The Ezra Klein Show, entrevista a Barack Obama, incorporada el 14/12/2026.",
     "entries": [
       {
         "order": 1,
@@ -33752,6 +33764,46 @@
         },
         "episodeDurationSeconds": 5423,
         "fullTranscriptAvailable": true
+      },
+      {
+        "order": 94,
+        "notebook": null,
+        "title": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "originalUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "videoId": "yIUOejRifIQ",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "episodeDurationSeconds": 5959,
+        "fullTranscriptAvailable": false,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": false,
+          "transcriptContentImported": false,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-14",
+          "driveReadbackVerified": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_transcripcion",
+          "readyForDeepReview": false,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0
+          },
+          "nextAction": "Recuperar la transcripción original completa, almacenarla en Drive institucional y verificar su lectura antes de analizar."
+        }
       }
     ]
   },

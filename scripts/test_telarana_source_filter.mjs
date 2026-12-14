@@ -24,8 +24,8 @@ assert.equal(focusEdge.edges.length,1);
 assert.equal(mod.filterBySelection(people,links,{kind:"node",id:"other"}).nodes.length,2);
 assert.equal(mod.filterBySelection(people,links,{kind:"node",id:"invalid"}).nodes.length,0);
 
-assert.equal(catalog.length,84,"Catálogo público sin las 84 fuentes esperadas");
-assert.equal(new Set(catalog.map(x=>x.order)).size,84);
+assert.equal(catalog.length,85,"Catálogo público sin las 85 fuentes esperadas");
+assert.equal(new Set(catalog.map(x=>x.order)).size,85);
 assert(catalog.every(x=>typeof x.title==="string"&&!/docs.google.com|drive.google.com|transcripci[oó]n privada/i.test(x.title)));
 assert.equal(mod.sourceForModule({key:"IDEA_TELARANA_PODCAST_150"}),"f69");
 assert.equal(mod.sourceForModule({key:"IDEA_TELARANA_F18_REVIEW",label:"Fuente 18"}),"f18");
@@ -319,7 +319,7 @@ assert(html.includes("sourceControls=window.IdeaLabSourceFilters.mount"));
 const inline=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(m=>m[1]).filter(x=>x.includes("var DEMO="));
 assert.equal(inline.length,1,"Script inline principal único");
 new vm.Script(inline[0],{filename:"la-telarana/index.html",timeout:5000});
-console.log("OK: 84 fuentes, selección múltiple/ninguna/todas, provenance de nodos fusionados, no relaciones ajenas, cierre de ficha y sintaxis JS.");
+console.log("OK: 85 fuentes, selección múltiple/ninguna/todas, provenance de nodos fusionados, no relaciones ajenas, cierre de ficha y sintaxis JS.");
 
 
 /* El cuaderno de investigación debe respetar el mismo filtro que el orbe.
