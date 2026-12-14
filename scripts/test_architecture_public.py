@@ -38,7 +38,8 @@ for token in ("localhost","127.0.0.1","x-api-key","observer_key","/v1/generate",
 assert "form-action 'none'" in html and "script-src 'self'" in html and "connect-src 'self'" in html
 assert "no tráfico de visitantes" in html
 assert "46137957980" in html and "46138552564" in html
-assert 'href="/arquitectura/"' in (root/"index.html").read_text()
+# La portada ya no muestra Arquitectura por decisión editorial; la ruta directa sigue validándose.
+assert 'href="/arquitectura/"' not in (root/"index.html").read_text()
 assert (root/"infrastructure/gateway/app/architecture.html.txt").exists()
 assert not (root/"infrastructure/gateway/app/architecture.html").exists()
 script=(root/"arquitectura/data-explorer.js").read_text()

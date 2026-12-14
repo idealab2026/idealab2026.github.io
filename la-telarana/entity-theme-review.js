@@ -13878,5 +13878,18 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "libro-conde-montecristo-santa-elena": ["historia","contexto_historico: F83 capítulo 1; referente del texto o nota editorial."],
   "libro-conde-montecristo-waterloo": ["historia","contexto_historico: F83 capítulo 1; referente del texto o nota editorial."],
   "libro-conde-montecristo-cien-dias": ["historia","contexto_historico: F83 capítulo 1; referente del texto o nota editorial."],
-  "libro-conde-montecristo-frioul": ["historia","contexto_historico: F83 capítulo 1; referente del texto o nota editorial."]
+  "libro-conde-montecristo-frioul": ["historia","contexto_historico: F83 capítulo 1; referente del texto o nota editorial."],
+  "libro-conde-montecristo-caderousse": ["cultura","ficcion: F83 capítulo 2, universo narrativo."],
+  "libro-conde-montecristo-primo-mercedes": ["cultura","ficcion: F83 capítulo 2, universo narrativo."],
+  "libro-conde-montecristo-pamphile": ["cultura","ficcion: F83 capítulo 2, universo narrativo."],
+  "libro-conde-montecristo-deuda-caderousse": ["cultura","ficcion: F83 capítulo 2, universo narrativo."],
+  "libro-conde-montecristo-reencuentro-padre": ["cultura","ficcion: F83 capítulo 2, universo narrativo."],
+  "libro-conde-montecristo-noailles": ["historia","contexto_historico: F83 capítulo 2, topónimo citado."],
+  "libro-conde-montecristo-meilhan": ["historia","contexto_historico: F83 capítulo 2, topónimo citado."],
+  "libro-conde-montecristo-vivienda-padre": ["cultura","ficcion: F83 capítulo 2, universo narrativo."],
+  "libro-conde-montecristo-saint-nicolas": ["historia","contexto_historico: F83 capítulo 2, topónimo citado."],
+  "libro-conde-montecristo-senac": ["historia","contexto_historico: F83 capítulo 2, topónimo citado."],
+  "libro-conde-montecristo-vieilles-infirmeries": ["historia","contexto_historico: F83 capítulo 2, topónimo citado."],
+  "libro-conde-montecristo-establecimiento-reserva": ["cultura","ficcion: F83 capítulo 2, universo narrativo."],
+  "libro-conde-montecristo-la-malgue": ["historia","contexto_historico: F83 capítulo 2, topónimo citado."]
 };

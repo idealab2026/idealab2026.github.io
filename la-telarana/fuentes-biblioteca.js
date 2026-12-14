@@ -36,78 +36,144 @@
         "name": "Señor Morrel",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Naviero del Pharaon, empleador de Dantès; favorece su promoción.",
+        "note": "Capítulo 1 · Naviero del Pharaon, empleador de Dantès; favorece su promoción. Capítulo 2 · El padre y el hijo · Su invitación a comer y su protección son discutidas en ausencia. Caderousse recomienda adularlo; Dantès confía en su criterio y espera conseguir el cargo sin hacerlo.",
         "characterRange": [
           3000,
           3500
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 2,
+            "characterRange": [
+              20870,
+              27980
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Su invitación a comer y su protección son discutidas en ausencia. Caderousse recomienda adularlo; Dantès confía en su criterio y espera conseguir el cargo sin hacerlo."
+          }
+        ]
       },
       {
         "id": "edmond-dantes",
         "name": "Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular.",
+        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender.",
         "characterRange": [
           3000,
           6100
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 2,
+            "characterRange": [
+              20870,
+              27980
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender."
+          }
+        ]
       },
       {
         "id": "danglars",
         "name": "Danglars",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba.",
+        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva.",
         "characterRange": [
           5600,
           9000
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 2,
+            "characterRange": [
+              29830,
+              32793
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva."
+          }
+        ]
       },
       {
         "id": "leclere",
         "name": "Capitán Leclère",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Capitán del Pharaon fallecido durante el viaje según Dantès; transmite un encargo antes de morir.",
+        "note": "Capítulo 1 · Capitán del Pharaon fallecido durante el viaje según Dantès; transmite un encargo antes de morir. Capítulo 2 · El padre y el hijo · La muerte del capitán provoca en Dantès ambivalencia moral al reconocer la posibilidad de ascender sin haber deseado la desgracia.",
         "characterRange": [
           3100,
           5000
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 2,
+            "characterRange": [
+              20870,
+              21420
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La muerte del capitán provoca en Dantès ambivalencia moral al reconocer la posibilidad de ascender sin haber deseado la desgracia."
+          }
+        ]
       },
       {
         "id": "padre-dantes",
         "name": "Padre de Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo.",
+        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo. Capítulo 2 · El padre y el hijo · El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos.",
         "characterRange": [
           13300,
           15300
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 2,
+            "characterRange": [
+              21950,
+              24050
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos."
+          }
+        ]
       },
       {
         "id": "mercedes",
         "name": "Mercédès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco.",
+        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella.",
         "characterRange": [
           14100,
           14900
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 2,
+            "characterRange": [
+              28100,
+              31980
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella."
+          }
+        ]
       },
       {
         "id": "policar-morrel",
@@ -166,13 +232,24 @@
         "name": "Pharaon",
         "kind": "Embarcación ficticia",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Bergantín de Morrel e hijos. Llega a Marsella el 24 de febrero de 1815 dentro de la ficción.",
+        "note": "Capítulo 1 · Bergantín de Morrel e hijos. Llega a Marsella el 24 de febrero de 1815 dentro de la ficción. Capítulo 2 · El padre y el hijo · La noticia de su arribada aún no ha llegado al padre de Dantès al iniciarse la escena.",
         "characterRange": [
           150,
           800
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 2,
+            "characterRange": [
+              19800,
+              20100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La noticia de su arribada aún no ha llegado al padre de Dantès al iniciarse la escena."
+          }
+        ]
       },
       {
         "id": "morrel-e-hijos",
@@ -426,13 +503,24 @@
         "name": "Muelle de la Reserva (Marsella)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Lugar citado en el encuentro ficticio de Morrel con el Pharaon.",
+        "note": "Capítulo 1 · Lugar citado en el encuentro ficticio de Morrel con el Pharaon. Capítulo 2 · El padre y el hijo · La Reserva vuelve a mencionarse como zona en la que Danglars y Caderousse esperan noticias; no se confunde el muelle con el establecimiento ficticio.",
         "characterRange": [
           2400,
           2900
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 2,
+            "characterRange": [
+              31990,
+              32793
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La Reserva vuelve a mencionarse como zona en la que Danglars y Caderousse esperan noticias; no se confunde el muelle con el establecimiento ficticio."
+          }
+        ]
       },
       {
         "id": "civitavecchia",
@@ -504,13 +592,24 @@
         "name": "Barrio de los Catalans (Marsella)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Escenario geográfico vinculado a la prometida de Dantès.",
+        "note": "Capítulo 1 · Escenario geográfico vinculado a la prometida de Dantès. Capítulo 2 · El padre y el hijo · Destino anunciado por Dantès tras visitar a su padre; el establecimiento de Pamphile permite a los otros personajes observar su regreso.",
         "characterRange": [
           14100,
           14650
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 2,
+            "characterRange": [
+              28100,
+              32793
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Destino anunciado por Dantès tras visitar a su padre; el establecimiento de Pamphile permite a los otros personajes observar su regreso."
+          }
+        ]
       },
       {
         "id": "paris",
@@ -543,13 +642,24 @@
         "name": "La Canebière (Marsella)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Vía de Marsella que aparece en el desembarco del personaje.",
+        "note": "Capítulo 1 · Vía de Marsella que aparece en el desembarco del personaje. Capítulo 2 · El padre y el hijo · Dantès recorre esta vía antes de dirigirse a casa de su padre.",
         "characterRange": [
           18000,
           18750
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 2,
+            "characterRange": [
+              19200,
+              19550
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Dantès recorre esta vía antes de dirigirse a casa de su padre."
+          }
+        ]
       },
       {
         "id": "muelle-orleans",
@@ -615,6 +725,175 @@
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
         "ontology": "real_reference"
+      },
+      {
+        "id": "caderousse",
+        "name": "Caderousse",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila.",
+        "characterRange": [
+          22450,
+          24750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "primo-mercedes",
+        "name": "Primo de Mercédès (nombre aún no indicado)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo.",
+        "characterRange": [
+          31530,
+          31980
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "pamphile",
+        "name": "Compadre Pamphile",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Persona que atiende o se encuentra en el establecimiento de la Reserva y afirma haber visto pasar a Dantès. El texto no precisa su apellido.",
+        "characterRange": [
+          32000,
+          32680
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "deuda-caderousse",
+        "name": "Deuda de Dantès con Caderousse (140 francos)",
+        "kind": "Obligación ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Deuda personal de Edmond saldada por su padre durante la ausencia del hijo. El anciano entrega 140 de los 200 francos que le había dejado Edmond y conserva 60 para tres meses.",
+        "characterRange": [
+          22360,
+          22980
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "reencuentro-padre",
+        "name": "Reencuentro de Edmond con su padre",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Dantès vuelve a la vivienda de su padre tras arribar a Marsella. Se reconcilian las esperanzas de ascenso con el descubrimiento de la penuria del anciano.",
+        "characterRange": [
+          19300,
+          24050
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "noailles",
+        "name": "Calle de Noailles (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 2",
+        "note": "Capítulo 2 · El padre y el hijo · Vía marsellesa citada en el trayecto hacia la vivienda del padre de Edmond; la nomenclatura corresponde a la edición.",
+        "characterRange": [
+          19350,
+          19650
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "meilhan",
+        "name": "Alamedas de Meilhan (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 2",
+        "note": "Capítulo 2 · El padre y el hijo · Paseo nombrado en la edición al ubicar la vivienda de los Dantès; identificación histórica por contrastar.",
+        "characterRange": [
+          19350,
+          19650
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "vivienda-padre",
+        "name": "Vivienda del padre de Edmond Dantès",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Vivienda en un cuarto piso de una casa junto a las Alamedas de Meilhan, donde se desarrolla el reencuentro. Localización literaria, no domicilio histórico verificado.",
+        "characterRange": [
+          19370,
+          19900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "saint-nicolas",
+        "name": "Fuerte de Saint-Nicolas (Marsella)",
+        "kind": "Fortificación",
+        "subtitle": "Referente citado en F83 · capítulo 2",
+        "note": "Capítulo 2 · El padre y el hijo · Ciudadela que Caderousse emplea para situar el barrio donde vive Mercédès. Referente geográfico real, sin corroborar por ello la escena.",
+        "characterRange": [
+          27940,
+          28200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "senac",
+        "name": "Calle de Senac (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 2",
+        "note": "Capítulo 2 · El padre y el hijo · Vía citada como punto de encuentro de Caderousse y Danglars. Grafía de la edición; identificación cartográfica pendiente.",
+        "characterRange": [
+          29830,
+          30100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "vieilles-infirmeries",
+        "name": "Vieilles-Infirmeries (Marsella)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 2",
+        "note": "Capítulo 2 · El padre y el hijo · Topónimo que Caderousse menciona al sugerir un disgusto para Edmond. Identificación histórica exacta pendiente.",
+        "characterRange": [
+          31230,
+          31530
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "establecimiento-reserva",
+        "name": "Establecimiento de Pamphile en la Reserva",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Lugar donde Danglars y Caderousse se sientan a esperar noticias de Dantès. Distinto del muelle de la Reserva como referente geográfico.",
+        "characterRange": [
+          31990,
+          32793
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "la-malgue",
+        "name": "La Malgue (topónimo de la edición)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 2",
+        "note": "Capítulo 2 · El padre y el hijo · Origen del vino mencionado en la propuesta de Danglars. Identificación geográfica específica pendiente de contraste.",
+        "characterRange": [
+          32070,
+          32280
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
       }
     ],
     "canonicalDriveReview": {
@@ -641,6 +920,14 @@
           "readAt": "2026-12-14",
           "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y de ambos lotes comprobados; índices UTF-16, sin minutaje.",
           "findings": "Capítulo 1 completo: personajes, escenarios reales, elementos narrativos, relaciones; se distinguen narración y notas de la edición."
+        },
+        {
+          "start": 19056,
+          "end": 32795,
+          "sha256": "f7b4ee1629f58fe0d8af17ea0f4a6c78fbb78a983ee7b24cc1588bcf25cc5faa",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 de archivo y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 2 completo: reencuentro familiar, deuda, pobreza, Caderousse, el primo aún anónimo de Mercédès, conversaciones, alianzas incipientes y lugares citados."
         }
       ]
     },
@@ -1118,6 +1405,356 @@
         "characterRange": [
           18000,
           18750
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "edmond-dantes",
+        "type": "Ficción · Vecindad y crédito previo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse es vecino y antiguo acreedor de Edmond; el pago se ha efectuado y queda la cuestión de la gratitud.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          22450,
+          25620
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "padre-dantes",
+        "type": "Ficción · Cobro de deuda y amenaza de aviso al patrón",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · El padre relata que Caderousse reclamó la deuda y amenazó con acudir a Morrel; paga por temor a perjudicar al hijo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          22420,
+          23020
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "deuda-caderousse",
+        "type": "Ficción · Deudor original",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Edmond reconoce una deuda de 140 francos, saldada por su padre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          22420,
+          22980
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "deuda-caderousse",
+        "type": "Ficción · Acreedor",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse prestó dinero a Edmond y afirma que ya se lo devolvieron.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          22420,
+          25620
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "padre-dantes",
+        "b": "deuda-caderousse",
+        "type": "Ficción · Pago por tercero",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · El padre paga la deuda del hijo con parte del dinero destinado a su sustento.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          22360,
+          23020
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "padre-dantes",
+        "b": "vivienda-padre",
+        "type": "Ficción · Residencia narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · El padre reside en la casa a la que acude Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          19350,
+          19900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reencuentro-padre",
+        "b": "padre-dantes",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · El anciano recibe inesperadamente a su hijo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          19800,
+          20800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reencuentro-padre",
+        "b": "edmond-dantes",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Edmond acude a ver a su padre y descubre sus privaciones.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          19300,
+          23020
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reencuentro-padre",
+        "b": "vivienda-padre",
+        "type": "Ficción · Escenario narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · La escena ocurre en la vivienda ficticia situada junto a las Alamedas de Meilhan.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          19300,
+          19900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "vivienda-padre",
+        "b": "meilhan",
+        "type": "Ficción · Localización narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · La casa se sitúa al lado de las Alamedas de Meilhan.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          19350,
+          19650
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "edmond-dantes",
+        "b": "noailles",
+        "type": "Ficción · Trayecto narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Edmond se dirige por la calle de Noailles a casa de su padre.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          19200,
+          19650
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "danglars",
+        "type": "Ficción · Intercambio de información y hostilidad compartida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse informa a Danglars del ascenso esperado, dinero, estado de ánimo y vida privada de Edmond. Danglars propone impedir su ascenso; no se acredita aún un complot ejecutado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          29830,
+          31980
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "morrel",
+        "type": "Ficción · Presión mediante referencia al empleador",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Según el padre, Caderousse amenaza con acudir a Morrel si no le pagan; no consta que llegase a hacerlo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          22420,
+          23020
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "mercedes",
+        "type": "Ficción · Rumores y observación declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse siembra dudas en Edmond y dice haber visto a Mercédès acompañada de su primo. No confirma cortejo ni infidelidad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          28300,
+          31980
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "primo-mercedes",
+        "type": "Ficción · Parentesco referido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse afirma que Mercédès llama primo al joven que la acompaña; se conserva como información narrada por el personaje.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          31530,
+          31980
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "primo-mercedes",
+        "type": "Ficción · Interés por posible rival sentimental",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Danglars pregunta si el joven corteja a Mercédès. Caderousse únicamente lo supone.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          31530,
+          31980
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "senac",
+        "type": "Ficción · Encuentro narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Danglars espera a Caderousse al extremo de la calle.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          29830,
+          30100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "senac",
+        "type": "Ficción · Encuentro narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse se reúne con Danglars tras visitar al padre de Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          29830,
+          30100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pamphile",
+        "b": "establecimiento-reserva",
+        "type": "Ficción · Presencia en establecimiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · El establecimiento es referido como casa del compadre Pamphile; se evita inferir un título formal de propiedad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          31990,
+          32680
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "pamphile",
+        "b": "edmond-dantes",
+        "type": "Ficción · Avistamiento referido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Pamphile dice haber visto pasar a Dantès diez minutos antes.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          32420,
+          32680
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "establecimiento-reserva",
+        "type": "Ficción · Espera de noticias",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Propone esperar allí y deducir de la expresión de Dantès el resultado de su visita.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          31990,
+          32793
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "establecimiento-reserva",
+        "type": "Ficción · Espera de noticias",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Acepta acompañar a Danglars y pregunta quién pagará el vino.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          31990,
+          32793
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "establecimiento-reserva",
+        "b": "muelle-reserva",
+        "type": "Ficción · Zona narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · La novela sitúa el establecimiento en la Reserva, sin afirmar ubicación exacta.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          31990,
+          32320
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "establecimiento-reserva",
+        "b": "la-malgue",
+        "type": "Ficción · Vino mencionado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Danglars propone beber vino de La Malgue; no se acredita una relación histórica comercial.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          31990,
+          32320
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "catalans",
+        "b": "saint-nicolas",
+        "type": "Ficción · Referencia espacial narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse sitúa el entorno de Mercédès detrás de la ciudadela de Saint-Nicolas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          27940,
+          28200
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
       }
