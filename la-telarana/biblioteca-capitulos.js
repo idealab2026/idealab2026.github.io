@@ -246,7 +246,7 @@
  // Cada cierre corresponde a un apartado acreditado en el registro de auditoría.
  const editorialAudits = {
   sapiens: {
-   sha256: index.sapiens.sha256,
+   sha256: "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
    completed: [
     {section: 0, start: 0, end: 38542},
     {section: 1, start: 38542, end: 86536},
@@ -271,16 +271,17 @@
    const batches = audit?.readbackVerified && (!appendix || audit.sha256 === sha256) ? audit.batches : [];
    const reviewed = batches.reduce((sum, range) => sum + Math.max(0, Math.min(end, range.end) - Math.max(start, range.start)), 0);
    const total = end - start;
-   return {title, reviewed, total, appendix: Boolean(appendix), percent: percentage(reviewed, total), editorialComplete: audited ? audited.has(section) : null};
+   return {title, reviewed, total, appendix: Boolean(appendix), percent: percentage(reviewed, total), editorialComplete: audited ? audited.has(section) && reviewed === total : null};
   });
   const reviewedUnits = sections.reduce((sum, chapter) => sum + chapter.reviewed, 0);
   const totalUnits = sections.reduce((sum, chapter) => sum + chapter.total, 0);
+  const completed = sections.filter(chapter => chapter.editorialComplete === true).length;
   return {
    sections, reviewedUnits, totalUnits,
    supplementalSections: sections.filter(chapter => chapter.appendix && chapter.reviewed < chapter.total).length,
    textCoverage: percentage(reviewedUnits, totalUnits),
-   analysisCoverage: audited ? percentage(audited.size, sections.length) : percentage(reviewedUnits, totalUnits),
-   editorialAudit: audited ? {completed: audited.size, total: sections.length, updatedAt: editorial.updatedAt, log: editorial.log} : null
+   analysisCoverage: audited ? percentage(completed, sections.length) : percentage(reviewedUnits, totalUnits),
+   editorialAudit: audited ? {completed, total: sections.length, updatedAt: editorial.updatedAt, log: editorial.log} : null
   };
  }
 
