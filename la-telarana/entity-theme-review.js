@@ -13628,5 +13628,53 @@ window.IDEA_TELARANA_THEME_REVIEW = {
  "libro-sapiens-siberia": [
   "historia",
   "contexto_historico: Contexto geográfico de la evidencia citada."
+ ],
+ "libro-sapiens-levante-mediterraneo": [
+  "historia",
+  "contexto_historico: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-alicia-pais-maravillas": [
+  "cultura",
+  "identidad: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-monos-verdes": [
+  "ciencia",
+  "disciplina: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-chimpance-comun": [
+  "ciencia",
+  "disciplina: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-bonobo": [
+  "ciencia",
+  "disciplina: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-valentigney": [
+  "historia",
+  "contexto_historico: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-parlamento-frances": [
+  "historia",
+  "contexto_historico: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-libia": [
+  "historia",
+  "contexto_historico: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-nuevo-testamento": [
+  "iglesia",
+  "identidad: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-ley-canonica-catolica": [
+  "iglesia",
+  "identidad: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-tiananmen": [
+  "historia",
+  "contexto_historico: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-wall-street": [
+  "finanzas",
+  "actividad: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
  ]
 };

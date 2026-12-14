@@ -1697,6 +1697,216 @@
         "speaker": "Yuval Noah Harari"
       }
     ]
+  },
+  {
+    "id": "idea-f84-qa-composicionalidad-lenguaje",
+    "title": "Composicionalidad del lenguaje",
+    "statement": "La combinación productiva de unidades permite expresar mensajes nuevos. Harari la contrapone a repertorios de señales animales; la comparación debe distinguir semántica, sintaxis y productividad.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 2 · El árbol del saber",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué propiedades de la productividad lingüística son compartidas con sistemas comunicativos no humanos?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          44599,
+          44690
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-alarmas-animales",
+    "title": "Comunicación semántica y alarmas animales",
+    "statement": "Harari usa alarmas de monos como ejemplo de comunicación referencial. Seyfarth, Cheney y Marler (1980) identificaron respuestas diferenciadas a leopardos, águilas y serpientes; el ejemplo del león del libro no coincide con el experimento original. Esto no demuestra una sintaxis equivalente a la humana.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 2 · El árbol del saber",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué nivel de contenido referencial y aprendizaje permite atribuir el diseño experimental?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          43523,
+          43597
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ],
+    "documentaryReferences": [
+      {
+        "label": "Seyfarth, Cheney y Marler (1980), Science",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7433999/"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-responsabilidad-limitada",
+    "title": "Responsabilidad limitada frente a personalidad jurídica",
+    "statement": "La personalidad jurídica separa la identidad legal de la sociedad de sus integrantes. La responsabilidad limitada acota, conforme al régimen aplicable, la exposición patrimonial de los socios. Son instituciones relacionadas pero no idénticas; no equivalen a inmunidad personal absoluta.",
+    "kind": "concepto",
+    "domain": "Economía e instituciones",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 2 · El árbol del saber",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué reglas, garantías y excepciones se aplican a cada tipo societario?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          61790,
+          61828
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-coaliciones-jerarquia",
+    "title": "Coaliciones como fundamento de la jerarquía social",
+    "statement": "Harari plantea que el liderazgo de un chimpancé puede depender de alianzas duraderas y no únicamente de fuerza individual. La capacidad de formar alianzas es distinta de atribuir un motivo concreto a cada interacción.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 2 · El árbol del saber",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cómo se compara el efecto de las alianzas, fuerza física y edad en el rango social?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          52577,
+          52614
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-neandertal-limite-arqueologico",
+    "title": "Límites de la inferencia sobre cooperación neandertal",
+    "statement": "La ausencia de un tipo de artefacto no identifica por sí sola una incapacidad cognitiva. Las estructuras de Bruniquel, datadas en unos 176.500 años, aportan evidencia de organización técnica neandertal anterior al intervalo cognitivo de Harari; su función social o ritual permanece incierta.",
+    "kind": "metodo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 2 · El árbol del saber",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué combinaciones de evidencia arqueológica permiten distinguir capacidad de coordinación, transmisión cultural y lenguaje?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          75947,
+          75995
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ],
+    "documentaryReferences": [
+      {
+        "label": "Jaubert et al. (2016), Nature",
+        "url": "https://www.nature.com/articles/nature18291"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-cambio-institucional-sin-mutacion",
+    "title": "Cambio institucional sin cambio genético individual",
+    "statement": "El ejemplo de una persona que vive bajo varios regímenes alemanes ilustra que un cambio institucional puede producirse durante una vida sin una mutación genética que lo desencadene. No demuestra independencia total entre evolución biológica y cultura.",
+    "kind": "tesis",
+    "domain": "Economía e instituciones",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 2 · El árbol del saber",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué mecanismos políticos, sociales y económicos explican la transición institucional?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          75216,
+          75260
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
   }
 ];
  const edges=[
@@ -2845,6 +3055,144 @@
         "readAt": "2026-12-13",
         "role": "atribucion_textual",
         "description": "Relectura secuencial del capítulo 1 y localización del pasaje. La atribución a Harari se diferencia de los contrastes externos.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-51",
+    "from": "idea-f84-qa-composicionalidad-lenguaje",
+    "to": "idea-2766",
+    "kind": "precisa",
+    "note": "Es una propiedad lingüística concreta, no una prueba de una mutación cerebral única.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          44599,
+          44690
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-52",
+    "from": "idea-f84-qa-alarmas-animales",
+    "to": "idea-f84-qa-composicionalidad-lenguaje",
+    "kind": "precisa",
+    "note": "Distingue la clasificación semántica de amenazas de la productividad combinatoria del lenguaje.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          43523,
+          43597
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-53",
+    "from": "idea-f84-qa-responsabilidad-limitada",
+    "to": "idea-2770",
+    "kind": "precisa",
+    "note": "Separa continuidad e identidad jurídica del alcance de la responsabilidad patrimonial.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          61790,
+          61828
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-54",
+    "from": "idea-f84-qa-coaliciones-jerarquia",
+    "to": "idea-2767",
+    "kind": "precisa",
+    "note": "Introduce una estructura de alianzas distinta del mecanismo de reputación y selección de colaboradores.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          52577,
+          52614
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-55",
+    "from": "idea-f84-qa-neandertal-limite-arqueologico",
+    "to": "idea-2766",
+    "kind": "cuestiona",
+    "note": "La evidencia material anterior obliga a matizar una separación cognitiva absoluta y repentina.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          75947,
+          75995
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-56",
+    "from": "idea-f84-qa-cambio-institucional-sin-mutacion",
+    "to": "idea-2772",
+    "kind": "precisa",
+    "note": "El ejemplo histórico delimita una manifestación concreta del cambio cultural dentro de restricciones biológicas.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 2 · El árbol del saber",
+        "characterRange": [
+          75216,
+          75260
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado en el capítulo 2; contraste y formulación editorial diferenciados del texto.",
         "verifiedFromCanonical": true,
         "speaker": "Yuval Noah Harari"
       }

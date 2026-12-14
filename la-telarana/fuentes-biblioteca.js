@@ -2976,6 +2976,138 @@
           9549
         ],
         "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "levante-mediterraneo",
+        "name": "Levante mediterráneo",
+        "kind": "Región histórica",
+        "note": "Capítulo 2 · El árbol del saber. Región donde el libro sitúa una dispersión temprana de Homo sapiens. El texto no establece por sí solo el desenlace de todos los contactos con neandertales.",
+        "characterRange": [
+          39338,
+          39345
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "alicia-pais-maravillas",
+        "name": "Alicia en el país de las maravillas",
+        "kind": "Obra",
+        "note": "Capítulo 2 · El árbol del saber. Obra literaria mencionada para ilustrar la capacidad de transmitir relatos imaginarios.",
+        "characterRange": [
+          42144,
+          42179
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "monos-verdes",
+        "name": "Monos verdes (vervets)",
+        "kind": "Género biológico",
+        "note": "Capítulo 2 · El árbol del saber. Ejemplo de comunicación animal. El experimento de Seyfarth, Cheney y Marler (1980) estudia alarmas de leopardos, águilas y serpientes, no de leones como dice el ejemplo del libro. https://pubmed.ncbi.nlm.nih.gov/7433999/",
+        "characterRange": [
+          43528,
+          43541
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "chimpance-comun",
+        "name": "Chimpancé común (Pan troglodytes)",
+        "kind": "Especie",
+        "note": "Capítulo 2 · El árbol del saber. Harari compara su organización social con la de los bonobos. Las diferencias entre especies no prueban una incapacidad absoluta de cambio social o aprendizaje cultural.",
+        "characterRange": [
+          71433,
+          71452
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "bonobo",
+        "name": "Bonobo (Pan paniscus)",
+        "kind": "Especie",
+        "note": "Capítulo 2 · El árbol del saber. Primate comparado con el chimpancé común para discutir alianzas y jerarquías. Prüfer et al. (2012) documentan su parentesco y diferencias conductuales. https://www.nature.com/articles/nature11128",
+        "characterRange": [
+          71619,
+          71626
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "valentigney",
+        "name": "Valentigney",
+        "kind": "Ciudad",
+        "note": "Capítulo 2 · El árbol del saber. Localidad francesa que Harari vincula con los orígenes del negocio familiar Peugeot.",
+        "characterRange": [
+          59366,
+          59377
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "parlamento-frances",
+        "name": "Parlamento francés",
+        "kind": "Institución",
+        "note": "Capítulo 2 · El árbol del saber. Institución legislativa invocada en el ejemplo sobre la constitución de sociedades. La analogía narrativa no identifica por sí sola el instrumento legal concreto de 1896.",
+        "characterRange": [
+          66211,
+          66229
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "libia",
+        "name": "Libia",
+        "kind": "Estado",
+        "note": "Capítulo 2 · El árbol del saber. El libro alude a las exigencias internacionales de 2011. La resolución 1970 del Consejo de Seguridad está documentada en el archivo oficial de Naciones Unidas. https://digitallibrary.un.org/record/698927",
+        "characterRange": [
+          69319,
+          69324
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "nuevo-testamento",
+        "name": "Nuevo Testamento",
+        "kind": "Obra",
+        "note": "Capítulo 2 · El árbol del saber. Colección de escritos cristianos que el autor cita como vehículo de transmisión de normas y relatos religiosos.",
+        "characterRange": [
+          74398,
+          74414
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "ley-canonica-catolica",
+        "name": "Derecho canónico católico",
+        "kind": "Normativa",
+        "note": "Capítulo 2 · El árbol del saber. Sistema normativo citado como mecanismo institucional de continuidad cultural. No se presupone que todo clérigo católico esté sujeto a idénticas obligaciones de celibato.",
+        "characterRange": [
+          74423,
+          74444
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "tiananmen",
+        "name": "Plaza de Tiananmén",
+        "kind": "Lugar histórico",
+        "note": "Capítulo 2 · El árbol del saber. Lugar que aparece como ejemplo de coordinación colectiva. La mención no equivale a una referencia explícita a las protestas de 1989.",
+        "characterRange": [
+          82913,
+          82931
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "wall-street",
+        "name": "Wall Street",
+        "kind": "Lugar",
+        "note": "Capítulo 2 · El árbol del saber. Ejemplo de concentración de actividades financieras coordinadas. Se distingue la calle y distrito financiero de la Bolsa de Nueva York como institución.",
+        "characterRange": [
+          82936,
+          82947
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
       }
     ],
     "canonicalDriveReview": {
@@ -3524,6 +3656,41 @@
         "type": "Localización geográfica",
         "source": "https://humanorigins.si.edu/research/whats-hot-human-origins/differences-found-between-fossil-and-modern-human-genomes",
         "note": "Smithsonian localiza la cueva Denisova en el sur de Siberia, en el contexto del estudio genómico denisovano."
+      },
+      {
+        "a": "bonobo",
+        "b": "chimpance-comun",
+        "type": "Parentesco evolutivo",
+        "source": "https://www.nature.com/articles/nature11128",
+        "note": "La comparación genómica de Prüfer et al. (2012) documenta a ambos como especies del género Pan, diferenciadas entre sí."
+      },
+      {
+        "a": "bonobo",
+        "b": "hominidae",
+        "type": "Clasificación taxonómica",
+        "source": "https://www.nature.com/articles/nature11128",
+        "note": "El bonobo pertenece a los grandes simios; la relación se refiere a parentesco y clasificación, no a una ascendencia humana directa."
+      },
+      {
+        "a": "nueva-irlanda",
+        "b": "nueva-bretana",
+        "type": "Traslado arqueológico de obsidiana",
+        "source": "https://www.tandfonline.com/doi/abs/10.1080/00438243.2023.2172070",
+        "note": "Se ha identificado obsidiana de fuentes del oeste de Nueva Bretaña en yacimientos de Nueva Irlanda, incluida evidencia de alrededor de 20.000 años. La procedencia no demuestra una modalidad concreta de comercio."
+      },
+      {
+        "a": "nueva-bretana",
+        "b": "obsidiana",
+        "type": "Procedencia geológica",
+        "source": "https://digitalcollections.byuh.edu/pacific-studies-journal/vol34/iss1/2/",
+        "note": "Leavesley y Read (2011) analizan la procedencia y el traslado de obsidiana en el archipiélago de Bismarck. El tamaño de la muestra limita las inferencias sobre redes específicas."
+      },
+      {
+        "a": "naciones-unidas",
+        "b": "libia",
+        "type": "Resolución del Consejo de Seguridad",
+        "source": "https://digitallibrary.un.org/record/698927",
+        "note": "El Consejo de Seguridad adoptó la resolución 1970 el 26 de febrero de 2011 en respuesta a la situación en Libia."
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -24398,6 +24398,154 @@
         ],
         "bookSourceId": "libro-sapiens",
         "methodologicalLimits": "Se fecha la publicación y no el entrecruzamiento prehistórico. Los resultados se refieren a los genomas estudiados y no establecen por sí solos las causas de desaparición neandertal."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-seyfarth-alarmas-1980",
+      "y": 1980.8688524590164,
+      "t": "Publicación del experimento sobre alarmas de monos verdes",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "Seyfarth, Cheney y Marler documentaron respuestas a alarmas de leopardos, águilas y serpientes. Se corrige el ejemplo del león de Harari sin modificar su texto.",
+      "g": [
+        "África"
+      ],
+      "p": [
+        "KEN"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1980-11-14",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Science · PMID 7433999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7433999/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-monos-verdes"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha la publicación; las llamadas no demuestran sintaxis humana."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-whiten-cultura-chimpances-1999",
+      "y": 1999.4575342465753,
+      "t": "Publicación del estudio comparativo de culturas de chimpancés",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "La síntesis de siete estudios de largo plazo documentó 39 patrones conductuales diferenciados entre comunidades.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1999-06-17",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Whiten et al. · Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10385119/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-chimpance-comun"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La variación conductual no equivale automáticamente a la complejidad institucional humana."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-resolucion-1970-libia-2011",
+      "y": 2011.1534246575343,
+      "t": "Adopción de la resolución 1970 del Consejo de Seguridad sobre Libia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "El Consejo de Seguridad adoptó por unanimidad la resolución 1970 en respuesta a la situación libia.",
+      "g": [
+        "África"
+      ],
+      "p": [
+        "LBY"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2011-02-26",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Biblioteca Digital de Naciones Unidas",
+          "url": "https://digitallibrary.un.org/record/698927"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-naciones-unidas",
+          "libro-sapiens-libia"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El libro menciona una exigencia de respeto a los derechos humanos en 2011 sin dar el número de resolución; se identifica como un contraste documental relevante, no como cita inequívoca."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-bruniquel-2016",
+      "y": 2016.396174863388,
+      "t": "Publicación de la datación de estructuras neandertales de Bruniquel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "El artículo de Jaubert y colaboradores establece una edad de unos 176.500 ± 2.100 años para estructuras de estalagmitas de origen humano.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "FRA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2016-05-25",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Jaubert et al. · Nature",
+          "url": "https://www.nature.com/articles/nature18291"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-neandertales"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha la publicación científica, no la construcción paleolítica. La función de las estructuras sigue siendo incierta."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-dunbar-reanalisis-2021",
+      "y": 2021.3397260273973,
+      "t": "Publicación del reanálisis estadístico del número de Dunbar",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "Lindenfors, Wartel y Lind obtienen estimaciones muy sensibles al método y grandes intervalos de incertidumbre al extrapolar tamaños grupales de primates.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "SWE"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2021-05-05",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Biology Letters · PMID 33947220",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33947220/"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-homo-sapiens"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La publicación cuestiona la estimación de un límite cognitivo universal por este método, no la existencia de restricciones sociales."
       }
     }
   ]
