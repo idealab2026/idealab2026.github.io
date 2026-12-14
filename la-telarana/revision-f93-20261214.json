@@ -611,11 +611,11 @@
       "global"
     ],
     [
-      "f93-estados-unidos",
+      "f30-usa",
       "global"
     ],
     [
-      "f93-rusia",
+      "f30-russia",
       "global"
     ],
     [
@@ -628,14 +628,14 @@
     ],
     [
       "f93-el-salvador",
-      "global"
+      "sociedad"
     ],
     [
       "on-elon-musk",
       "tecnologia"
     ],
     [
-      "f93-tesla",
+      "on-tesla",
       "tecnologia"
     ],
     [
@@ -659,7 +659,7 @@
       "tecnologia"
     ],
     [
-      "f93-chatgpt",
+      "libro-la-ola-que-viene-chatgpt",
       "tecnologia"
     ],
     [
@@ -727,7 +727,7 @@
       "cultura"
     ],
     [
-      "f75-ucrania",
+      "f30-2022-invasion",
       "global"
     ],
     [
@@ -739,8 +739,8 @@
       "historia"
     ],
     [
-      "f93-tanger-med",
-      "finanzas"
+      "ce26-tanger-med",
+      "espana"
     ],
     [
       "f93-algeciras",
@@ -799,7 +799,7 @@
       "espana"
     ],
     [
-      "f93-ley-financiacion-partidos",
+      "f05-lo-financiacion-partidos",
       "espana"
     ]
   ],
@@ -953,7 +953,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13022"
         },
         "relatedTelarana": [
-          "f93-ley-financiacion-partidos"
+          "f05-lo-financiacion-partidos"
         ],
         "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
       }
@@ -1147,5 +1147,5 @@
     "study-f81-mocion-censura-2018",
     "study-f30-invasion-2022"
   ],
-  "editorialLimits": "Análisis y contraste selectivo; audio y QA integral pendientes. Revisar identidad de ASML/TSMC y deduplicación global de entidades e ideas antes de publicar."
+  "editorialLimits": "Análisis y contraste selectivo; audio y QA integral pendientes. Revisar identidad de ASML/TSMC y deduplicación global de entidades e ideas antes de publicar. Se reutilizan siete identificadores existentes cuando es posible; la deduplicación completa depende de las pruebas de carga."
 }

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "scope": "84 entradas audiovisuales y documentales; 81 fuentes distintas y tres referencias duplicadas. F92 y F93 conservan en Drive institucional las transcripciones automáticas íntegras mostradas por YouTube (638 y 711 segmentos), sin cotejo del audio ni revisión de afirmaciones. El registro privado y los textos no se publican en la web.",
   "total": 84,
   "counts": {
@@ -11898,17 +11898,117 @@
       "verifiedParticipants": [
         "Iván Espinosa de los Monteros"
       ],
-      "lastUpdated": "2026-12-13",
-      "qualityNotes": "711 segmentos con marcas de inicio recuperados directamente del panel de transcripción de YouTube y leídos de vuelta del Doc privado institucional. No se ha cotejado el audio, las voces, los nombres ni las afirmaciones del episodio; el texto automático puede contener errores."
+      "lastUpdated": "2026-12-14",
+      "qualityNotes": "711/711 segmentos, seis lotes con huella. Contraste selectivo; pendientes cotejo de audio, voces, identidades contextuales, estadísticas no contrastadas y QA integral. No equivale a verificación factual exhaustiva.",
+      "sourcePrimaryModule": "la-telarana/fuente-93-espinosa-monteros.js",
+      "sourceNodesDocumented": 52,
+      "sourceRelationsDocumented": 64,
+      "documentaryChecks": 13,
+      "sourceTimelineVerifiedEventsCommitted": 11,
+      "timelineEventIds": [
+        "study-f93-plan-1933",
+        "study-f93-anteproyecto-1967",
+        "study-f93-trasvase-1979",
+        "study-f93-ryan-1981",
+        "study-f93-financiacion-2007",
+        "study-f93-cheque-bebe-2007",
+        "study-f93-garona-2013",
+        "study-f93-garona-2017",
+        "study-f93-orange-masmovil-2024",
+        "study-f93-draghi-2024",
+        "study-f93-trump-accounts-2025"
+      ],
+      "crossSourceTimelineReferences": [
+        "study-f81-mocion-censura-2018",
+        "study-f30-invasion-2022"
+      ],
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "fdaba8ea1051c500ecef5d3ab2eb2352c3f0b806098dcb7f44e915f0c7c8c178",
+        "unit": "caption_segments",
+        "totalUnits": 711,
+        "readbackVerified": true,
+        "lastRead": "2026-12-14",
+        "batches": [
+          {
+            "start": 0,
+            "end": 130,
+            "sha256": "1fa400757f7c3b3e425edffe48ef0121c5fa4806fd343af43b81ec8be574e339",
+            "startSec": 0,
+            "endSec": 986,
+            "readAt": "2026-12-14",
+            "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Productividad, gestión, instituciones, multipolaridad, robótica y reprogramación celular."
+          },
+          {
+            "start": 130,
+            "end": 260,
+            "sha256": "8723dfe112b8c5801e701bb2b628a44617649030425b7d812096dba0085a2acd",
+            "startSec": 990,
+            "endSec": 1975,
+            "readAt": "2026-12-14",
+            "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "IA, chips, energía, talento, Ormuz, alianzas y seguridad."
+          },
+          {
+            "start": 260,
+            "end": 390,
+            "sha256": "c3473d8f141c5a66a5df36431dcebcecb4a19a8282c14293e247b26a9c07253f",
+            "startSec": 1983,
+            "endSec": 2941,
+            "readAt": "2026-12-14",
+            "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Fusiones, Draghi, creación y distribución, defensa, historia, poder blando y Guerra Fría."
+          },
+          {
+            "start": 390,
+            "end": 520,
+            "sha256": "71a075882e7a52812041d9d7524cbe3615755f381a6810bc4675b15a7ce93382",
+            "startSec": 2949,
+            "endSec": 3931,
+            "readAt": "2026-12-14",
+            "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Ucrania, guerra híbrida, financiación política, inteligencia, infraestructuras y política hidráulica."
+          },
+          {
+            "start": 520,
+            "end": 650,
+            "sha256": "6f5b901b103b3af67612c4ff39290e3e1141a641c5da872a87c3b72360979c99",
+            "startSec": 3938,
+            "endSec": 4956,
+            "readAt": "2026-12-14",
+            "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Murcia, inundaciones, energía nuclear, sanidad, inmigración, empleo y pensiones."
+          },
+          {
+            "start": 650,
+            "end": 711,
+            "sha256": "22e8acef645e5cb01523c4a1051806bdb57cdd733d09edb19e63f867fa7eeccb",
+            "startSec": 4963,
+            "endSec": 5423,
+            "readAt": "2026-12-14",
+            "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Capitalización, cuentas infantiles, cheque bebé, papel internacional y biografía."
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "2b6fddf1d5b6e67ce09a2a34fcb8bd6feb94f1e6fb392f85f60b607a576bd0cd",
+          "checkedAt": "2026-12-13",
+          "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los 711 segmentos capturados del panel visible de YouTube. El lote documenta integridad de ingestión, no análisis semántico ni cotejo de audio.",
+          "result": "Transcripción automática íntegra recuperada; lectura analítica, voces, nombres, cifras y afirmaciones pendientes de revisar."
+        }
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 827,
+    "committedVerifiedEvents": 838,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 511,
+    "fromSourceInReview": 522,
     "fromBibliography": 183,
     "publishedInPages": false,
     "eventsBySource": {
@@ -12682,6 +12782,19 @@
       "82": [
         "study-f82-colau-alcaldesa-2015",
         "study-f82-collboni-alcalde-2023"
+      ],
+      "93": [
+        "study-f93-plan-1933",
+        "study-f93-anteproyecto-1967",
+        "study-f93-trasvase-1979",
+        "study-f93-ryan-1981",
+        "study-f93-financiacion-2007",
+        "study-f93-cheque-bebe-2007",
+        "study-f93-garona-2013",
+        "study-f93-garona-2017",
+        "study-f93-orange-masmovil-2024",
+        "study-f93-draghi-2024",
+        "study-f93-trump-accounts-2025"
       ],
       "libro-sapiens": [
         "study-libro-sapiens-genoma-neandertal",
@@ -33489,7 +33602,7 @@
           "complete": false,
           "inReview": true,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-13",
+          "lastUpdated": "2026-12-14",
           "driveReadbackVerified": true,
           "transcriptCharactersReadBack": 108597,
           "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
@@ -33497,24 +33610,67 @@
           "timecodedTranscriptReadbackVerified": true,
           "timecodedTranscriptAudioVerified": false,
           "timecodedTranscriptEditorialReviewComplete": false,
-          "timecodedTranscriptSha256": "fdaba8ea1051c500ecef5d3ab2eb2352c3f0b806098dcb7f44e915f0c7c8c178"
+          "timecodedTranscriptSha256": "fdaba8ea1051c500ecef5d3ab2eb2352c3f0b806098dcb7f44e915f0c7c8c178",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "transcripcion_recuperada_sin_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
-          "confidence": "texto_automatico_de_youtube_sin_cotejo_de_audio",
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 52,
+            "relations": 64,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 57,
+            "independentChecks": 13,
+            "verifiedTimelineEvents": 11,
             "captionSegments": 711
           },
-          "nextAction": "Cotejar audio y nombres, revisar atribución de voces, contrastar las afirmaciones con fuentes independientes y realizar QA editorial antes de elevar la cobertura analítica."
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "fdaba8ea1051c500ecef5d3ab2eb2352c3f0b806098dcb7f44e915f0c7c8c178",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 711,
+            "reviewedRanges": [
+              [
+                0,
+                130
+              ],
+              [
+                130,
+                260
+              ],
+              [
+                260,
+                390
+              ],
+              [
+                390,
+                520
+              ],
+              [
+                520,
+                650
+              ],
+              [
+                650,
+                711
+              ]
+            ],
+            "reviewedSegments": 711,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-14",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 711,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "711/711 segmentos, seis lotes con huella. Contraste selectivo; pendientes cotejo de audio, voces, identidades contextuales, estadísticas no contrastadas y QA integral. No equivale a verificación factual exhaustiva."
+          },
+          "nextAction": "Cotejar audio e identidades; contrastar cifras y alegaciones pendientes; ejecutar QA integral."
         },
         "canonicalDriveReview": {
           "version": 1,
@@ -33524,15 +33680,78 @@
           "unit": "caption_segments",
           "totalUnits": 711,
           "readbackVerified": true,
-          "lastRead": "2026-12-13",
-          "batches": [],
+          "lastRead": "2026-12-14",
+          "batches": [
+            {
+              "start": 0,
+              "end": 130,
+              "sha256": "1fa400757f7c3b3e425edffe48ef0121c5fa4806fd343af43b81ec8be574e339",
+              "startSec": 0,
+              "endSec": 986,
+              "readAt": "2026-12-14",
+              "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Productividad, gestión, instituciones, multipolaridad, robótica y reprogramación celular."
+            },
+            {
+              "start": 130,
+              "end": 260,
+              "sha256": "8723dfe112b8c5801e701bb2b628a44617649030425b7d812096dba0085a2acd",
+              "startSec": 990,
+              "endSec": 1975,
+              "readAt": "2026-12-14",
+              "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "IA, chips, energía, talento, Ormuz, alianzas y seguridad."
+            },
+            {
+              "start": 260,
+              "end": 390,
+              "sha256": "c3473d8f141c5a66a5df36431dcebcecb4a19a8282c14293e247b26a9c07253f",
+              "startSec": 1983,
+              "endSec": 2941,
+              "readAt": "2026-12-14",
+              "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Fusiones, Draghi, creación y distribución, defensa, historia, poder blando y Guerra Fría."
+            },
+            {
+              "start": 390,
+              "end": 520,
+              "sha256": "71a075882e7a52812041d9d7524cbe3615755f381a6810bc4675b15a7ce93382",
+              "startSec": 2949,
+              "endSec": 3931,
+              "readAt": "2026-12-14",
+              "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Ucrania, guerra híbrida, financiación política, inteligencia, infraestructuras y política hidráulica."
+            },
+            {
+              "start": 520,
+              "end": 650,
+              "sha256": "6f5b901b103b3af67612c4ff39290e3e1141a641c5da872a87c3b72360979c99",
+              "startSec": 3938,
+              "endSec": 4956,
+              "readAt": "2026-12-14",
+              "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Murcia, inundaciones, energía nuclear, sanidad, inmigración, empleo y pensiones."
+            },
+            {
+              "start": 650,
+              "end": 711,
+              "sha256": "22e8acef645e5cb01523c4a1051806bdb57cdd733d09edb19e63f867fa7eeccb",
+              "startSec": 4963,
+              "endSec": 5423,
+              "readAt": "2026-12-14",
+              "method": "Lectura directa secuencial; SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Capitalización, cuentas infantiles, cheque bebé, papel internacional y biografía."
+            }
+          ],
           "ingestionCheck": {
             "sha256": "2b6fddf1d5b6e67ce09a2a34fcb8bd6feb94f1e6fb392f85f60b607a576bd0cd",
             "checkedAt": "2026-12-13",
             "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los 711 segmentos capturados del panel visible de YouTube. El lote documenta integridad de ingestión, no análisis semántico ni cotejo de audio.",
             "result": "Transcripción automática íntegra recuperada; lectura analítica, voces, nombres, cifras y afirmaciones pendientes de revisar."
           }
-        }
+        },
+        "episodeDurationSeconds": 5423,
+        "fullTranscriptAvailable": true
       }
     ]
   },
