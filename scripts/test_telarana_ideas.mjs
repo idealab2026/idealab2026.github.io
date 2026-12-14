@@ -19,7 +19,9 @@ assert(ideas.includes('src="./data.js'),"La vista de ideas debe cargar su propio
 assert(home.includes('src="./biblioteca-capitulos.js')&&ideas.includes('src="../biblioteca-capitulos.js'),"Falta el despliegue de capítulos en una red");
 assert(pages.includes("cp la-telarana/biblioteca-capitulos.js dist/la-telarana/biblioteca-capitulos.js"),"Falta el índice de capítulos en Pages");
 assert(ideas.includes("no su veracidad ni la comprobación del audio"),"Advertencia epistemológica visible requerida");
-assert(ideas.includes('src="../source-catalog-public.js"')&&ideas.includes('id="sources-directory"')&&ideas.includes('id="source-filter"'),"Catálogo común y filtros de ideas requeridos");
+assert(ideas.includes('src="../source-catalog-public.js"')&&ideas.includes('id="sources-directory"')&&ideas.includes('src="../source-filter.js?'),"Catálogo y selector común de fuentes requeridos");
+for(const id of ["toggle","panel","search","list","summary","all","none","close"])assert(ideas.includes('id="source-filter-'+id+'"')&&home.includes('id="source-filter-'+id+'"'),"Falta control común de fuentes: "+id);
+assert(!ideas.includes('<select id="source-filter"'),"No regresar a la selección única de fuentes");
 assert(ideas.includes('id="network"')&&ideas.includes('id="inspector"')&&ideas.includes('id="gallery"'),"Faltan interacciones del mapa");
 assert(ideas.includes('id="search"')&&ideas.includes('id="kind"')&&ideas.includes('id="focus"'),"Faltan controles");
 
@@ -35,6 +37,44 @@ assert(!ideas.includes('class="mode-shell"')&&!ideas.includes('class="site-head"
 const scripts = [...ideas.matchAll(/<script>([\s\S]*?)<\/script>/g)];
 assert.equal(scripts.length,1,"El motor independiente debe tener un único script interno");
 new vm.Script(scripts[0][1],{filename:"la-telarana/ideas/index.html"});
+// La unión de las fuentes seleccionadas conserva la nota sin procedencia y el estado vacío.
+const matchesSourceCode=scripts[0][1].match(/function matchesSources\(refs,selected\)\{[^\n]+\}/)?.[0];
+assert(matchesSourceCode,"Falta la función de multiselección");
+const matchSources=vm.runInNewContext(matchesSourceCode+";matchesSources");
+assert(matchSources(new Set(["F01"]),null));
+assert(matchSources(new Set(["F02"]),new Set(["F01","F02"])));
+assert(matchSources(new Set(["F01","F02"]),new Set(["F02"])));
+assert(!matchSources(new Set(["F03"]),new Set(["F01","F02"])));
+assert(!matchSources(new Set(["F01"]),new Set()));
+assert(matchSources(new Set(),new Set(["reading"])));
+assert(!matchSources(new Set(),new Set(["F01"])));
+{
+ // Ejercitar las casillas reales del selector compartido sin dependencias de navegador.
+ class El{
+  constructor(tag="div"){this.tag=tag;this.children=[];this.handlers={};this.value="";this.hidden=true}
+  appendChild(e){this.children.push(e);return e}
+  replaceChildren(){this.children=[]}
+  setAttribute(k,v){this[k]=v}
+  addEventListener(k,f){(this.handlers[k]??=[]).push(f)}
+  fire(k){for(const f of this.handlers[k]||[])f.call(this,{target:this,stopPropagation(){}})}
+  focus(){}
+  contains(e){return this===e||this.children.some(c=>c.contains(e))}
+ }
+ const doc=new El();doc.createElement=t=>new El(t);
+ const win={};vm.runInNewContext(fs.readFileSync("la-telarana/source-filter.js","utf8"),{window:win,document:doc});
+ const button=new El(),panel=new El(),search=new El(),list=new El(),summary=new El(),allButton=new El(),noneButton=new El();
+ const entries=[{id:"F01",order:1,title:"Primera",available:true,nodes:3,edges:2,progress:{textCoverage:20}},{id:"F02",order:2,title:"Segunda",available:true,nodes:2,edges:1,progress:{textCoverage:40}},{id:"F03",order:3,title:"Pendiente",available:false,nodes:0,edges:0}];
+ let changes=0;const controls=win.IdeaLabSourceFilters.mount({engine:{entries:()=>entries},itemNoun:"ideas",linkLabel:"enlaces entre ideas",button,panel,search,list,summary,allButton,noneButton,onChange:()=>changes++});
+ assert.equal(controls.keys(),null);assert.match(summary.textContent,/fuentes con ideas/);
+ noneButton.fire("click");assert.equal(controls.keys().size,0);
+ list.children[0].children[0].checked=true;list.children[0].children[0].fire("change");
+ assert.equal([...controls.keys()].join(","),"F01");
+ list.children[1].children[0].checked=true;list.children[1].children[0].fire("change");
+ assert.equal(controls.keys(),null);assert.equal(list.children[2].children[0].disabled,true);
+ controls.setKeys(new Set(["F02"]),false);assert.equal([...controls.keys()].join(","),"F02");assert.equal(changes,3);
+ search.value="Primera";search.fire("input");assert.equal(list.children.length,1);assert.equal(list.children[0].children[0].checked,false);
+ allButton.fire("click");assert.equal(controls.keys(),null);assert.equal(changes,4);
+}
 const context={window:{}};
 vm.runInNewContext(dataset,context,{timeout:3000});
 vm.runInNewContext(fs.readFileSync("la-telarana/biblioteca-capitulos.js","utf8"),context);

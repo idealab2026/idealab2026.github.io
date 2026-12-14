@@ -201,6 +201,7 @@ function mount(opts){
  var engine=opts.engine,button=opts.button,panel=opts.panel,search=opts.search,
      list=opts.list,summary=opts.summary,allButton=opts.allButton,noneButton=opts.noneButton;
  var selected=null; // null = todas las fuentes con datos, sin pérdida de la base original.
+ var itemNoun=opts.itemNoun||"entidades",linkLabel=opts.linkLabel||"enlaces aportados";
  function available(){return engine.entries().filter(function(s){return s.available})}
  function keys(){return selected===null?null:new Set(selected)}
  function isActive(id){return selected===null||selected.has(id)}
@@ -211,7 +212,7 @@ function mount(opts){
   var loaded=available(),chosen=selected===null?loaded.length:loaded.filter(function(s){return selected.has(s.id)}).length;
   button.textContent=selected===null?"Fuentes · todas":"Fuentes · "+chosen+"/"+loaded.length;
   button.setAttribute("aria-pressed",String(selected!==null));
-  summary.textContent=chosen+" de "+loaded.length+" fuentes con entidades en el grafo · "+(sources.length-loaded.length)+" sin datos representados.";
+  summary.textContent=chosen+" de "+loaded.length+" fuentes con "+itemNoun+" en el grafo · "+(sources.length-loaded.length)+" sin datos representados.";
   list.replaceChildren();
   if(!filtered.length){var empty=document.createElement("p");empty.className="source-filter-empty";empty.textContent="No hay fuentes coincidentes.";list.appendChild(empty);return}
   filtered.forEach(function(source){
@@ -237,9 +238,9 @@ function mount(opts){
    titleLine.appendChild(title);titleLine.appendChild(percent);
    var detail=document.createElement("small");
    detail.textContent=source.available?
-    source.nodes+" entidades · "+source.edges+" enlaces aportados":
+    source.nodes+" "+itemNoun+" · "+source.edges+" "+linkLabel+":
     source.duplicateOf?"Entrada duplicada de F"+String(source.duplicateOf).padStart(2,"0")+" · sin representación separada":
-     "Sin entidades representadas todavía";
+     "Sin "+itemNoun+" representadas todavía";
    caption.appendChild(titleLine);caption.appendChild(detail);
    if(source.sourceUrl){
     var link=document.createElement("a");link.className="source-filter-link";link.href=source.sourceUrl;
@@ -265,7 +266,8 @@ function mount(opts){
   if(e.key==="Escape"&&!panel.hidden){open(false);e.stopPropagation()}
  });
  renderList();
- return {keys:keys,isFiltering:function(){return selected!==null},refresh:renderList,close:function(){open(false)}};
+ function setKeys(next,notify){selected=next==null?null:new Set(next);if(notify!==false)opts.onChange();renderList()}
+ return {keys:keys,setKeys:setKeys,isFiltering:function(){return selected!==null},refresh:renderList,close:function(){open(false)}};
 }
 /* Filtro de tipos del MAPA PRINCIPAL (3D, 2D y listado). No sustituye el filtro del esquema local. */
 var ENTITY_TYPES=Object.freeze(["Persona","Institución / organización","Empresa","País","Lugar","Fuente","Acontecimiento","Proceso / actuación","Norma / acuerdo","Declaración","Hipótesis / alegación","Tema","Colectivo","Objeto / tecnología","Otro"]);
