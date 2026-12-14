@@ -14350,5 +14350,6 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "f94-all-kings-men": ["cultura","obra_fuente: Novela recomendada; ficción vinculada interpretativamente con Huey Long. Pulitzer 1947."],
   "f94-huey-long": ["historia","contexto_historico: Político histórico de Luisiana citado como referente de la interpretación de la novela."],
   "f94-luisiana": ["sociedad","contexto_regional: Estado asociado a Huey Long."],
-  "f94-pulitzer": ["cultura","contexto_documentado: Reconocimiento mencionado: en 1947 premió All the King's Men en novela."]
+  "f94-pulitzer": ["cultura","contexto_documentado: Reconocimiento mencionado: en 1947 premió All the King's Men en novela."],
+  "f94-josh-turek": ["sociedad","actividad: Identificación contextual probable de político de Iowa citado; audio pendiente."]
 };

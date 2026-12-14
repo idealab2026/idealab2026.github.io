@@ -12017,11 +12017,11 @@
         "Barack Obama"
       ],
       "lastUpdated": "2026-12-14",
-      "qualityNotes": "368/368 segmentos auditados en cinco lotes con huella. Lectura textual completa; no equivale a verificación factual exhaustiva. Pendientes cotejo de audio y voces, identificación de «Turk», fecha primaria de publicación, exactitud de recuerdos personales, cifras, resultados electorales recientes y alegaciones contemporáneas. Juicios atribuidos, no certificados como hechos.",
+      "qualityNotes": "368/368 segmentos auditados en cinco lotes con huella. Fecha primaria de publicación confirmada: 09/12/2026. Contraste documental ampliado: foro, resultados electorales, cronología de Altman, desempleo y participación laboral. «Turk» se identifica probablemente con Josh Turek; «Bandami» con Zohran Mamdani. Quedan audio, voces, recuerdos privados y afirmaciones sin indicador inequívoco; las tesis políticas y causales siguen atribuidas, no certificadas.",
       "sourcePrimaryModule": "la-telarana/fuente-94-obama-ezra-klein.js",
-      "sourceNodesDocumented": 97,
-      "sourceRelationsDocumented": 142,
-      "documentaryChecks": 14,
+      "sourceNodesDocumented": 98,
+      "sourceRelationsDocumented": 143,
+      "documentaryChecks": 22,
       "sourceTimelineVerifiedEventsCommitted": 11,
       "timelineEventIds": [
         "study-f94-reagan-eleccion-1980",
@@ -33908,11 +33908,11 @@
           "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
           "audioVerified": false,
           "signals": {
-            "entities": 97,
-            "relations": 142,
+            "entities": 98,
+            "relations": 143,
             "biographies": 0,
             "statements": 69,
-            "independentChecks": 14,
+            "independentChecks": 22,
             "verifiedTimelineEvents": 11,
             "captionSegments": 368
           },
@@ -33952,9 +33952,9 @@
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false,
-            "unresolved": "368/368 segmentos auditados en cinco lotes con huella. Lectura textual completa; no equivale a verificación factual exhaustiva. Pendientes cotejo de audio y voces, identificación de «Turk», fecha primaria de publicación, exactitud de recuerdos personales, cifras, resultados electorales recientes y alegaciones contemporáneas. Juicios atribuidos, no certificados como hechos."
+            "unresolved": "368/368 segmentos auditados en cinco lotes con huella. Fecha primaria de publicación confirmada: 09/12/2026. Contraste documental ampliado: foro, resultados electorales, cronología de Altman, desempleo y participación laboral. «Turk» se identifica probablemente con Josh Turek; «Bandami» con Zohran Mamdani. Quedan audio, voces, recuerdos privados y afirmaciones sin indicador inequívoco; las tesis políticas y causales siguen atribuidas, no certificadas."
           },
-          "nextAction": "Lectura textual completa. Contrastar audio, identidades, fechas, resultados electorales, cifras y afirmaciones contemporáneas; QA editorial integral."
+          "nextAction": "Cotejo de audio y voces; resolver únicamente las afirmaciones todavía ambiguas o no comprobables, sin promover testimonios privados ni tesis a hechos."
         },
         "canonicalDriveReview": {
           "version": 1,
