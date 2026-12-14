@@ -363,7 +363,7 @@
         "id": "australia",
         "name": "Australia",
         "kind": "Lugar",
-        "note": "Capítulo 4 · EL DILUVIO. La expansión australiana permite examinar barreras marítimas y transformaciones ecológicas.",
+        "note": "Capítulo 4 · EL DILUVIO. La expansión australiana permite examinar barreras marítimas y transformaciones ecológicas. Contraste: Clarkson et al. (Nature, 2017) estimaron una ocupación de Madjedbebe hace unos 65.000 años; la fecha y su interpretación no fijan inequívocamente la primera llegada continental. https://www.nature.com/articles/nature22968",
         "characterRange": [
           143658,
           143706
@@ -385,7 +385,7 @@
         "id": "wrangel",
         "name": "Isla de Wrangel",
         "kind": "Isla",
-        "note": "Capítulo 4 · EL DILUVIO. El libro usa la persistencia insular tardía del mamut como contraste con su desaparición continental.",
+        "note": "Capítulo 4 · EL DILUVIO. El libro usa la persistencia insular tardía del mamut como contraste con su desaparición continental. Contraste: Dehasque et al. (Cell, 2024) reconstruyen la trayectoria genética de la población insular hasta su desaparición hace unos 4.000 años; no identifican una causa terminal inequívoca. https://pubmed.ncbi.nlm.nih.gov/38942016/",
         "characterRange": [
           152600,
           152618
@@ -396,7 +396,7 @@
         "id": "nueva-zelanda",
         "name": "Nueva Zelanda",
         "kind": "Lugar",
-        "note": "Capítulo 4 · EL DILUVIO. El caso se compara con Australia para discutir el efecto de la llegada humana.",
+        "note": "Capítulo 4 · EL DILUVIO. El caso se compara con Australia para discutir el efecto de la llegada humana. Contraste: la revisión radiocarbónica de Polinesia oriental de Wilmshurst et al. (2011) favorece una colonización reciente, con diferencias entre archipiélagos. La extinción local exige evidencia adicional. https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/",
         "characterRange": [
           152054,
           152083
@@ -1364,7 +1364,7 @@
         "id": "madagascar",
         "name": "Madagascar",
         "kind": "Isla",
-        "note": "Capítulo 4. Mención en la obra: Dispersión humana y barreras marítimas.",
+        "note": "Capítulo 4. Mención en la obra: Dispersión humana y barreras marítimas. Contraste: Hansford et al. (2018) interpretan marcas en restos antiguos como indicio de presencia humana hace más de 10.500 años; Douglass et al. (2019) advierten de la incertidumbre de las cronologías. Una visita o indicio temprano no equivale a colonización permanente. https://pmc.ncbi.nlm.nih.gov/articles/PMC6135541/ https://doi.org/10.1016/j.quascirev.2019.105878",
         "characterRange": [
           142798,
           142808
@@ -1375,7 +1375,7 @@
         "id": "hawai",
         "name": "Hawái",
         "kind": "Archipiélago",
-        "note": "Capítulo 4. Mención en la obra: Colonización de islas y barreras marítimas.",
+        "note": "Capítulo 4. Mención en la obra: Colonización de islas y barreras marítimas. Contraste: Wilmshurst et al. (2011) sitúan la expansión rápida hacia numerosas islas de Polinesia oriental entre 1190 y 1290 d. C., frente a cronologías más tempranas. No se asigna una fecha única a toda Polinesia. https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/",
         "characterRange": [
           142826,
           142831
@@ -3183,6 +3183,116 @@
         "characterRange": [
           89609,
           89620
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "buka",
+        "name": "Buka",
+        "kind": "Isla",
+        "note": "Capítulo 4 · EL DILUVIO. Ejemplo de isla alcanzada durante la expansión marítima humana por el Pacífico occidental.",
+        "characterRange": [
+          145721,
+          145725
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "manus",
+        "name": "Manus",
+        "kind": "Isla",
+        "note": "Capítulo 4 · EL DILUVIO. Ejemplo de isla separada por mar que ilustra la capacidad de dispersión humana.",
+        "characterRange": [
+          145730,
+          145735
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "apolo-11",
+        "name": "Apolo 11",
+        "kind": "Proyecto",
+        "note": "Capítulo 4 · EL DILUVIO. La misión lunar es una comparación retórica con la trascendencia de la llegada humana a Australia; no equivale a una identidad histórica entre ambos procesos.",
+        "characterRange": [
+          146313,
+          146322
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "alaska",
+        "name": "Alaska",
+        "kind": "Región",
+        "note": "Capítulo 4 · EL DILUVIO. Región de entrada en América en el relato de Harari; la ruta concreta y la cronología de dispersión siguen abiertas a revisión arqueológica.",
+        "characterRange": [
+          158617,
+          158623
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "tierra-del-fuego",
+        "name": "Tierra del Fuego",
+        "kind": "Archipiélago",
+        "note": "Capítulo 4 · EL DILUVIO. Extremo meridional de la expansión americana utilizado para ilustrar el alcance geográfico de la dispersión humana.",
+        "characterRange": [
+          162263,
+          162279
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "cuba",
+        "name": "Cuba",
+        "kind": "Isla",
+        "note": "Capítulo 4 · EL DILUVIO. Ejemplo caribeño de la persistencia tardía de fauna insular; la asociación temporal entre ocupación y extinción no prueba por sí sola el mecanismo causal.",
+        "characterRange": [
+          165405,
+          165409
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "la-espanola",
+        "name": "La Española",
+        "kind": "Isla",
+        "note": "Capítulo 4 · EL DILUVIO. Caso caribeño utilizado para comparar cronologías de desaparición de fauna insular.",
+        "characterRange": [
+          165412,
+          165423
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "galapagos",
+        "name": "Islas Galápagos",
+        "kind": "Archipiélago",
+        "note": "Capítulo 4 · EL DILUVIO. El capítulo utiliza el archipiélago para comparar aislamiento ecológico, contacto humano y conservación de fauna endémica.",
+        "characterRange": [
+          169673,
+          169682
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "eucalipto",
+        "name": "Eucalyptus",
+        "kind": "Género biológico",
+        "note": "Capítulo 4 · EL DILUVIO. Ejemplo del cambio de composición vegetal que Harari vincula a regímenes de incendios; la relación local requiere contraste paleoecológico.",
+        "characterRange": [
+          156077,
+          156087
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "tonga",
+        "name": "Tonga",
+        "kind": "Archipiélago",
+        "note": "Capítulo 4 · EL DILUVIO. Ejemplo de la secuencia de colonización insular del Pacífico; deben distinguirse las cronologías propuestas en el libro de las revisiones posteriores.",
+        "characterRange": [
+          168948,
+          168953
         ],
         "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
       }

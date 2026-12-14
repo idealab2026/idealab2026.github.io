@@ -162,3 +162,10 @@ Cambio de método: se inicia un control de relectura integral separado de las an
 - 3 hitos de contraste (62 → 65 de F84). No se repiten las publicaciones sobre Sungir y Jebel Sahaba ya registradas. Referencias: Sikora et al. (2017), Janssens et al. (2018), Dyble et al. (2019), Crevecoeur et al. (2021), Gurven (2024) y Universidad de Hamburgo (Ofnet Revisited).
 - Se reconcilia la inconsistencia de contadores cronológicos que detuvo el despliegue anterior (819 en progreso frente a 824 en el catálogo); se sincronizan todos los campos derivados de la bibliografía y el total con 827 hitos globales. Se ampliaron las dos descripciones del capítulo 2 que no cumplían el mínimo editorial. No se suprimen ni relajan pruebas.
 - Relectura editorial secuencial: 3/21 (14,29 %), pendiente de CI/despliegue. Próximo tramo: capítulo 4, «El diluvio», desde 142340. Cobertura textual histórica de F84 sin cambio. No se certifica exhaustividad absoluta.
+
+## Octava pasada: capítulo 4 «El diluvio», avance parcial (14-12-2026)
+
+- SHA-256 completo del TXT canónico comprobado: `ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed`; intervalo [142340, 171924) (29584 caracteres UTF-16), SHA-256 UTF-8 `d554cfd6fa5278580d36fbab089b7d205502b722fbc03235021152297a59bc4f`. Lectura secuencial realizada. El texto privado no se incorpora al repositorio público.
+- 10 entidades nuevas con mención localizada (284 → 294): Buka, Manus, Apolo 11, Alaska, Tierra del Fuego, Cuba, La Española, Islas Galápagos, Eucalyptus, Tonga. Clasificación temática explícita y comprobación de identificadores existentes.
+- Cinco fichas enriquecidas y dos ideas contrastadas con publicaciones científicas sobre poblamiento de Australia y Polinesia, cronología de Madagascar, causalidad regional de extinciones y genómica de mamuts de Wrangel. Las hipótesis de Harari no se convierten en hechos sin contraste independiente.
+- Pendientes: inventario residual, relaciones documentadas, nuevas ideas y enlaces, cronología contrastada y QA final. No se incrementa el porcentaje editorial: 3/21 (14,29 %). La cobertura textual histórica continúa al 100 %.

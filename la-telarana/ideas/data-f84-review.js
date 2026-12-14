@@ -3693,4 +3693,41 @@
   }
 ];
  for(const patch of chapter3Contrasts){const n=graph.nodes.find(x=>x.id===patch.id);if(!n)throw Error('F84: idea base ausente '+patch.id);if(!n.statement.includes(patch.note))n.statement+=' '+patch.note;const refs=n.documentaryReferences||[];n.documentaryReferences=[...refs,...patch.refs.filter(r=>!refs.some(x=>x.url===r.url))];}
+
+ // F84: capítulo 4, contrastes parciales; no acredita cierre editorial.
+ const chapter4Contrasts=[
+  {
+    "id": "idea-2785",
+    "note": "La evidencia de Madjedbebe, datada por Clarkson et al. (2017) en unos 65.000 años, y la revisión radiocarbónica de Polinesia oriental de Wilmshurst et al. (2011) muestran que las cronologías de poblamiento deben evaluarse región por región. Las travesías inferidas no determinan por sí solas embarcaciones ni tecnología concreta.",
+    "refs": [
+      {
+        "label": "Clarkson et al. (2017) · Nature",
+        "url": "https://www.nature.com/articles/nature22968"
+      },
+      {
+        "label": "Wilmshurst et al. (2011) · PNAS",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/"
+      }
+    ]
+  },
+  {
+    "id": "idea-2786",
+    "note": "Los análisis de Australia occidental (2017) y oriental (2020) atribuyen distinto peso a presión humana y deterioro ambiental. El genoma de los mamuts de Wrangel (2024) tampoco resuelve la causa terminal de la extinción. No es válido generalizar una causalidad única a todas las regiones.",
+    "refs": [
+      {
+        "label": "Van der Kaars et al. (2017) · Nature Communications",
+        "url": "https://www.nature.com/articles/ncomms14142"
+      },
+      {
+        "label": "Hocknull et al. (2020) · Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-020-15785-w"
+      },
+      {
+        "label": "Dehasque et al. (2024) · Cell",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38942016/"
+      }
+    ]
+  }
+];
+ for(const patch of chapter4Contrasts){const n=graph.nodes.find(x=>x.id===patch.id);if(!n)throw Error('F84: idea base ausente '+patch.id);if(!n.statement.includes(patch.note))n.statement+=' '+patch.note;const refs=n.documentaryReferences||[];n.documentaryReferences=[...refs,...patch.refs.filter(r=>!refs.some(x=>x.url===r.url))];}
 })();

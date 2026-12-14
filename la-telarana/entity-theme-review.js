@@ -13824,5 +13824,15 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "f93-ley-cheque-bebe-2007": [
     "espana",
     "documentacion_espanola: Identidad vinculada a asuntos públicos españoles."
-  ]
+  ],
+  "libro-sapiens-buka": ["historia","identidad: Referente identificado explícitamente en el capítulo 4 de F84."],
+  "libro-sapiens-manus": ["historia","identidad: Referente identificado explícitamente en el capítulo 4 de F84."],
+  "libro-sapiens-apolo-11": ["tecnologia","identidad: Referente identificado explícitamente en el capítulo 4 de F84."],
+  "libro-sapiens-alaska": ["historia","identidad: Referente identificado explícitamente en el capítulo 4 de F84."],
+  "libro-sapiens-tierra-del-fuego": ["historia","identidad: Referente identificado explícitamente en el capítulo 4 de F84."],
+  "libro-sapiens-cuba": ["historia","identidad: Referente identificado explícitamente en el capítulo 4 de F84."],
+  "libro-sapiens-la-espanola": ["historia","identidad: Referente identificado explícitamente en el capítulo 4 de F84."],
+  "libro-sapiens-galapagos": ["historia","identidad: Referente identificado explícitamente en el capítulo 4 de F84."],
+  "libro-sapiens-eucalipto": ["ciencia","identidad: Referente identificado explícitamente en el capítulo 4 de F84."],
+  "libro-sapiens-tonga": ["historia","identidad: Referente identificado explícitamente en el capítulo 4 de F84."]
 };
