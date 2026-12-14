@@ -24436,7 +24436,7 @@
       "t": "Publicación del estudio comparativo de culturas de chimpancés",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
-      "d": "La síntesis de siete estudios de largo plazo documentó 39 patrones conductuales diferenciados entre comunidades.",
+      "d": "La síntesis de siete estudios de largo plazo documentó 39 patrones conductuales diferenciados entre comunidades. El análisis comparó estudios de larga duración en distintas comunidades y separó las diferencias atribuibles a factores ecológicos conocidos.",
       "g": [
         "África"
       ],
@@ -24463,7 +24463,7 @@
       "t": "Adopción de la resolución 1970 del Consejo de Seguridad sobre Libia",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
-      "d": "El Consejo de Seguridad adoptó por unanimidad la resolución 1970 en respuesta a la situación libia.",
+      "d": "El Consejo de Seguridad adoptó por unanimidad la resolución 1970 en respuesta a la situación libia. El texto expresa la condena internacional de las violaciones de derechos humanos y adopta medidas específicas; no implica que Harari citara este documento de forma explícita.",
       "g": [
         "África"
       ],
@@ -24546,6 +24546,93 @@
         ],
         "bookSourceId": "libro-sapiens",
         "methodologicalLimits": "La publicación cuestiona la estimación de un límite cognitivo universal por este método, no la existencia de restricciones sociales."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-bonn-oberkassel-2018",
+      "y": 2018.2465753424658,
+      "t": "Publicación de la revisión arqueológica del perro de Bonn-Oberkassel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "El volumen de abril de 2018 de Journal of Archaeological Science contiene un reanálisis de los restos de perros de Bonn-Oberkassel, de hace aproximadamente 14.223 años. El estudio discute indicios compatibles con cuidado humano.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "DEU"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2018-04",
+        "datePrecision": "mes",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Janssens et al. · Journal of Archaeological Science",
+          "url": "https://doi.org/10.1016/j.jas.2018.01.004"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-perro"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se utiliza la fecha del volumen, no la fecha del enterramiento ni la de origen de la domesticación."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-agta-tiempo-2019",
+      "y": 2019.3808219178081,
+      "t": "Publicación del estudio sobre agricultura y ocio entre los agta",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "Dyble y colaboradores publicaron un estudio comparativo de la distribución del tiempo entre campamentos agta de Filipinas, donde una mayor dedicación a actividades no recolectoras se asoció con menos ocio, particularmente entre las mujeres.",
+      "g": [
+        "Asia"
+      ],
+      "p": [
+        "PHL"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2019-05-20",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Dyble et al. · Nature Human Behaviour",
+          "url": "https://www.nature.com/articles/s41562-019-0614-6"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-homo-sapiens"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Estudio contemporáneo; no es una medida directa del tiempo de trabajo en la prehistoria."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-gurven-longevidad-2024",
+      "y": 2024.8688524590164,
+      "t": "Publicación de una revisión comparativa de longevidad en poblaciones de subsistencia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · Sapiens (F84) · contraste independiente",
+      "d": "La revisión de Gurven, publicada en línea por Cambridge University Press, distingue la esperanza de vida al nacer, relativamente baja, de la duración modal de la vida adulta, cercana a siete décadas en las poblaciones de subsistencia estudiadas.",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2024-11-14",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Gurven · Cambridge University Press",
+          "url": "https://www.cambridge.org/core/books/biodemography-of-ageing-and-longevity/lifespan-and-mortality-in-huntergatherer-and-other-subsistence-populations/26D89CBBA8A66838EBC6A041246FFC24"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-homo-sapiens"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Se fecha la publicación; las poblaciones contemporáneas no representan sin sesgo a todas las sociedades paleolíticas."
       }
     }
   ]

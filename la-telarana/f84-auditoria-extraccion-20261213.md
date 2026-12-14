@@ -152,3 +152,13 @@ Cambio de método: se inicia un control de relectura integral separado de las an
 - 5 estudios cronológicos nuevos (57 → 62), con fechas documentales, diferenciando fecha del artículo y antigüedad de los hallazgos. La cronología importada se conserva. No se duplica la constitución de Peugeot ni se infiere que la mención a Tiananmén sea una referencia a 1989.
 - Contrastes: Science (1980), Nature (1999, 2012, 2016), Biology Letters (2021), documentación oficial de Naciones Unidas (2011), y arqueología de Nueva Irlanda (2011, 2023). Se mantienen abiertas la revisión factual exhaustiva y la posibilidad de omisiones posteriores.
 - Relectura editorial secuencial: 2/21 apartados (9,52 %). Próximo capítulo: 3, «Un día en la vida de Adán», desde el índice 86536. La cobertura textual histórica de F84 no cambia. Cierre editorial sujeto a validaciones y comprobación del despliegue; no supone exhaustividad absoluta.
+
+
+## Séptima pasada: relectura secuencial del capítulo 3 (14-12-2026)
+
+- Se verificó el SHA-256 completo del archivo canónico `ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed` y el intervalo [86536, 142340) de 55.804 caracteres UTF-16, huella UTF-8 del tramo `9df067a9cf2517d462f241fc8e1e2795ccc68e920072cf15aab92b1b58031f31`. Capítulo 3, «Un día en la vida de Adán y Eva».
+- 7 registros adicionales (277 → 284) con rangos canónicos y revisión temática, una relación documentada adicional (51 → 52) y cuatro fichas arqueológicas enriquecidas. Las marcas son ejemplos retóricos, no evidencia causal.
+- 7 ideas y 7 relaciones conceptuales adicionales; cinco nodos previos enriquecidos con fuentes científicas. Distinción entre hipótesis rivales de familia ancestral, sedentarización y agricultura, diversificación dietética, coevolución, teísmo e inferencia de mortalidad a partir de lesiones.
+- 3 hitos de contraste (62 → 65 de F84). No se repiten las publicaciones sobre Sungir y Jebel Sahaba ya registradas. Referencias: Sikora et al. (2017), Janssens et al. (2018), Dyble et al. (2019), Crevecoeur et al. (2021), Gurven (2024) y Universidad de Hamburgo (Ofnet Revisited).
+- Se reconcilia la inconsistencia de contadores cronológicos que detuvo el despliegue anterior (819 en progreso frente a 824 en el catálogo); se sincronizan todos los campos derivados de la bibliografía y el total con 827 hitos globales. Se ampliaron las dos descripciones del capítulo 2 que no cumplían el mínimo editorial. No se suprimen ni relajan pruebas.
+- Relectura editorial secuencial: 3/21 (14,29 %), pendiente de CI/despliegue. Próximo tramo: capítulo 4, «El diluvio», desde 142340. Cobertura textual histórica de F84 sin cambio. No se certifica exhaustividad absoluta.

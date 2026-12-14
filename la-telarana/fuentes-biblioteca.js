@@ -286,7 +286,7 @@
         "id": "perro",
         "name": "Perro doméstico",
         "kind": "Especie",
-        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. El libro sitúa su domesticación antes de la agricultura y distingue el hallazgo de la fecha exacta de origen.",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. El libro sitúa su domesticación antes de la agricultura y distingue el hallazgo de la fecha exacta de origen. Janssens et al. (2018) revisaron los restos de perro de Bonn-Oberkassel (14.223 ± 58 años), compatibles con cuidados humanos. El caso no fecha el comienzo de la domesticación. https://doi.org/10.1016/j.jas.2018.01.004",
         "characterRange": [
           103701,
           103730
@@ -319,7 +319,7 @@
         "id": "sungir",
         "name": "Sungir",
         "kind": "Yacimiento arqueológico",
-        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Sus entierros con ajuares desiguales motivan hipótesis sobre el tratamiento funerario y la posición social.",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Sus entierros con ajuares desiguales motivan hipótesis sobre el tratamiento funerario y la posición social. Sikora et al. (Science, 2017) sitúan los individuos analizados en unos 34.000 años y detectan parentesco limitado y una red reproductiva más amplia; no identifican una jerarquía hereditaria ni la condición social exacta de cada individuo. https://pubmed.ncbi.nlm.nih.gov/28982795/",
         "characterRange": [
           131753,
           131787
@@ -341,7 +341,7 @@
         "id": "jebel-sahaba",
         "name": "Jebel Sahaba",
         "kind": "Yacimiento arqueológico",
-        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Harari cita el cementerio para considerar la variación de la violencia prehistórica. Una revisión posterior detectó episodios repetidos.",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Harari cita el cementerio para considerar la variación de la violencia prehistórica. Una revisión posterior detectó episodios repetidos. Crevecoeur et al. (2021) revisaron 61 individuos y dataciones de hace 13.400–18.200 años. Su análisis favorece episodios reiterados de violencia interpersonal frente a un único acontecimiento. https://www.nature.com/articles/s41598-021-89386-y",
         "characterRange": [
           139419,
           139448
@@ -352,7 +352,7 @@
         "id": "ofnet",
         "name": "Cueva de Ofnet",
         "kind": "Yacimiento arqueológico",
-        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. El texto menciona un conjunto funerario de Baviera al comparar indicios de violencia de distintos yacimientos.",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. El texto menciona un conjunto funerario de Baviera al comparar indicios de violencia de distintos yacimientos. El proyecto Ofnet Revisited de la Universidad de Hamburgo documenta al menos 28 y 6 individuos en los dos depósitos y mantiene abierta la discusión sobre su interpretación. https://www.kulturwissenschaften.uni-hamburg.de/vfg/forschung/forschungsprojekte/ofnetrevisited.html",
         "characterRange": [
           139716,
           139749
@@ -3108,6 +3108,83 @@
           82947
         ],
         "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "rio-yangtse",
+        "name": "Río Yangtsé",
+        "kind": "Río",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Comparación ecológica con el Kalahari que ilustra el sesgo de extrapolar poblaciones actuales de ambientes marginales a hábitats preagrícolas fértiles.",
+        "characterRange": [
+          98064,
+          98075
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "adelaida",
+        "name": "Adelaida",
+        "kind": "Ciudad",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. El lugar actual sirve de referencia geográfica al describir la diversidad de estructuras de parentesco aborigen australianas; no se atribuyen esas estructuras a la ciudad moderna.",
+        "characterRange": [
+          99021,
+          99029
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "valle-danubio",
+        "name": "Valle del Danubio",
+        "kind": "Región histórica",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. El autor compara muestras de restos humanos de localidades preagrícolas; las lesiones observadas no son automáticamente tasas de mortalidad ni representan a toda la población.",
+        "characterRange": [
+          136580,
+          136597
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "baviera",
+        "name": "Baviera",
+        "kind": "Región histórica",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Región alemana en la que se localiza el conjunto de Ofnet, objeto de interpretaciones arqueológicas contrapuestas.",
+        "characterRange": [
+          137843,
+          137850
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "tora",
+        "name": "Torá",
+        "kind": "Obra",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Mención a los rollos de la Torá como ejemplo de materialización de prácticas religiosas. Se conserva la clasificación temática del registro F54.",
+        "characterRange": [
+          95440,
+          95444
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "coca-cola",
+        "name": "Coca-Cola",
+        "kind": "Marca",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Ejemplo retórico de disponibilidad contemporánea de alimentos y bebidas de alta densidad energética; no constituye prueba causal de un mecanismo genético.",
+        "characterRange": [
+          89687,
+          89696
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "ben-jerrys",
+        "name": "Ben & Jerry’s",
+        "kind": "Marca",
+        "note": "Capítulo 3 · Un día en la vida de Adán y Eva. Marca de helado utilizada como ejemplo de alimentación en un entorno de abundancia; no es una investigación sobre la empresa.",
+        "characterRange": [
+          89609,
+          89620
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
       }
     ],
     "canonicalDriveReview": {
@@ -3691,6 +3768,13 @@
         "type": "Resolución del Consejo de Seguridad",
         "source": "https://digitallibrary.un.org/record/698927",
         "note": "El Consejo de Seguridad adoptó la resolución 1970 el 26 de febrero de 2011 en respuesta a la situación en Libia."
+      },
+      {
+        "a": "ofnet",
+        "b": "baviera",
+        "type": "Localización geográfica",
+        "source": "https://www.kulturwissenschaften.uni-hamburg.de/vfg/forschung/forschungsprojekte/ofnetrevisited.html",
+        "note": "La Universidad de Hamburgo localiza Ofnet cerca de Nördlingen, Baviera. El proyecto distingue entre la interpretación de violencia colectiva y la de una práctica funeraria especial."
       }
     ]
   },

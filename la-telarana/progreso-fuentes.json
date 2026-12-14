@@ -11906,10 +11906,10 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 819,
+    "committedVerifiedEvents": 827,
     "fromReviewedSource": 126,
     "fromSourceInReview": 511,
-    "fromBibliography": 175,
+    "fromBibliography": 183,
     "publishedInPages": false,
     "eventsBySource": {
       "1": [
@@ -12740,7 +12740,15 @@
         "study-libro-sapiens-jebel-irhoud-2017",
         "study-libro-sapiens-ngandong-2019",
         "study-libro-sapiens-mata-menge-2024",
-        "study-libro-sapiens-genomas-ranis-2024"
+        "study-libro-sapiens-genomas-ranis-2024",
+        "study-libro-sapiens-seyfarth-alarmas-1980",
+        "study-libro-sapiens-whiten-cultura-chimpances-1999",
+        "study-libro-sapiens-resolucion-1970-libia-2011",
+        "study-libro-sapiens-bruniquel-2016",
+        "study-libro-sapiens-dunbar-reanalisis-2021",
+        "study-libro-sapiens-bonn-oberkassel-2018",
+        "study-libro-sapiens-agta-tiempo-2019",
+        "study-libro-sapiens-gurven-longevidad-2024"
       ],
       "pendiente-de-numero-frattini-150": [
         "study-vf150-eichmann-1960",

@@ -1907,6 +1907,237 @@
         "speaker": "Yuval Noah Harari"
       }
     ]
+  },
+  {
+    "id": "idea-f84-qa-hipotesis-comuna-antigua",
+    "title": "Hipótesis de la comuna antigua",
+    "statement": "Una escuela plantea que la crianza y las relaciones de los recolectores ancestrales se organizaban colectivamente y atribuye dificultades modernas a un desajuste con ese modelo. La evidencia de sistemas de paternidad compartida no demuestra un patrón ancestral universal ni causalidad sobre divorcio o bienestar.",
+    "kind": "tesis",
+    "domain": "Psicología y cultura",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia permite separar la diversidad etnográfica de una reconstrucción universal de la familia?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          91554,
+          91587
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-hipotesis-monogamia-eterna",
+    "title": "Hipótesis de la monogamia ancestral",
+    "statement": "Harari contrapone a la comuna antigua una escuela que considera las parejas relativamente estables y las familias nucleares rasgos fundamentales. La existencia de vínculos de pareja no excluye hogares extensos, relaciones no monógamas ni crianza cooperativa.",
+    "kind": "tesis",
+    "domain": "Psicología y cultura",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué datos arqueológicos, genéticos y comparativos distinguen estabilidad de pareja de exclusividad sexual?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          93329,
+          93347
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-sedentarismo-preagricola",
+    "title": "Sedentarismo anterior a la agricultura",
+    "statement": "La abundancia y estacionalidad de recursos, junto con su conservación, pueden permitir asentamientos relativamente duraderos sin cultivar plantas. Agricultura y sedentarización son procesos relacionados, no sinónimos.",
+    "kind": "concepto",
+    "domain": "Economía e instituciones",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencias permiten fechar y medir la permanencia de un asentamiento recolector?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          106979,
+          107025
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-diversificacion-dieta-resiliencia",
+    "title": "Diversificación alimentaria y resiliencia ante escasez",
+    "statement": "Harari argumenta que disponer de recursos alternativos puede reducir la exposición a la pérdida de un alimento. La diversidad efectiva, su disponibilidad simultánea, la movilidad y el almacenamiento condicionan esa capacidad; no garantizan nutrición ideal.",
+    "kind": "mecanismo",
+    "domain": "Economía e instituciones",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+      "exactQuote": false
+    },
+    "inquiry": "¿Cuándo una dieta diversificada reduce el riesgo de escasez frente a otras estrategias de subsistencia?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          116556,
+          116597
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-coevolucion-perro-humano",
+    "title": "Coevolución y comunicación entre perros y humanos",
+    "statement": "El autor interpreta la adaptación recíproca de humanos y perros como resultado de interacciones durante generaciones. Evidencia de cuidado y convivencia no demuestra por sí sola una trayectoria genética recíproca específica.",
+    "kind": "mecanismo",
+    "domain": "Psicología y cultura",
+    "status": "sin_contrastar",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué evidencia conductual y genética discrimina selección, aprendizaje y adaptación recíproca?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          102805,
+          102839
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-teismo",
+    "title": "Teísmo y jerarquía entre humanos y divinidades",
+    "statement": "Harari emplea teísmo como categoría comparativa de religiones centradas en dioses. Su descripción jerárquica es una caracterización del autor, no una definición exhaustiva de todas las tradiciones teístas.",
+    "kind": "concepto",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué casos religiosos no encajan en una oposición binaria entre animismo y teísmo?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          126050,
+          126059
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "idea-f84-qa-sesgo-trauma-mortalidad",
+    "title": "Lesiones óseas frente a mortalidad atribuible a violencia",
+    "statement": "El registro óseo no captura necesariamente lesiones de tejidos blandos, mortalidad indirecta ni a quienes no fueron enterrados en un cementerio. La presencia de traumatismos tampoco implica que todos fueran letales. El porcentaje de esqueletos lesionados no es directamente la tasa de muertes por violencia.",
+    "kind": "metodo",
+    "domain": "Psicología y cultura",
+    "status": "marco_analitico",
+    "origin": "fuente_primaria",
+    "source": {
+      "sourceId": "libro-sapiens",
+      "title": "Sapiens. De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "location": "Capítulo 3 · Un día en la vida de Adán y Eva",
+      "exactQuote": false
+    },
+    "inquiry": "¿Qué denominadores, diagnósticos y selección funeraria permiten aproximar una tasa de mortalidad causal?",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          135121,
+          135151
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
   }
 ];
  const edges=[
@@ -3197,6 +3428,167 @@
         "speaker": "Yuval Noah Harari"
       }
     ]
+  },
+  {
+    "id": "r-f84-qa-57",
+    "from": "idea-f84-qa-hipotesis-comuna-antigua",
+    "to": "idea-2775",
+    "kind": "precisa",
+    "note": "Distinción conceptual que precisa el mecanismo o los límites de la idea relacionada.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          91554,
+          91587
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-58",
+    "from": "idea-f84-qa-hipotesis-monogamia-eterna",
+    "to": "idea-f84-qa-hipotesis-comuna-antigua",
+    "kind": "cuestiona",
+    "note": "Tesis alternativas cuya validez debe evaluarse sin convertirlas en dicotomía exhaustiva.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          93329,
+          93347
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-59",
+    "from": "idea-f84-qa-sedentarismo-preagricola",
+    "to": "idea-f84-qa-trampa-lujo",
+    "kind": "precisa",
+    "note": "Distinción conceptual que precisa el mecanismo o los límites de la idea relacionada.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          106979,
+          107025
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-60",
+    "from": "idea-f84-qa-diversificacion-dieta-resiliencia",
+    "to": "idea-2780",
+    "kind": "precisa",
+    "note": "Distinción conceptual que precisa el mecanismo o los límites de la idea relacionada.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          116556,
+          116597
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-61",
+    "from": "idea-f84-qa-coevolucion-perro-humano",
+    "to": "idea-2778",
+    "kind": "precisa",
+    "note": "Distinción conceptual que precisa el mecanismo o los límites de la idea relacionada.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          102805,
+          102839
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-62",
+    "from": "idea-f84-qa-teismo",
+    "to": "idea-f84-qa-animismo",
+    "kind": "precisa",
+    "note": "Distinción conceptual que precisa el mecanismo o los límites de la idea relacionada.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          126050,
+          126059
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
+  },
+  {
+    "id": "r-f84-qa-63",
+    "from": "idea-f84-qa-sesgo-trauma-mortalidad",
+    "to": "idea-2784",
+    "kind": "precisa",
+    "note": "Distinción conceptual que precisa el mecanismo o los límites de la idea relacionada.",
+    "evidence": [
+      {
+        "sourceId": "libro-sapiens",
+        "anchor": "Capítulo 3 · Un día en la vida de Adán y Eva",
+        "characterRange": [
+          135121,
+          135151
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+        "readAt": "2026-12-14",
+        "role": "atribucion_textual",
+        "description": "Pasaje localizado y formulación editorial diferenciada de una comprobación empírica.",
+        "verifiedFromCanonical": true,
+        "speaker": "Yuval Noah Harari"
+      }
+    ]
   }
 ];
  const ids=new Set(graph.nodes.map(n=>n.id)),eids=new Set(graph.edges.map(e=>e.id));
@@ -3246,4 +3638,59 @@
 ];
  for(const patch of chapter2Contrasts){const n=graph.nodes.find(x=>x.id===patch.id);if(!n)throw Error('F84: idea base ausente '+patch.id);if(!n.statement.includes(patch.note))n.statement+=' '+patch.note;const refs=n.documentaryReferences||[];n.documentaryReferences=[...refs,...patch.refs.filter(r=>!refs.some(x=>x.url===r.url))];}
 
+
+ // F84: contrastes de la tercera lectura secuencial.
+ const chapter3Contrasts=[
+  {
+    "id": "idea-2780",
+    "note": "Dyble et al. (2019), estudio de asignación de tiempo entre campamentos agta, encontró menor ocio asociado a mayor participación en trabajos no recolectores, especialmente en mujeres. La asociación contemporánea no establece una diferencia universal para todas las transiciones neolíticas.",
+    "refs": [
+      {
+        "label": "Dyble et al. (2019) · Nature Human Behaviour",
+        "url": "https://www.nature.com/articles/s41562-019-0614-6"
+      }
+    ]
+  },
+  {
+    "id": "idea-2781",
+    "note": "La revisión de Gurven (2024) estima esperanza de vida al nacer de aproximadamente 30 años en las poblaciones recolectoras estudiadas, pero una duración modal de vida adulta cercana a siete décadas. Son dos estadísticos distintos, obtenidos de poblaciones contemporáneas, no medidas directas de todo el Paleolítico.",
+    "refs": [
+      {
+        "label": "Gurven (2024) · Cambridge University Press",
+        "url": "https://www.cambridge.org/core/books/biodemography-of-ageing-and-longevity/lifespan-and-mortality-in-huntergatherer-and-other-subsistence-populations/26D89CBBA8A66838EBC6A041246FFC24"
+      }
+    ]
+  },
+  {
+    "id": "idea-2783",
+    "note": "El estudio de genomas de Sungir (Sikora et al., 2017) indica parentesco limitado entre los individuos analizados. No permite identificar de manera inequívoca herencia de rango, sacrificio ni motivo de sus ajuares.",
+    "refs": [
+      {
+        "label": "Sikora et al. (2017) · Science",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28982795/"
+      }
+    ]
+  },
+  {
+    "id": "idea-2784",
+    "note": "El reanálisis de Jebel Sahaba (Crevecoeur et al., 2021) distingue lesiones curadas y no curadas y favorece episodios reiterados de violencia frente a un único episodio. No extrapola una tasa universal a todas las sociedades preagrícolas.",
+    "refs": [
+      {
+        "label": "Crevecoeur et al. (2021) · Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-021-89386-y"
+      }
+    ]
+  },
+  {
+    "id": "idea-2778",
+    "note": "El perro de Bonn-Oberkassel, revisado por Janssens et al. (2018), vivió hace unos 14.223 años y presenta indicios compatibles con cuidados humanos. No establece el comienzo ni lugar de la domesticación.",
+    "refs": [
+      {
+        "label": "Janssens et al. (2018) · Journal of Archaeological Science",
+        "url": "https://doi.org/10.1016/j.jas.2018.01.004"
+      }
+    ]
+  }
+];
+ for(const patch of chapter3Contrasts){const n=graph.nodes.find(x=>x.id===patch.id);if(!n)throw Error('F84: idea base ausente '+patch.id);if(!n.statement.includes(patch.note))n.statement+=' '+patch.note;const refs=n.documentaryReferences||[];n.documentaryReferences=[...refs,...patch.refs.filter(r=>!refs.some(x=>x.url===r.url))];}
 })();

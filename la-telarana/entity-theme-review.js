@@ -13676,5 +13676,33 @@ window.IDEA_TELARANA_THEME_REVIEW = {
  "libro-sapiens-wall-street": [
   "finanzas",
   "actividad: Identidad y función en el capítulo 2, sin convertir la mención en una afirmación independiente."
+ ],
+ "libro-sapiens-rio-yangtse": [
+  "historia",
+  "contexto_historico: Identidad y contexto de la mención del capítulo 3."
+ ],
+ "libro-sapiens-adelaida": [
+  "historia",
+  "contexto_historico: Identidad y contexto de la mención del capítulo 3."
+ ],
+ "libro-sapiens-valle-danubio": [
+  "historia",
+  "contexto_historico: Identidad y contexto de la mención del capítulo 3."
+ ],
+ "libro-sapiens-baviera": [
+  "historia",
+  "contexto_historico: Identidad y contexto de la mención del capítulo 3."
+ ],
+ "libro-sapiens-tora": [
+  "historia",
+  "contexto_historico: Identidad y contexto de la mención del capítulo 3."
+ ],
+ "libro-sapiens-coca-cola": [
+  "finanzas",
+  "actividad: Identidad y contexto de la mención del capítulo 3."
+ ],
+ "libro-sapiens-ben-jerrys": [
+  "finanzas",
+  "actividad: Identidad y contexto de la mención del capítulo 3."
  ]
 };
