@@ -24634,6 +24634,344 @@
         "bookSourceId": "libro-sapiens",
         "methodologicalLimits": "Se fecha la publicación; las poblaciones contemporáneas no representan sin sesgo a todas las sociedades paleolíticas."
       }
+    },
+    {
+      "id": "study-f93-plan-1933",
+      "y": 1933,
+      "t": "El Plan Nacional de Obras Hidráulicas plantea antecedentes del futuro trasvase Tajo-Segura",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "El Ministerio para la Transición Ecológica identifica el Plan Nacional de Obras Hidráulicas de 1933 como el antecedente planificador del acueducto Tajo-Segura. La propuesta formulada durante la Segunda República debe distinguirse del anteproyecto posterior y de la ejecución material de las obras.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1933",
+        "datePrecision": "año",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "MITECO",
+          "url": "https://www.miteco.gob.es/es/agua/temas/concesiones-y-autorizaciones/trasvase-tajo-segura.html"
+        },
+        "relatedTelarana": [
+          "f93-plan-hidraulico-1933",
+          "f93-trasvase-tajo-segura"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-anteproyecto-1967",
+      "y": 1967,
+      "t": "Anteproyecto del aprovechamiento conjunto Tajo-Segura",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "La Dirección General de Obras Hidráulicas retomó el proyecto de conexión entre ambas cuencas en el anteproyecto de aprovechamiento conjunto de los recursos hidráulicos del centro y sureste de España, de 1967. Se trata de un hito de planificación, no de la puesta en servicio.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1967",
+        "datePrecision": "año",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "MITECO",
+          "url": "https://www.miteco.gob.es/es/agua/temas/concesiones-y-autorizaciones/trasvase-tajo-segura.html"
+        },
+        "relatedTelarana": [
+          "f93-trasvase-tajo-segura"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-trasvase-1979",
+      "y": 1979,
+      "t": "Comienza la explotación del trasvase Tajo-Segura",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "La explotación del acueducto Tajo-Segura comenzó en 1979, después de la construcción de las obras. La infraestructura conduce agua previamente regulada en los embalses de Entrepeñas y Buendía hacia la cuenca del Segura, con destinos de abastecimiento y regadío. Su existencia no cuantifica por sí sola el efecto sobre la renta regional.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1979",
+        "datePrecision": "año",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "MITECO",
+          "url": "https://www.miteco.gob.es/es/agua/temas/concesiones-y-autorizaciones/trasvase-tajo-segura.html"
+        },
+        "relatedTelarana": [
+          "f93-trasvase-tajo-segura",
+          "f93-murcia"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-ryan-1981",
+      "y": 1981.0986301369862,
+      "t": "ETA asesina al ingeniero José María Ryan",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "El archivo Memoria de vida de RTVE identifica a José María Ryan Estrada como ingeniero especializado en energía térmica y nuclear, vinculado a la central de Lemóniz. Su asesinato por ETA se fecha el 6 de febrero de 1981. El acontecimiento no demuestra una explicación monocausal de las posteriores decisiones de política nuclear.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1981-02-06",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "RTVE · Memoria de vida",
+          "url": "https://www.rtve.es/memoriadevida/detalle.php?id=324"
+        },
+        "relatedTelarana": [
+          "f93-jose-maria-ryan",
+          "f93-lemoniz",
+          "cv26-eta"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-financiacion-2007",
+      "y": 2007.504109589041,
+      "t": "Ley Orgánica 8/2007 de financiación de partidos políticos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "La Ley Orgánica 8/2007, fechada el 4 de julio y publicada en el BOE del día siguiente, regula los recursos económicos y el control de las cuentas de los partidos. El régimen de financiación extranjera prohíbe las aportaciones de gobiernos y organismos públicos extranjeros; la entrevista no acredita infracciones concretas.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2007-07-04",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "BOE · LO 8/2007",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13022"
+        },
+        "relatedTelarana": [
+          "f05-lo-financiacion-partidos"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-cheque-bebe-2007",
+      "y": 2007.8712328767124,
+      "t": "Ley 35/2007 establece prestación de 2.500 euros por nacimiento o adopción",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "La Ley 35/2007, de 15 de noviembre, estableció una deducción en el IRPF o, alternativamente, una prestación no contributiva de la Seguridad Social por nacimiento o adopción, según los requisitos establecidos. El importe era de 2.500 euros por hijo, no los 3.000 euros mencionados en la entrevista.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2007-11-15",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "BOE · Ley 35/2007",
+          "url": "https://www.boe.es/eli/es/l/2007/11/15/35"
+        },
+        "relatedTelarana": [
+          "f93-ley-cheque-bebe-2007",
+          "on-jose-luis-rodriguez-zapatero"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-garona-2013",
+      "y": 2013.509589041096,
+      "t": "Cese definitivo de explotación de Santa María de Garoña",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "El 6 de julio de 2013 quedó declarado el cese definitivo de explotación de Santa María de Garoña mediante la Orden IET/1302/2013, tras no solicitar Nuclenor la renovación disponible en 2012. La Orden ETU/754/2017 recoge esta secuencia y distingue el cese de la posterior petición de renovación.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2013-07-06",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "BOE · Orden ETU/754/2017",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-9250"
+        },
+        "relatedTelarana": [
+          "f93-garona",
+          "cv26-rajoy"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-garona-2017",
+      "y": 2017.5808219178082,
+      "t": "Denegada la renovación de explotación de Santa María de Garoña",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "La Orden ETU/754/2017, de 1 de agosto y publicada en el BOE del 3 de agosto, denegó la renovación solicitada por Nuclenor en mayo de 2014 para explotar Santa María de Garoña hasta el 2 de marzo de 2031. No documenta una petición de cincuenta años adicionales ni avala una atribución personal de todas las causas del cierre.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-08-01",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "BOE · Orden ETU/754/2017",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-9250"
+        },
+        "relatedTelarana": [
+          "f93-garona",
+          "cv26-rajoy"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-orange-masmovil-2024",
+      "y": 2024.136612021858,
+      "t": "Comisión Europea autoriza condicionadamente la concentración Orange–MásMóvil",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "La Comisión Europea adoptó el 20 de febrero de 2024 la decisión M.10896, que autorizó con compromisos una empresa conjunta controlada por Orange y MásMóvil para combinar sus actividades en España. La resolución acredita la decisión regulatoria, no sus efectos posteriores sobre precios, inversión o competitividad.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2024-02-20",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "EUR-Lex · decisión M.10896",
+          "url": "https://eur-lex.europa.eu/eli/C/2024/4549/oj/eng"
+        },
+        "relatedTelarana": [
+          "f93-orange",
+          "f93-masmovil"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-draghi-2024",
+      "y": 2024.688524590164,
+      "t": "Publicación del informe Draghi sobre competitividad europea",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "El 9 de septiembre de 2024 se publicó el informe de Mario Draghi encargado por la Comisión Europea sobre el futuro de la competitividad de la Unión. Examina retos de productividad, innovación, energía, competencia internacional e inversión y formula recomendaciones. Su publicación no valida automáticamente todas las conclusiones de F93.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2024-09-09",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "Comisión Europea",
+          "url": "https://commission.europa.eu/topics/competitiveness/draghi-report_en"
+        },
+        "relatedTelarana": [
+          "f75-mario-draghi",
+          "f93-informe-draghi-2024",
+          "libro-sapiens-union-europea"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f93-trump-accounts-2025",
+      "y": 2025.504109589041,
+      "t": "Ley que establece las Trump Accounts",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F93 · contraste independiente",
+      "d": "La ley estadounidense promulgada el 4 de julio de 2025 estableció las Trump Accounts, cuentas de inversión con ventajas fiscales para menores elegibles. El programa piloto prevé una aportación federal única de 1.000 dólares para ciudadanos estadounidenses nacidos entre 2025 y 2028 con número válido de la Seguridad Social y elección del beneficio, según el IRS.",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2025-07-04",
+        "datePrecision": "dia",
+        "sourceOrder": 93,
+        "sourceTitle": "NO ESTAMOS PREPARADOS para AFRONTAR la REALIDAD - Iván Espinosa de los Monteros | Aladetres 213",
+        "sourceUrl": "https://www.youtube.com/watch?v=231fdeXwCus",
+        "confirmedBy": {
+          "label": "IRS · fecha de promulgación y condiciones del programa",
+          "url": "https://www.irs.gov/newsroom/taxpayers-can-now-view-and-submit-trump-account-elections-in-their-irs-individual-account"
+        },
+        "relatedTelarana": [
+          "f93-trump-accounts",
+          "on-donald-trump"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
     }
   ]
 }

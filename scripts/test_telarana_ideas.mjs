@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 const home = fs.readFileSync("la-telarana/index.html","utf8");
 const ideas = fs.readFileSync("la-telarana/ideas/index.html","utf8");
-const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8");
+const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8");
 const pages = fs.readFileSync(".github/workflows/pages.yml","utf8");
 
 assert(home.includes('id="telarana-redes"'),"Selector principal ausente");
@@ -271,3 +271,6 @@ console.log("OK: seis geometrías 3D del grafo de ideas, filtro, cámara y semá
  assert(Number(p.svg.attrs.height)>1200,"El lienzo debe crecer con todos los vecinos");
  console.log("OK: esquema inferior de ideas, primer grado completo, selección de relaciones, filtro local y altura automática");
 }
+
+assert(graph.nodes.some(n=>n.id==='idea-f93-ahorro'&&n.evidence.some(e=>e.sourceId==='F93')),'Falta contraste del ahorro F93');
+assert.equal(graph.sourceProgress.F93.batches.at(-1).end,711,'Cobertura F93 incompleta');
