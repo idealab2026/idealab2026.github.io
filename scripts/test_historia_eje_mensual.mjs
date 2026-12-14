@@ -24,13 +24,13 @@ const code=sliceBetween("var periods=[","/* Geographic links")+
  sliceBetween("var MONTH_START_YEAR=2010","function geoFold(str)")+
  sliceBetween("function withinPeriodWidth(p,year){","function eraAt(year){")+
  sliceBetween("function grouped(items,c){","function niceStep(n){")+
- sliceBetween("function updateAnnualHeader(){","function render(){");
+ sliceBetween("function rulerYearStep(","function render(){");
 const ctx=vm.createContext({Map,Set,Math,Number});
 vm.runInContext(code,ctx,{filename:"month-geometry.js"});
 const close=(actual,expected,label)=>assert.ok(Math.abs(actual-expected)<1e-5,
  label+": expected "+expected+", got "+actual);
 
-for(const zoom of [.125,.25,.5,1,2,4,8]){
+for(const zoom of Array.from({length:19},(_,i)=>Math.pow(2,-6+i/2))){
  ctx.zoom=zoom;
  close(ctx.axisX(2009)-ctx.axisX(2008),96*zoom,"Old annual width");
  close(ctx.axisX(2010)-ctx.axisX(2009),96*zoom,"Transition to January 2010");
@@ -127,4 +127,29 @@ for(const [level,monthlyStride,annualStride] of [
  close(ctx.yearAt(ctx.axisX(target)),target,"Center year after zoom "+level);
 }
 
-console.log("OK: 2010 monthly axis, 12 months/year, year/pixel inverse, grid and grouped Actualidad");
+// Extended horizontal zoom: sparse, readable ruler without changing date geometry.
+assert.match(html,/<input id="zoom-range"[^>]*min="-6"[^>]*max="3"[^>]*step="0.5"/);
+assert.equal(ctx.MIN_ZOOM,1/64);
+assert.equal(ctx.MAX_ZOOM,8);
+for(const level of [1/64,1/32,1/16,Math.pow(2,-2.5)]){
+ ctx.zoom=level;
+ ctx.yearWindowKey="";
+ const v={scrollLeft:ctx.axisX(-2100)-800,clientWidth:1600};
+ ctx.$=id=>id==="viewport"?v:null;
+ ctx.updateAnnualHeader();
+ const years=ctx.yearAxisLayer.children.filter(el=>el.className.includes("year-tick"));
+ assert.ok(years.length>2,"Overview must retain visible years at "+level);
+ for(let i=1;i<years.length;i++){
+  const gap=parseFloat(years[i].style.left)-parseFloat(years[i-1].style.left);
+  assert.ok(gap>=88-1e-5,"Historic labels overlap at "+level);
+ }
+ close(ctx.yearAt(v.scrollLeft+v.clientWidth/2),-2100,"Overview center");
+ close(ctx.yearAt(v.scrollLeft+v.clientWidth)-ctx.yearAt(v.scrollLeft),1600/(96*level),"Visible years");
+}
+ctx.zoom=1/64;
+ctx.yearWindowKey="";
+ctx.$=id=>id==="viewport"?{scrollLeft:ctx.axisX(1990)-200,clientWidth:1600}:null;
+ctx.updateAnnualHeader();
+assert.ok(ctx.yearAxisLayer.children.some(el=>el.className.includes("monthly-year-tick")),"Modern years retained at maximum compression");
+assert.ok(!ctx.yearAxisLayer.children.some(el=>el.className.includes("month-tick")),"Suppress crowded month labels at maximum compression");
+console.log("OK: 2010 monthly axis, 19 zoom levels, readable overview ticks, inverse coordinates, grid and grouped Actualidad");
