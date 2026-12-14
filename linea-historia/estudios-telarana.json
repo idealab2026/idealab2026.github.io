@@ -22005,7 +22005,15 @@
           "libro-libertad-igualdad-estados-unidos"
         ],
         "bookSourceId": "libro-libertad-igualdad",
-        "methodologicalLimits": "La fecha corresponde a la aprobación de la ley. El calendario de inicio de cada programa se documenta por separado."
+        "methodologicalLimits": "La fecha corresponde a la aprobación de la ley. El calendario de inicio de cada programa se documenta por separado.",
+        "relatedSources": [
+          {
+            "sourceOrder": 94,
+            "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+            "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+            "relationship": "Referencia textual de contexto; no duplicar hito."
+          }
+        ]
       }
     },
     {
@@ -22033,7 +22041,15 @@
           "libro-libertad-igualdad-estados-unidos"
         ],
         "bookSourceId": "libro-libertad-igualdad",
-        "methodologicalLimits": "El hito fecha la aprobación de la ley. Sus disposiciones entraron en vigor con calendarios distintos."
+        "methodologicalLimits": "El hito fecha la aprobación de la ley. Sus disposiciones entraron en vigor con calendarios distintos.",
+        "relatedSources": [
+          {
+            "sourceOrder": 94,
+            "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+            "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+            "relationship": "Referencia textual de contexto; no duplicar hito."
+          }
+        ]
       }
     },
     {
@@ -22284,7 +22300,15 @@
           "libro-libertad-igualdad-acuerdo-paris"
         ],
         "bookSourceId": "libro-libertad-igualdad",
-        "methodologicalLimits": "El hito identifica la entrada en vigor del tratado. Los resultados de las contribuciones nacionales se examinan por separado."
+        "methodologicalLimits": "El hito identifica la entrada en vigor del tratado. Los resultados de las contribuciones nacionales se examinan por separado.",
+        "relatedSources": [
+          {
+            "sourceOrder": 94,
+            "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+            "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+            "relationship": "Referencia textual de contexto; no duplicar hito."
+          }
+        ]
       }
     },
     {
@@ -24971,6 +24995,100 @@
           "on-donald-trump"
         ],
         "methodologicalLimits": "Hito documental de contexto; no acredita automáticamente las opiniones de F93."
+      }
+    },
+    {
+      "id": "study-f94-reagan-eleccion-1980",
+      "y": 1980,
+      "t": "Elección de Ronald Reagan como presidente de Estados Unidos",
+      "c": "Acontecimientos",
+      "d": "Ronald Reagan ganó las elecciones presidenciales de 1980 frente a Jimmy Carter; los resultados del Colegio Electoral fueron 489 frente a 49 votos. La interpretación cultural de Obama sobre los años ochenta es independiente de este hecho.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1980",
+        "datePrecision": "año",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "National Archives · resultados del Colegio Electoral",
+          "url": "https://www.archives.gov/electoral-college/1980"
+        },
+        "relatedTelarana": [
+          "sf1821-ronald-reagan",
+          "f21-obama"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no valida las interpretaciones de la entrevista."
+      }
+    },
+    {
+      "id": "study-f94-recovery-act-2009",
+      "y": 2009.1287671232876,
+      "t": "Promulgación de la American Recovery and Reinvestment Act",
+      "c": "Acontecimientos",
+      "d": "El 17 de febrero de 2009 se promulgó la Ley Pública 111-5, que asignó recursos para empleo, infraestructura, energía y estabilización fiscal. Se concilia con el hito histórico existente del estímulo económico estadounidense.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2009-02-17",
+        "datePrecision": "dia",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "GovInfo · Public Law 111-5",
+          "url": "https://www.govinfo.gov/app/details/PLAW-111publ5"
+        },
+        "relatedTelarana": [
+          "f94-recovery-act",
+          "f21-obama"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no valida las interpretaciones de la entrevista."
+      }
+    },
+    {
+      "id": "study-f94-paris-adopcion-2015",
+      "y": 2015.945205479452,
+      "t": "Adopción del Acuerdo de París",
+      "c": "Acontecimientos",
+      "d": "El 12 de diciembre de 2015 se adoptó el Acuerdo de París en la COP21. Es distinto de su entrada en vigor en 2016. La intervención específica de Musk que recuerda Obama no está contrastada.",
+      "s": "Investigación IDEA LAB · F94 · contraste independiente",
+      "g": [
+        "Europa",
+        "Mundial"
+      ],
+      "p": [
+        "FRA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2015-12-12",
+        "datePrecision": "dia",
+        "sourceOrder": 94,
+        "sourceTitle": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+        "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+        "confirmedBy": {
+          "label": "UNFCCC · The Paris Agreement",
+          "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad-acuerdo-paris",
+          "f21-obama"
+        ],
+        "methodologicalLimits": "Hito documental de contexto; no valida las interpretaciones de la entrevista."
       }
     }
   ]

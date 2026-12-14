@@ -5,8 +5,8 @@
   "total": 85,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 78,
-    "notStarted": 4,
+    "inReview": 79,
+    "notStarted": 3,
     "pending": 82,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -12000,15 +12000,80 @@
           "result": "Transcripción automática íntegra recuperada; lectura analítica, voces, nombres, cifras y afirmaciones pendientes de revisar."
         }
       }
+    },
+    {
+      "order": 94,
+      "videoId": "yIUOejRifIQ",
+      "title": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
+      "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Ezra Klein",
+        "Barack Obama"
+      ],
+      "lastUpdated": "2026-12-14",
+      "qualityNotes": "205/368 segmentos auditados en dos lotes. Cotejo de audio, fecha exacta de publicación, nombres de transcripción automática, cifras y afirmaciones actuales pendientes. No se acredita la veracidad de las opiniones ni se deduce cobertura por duración del vídeo.",
+      "sourcePrimaryModule": "la-telarana/fuente-94-obama-ezra-klein.js",
+      "sourceNodesDocumented": 47,
+      "sourceRelationsDocumented": 63,
+      "documentaryChecks": 4,
+      "sourceTimelineVerifiedEventsCommitted": 3,
+      "timelineEventIds": [
+        "study-f94-reagan-eleccion-1980",
+        "study-f94-recovery-act-2009",
+        "study-f94-paris-adopcion-2015"
+      ],
+      "crossSourceTimelineReferences": [
+        "study-libro-libertad-igualdad-aprobacion-affordable-care-act",
+        "study-libro-libertad-igualdad-ley-creacion-medicare-medicaid",
+        "study-libro-libertad-igualdad-paris-entrada-vigor-2016"
+      ],
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "0fbaa516964c4d42337fef1a6f58ef2d23292fdd92304e9bdc7b428eab5ea5e9",
+        "unit": "caption_segments",
+        "totalUnits": 368,
+        "readbackVerified": true,
+        "lastRead": "2026-12-14",
+        "batches": [
+          {
+            "start": 0,
+            "end": 105,
+            "sha256": "c86c773df5a248f39342c4e79e3d1f13d92f059ee5d7b155ab3a7382e48437e6",
+            "startSec": 0,
+            "endSec": 1681,
+            "readAt": "2026-12-14",
+            "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
+            "findings": "Elecciones, organización territorial, confianza institucional, comunicación pública, desigualdad, capacidad del Estado, agenda de abundancia y cambio cultural."
+          },
+          {
+            "start": 105,
+            "end": 205,
+            "sha256": "48dbea4cf4a84b0ffe08fa04bc125e39e5a333119f56822a6f1e51760c01a8bb",
+            "startSec": 1698,
+            "endSec": 3291,
+            "readAt": "2026-12-14",
+            "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
+            "findings": "Regulación de la IA, incentivos y alineación, rivalidad y cooperación con China, pesos abiertos, ACA, Medicare y sostenibilidad fiscal."
+          }
+        ]
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 838,
+    "committedVerifiedEvents": 841,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 522,
+    "fromSourceInReview": 525,
     "fromBibliography": 183,
     "publishedInPages": false,
     "eventsBySource": {
@@ -12796,6 +12861,11 @@
         "study-f93-draghi-2024",
         "study-f93-trump-accounts-2025"
       ],
+      "94": [
+        "study-f94-reagan-eleccion-1980",
+        "study-f94-recovery-act-2009",
+        "study-f94-paris-adopcion-2015"
+      ],
       "libro-sapiens": [
         "study-libro-sapiens-genoma-neandertal",
         "study-libro-sapiens-genoma-denisova",
@@ -13044,19 +13114,7 @@
     "expandedNotebookEntryTotal": 67
   },
   "originalCatalogTotal": 33,
-  "pendingSources": [
-    {
-      "order": 94,
-      "videoId": "yIUOejRifIQ",
-      "title": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show",
-      "sourceUrl": "https://www.youtube.com/watch?v=yIUOejRifIQ",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": false,
-      "transcriptDocHasFullText": false,
-      "lastUpdated": "2026-12-14"
-    }
-  ],
+  "pendingSources": [],
   "inventory": {
     "identifiedOn": "2026-11-09",
     "source": "Inventario exportado desde NotebookLM, respaldado por CSV local en Descargas del Mac",
@@ -33774,35 +33832,103 @@
         "videoId": "yIUOejRifIQ",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "episodeDurationSeconds": 5959,
-        "fullTranscriptAvailable": false,
+        "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
-          "docTranscriptionCreated": false,
-          "transcriptContentImported": false,
+          "initiated": true,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-14",
-          "driveReadbackVerified": false
+          "driveReadbackVerified": true,
+          "transcriptCharactersReadBack": 75138,
+          "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
+          "timecodedTranscriptSegments": 368,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "0fbaa516964c4d42337fef1a6f58ef2d23292fdd92304e9bdc7b428eab5ea5e9",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_transcripcion",
-          "readyForDeepReview": false,
+          "percent": 56,
+          "state": "auditoria_canonica_parcial",
+          "readyForDeepReview": true,
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 47,
+            "relations": 63,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0
+            "statements": 33,
+            "independentChecks": 4,
+            "verifiedTimelineEvents": 3,
+            "captionSegments": 368
           },
-          "nextAction": "Recuperar la transcripción original completa, almacenarla en Drive institucional y verificar su lectura antes de analizar."
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "0fbaa516964c4d42337fef1a6f58ef2d23292fdd92304e9bdc7b428eab5ea5e9",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 368,
+            "reviewedRanges": [
+              [
+                0,
+                105
+              ],
+              [
+                105,
+                205
+              ]
+            ],
+            "reviewedSegments": 205,
+            "textCoverage": 55.71,
+            "lastReviewed": "2026-12-14",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 205,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "205/368 segmentos auditados en dos lotes. Cotejo de audio, fecha exacta de publicación, nombres de transcripción automática, cifras y afirmaciones actuales pendientes. No se acredita la veracidad de las opiniones ni se deduce cobertura por duración del vídeo."
+          },
+          "nextAction": "Continuar desde el segmento 205 (00:55:07); cotejar audio, nombres, cifras y hechos pendientes."
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "0fbaa516964c4d42337fef1a6f58ef2d23292fdd92304e9bdc7b428eab5ea5e9",
+          "unit": "caption_segments",
+          "totalUnits": 368,
+          "readbackVerified": true,
+          "lastRead": "2026-12-14",
+          "batches": [
+            {
+              "start": 0,
+              "end": 105,
+              "sha256": "c86c773df5a248f39342c4e79e3d1f13d92f059ee5d7b155ab3a7382e48437e6",
+              "startSec": 0,
+              "endSec": 1681,
+              "readAt": "2026-12-14",
+              "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
+              "findings": "Elecciones, organización territorial, confianza institucional, comunicación pública, desigualdad, capacidad del Estado, agenda de abundancia y cambio cultural."
+            },
+            {
+              "start": 105,
+              "end": 205,
+              "sha256": "48dbea4cf4a84b0ffe08fa04bc125e39e5a333119f56822a6f1e51760c01a8bb",
+              "startSec": 1698,
+              "endSec": 3291,
+              "readAt": "2026-12-14",
+              "method": "Lectura secuencial directa del Doc canónico; SHA-256 de líneas de segmentos unidas con LF sin salto final; sin cotejo del audio.",
+              "findings": "Regulación de la IA, incentivos y alineación, rivalidad y cooperación con China, pesos abiertos, ACA, Medicare y sostenibilidad fiscal."
+            }
+          ]
         }
       }
     ]

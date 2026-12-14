@@ -103,6 +103,8 @@ function validStudy(d){
 // Estos estudios documentan sucesos ya presentes en el archivo histórico.
 // Se enriquece la ficha original y se conserva su categoría e identidad.
 var studyCanonicalIds={
+ "study-f94-recovery-act-2009":"a-22-4",
+ "study-f94-paris-adopcion-2015":"a-28-23",
  "study-f39-descubrimiento-tumba-tutankamon-1922":"h-SH103",
  "study-f30-invasion-2022":"a-35-4",
  "study-f14-11s-2001":"a-14-17",

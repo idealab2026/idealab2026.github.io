@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 const home = fs.readFileSync("la-telarana/index.html","utf8");
 const ideas = fs.readFileSync("la-telarana/ideas/index.html","utf8");
-const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f83-review.js","utf8");
+const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f94-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f83-review.js","utf8");
 const pages = fs.readFileSync(".github/workflows/pages.yml","utf8");
 assert(home.includes('<th scope="col">Infografía</th>')&&ideas.includes('<th scope="col">Infografía</th>'));
 assert(home.includes('src="./source-infographics.js?')&&ideas.includes('src="../source-infographics.js?'));
@@ -343,3 +343,7 @@ console.log("OK: seis geometrías 3D del grafo de ideas, filtro, cámara y semá
 
 assert(graph.nodes.some(n=>n.id==='idea-f93-ahorro'&&n.evidence.some(e=>e.sourceId==='F93')),'Falta contraste del ahorro F93');
 assert.equal(graph.sourceProgress.F93.batches.at(-1).end,711,'Cobertura F93 incompleta');
+
+assert(ideas.includes('src="./data-f94-review.js'),"Falta módulo conceptual F94");
+assert(graph.sourceProgress.F94.readbackVerified&&graph.sourceProgress.F94.totalUnits===368&&graph.sourceProgress.F94.batches.at(-1).end>=205);
+assert(graph.nodes.some(n=>n.id==="idea-f94-alineacion-economica"&&n.evidence.some(e=>e.sourceId==="F94")));
