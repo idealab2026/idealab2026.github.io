@@ -47,7 +47,7 @@
         "name": "Señor Morrel",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Naviero del Pharaon, empleador de Dantès; favorece su promoción. Capítulo 2 · El padre y el hijo · Su invitación a comer y su protección son discutidas en ausencia. Caderousse recomienda adularlo; Dantès confía en su criterio y espera conseguir el cargo sin hacerlo. Capítulo 5 · El banquete de compromiso · Apoya el ascenso, intenta interceder por Edmond y autoriza a Danglars a supervisar provisionalmente el barco. Capítulo 7 · El interrogatorio · Intercede por Edmond; Villefort interpreta suspicazmente una expresión colectiva.",
+        "note": "Capítulo 1 · Naviero del Pharaon, empleador de Dantès; favorece su promoción. Capítulo 2 · El padre y el hijo · Su invitación a comer y su protección son discutidas en ausencia. Caderousse recomienda adularlo; Dantès confía en su criterio y espera conseguir el cargo sin hacerlo. Capítulo 5 · El banquete de compromiso · Apoya el ascenso, intenta interceder por Edmond y autoriza a Danglars a supervisar provisionalmente el barco. Capítulo 7 · El interrogatorio · Intercede por Edmond; Villefort interpreta suspicazmente una expresión colectiva. Capítulo 9 · La noche de compromiso · Busca apoyos; el rumor de filiación bonapartista de Edmond desalienta a sus contactos. Capítulo 13 · Los Cien Días · Intercede repetidamente por Edmond, reserva su empleo, confía en la solicitud y cubre los gastos de su padre al morir.",
         "characterRange": [
           3000,
           3500
@@ -81,6 +81,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Intercede por Edmond; Villefort interpreta suspicazmente una expresión colectiva."
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              173500,
+              174800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Busca apoyos; el rumor de filiación bonapartista de Edmond desalienta a sus contactos."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              228374,
+              246334
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Intercede repetidamente por Edmond, reserva su empleo, confía en la solicitud y cubre los gastos de su padre al morir."
           }
         ]
       },
@@ -89,7 +107,7 @@
         "name": "Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère. Capítulo 4 · Complot · Objeto de una acusación política que combina datos del viaje y conjeturas. Capítulo 5 · El banquete de compromiso · Celebra el compromiso y es detenido sin conocer el motivo. Confía en corregir el error. Capítulo 7 · El interrogatorio · Declara tener diecinueve años, carecer de opinión política y actuar por obediencia; dice desconocer el contenido de la carta. Capítulo 8 · El castillo de If · Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico.",
+        "note": "Capítulo 1 · Segundo del Pharaon; asume el mando al morir Leclère. Todavía no es capitán titular. Capítulo 2 · El padre y el hijo · Regresa a casa; se entera de que su padre pagó 140 de los 200 francos que le había dejado, entrega sus ahorros al anciano y rechaza la idea de adular al patrón para ascender. Capítulo 3 · Los catalanes · Se reúne con Mercédès, intenta saludar cordialmente a Fernand y descubre su hostilidad. Invita a los tres hombres a la boda que anuncia; rechaza que lo llamen capitán antes de ser nombrado y explica su futuro viaje a París por una comisión de Leclère. Capítulo 4 · Complot · Objeto de una acusación política que combina datos del viaje y conjeturas. Capítulo 5 · El banquete de compromiso · Celebra el compromiso y es detenido sin conocer el motivo. Confía en corregir el error. Capítulo 7 · El interrogatorio · Declara tener diecinueve años, carecer de opinión política y actuar por obediencia; dice desconocer el contenido de la carta. Capítulo 8 · El castillo de If · Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico. Capítulo 13 · Los Cien Días · Permanece encarcelado sin conocer las alternancias de régimen; no se ejecuta la liberación que espera Morrel.",
         "characterRange": [
           3000,
           6100
@@ -150,6 +168,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Descubre el encierro, sufre angustia, pide contacto con el gobernador y Mercédès y termina en un calabozo inferior; sin diagnóstico clínico."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              231000,
+              242174
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Permanece encarcelado sin conocer las alternancias de régimen; no se ejecuta la liberación que espera Morrel."
           }
         ]
       },
@@ -158,7 +185,7 @@
         "name": "Danglars",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución. Capítulo 4 · Complot · Redacta la denuncia política, disimula sus intereses y la presenta como broma; observa que Fernand recupera el papel. Capítulo 5 · El banquete de compromiso · Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional.",
+        "note": "Capítulo 1 · Sobrecargo del Pharaon. El narrador lo describe como hostil a Dantès; critica su mando y demora en Elba. Capítulo 2 · El padre y el hijo · Espera a Caderousse para conocer las expectativas y vida privada de Dantès. Expresa su intención de impedir su ascenso; propone aguardar nuevas noticias en la Reserva. Capítulo 3 · Los catalanes · Observa las reacciones de Fernand y Caderousse, finge compasión y tantea sus motivaciones adversas. Al conocer la comisión de París vincula el dato con la carta de Leclère y concibe una idea aún no descrita. No se anticipa la ejecución. Capítulo 4 · Complot · Redacta la denuncia política, disimula sus intereses y la presenta como broma; observa que Fernand recupera el papel. Capítulo 5 · El banquete de compromiso · Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional. Capítulo 9 · La noche de compromiso · Se alegra de haber neutralizado a un rival y conservar su empleo, según el narrador. Capítulo 13 · Los Cien Días · Atribuye la coincidencia de su denuncia a la Providencia; teme represalias y parte hacia Madrid.",
         "characterRange": [
           5600,
           9000
@@ -201,6 +228,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Aparenta ignorancia, disuade a Caderousse y obtiene el mando provisional."
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              174850,
+              175650
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se alegra de haber neutralizado a un rival y conservar su empleo, según el narrador."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              241000,
+              242900
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Atribuye la coincidencia de su denuncia a la Providencia; teme represalias y parte hacia Madrid."
           }
         ]
       },
@@ -251,7 +296,7 @@
         "name": "Padre de Edmond Dantès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo. Capítulo 2 · El padre y el hijo · El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos. Capítulo 5 · El banquete de compromiso · Suplica al comisario y comparte el dolor con Mercédès. Capítulo 8 · El castillo de If · Edmond teme perder noticias de sus familiares.",
+        "note": "Capítulo 1 · Padre del protagonista; Dantès lo considera orgulloso y pobre. Sin nombre propio en este capítulo. Capítulo 2 · El padre y el hijo · El reencuentro revela su debilidad y escasez. Pagó la deuda del hijo por temor a perjudicar su posición profesional; subsistió tres meses con 60 francos y procura ocultar la necesidad a sus vecinos. Capítulo 5 · El banquete de compromiso · Suplica al comisario y comparte el dolor con Mercédès. Capítulo 8 · El castillo de If · Edmond teme perder noticias de sus familiares. Capítulo 9 · La noche de compromiso · Sufre dolor e inquietud ante la desaparición de su hijo. Capítulo 13 · Los Cien Días · Pierde la esperanza y muere en brazos de Mercédès, según el narrador.",
         "characterRange": [
           13300,
           15300
@@ -285,6 +330,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond teme perder noticias de sus familiares."
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              175300,
+              176260
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Sufre dolor e inquietud ante la desaparición de su hijo."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              245000,
+              246334
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Pierde la esperanza y muere en brazos de Mercédès, según el narrador."
           }
         ]
       },
@@ -293,7 +356,7 @@
         "name": "Mercédès",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond. Capítulo 4 · Complot · Su rechazo a la violencia condiciona a Fernand; no participa en el complot. Capítulo 5 · El banquete de compromiso · La alegría se transforma en angustia; vuelve al barrio con Fernand. Capítulo 8 · El castillo de If · Edmond cree distinguir la luz de su vivienda; no se confirma su presencia.",
+        "note": "Capítulo 1 · Prometida de Dantès, en el barrio de los Catalans; Morrel dice que preguntó por el barco. Capítulo 2 · El padre y el hijo · Según Caderousse, recibe atención de pretendientes y suele ir acompañada de un joven al que llama primo. El cortejo y una eventual infidelidad no se acreditan; Dantès confía en ella. Capítulo 3 · Los catalanes · Huérfana de escasos medios, comparte parentesco paterno con Fernand. Rechaza de forma explícita su propuesta, distingue costumbre de ley y afirma su compromiso con Edmond. Ofrece amistad, no matrimonio. Anuncia que abandonaría su casa si allí hubiera un enemigo de Edmond. Capítulo 4 · Complot · Su rechazo a la violencia condiciona a Fernand; no participa en el complot. Capítulo 5 · El banquete de compromiso · La alegría se transforma en angustia; vuelve al barrio con Fernand. Capítulo 8 · El castillo de If · Edmond cree distinguir la luz de su vivienda; no se confirma su presencia. Capítulo 9 · La noche de compromiso · Solicita noticias del detenido y sufre tras la negativa; vuelve acompañada por Fernand. Capítulo 13 · Los Cien Días · Expresa gratitud amistosa hacia Fernand, permanece sola y atiende al padre de Edmond hasta su muerte; la religión actúa como freno moral en el relato.",
         "characterRange": [
           14100,
           14900
@@ -345,6 +408,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond cree distinguir la luz de su vivienda; no se confirma su presencia."
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              167800,
+              173800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Solicita noticias del detenido y sufre tras la negativa; vuelve acompañada por Fernand."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              243300,
+              246334
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Expresa gratitud amistosa hacia Fernand, permanece sola y atiende al padre de Edmond hasta su muerte; la religión actúa como freno moral en el relato."
           }
         ]
       },
@@ -550,7 +631,7 @@
         "name": "Napoleón Bonaparte",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Figura histórica real incorporada al diálogo ficticio. Dantès afirma haber hablado con él en Elba; no es evidencia biográfica. Capítulo 6 · El sustituto del procurador del rey · Referente central del conflicto político; comparaciones atribuidas a quienes las expresan.",
+        "note": "Capítulo 1 · Figura histórica real incorporada al diálogo ficticio. Dantès afirma haber hablado con él en Elba; no es evidencia biográfica. Capítulo 6 · El sustituto del procurador del rey · Referente central del conflicto político; comparaciones atribuidas a quienes las expresan. Capítulo 10 · El pequeño gabinete de las Tuileries · Los personajes discuten sus actividades, salud y posibles planes; sus afirmaciones no se verifican por la novela. Capítulo 12 · El padre y el hijo · Noirtier pronostica el apoyo regional y el retorno al poder; su discurso expresa una perspectiva política. Capítulo 13 · Los Cien Días · Su retorno y caída enmarcan la ficción; no se deducen hechos particulares de los personajes del marco histórico.",
         "characterRange": [
           9603,
           10725
@@ -566,6 +647,33 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Referente central del conflicto político; comparaciones atribuidas a quienes las expresan."
+          },
+          {
+            "chapter": 10,
+            "characterRange": [
+              181600,
+              194900
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Los personajes discuten sus actividades, salud y posibles planes; sus afirmaciones no se verifican por la novela."
+          },
+          {
+            "chapter": 12,
+            "characterRange": [
+              218000,
+              225967
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Noirtier pronostica el apoyo regional y el retorno al poder; su discurso expresa una perspectiva política."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              226074,
+              242174
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Su retorno y caída enmarcan la ficción; no se deducen hechos particulares de los personajes del marco histórico."
           }
         ]
       },
@@ -611,13 +719,24 @@
         "name": "Legión de Honor",
         "kind": "Institución",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Distinción francesa real; la cruz de Leclère es un objeto narrativo. Nota editorial sobre su origen.",
+        "note": "Capítulo 1 · Distinción francesa real; la cruz de Leclère es un objeto narrativo. Nota editorial sobre su origen. Capítulo 11 · El ogro de Córcega · Aparece tanto en la descripción policial del visitante como en la recompensa a Villefort.",
         "characterRange": [
           4500,
           4800
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 11,
+            "characterRange": [
+              205500,
+              209200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Aparece tanto en la descripción policial del visitante como en la recompensa a Villefort."
+          }
+        ]
       },
       {
         "id": "marsella",
@@ -828,7 +947,7 @@
         "name": "Isla de Elba",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Escenario real de una etapa narrativa; el exilio histórico no convierte en hechos los sucesos inventados. Capítulo 6 · El sustituto del procurador del rey · La proximidad de Napoleón se presenta como riesgo político.",
+        "note": "Capítulo 1 · Escenario real de una etapa narrativa; el exilio histórico no convierte en hechos los sucesos inventados. Capítulo 6 · El sustituto del procurador del rey · La proximidad de Napoleón se presenta como riesgo político. Capítulo 10 · El pequeño gabinete de las Tuileries · Es el foco de informes policiales y de las advertencias sobre el posible regreso de Napoleón. Capítulo 11 · El ogro de Córcega · El diálogo sitúa la salida de Napoleón el 28 de febrero; dato histórico por contrastar.",
         "characterRange": [
           7300,
           9600
@@ -844,6 +963,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "La proximidad de Napoleón se presenta como riesgo político."
+          },
+          {
+            "chapter": 10,
+            "characterRange": [
+              181600,
+              194000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Es el foco de informes policiales y de las advertencias sobre el posible regreso de Napoleón."
+          },
+          {
+            "chapter": 11,
+            "characterRange": [
+              196300,
+              197733
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El diálogo sitúa la salida de Napoleón el 28 de febrero; dato histórico por contrastar."
           }
         ]
       },
@@ -1027,26 +1164,48 @@
         "name": "Batalla de Waterloo (18 junio 1815)",
         "kind": "Acontecimiento",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Acontecimiento histórico mencionado en nota editorial; no forma parte de la acción.",
+        "note": "Capítulo 1 · Acontecimiento histórico mencionado en nota editorial; no forma parte de la acción. Capítulo 13 · Los Cien Días · El narrador lo usa como punto de inflexión y la nota aporta fecha, contexto y contendientes por contrastar.",
         "characterRange": [
           10650,
           11200
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 13,
+            "characterRange": [
+              240000,
+              243900
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El narrador lo usa como punto de inflexión y la nota aporta fecha, contexto y contendientes por contrastar."
+          }
+        ]
       },
       {
         "id": "cien-dias",
         "name": "Cien Días",
         "kind": "Acontecimiento",
         "subtitle": "Referente citado en F83 · capítulo 1",
-        "note": "Capítulo 1 · Periodo histórico citado en nota editorial, distinto de la acción ficticia.",
+        "note": "Capítulo 1 · Periodo histórico citado en nota editorial, distinto de la acción ficticia. Capítulo 13 · Los Cien Días · La nota editorial ofrece una delimitación cronológica, que no se incorpora automáticamente a la línea histórica.",
         "characterRange": [
           10650,
           11200
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 13,
+            "characterRange": [
+              226074,
+              228374
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La nota editorial ofrece una delimitación cronológica, que no se incorpora automáticamente a la línea histórica."
+          }
+        ]
       },
       {
         "id": "frioul",
@@ -1066,7 +1225,7 @@
         "name": "Caderousse",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila. Capítulo 3 · Los catalanes · Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia. Capítulo 4 · Complot · Objeta que la acusación es una infamia; la embriaguez debilita su intervención. Capítulo 5 · El banquete de compromiso · Recuerda el complot, quiere revelarlo y es disuadido por temor a parecer cómplice.",
+        "note": "Capítulo 2 · El padre y el hijo · Sastre y vecino de los Dantès; prestó dinero a Edmond y cobró al padre. Visita a ambos y después informa a Danglars. En este capítulo no se da su nombre de pila. Capítulo 3 · Los catalanes · Participa en la conversación con Fernand y Danglars; se burla del rechazo amoroso y del ascenso esperado de Edmond. El narrador describe su embriaguez y envidia. Capítulo 4 · Complot · Objeta que la acusación es una infamia; la embriaguez debilita su intervención. Capítulo 5 · El banquete de compromiso · Recuerda el complot, quiere revelarlo y es disuadido por temor a parecer cómplice. Capítulo 9 · La noche de compromiso · Trata de ahogar la inquietud mediante el alcohol, sin interceder por Edmond. Capítulo 13 · Los Cien Días · Es llamado a filas y destinado a la costa.",
         "characterRange": [
           22450,
           24750
@@ -1100,6 +1259,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Recuerda el complot, quiere revelarlo y es disuadido por temor a parecer cómplice."
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              174100,
+              175150
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Trata de ahogar la inquietud mediante el alcohol, sin interceder por Edmond."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              245000,
+              246334
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Es llamado a filas y destinado a la costa."
           }
         ]
       },
@@ -1108,7 +1285,7 @@
         "name": "Fernand",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo. Capítulo 4 · Complot · Admite su odio, quiere separar a los novios y recoge el documento. No se afirma todavía el envío. Capítulo 5 · El banquete de compromiso · Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente.",
+        "note": "Capítulo 2 · El padre y el hijo · Joven catalán mencionado por Caderousse como acompañante de Mercédès. El supuesto cortejo es una inferencia de Caderousse, no un hecho establecido. Identidad nominal pendiente del siguiente capítulo. Capítulo 3 · Los catalanes · Se identifica por su nombre de pila al primo que Caderousse había mencionado en el capítulo 2. Pescador, sujeto a obligaciones militares, enamorado de Mercédès; ella le declara afecto fraternal y rechaza casarse con él. Su apellido no se da todavía. No se crea un segundo nodo. Capítulo 4 · Complot · Admite su odio, quiere separar a los novios y recoge el documento. No se afirma todavía el envío. Capítulo 5 · El banquete de compromiso · Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente. Capítulo 9 · La noche de compromiso · Acompaña a Mercédès, que continúa absorta en Edmond. Capítulo 13 · Los Cien Días · Aprovecha la ausencia de Edmond, interpreta la gratitud de Mercédès como esperanza amorosa y es movilizado.",
         "characterRange": [
           31530,
           31980
@@ -1142,6 +1319,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Asiste inquieto y desaparece durante el arresto; su envío del papel aún no se muestra directamente."
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              172600,
+              173800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Acompaña a Mercédès, que continúa absorta en Edmond."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              242100,
+              245100
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Aprovecha la ausencia de Edmond, interpreta la gratitud de Mercédès como esperanza amorosa y es movilizado."
           }
         ],
         "aliases": [
@@ -1589,7 +1784,7 @@
         "name": "Procurador del rey de Marsella (novela)",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 4 · Complot · Autoridad judicial destinataria; distinta del sustituto Villefort, no identificada por nombre. Capítulo 6 · El sustituto del procurador del rey · Ausente cuando su secretario abre la denuncia.",
+        "note": "Capítulo 4 · Complot · Autoridad judicial destinataria; distinta del sustituto Villefort, no identificada por nombre. Capítulo 6 · El sustituto del procurador del rey · Ausente cuando su secretario abre la denuncia. Capítulo 13 · Los Cien Días · El titular es destituido por sospecha de tibieza bonapartista, en la ficción.",
         "characterRange": [
           63517,
           64694
@@ -1605,6 +1800,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Ausente cuando su secretario abre la denuncia."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              227700,
+              229000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El titular es destituido por sospecha de tibieza bonapartista, en la ficción."
           }
         ]
       },
@@ -1879,7 +2083,7 @@
         "name": "Gérard de Villefort",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 5 · El banquete de compromiso · Sustituto del procurador realista al que Morrel intenta acudir. Capítulo 6 · El sustituto del procurador del rey · Prometido de Renée, ligado a aristocracia realista; proclama severidad, reconoce ambición y concibe el proceso como combate. Recibe noticia de la denuncia. Capítulo 7 · El interrogatorio · Identificado por nombre completo. Tiene 29 años según narrador; simpatiza inicialmente con Edmond pero cambia al descubrir carta para su padre, teme por su carrera, destruye el documento y exige silencio. Capítulo 8 · El castillo de If · La promesa previa contradice el encierro que experimenta Edmond.",
+        "note": "Capítulo 5 · El banquete de compromiso · Sustituto del procurador realista al que Morrel intenta acudir. Capítulo 6 · El sustituto del procurador del rey · Prometido de Renée, ligado a aristocracia realista; proclama severidad, reconoce ambición y concibe el proceso como combate. Recibe noticia de la denuncia. Capítulo 7 · El interrogatorio · Identificado por nombre completo. Tiene 29 años según narrador; simpatiza inicialmente con Edmond pero cambia al descubrir carta para su padre, teme por su carrera, destruye el documento y exige silencio. Capítulo 8 · El castillo de If · La promesa previa contradice el encierro que experimenta Edmond. Capítulo 9 · La noche de compromiso · Rechaza informar a Mercédès, experimenta remordimiento ante el daño a un inocente y opta por proseguir su viaje. Capítulo 10 · El pequeño gabinete de las Tuileries · Revela a Blacas solo parte de lo que sabe y presenta al rey una versión que omite el papel de su padre y la carta quemada. Capítulo 11 · El ogro de Córcega · Modera sus méritos para conservar al ministro como aliado, se preocupa por la investigación y recibe una condecoración. Capítulo 12 · El padre y el hijo · Reconoce ante su padre haber quemado la carta; lo alerta de la investigación y oculta sus pertenencias tras la visita. Capítulo 13 · Los Cien Días · Sobrevive a la alternancia, aplaza su boda, retiene la solicitud, preserva el secreto y obtiene el cargo en Toulouse tras la Restauración.",
         "characterRange": [
           88919,
           90087
@@ -1913,6 +2117,51 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "La promesa previa contradice el encierro que experimenta Edmond."
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              168000,
+              172500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Rechaza informar a Mercédès, experimenta remordimiento ante el daño a un inocente y opta por proseguir su viaje."
+          },
+          {
+            "chapter": 10,
+            "characterRange": [
+              179500,
+              195433
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Revela a Blacas solo parte de lo que sabe y presenta al rey una versión que omite el papel de su padre y la carta quemada."
+          },
+          {
+            "chapter": 11,
+            "characterRange": [
+              200000,
+              212167
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Modera sus méritos para conservar al ministro como aliado, se preocupa por la investigación y recibe una condecoración."
+          },
+          {
+            "chapter": 12,
+            "characterRange": [
+              212167,
+              226074
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Reconoce ante su padre haber quemado la carta; lo alerta de la investigación y oculta sus pertenencias tras la visita."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              226074,
+              242174
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Sobrevive a la alternancia, aplaza su boda, retiene la solicitud, preserva el secreto y obtiene el cargo en Toulouse tras la Restauración."
           }
         ],
         "aliases": [
@@ -2048,7 +2297,7 @@
         "name": "Palacio y jardines de las Tullerías",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 5",
-        "note": "Capítulo 5 · El banquete de compromiso · Referente citado en comparación y luego en relatos cortesanos. Capítulo 6 · El sustituto del procurador del rey · Salvieux sitúa allí su supuesta conversación cortesana.",
+        "note": "Capítulo 5 · El banquete de compromiso · Referente citado en comparación y luego en relatos cortesanos. Capítulo 6 · El sustituto del procurador del rey · Salvieux sitúa allí su supuesta conversación cortesana. Capítulo 10 · El pequeño gabinete de las Tuileries · El gabinete oval es escenario del diálogo narrativo con el rey.",
         "characterRange": [
           70781,
           71947
@@ -2064,6 +2313,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Salvieux sitúa allí su supuesta conversación cortesana."
+          },
+          {
+            "chapter": 10,
+            "characterRange": [
+              176260,
+              177400
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El gabinete oval es escenario del diálogo narrativo con el rey."
           }
         ]
       },
@@ -2150,13 +2408,24 @@
         "name": "Marqués de Saint-Méran",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Noble realista, padre de Renée y esposo de la marquesa; respalda el matrimonio y carrera de Villefort.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Noble realista, padre de Renée y esposo de la marquesa; respalda el matrimonio y carrera de Villefort. Capítulo 9 · La noche de compromiso · Ordena vender sus títulos y facilita una recomendación para Villefort.",
         "characterRange": [
           96117,
           97296
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 9,
+            "characterRange": [
+              164700,
+              167650
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Ordena vender sus títulos y facilita una recomendación para Villefort."
+          }
+        ]
       },
       {
         "id": "marquesa-saint-meran",
@@ -2176,7 +2445,7 @@
         "name": "Renée de Saint-Méran",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Prometida de Villefort e hija de los marqueses; pide indulgencia y distingue acusado de culpable. Capítulo 7 · El interrogatorio · La boda común y su petición suscitan simpatía inicial; el narrador menciona dote y expectativas familiares.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Prometida de Villefort e hija de los marqueses; pide indulgencia y distingue acusado de culpable. Capítulo 7 · El interrogatorio · La boda común y su petición suscitan simpatía inicial; el narrador menciona dote y expectativas familiares. Capítulo 9 · La noche de compromiso · Concentra su preocupación en la marcha de su prometido y no vuelve a pedir clemencia. Capítulo 13 · Los Cien Días · El matrimonio se aplaza y termina celebrándose tras la instalación en Toulouse.",
         "characterRange": [
           98848,
           100022
@@ -2192,6 +2461,24 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "La boda común y su petición suscitan simpatía inicial; el narrador menciona dote y expectativas familiares."
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              172200,
+              173000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Concentra su preocupación en la marcha de su prometido y no vuelve a pedir clemencia."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              229000,
+              242174
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El matrimonio se aplaza y termina celebrándose tras la instalación en Toulouse."
           }
         ]
       },
@@ -2200,7 +2487,7 @@
         "name": "Noirtier",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Padre de Villefort; antiguo girondino y senador según la conversación. Capítulo 7 · El interrogatorio · Destinatario de la carta y padre de Villefort; el contenido de la misiva no se revela. Capítulo 8 · El castillo de If · Recuerda la exigencia de no revelar el nombre.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Padre de Villefort; antiguo girondino y senador según la conversación. Capítulo 7 · El interrogatorio · Destinatario de la carta y padre de Villefort; el contenido de la misiva no se revela. Capítulo 8 · El castillo de If · Recuerda la exigencia de no revelar el nombre. Capítulo 10 · El pequeño gabinete de las Tuileries · El rey reconoce su filiación política y juzga que su hijo ambicioso sacrificaría incluso a su padre. Capítulo 11 · El ogro de Córcega · El visitante que coincide con la descripción policial resulta ser su padre, sin resolver la muerte del general. Capítulo 12 · El padre y el hijo · Se identifica, declara ser vicepresidente del club, ofrece su versión de la muerte de Quesnel y defiende pronósticos opuestos a los del régimen. Capítulo 13 · Los Cien Días · El narrador afirma que devuelve a Villefort la protección recibida y evita su destitución bajo Napoleón. Identificación narrativa del visitante investigado: coincide con la descripción y el diálogo posterior; no demuestra autoría en la muerte de Quesnel.",
         "characterRange": [
           101785,
           102956
@@ -2225,6 +2512,42 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Recuerda la exigencia de no revelar el nombre."
+          },
+          {
+            "chapter": 10,
+            "characterRange": [
+              188900,
+              190000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El rey reconoce su filiación política y juzga que su hijo ambicioso sacrificaría incluso a su padre."
+          },
+          {
+            "chapter": 11,
+            "characterRange": [
+              210000,
+              212167
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El visitante que coincide con la descripción policial resulta ser su padre, sin resolver la muerte del general."
+          },
+          {
+            "chapter": 12,
+            "characterRange": [
+              212167,
+              226074
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se identifica, declara ser vicepresidente del club, ofrece su versión de la muerte de Quesnel y defiende pronósticos opuestos a los del régimen."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              226300,
+              228374
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El narrador afirma que devuelve a Villefort la protección recibida y evita su destitución bajo Napoleón."
           }
         ]
       },
@@ -2233,13 +2556,33 @@
         "name": "Conde de Salvieux",
         "kind": "Personaje ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Amigo del marqués y chambelán del conde de Artois, según narrador.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Amigo del marqués y chambelán del conde de Artois, según narrador. Capítulo 9 · La noche de compromiso · Se recurre a él para conseguir acceso al rey. Capítulo 10 · El pequeño gabinete de las Tuileries · El rey lo reconoce como chambelán de su hermano y su recomendación permite acceder a la audiencia.",
         "characterRange": [
           104356,
           105523
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "fiction"
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 9,
+            "characterRange": [
+              166100,
+              167450
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se recurre a él para conseguir acceso al rey."
+          },
+          {
+            "chapter": 10,
+            "characterRange": [
+              187700,
+              189400
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El rey lo reconoce como chambelán de su hermano y su recomendación permite acceder a la audiencia."
+          }
+        ]
       },
       {
         "id": "hija-salvieux",
@@ -2428,13 +2771,42 @@
         "name": "Luis XVIII de Francia",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 6",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Monarca real celebrado por invitados; palabras atribuidas sobre Villefort son ficción.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Monarca real celebrado por invitados; palabras atribuidas sobre Villefort son ficción. Capítulo 10 · El pequeño gabinete de las Tuileries · Es representado desestimando las advertencias de Blacas, anotando a Horacio y después interrogando a Villefort. Capítulo 11 · El ogro de Córcega · Pasa de incredulidad a alarma; reprocha el fallo informativo y recompensa a Villefort. Capítulo 13 · Los Cien Días · Su retorno al trono enmarca los cambios profesionales de Villefort en la novela.",
         "characterRange": [
           96099,
           97263
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 10,
+            "characterRange": [
+              176260,
+              195433
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Es representado desestimando las advertencias de Blacas, anotando a Horacio y después interrogando a Villefort."
+          },
+          {
+            "chapter": 11,
+            "characterRange": [
+              196300,
+              209800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Pasa de incredulidad a alarma; reprocha el fallo informativo y recompensa a Villefort."
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              226074,
+              242174
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Su retorno al trono enmarca los cambios profesionales de Villefort en la novela."
+          }
+        ]
       },
       {
         "id": "luis-xiv",
@@ -2506,13 +2878,24 @@
         "name": "Maximilien Robespierre",
         "kind": "Persona",
         "subtitle": "Referente citado en F83 · capítulo 6",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Figura histórica comparada con Napoleón por Villefort.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Figura histórica comparada con Napoleón por Villefort. Capítulo 12 · El padre y el hijo · Noirtier dice haber huido de sus perseguidores en el pasado narrativo.",
         "characterRange": [
           99669,
           100839
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 12,
+            "characterRange": [
+              213500,
+              214467
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Noirtier dice haber huido de sus perseguidores en el pasado narrativo."
+          }
+        ]
       },
       {
         "id": "plaza-luis-xv",
@@ -2805,7 +3188,7 @@
         "name": "Carta de Elba dirigida a Noirtier",
         "kind": "Documento ficticio",
         "subtitle": "Ficción · El conde de Montecristo",
-        "note": "Capítulo 7 · El interrogatorio · Distinta de la denuncia anónima. Dantès afirma recibirla de Bertrand y desconocer su contenido; Villefort la destruye. Capítulo 8 · El castillo de If · Edmond interpreta su destrucción como garantía de libertad.",
+        "note": "Capítulo 7 · El interrogatorio · Distinta de la denuncia anónima. Dantès afirma recibirla de Bertrand y desconocer su contenido; Villefort la destruye. Capítulo 8 · El castillo de If · Edmond interpreta su destrucción como garantía de libertad. Capítulo 12 · El padre y el hijo · Villefort confiesa haberla interceptado y quemado, y Noirtier vincula el hecho al interés profesional de su hijo.",
         "characterRange": [
           133948,
           135115
@@ -2821,6 +3204,15 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Edmond interpreta su destrucción como garantía de libertad."
+          },
+          {
+            "chapter": 12,
+            "characterRange": [
+              214400,
+              216400
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Villefort confiesa haberla interceptado y quemado, y Noirtier vincula el hecho al interés profesional de su hijo."
           }
         ]
       },
@@ -2907,13 +3299,24 @@
         "name": "Calle de Coq-Héron (París)",
         "kind": "Lugar",
         "subtitle": "Referente citado en F83 · capítulo 7",
-        "note": "Capítulo 7 · El interrogatorio · Destino de correspondencia narrativa, no domicilio histórico acreditado.",
+        "note": "Capítulo 7 · El interrogatorio · Destino de correspondencia narrativa, no domicilio histórico acreditado. Capítulo 11 · El ogro de Córcega · Lugar donde, según Dandré, se pierde el rastro del individuo buscado.",
         "characterRange": [
           133967,
           135135
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 11,
+            "characterRange": [
+              205500,
+              207200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Lugar donde, según Dandré, se pierde el rastro del individuo buscado."
+          }
+        ]
       },
       {
         "id": "carcel-marsella",
@@ -3154,13 +3557,24 @@
         "name": "Toscana",
         "kind": "Región",
         "subtitle": "Referente citado en F83 · capítulo 8",
-        "note": "Capítulo 8 · El castillo de If · Comparación lingüística del narrador, no viaje.",
+        "note": "Capítulo 8 · El castillo de If · Comparación lingüística del narrador, no viaje. Capítulo 10 · El pequeño gabinete de las Tuileries · Se menciona como destino hipotético de desembarco, no confirmado.",
         "characterRange": [
           158257,
           159422
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
-        "ontology": "real_reference"
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 10,
+            "characterRange": [
+              192300,
+              195433
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se menciona como destino hipotético de desembarco, no confirmado."
+          }
+        ]
       },
       {
         "id": "castilla",
@@ -3174,6 +3588,1136 @@
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
         "ontology": "real_reference"
+      },
+      {
+        "id": "orden-venta-saint-meran",
+        "name": "Orden de venta de títulos del Estado del marqués de Saint-Méran",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Villefort aconseja liquidar la posición; el marqués declara una fortuna de 600–700 mil francos en títulos y escribe a su banquero. La ejecución no se narra.",
+        "characterRange": [
+          164600,
+          166000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "banquero-saint-meran",
+        "name": "Banquero corresponsal del marqués de Saint-Méran (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Destinatario de la orden de venta; no se indica su nombre.",
+        "characterRange": [
+          165200,
+          166000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "carta-salvieux",
+        "name": "Carta de recomendación de Salvieux para Villefort",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Facilita una audiencia evitando el conducto del guardasellos; después se entrega.",
+        "characterRange": [
+          165900,
+          167400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "viaje-villefort-paris",
+        "name": "Viaje de Villefort a París para informar al rey",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Pretende ser el primero en informar al rey y obtener el mérito de la noticia.",
+        "characterRange": [
+          166300,
+          167850
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "guardasellos",
+        "name": "Guardasellos del rey (cargo en la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Villefort evita su intermediación por temor a compartir el mérito; no se identifica al titular.",
+        "characterRange": [
+          166100,
+          167300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "encuentro-mercedes-villefort",
+        "name": "Petición de Mercédès a Villefort sobre el destino de Edmond",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Mercédès pide información; Villefort lo califica de criminal y se niega a responder.",
+        "characterRange": [
+          167800,
+          169500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "virgilio",
+        "name": "Virgilio (poeta latino)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 9",
+        "note": "Capítulo 9 · La noche de compromiso · Comparación literaria con una flecha dolorosa; nota editorial remite a la Eneida.",
+        "characterRange": [
+          169200,
+          171050
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "eneida",
+        "name": "Eneida",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 9",
+        "note": "Capítulo 9 · La noche de compromiso · Obra aludida mediante una comparación literaria y una nota de la edición.",
+        "characterRange": [
+          169200,
+          171050
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "hoffmann",
+        "name": "E. T. A. Hoffmann",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 9",
+        "note": "Capítulo 9 · La noche de compromiso · Alusión a sus espectros literarios; la nota enumera sus actividades artísticas.",
+        "characterRange": [
+          174700,
+          176260
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "calle-loge",
+        "name": "Calle de la Loge (Marsella, referencia de F83)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 9",
+        "note": "Capítulo 9 · La noche de compromiso · Escenario citado al reunirse Mercédès y Fernand.",
+        "characterRange": [
+          172400,
+          173450
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "aix",
+        "name": "Aix (destino del camino citado en F83)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 9",
+        "note": "Capítulo 9 · La noche de compromiso · Camino seguido por la posta de Villefort, según el relato.",
+        "characterRange": [
+          175300,
+          176000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "duque-blacas",
+        "name": "Duque de Blacas (Pierre Louis Jean Casimir de Blacas)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Cortesano real representado advirtiendo sobre la situación política; la nota aporta datos biográficos no contrastados aquí. Capítulo 11 · El ogro de Córcega · Distingue la ceguera de la traición y evita convertir la crisis en triunfo personal.",
+        "characterRange": [
+          177900,
+          180000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 11,
+            "characterRange": [
+              195433,
+              204600
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Distingue la ceguera de la traición y evita convertir la crisis en triunfo personal."
+          }
+        ]
+      },
+      {
+        "id": "baron-dandre",
+        "name": "Antoine-Balthazar-Joseph d'André",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Ministro de policía histórico representado como confiado en informes; diálogo ficcional. Capítulo 11 · El ogro de Córcega · Reconoce la confirmación tardía del desembarco y comunica avances en la investigación de Quesnel; Villefort evita humillarlo.",
+        "characterRange": [
+          180600,
+          182400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 11,
+            "characterRange": [
+              196300,
+              210300
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Reconoce la confirmación tardía del desembarco y comunica avances en la investigación de Quesnel; Villefort evita humillarlo."
+          }
+        ]
+      },
+      {
+        "id": "horacio",
+        "name": "Horacio (Quinto Horacio Flaco)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Poeta citado mediante el libro anotado por el rey y las notas de la edición.",
+        "characterRange": [
+          176700,
+          177900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gryphius",
+        "name": "Sébastien Gryphius",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Impresor de una edición de Horacio según nota editorial, datos por contrastar.",
+        "characterRange": [
+          176700,
+          177900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "odas-horacio",
+        "name": "Odas de Horacio",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Referencia de varias citas latinas; la nota 39 presenta una atribución discordante.",
+        "characterRange": [
+          179500,
+          181300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "eglogas-virgilio",
+        "name": "Églogas de Virgilio",
+        "kind": "Obra",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · La nota 28 atribuye una expresión a la décima égloga.",
+        "characterRange": [
+          178700,
+          180000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "luis-felipe",
+        "name": "Luis Felipe I de Francia",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Mencionado retrospectivamente como usuario del gabinete de las Tullerías.",
+        "characterRange": [
+          176260,
+          177100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "languedoc",
+        "name": "Languedoc",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Región para la cual Blacas pide información política.",
+        "characterRange": [
+          177900,
+          179000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "provenza",
+        "name": "Provenza",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Región citada al solicitar información política.",
+        "characterRange": [
+          177900,
+          179000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "dauphine",
+        "name": "Delfinado (Dauphiné)",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Región citada por Blacas.",
+        "characterRange": [
+          177900,
+          179000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "porto-longone",
+        "name": "Porto Longone (topónimo histórico de Elba)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Lugar mencionado en el informe atribuido al ministro.",
+        "characterRange": [
+          182000,
+          183200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "plutarco",
+        "name": "Plutarco (historiador y biógrafo griego)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Alusión clásica a la vida de Escipión; nota editorial.",
+        "characterRange": [
+          183300,
+          185460
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "escipion-africano",
+        "name": "Escipión el Africano",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Referente clásico del argumento de Luis XVIII.",
+        "characterRange": [
+          183300,
+          185460
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "marengo",
+        "name": "Batalla de Marengo",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Batalla evocada como comparación; la nota editorial aporta contexto.",
+        "characterRange": [
+          183300,
+          185460
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "austerlitz",
+        "name": "Batalla de Austerlitz",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Batalla evocada como comparación; la nota editorial aporta contexto.",
+        "characterRange": [
+          183300,
+          185460
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "grognards",
+        "name": "Grognards (veteranos napoleónicos)",
+        "kind": "Organización",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Denominación de veteranos del ejército de Napoleón; no implica organización formal.",
+        "characterRange": [
+          185460,
+          187600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "breze",
+        "name": "Maestro de ceremonias de Brézé (referente sin identificación completa)",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Personaje de corte citado por apellido; identificación histórica por contrastar.",
+        "characterRange": [
+          189700,
+          190800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "calle-saint-jacques",
+        "name": "Calle de Saint-Jacques (París)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Lugar de reuniones bonapartistas mencionado por el rey en la ficción. Capítulo 11 · El ogro de Córcega · Lugar de reunión que se vincula narrativamente a Quesnel.",
+        "characterRange": [
+          192300,
+          193600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference",
+        "chapterReferences": [
+          {
+            "chapter": 11,
+            "characterRange": [
+              204500,
+              207200
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Lugar de reunión que se vincula narrativamente a Quesnel."
+          }
+        ]
+      },
+      {
+        "id": "piombino",
+        "name": "Piombino",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 10",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Mencionada en una hipótesis de respuesta ante un desembarco.",
+        "characterRange": [
+          194500,
+          195433
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "informe-dandre",
+        "name": "Informe policial sobre Napoleón en Elba (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Dandré informa de señales supuestamente tranquilizadoras; el rey fecha el parte el 20 de febrero.",
+        "characterRange": [
+          180500,
+          187200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "audiencia-villefort",
+        "name": "Audiencia de Villefort con Luis XVIII (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Villefort accede por recomendación y comunica una versión interesada de la amenaza.",
+        "characterRange": [
+          188100,
+          195433
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "golfe-juan",
+        "name": "Golfo Juan (Golfe-Juan)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 11",
+        "note": "Capítulo 11 · El ogro de Córcega · Lugar de desembarco atribuido a Napoleón en el diálogo.",
+        "characterRange": [
+          196400,
+          197733
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "antibes",
+        "name": "Antibes",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 11",
+        "note": "Capítulo 11 · El ogro de Córcega · Ciudad de referencia geográfica del anuncio.",
+        "characterRange": [
+          196400,
+          197733
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "gap",
+        "name": "Gap (Francia)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 11",
+        "note": "Capítulo 11 · El ogro de Córcega · Ciudad mencionada en el itinerario atribuido al emperador.",
+        "characterRange": [
+          197700,
+          198900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "sisteron",
+        "name": "Sisteron",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 11",
+        "note": "Capítulo 11 · El ogro de Córcega · Ciudad mencionada en el itinerario atribuido al emperador.",
+        "characterRange": [
+          197700,
+          198900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "luis-xvi",
+        "name": "Luis XVI de Francia",
+        "kind": "Persona",
+        "subtitle": "Referente citado en F83 · capítulo 11",
+        "note": "Capítulo 11 · El ogro de Córcega · Luis XVIII evoca a su hermano y el cadalso en la escena narrativa.",
+        "characterRange": [
+          200000,
+          201200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ministerio-policia",
+        "name": "Ministerio de Policía de la Restauración francesa",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 11",
+        "note": "Capítulo 11 · El ogro de Córcega · Institución representada como responsable de vigilancia; recursos y cifras son declaraciones ficcionales.",
+        "characterRange": [
+          198500,
+          202500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ministerio-guerra",
+        "name": "Ministerio de la Guerra francés (referencia histórica)",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 11",
+        "note": "Capítulo 11 · El ogro de Córcega · El rey decide derivar la respuesta al ministerio.",
+        "characterRange": [
+          203400,
+          204600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "orden-monte-carmelo",
+        "name": "Orden de Nuestra Señora del Monte Carmelo y San Lázaro",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 11",
+        "note": "Capítulo 11 · El ogro de Córcega · Orden citada entre las condecoraciones que porta el rey en la novela.",
+        "characterRange": [
+          207800,
+          209200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "tournon",
+        "name": "Calle de Tournon (París)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 11",
+        "note": "Capítulo 11 · El ogro de Córcega · Ubicación narrativa del alojamiento de Villefort.",
+        "characterRange": [
+          207200,
+          208500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "hotel-madrid",
+        "name": "Hotel de Madrid en París (alojamiento en la novela)",
+        "kind": "Lugar ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Villefort declara hospedarse en este hotel, sin acreditar su historia real.",
+        "characterRange": [
+          207200,
+          208500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "general-quesnel",
+        "name": "General Quesnel (personaje de la novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · General hallado muerto; la posible relación con un referente histórico no está contrastada. No fusionar por nombre. Capítulo 12 · El padre y el hijo · Noirtier afirma que el club lo invitó y que salió libre. Villefort sostiene que murió asesinado; las versiones no resuelven la causa.",
+        "characterRange": [
+          204500,
+          207100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 12,
+            "characterRange": [
+              213700,
+              218500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Noirtier afirma que el club lo invitó y que salió libre. Villefort sostiene que murió asesinado; las versiones no resuelven la causa."
+          }
+        ]
+      },
+      {
+        "id": "muerte-quesnel",
+        "name": "Muerte del general Quesnel (investigación narrativa)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Dandré informa de una muerte inicialmente considerada suicidio y luego posible homicidio; la hipótesis no acredita autoría. Capítulo 12 · El padre y el hijo · Villefort menciona el hallazgo en el Sena y Noirtier cuestiona las pruebas; la responsabilidad sigue sin acreditarse.",
+        "characterRange": [
+          204500,
+          207200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 12,
+            "characterRange": [
+              213700,
+              218500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Villefort menciona el hallazgo en el Sena y Noirtier cuestiona las pruebas; la responsabilidad sigue sin acreditarse."
+          }
+        ]
+      },
+      {
+        "id": "criado-quesnel",
+        "name": "Ayuda de cámara del general Quesnel (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Testigo que aporta una descripción del visitante y recuerda parcialmente la dirección.",
+        "characterRange": [
+          204900,
+          206300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "club-saint-jacques",
+        "name": "Club bonapartista de la calle de Saint-Jacques (novela)",
+        "kind": "Organización ficticia",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Organización a la que se atribuye una reunión relacionada con Quesnel. Capítulo 12 · El padre y el hijo · Noirtier afirma ser vicepresidente y describe una reunión con Quesnel en el número 53.",
+        "characterRange": [
+          204500,
+          207200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 12,
+            "characterRange": [
+              213000,
+              218500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Noirtier afirma ser vicepresidente y describe una reunión con Quesnel en el número 53."
+          }
+        ]
+      },
+      {
+        "id": "cruz-villefort",
+        "name": "Cruz de oficial de la Legión de Honor entregada a Villefort (novela)",
+        "kind": "Objeto ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Luis XVIII entrega su propia cruz como premio al aviso, en la ficción.",
+        "characterRange": [
+          207800,
+          209200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "germain",
+        "name": "Germain (criado de Villefort)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Anuncia la llegada de un visitante que resulta ser Noirtier. Capítulo 12 · El padre y el hijo · Noirtier sospecha que escucha detrás de la puerta.",
+        "characterRange": [
+          210000,
+          212167
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction",
+        "chapterReferences": [
+          {
+            "chapter": 12,
+            "characterRange": [
+              212167,
+              213000
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Noirtier sospecha que escucha detrás de la puerta."
+          }
+        ]
+      },
+      {
+        "id": "despacho-desembarco",
+        "name": "Despacho telegráfico del desembarco (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Comunicación que Dandré presenta como confirmación del desembarco y que carece de datos sobre fuerzas.",
+        "characterRange": [
+          196300,
+          199800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "montana-francesa",
+        "name": "La Montaña (facción revolucionaria francesa)",
+        "kind": "Organización",
+        "subtitle": "Referente citado en F83 · capítulo 12",
+        "note": "Capítulo 12 · El padre y el hijo · Noirtier dice haber sido proscrito por esta facción, en su relato personal ficticio.",
+        "characterRange": [
+          213500,
+          214467
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "landes-burdeos",
+        "name": "Landas de Burdeos (referencia geográfica)",
+        "kind": "Región",
+        "subtitle": "Referente citado en F83 · capítulo 12",
+        "note": "Capítulo 12 · El padre y el hijo · Lugar de huida mencionado por Noirtier.",
+        "characterRange": [
+          213500,
+          214467
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "sena",
+        "name": "Río Sena (París)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 12",
+        "note": "Capítulo 12 · El padre y el hijo · Lugar donde se dice que se halló el cadáver de Quesnel.",
+        "characterRange": [
+          213700,
+          218000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "grenoble",
+        "name": "Grenoble",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 12",
+        "note": "Capítulo 12 · El padre y el hijo · Ciudad clave de pronósticos contrapuestos sobre el apoyo a Napoleón.",
+        "characterRange": [
+          218000,
+          225967
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "lyon",
+        "name": "Lyon (Francia)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 12",
+        "note": "Capítulo 12 · El padre y el hijo · Ciudad citada en previsiones y en el viaje de retorno de Villefort.",
+        "characterRange": [
+          218000,
+          226074
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "cannes",
+        "name": "Cannes",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 12",
+        "note": "Capítulo 12 · El padre y el hijo · Lugar que Noirtier cita al reproducir una noticia del telégrafo.",
+        "characterRange": [
+          218700,
+          220000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "nevers",
+        "name": "Nevers",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 12",
+        "note": "Capítulo 12 · El padre y el hijo · Ciudad empleada en la gradación retórica de denominaciones de Napoleón.",
+        "characterRange": [
+          222700,
+          224200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "arcole",
+        "name": "Batalla de Arcole",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 12",
+        "note": "Capítulo 12 · El padre y el hijo · Victoria napoleónica invocada retóricamente por Noirtier.",
+        "characterRange": [
+          223500,
+          224400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "bussy",
+        "name": "Encrucijada de Bussy (París, topónimo citado)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 12",
+        "note": "Capítulo 12 · El padre y el hijo · Lugar citado al desaparecer Noirtier de la vista de su hijo.",
+        "characterRange": [
+          225000,
+          225967
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "entrevista-noirtier-villefort",
+        "name": "Entrevista entre Noirtier y Villefort en París",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Debaten Quesnel, el retorno de Napoleón y las estrategias de protección recíproca.",
+        "characterRange": [
+          212167,
+          226074
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "reunion-quesnel",
+        "name": "Reunión del club bonapartista con Quesnel (versión de Noirtier)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Noirtier sostiene que Quesnel conoció los planes, reveló su realismo y salió libre; declaración interesada no corroborada.",
+        "characterRange": [
+          216700,
+          218500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "segunda-restauracion",
+        "name": "Segunda Restauración borbónica francesa (1815)",
+        "kind": "Acontecimiento",
+        "subtitle": "Referente citado en F83 · capítulo 13",
+        "note": "Capítulo 13 · Los Cien Días · La nota editorial y el relato la sitúan tras los Cien Días; su fecha exacta se debe contrastar.",
+        "characterRange": [
+          226074,
+          228374
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "septima-coalicion",
+        "name": "Séptima Coalición",
+        "kind": "Organización",
+        "subtitle": "Referente citado en F83 · capítulo 13",
+        "note": "Capítulo 13 · Los Cien Días · La nota sobre Waterloo menciona la coalición contra Napoleón.",
+        "characterRange": [
+          242500,
+          243900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "toulouse",
+        "name": "Toulouse",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 13",
+        "note": "Capítulo 13 · Los Cien Días · Destino del ascenso narrativo de Villefort.",
+        "characterRange": [
+          240600,
+          242174
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "madrid-destino",
+        "name": "Madrid (destino citado en F83)",
+        "kind": "Ciudad",
+        "subtitle": "Referente citado en F83 · capítulo 13",
+        "note": "Capítulo 13 · Los Cien Días · Destino al que el narrador dice que parte Danglars.",
+        "characterRange": [
+          241300,
+          242900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "fenestrelle",
+        "name": "Fortaleza de Fenestrelle",
+        "kind": "Fortificación",
+        "subtitle": "Referente citado en F83 · capítulo 13",
+        "note": "Capítulo 13 · Los Cien Días · Villefort la cita como posible destino del preso; la nota aporta información histórica no contrastada.",
+        "characterRange": [
+          234500,
+          237200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "pignerol",
+        "name": "Pignerol (Pinerolo, referencia penitenciaria)",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 13",
+        "note": "Capítulo 13 · Los Cien Días · Destino hipotético de Dantès mencionado por Villefort.",
+        "characterRange": [
+          234500,
+          237200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "sainte-marguerite",
+        "name": "Isla Sainte-Marguerite",
+        "kind": "Lugar",
+        "subtitle": "Referente citado en F83 · capítulo 13",
+        "note": "Capítulo 13 · Los Cien Días · Destino hipotético mencionado junto a otras prisiones; no acredita traslado.",
+        "characterRange": [
+          234500,
+          237200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "bastilla",
+        "name": "Bastilla (fortaleza y prisión de París)",
+        "kind": "Fortificación",
+        "subtitle": "Referente citado en F83 · capítulo 13",
+        "note": "Capítulo 13 · Los Cien Días · Alusión de Villefort al sistema penitenciario; su descripción institucional es una afirmación del personaje.",
+        "characterRange": [
+          236000,
+          237574
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "ministerio-justicia-fr",
+        "name": "Ministerio de Justicia francés (referencia en F83)",
+        "kind": "Institución",
+        "subtitle": "Referente citado en F83 · capítulo 13",
+        "note": "Capítulo 13 · Los Cien Días · Institución a la que se dirige una petición ficticia que Villefort retiene.",
+        "characterRange": [
+          237000,
+          239900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "real_reference"
+      },
+      {
+        "id": "peticion-morrel",
+        "name": "Petición de Morrel al ministro de Justicia en favor de Edmond",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Villefort dicta, certifica y promete remitir la solicitud, pero el narrador indica que la retiene.",
+        "characterRange": [
+          237000,
+          240200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "entrevista-morrel-cien-dias",
+        "name": "Entrevista de Morrel y Villefort durante los Cien Días",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Morrel reclama la libertad del detenido; Villefort aparenta colaboración y oculta su responsabilidad.",
+        "characterRange": [
+          229500,
+          240200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "registro-carceles",
+        "name": "Registro general de cárceles (referencia administrativa en la novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Registro al que aluden los personajes; la existencia y práctica administrativa real necesitan verificación independiente.",
+        "characterRange": [
+          233000,
+          237574
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "diploma-villefort",
+        "name": "Diploma de la condecoración de Villefort (novela)",
+        "kind": "Documento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Blacas envía el diploma, según el narrador.",
+        "characterRange": [
+          226300,
+          227800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "ascenso-villefort-toulouse",
+        "name": "Nombramiento de Villefort como procurador del rey en Toulouse (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Solicita y obtiene la plaza tras la segunda Restauración.",
+        "characterRange": [
+          240600,
+          241800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "matrimonio-villefort",
+        "name": "Matrimonio de Gérard de Villefort y Renée de Saint-Méran",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Se celebra quince días después de su instalación en Toulouse.",
+        "characterRange": [
+          240600,
+          241800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "comerciante-espanol",
+        "name": "Comerciante español que emplea a Danglars (novela)",
+        "kind": "Personaje ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Empleador al que Morrel recomienda a Danglars; nombre no indicado.",
+        "characterRange": [
+          241300,
+          242900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "marcha-danglars",
+        "name": "Salida de Danglars de la vida marítima y marcha a Madrid",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Abandona su empleo ante el posible regreso de Edmond.",
+        "characterRange": [
+          241300,
+          242900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "movilizacion-fernand",
+        "name": "Movilización militar de Fernand (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Fernand es llamado a filas y deja a Mercédès.",
+        "characterRange": [
+          243300,
+          245100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "movilizacion-caderousse",
+        "name": "Movilización de Caderousse a las costas (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Es llamado a filas y destinado a las costas según el relato.",
+        "characterRange": [
+          245000,
+          246334
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "muerte-padre-dantes",
+        "name": "Muerte del padre de Edmond Dantès (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Muere cinco meses después del arresto de Edmond, atendido por Mercédès; no es un acontecimiento histórico.",
+        "characterRange": [
+          245000,
+          246334
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
+      },
+      {
+        "id": "entierro-padre-dantes",
+        "name": "Entierro del padre de Edmond costeado por Morrel (novela)",
+        "kind": "Acontecimiento ficticio",
+        "subtitle": "Ficción · El conde de Montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Morrel cubre gastos funerarios y deudas en un ambiente político hostil.",
+        "characterRange": [
+          245700,
+          246334
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "ontology": "fiction"
       }
     ],
     "canonicalDriveReview": {
@@ -3256,6 +4800,46 @@
           "readAt": "2026-12-14",
           "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
           "findings": "Capítulo 8 · El castillo de If completo. Traslado, prisión, autoridades y abate aún anónimo, incertidumbre, confianza, condiciones de custodia, etiquetado y discrepancia de fechas narrativas."
+        },
+        {
+          "start": 163285,
+          "end": 176260,
+          "sha256": "d44e789795f6f719c4738e3a2f7bf987e13245eaa9c03ecdcbaee6e2013970b5",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 9 · La noche de compromiso completo. Información privilegiada y papel del Estado, intermediación de Salvieux, remordimiento de Villefort, abandono de Mercédès, estigmatización de Edmond y reacciones contrapuestas al daño."
+        },
+        {
+          "start": 176260,
+          "end": 195433,
+          "sha256": "d022ed36e23186ffba7bc2110df8788c6798805df431dc199ece56067f250087",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 10 · El pequeño gabinete de las Tuileries completo. Advertencia de Blacas, informes policiales desfasados, barreras de etiqueta y acceso, interpretación interesada de señales, revelación selectiva de Villefort; referentes clásicos e históricos."
+        },
+        {
+          "start": 195433,
+          "end": 212167,
+          "sha256": "bdecb01e049dcd713c62e754032441aeb2ceba42559ffb254e298b6e79b6e4fd",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 11 · El ogro de Córcega completo. Confirmación narrativa del desembarco, fracaso de inteligencia, reacción regia, investigación de Quesnel, cálculo de alianzas y condecoración de Villefort; fechas y acusaciones requieren contraste independiente."
+        },
+        {
+          "start": 212167,
+          "end": 226074,
+          "sha256": "7cdf49e170ef2f901783e1e788e7a985d91c497fa325066cf13f57106e263b91",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 12 · El padre y el hijo completo. Identificación de Noirtier como visitante, club bonapartista, versiones contrapuestas de la muerte de Quesnel, justificación de violencia política, inteligencia de redes y protección familiar."
+        },
+        {
+          "start": 226074,
+          "end": 246334,
+          "sha256": "f223812340d2a0b9f989601b17d0ced5eec4594c81e2aa9fe3593078e99cb2df",
+          "readAt": "2026-12-14",
+          "method": "Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16, sin minutaje.",
+          "findings": "Capítulo 13 · Los Cien Días completo. Alternancia de regímenes, protección recíproca, petición de Morrel retenida, prisión sin solución, traslado y matrimonio de Villefort, cambios vitales de Danglars y Fernand, muerte del padre de Edmond y solidaridad bajo riesgo político."
         }
       ]
     },
@@ -3347,7 +4931,7 @@
         "b": "edmond-dantes",
         "type": "Ficción · Patronazgo y propuesta de ascenso",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 1 · Morrel lo considera competente y promete favorecer su nombramiento, que depende del socio. Capítulo 7 · El interrogatorio · Morrel defiende su honradez y competencia.",
+        "note": "Capítulo 1 · Morrel lo considera competente y promete favorecer su nombramiento, que depende del socio. Capítulo 7 · El interrogatorio · Morrel defiende su honradez y competencia. Capítulo 9 · La noche de compromiso · Busca ayuda entre personas influyentes.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
@@ -3365,6 +4949,16 @@
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Morrel defiende su honradez y competencia.",
             "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              173500,
+              174800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Busca ayuda entre personas influyentes.",
+            "claimStatus": "relacion_narrativa"
           }
         ]
       },
@@ -3373,7 +4967,7 @@
         "b": "edmond-dantes",
         "type": "Ficción · Hostilidad y rivalidad",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 1 · El narrador muestra hostilidad; Danglars cuestiona la autoridad de Dantès. Capítulo 3 · Los catalanes · Al oír lo del viaje a París, Danglars sospecha que Dantès lleva una carta de Leclère y concibe una idea. No se revela aún su ejecución.",
+        "note": "Capítulo 1 · El narrador muestra hostilidad; Danglars cuestiona la autoridad de Dantès. Capítulo 3 · Los catalanes · Al oír lo del viaje a París, Danglars sospecha que Dantès lleva una carta de Leclère y concibe una idea. No se revela aún su ejecución. Capítulo 9 · La noche de compromiso · Se alegra de su desaparición por razones profesionales.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
@@ -3390,6 +4984,16 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "Al oír lo del viaje a París, Danglars sospecha que Dantès lleva una carta de Leclère y concibe una idea. No se revela aún su ejecución.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              174850,
+              175650
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Se alegra de su desaparición por razones profesionales.",
             "claimStatus": "relacion_narrativa"
           }
         ]
@@ -4063,7 +5667,7 @@
         "b": "primo-mercedes",
         "type": "Ficción · Parentesco referido",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 2 · El padre y el hijo · Caderousse afirma que Mercédès llama primo al joven que la acompaña; se conserva como información narrada por el personaje. Capítulo 3 · Los catalanes · El parentesco queda confirmado por Mercédès: es hijo del hermano de su padre. Ella rechaza el matrimonio y sólo ofrece afecto fraternal. Fernand sigue enamorado de ella. Capítulo 5 · El banquete de compromiso · La acompaña al barrio.",
+        "note": "Capítulo 2 · El padre y el hijo · Caderousse afirma que Mercédès llama primo al joven que la acompaña; se conserva como información narrada por el personaje. Capítulo 3 · Los catalanes · El parentesco queda confirmado por Mercédès: es hijo del hermano de su padre. Ella rechaza el matrimonio y sólo ofrece afecto fraternal. Fernand sigue enamorado de ella. Capítulo 5 · El banquete de compromiso · La acompaña al barrio. Capítulo 9 · La noche de compromiso · La acompaña durante la noche.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
@@ -4090,6 +5694,16 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "La acompaña al barrio.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 9,
+            "characterRange": [
+              172600,
+              173800
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "La acompaña durante la noche.",
             "claimStatus": "relacion_narrativa"
           }
         ],
@@ -5489,7 +7103,7 @@
         "b": "noirtier",
         "type": "Ficción · Filiación",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 6 · El sustituto del procurador del rey · Reconoce a su padre y dice distanciarse de su filiación política. Capítulo 7 · El interrogatorio · El parentesco amenaza su posición según el personaje.",
+        "note": "Capítulo 6 · El sustituto del procurador del rey · Reconoce a su padre y dice distanciarse de su filiación política. Capítulo 7 · El interrogatorio · El parentesco amenaza su posición según el personaje. Capítulo 10 · El pequeño gabinete de las Tuileries · Omite la identidad del destinatario de la carta y presenta otra versión de la misión. Capítulo 12 · El padre y el hijo · Reconocen que sus intereses familiares pueden protegerse a pesar de la oposición política. Capítulo 13 · Los Cien Días · Según el narrador, la influencia de Noirtier evita que Villefort pierda su cargo.",
         "confidence": "documentado",
         "claimStatus": "declaracion_en_ficcion",
         "characterRange": [
@@ -5506,6 +7120,36 @@
             ],
             "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
             "note": "El parentesco amenaza su posición según el personaje.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 10,
+            "characterRange": [
+              192600,
+              193900
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Omite la identidad del destinatario de la carta y presenta otra versión de la misión.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 12,
+            "characterRange": [
+              214400,
+              226074
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Reconocen que sus intereses familiares pueden protegerse a pesar de la oposición política.",
+            "claimStatus": "relacion_narrativa"
+          },
+          {
+            "chapter": 13,
+            "characterRange": [
+              226300,
+              228374
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Según el narrador, la influencia de Noirtier evita que Villefort pierda su cargo.",
             "claimStatus": "relacion_narrativa"
           }
         ]
@@ -6157,14 +7801,26 @@
         "b": "noirtier",
         "type": "Ficción · Destinatario identificado",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 7 · El interrogatorio · Edmond identifica el nombre y Villefort comprueba el documento.",
+        "note": "Capítulo 7 · El interrogatorio · Edmond identifica el nombre y Villefort comprueba el documento. Capítulo 12 · El padre y el hijo · Villefort le explica que la carta le estaba dirigida.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           133948,
           135115
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 12,
+            "characterRange": [
+              214400,
+              216400
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "Villefort le explica que la carta le estaba dirigida.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
       },
       {
         "a": "carta-elba-noirtier",
@@ -6801,14 +8457,26 @@
         "b": "edmond-dantes",
         "type": "Ficción · Confianza vulnerada",
         "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
-        "note": "Capítulo 8 · El castillo de If · Recuerda las promesas del sustituto.",
+        "note": "Capítulo 8 · El castillo de If · Recuerda las promesas del sustituto. Capítulo 9 · La noche de compromiso · El narrador presenta a Villefort consciente de sacrificar a un inocente.",
         "confidence": "documentado",
         "claimStatus": "relacion_narrativa",
         "characterRange": [
           158573,
           159769
         ],
-        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+        "chapterReferences": [
+          {
+            "chapter": 9,
+            "characterRange": [
+              169500,
+              172500
+            ],
+            "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+            "note": "El narrador presenta a Villefort consciente de sacrificar a un inocente.",
+            "claimStatus": "relacion_narrativa"
+          }
+        ]
       },
       {
         "a": "carcelero-if",
@@ -6835,6 +8503,1434 @@
         "characterRange": [
           160510,
           161687
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "orden-venta-saint-meran",
+        "type": "Ficción · Consejo financiero",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Usa su información política no pública para recomendar liquidar títulos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          164600,
+          166000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marques-saint-meran",
+        "b": "orden-venta-saint-meran",
+        "type": "Ficción · Autoría",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Escribe la orden de venta.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          165200,
+          166000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "orden-venta-saint-meran",
+        "b": "banquero-saint-meran",
+        "type": "Ficción · Destinatario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · La orden se dirige al corresponsal financiero.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          165200,
+          166000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "conde-salvieux",
+        "b": "carta-salvieux",
+        "type": "Ficción · Recomendación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Se solicita su carta de acceso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          166000,
+          167500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "carta-salvieux",
+        "type": "Ficción · Intermediación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Busca audiencia directa con el monarca.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          166100,
+          167500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "guardasellos",
+        "type": "Ficción · Competencia por el mérito",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Rechaza emplearlo como intermediario por interés propio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          166100,
+          167400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "viaje-villefort-paris",
+        "type": "Ficción · Viaje",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Prepara el desplazamiento urgente.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          166200,
+          167850
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "viaje-villefort-paris",
+        "b": "aix",
+        "type": "Ficción · Itinerario narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Sale por el camino de Aix.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          175300,
+          176000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "encuentro-mercedes-villefort",
+        "type": "Ficción · Petición",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Pide conocer el destino de Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          167800,
+          169500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "encuentro-mercedes-villefort",
+        "type": "Ficción · Negativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · Rehúsa revelar información y lo llama criminal.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          168000,
+          169600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "virgilio",
+        "b": "eneida",
+        "type": "Ficción · Alusión en la edición",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 9 · La noche de compromiso · La nota atribuye a la Eneida la imagen que emplea el narrador.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          169200,
+          171050
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duque-blacas",
+        "b": "luis-xviii",
+        "type": "Ficción · Advertencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Solicita investigación adicional y audiencia para su informante.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          177900,
+          180500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baron-dandre",
+        "b": "luis-xviii",
+        "type": "Ficción · Informe",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Expone una valoración tranquilizadora del riesgo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          180500,
+          183400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baron-dandre",
+        "b": "informe-dandre",
+        "type": "Ficción · Autoría atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · El ministro atribuye al informe noticias sobre Elba.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          180500,
+          187200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "informe-dandre",
+        "b": "napoleon",
+        "type": "Ficción · Objeto del informe",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Presenta conductas como signos de escasa amenaza.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          181500,
+          187200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luis-xviii",
+        "b": "horacio",
+        "type": "Ficción · Lectura",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · El monarca aparece anotando un ejemplar de Horacio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          176700,
+          181300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "horacio",
+        "b": "odas-horacio",
+        "type": "Ficción · Referencia textual",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · La edición atribuye citas a las Odas.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          179500,
+          181300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "horacio",
+        "b": "gryphius",
+        "type": "Ficción · Edición citada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · La nota menciona una edición impresa por Gryphius.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          176700,
+          177900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "virgilio",
+        "b": "eglogas-virgilio",
+        "type": "Ficción · Referencia textual",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · La edición remite a la décima égloga.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          178700,
+          180000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "plutarco",
+        "b": "escipion-africano",
+        "type": "Ficción · Alusión biográfica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · El rey invoca la vida de Escipión narrada por Plutarco.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          183300,
+          185460
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleon",
+        "b": "marengo",
+        "type": "Ficción · Alusión histórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Dandré emplea la victoria como comparación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          183300,
+          185460
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleon",
+        "b": "austerlitz",
+        "type": "Ficción · Alusión histórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Dandré emplea la victoria como comparación.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          183300,
+          185460
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleon",
+        "b": "grognards",
+        "type": "Ficción · Veteranos citados",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Dandré les atribuye autorización de regreso y consejos de lealtad.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          185460,
+          187600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duque-blacas",
+        "b": "villefort",
+        "type": "Ficción · Acceso al rey",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Recibe información parcial e intercede para obtener la audiencia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          179500,
+          190800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "conde-salvieux",
+        "b": "duque-blacas",
+        "type": "Ficción · Recomendación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Blacas recibe la recomendación de Salvieux.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          187700,
+          189400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luis-xviii",
+        "b": "audiencia-villefort",
+        "type": "Ficción · Audiencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Escucha la versión del magistrado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          190000,
+          195433
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "audiencia-villefort",
+        "type": "Ficción · Informante",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Se atribuye el descubrimiento y tergiversa el interrogatorio.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          190000,
+          195433
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "audiencia-villefort",
+        "b": "tuilerias",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · La audiencia tiene lugar en el gabinete real.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          190000,
+          195433
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "breze",
+        "b": "duque-blacas",
+        "type": "Ficción · Etiqueta",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · El maestro de ceremonias objeta el atuendo y Blacas invoca la orden real.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          189700,
+          190800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luis-xviii",
+        "b": "calle-saint-jacques",
+        "type": "Ficción · Información de reuniones",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Afirma haber sido avisado de reuniones bonapartistas.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          192300,
+          193600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duque-blacas",
+        "b": "languedoc",
+        "type": "Ficción · Solicitud de vigilancia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Propone investigar el clima político.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          177900,
+          179000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duque-blacas",
+        "b": "provenza",
+        "type": "Ficción · Solicitud de vigilancia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Propone investigar el clima político.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          177900,
+          179000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duque-blacas",
+        "b": "dauphine",
+        "type": "Ficción · Solicitud de vigilancia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 10 · El pequeño gabinete de las Tuileries · Propone investigar el clima político.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          177900,
+          179000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baron-dandre",
+        "b": "despacho-desembarco",
+        "type": "Ficción · Comunicación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Reconoce haber recibido por telégrafo la noticia.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          196300,
+          199800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "despacho-desembarco",
+        "b": "golfe-juan",
+        "type": "Ficción · Lugar informado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Identifica el lugar de desembarco atribuido.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          196300,
+          197733
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleon",
+        "b": "golfe-juan",
+        "type": "Ficción · Desembarco informado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Dandré comunica el desembarco en el golfo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          196300,
+          197733
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleon",
+        "b": "gap",
+        "type": "Ficción · Ruta atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Dandré informa sobre la dirección de la marcha.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          197700,
+          198900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "napoleon",
+        "b": "sisteron",
+        "type": "Ficción · Ruta atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Dandré informa sobre la dirección de la marcha.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          197700,
+          198900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luis-xviii",
+        "b": "ministerio-policia",
+        "type": "Ficción · Responsabilidad",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Reprocha que sus recursos no produjeran un aviso oportuno.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          200000,
+          202500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baron-dandre",
+        "b": "ministerio-policia",
+        "type": "Ficción · Cargo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Es presentado como responsable de la cartera.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          198500,
+          202500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luis-xviii",
+        "b": "ministerio-guerra",
+        "type": "Ficción · Derivación de crisis",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Ordena pasar la gestión al ministro de la Guerra.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          203400,
+          204600
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duque-blacas",
+        "b": "baron-dandre",
+        "type": "Ficción · Defensa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Rechaza acusarlo de traición por su fallo de vigilancia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          196800,
+          197800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "baron-dandre",
+        "type": "Ficción · Alianza interesada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Lo defiende por temor a que investigue a Edmond y descubra su secreto.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          201900,
+          204500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "general-quesnel",
+        "b": "muerte-quesnel",
+        "type": "Ficción · Identidad del fallecido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · La investigación narrativa gira en torno a su muerte.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          204500,
+          207200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "general-quesnel",
+        "b": "club-saint-jacques",
+        "type": "Ficción · Reunión atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Dandré lo vincula con una reunión previa a su desaparición.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          204500,
+          205900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "criado-quesnel",
+        "b": "noirtier",
+        "type": "Ficción · Testimonio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Aporta una descripción del visitante, sin identificación formal.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          204900,
+          206300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "general-quesnel",
+        "type": "Ficción · Cita atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · La policía investiga al hombre que acudió a su domicilio.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          205000,
+          206300
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "baron-dandre",
+        "b": "muerte-quesnel",
+        "type": "Ficción · Investigación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Comunica la hipótesis de asesinato sin prueba concluyente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          204500,
+          207200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luis-xviii",
+        "b": "muerte-quesnel",
+        "type": "Ficción · Exigencia de investigación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Pide castigar a los responsables si se acredita homicidio.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          206300,
+          207200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "club-saint-jacques",
+        "b": "calle-saint-jacques",
+        "type": "Ficción · Localización narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · La investigación sitúa allí una reunión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          204500,
+          207200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "luis-xviii",
+        "b": "cruz-villefort",
+        "type": "Ficción · Entrega",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Concede una cruz de oficial al magistrado.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          207800,
+          209200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "cruz-villefort",
+        "b": "legion-honor",
+        "type": "Ficción · Condecoración",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · La cruz pertenece a la Legión de Honor, según el relato.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          207800,
+          209200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "cruz-villefort",
+        "type": "Ficción · Recompensa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Recibe la condecoración.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          207800,
+          209200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "hotel-madrid",
+        "type": "Ficción · Alojamiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Afirma hospedarse allí.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          207200,
+          208500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "hotel-madrid",
+        "b": "tournon",
+        "type": "Ficción · Localización narrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Villefort indica esta calle.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          207200,
+          208500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "germain",
+        "b": "villefort",
+        "type": "Ficción · Servicio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Anuncia al visitante.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          210000,
+          212167
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "germain",
+        "b": "noirtier",
+        "type": "Ficción · Recepción",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 11 · El ogro de Córcega · Anuncia al visitante sin conocer inicialmente su identidad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          210000,
+          212167
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "club-saint-jacques",
+        "type": "Ficción · Vicepresidencia declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Noirtier afirma que es vicepresidente.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          213000,
+          214467
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "entrevista-noirtier-villefort",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Visita a su hijo y discute los cambios políticos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          212167,
+          226074
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "entrevista-noirtier-villefort",
+        "type": "Ficción · Participación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Le transmite información de la investigación y advierte del riesgo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          212167,
+          226074
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entrevista-noirtier-villefort",
+        "b": "hotel-madrid",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · El diálogo sucede en el alojamiento parisino de Villefort.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          212167,
+          213500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "reunion-quesnel",
+        "type": "Ficción · Versión del encuentro",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Afirma que el general se marchó sano y salvo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          216700,
+          218500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reunion-quesnel",
+        "b": "general-quesnel",
+        "type": "Ficción · Asistencia atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Noirtier relata su asistencia y declaración realista.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          216700,
+          218500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "reunion-quesnel",
+        "b": "club-saint-jacques",
+        "type": "Ficción · Reunión atribuida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Noirtier sitúa el encuentro en el club.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          216700,
+          218500
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "muerte-quesnel",
+        "b": "sena",
+        "type": "Ficción · Hallazgo atribuido",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Villefort sostiene que el cuerpo se encontró en el río.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          213700,
+          218000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "montana-francesa",
+        "type": "Ficción · Persecución declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Afirma haber sido proscrito por la Montaña.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          213500,
+          214467
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "landes-burdeos",
+        "type": "Ficción · Huida declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Recuerda una huida por la región.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          213500,
+          214467
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "robespierre",
+        "type": "Ficción · Persecución declarada",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Atribuye la persecución a seguidores de Robespierre.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          213500,
+          214467
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "grenoble",
+        "type": "Ficción · Pronóstico",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Predice la acogida favorable al emperador.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          218000,
+          220000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "lyon",
+        "type": "Ficción · Pronóstico",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Predice la acogida favorable al emperador.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          218000,
+          220000
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "nevers",
+        "type": "Ficción · Gradación retórica",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Usa denominaciones políticas diferentes para ilustrar el cambio de clima.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          222700,
+          224200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "noirtier",
+        "b": "arcole",
+        "type": "Ficción · Alusión política",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Invoca victorias para legitimar a Napoleón en su discurso.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          223500,
+          224400
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "lyon",
+        "type": "Ficción · Viaje narrativo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 12 · El padre y el hijo · Al regresar recibe noticia de la entrada de Bonaparte en Grenoble.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          225000,
+          226074
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "diploma-villefort",
+        "type": "Ficción · Condecoración",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Recibe el diploma sin exhibir la recompensa.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          226300,
+          227800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "duque-blacas",
+        "b": "diploma-villefort",
+        "type": "Ficción · Envío",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Cumple la orden del monarca.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          226300,
+          227800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "entrevista-morrel-cien-dias",
+        "type": "Ficción · Magistrado",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Finge no recordar a Edmond y dirige la petición.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          229500,
+          240200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "entrevista-morrel-cien-dias",
+        "type": "Ficción · Intercesión",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Reclama la libertad de Edmond al cambiar el régimen.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          229500,
+          240200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "peticion-morrel",
+        "type": "Ficción · Autoría",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Redacta al dictado de Villefort y confía en su remisión.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          237000,
+          240200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "peticion-morrel",
+        "type": "Ficción · Retención",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Certifica la solicitud y después la guarda para evitar que comprometa su futuro.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          237000,
+          240200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "peticion-morrel",
+        "b": "ministerio-justicia-fr",
+        "type": "Ficción · Destinatario previsto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Se dirige al ministro, pero no se acredita su envío; el narrador dice que se retuvo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          237000,
+          240200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "peticion-morrel",
+        "b": "edmond-dantes",
+        "type": "Ficción · Objeto",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Busca obtener su liberación.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          237000,
+          240200
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "registro-carceles",
+        "type": "Ficción · Declaración administrativa",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Afirma que los detenidos políticos pueden no constar en registros.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          233000,
+          237574
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "fenestrelle",
+        "type": "Ficción · Destino hipotético",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Sugiere esta prisión como destino posible, sin confirmarlo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          234500,
+          236100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "pignerol",
+        "type": "Ficción · Destino hipotético",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Sugiere este lugar como destino posible, sin confirmarlo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          234500,
+          236100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "sainte-marguerite",
+        "type": "Ficción · Destino hipotético",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Sugiere este lugar como destino posible, sin confirmarlo.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          234500,
+          236100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "bastilla",
+        "type": "Ficción · Analogía institucional",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Atribuye continuidad a prácticas penitenciarias de regímenes distintos.",
+        "confidence": "documentado",
+        "claimStatus": "declaracion_en_ficcion",
+        "characterRange": [
+          236000,
+          237574
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "ascenso-villefort-toulouse",
+        "type": "Ficción · Nombramiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Obtiene el nuevo puesto según la ficción.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          240600,
+          241800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "ascenso-villefort-toulouse",
+        "b": "toulouse",
+        "type": "Ficción · Destino",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · La plaza se encuentra en Toulouse.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          240600,
+          241800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "villefort",
+        "b": "matrimonio-villefort",
+        "type": "Ficción · Matrimonio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Se casa con Renée tras el ascenso.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          240600,
+          241800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "renee",
+        "b": "matrimonio-villefort",
+        "type": "Ficción · Matrimonio",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Se casa con Gérard.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          240600,
+          241800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "matrimonio-villefort",
+        "b": "toulouse",
+        "type": "Ficción · Escenario",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Se celebra tras la instalación en la ciudad.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          240600,
+          241800
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "marcha-danglars",
+        "type": "Ficción · Salida",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Abandona la vida marítima y parte al extranjero.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          241300,
+          242900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "marcha-danglars",
+        "b": "madrid-destino",
+        "type": "Ficción · Destino",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · El narrador indica Madrid como destino.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          241300,
+          242900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "comerciante-espanol",
+        "type": "Ficción · Recomendación",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Recomienda a Danglars para trabajar con él.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          241300,
+          242900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "danglars",
+        "b": "comerciante-espanol",
+        "type": "Ficción · Empleo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Entra a su servicio a finales de marzo.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          241300,
+          242900
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "primo-mercedes",
+        "b": "movilizacion-fernand",
+        "type": "Ficción · Servicio militar",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Es movilizado y deja a Mercédès.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          243300,
+          245100
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "caderousse",
+        "b": "movilizacion-caderousse",
+        "type": "Ficción · Servicio militar",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Es destinado a las costas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          245000,
+          246334
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "padre-dantes",
+        "b": "muerte-padre-dantes",
+        "type": "Ficción · Fallecimiento",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Muere tras perder la esperanza del retorno de Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          245000,
+          246334
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "mercedes",
+        "b": "muerte-padre-dantes",
+        "type": "Ficción · Asistencia",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · El padre de Edmond muere en sus brazos.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          245000,
+          246334
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "entierro-padre-dantes",
+        "type": "Ficción · Solidaridad material",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Paga gastos del entierro y deudas.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          245700,
+          246334
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "entierro-padre-dantes",
+        "b": "padre-dantes",
+        "type": "Ficción · Funeral",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Corresponde al padre de Edmond.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          245700,
+          246334
+        ],
+        "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
+      },
+      {
+        "a": "morrel",
+        "b": "padre-dantes",
+        "type": "Ficción · Ayuda bajo riesgo",
+        "source": "https://idealab2026.github.io/biblioteca-montecristo/?libro=conde-montecristo",
+        "note": "Capítulo 13 · Los Cien Días · Asume gastos a pesar del estigma político que rodea a la familia.",
+        "confidence": "documentado",
+        "claimStatus": "relacion_narrativa",
+        "characterRange": [
+          245700,
+          246334
         ],
         "archiveSha256": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731"
       }
