@@ -348,10 +348,12 @@ jobs:
           test -s dist/la-telarana/ideas/data.js
           node --check dist/la-telarana/ideas/data.js
           cp la-telarana/ideas/data-f84-review.js dist/la-telarana/ideas/data-f84-review.js
+          cp la-telarana/ideas/data-f92-review.js dist/la-telarana/ideas/data-f92-review.js
           cp la-telarana/ideas/data-f93-review.js dist/la-telarana/ideas/data-f93-review.js
           cp la-telarana/ideas/data-f94-review.js dist/la-telarana/ideas/data-f94-review.js
           cp la-telarana/ideas/data-f83-review.js dist/la-telarana/ideas/data-f83-review.js
           node --check dist/la-telarana/ideas/data-f84-review.js
+          node --check dist/la-telarana/ideas/data-f92-review.js
           node --check dist/la-telarana/ideas/data-f93-review.js
           node --check dist/la-telarana/ideas/data-f94-review.js
           node --check dist/la-telarana/ideas/data-f83-review.js
@@ -440,6 +442,7 @@ jobs:
           cp la-telarana/marcial-dorado-contexto-20261208.js dist/la-telarana/marcial-dorado-contexto-20261208.js
           cp la-telarana/fuente-81-sanchez-jordi.js dist/la-telarana/fuente-81-sanchez-jordi.js
           cp la-telarana/fuente-82-colau-jordi.js dist/la-telarana/fuente-82-colau-jordi.js
+          cp la-telarana/fuente-92-cesar-vidal.js dist/la-telarana/fuente-92-cesar-vidal.js
           cp la-telarana/fuente-93-espinosa-monteros.js dist/la-telarana/fuente-93-espinosa-monteros.js
           cp la-telarana/fuente-94-obama-ezra-klein.js dist/la-telarana/fuente-94-obama-ezra-klein.js
           cp la-telarana/photo-catalog.js dist/la-telarana/photo-catalog.js
@@ -537,6 +540,7 @@ jobs:
           node --check dist/la-telarana/marcial-dorado-contexto-20261208.js
           node --check dist/la-telarana/fuente-81-sanchez-jordi.js
           node --check dist/la-telarana/fuente-82-colau-jordi.js
+          node --check dist/la-telarana/fuente-92-cesar-vidal.js
           node --check dist/la-telarana/fuente-93-espinosa-monteros.js
           node --check dist/la-telarana/fuente-94-obama-ezra-klein.js
           test -s dist/la-telarana/investigacion-frattini-contexto.js

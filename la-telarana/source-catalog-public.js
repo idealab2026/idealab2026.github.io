@@ -2427,7 +2427,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=gfoj5hBq-Rs",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "Vaquero Podcast",
     "participants": [
@@ -2439,14 +2439,20 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 14,
       "targetStatements": 24,
       "targetReferences": 8,
-      "textCoverage": null,
-      "textBasis": null,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
-      "originalUnavailable": false
+      "recordedStatements": 21,
+      "recordedChecks": 12,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 638,
+        "totalSegments": 638,
+        "complete": false
+      }
     }
   },
   {
@@ -2531,9 +2537,9 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     ],
     "progressV2": {
       "version": 2,
-      "targetEntities": 12,
-      "targetStatements": 20,
-      "targetReferences": 7,
+      "targetEntities": 10,
+      "targetStatements": 17,
+      "targetReferences": 6,
       "textCoverage": null,
       "textBasis": null,
       "anchorRecovery": null,
@@ -2559,9 +2565,9 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     ],
     "progressV2": {
       "version": 2,
-      "targetEntities": 12,
-      "targetStatements": 20,
-      "targetReferences": 7,
+      "targetEntities": 10,
+      "targetStatements": 16,
+      "targetReferences": 6,
       "textCoverage": null,
       "textBasis": null,
       "anchorRecovery": null,
@@ -2587,9 +2593,9 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     ],
     "progressV2": {
       "version": 2,
-      "targetEntities": 12,
-      "targetStatements": 20,
-      "targetReferences": 7,
+      "targetEntities": 10,
+      "targetStatements": 13,
+      "targetReferences": 5,
       "textCoverage": null,
       "textBasis": null,
       "anchorRecovery": null,
