@@ -35,6 +35,10 @@ def video_id(entry):
     m = re.search(r"(?:v=|youtu\.be/|/shorts/)([A-Za-z0-9_-]{11})", value)
     return m.group(1) if m else None
 
+def spanish_episode(title, description, date):
+    """Retry incomplete or auto-translated Montecristo entries on the next sync."""
+    return bool(chapter_no(title) and description.strip() and date)
+
 def main():
     from yt_dlp import YoutubeDL
 
@@ -45,8 +49,10 @@ def main():
         playlist = book.get("playlist")
         if not playlist:
             continue
+        montecristo = book["slug"] == "conde-montecristo"
+        language = {"extractor_args": {"youtube": {"lang": ["es"]}}} if montecristo else {}
         try:
-            with YoutubeDL({"extract_flat": "in_playlist", "quiet": True, "no_warnings": True,
+            with YoutubeDL({**language, "extract_flat": "in_playlist", "quiet": True, "no_warnings": True,
                             "ignoreerrors": True, "skip_download": True,
                             "socket_timeout": 25, "retries": 2}) as ydl:
                 info = ydl.extract_info(playlist, download=False)
@@ -64,7 +70,7 @@ def main():
                 description = str(e.get("description") or "").strip()
                 published = ""
                 try:
-                    with YoutubeDL({"quiet": True, "no_warnings": True,
+                    with YoutubeDL({**language, "quiet": True, "no_warnings": True,
                                     "ignoreerrors": True, "skip_download": True,
                                     "socket_timeout": 25, "retries": 2}) as d:
                         full = d.extract_info("https://www.youtube.com/watch?v=" + vid, download=False)
@@ -75,7 +81,10 @@ def main():
                         if stamp and re.fullmatch(r"\d{8}", str(stamp)):
                             published = str(stamp)[:4] + "-" + str(stamp)[4:6] + "-" + str(stamp)[6:8]
                 except Exception as exc:
-                    print("Video details unavailable, storing playlist metadata:", vid, type(exc).__name__)
+                    print("Video details unavailable:", vid, type(exc).__name__)
+                if montecristo and not spanish_episode(title, description, published):
+                    print("Ficha incompleta o sin capítulo en español. Se reintentará:", vid)
+                    continue
                 if not title:
                     title = "Vídeo " + vid
                 ch = {"id": vid, "number": chapter_no(title), "title": title[:300],

@@ -170,7 +170,12 @@ class MapCatalogTests(unittest.TestCase):
     def test_catalog_has_all_eight_additional_books(self):
         self.assertEqual(len(CAT["books"]), 9)
         self.assertEqual(set(m.ALIASES), set(BOOKS) - {"conde-montecristo"})
-        self.assertEqual(sum(len(x["chapters"]) for x in CAT["books"]), 174)
+        # A new episode must not block deployment or mask a loss in another book.
+        minimum = {"conde-montecristo": 54, "sapiens": 21, "esto-no-existe": 11,
+                   "libertad-igualdad": 13, "utopia": 11, "la-ola-que-viene": 15,
+                   "psicologia-dinero": 21, "1984": 26, "espana-solucion": 3}
+        for book in CAT["books"]:
+            self.assertGreaterEqual(len(book["chapters"]), minimum[book["slug"]], book["slug"])
 
 
 if __name__ == "__main__":
