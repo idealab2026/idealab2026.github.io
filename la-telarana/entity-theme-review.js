@@ -15006,5 +15006,16 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "f95-aip": ["tecnologia","actividad: plataforma de integración de IA comercializada por Palantir."],
   "f95-camas": ["sociedad","contexto_documentado: cifra de asignación hospitalaria atribuida al proveedor, pendiente de verificar."],
   "f95-fiscalia-ucrania": ["global","cooperacion: institución ucraniana que describió una colaboración tecnológica para investigar posibles crímenes de guerra."],
-  "f95-acceso-segmentado": ["tecnologia","disciplina: control de visibilidad de datos descrito en la entrevista."]
+  "f95-acceso-segmentado": ["tecnologia","disciplina: control de visibilidad de datos descrito en la entrevista."],
+  "f96-episodio": ["tecnologia","publicacion: entrevista centrada en progreso tecnológico e inteligencia artificial."],
+  "f96-ross-douthat": ["cultura","actividad: periodista que conduce la entrevista y formula preguntas críticas."],
+  "f96-peter-thiel": ["finanzas","actividad: inversor tecnológico entrevistado sobre progreso e inteligencia artificial."],
+  "f96-ensayo": ["cultura","publicacion: ensayo de 2011 debatido en la entrevista."],
+  "f96-estancamiento": ["tecnologia","disciplina: tesis debatida sobre el ritmo de innovación."],
+  "f96-alzheimer": ["ciencia","contexto_documentado: tratamientos aprobados en Estados Unidos con eficacia delimitada."],
+  "f96-marte": ["ciencia","disciplina: interpretación de una conversación privada sobre exploración espacial."],
+  "f96-ia-pronostico": ["tecnologia","disciplina: pronóstico económico sobre inteligencia artificial."],
+  "f96-one-world": ["cultura","publicacion: cortometraje de 1946 sobre riesgo nuclear."],
+  "f96-pacto-digital": ["global","cooperacion: documento multilateral sobre coordinación digital."],
+  "f96-objecion-palantir": ["tecnologia","disciplina: pregunta sobre uso dual de herramientas tecnológicas."]
 };

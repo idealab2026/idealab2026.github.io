@@ -50,7 +50,12 @@ assert(f95&&f95.progressV2.textCoverage===100&&f95.progressV2.textBasis==='capti
 assert.equal(f95.progressV2.strictAudit.reviewedSegments,1275);
 assert.equal(f95.progressV2.strictAudit.complete,false);
 assert.equal(f95.progressV2.audioVerified,false);
-for(const n of [96,97]){
+const f96=catalog.find(s=>s.order===96);
+assert(f96&&f96.progressV2.textCoverage===100&&f96.progressV2.textBasis==='caption_segments');
+assert.equal(f96.progressV2.strictAudit.reviewedSegments,530);
+assert.equal(f96.progressV2.strictAudit.complete,false);
+assert.equal(f96.progressV2.audioVerified,false);
+for(const n of [97]){
  const row=catalog.find(s=>s.order===n);
  assert(row&&row.progressV2.textCoverage===null&&!row.progressV2.audioVerified,"F"+n+": transcripción no implica análisis");
 }
