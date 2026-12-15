@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -25341,6 +25341,406 @@
           "f94-pulitzer"
         ],
         "methodologicalLimits": "Hito documental; no acredita las tesis, interpretaciones ni contrafactuales formulados en la entrevista."
+      }
+    },
+    {
+      "id": "study-f75-palantir-constitucion",
+      "y": 2003.3424657534247,
+      "t": "Palantir Technologies se constituye en Delaware",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contraste documental independiente",
+      "d": "El informe trimestral de Palantir sitúa el acto de constitución en Delaware el 6 de mayo de 2003. La fecha registral es distinta de las referencias periodísticas al comienzo de su actividad en 2004.",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2003-05-06",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "SEC · Palantir, 10-Q del tercer trimestre",
+          "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+        },
+        "relatedTelarana": [
+          "on-palantir"
+        ],
+        "additionalSources": [
+          {
+            "title": "Estudio de Palantir en La Telaraña",
+            "url": "https://idealab2026.github.io/la-telarana/palantir/"
+          },
+          {
+            "title": "The Guardian · Historia de Palantir",
+            "url": "https://www.theguardian.com/world/2017/jul/30/palantir-peter-thiel-cia-data-crime-police"
+          }
+        ],
+        "methodologicalLimits": "La fecha de constitución no determina la autoría de una inversión posterior. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
+      }
+    },
+    {
+      "id": "study-f75-palantir-piloto",
+      "y": 2022.8794520547945,
+      "t": "El EMAD adjudica una prueba de concepto a Palantir en España",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contraste documental independiente",
+      "d": "La Jefatura de Asuntos Económicos del EMAD adjudicó a Palantir Technologies Spain, S.L. un suministro de seis meses para probar una solución de análisis de inteligencia. Oferta de 256.200 € sin impuestos por procedimiento negociado sin publicidad.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2022-11-18",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Defensa, 2022",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-B-2022-38392"
+        },
+        "relatedTelarana": [
+          "on-palantir",
+          "cv26-defensa"
+        ],
+        "additionalSources": [
+          {
+            "title": "Estudio de Palantir en La Telaraña",
+            "url": "https://idealab2026.github.io/la-telarana/palantir/"
+          },
+          {
+            "title": "Contratación del Estado · Prueba de concepto",
+            "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=bGovH%2FCHMWlzpo4TwLun5lyOchMTH8YM8xu7%2F5qgMZ0vgQzPMTOLh%2FFABo2%2FwonJF4g8kxysIYhIecDJL9OU1%2F49I9jJXgl44DOu4iWddSY%3D&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D#page=2"
+          }
+        ],
+        "methodologicalLimits": "Es la adjudicación de una prueba de concepto, separada del suministro de 2023. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
+      }
+    },
+    {
+      "id": "study-f75-palantir-sifas",
+      "y": 2023.772602739726,
+      "t": "Defensa adjudica a Palantir la solución para el SIFAS",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contraste documental independiente",
+      "d": "El EMAD adjudicó a Palantir Technologies Spain, S.L. un suministro de tres años por 16.540.000 € sin impuestos. El procedimiento negociado sin publicidad recibió una oferta. El BOE publicó el anuncio de formalización el 13 de noviembre.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2023-10-10",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Defensa, 2023",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-B-2023-33369"
+        },
+        "relatedTelarana": [
+          "on-palantir",
+          "cv26-defensa"
+        ],
+        "additionalSources": [
+          {
+            "title": "Estudio de Palantir en La Telaraña",
+            "url": "https://idealab2026.github.io/la-telarana/palantir/"
+          },
+          {
+            "title": "Contratación del Estado · SIFAS",
+            "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?DocumentIdParam=31a1c718-b895-476e-896b-6dcef6f9467d&cmpntname=GetDocumentsById&source=library&srv=cmpnt#page=1"
+          },
+          {
+            "title": "Defensa · Expediente de ampliación",
+            "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?DocumentIdParam=2025-d4a4ad1f-3350-4afc-a699-70cf65412826&cmpntname=GetDocumentsById&source=library&srv=cmpnt#page=37"
+          }
+        ],
+        "methodologicalLimits": "Fecha de adjudicación. El precio ofertado no es una liquidación ni incluye una posible prórroga. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
+      }
+    },
+    {
+      "id": "study-f75-palantir-microsoft",
+      "y": 2024.6010928961748,
+      "t": "Microsoft y Palantir anuncian una ampliación de su alianza",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contraste documental independiente",
+      "d": "Microsoft anunció la ampliación de la colaboración con Palantir en servicios de nube e inteligencia artificial para organismos de defensa e inteligencia estadounidenses.",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2024-08-08",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Microsoft · Alianza con Palantir",
+          "url": "https://news.microsoft.com/source/2024/08/08/palantir-and-microsoft-partner-to-deliver-enhanced-analytics-and-ai-services-to-classified-networks-for-critical-national-security-operations"
+        },
+        "relatedTelarana": [
+          "on-palantir",
+          "pltr-microsoft"
+        ],
+        "additionalSources": [
+          {
+            "title": "Estudio de Palantir en La Telaraña",
+            "url": "https://idealab2026.github.io/la-telarana/palantir/"
+          }
+        ],
+        "methodologicalLimits": "El anuncio empresarial no acredita el uso de esa infraestructura por un cliente europeo. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
+      }
+    },
+    {
+      "id": "study-f75-palantir-maven",
+      "y": 2025.227397260274,
+      "t": "La NCIA y Palantir cierran la adquisición de Maven para la OTAN",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contraste documental independiente",
+      "d": "La agencia de la OTAN y Palantir Technologies Inc. cerraron la adquisición de Maven Smart System NATO para el Mando Aliado de Operaciones. La agencia lo anunció el 14 de abril de 2025.",
+      "g": [
+        "Europa"
+      ],
+      "p": [],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2025-03-25",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "NCIA · Maven Smart System NATO",
+          "url": "https://www.ncia.nato.int/newsroom/news/nato-acquires-aienabled-warfighting-system"
+        },
+        "relatedTelarana": [
+          "on-palantir",
+          "f21-nato",
+          "pltr-ncia"
+        ],
+        "additionalSources": [
+          {
+            "title": "Estudio de Palantir en La Telaraña",
+            "url": "https://idealab2026.github.io/la-telarana/palantir/"
+          }
+        ],
+        "methodologicalLimits": "El comunicado no publica un precio ni acredita una compra separada por cada Estado aliado. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
+      }
+    },
+    {
+      "id": "study-f75-palantir-alianza",
+      "y": 2025.7123287671234,
+      "t": "Reino Unido anuncia su asociación estratégica con Palantir",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contraste documental independiente",
+      "d": "Defensa británica anunció una asociación con Palantir y un potencial de inversión en el país de hasta 1.500 millones de libras. En diciembre se firmó un contrato separado de licencias y soporte.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "GBR"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2025-09-18",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Gobierno británico · Acuerdo estratégico",
+          "url": "https://www.gov.uk/government/news/new-strategic-partnership-to-unlock-billions-and-boost-military-ai-and-innovation"
+        },
+        "relatedTelarana": [
+          "on-palantir",
+          "pltr-mod"
+        ],
+        "additionalSources": [
+          {
+            "title": "Estudio de Palantir en La Telaraña",
+            "url": "https://idealab2026.github.io/la-telarana/palantir/"
+          },
+          {
+            "title": "Find a Tender · Contrato firmado",
+            "url": "https://www.find-tender.service.gov.uk/Notice/006344-2026/PDF#page=2"
+          }
+        ],
+        "methodologicalLimits": "El potencial de inversión no se suma al importe del contrato británico. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
+      }
+    },
+    {
+      "id": "study-f75-palantir-dgsi",
+      "y": 2025.9534246575342,
+      "t": "Palantir anuncia la renovación con la DGSI francesa",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contraste documental independiente",
+      "d": "Palantir comunicó la renovación por tres años de su contrato con la DGSI. Interior confirmó posteriormente la continuidad de las licencias y del mantenimiento durante la transición tecnológica.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "FRA"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2025-12-15",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Palantir · Renovación francesa",
+          "url": "https://investors.palantir.com/news-details/2025/Palantir-Announces-Renewal-of-Multi-Year-Contract-with-the-DGSI"
+        },
+        "relatedTelarana": [
+          "on-palantir",
+          "f26-dgsi"
+        ],
+        "additionalSources": [
+          {
+            "title": "Estudio de Palantir en La Telaraña",
+            "url": "https://idealab2026.github.io/la-telarana/palantir/"
+          },
+          {
+            "title": "Senado francés · Respuesta de Interior",
+            "url": "https://www.senat.fr/questions/base/2025/qSEQ251207120.html"
+          }
+        ],
+        "methodologicalLimits": "La fecha es la del anuncio del proveedor. No se conoce por estos documentos el día exacto de la firma. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
+      }
+    },
+    {
+      "id": "study-f75-palantir-mod",
+      "y": 2025.9945205479453,
+      "t": "El Ministerio de Defensa británico firma el acuerdo de continuidad con Palantir",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contraste documental independiente",
+      "d": "Reino Unido firmó con Palantir Technologies UK, Ltd. el acuerdo de licencias y soporte por 240.600.000 £ sin IVA. Adjudicación directa con vigencia del 1 de abril de 2026 al 31 de marzo de 2029.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "GBR"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2025-12-30",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Find a Tender · Contrato firmado",
+          "url": "https://www.find-tender.service.gov.uk/Notice/006344-2026/PDF#page=2"
+        },
+        "relatedTelarana": [
+          "on-palantir",
+          "pltr-mod"
+        ],
+        "additionalSources": [
+          {
+            "title": "Estudio de Palantir en La Telaraña",
+            "url": "https://idealab2026.github.io/la-telarana/palantir/"
+          },
+          {
+            "title": "Find a Tender · Adjudicación directa",
+            "url": "https://www.find-tender.service.gov.uk/Notice/083874-2025/PDF#page=1"
+          }
+        ],
+        "methodologicalLimits": "El anuncio de adjudicación y la ficha del contrato firmado comparten identificador. Se cuenta un solo acuerdo. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
+      }
+    },
+    {
+      "id": "study-f75-palantir-transicion",
+      "y": 2026.3643835616438,
+      "t": "Interior francés informa al Senado sobre la transición de la DGSI",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contraste documental independiente",
+      "d": "La respuesta ministerial describe la adquisición de un primer lote en diciembre de 2024 y la finalización pendiente de otro. Sitúa la continuidad de Palantir en el contexto de la migración.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "FRA"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2026-05-14",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Senado francés · Respuesta de Interior",
+          "url": "https://www.senat.fr/questions/base/2025/qSEQ251207120.html"
+        },
+        "relatedTelarana": [
+          "on-palantir",
+          "f26-dgsi"
+        ],
+        "additionalSources": [
+          {
+            "title": "Estudio de Palantir en La Telaraña",
+            "url": "https://idealab2026.github.io/la-telarana/palantir/"
+          },
+          {
+            "title": "Palantir · Renovación francesa",
+            "url": "https://investors.palantir.com/news-details/2025/Palantir-Announces-Renewal-of-Multi-Year-Contract-with-the-DGSI"
+          }
+        ],
+        "methodologicalLimits": "Es el estado declarado en mayo. No acredita que se haya completado la sustitución. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
+      }
+    },
+    {
+      "id": "study-f75-palantir-polonia",
+      "y": 2026.9041095890411,
+      "t": "Polonia firma un suministro de software con Palantir",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contraste documental independiente",
+      "d": "Defensa polaca anunció la firma en Varsovia de un contrato con Palantir Technologies Poland de software de apoyo a decisiones mediante IA. La comunicación también describe proyectos nacionales en desarrollo.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "POL"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2026-11-27",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Ministerio de Defensa de Polonia",
+          "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje"
+        },
+        "relatedTelarana": [
+          "on-palantir",
+          "pltr-mon"
+        ],
+        "additionalSources": [
+          {
+            "title": "Estudio de Palantir en La Telaraña",
+            "url": "https://idealab2026.github.io/la-telarana/palantir/"
+          }
+        ],
+        "methodologicalLimits": "El comunicado no especifica importe ni plazo. Los proyectos citados no acreditan una sustitución efectiva. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
       }
     }
   ]

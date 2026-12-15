@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92 y F93 conservan en Drive institucional las transcripciones automáticas íntegras mostradas por YouTube (638 y 711 segmentos), sin cotejo del audio ni revisión de afirmaciones. El registro privado y los textos no se publican en la web. F94: transcripción recuperada y auditoría textual registrada. F95–F97: alta de catálogo; documentos privados creados, transcripciones pendientes y sin análisis.",
   "total": 88,
   "counts": {
@@ -10748,13 +10748,23 @@
       "sourceNodesDocumented": 124,
       "sourceRelationsDocumented": 132,
       "documentaryChecks": 12,
-      "sourceTimelineVerifiedEventsCommitted": 3,
+      "sourceTimelineVerifiedEventsCommitted": 13,
       "timelineEventIds": [
         "study-f75-banco-popular-resolucion-2017",
         "study-f75-reserva-federal-blackrock-2020",
-        "study-f75-acuerdo-iran-arabia-saudita-2023"
+        "study-f75-acuerdo-iran-arabia-saudita-2023",
+        "study-f75-palantir-constitucion",
+        "study-f75-palantir-piloto",
+        "study-f75-palantir-sifas",
+        "study-f75-palantir-microsoft",
+        "study-f75-palantir-maven",
+        "study-f75-palantir-alianza",
+        "study-f75-palantir-dgsi",
+        "study-f75-palantir-mod",
+        "study-f75-palantir-transicion",
+        "study-f75-palantir-polonia"
       ],
-      "lastUpdated": "2026-12-05",
+      "lastUpdated": "2026-12-15",
       "qualityNotes": "1.362/1.362 segmentos del TXT de YouTube reabierto en Drive. Minutajes automáticos y turnos pendientes de cotejo en audio. Las menciones y las hipótesis no acreditan relaciones sustantivas."
     },
     {
@@ -12109,9 +12119,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 849,
+    "committedVerifiedEvents": 859,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 533,
+    "fromSourceInReview": 543,
     "fromBibliography": 183,
     "publishedInPages": false,
     "eventsBySource": {
@@ -12781,7 +12791,17 @@
       "75": [
         "study-f75-banco-popular-resolucion-2017",
         "study-f75-reserva-federal-blackrock-2020",
-        "study-f75-acuerdo-iran-arabia-saudita-2023"
+        "study-f75-acuerdo-iran-arabia-saudita-2023",
+        "study-f75-palantir-constitucion",
+        "study-f75-palantir-piloto",
+        "study-f75-palantir-sifas",
+        "study-f75-palantir-microsoft",
+        "study-f75-palantir-maven",
+        "study-f75-palantir-alianza",
+        "study-f75-palantir-dgsi",
+        "study-f75-palantir-mod",
+        "study-f75-palantir-transicion",
+        "study-f75-palantir-polonia"
       ],
       "76": [
         "study-f76-concilio-toledo-589",
