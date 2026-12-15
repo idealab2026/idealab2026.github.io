@@ -15054,7 +15054,7 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-1984-diario-winston": ["cultura","ficcion: objeto narrativo que registra la experiencia del protagonista."]
   ,"libro-1984-proles-orwell": ["cultura","ficcion: grupo social definido por el universo de 1984."]
   ,"libro-1984-dos-minutos-odio": ["cultura","ficcion: ritual colectivo de la narración."]
-  ,"libro-1984-obrien-orwell": ["cultura","ficcion: personaje cuya disidencia Winston supone sin prueba en la primera parte."]
+  ,"libro-1984-obrien-orwell": ["cultura","ficcion: personaje que declara una alianza no corroborada por la escena."]
   ,"libro-1984-goldstein-orwell": ["cultura","ficcion: figura del discurso propagandístico de la novela."]
   ,"libro-1984-senora-parsons": ["cultura","ficcion: vecina de Winston en la novela."]
   ,"libro-1984-syme-orwell": ["cultura","ficcion: personaje que explica nuevalengua."]
@@ -15069,4 +15069,7 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-1984-departamento-ficcion-orwell": ["cultura","ficcion: productor mecánico de novelas en el universo narrativo."]
   ,"libro-1984-pornosec-orwell": ["cultura","ficcion: subsección narrativa del Departamento de Ficción."]
   ,"libro-1984-cuarto-charrington-orwell": ["cultura","ficcion: refugio aparentemente privado de la novela."]
+  ,"libro-1984-semana-odio-orwell": ["cultura","ficcion: campaña propagandistica del universo narrativo."]
+  ,"libro-1984-esteasia-orwell": ["cultura","ficcion: superestado del universo narrativo."]
+  ,"libro-1984-libro-goldstein-orwell": ["cultura","ficcion: volumen de autoria atribuida que Winston lee en la novela."]
 };

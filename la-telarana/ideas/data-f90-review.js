@@ -1,4 +1,4 @@
-/* F90: parte 1 y parte 2 hasta capítulo 8; lectura canónica de ficción. */
+/* F90: parte 1 y parte 2 hasta capítulo 9; lectura canónica de ficción. */
 (function(){
 "use strict";
 const graph=window.IDEALAB_IDEAS_GRAPH;
@@ -6,7 +6,7 @@ if(!graph||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw Error(
 const sourceId="libro-1984",title="1984",author="George Orwell";
 const hash="ec796b333eae6aa2e3559f0b2f8b5f43d5a4981932b598cec400c67110c2f2a7";
 const book=(window.IdeaLabBibliography||[]).find(item=>item.id===sourceId);
-if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==349605)throw Error("F90: revisión canónica desincronizada");
+if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==434484)throw Error("F90: revisión canónica desincronizada");
 graph.sourceProgress[sourceId]=book.canonicalDriveReview;
 function ev(a,b,description){return {sourceId,anchor:"Caracteres "+a+"–"+(b-1),characterRange:[a,b],archiveSha256:hash,readAt:"2026-12-15",role:"interpretacion_literaria",description,verifiedFromCanonical:true,speaker:"Narrador y personajes de la novela"};}
 const specs=[
@@ -29,7 +29,12 @@ const specs=[
  ["bombas-hipotesis","Una hipótesis de personaje sobre la autoría de ataques","Julia sospecha que Oceanía puede lanzar bombas sobre su propia población. La novela registra su conjetura; el pasaje no verifica la autoría de los ataques.","Método","¿Qué evidencias independientes exigiría atribuir un ataque?",289000,293000],
  ["invitacion-obrien","Ambigüedad de una invitación privada","O'Brien ofrece a Winston la dirección de su apartamento mediante un diccionario. Winston ve una señal de conspiración, pero el gesto no demuestra la identidad ni las intenciones de O'Brien.","Método","¿Cómo distinguir conducta observada e intención inferida en un testimonio?",307198,312743],
  ["memoria-familiar","Culpa y memoria sin destino verificado","Winston recuerda haber quitado una ración de chocolate a su hermana. No sabe qué les ocurrió después a ella y a su madre; su culpa es una valoración personal.","Psicología y cultura","¿Cómo separar el recuerdo de un acto, la interpretación moral y un desenlace desconocido?",317500,322000],
- ["hermandad-declarada","Declaración de alianza sin corroboración","En su apartamento, O'Brien dice que existe la Hermandad y que participa en ella. La escena documenta la declaración de un personaje, no la realidad de la organización ni su lealtad.","Método","¿Qué haría falta para corroborar una fuente que dice pertenecer a una red clandestina?",333000,337000]
+ ["hermandad-declarada","Declaración de alianza sin corroboración","En su apartamento, O'Brien dice que existe la Hermandad y que participa en ella. La escena documenta la declaración de un personaje, no la realidad de la organización ni su lealtad.","Método","¿Qué haría falta para corroborar una fuente que dice pertenecer a una red clandestina?",333000,337000],
+ ["enemigo-reasignado","Reasignación súbita del enemigo en la ficción","Durante la Semana del Odio, el orador cambia de Eurasia a Esteasia y el archivo se reescribe para borrar el giro. Es un episodio de la novela, no una guerra histórica.","Lenguaje y poder","¿Qué rastros independientes permiten reconstruir un cambio oficial borrado de los registros?",351000,359000],
+ ["guerra-excedente","La guerra como mecanismo de consumo según el libro interno","El volumen atribuido a Goldstein sostiene que una guerra continua consume el excedente y conserva la jerarquía. Es una tesis de un texto dentro de la ficción, no una explicación empírica general acreditada.","Política","¿Qué datos permitirían probar una relación causal entre gasto bélico, consumo y desigualdad?",369000,377000],
+ ["clases-ciclicas","Esquema cíclico de clases en el libro interno","El libro atribuido a Goldstein plantea un ciclo de clases alta, media y baja y una estrategia del Partido para detenerlo. La generalización sobre toda la historia es una tesis interna del relato.","Historia","¿Qué casos históricos desafían el modelo de tres clases y repetición invariable?",396947,405000],
+ ["doblepiensa","Doblepiensa como disciplina descrita en el libro interno","El texto leído por Winston describe sostener ideas contradictorias y rehacer recuerdos para preservar la infalibilidad del Partido. El concepto organiza la ficción; su validez fuera de ella requiere estudio separado.","Psicología y cultura","¿Cómo diferenciar obediencia pública, creencia privada y reconstrucción del recuerdo en fuentes reales?",421000,429000],
+ ["motivo-abierto","El texto interno deja abierto el motivo del poder","Winston llega al final de lo leído sin hallar la respuesta al porqué del dominio; Julia se duerme. No convertir la explicación sobre el mecanismo en prueba del motivo último.","Método","¿Cómo separar descripción de un mecanismo y atribución de intención?",431000,434484]
 ];
 const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f90-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)],ontology:"literary_interpretation"};});
 const pairs=[
@@ -47,7 +52,12 @@ const pairs=[
  ["syme-borrado","archivo","ejemplo","La eliminación del nombre de Syme muestra un efecto concreto de intervención de registros."],
  ["bombas-hipotesis","sospecha","requisito_probatorio","Ambas inferencias exigen corroboración independiente antes de atribuir una intención o un autor."],
  ["invitacion-obrien","hermandad-declarada","desarrollo","La invitación conduce a una declaración posterior, cuya veracidad sigue sin verificarse."],
- ["memoria-familiar","memoria","relaciona","El recuerdo íntimo de Winston y el testimonio del anciano tienen límites distintos para reconstruir el pasado."]
+ ["memoria-familiar","memoria","relaciona","El recuerdo íntimo de Winston y el testimonio del anciano tienen límites distintos para reconstruir el pasado."],
+ ["enemigo-reasignado","archivo","ejemplo","La reescritura inmediata tras el cambio de enemigo muestra el trabajo de Archivos en otra escala."],
+ ["guerra-excedente","privilegio","relaciona","El libro interno atribuye una función a la escasez que Winston observa como diferencia de acceso a bienes."],
+ ["clases-ciclicas","guerra-excedente","relaciona","Ambas tesis del libro interno buscan explicar la persistencia de jerarquías en el universo ficticio."],
+ ["doblepiensa","enemigo-reasignado","ejemplo","El cambio del enemigo ilustra la disciplina de afirmar continuidad después de una rectificación."],
+ ["motivo-abierto","clases-ciclicas","limite","La descripción del ciclo y de su interrupción no resuelve por sí sola el motivo del poder."]
 ];
 const byKey=new Map(specs.map(r=>[r[0],r]));
 const edges=pairs.map((r,i)=>{const [a,b,kind,note]=r,x=byKey.get(a),y=byKey.get(b);return {id:"r-f90-"+String(i+1).padStart(3,"0"),from:"idea-f90-"+a,to:"idea-f90-"+b,kind,note,evidence:[ev(x[5],x[6],note),ev(y[5],y[6],note)]};});
