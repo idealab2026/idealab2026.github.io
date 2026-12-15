@@ -45367,6 +45367,40 @@
   [1088485,1098083,"5ffc79dc3a1e6f35646a72b243fb6220e2a16a3463a84326472cc84f000b2113","Capítulo 42 · El señor Bertuccio: compra de Auteuil y temor del mayordomo."],
   [1098083,1112885,"37d74f5390d0d277a27dcac3b9cb83f7e360d48a1b71a32692878fb3664d4928","Capítulo 43 · La casa de Auteuil: acusación de Bertuccio y declaración incompleta bajo presión."]
  ].map(([start,end,sha256,findings])=>({start,end,sha256,readAt:"2026-12-15",method:"Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16. Narración y notas editoriales separadas.",findings})));
+ /* F83, capítulos 44–48: hechos narrativos y testimonios, sin incorporarlos a la cronología histórica. */
+ const monte44=monte39;
+ if(monte44.canonicalDriveReview.batches.at(-1).end!==1112885)throw Error("F83: cursor 44 no reconciliado");
+ const nextNarrative=[
+  ["israel-bertuccio","Israël Bertuccio","Personaje ficticio",44,1112885,1130000,"Hermano de Giovanni; su muerte en Nîmes es relatada por Giovanni, no documentada como hecho histórico."],
+  ["assunta","Assunta","Personaje ficticio",44,1112885,1160843,"Cuñada de Giovanni y cuidadora de Benedetto; los sucesos posteriores se conocen por el relato de Giovanni."],
+  ["ataque-villefort-bertuccio","Ataque de Bertuccio a Villefort","Acontecimiento ficticio",44,1112885,1130000,"Bertuccio relata que hirió con un cuchillo a Villefort; más adelante el conde advierte que Villefort no murió."],
+  ["benedetto","Benedetto","Personaje ficticio",44,1112885,1160843,"Niño recuperado del hospicio por Assunta; la caracterización posterior procede del relato de Bertuccio."],
+  ["relato-bertuccio","Relato retrospectivo de Bertuccio","Declaración ficticia",44,1112885,1160843,"Abarca la venganza, el niño, la posada y la acusación contra Caderousse; incluye observación directa, recuerdos y datos recibidos de terceros."],
+  ["joannes-platero","Joannès, el platero","Personaje ficticio",44,1140000,1174843,"Compra el diamante y muere en la posada; Bertuccio estaba dormido durante la agresión y describe el resultado al despertar."],
+  ["muerte-joannes-posada","Muerte de Joannès en la posada","Acontecimiento ficticio",45,1160843,1185670,"Bertuccio encuentra al platero herido y relata su muerte; la autoría se atribuye después a la confesión de Caderousse."],
+  ["credito-danglars-conde","Crédito solicitado por el conde a Danglars","Operación ficticia",46,1185670,1211750,"Danglars recibe una carta de crédito ilimitado y negocia con el conde una previsión de seis millones para el primer año."],
+  ["caballos-tordos-danglars","Caballos tordos de la baronesa Danglars","Objeto ficticio",46,1185670,1236738,"Danglars vende los caballos; el conde los devuelve como regalo. Su carrera posterior termina con la intervención de Ali."],
+  ["heloise-villefort","Héloïse de Villefort","Personaje ficticio",47,1211750,1236738,"Viaja con su hijo Édouard en el carruaje desbocado y agradece el rescate; su carta posterior difunde su versión."],
+  ["edouard-villefort","Édouard de Villefort","Personaje ficticio",47,1211750,1236738,"Hijo de Héloïse; pierde el sentido durante el incidente y reacciona al preparado que le da el conde, sin inferir eficacia médica general."],
+  ["rescate-carruaje-villefort","Detención del carruaje de Héloïse y Édouard","Acontecimiento ficticio",47,1211750,1236738,"Ali detiene los caballos desbocados tras una instrucción previa del conde; el pasaje no revela qué causó la estampida."],
+  ["debate-justicia-providencia","Debate entre Villefort y el conde sobre justicia y Providencia","Diálogo ficticio",48,1236738,1262460,"El conde se presenta como agente de la Providencia y discute el talión; son posiciones de personajes, no tesis acreditadas por la obra."]
+ ];
+ monte44.entities.push(...nextNarrative.map(([id,name,kind,chapter,start,end,note])=>({id,name,kind,subtitle:`Universo narrativo · F83 · capítulo ${chapter}`,note:`Capítulo ${chapter} · ${note}`,characterRange:[start,end],archiveSha256:monteSha,ontology:"fiction"})));
+ monte44.relationships.push(...[
+  {a:"ataque-villefort-bertuccio",b:"villefort",type:"Ficción · Ataque relatado",note:"Bertuccio afirma haber apuñalado a Villefort; no se presenta como muerte confirmada.",characterRange:[1126500,1130000]},
+  {a:"assunta",b:"benedetto",type:"Ficción · Crianza",note:"Bertuccio relata que Assunta recuperó y crió a Benedetto.",characterRange:[1133000,1141000]},
+  {a:"joannes-platero",b:"diamante-caderousse",type:"Ficción · Compraventa",note:"Joannès compra el diamante; el precio y sus circunstancias proceden del relato de Bertuccio.",characterRange:[1147000,1155000]},
+  {a:"credito-danglars-conde",b:"danglars",type:"Ficción · Negociación bancaria",note:"Danglars acepta una previsión inicial de seis millones; la riqueza de origen familiar es una declaración del conde.",characterRange:[1200000,1211750]},
+  {a:"rescate-carruaje-villefort",b:"ali-criado",type:"Ficción · Rescate",note:"Ali detiene el carruaje; no se infiere que él o el conde provocasen la estampida.",characterRange:[1223000,1230000]},
+  {a:"debate-justicia-providencia",b:"villefort",type:"Ficción · Interlocutor",note:"Villefort discute la pretensión providencial del conde, sin que el diálogo la valide.",characterRange:[1243000,1262460]}
+ ].map(r=>({...r,source:monteSource,confidence:"documentado",claimStatus:"relacion_narrativa",archiveSha256:monteSha})));
+ monte44.canonicalDriveReview.batches.push(...[
+  [1112885,1160843,"db5f70c25e481fa740255b68f57eee4be80eb33bd072b3d918af48c0a15439c8","Capítulo 44 · La vendetta: relato atribuido de Bertuccio, ataque a Villefort, rescate de Benedetto y venta del diamante."],
+  [1160843,1185670,"2da0686322720103f3772e330a95599fb85fda444a9392f367d1414b0a6edd53","Capítulo 45 · La lluvia de sangre: testimonio limitado sobre la agresión en la posada, arresto, confesión posterior de Caderousse y muerte de Assunta relatada."],
+  [1185670,1211750,"61fe0cb810835ed093d5a785755821a890509c140818108616c4f2e65138d6e6","Capítulo 46 · El crédito ilimitado: compra de caballos, disciplina doméstica y negociación bancaria ficticia."],
+  [1211750,1236738,"5b0dcaf57eefa3d92103ef01c5ad744176be9c9e25d8188655973382a0581a27","Capítulo 47 · El tiro de caballos tordos: regalo, rescate por Ali y reputación difundida por carta y prensa."],
+  [1236738,1262460,"26d5ec44c5b4b0e5706f6f295cac9aca9ca5e3babe9540e100a2782d5f8117eb","Capítulo 48 · Ideología: diálogo atribuido sobre justicia, Providencia, poder y limitación humana."]
+ ].map(([start,end,sha256,findings])=>({start,end,sha256,readAt:"2026-12-15",method:"Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16. Narración, testimonio y notas editoriales separados.",findings})));
  function position(date) {
   const [year, month, day] = date.split("-").map(Number);
   if (!month) return year;
