@@ -14998,5 +14998,13 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "f92-rand-extending-russia": ["global","fuente_geopolitica: estudio de opciones estratégicas relativo a Rusia; no orden ejecutiva."],
   "f92-un-2758": ["global","diplomacia: resolución multilateral sobre representación de China ante la ONU."],
   "f92-save-children-2026": ["sociedad","publicacion: informe mundial sobre violaciones graves contra niños en conflictos."],
-  "f92-ayuda-israel-2019-2028": ["oriente","contexto_documentado: memorando de asistencia militar estadounidense a Israel."]
+  "f92-ayuda-israel-2019-2028": ["oriente","contexto_documentado: memorando de asistencia militar estadounidense a Israel."],
+  "f95-episodio": ["tecnologia","publicacion: entrevista a los fundadores de un proveedor de software y tecnología."],
+  "f95-joe-lonsdale": ["tecnologia","actividad: emprendedor y participante fundador de Palantir."],
+  "f95-dod": ["tecnologia","contexto_documentado: cliente institucional en el proceso de compra de software militar."],
+  "f95-dcgs-a2": ["tecnologia","contexto_documentado: proceso de contratación de un sistema de información militar."],
+  "f95-aip": ["tecnologia","actividad: plataforma de integración de IA comercializada por Palantir."],
+  "f95-camas": ["sociedad","contexto_documentado: cifra de asignación hospitalaria atribuida al proveedor, pendiente de verificar."],
+  "f95-fiscalia-ucrania": ["global","cooperacion: institución ucraniana que describió una colaboración tecnológica para investigar posibles crímenes de guerra."],
+  "f95-acceso-segmentado": ["tecnologia","disciplina: control de visibilidad de datos descrito en la entrevista."]
 };

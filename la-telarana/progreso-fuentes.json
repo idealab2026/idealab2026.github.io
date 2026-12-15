@@ -1,7 +1,7 @@
 {
   "version": 2,
   "updatedAt": "2026-12-15",
-  "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95–F97: transcripciones originales en inglés guardadas y verificadas en Drive institucional, sin análisis. Los textos y datos privados no se publican en la web.",
+  "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96–F97: transcripciones originales en inglés guardadas y verificadas en Drive institucional, sin análisis. Los textos y datos privados no se publican en la web.",
   "total": 88,
   "counts": {
     "reviewedPublished": 3,
@@ -12282,9 +12282,12 @@
       "transcriptDocHasFullText": true,
       "transcriptAudioMatched": false,
       "verifiedMinuteReferences": 0,
-      "verifiedParticipants": [],
+      "verifiedParticipants": [
+        "Joe Lonsdale",
+        "Alex Karp"
+      ],
       "lastUpdated": "2026-12-15",
-      "qualityNotes": "Transcripción original en inglés guardada y leída de vuelta del Doc institucional; análisis, audio y QA integral aún no realizados.",
+      "qualityNotes": "1.275/1.275 segmentos del Doc canónico leídos en ocho lotes con huella. Contraste selectivo publicado; audio, cifras del proveedor y QA integral pendientes.",
       "canonicalDriveReview": {
         "version": 1,
         "source": "IDEA_LAB_DRIVE_CANONICAL",
@@ -12294,13 +12297,149 @@
         "totalUnits": 1275,
         "readbackVerified": true,
         "lastRead": "2026-12-15",
-        "batches": [],
+        "batches": [
+          {
+            "start": 0,
+            "end": 160,
+            "sha256": "7f1c6200b41550b33b49829df8fc217faaa0b3252aaeca8a11bffd20ffabdab6",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Optimismo estadounidense, presentación y posición de los fundadores.",
+            "startSec": 0,
+            "endSec": 415
+          },
+          {
+            "start": 160,
+            "end": 320,
+            "sha256": "59b78147a17da77f236d42e4f0463ed19c79c61e13dffcc40b268a385407dee6",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Trayectoria intelectual, libertades civiles y cultura empresarial.",
+            "startSec": 415,
+            "endSec": 835
+          },
+          {
+            "start": 320,
+            "end": 480,
+            "sha256": "072dc41a88983941f150b97e46405414ef5bdff31a37042c37d1889ce52410e8",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Talento fundador, gestión y venta a instituciones.",
+            "startSec": 835,
+            "endSec": 1204
+          },
+          {
+            "start": 480,
+            "end": 640,
+            "sha256": "d44f4a03b2f212f0ba934de88618c5eba9f5afc4487d291a8bbf609246c34dfd",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Capital riesgo, litigio militar y compra de software comercial.",
+            "startSec": 1204,
+            "endSec": 1559
+          },
+          {
+            "start": 640,
+            "end": 800,
+            "sha256": "ccb1cd67ba779857914a918455182d733f806e32910e879513b3c76817cbdaac",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Propuesta del 1 % y demostraciones con datos reales.",
+            "startSec": 1559,
+            "endSec": 1908
+          },
+          {
+            "start": 800,
+            "end": 960,
+            "sha256": "eb7b9cf69d45fd23c218e74a7c04f824033ed0fbbc5413da52a1257a9f5d4375",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "AIP, cifra de camas hospitalarias y privacidad.",
+            "startSec": 1908,
+            "endSec": 2290
+          },
+          {
+            "start": 960,
+            "end": 1120,
+            "sha256": "9dcf82d960b9f22bad79971f886585f5fccae315ec4351885fd485b2feec53d2",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Ucrania, posibles crímenes de guerra y acceso segmentado.",
+            "startSec": 2290,
+            "endSec": 2697
+          },
+          {
+            "start": 1120,
+            "end": 1275,
+            "sha256": "58bb3d07aa1f8fece6e0cb9ad40490e435b346bd49c139ea35f8ddfccf255b3d",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Industria de defensa, autonomía y libertad de expresión.",
+            "startSec": 2697,
+            "endSec": 3055
+          }
+        ],
         "ingestionCheck": {
           "sha256": "84bc62a989ca0744991cfe4060f90c94860e3d03e7a1a76e7d2ffc8bd1c116d1",
           "checkedAt": "2026-12-15",
           "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los segmentos en inglés extraídos de YouTube. Documenta integridad de ingestión, no lectura semántica ni audio.",
           "result": "Transcripción original en inglés guardada y verificada; análisis por lotes, audio y QA editorial pendientes."
         }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-95-alex-karp.js",
+      "sourceNodesDocumented": 10,
+      "sourceRelationsDocumented": 9,
+      "documentaryChecks": 7,
+      "sourceTimelineVerifiedEventsCommitted": 0,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "ef778a06a7af22e8b7d9a1d3357a1e5ae14d543908df49b3228f306a6aa5f6a5",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 1275,
+        "reviewedRanges": [
+          [
+            0,
+            160
+          ],
+          [
+            160,
+            320
+          ],
+          [
+            320,
+            480
+          ],
+          [
+            480,
+            640
+          ],
+          [
+            640,
+            800
+          ],
+          [
+            800,
+            960
+          ],
+          [
+            960,
+            1120
+          ],
+          [
+            1120,
+            1275
+          ]
+        ],
+        "reviewedSegments": 1275,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-15",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 1275,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "1.275/1.275 segmentos leídos en ocho lotes. Cotejo de audio, turnos y nombres pendiente. El 13–14 % de asignación de camas, beneficios de producto y capacidades militares no se toman como hechos independientemente demostrados."
       }
     },
     {
@@ -34455,21 +34594,71 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "transcripcion_recuperada_sin_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 10,
+            "relations": 9,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
+            "statements": 14,
+            "independentChecks": 7,
             "verifiedTimelineEvents": 0,
             "captionSegments": 1275
           },
-          "nextAction": "Leer por lotes el texto canónico de Drive, extraer entidades e ideas, contrastar afirmaciones, cotejar audio y ejecutar QA editorial.",
-          "confidence": "texto_original_de_youtube_sin_cotejo_de_audio"
+          "nextAction": "Cotejar audio y nombres, obtener métricas externas de salud, seguridad y rendimiento y ejecutar QA editorial integral.",
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "ef778a06a7af22e8b7d9a1d3357a1e5ae14d543908df49b3228f306a6aa5f6a5",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 1275,
+            "reviewedRanges": [
+              [
+                0,
+                160
+              ],
+              [
+                160,
+                320
+              ],
+              [
+                320,
+                480
+              ],
+              [
+                480,
+                640
+              ],
+              [
+                640,
+                800
+              ],
+              [
+                800,
+                960
+              ],
+              [
+                960,
+                1120
+              ],
+              [
+                1120,
+                1275
+              ]
+            ],
+            "reviewedSegments": 1275,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-15",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 1275,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "1.275/1.275 segmentos leídos en ocho lotes. Cotejo de audio, turnos y nombres pendiente. El 13–14 % de asignación de camas, beneficios de producto y capacidades militares no se toman como hechos independientemente demostrados."
+          }
         },
         "canonicalDriveReview": {
           "version": 1,
@@ -34480,7 +34669,88 @@
           "totalUnits": 1275,
           "readbackVerified": true,
           "lastRead": "2026-12-15",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 160,
+              "sha256": "7f1c6200b41550b33b49829df8fc217faaa0b3252aaeca8a11bffd20ffabdab6",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Optimismo estadounidense, presentación y posición de los fundadores.",
+              "startSec": 0,
+              "endSec": 415
+            },
+            {
+              "start": 160,
+              "end": 320,
+              "sha256": "59b78147a17da77f236d42e4f0463ed19c79c61e13dffcc40b268a385407dee6",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Trayectoria intelectual, libertades civiles y cultura empresarial.",
+              "startSec": 415,
+              "endSec": 835
+            },
+            {
+              "start": 320,
+              "end": 480,
+              "sha256": "072dc41a88983941f150b97e46405414ef5bdff31a37042c37d1889ce52410e8",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Talento fundador, gestión y venta a instituciones.",
+              "startSec": 835,
+              "endSec": 1204
+            },
+            {
+              "start": 480,
+              "end": 640,
+              "sha256": "d44f4a03b2f212f0ba934de88618c5eba9f5afc4487d291a8bbf609246c34dfd",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Capital riesgo, litigio militar y compra de software comercial.",
+              "startSec": 1204,
+              "endSec": 1559
+            },
+            {
+              "start": 640,
+              "end": 800,
+              "sha256": "ccb1cd67ba779857914a918455182d733f806e32910e879513b3c76817cbdaac",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Propuesta del 1 % y demostraciones con datos reales.",
+              "startSec": 1559,
+              "endSec": 1908
+            },
+            {
+              "start": 800,
+              "end": 960,
+              "sha256": "eb7b9cf69d45fd23c218e74a7c04f824033ed0fbbc5413da52a1257a9f5d4375",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "AIP, cifra de camas hospitalarias y privacidad.",
+              "startSec": 1908,
+              "endSec": 2290
+            },
+            {
+              "start": 960,
+              "end": 1120,
+              "sha256": "9dcf82d960b9f22bad79971f886585f5fccae315ec4351885fd485b2feec53d2",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Ucrania, posibles crímenes de guerra y acceso segmentado.",
+              "startSec": 2290,
+              "endSec": 2697
+            },
+            {
+              "start": 1120,
+              "end": 1275,
+              "sha256": "58bb3d07aa1f8fece6e0cb9ad40490e435b346bd49c139ea35f8ddfccf255b3d",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Industria de defensa, autonomía y libertad de expresión.",
+              "startSec": 2697,
+              "endSec": 3055
+            }
+          ],
           "ingestionCheck": {
             "sha256": "84bc62a989ca0744991cfe4060f90c94860e3d03e7a1a76e7d2ffc8bd1c116d1",
             "checkedAt": "2026-12-15",

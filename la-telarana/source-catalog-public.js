@@ -2528,7 +2528,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=TEfTVozgiNs",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "Joe Lonsdale",
     "participants": [
@@ -2540,14 +2540,20 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 10,
       "targetStatements": 17,
       "targetReferences": 6,
-      "textCoverage": null,
-      "textBasis": null,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
-      "originalUnavailable": false
+      "recordedStatements": 14,
+      "recordedChecks": 7,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 1275,
+        "totalSegments": 1275,
+        "complete": false
+      }
     }
   },
   {
