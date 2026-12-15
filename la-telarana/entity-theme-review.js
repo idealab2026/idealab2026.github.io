@@ -15088,4 +15088,10 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-psicologia-dinero-warren-buffett-housel": ["finanzas","actividad: ejemplo del autor sobre inversion prolongada."]
   ,"libro-psicologia-dinero-jesse-livermore": ["finanzas","actividad: inversor citado en el capitulo de conservacion de riqueza."]
   ,"libro-psicologia-dinero-abraham-germansky": ["finanzas","contexto_historico: desaparicion citada por el autor, sin desenlace confirmado."]
+  ,"libro-psicologia-dinero-walt-disney-housel": ["cultura","identidad: productor cinematografico usado como ejemplo de resultados concentrados."]
+  ,"libro-psicologia-dinero-jp-morgan-housel": ["finanzas","actividad: gestion de activos que publica un estudio citado."]
+  ,"libro-psicologia-dinero-russell-3000-housel": ["finanzas","contexto_documentado: indice usado como universo estadistico en el ejemplo."]
+  ,"libro-psicologia-dinero-angus-campbell": ["sociedad","disciplina: investigador de bienestar al que cita Housel."]
+  ,"libro-psicologia-dinero-derek-sivers": ["cultura","identidad: testimonio personal citado en el capitulo de autonomia."]
+  ,"libro-psicologia-dinero-ronald-read-housel": ["finanzas","contexto_historico: ejemplo de riqueza poco visible citado por el autor."]
 };
