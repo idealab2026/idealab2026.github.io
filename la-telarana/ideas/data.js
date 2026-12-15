@@ -1,7 +1,7 @@
 /* LA TELARAÑA DE LAS IDEAS — grafo conceptual independiente. */
 window.IDEALAB_IDEAS_GRAPH = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "editorialNotice": "Las referencias acreditan que un discurso o argumento aparece en una fuente; no prueban su validez. Los vínculos conceptuales no son pruebas empíricas.",
   "nodes": [
     {
@@ -139328,6 +139328,247 @@ window.IDEALAB_IDEAS_GRAPH = {
         "location": "15. La vida después del Antropoceno",
         "exactQuote": false
       }
+    },
+    {
+      "id": "idea-pltr-dependencia",
+      "title": "Dependencia estratégica y coste de sustitución",
+      "statement": "Una secuencia de prueba, compra e inversión complementaria puede elevar el coste de migrar. La secuencia española no cuantifica ese coste.",
+      "kind": "mecanismo",
+      "domain": "Palantir y la defensa europea",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "label": "IDEA LAB · contraste documental de F75",
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "location": "Subtítulos 1:49:14–1:52:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué coste, plazo y pérdida de servicio tendría una migración ensayada frente a renovar?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "1:49:14–1:52:21 · subtítulos",
+          "characterRange": [
+            132061,
+            136106
+          ],
+          "readAt": "2026-12-15",
+          "role": "contexto_editorial",
+          "description": "La entrevista motiva la pregunta. La formulación y el contraste son de IDEA LAB.",
+          "verifiedFromCanonical": true
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Defensa, 2022",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-B-2022-38392"
+        },
+        {
+          "label": "BOE · Defensa, 2023",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-B-2023-33369"
+        },
+        {
+          "label": "Defensa · Expediente de ampliación",
+          "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?DocumentIdParam=2025-d4a4ad1f-3350-4afc-a699-70cf65412826&cmpntname=GetDocumentsById&source=library&srv=cmpnt#page=37"
+        },
+        {
+          "label": "Find a Tender · Contrato firmado",
+          "url": "https://www.find-tender.service.gov.uk/Notice/006344-2026/PDF#page=2"
+        },
+        {
+          "label": "Abrir el estudio en La Telaraña",
+          "url": "https://idealab2026.github.io/la-telarana/palantir/"
+        }
+      ]
+    },
+    {
+      "id": "idea-pltr-soberania",
+      "title": "Soberanía tecnológica y custodia de datos",
+      "statement": "Un Estado puede controlar el acceso a sus datos y depender de un tercero para mantener el software. Son capacidades que se pueden evaluar por separado.",
+      "kind": "concepto",
+      "domain": "Palantir y la defensa europea",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "label": "IDEA LAB · contraste documental de F75",
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "location": "Subtítulos 1:49:14–1:52:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tareas puede mantener el organismo con personal propio cuando vence el soporte?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "1:49:14–1:52:21 · subtítulos",
+          "characterRange": [
+            132061,
+            136106
+          ],
+          "readAt": "2026-12-15",
+          "role": "contexto_editorial",
+          "description": "La entrevista motiva la pregunta. La formulación y el contraste son de IDEA LAB.",
+          "verifiedFromCanonical": true
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Senado francés · Respuesta de Interior",
+          "url": "https://www.senat.fr/questions/base/2025/qSEQ251207120.html"
+        },
+        {
+          "label": "Ministerio de Defensa de Polonia",
+          "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje"
+        },
+        {
+          "label": "Abrir el estudio en La Telaraña",
+          "url": "https://idealab2026.github.io/la-telarana/palantir/"
+        }
+      ]
+    },
+    {
+      "id": "idea-pltr-ia",
+      "title": "Inteligencia artificial en defensa y autoridad de decisión",
+      "statement": "El anuncio de adquisición de un sistema de IA acredita una compra. Atribuirle autonomía decisoria exige documentación distinta.",
+      "kind": "metodo",
+      "domain": "Palantir y la defensa europea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "label": "IDEA LAB · contraste documental de F75",
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "location": "Subtítulos 1:49:14–1:52:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién tiene autoridad formal y quién deja constancia de la revisión?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "1:49:14–1:52:21 · subtítulos",
+          "characterRange": [
+            132061,
+            136106
+          ],
+          "readAt": "2026-12-15",
+          "role": "contexto_editorial",
+          "description": "La entrevista motiva la pregunta. La formulación y el contraste son de IDEA LAB.",
+          "verifiedFromCanonical": true
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "NCIA · Maven Smart System NATO",
+          "url": "https://www.ncia.nato.int/newsroom/news/nato-acquires-aienabled-warfighting-system"
+        },
+        {
+          "label": "Ministerio de Defensa de Polonia",
+          "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje"
+        },
+        {
+          "label": "Abrir el estudio en La Telaraña",
+          "url": "https://idealab2026.github.io/la-telarana/palantir/"
+        }
+      ]
+    },
+    {
+      "id": "idea-pltr-concentracion",
+      "title": "Concentración empresarial y competencia efectiva",
+      "statement": "Un mismo fabricante aparece en varios expedientes. Para medir concentración sectorial hace falta conocer también el mercado relevante, los demás proveedores y sus ventas comparables.",
+      "kind": "metodo",
+      "domain": "Palantir y la defensa europea",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "label": "IDEA LAB · contraste documental de F75",
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "location": "Subtítulos 1:49:14–1:52:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte de la contratación comparable reúne cada proveedor en un periodo común?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "1:49:14–1:52:21 · subtítulos",
+          "characterRange": [
+            132061,
+            136106
+          ],
+          "readAt": "2026-12-15",
+          "role": "contexto_editorial",
+          "description": "La entrevista motiva la pregunta. La formulación y el contraste son de IDEA LAB.",
+          "verifiedFromCanonical": true
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Defensa, 2023",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-B-2023-33369"
+        },
+        {
+          "label": "Find a Tender · Contrato firmado",
+          "url": "https://www.find-tender.service.gov.uk/Notice/006344-2026/PDF#page=2"
+        },
+        {
+          "label": "NCIA · Evaluación competitiva",
+          "url": "https://www.ncia.nato.int/newsroom/news/nato-accelerates-transformation-of-air-command-and-control-with-key-contract-awards"
+        },
+        {
+          "label": "Abrir el estudio en La Telaraña",
+          "url": "https://idealab2026.github.io/la-telarana/palantir/"
+        }
+      ]
+    },
+    {
+      "id": "idea-pltr-salida",
+      "title": "Prueba de salida y alternativas europeas",
+      "statement": "El caso francés permite preguntar qué componentes pueden reemplazarse por separado. Comprar una primera licencia nacional no acredita una migración completa.",
+      "kind": "objecion",
+      "domain": "Palantir y la defensa europea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "label": "IDEA LAB · contraste documental de F75",
+        "sourceId": "F75",
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "location": "Subtítulos 1:49:14–1:52:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué componentes se han sustituido y cuáles siguen dependiendo del proveedor anterior?",
+      "evidence": [
+        {
+          "sourceId": "F75",
+          "anchor": "1:49:14–1:52:21 · subtítulos",
+          "characterRange": [
+            132061,
+            136106
+          ],
+          "readAt": "2026-12-15",
+          "role": "contexto_editorial",
+          "description": "La entrevista motiva la pregunta. La formulación y el contraste son de IDEA LAB.",
+          "verifiedFromCanonical": true
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Senado francés · Respuesta de Interior",
+          "url": "https://www.senat.fr/questions/base/2025/qSEQ251207120.html"
+        },
+        {
+          "label": "Ministerio de Defensa de Polonia",
+          "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje"
+        },
+        {
+          "label": "Thales y Atos · Creación de Athea",
+          "url": "https://www.thalesgroup.com/en/print/pdf/node/13916#page=1"
+        },
+        {
+          "label": "Abrir el estudio en La Telaraña",
+          "url": "https://idealab2026.github.io/la-telarana/palantir/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -173873,6 +174114,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3266",
       "to": "idea-3230"
+    },
+    {
+      "id": "r-pltr-dependencia-soberania",
+      "from": "idea-pltr-dependencia",
+      "to": "idea-pltr-soberania",
+      "kind": "precisa",
+      "note": "El coste de salida y el control institucional de los datos son dimensiones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-pltr-soberania-ia",
+      "from": "idea-pltr-soberania",
+      "to": "idea-pltr-ia",
+      "kind": "precisa",
+      "note": "Distinguir acceso, mantenimiento y decisión evita confundir la función del proveedor con la competencia pública.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-pltr-concentracion-dependencia",
+      "from": "idea-pltr-concentracion",
+      "to": "idea-pltr-dependencia",
+      "kind": "precisa",
+      "note": "La reiteración de proveedores no mide por sí sola el coste de salida de cada cliente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-pltr-salida-dependencia",
+      "from": "idea-pltr-salida",
+      "to": "idea-pltr-dependencia",
+      "kind": "precisa",
+      "note": "Una migración verificada permitiría poner a prueba la hipótesis de dependencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-pltr-salida-soberania",
+      "from": "idea-pltr-salida",
+      "to": "idea-pltr-soberania",
+      "kind": "precisa",
+      "note": "Sustituir un componente aporta evidencia parcial sobre la capacidad de operar sin el proveedor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-pltr-soberania-2558",
+      "from": "idea-pltr-soberania",
+      "to": "idea-2558",
+      "kind": "precisa",
+      "note": "La financiación de una empresa no demuestra autoridad sobre los datos de sus clientes.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {

@@ -154,7 +154,8 @@ function createTracker(sourceCatalog,bibliography){
   var idMap=new Map();
   raw.nodes.forEach(function(n){
    if(!n||!n.id)return;
-   var canonical=nodeById.get(n.id)||nodeByName.get(norm(n.name));
+   var alias=norm(n.name)==="palantir"?"on-palantir":norm(n.name)==="organizacion del tratado del atlantico norte otan"?"f21-nato":null;
+   var canonical=nodeById.get(n.id)||nodeById.get(alias)||nodeByName.get(norm(n.name));
    if(canonical){idMap.set(n.id,canonical.id);part.nodes.add(canonical.id)}
   });
   if(!Array.isArray(raw.edges))return;

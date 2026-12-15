@@ -720,7 +720,7 @@ body.graph-expanded{overflow:hidden}
 <script src="../source-filter.js?v=20261214-infografias"></script>
 <script src="../biblioteca-capitulos.js?v=20261214-f83-c1"></script>
 <script src="../fuentes-biblioteca.js?v=20261214-f83-c38"></script>
-<script src="./data.js?v=20261213-f88-06"></script>
+<script src="./data.js?v=20261215-palantir"></script>
 <script src="./data-f84-review.js?v=20261214-f84-audit"></script>
 <script src="./data-f93-review.js?v=20261214-f93"></script>
 <script src="./data-f94-review.js?v=20261214-f94-completa"></script>
@@ -1095,6 +1095,10 @@ initLocal();init3d();if(!graph3d){representation="2d";Array.from($("dimension-to
 initSourceFilter();
 var requestedSource=new URLSearchParams(location.search).get("fuente");
 if(sourceById.has(requestedSource))selectSource(canonicalId(sourceById.get(requestedSource)));
+if(new URLSearchParams(location.search).get("estudio")==="palantir"){
+ state.theme=theme.value="Palantir y la defensa europea";
+ state.selected="idea-pltr-dependencia";
+}
 setList(false);drawSources();drawRankings();render();syncHeader();
 })();
 </script></body></html>
