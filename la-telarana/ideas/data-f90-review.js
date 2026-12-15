@@ -1,4 +1,4 @@
-/* F90: partes 1 y 2 completas y parte 3, capítulo 1; lectura canónica de ficción. */
+/* F90: partes 1 y 2 completas y parte 3 hasta capítulo 2; lectura canónica de ficción. */
 (function(){
 "use strict";
 const graph=window.IDEALAB_IDEAS_GRAPH;
@@ -6,7 +6,7 @@ if(!graph||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw Error(
 const sourceId="libro-1984",title="1984",author="George Orwell";
 const hash="ec796b333eae6aa2e3559f0b2f8b5f43d5a4981932b598cec400c67110c2f2a7";
 const book=(window.IdeaLabBibliography||[]).find(item=>item.id===sourceId);
-if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==475701)throw Error("F90: revisión canónica desincronizada");
+if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==515152)throw Error("F90: revisión canónica desincronizada");
 graph.sourceProgress[sourceId]=book.canonicalDriveReview;
 function ev(a,b,description){return {sourceId,anchor:"Caracteres "+a+"–"+(b-1),characterRange:[a,b],archiveSha256:hash,readAt:"2026-12-15",role:"interpretacion_literaria",description,verifiedFromCanonical:true,speaker:"Narrador y personajes de la novela"};}
 const specs=[
@@ -40,7 +40,13 @@ const specs=[
  ["presos-diferentes","Trato diferenciado observado por Winston en prisión","En una celda previa Winston observa que los presos comunes interactúan con los guardias de modo distinto a los políticos. Su observación no prueba una regla universal fuera de la novela.","Instituciones","¿Qué registros y testimonios permitirían medir diferencias de trato entre grupos de detenidos?",449000,455000],
  ["denuncia-hija","Denuncia familiar según el relato de Parsons","Parsons dice que su hija lo denunció por una frase pronunciada durante el sueño. La escena registra su testimonio y muestra cómo interioriza la norma del Partido.","Psicología y cultura","¿Cómo corroborar una denuncia y distinguir convicción, coerción y adaptación al castigo?",461000,465000],
  ["dolor-limite","El dolor limita las decisiones imaginadas por Winston","Tras la detención, Winston advierte que su voluntad de proteger a Julia es más intelectual que sentida; después de un golpe concluye que solo quiere detener el dolor. Es su experiencia narrativa, no una ley universal sobre toda persona.","Psicología y cultura","¿Qué límites éticos y metodológicos tendría estudiar decisiones bajo coacción?",471000,475701],
- ["obrien-desmentido","La alianza supuesta con O'Brien se desmiente","O'Brien aparece en la celda con guardias y habla como quien controla la situación. La interpretación inicial de Winston queda contradicha por la escena posterior.","Método","¿Cómo revisar una inferencia previa cuando aparece evidencia incompatible?",474000,475701]
+ ["obrien-desmentido","La alianza supuesta con O'Brien se desmiente","O'Brien aparece en la celda con guardias y habla como quien controla la situación. La interpretación inicial de Winston queda contradicha por la escena posterior.","Método","¿Cómo revisar una inferencia previa cuando aparece evidencia incompatible?",474000,475701],
+ ["confesion-coaccion","Una confesión obtenida bajo tortura no verifica los hechos","Winston firma numerosas confesiones bajo dolor. Una incluye haber matado a su esposa, que según sabe sigue viva: el relato ofrece una contradicción concreta entre confesión y hecho narrativo.","Método","¿Qué pruebas independientes se requieren para comprobar una confesión coaccionada?",477000,483000],
+ ["foto-destruida","La fotografía reaparece y vuelve a destruirse","O'Brien muestra a Winston una fotografía de Jones, Aaronson y Rutheford y luego la quema. La escena respalda el recuerdo de Winston dentro de la ficción, aunque no conserva el documento para un tercero.","Método","¿Cómo preservar cadena de custodia y copia verificable de una prueba documental?",489500,491701],
+ ["dedos-coaccion","Coacción sobre percepción y respuesta","O'Brien utiliza dolor y sugestión para que Winston acepte contar cinco dedos donde hay cuatro. La escena muestra un proceso de sometimiento de un personaje, sin demostrar una ley psicológica universal.","Psicología y cultura","¿Cómo separar percepción, declaración por miedo y recuerdo posterior bajo coacción?",494500,500000],
+ ["conversion-declarada","El objetivo del interrogatorio según O'Brien","O'Brien dice que el Partido quiere convertir interiormente a sus opositores antes de eliminarlos. Es una declaración de un ejecutor en el universo ficticio, no prueba independiente de que todos los casos sigan ese patrón.","Política","¿Qué evidencia permitiría comprobar una política institucional más allá del discurso de un agente?",500000,507700],
+ ["julia-declarada","La supuesta traición de Julia sigue sin verificarse","O'Brien asegura a Winston que Julia ya lo traicionó, pero el capítulo no muestra un testimonio directo de ella. La afirmación debe conservar su atribución a O'Brien.","Método","¿Cómo comprobar una declaración de un interrogador sobre una tercera persona ausente?",512500,513400],
+ ["hermandad-enigma","La existencia de la Hermandad permanece abierta","Al preguntarle Winston si la Hermandad existe, O'Brien responde que no lo sabrá nunca. Sus afirmaciones anteriores sobre la organización quedan sin corroboración.","Método","¿Qué cambia en una inferencia cuando su fuente retira la posibilidad de verificación?",513800,514500]
 ];
 const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f90-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)],ontology:"literary_interpretation"};});
 const pairs=[
@@ -68,7 +74,13 @@ const pairs=[
  ["vigilancia-oculta","cuarto","objecion","La telepantalla oculta refuta la seguridad que Winston había atribuido al cuarto."],
  ["denuncia-hija","familia","ejemplo","El testimonio de Parsons desarrolla el motivo de vigilancia familiar presentado al inicio."],
  ["obrien-desmentido","invitacion-obrien","objecion","La aparición posterior de O'Brien invalida la lectura conspirativa de la invitación."],
- ["dolor-limite","hermandad-declarada","tension","La experiencia del dolor obliga a Winston a revisar lo que creía poder soportar por la causa que O'Brien decía representar."]
+ ["dolor-limite","hermandad-declarada","tension","La experiencia del dolor obliga a Winston a revisar lo que creía poder soportar por la causa que O'Brien decía representar."],
+ ["confesion-coaccion","fotografia","requisito_probatorio","La confesión forzada necesita contrastarse con pruebas independientes, como la fotografía recordada en otro caso."],
+ ["foto-destruida","fotografia","desarrollo","La fotografía que Winston recordaba reaparece brevemente antes de que O'Brien la destruya."],
+ ["dedos-coaccion","doblepiensa","ejemplo","O'Brien intenta imponer una respuesta contradictoria mediante dolor y manipulación de memoria."],
+ ["conversion-declarada","confesion-coaccion","relaciona","O'Brien afirma que busca conversión interior; las confesiones firmadas prueban solo conducta bajo coacción."],
+ ["julia-declarada","sospecha","requisito_probatorio","Una afirmación de O'Brien sobre Julia requiere corroboración como las sospechas previas de Winston."],
+ ["hermandad-enigma","hermandad-declarada","objecion","O'Brien deja sin verificar su declaración anterior de pertenencia a la Hermandad."]
 ];
 const byKey=new Map(specs.map(r=>[r[0],r]));
 const edges=pairs.map((r,i)=>{const [a,b,kind,note]=r,x=byKey.get(a),y=byKey.get(b);return {id:"r-f90-"+String(i+1).padStart(3,"0"),from:"idea-f90-"+a,to:"idea-f90-"+b,kind,note,evidence:[ev(x[5],x[6],note),ev(y[5],y[6],note)]};});
