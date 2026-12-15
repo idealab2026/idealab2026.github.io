@@ -32,7 +32,9 @@ const card=html.match(/<article class="card">[\s\S]*?<\/article>/g)?.find(item=>
 assert.ok(card?.includes("@IdeaLabES"),"Show the X handle on the editorial card");
 const nav=html.match(/<nav\b[\s\S]*?<\/nav>/)?.[0];
 const footer=html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0];
-for(const [name,section] of Object.entries({nav,card,footer})){
+assert.ok(footer?.includes("©"),"Keep the corporate copyright in the footer");
+assert.doesNotMatch(footer,/<a\b|\brole=["']link["']/i,"Keep the homepage footer free of links");
+for(const [name,section] of Object.entries({nav,card})){
  const links=[...(section??"").matchAll(/href="(https:\/\/x\.com\/[^"]+)"/g)];
  assert.deepEqual(links.map(link=>link[1]),[channel],name+" must link to the institutional X account");
 }
