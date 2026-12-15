@@ -55,10 +55,11 @@ assert(f96&&f96.progressV2.textCoverage===100&&f96.progressV2.textBasis==='capti
 assert.equal(f96.progressV2.strictAudit.reviewedSegments,530);
 assert.equal(f96.progressV2.strictAudit.complete,false);
 assert.equal(f96.progressV2.audioVerified,false);
-for(const n of [97]){
- const row=catalog.find(s=>s.order===n);
- assert(row&&row.progressV2.textCoverage===null&&!row.progressV2.audioVerified,"F"+n+": transcripción no implica análisis");
-}
+const f97=catalog.find(s=>s.order===97);
+assert(f97&&f97.progressV2.textCoverage===100&&f97.progressV2.textBasis==='caption_segments');
+assert.equal(f97.progressV2.strictAudit.reviewedSegments,1296);
+assert.equal(f97.progressV2.strictAudit.complete,false);
+assert.equal(f97.progressV2.audioVerified,false);
 const f93=catalog.find(s=>s.order===93);
 assert(f93&&f93.sourceUrl==='https://www.youtube.com/watch?v=231fdeXwCus');
 assert(f93.creator==='Aladetres'&&f93.participants.includes('Iván Espinosa de los Monteros'));
