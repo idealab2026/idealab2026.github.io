@@ -15076,4 +15076,5 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-1984-ampleforth-orwell": ["cultura","ficcion: poeta detenido que aparece en la celda."]
   ,"libro-1984-parsons-orwell": ["cultura","ficcion: vecino de Winston detenido tras una denuncia familiar."]
   ,"libro-1984-hija-parsons-orwell": ["cultura","ficcion: nina que denuncia a Parsons segun su relato."]
+  ,"libro-1984-ministerio-amor-orwell": ["cultura","ficcion: institucion que interroga y tortura a Winston."]
 };

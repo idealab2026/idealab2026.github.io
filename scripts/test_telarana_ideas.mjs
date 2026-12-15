@@ -365,11 +365,12 @@ assert(ideas.includes('src="./data-f97-review.js')&&pages.includes('cp la-telara
 assert(graph.sourceProgress.F97.batches.length===9&&graph.sourceProgress.F97.batches.at(-1).end===1296);
 assert(graph.nodes.some(n=>n.id==="idea-f97-protestas"&&n.evidence.some(e=>e.sourceId==="F97")));
 assert(ideas.includes('src="./data-f90-review.js')&&pages.includes('cp la-telarana/ideas/data-f90-review.js'));
-assert(graph.sourceProgress["libro-1984"].batches.at(-1).end===475701);
+assert(graph.sourceProgress["libro-1984"].batches.at(-1).end===515152);
 assert(graph.nodes.some(n=>n.id==="idea-f90-fotografia"&&n.evidence.some(e=>e.sourceId==="libro-1984")));
 assert(graph.nodes.some(n=>n.id==="idea-f90-hermandad-declarada"&&n.evidence.some(e=>e.sourceId==="libro-1984")));
 assert(graph.nodes.some(n=>n.id==="idea-f90-motivo-abierto"&&n.evidence.some(e=>e.sourceId==="libro-1984")));
 assert(graph.nodes.some(n=>n.id==="idea-f90-obrien-desmentido"&&n.evidence.some(e=>e.sourceId==="libro-1984")));
+assert(graph.nodes.some(n=>n.id==="idea-f90-confesion-coaccion"&&n.evidence.some(e=>e.sourceId==="libro-1984")));
 assert(ideas.includes('src="./data-f91-review.js')&&pages.includes('cp la-telarana/ideas/data-f91-review.js'));
 assert(graph.sourceProgress["libro-espana-solucion"].batches.at(-1).end===153219);
 assert(graph.nodes.some(n=>n.id==="idea-f91-dana"&&n.evidence.some(e=>e.sourceId==="libro-espana-solucion")));
