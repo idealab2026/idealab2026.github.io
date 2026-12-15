@@ -219,6 +219,9 @@ assert(fs.readFileSync("."+f95Row.children[8].children[0].href,"utf8").includes(
 const f96Row=opts.body.children.find(row=>row.children[0].textContent==="F96");
 assert.equal(f96Row.children[8].children[0].href,"/la-telarana/infografias/f96-progreso-ia-poder.svg");
 assert(fs.readFileSync("."+f96Row.children[8].children[0].href,"utf8").includes("Progreso, IA y"));
+const f97Row=opts.body.children.find(row=>row.children[0].textContent==="F97");
+assert.equal(f97Row.children[8].children[0].href,"/la-telarana/infografias/f97-iran-negociacion-prueba.svg");
+assert(fs.readFileSync("."+f97Row.children[8].children[0].href,"utf8").includes("Irán: negociación"));
 assert(html.includes('<th scope="col">Infografía</th>'));
 const helper=context.window.IdeaLabSourceFilters;
 assert.equal(helper.infographicPath(93),null);
