@@ -7,6 +7,14 @@ const {root,nodes,edges,sources}=g.window.IDEA_TELARANA_PALANTIR;
 const slice=g.tracker.filter(g.nodes,g.edges,new Set(["extra:palantir"]));
 const selected=new Set(slice.nodes.map(n=>n.id));
 assert.equal(root,"on-palantir");
+assert.equal(g.entries.find(e=>e.id==="extra:palantir").sourceUrl,"/la-telarana/palantir/");
+const mediaContext={window:{}};
+vm.runInNewContext(fs.readFileSync("la-telarana/photo-catalog.js","utf8"),mediaContext);
+const media=mediaContext.window.IDEA_TELARANA_ENTITY_MEDIA;
+for(const [canonical,alias] of [[root,"f26-palantir"],["f21-nato","f30-nato"]]){
+ assert(media[canonical]?.image&&media[canonical]?.source);
+ assert(!media[alias],"No conservar medios de fichas fusionadas");
+}
 assert.equal(g.aliases["f26-palantir"],root);
 assert.equal(g.aliases["f30-nato"],"f21-nato");
 assert.equal(g.nodes.filter(n=>/^Palantir( Technologies)?$/.test(n.name)).length,1);

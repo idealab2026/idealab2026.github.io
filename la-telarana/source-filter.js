@@ -195,7 +195,7 @@ function createTracker(sourceCatalog,bibliography){
   });
   membership.forEach(function(p,id){
    if(/^f\d+$/.test(id)||publicSources.some(function(s){return s.id===id}))return;
-   entries.push({id:id,order:null,title:labels.get(id)||id,duplicateOf:null,nodes:p.nodes.size,edges:p.edges.size,available:p.nodes.size>0||p.edges.size>0,extra:true,percent:null,percentInherited:false,sourceUrl:null,type:"Capa de contexto",creator:null,participants:[]});
+   entries.push({id:id,order:null,title:labels.get(id)||id,duplicateOf:null,nodes:p.nodes.size,edges:p.edges.size,available:p.nodes.size>0||p.edges.size>0,extra:true,percent:null,percentInherited:false,sourceUrl:id==="extra:palantir"?"/la-telarana/palantir/":null,type:"Capa de contexto",creator:null,participants:[]});
   });
   return entries.sort(function(a,b){
    if(a.extra!==b.extra)return Number(a.extra)-Number(b.extra);
@@ -263,7 +263,7 @@ function mount(opts){
    caption.appendChild(titleLine);caption.appendChild(detail);
    if(source.sourceUrl){
     var link=document.createElement("a");link.className="source-filter-link";link.href=source.sourceUrl;
-    link.target="_blank";link.rel="noopener noreferrer";link.textContent="↗ Abrir fuente original";
+    link.target="_blank";link.rel="noopener noreferrer";link.textContent=source.extra?"↗ Consultar estudio y referencias":"↗ Abrir fuente original";
     link.addEventListener("click",function(event){event.stopPropagation()});
     caption.appendChild(link);
    }else{
