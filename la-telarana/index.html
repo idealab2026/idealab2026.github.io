@@ -649,6 +649,9 @@ body.graph-expanded{overflow:hidden}
 <details id="rankings-panel" class="rankings-panel"><summary><strong>Rankings de entidades y relaciones</strong><span>Centralidad y evidencia · explorar</span></summary><div class="rankings-content"><div class="rankings-controls"><div class="rankings-tabs" role="group" aria-label="Tipo de ranking"><button type="button" id="rank-entities-tab" class="is-active" aria-pressed="true">Entidades</button><button type="button" id="rank-relations-tab" aria-pressed="false">Relaciones</button></div><label for="rank-scope">Ámbito <select id="rank-scope"><option value="substantive">Solo vínculos entre entidades</option><option value="all">Incluir menciones en fuentes</option></select></label><label for="rank-limit">Mostrar <select id="rank-limit"><option value="10">10</option><option value="25">25</option><option value="50">50</option></select></label></div><div id="rank-list" class="rankings-table-wrap" role="region" aria-label="Clasificación del grafo"></div><p id="rank-caption" class="rankings-note"></p></div></details>
 <details id="sources-directory" class="sources-directory"><summary><strong>Fuentes · catálogo e investigación</strong><span>77 entradas · análisis editorial · enlaces y participantes</span></summary>
 <div class="sources-dir-content">
+<div id="palantir-sources" style="padding:10px 0">
+<a class="sources-open-link" href="./palantir/">Estudio · Palantir y la defensa europea ↗</a>
+<details><summary style="display:block;cursor:pointer;padding:9px 0">Consultar las referencias del estudio</summary><ul id="palantir-originals" style="line-height:1.75"></ul></details></div>
 <div class="sources-dir-controls">
 <input id="sources-dir-search" type="search" placeholder="Buscar fuente, entidad o interviniente…" aria-label="Buscar en el catálogo de fuentes">
 <label>Tipo <select id="sources-dir-type" aria-label="Filtrar tipo de fuente"><option value="todas">Todos los tipos</option><option value="Podcast / entrevista">Podcast / entrevista</option><option value="Vídeo">Vídeo</option><option value="Artículo o web">Artículo o web</option><option value="Documento PDF">Documento PDF</option><option value="Libro">Libro</option><option value="Tipo no determinado">Sin determinar</option></select></label>
@@ -755,7 +758,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261205-f72"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261206-commons-y-cierre-documental"></script>
+<script src="./photo-catalog.js?v=20261215-alias"></script>
 <script src="./person-biographies.js?v=20261213-contrastes"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261205-referencia-wikipedia"></script>
@@ -781,13 +784,14 @@ body.graph-expanded{overflow:hidden}
 <script src="./entity-theme-review.js?v=20261214-f83-c38"></script>
 <script src="./graph-3d.js?v=20261213-integridad"></script>
 <script src="./source-infographics.js?v=20261214-f94"></script>
-<script src="./source-filter.js?v=20261214-infografias"></script>
+<script src="./source-filter.js?v=20261215-palantir-2"></script>
 <script src="./local-relations-2d.js?v=20261208-tipos15"></script>
 <script src="./fuente-76-mario-opazo.js?v=20261206-f76-temas1"></script>
 <script src="./fuente-77-frattini-sabat.js?v=20261207-f77-2"></script>
 <script src="./fuente-78-gisbert-gallego.js?v=20261208-f78-f79"></script>
 <script src="./fuente-79-vaquero-chapu.js?v=20261208-f78-f79"></script>
 <script src="./fuente-80-feijoo-jordi.js?v=20261208-dorado-biografia2"></script>
+<script src="./palantir.js?v=20261215"></script>
 <script src="./marcial-dorado-contexto-20261208.js?v=20261208-1"></script>
 <script src="./fuente-81-sanchez-jordi.js?v=20261208-electoral-f81"></script>
 <script src="./fuente-82-colau-jordi.js?v=20261208-electoral-f82"></script>
@@ -990,7 +994,9 @@ function mergeNewEpisode(v){
  v.nodes.forEach(function(n){
   if(!n||typeof n.id!=="string"||typeof n.name!=="string")return;
   var key=identityKey(n);
-  var matched=byId.get(n.id)||byName.get(key)||byName.get(aliases[key]||key);
+  // Conservar las URL antiguas y todas sus notas al conciliar las variantes nominales.
+  var canonical=key==="palantir"?"on-palantir":key.trim()==="organizacion del tratado del atlantico norte otan"?"f21-nato":null;
+  var matched=byId.get(n.id)||byId.get(canonical)||byName.get(key)||byName.get(aliases[key]||key);
   if(matched){
    translated.set(n.id,matched.id);rememberEpisodeId(n.id,matched.id);
    // Nunca sustituir biografías anteriores ni convertir el relato de la entrevista en biografía.
@@ -1196,6 +1202,8 @@ function load(){
   var doc=window[m.key];
   auditLoadStep(m.label,function(){mergeNewEpisode(doc)},Boolean(doc),typeof sourceTracker!=="undefined"&&sourceTracker?sourceTracker.sourceForModule(m):null,doc);
  });
+ var palantir=window.IDEA_TELARANA_PALANTIR;
+ if(palantir)auditLoadStep(palantir.metadata.title,function(){mergeNewEpisode(palantir)},true,"extra:palantir",palantir);
  auditLoadStep("Marcial Dorado · contexto documental independiente",function(){mergeNewEpisode(window.IDEA_TELARANA_DORADO_CONTEXT)},Boolean(window.IDEA_TELARANA_DORADO_CONTEXT),"extra:dorado-contexto",window.IDEA_TELARANA_DORADO_CONTEXT);
  (window.IdeaLabBibliography||[]).forEach(function(book){
   var graph=book.entityGraph;
@@ -1901,7 +1909,9 @@ if(media||legacyPage){
   licenseLink.target="_blank";licenseLink.rel="license noopener noreferrer";credit.append(" · ",licenseLink);
  }
  p.append(credit);
-}}p.append(N("h2",obj.name));var category=window.IdeaLabSourceFilters.entityType(obj);p.append(N("span",category,"badge"));if(obj.kind&&obj.kind!==category)p.append(N("span","Subtipo: "+obj.kind,"badge"));if(obj.subtitle)p.append(N("span",obj.subtitle,"badge"));if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{var scope=activeEvidenceSources();if(obj.archiveNote&&(scope===null||scope.has("archive:onenote"))){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note&&scope===null){p.append(N("p",obj.note))}var notes=scopedEvidence(obj.podcastNotes);showPodcastNotes(p,notes,scope===null?undefined:"Qué dicen las fuentes seleccionadas");if(scope!==null&&!notes.length)p.append(N("p","No hay declaraciones específicas extraídas para esta entidad en las fuentes seleccionadas.","source-hint"))}if(activeEvidenceSources()===null&&obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
+}}p.append(N("h2",obj.name));if(obj.id==="on-palantir"){
+ var studyLink=N("a","Palantir y la defensa europea ↗","sources-open-link");studyLink.href="./palantir/";p.append(studyLink,N("br"));
+}var category=window.IdeaLabSourceFilters.entityType(obj);p.append(N("span",category,"badge"));if(obj.kind&&obj.kind!==category)p.append(N("span","Subtipo: "+obj.kind,"badge"));if(obj.subtitle)p.append(N("span",obj.subtitle,"badge"));if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{var scope=activeEvidenceSources();if(obj.archiveNote&&(scope===null||scope.has("archive:onenote"))){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note&&scope===null){p.append(N("p",obj.note))}var notes=scopedEvidence(obj.podcastNotes);showPodcastNotes(p,notes,scope===null?undefined:"Qué dicen las fuentes seleccionadas");if(scope!==null&&!notes.length)p.append(N("p","No hay declaraciones específicas extraídas para esta entidad en las fuentes seleccionadas.","source-hint"))}if(activeEvidenceSources()===null&&obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
 else{obj=displayRelationForScope(obj);p.append(N("h2",obj.type||"Relación"));p.append(N("span",(getNode(obj.a)||{}).name+" ↔ "+(getNode(obj.b)||{}).name,"badge"));p.append(N("span",relationStatusLabel(obj),"badge"));showRelationshipEndpoints(p,obj);var hasEvidence=showRelationshipEvidence(p,obj);if(obj.note&&!hasEvidence)p.append(N("p",obj.note));if(!hasEvidence&&Array.isArray(obj.relatedTypes)&&obj.relatedTypes.length){var tags=N("p","Otros tipos de vínculo descritos: "+obj.relatedTypes.join(" · "),"source-hint");p.append(tags)}showPodcastNotes(p,obj.podcastNotes);if(obj.source&&!hasEvidence){var src=N("p");src.append(N("span","Fuente: "));podcastSourceLink(src,obj.source,/^(https:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//i.test(obj.source)?"Abrir minuto de la relación":"Consultar documento de evidencia");if(!/^https:\/\//.test(obj.source))src.append(N("span",obj.source));p.append(src)}}
 }
 // Solo lectura: no existen acciones de editar o eliminar.
@@ -2441,6 +2451,13 @@ if(loadAudit.some(function(row){return !row.available}) ||
  return;
 }
 statusPanel.hidden=true;
+if(window.IDEA_TELARANA_PALANTIR){
+ Object.values(window.IDEA_TELARANA_PALANTIR.sources).forEach(function(ref){
+  var row=N("li"),link=N("a",ref.label+" ↗","sources-open-link");
+  link.href=ref.url;link.target="_blank";link.rel="noopener noreferrer";
+  row.append(link,document.createTextNode(" · "+ref.level));$("palantir-originals").append(row);
+ });
+}
 fitGraph();
 if(sourceTracker&&window.IdeaLabSourceDirectory){
  sourceDirectory=window.IdeaLabSourceDirectory.mount({
@@ -2518,6 +2535,10 @@ if(window.IdeaLabGraph3D){
 // La consulta debe coincidir exactamente con un identificador publicado.
 var relatedEntity=null,initialSearch=null;
 try{var queryParams=new URLSearchParams(window.location.search);relatedEntity=queryParams.get("entidad");initialSearch=queryParams.get("buscar")}catch(e){}
+if(queryParams&&queryParams.get("estudio")==="palantir"&&sourceControls){
+ sourceControls.setKeys(["extra:palantir"],false);
+ if(!relatedEntity)relatedEntity="on-palantir";
+}
 if(initialSearch){$("search").value=initialSearch}
 if(relatedEntity)relatedEntity=canonicalEpisodeIds.get(relatedEntity)||relatedEntity;
 if(relatedEntity&&getNode(relatedEntity)){selection={kind:"node",id:relatedEntity}}
