@@ -1,4 +1,4 @@
-/* F90: parte 1 y parte 2 hasta capítulo 9; lectura canónica de ficción. */
+/* F90: partes 1 y 2 completas y parte 3, capítulo 1; lectura canónica de ficción. */
 (function(){
 "use strict";
 const graph=window.IDEALAB_IDEAS_GRAPH;
@@ -6,7 +6,7 @@ if(!graph||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw Error(
 const sourceId="libro-1984",title="1984",author="George Orwell";
 const hash="ec796b333eae6aa2e3559f0b2f8b5f43d5a4981932b598cec400c67110c2f2a7";
 const book=(window.IdeaLabBibliography||[]).find(item=>item.id===sourceId);
-if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==434484)throw Error("F90: revisión canónica desincronizada");
+if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==475701)throw Error("F90: revisión canónica desincronizada");
 graph.sourceProgress[sourceId]=book.canonicalDriveReview;
 function ev(a,b,description){return {sourceId,anchor:"Caracteres "+a+"–"+(b-1),characterRange:[a,b],archiveSha256:hash,readAt:"2026-12-15",role:"interpretacion_literaria",description,verifiedFromCanonical:true,speaker:"Narrador y personajes de la novela"};}
 const specs=[
@@ -34,7 +34,13 @@ const specs=[
  ["guerra-excedente","La guerra como mecanismo de consumo según el libro interno","El volumen atribuido a Goldstein sostiene que una guerra continua consume el excedente y conserva la jerarquía. Es una tesis de un texto dentro de la ficción, no una explicación empírica general acreditada.","Política","¿Qué datos permitirían probar una relación causal entre gasto bélico, consumo y desigualdad?",369000,377000],
  ["clases-ciclicas","Esquema cíclico de clases en el libro interno","El libro atribuido a Goldstein plantea un ciclo de clases alta, media y baja y una estrategia del Partido para detenerlo. La generalización sobre toda la historia es una tesis interna del relato.","Historia","¿Qué casos históricos desafían el modelo de tres clases y repetición invariable?",396947,405000],
  ["doblepiensa","Doblepiensa como disciplina descrita en el libro interno","El texto leído por Winston describe sostener ideas contradictorias y rehacer recuerdos para preservar la infalibilidad del Partido. El concepto organiza la ficción; su validez fuera de ella requiere estudio separado.","Psicología y cultura","¿Cómo diferenciar obediencia pública, creencia privada y reconstrucción del recuerdo en fuentes reales?",421000,429000],
- ["motivo-abierto","El texto interno deja abierto el motivo del poder","Winston llega al final de lo leído sin hallar la respuesta al porqué del dominio; Julia se duerme. No convertir la explicación sobre el mecanismo en prueba del motivo último.","Método","¿Cómo separar descripción de un mecanismo y atribución de intención?",431000,434484]
+ ["motivo-abierto","El texto interno deja abierto el motivo del poder","Winston llega al final de lo leído sin hallar la respuesta al porqué del dominio; Julia se duerme. No convertir la explicación sobre el mecanismo en prueba del motivo último.","Método","¿Cómo separar descripción de un mecanismo y atribución de intención?",431000,434484],
+ ["esperanza-prole","La esperanza de Winston no acredita una rebelión futura","Winston ve en una mujer que canta una señal de que los proles acabarán despertando. La escena muestra su esperanza, no un pronóstico confirmado.","Método","¿Qué condiciones y datos harían falta para evaluar la posibilidad de acción colectiva?",435500,440500],
+ ["vigilancia-oculta","El refugio privado resulta vigilado","Una voz sale del cuadro y se descubre una telepantalla oculta. La detención revela que la privacidad percibida de la pareja era falsa dentro de la ficción.","Psicología y cultura","¿Cómo se pueden comprobar las condiciones reales de privacidad de un espacio?",441000,447933],
+ ["presos-diferentes","Trato diferenciado observado por Winston en prisión","En una celda previa Winston observa que los presos comunes interactúan con los guardias de modo distinto a los políticos. Su observación no prueba una regla universal fuera de la novela.","Instituciones","¿Qué registros y testimonios permitirían medir diferencias de trato entre grupos de detenidos?",449000,455000],
+ ["denuncia-hija","Denuncia familiar según el relato de Parsons","Parsons dice que su hija lo denunció por una frase pronunciada durante el sueño. La escena registra su testimonio y muestra cómo interioriza la norma del Partido.","Psicología y cultura","¿Cómo corroborar una denuncia y distinguir convicción, coerción y adaptación al castigo?",461000,465000],
+ ["dolor-limite","El dolor limita las decisiones imaginadas por Winston","Tras la detención, Winston advierte que su voluntad de proteger a Julia es más intelectual que sentida; después de un golpe concluye que solo quiere detener el dolor. Es su experiencia narrativa, no una ley universal sobre toda persona.","Psicología y cultura","¿Qué límites éticos y metodológicos tendría estudiar decisiones bajo coacción?",471000,475701],
+ ["obrien-desmentido","La alianza supuesta con O'Brien se desmiente","O'Brien aparece en la celda con guardias y habla como quien controla la situación. La interpretación inicial de Winston queda contradicha por la escena posterior.","Método","¿Cómo revisar una inferencia previa cuando aparece evidencia incompatible?",474000,475701]
 ];
 const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f90-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)],ontology:"literary_interpretation"};});
 const pairs=[
@@ -57,7 +63,12 @@ const pairs=[
  ["guerra-excedente","privilegio","relaciona","El libro interno atribuye una función a la escasez que Winston observa como diferencia de acceso a bienes."],
  ["clases-ciclicas","guerra-excedente","relaciona","Ambas tesis del libro interno buscan explicar la persistencia de jerarquías en el universo ficticio."],
  ["doblepiensa","enemigo-reasignado","ejemplo","El cambio del enemigo ilustra la disciplina de afirmar continuidad después de una rectificación."],
- ["motivo-abierto","clases-ciclicas","limite","La descripción del ciclo y de su interrupción no resuelve por sí sola el motivo del poder."]
+ ["motivo-abierto","clases-ciclicas","limite","La descripción del ciclo y de su interrupción no resuelve por sí sola el motivo del poder."],
+ ["esperanza-prole","proles","desarrollo","Winston vuelve a depositar esperanza política en los proles a partir de una observación que no demuestra el desenlace."],
+ ["vigilancia-oculta","cuarto","objecion","La telepantalla oculta refuta la seguridad que Winston había atribuido al cuarto."],
+ ["denuncia-hija","familia","ejemplo","El testimonio de Parsons desarrolla el motivo de vigilancia familiar presentado al inicio."],
+ ["obrien-desmentido","invitacion-obrien","objecion","La aparición posterior de O'Brien invalida la lectura conspirativa de la invitación."],
+ ["dolor-limite","hermandad-declarada","tension","La experiencia del dolor obliga a Winston a revisar lo que creía poder soportar por la causa que O'Brien decía representar."]
 ];
 const byKey=new Map(specs.map(r=>[r[0],r]));
 const edges=pairs.map((r,i)=>{const [a,b,kind,note]=r,x=byKey.get(a),y=byKey.get(b);return {id:"r-f90-"+String(i+1).padStart(3,"0"),from:"idea-f90-"+a,to:"idea-f90-"+b,kind,note,evidence:[ev(x[5],x[6],note),ev(y[5],y[6],note)]};});
