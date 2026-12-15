@@ -15101,4 +15101,10 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-psicologia-dinero-daniel-gilbert-housel": ["sociedad","disciplina: investigación citada sobre cambio de preferencias."]
   ,"libro-psicologia-dinero-general-electric-housel": ["finanzas","contexto_historico: caso empresarial fechado al libro."]
   ,"libro-psicologia-dinero-morningstar-housel": ["finanzas","disciplina: análisis de inversión citado por Housel."]
+  ,"libro-psicologia-dinero-attom-housel": ["finanzas","disciplina: fuente de datos inmobiliarios citada por Housel."]
+  ,"libro-psicologia-dinero-hans-rosling-housel": ["sociedad","disciplina: autor citado al distinguir optimismo y posibilidad."]
+  ,"libro-psicologia-dinero-philip-tetlock-housel": ["sociedad","disciplina: psicólogo citado sobre demanda de predicciones."]
+  ,"libro-psicologia-dinero-jay-katz-housel": ["sociedad","disciplina: autor usado en una analogía sobre decisiones personales."]
+  ,"libro-psicologia-dinero-john-burr-williams-housel": ["finanzas","contexto_historico: valoración por flujos descontados según el autor."]
+  ,"libro-psicologia-dinero-robert-shiller-housel": ["finanzas","disciplina: economista asociado al CAPE en el capítulo adicional."]
 };

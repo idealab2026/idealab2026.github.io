@@ -1,4 +1,4 @@
-/* F89: lectura canónica de los capítulos 1–15. Las anécdotas y cifras se atribuyen al autor. */
+/* F89: lectura canónica de la primera edición completa, capítulos 1–21. Las anécdotas y cifras se atribuyen al autor. */
 (function(){
 "use strict";
 const graph=window.IDEALAB_IDEAS_GRAPH;
@@ -6,7 +6,7 @@ if(!graph||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw Error(
 const sourceId="libro-psicologia-dinero",title="La psicología del dinero",author="Morgan Housel";
 const hash="536343c42199a53b24f8d244f12275d2c51a44e979424dc1bccb70f5e8ec2663";
 const book=(window.IdeaLabBibliography||[]).find(item=>item.id===sourceId);
-if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==234541)throw Error("F89: revisión canónica desincronizada");
+if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==379156)throw Error("F89: revisión canónica desincronizada");
 graph.sourceProgress=graph.sourceProgress||{};
 graph.sourceProgress[sourceId]=book.canonicalDriveReview;
 function ev(a,b,description){return {sourceId,anchor:"Caracteres "+a+"–"+(b-1),characterRange:[a,b],archiveSha256:hash,readAt:"2026-12-15",role:"interpretacion_atribuida",description,verifiedFromCanonical:true,speaker:"Morgan Housel; edición española con errores de OCR"};}
@@ -50,7 +50,19 @@ const specs=[
  ["yo-futuro","Las metas actuales pueden no coincidir con preferencias futuras","Housel cita la ilusión del fin de la historia para cuestionar planes rígidos de décadas; el alcance empírico del estudio de Gilbert se reserva para cotejo.","Psicología y cultura","¿Qué decisiones son reversibles si cambian las preferencias?",208382,216000],
  ["hundidos","Los costes ya incurridos no justifican mantener un plan inútil","El capítulo propone revisar decisiones pasadas cuando cambian objetivos y circunstancias, sin presumir que todo cambio de plan sea beneficioso.","Método","¿Qué beneficio futuro queda al margen del coste ya pagado?",216000,220472],
  ["tarifa","La volatilidad puede ser un coste de la inversión","Housel propone tratar incertidumbre y caídas como un coste potencial de buscar rentabilidad, sin afirmar que pagarlo garantice resultados positivos.","Finanzas","¿Qué pérdidas, horizonte y necesidades de liquidez hacen asumible ese coste?",220472,228000],
- ["evidencia-fondos","Las comparaciones de fondos exigen el estudio original","Los resultados de fondos tácticos y de inversores medios que Housel atribuye a Morningstar requieren comprobar muestra, fechas, comisiones y métrica de riesgo.","Método","¿Qué metodología y sesgos tiene la comparación citada?",227300,234541]
+ ["evidencia-fondos","Las comparaciones de fondos exigen el estudio original","Los resultados de fondos tácticos y de inversores medios que Housel atribuye a Morningstar requieren comprobar muestra, fechas, comisiones y métrica de riesgo.","Método","¿Qué metodología y sesgos tiene la comparación citada?",227300,234541],
+ ["juegos","Los participantes de un mercado pueden tener horizontes distintos","Housel advierte que un precio atractivo para un operador de horas puede no serlo para quien planea mantener un activo décadas; las burbujas tienen más causas que esta sola diferencia.","Finanzas","¿Quién fija el precio marginal y con qué horizonte?",234541,242000],
+ ["imitar","Imitar una compra sin conocer su objetivo puede ser engañoso","El caso de Cisco y los ejemplos de consumo muestran que la misma acción visible puede responder a planes incompatibles; no se infieren las motivaciones de cada inversor concreto.","Método","¿Qué objetivo, plazo y restricciones tiene cada participante?",242000,250522],
+ ["pesimismo","El pesimismo puede captar más atención que mejoras lentas","El capítulo contrasta riesgos repentinos con progreso gradual; la tesis sobre atención pública es del autor y necesita medidas directas para generalizarse.","Psicología y cultura","¿Cómo se compara la cobertura de pérdidas y mejoras equivalentes?",250522,263000],
+ ["adaptacion","Una proyección lineal puede omitir respuestas adaptativas","Housel usa el petróleo y las innovaciones como ejemplos de cambios de oferta y tecnología, sin probar que toda escasez futura se resuelva.","Método","¿Qué restricciones físicas, políticas y temporales limitan la respuesta?",263000,274063],
+ ["narrativa","Los relatos influyen en las decisiones económicas","El alienígena de Housel es una ficción para explicar cambios de expectativas; no demuestra que la crisis financiera de 2007–2009 tuviera una única causa narrativa.","Psicología y cultura","¿Cómo separar el efecto de expectativas del crédito, la solvencia y la política?",274063,282500],
+ ["deseo","Desear un resultado puede distorsionar la estimación de su probabilidad","Los ejemplos de pronósticos e inversiones son advertencias de Housel sobre razonamiento motivado; no permiten diagnosticar a cada persona citada.","Método","¿Qué predicción registrada con antelación permitiría medir el sesgo?",282500,290000],
+ ["lagunas","Una explicación coherente puede ocultar datos ausentes","El capítulo advierte que una narración completa construida desde información parcial puede inducir exceso de confianza sobre mercados e historia.","Método","¿Qué información contradictoria o desconocida falta?",290000,297622],
+ ["consejo","La recomendación financiera depende de objetivos personales","La recapitulación usa una analogía médico-paciente para señalar que una pauta no sirve por igual a personas con necesidades distintas; el caso médico es un relato atribuido.","Finanzas","¿Qué metas y restricciones de la persona deben conocerse antes de recomendar?",297622,308512],
+ ["confesiones","La cartera personal de Housel ilustra una preferencia, no una regla","El autor explica su elección de liquidez, ahorro y fondos indexados por independencia familiar; incluso advierte que otras personas pueden optar de otra forma.","Finanzas","¿Qué parte de la elección depende de su contexto y tolerancia al riesgo?",308512,326000],
+ ["posdata","La posdata ofrece una interpretación de la economía estadounidense","Housel conecta crédito, consumo, desigualdad y expectativas desde 1945; las cifras y mecanismos causales deben cotejarse con series y estudios externos.","Historia","¿Qué evidencia distingue correlación, causa y cambio institucional?",326000,361546],
+ ["modelos","Los modelos de inversión requieren revisión contextual","El capítulo adicional narra cambios en dividendos, índices y reglas de valoración; el CAPE es un ejemplo del autor, no una prueba aquí de que un umbral actual sea inútil.","Finanzas","¿En qué periodos y regímenes funciona cada modelo?",361546,373000],
+ ["expectativas","Planificar escenarios difiere de predecir fechas exactas","Housel prefiere expectativas amplias y capacidad de adaptación frente a pronósticos fechados; esa preferencia no asigna una probabilidad concreta a una recesión.","Método","¿Qué colchón permitiría responder a varios escenarios plausibles?",373000,379156]
 ];
 const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f89-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)]};});
 const pairs=[
@@ -80,7 +92,15 @@ const pairs=[
  ["yo-futuro","hundidos","relaciona","Cambios de preferencias obligan a evaluar el beneficio futuro sin aferrarse al coste pasado."],
  ["tarifa","evidencia-fondos","requisito_probatorio","Los estudios citados permitirían delimitar el coste observado de intentar eludir la volatilidad."],
  ["margen","colchon","desarrollo","El capítulo 13 amplía la reserva del capítulo 5 a riesgos de pronóstico y de ruina."],
- ["sostenibilidad","razonable","relaciona","Un plan mantenible puede sostenerse más tiempo que uno óptimo solo en papel."]
+ ["sostenibilidad","razonable","relaciona","Un plan mantenible puede sostenerse más tiempo que uno óptimo solo en papel."],
+ ["juegos","imitar","condiciona","El horizonte de la otra persona es esencial para interpretar su compra."],
+ ["pesimismo","adaptacion","limite","La extrapolación alarmista puede omitir respuestas adaptativas, aunque estas tampoco están garantizadas."],
+ ["narrativa","deseo","relaciona","El deseo puede hacer más persuasiva una historia económica."],
+ ["deseo","lagunas","desarrollo","Las lagunas de información permiten completar el relato con resultados deseados."],
+ ["consejo","confesiones","ejemplo","Housel presenta su propia cartera como ejemplo condicionado por metas personales."],
+ ["posdata","narrativa","relaciona","La posdata es una interpretación histórica que debe distinguirse de datos comprobados."],
+ ["modelos","expectativas","desarrollo","Revisar modelos y formular expectativas amplias reduce falsa precisión."],
+ ["juegos","consejo","relaciona","Objetivos y plazos personales importan tanto al invertir como al recibir asesoramiento."]
 ];
 const byKey=new Map(specs.map(r=>[r[0],r]));
 const edges=pairs.map((r,i)=>{const [a,b,kind,note]=r,x=byKey.get(a),y=byKey.get(b);return {id:"r-f89-"+String(i+1).padStart(3,"0"),from:"idea-f89-"+a,to:"idea-f89-"+b,kind,note,evidence:[ev(x[5],x[6],note),ev(y[5],y[6],note)]};});
