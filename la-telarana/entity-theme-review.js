@@ -15094,4 +15094,11 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-psicologia-dinero-angus-campbell": ["sociedad","disciplina: investigador de bienestar al que cita Housel."]
   ,"libro-psicologia-dinero-derek-sivers": ["cultura","identidad: testimonio personal citado en el capitulo de autonomia."]
   ,"libro-psicologia-dinero-ronald-read-housel": ["finanzas","contexto_historico: ejemplo de riqueza poco visible citado por el autor."]
+  ,"libro-psicologia-dinero-harry-markowitz-housel": ["finanzas","disciplina: autor de teoría de carteras y ejemplo atribuido al libro."]
+  ,"libro-psicologia-dinero-scott-sagan-housel": ["sociedad","disciplina: académico citado sobre las sorpresas históricas."]
+  ,"libro-psicologia-dinero-benjamin-graham-housel": ["finanzas","contexto_historico: fórmulas que Graham revisó según Housel."]
+  ,"libro-psicologia-dinero-kevin-lewis-housel": ["cultura","contexto_documentado: ejemplo de blackjack atribuido al libro."]
+  ,"libro-psicologia-dinero-daniel-gilbert-housel": ["sociedad","disciplina: investigación citada sobre cambio de preferencias."]
+  ,"libro-psicologia-dinero-general-electric-housel": ["finanzas","contexto_historico: caso empresarial fechado al libro."]
+  ,"libro-psicologia-dinero-morningstar-housel": ["finanzas","disciplina: análisis de inversión citado por Housel."]
 };

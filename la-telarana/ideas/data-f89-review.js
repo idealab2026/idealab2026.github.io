@@ -1,4 +1,4 @@
-/* F89: lectura canónica de los capítulos 1–10. Las anécdotas y cifras se atribuyen al autor. */
+/* F89: lectura canónica de los capítulos 1–15. Las anécdotas y cifras se atribuyen al autor. */
 (function(){
 "use strict";
 const graph=window.IDEALAB_IDEAS_GRAPH;
@@ -6,7 +6,7 @@ if(!graph||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw Error(
 const sourceId="libro-psicologia-dinero",title="La psicología del dinero",author="Morgan Housel";
 const hash="536343c42199a53b24f8d244f12275d2c51a44e979424dc1bccb70f5e8ec2663";
 const book=(window.IdeaLabBibliography||[]).find(item=>item.id===sourceId);
-if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==149965)throw Error("F89: revisión canónica desincronizada");
+if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==234541)throw Error("F89: revisión canónica desincronizada");
 graph.sourceProgress=graph.sourceProgress||{};
 graph.sourceProgress[sourceId]=book.canonicalDriveReview;
 function ev(a,b,description){return {sourceId,anchor:"Caracteres "+a+"–"+(b-1),characterRange:[a,b],archiveSha256:hash,readAt:"2026-12-15",role:"interpretacion_atribuida",description,verifiedFromCanonical:true,speaker:"Morgan Housel; edición española con errores de OCR"};}
@@ -39,7 +39,18 @@ const specs=[
  ["opcion","La riqueza no gastada conserva opciones futuras","Housel define riqueza como recursos aún disponibles para elegir, esperar o absorber imprevistos; esa definición es un marco analítico, no una observación directa del patrimonio ajeno.","Finanzas","¿Qué activos y obligaciones determinan la flexibilidad efectiva?",132500,136188],
  ["ahorro","El ahorro depende de ingresos, gasto y necesidades","El autor da importancia al margen entre ingresos y gasto, y lo compara con la eficiencia energética; la analogía no garantiza resultados idénticos para todos.","Finanzas","¿Qué gastos son rígidos y cuáles son realmente modificables?",136188,142000],
  ["reserva","Una reserva sin compra prevista puede tener valor","Housel defiende ahorrar para afrontar sorpresas y poder esperar oportunidades, aun sin un objetivo material específico; no fija una cuantía universal.","Finanzas","¿Qué riesgos y necesidades justificarían el tamaño de la reserva?",142000,146000],
- ["flexibilidad","La flexibilidad es un rendimiento difícil de medir","El libro presenta tiempo, movilidad laboral y capacidad de esperar como beneficios de recursos líquidos; no son equivalentes a un tipo de interés observado.","Método","¿Cómo comparar esa utilidad con los costes de mantener liquidez?",146000,149965]
+ ["flexibilidad","La flexibilidad es un rendimiento difícil de medir","El libro presenta tiempo, movilidad laboral y capacidad de esperar como beneficios de recursos líquidos; no son equivalentes a un tipo de interés observado.","Método","¿Cómo comparar esa utilidad con los costes de mantener liquidez?",146000,149965],
+ ["razonable","Una estrategia sostenible puede pesar más que un óptimo abstracto","Housel distingue la coherencia matemática de un plan de la capacidad real de una persona para mantenerlo; los ejemplos son ilustrativos, no instrucciones de inversión.","Finanzas","¿Qué costes emocionales y restricciones reales tiene cada estrategia?",149965,159300],
+ ["preferencias","Las preferencias personales influyen en la continuidad de un plan","El autor argumenta que una estrategia imperfecta que una persona comprende y tolera puede mantenerse mejor durante periodos adversos; eso no prueba mayor rentabilidad en todos los casos.","Psicología y cultura","¿Qué datos vinculan permanencia, riesgo y resultado en cada población?",159300,165489],
+ ["sorpresas","Los sucesos excepcionales limitan el pronóstico por analogía","Housel usa crisis e innovaciones imprevistas para defender la planificación ante sorpresas; sus cadenas contrafactuales no demuestran causalidad histórica.","Método","¿Qué escenarios no aparecen en la muestra histórica?",165489,174000],
+ ["cambio-estructural","El cambio estructural reduce la comparabilidad de series antiguas","El capítulo señala cambios en jubilación, financiación y composición de índices; las cifras y fechas del libro requieren contraste antes de usarse como parámetro actual.","Finanzas","¿Qué régimen institucional y qué periodo describen los datos?",174000,187700],
+ ["colchon","El margen de error permite sobrevivir a desviaciones","El autor usa el blackjack y reservas de liquidez para explicar que una ventaja probabilística no elimina pérdidas intermedias; no ofrece una cuantía universal de colchón.","Finanzas","¿Qué pérdida y plazo puede absorber el plan sin liquidación forzada?",187700,199000],
+ ["ruina","Evitar la ruina pesa más que una expectativa favorable","Housel separa una probabilidad de ganancia alta de un riesgo catastrófico que impediría continuar; la metáfora de la ruleta rusa no cuantifica un producto financiero real.","Método","¿Qué escenarios dejan a la persona sin capacidad de recuperación?",199000,204200],
+ ["fallo-unico","La redundancia protege frente a riesgos no imaginados","Las historias de Stalingrado y empresas financiadas ilustran puntos únicos de fallo; son relatos atribuidos al autor y no una frecuencia medida de esos incidentes.","Empresa","¿Qué dependencia crítica carece de alternativa?",204200,208382],
+ ["yo-futuro","Las metas actuales pueden no coincidir con preferencias futuras","Housel cita la ilusión del fin de la historia para cuestionar planes rígidos de décadas; el alcance empírico del estudio de Gilbert se reserva para cotejo.","Psicología y cultura","¿Qué decisiones son reversibles si cambian las preferencias?",208382,216000],
+ ["hundidos","Los costes ya incurridos no justifican mantener un plan inútil","El capítulo propone revisar decisiones pasadas cuando cambian objetivos y circunstancias, sin presumir que todo cambio de plan sea beneficioso.","Método","¿Qué beneficio futuro queda al margen del coste ya pagado?",216000,220472],
+ ["tarifa","La volatilidad puede ser un coste de la inversión","Housel propone tratar incertidumbre y caídas como un coste potencial de buscar rentabilidad, sin afirmar que pagarlo garantice resultados positivos.","Finanzas","¿Qué pérdidas, horizonte y necesidades de liquidez hacen asumible ese coste?",220472,228000],
+ ["evidencia-fondos","Las comparaciones de fondos exigen el estudio original","Los resultados de fondos tácticos y de inversores medios que Housel atribuye a Morningstar requieren comprobar muestra, fechas, comisiones y métrica de riesgo.","Método","¿Qué metodología y sesgos tiene la comparación citada?",227300,234541]
 ];
 const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f89-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)]};});
 const pairs=[
@@ -61,7 +72,15 @@ const pairs=[
  ["coche","visible","relaciona","El objeto visible puede inducir una inferencia errónea sobre estatus y patrimonio."],
  ["visible","opcion","desarrollo","Los activos que preservan opciones suelen no ser visibles en el consumo."],
  ["opcion","ahorro","condiciona","El ahorro es una vía de mantener recursos todavía disponibles."],
- ["reserva","flexibilidad","desarrollo","La reserva sin destino concreto amplía opciones cuando cambia el entorno."]
+ ["reserva","flexibilidad","desarrollo","La reserva sin destino concreto amplía opciones cuando cambia el entorno."],
+ ["razonable","preferencias","relaciona","La tolerancia personal afecta a la continuidad que Housel valora."],
+ ["sorpresas","cambio-estructural","desarrollo","La novedad puede provenir tanto de eventos excepcionales como de instituciones distintas."],
+ ["colchon","ruina","condiciona","El margen disponible ayuda a evitar un desenlace irreversible."],
+ ["colchon","fallo-unico","desarrollo","La redundancia extiende el margen de error a dependencias críticas."],
+ ["yo-futuro","hundidos","relaciona","Cambios de preferencias obligan a evaluar el beneficio futuro sin aferrarse al coste pasado."],
+ ["tarifa","evidencia-fondos","requisito_probatorio","Los estudios citados permitirían delimitar el coste observado de intentar eludir la volatilidad."],
+ ["margen","colchon","desarrollo","El capítulo 13 amplía la reserva del capítulo 5 a riesgos de pronóstico y de ruina."],
+ ["sostenibilidad","razonable","relaciona","Un plan mantenible puede sostenerse más tiempo que uno óptimo solo en papel."]
 ];
 const byKey=new Map(specs.map(r=>[r[0],r]));
 const edges=pairs.map((r,i)=>{const [a,b,kind,note]=r,x=byKey.get(a),y=byKey.get(b);return {id:"r-f89-"+String(i+1).padStart(3,"0"),from:"idea-f89-"+a,to:"idea-f89-"+b,kind,note,evidence:[ev(x[5],x[6],note),ev(y[5],y[6],note)]};});
