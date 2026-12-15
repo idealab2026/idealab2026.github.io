@@ -1,11 +1,11 @@
-/* Enlaces a vistas de análisis. El material protegido permanece en Drive privado. */
+/* Enlaces a vistas de análisis. El material protegido no se publica en claro. */
 (function(global){
 "use strict";
 var privateViews={
   91:"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view"
 };
 var publicViews={
-  95:"/la-telarana/analisis-fuente/?f=95&v=compacta-20261215",
+  95:"/la-telarana/analisis-fuente/?f=95&v=nativa-b-20261215",
   96:"/la-telarana/analisis-fuente/?f=96",
   97:"/la-telarana/analisis-fuente/?f=97"
 };
@@ -22,7 +22,7 @@ function cell(source){
  }
  var note=document.createElement("small");
  note.className="sources-analysis-note";
- note.textContent=source.book?"Texto no público por derechos de autor; acceso solo del propietario.":source.order===95?"Transcripción íntegra en Drive privado; acceso del propietario.":url?"Pasajes resumidos y vídeo original; no se reproduce la transcripción íntegra.":"Vista de análisis en preparación.";
+ note.textContent=source.book?"Texto no público por derechos de autor; acceso solo del propietario.":source.order===95?"Transcripción íntegra integrada en la web con clave privada.":url?"Pasajes resumidos y vídeo original; no se reproduce la transcripción íntegra.":"Vista de análisis en preparación.";
  td.appendChild(note);
  return td;
 }

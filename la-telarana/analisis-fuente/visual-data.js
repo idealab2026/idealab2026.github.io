@@ -4,7 +4,6 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
     title:"Joe Lonsdale entrevista a Alex Karp",
     lead:"La conversación ofrece la perspectiva de dos fundadores de Palantir. Cada relación conserva la diferencia entre testimonio comercial, documentación de contexto y resultado comprobado.",
     infographic:"/la-telarana/infografias/f95-palantir-promesa-prueba.svg",
-    privateVisual:"https://drive.google.com/file/d/19Fz-gx2FYvoqI17BcPPk6Qy7MphWqs8W/view",
     review:"IDEA_TELARANA_F95_REVIEW",
     rows:[
       ["Identidad de Alex Karp","idea-f95-interes","f95-palantir"],
