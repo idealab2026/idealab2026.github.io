@@ -45032,8 +45032,18 @@
         "id": "gran-depresion",
         "name": "Gran Depresión",
         "kind": "Crisis",
+        "characterRange": [2762, 2776],
         "note": "Housel usa la experiencia de un corredor que lo perdió todo durante la Gran Depresión como ejemplo de aprendizaje financiero situado."
-      }
+      },
+      {"id":"ulrike-malmendier","name":"Ulrike Malmendier","kind":"Persona","characterRange":[5375,5392],"note":"Investigadora mencionada por Housel junto con Stefan Nagel por un estudio sobre experiencia formativa y decisiones financieras. La referencia es una atribución del libro."},
+      {"id":"stefan-nagel","name":"Stefan Nagel","kind":"Persona","characterRange":[5395,5407],"note":"Investigador mencionado por Housel junto con Ulrike Malmendier; el estudio subyacente queda pendiente de cotejo en la auditoría editorial."},
+      {"id":"bill-gates-housel","name":"Bill Gates (ejemplo de Housel)","kind":"Persona","characterRange":[22402,22412],"note":"Housel usa su acceso adolescente al ordenador de Lakeside para distinguir oportunidades de esfuerzo individual; no cuantifica aquí su efecto causal."},
+      {"id":"kent-evans","name":"Kent Evans","kind":"Persona","characterRange":[25605,25615],"note":"Compañero de Gates usado por el autor como contrapunto de riesgo y contingencia; los detalles biográficos proceden del libro."},
+      {"id":"rajat-gupta-housel","name":"Rajat Gupta (ejemplo de Housel)","kind":"Persona","characterRange":[44444,44455],"note":"Caso que Housel emplea para explicar el peligro de metas de riqueza móviles; el relato y su motivación atribuida no equivalen a diagnóstico psicológico."},
+      {"id":"bernie-madoff-housel","name":"Bernie Madoff (ejemplo de Housel)","kind":"Persona","characterRange":[47529,47542],"note":"El autor distingue el negocio legal de creación de mercado del fraude posterior; no se infiere su motivación personal como hecho probado."},
+      {"id":"warren-buffett-housel","name":"Warren Buffett (ejemplo de Housel)","kind":"Persona","characterRange":[37339,37353],"note":"Usado en varios capítulos para explicar duración de la inversión y supervivencia; las cifras de fortuna son las del momento de escritura."},
+      {"id":"jesse-livermore","name":"Jesse Livermore","kind":"Persona","characterRange":[71421,71436],"note":"Housel narra sus ganancias durante el crac de 1929 y pérdidas posteriores para distinguir hacer dinero y conservarlo."},
+      {"id":"abraham-germansky","name":"Abraham Germansky","kind":"Persona","characterRange":[73371,73388],"note":"Desaparición citada por Housel a partir de una noticia histórica; su destino no queda acreditado por ese relato."}
     ],
     "canonicalDriveReview": {
       "version": 1,
@@ -45051,7 +45061,19 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Primera extracción de entidades y atribuciones del pasaje: Capítulo 1, «Nadie está loco»."
-        }
+        },
+        {
+          "start": 2050,
+          "end": 21913,
+          "sha256": "cfeddad20077003316c65ed5d46ab0cbd1c074ce2068b5bc026ad1d6caa3b250",
+          "readAt": "2026-12-15",
+          "method": "Lectura directa del TXT devuelto por Drive institucional; cotejo auxiliar de pasajes OCR entre las dos versiones del mismo libro. Sin minutaje.",
+          "findings": "Capítulo 1 completo: experiencia financiera situada, Malmendier y Nagel citados por el autor, anécdotas de Kennedy, Gross y Foxconn, lotería como interpretación de Housel e historia reciente de los instrumentos financieros. Las cifras del libro no se presentan como datos actuales."
+        },
+        {"start":21913,"end":43091,"sha256":"e676651e8b4c1fb51d5933ccd8433c37c7fccc39318e26499ea72d06f12f58ee","readAt":"2026-12-15","method":"Lectura directa del TXT de Drive; OCR con columnas intercaladas, sin minutaje.","findings":"Capítulo 2: suerte y riesgo como factores difíciles de medir; Gates y Kent Evans como relatos contrapuestos; Housel desaconseja aprender mecánicamente de resultados extremos. Los ejemplos de Vanderbilt, Graham y Buffett son atribuciones del libro."},
+        {"start":43091,"end":56975,"sha256":"a7869a4cf13eeb5643378f07ce357c003d42f8eeb45840f2f31be64053162eca","readAt":"2026-12-15","method":"Lectura directa del TXT de Drive, incluido encabezado; sin minutaje.","findings":"Capítulo 3: la noción de suficiente y el riesgo de metas móviles; Gupta, Madoff y LTCM como relatos del autor. No inferir causalidad psicológica ni estatus actual sin contraste externo."},
+        {"start":56975,"end":70799,"sha256":"bbcf3038294049de56094b9b3ef6d98d4e5546f86e727465ab5947da20ad3fc6","readAt":"2026-12-15","method":"Lectura directa del TXT de Drive, incluido encabezado; sin minutaje.","findings":"Capítulo 4: acumulación e interés compuesto, duración de inversión y dificultad intuitiva ante crecimiento exponencial; cifras de Buffett y Simons fechadas al momento de escritura, analogía glacial no usada como prueba financiera."},
+        {"start":70799,"end":90253,"sha256":"8172450395e8fcc87fff6dd8b7f9103016a0b599d8d7b97ede750fe4197935e8","readAt":"2026-12-15","method":"Lectura directa del TXT de Drive, incluido encabezado; OCR especialmente mezclado en páginas finales, sin minutaje.","findings":"Capítulo 5: hacerse rico y conservar riqueza como habilidades distintas; supervivencia, margen de error y cautela ante apalancamiento. Historias de Livermore y Germansky atribuidas al libro, sin inferir destino del segundo más allá de la noticia citada."}
       ]
     }
   },

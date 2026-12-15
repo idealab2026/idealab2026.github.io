@@ -15079,4 +15079,13 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-1984-ministerio-amor-orwell": ["cultura","ficcion: institucion que interroga y tortura a Winston."]
   ,"libro-1984-cafe-castano-orwell": ["cultura","ficcion: lugar que frecuenta Winston despues de su liberacion."]
   ,"libro-1984-boletin-africa-orwell": ["cultura","ficcion: anuncio militar de la telepantalla sin comprobacion independiente."]
+  ,"libro-psicologia-dinero-ulrike-malmendier": ["finanzas","disciplina: autora de un estudio citado por Housel."]
+  ,"libro-psicologia-dinero-stefan-nagel": ["finanzas","disciplina: coautor de un estudio citado por Housel."]
+  ,"libro-psicologia-dinero-bill-gates-housel": ["tecnologia","identidad: ejemplo biografico sobre acceso temprano a ordenadores."]
+  ,"libro-psicologia-dinero-kent-evans": ["tecnologia","identidad: compañero de Gates usado como contrapunto de riesgo."]
+  ,"libro-psicologia-dinero-rajat-gupta-housel": ["finanzas","actividad: caso de riesgo y meta de riqueza usado por Housel."]
+  ,"libro-psicologia-dinero-bernie-madoff-housel": ["finanzas","actividad: ejemplo del autor que distingue negocio legal y fraude."]
+  ,"libro-psicologia-dinero-warren-buffett-housel": ["finanzas","actividad: ejemplo del autor sobre inversion prolongada."]
+  ,"libro-psicologia-dinero-jesse-livermore": ["finanzas","actividad: inversor citado en el capitulo de conservacion de riqueza."]
+  ,"libro-psicologia-dinero-abraham-germansky": ["finanzas","contexto_historico: desaparicion citada por el autor, sin desenlace confirmado."]
 };
