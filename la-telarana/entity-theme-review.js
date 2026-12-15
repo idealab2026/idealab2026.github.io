@@ -15108,4 +15108,13 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-psicologia-dinero-john-burr-williams-housel": ["finanzas","contexto_historico: valoración por flujos descontados según el autor."]
   ,"libro-psicologia-dinero-robert-shiller-housel": ["finanzas","disciplina: economista asociado al CAPE en el capítulo adicional."]
   ,"libro-psicologia-dinero-richard-fuscone-housel": ["finanzas","contexto_historico: caso usado en la introducción alternativa; motivación atribuida."]
+  ,"libro-conde-montecristo-reunion-paris-conde": ["cultura","ficcion: reunión parisina que permite la entrada del conde en el círculo de Albert."]
+  ,"libro-conde-montecristo-chateau-renaud": ["cultura","ficcion: personaje que relata un rescate por Maximilien Morrel."]
+  ,"libro-conde-montecristo-beauchamp": ["cultura","ficcion: periodista presente en la reunión de Albert."]
+  ,"libro-conde-montecristo-debray": ["cultura","ficcion: secretario ministerial del círculo de Albert."]
+  ,"libro-conde-montecristo-eugenie-danglars": ["cultura","ficcion: personaje de un matrimonio solo proyectado en estos capítulos."]
+  ,"libro-conde-montecristo-retrato-mercedes": ["cultura","ficcion: retrato de Mercédès que provoca una reacción cuya causa no se declara aún."]
+  ,"libro-conde-montecristo-visita-morcerf-conde": ["cultura","ficcion: presentación del conde a los padres de Albert."]
+  ,"libro-conde-montecristo-casa-auteuil": ["cultura","ficcion: propiedad comprada por el conde en el universo narrativo."]
+  ,"libro-conde-montecristo-confesion-bertuccio-auteuil": ["cultura","ficcion: relato aún incompleto de Bertuccio bajo presión."]
 };

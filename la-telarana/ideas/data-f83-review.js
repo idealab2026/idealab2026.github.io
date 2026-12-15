@@ -8075,6 +8075,50 @@ progress.batches.push(...[
 ]);progress.lastRead="2026-12-14";
 })();
 
+/* F83, capítulos 39–43: ideas editoriales ancladas en la ficción, sin convertir declaraciones en hechos históricos. */
+function applyF83Ch39to43(){
+"use strict";
+const graph=window.IDEALAB_IDEAS_GRAPH;
+const progress=graph.sourceProgress["libro-conde-montecristo"];
+const book=window.IdeaLabBibliography.find(b=>b.slug==="conde-montecristo");
+const sha="68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731";
+if(!progress||progress.batches.at(-1).end!==985128||book.canonicalDriveReview.sha256!==sha)throw Error("F83: capítulos 39–43 sin fuente reconciliada");
+const specs=[
+ ["rescate-testimonio-escena","Un rescate narrado por un personaje sigue siendo su testimonio","Château-Renaud cuenta que Maximilien Morrel lo salvó en Argelia; la escena transmite su versión y no verifica un episodio histórico.",39,1009739,1017000,"¿Qué parte conoce el narrador y cuál procede del relato de Château-Renaud?"],
+ ["presentacion-capital-social","Una presentación abre una red social sin verificar la identidad del presentado","Albert introduce al conde entre amistades y familia; esa recepción no resuelve las dudas sobre título, fortuna ni motivos.",39,1017000,1030468,"¿Qué se sabe del conde por observación y qué queda en rumores?"],
+ ["declaracion-autointeresada","La explicación propia de un favor puede ser interesada","El conde afirma que aprovechó la ayuda a Albert para entrar en salones parisinos; se registra como autodescripción, sin afirmar que agote sus motivos.",40,1030468,1057649,"¿Qué otros motivos son compatibles con lo observado en la novela?"],
+ ["propuesta-no-boda","Un proyecto matrimonial no equivale a una boda celebrada","Albert menciona la posibilidad de casarse con Eugénie Danglars; el capítulo no relata un matrimonio consumado.",40,1046180,1047400,"¿Qué acto posterior confirmaría el cambio de estado?"],
+ ["afirmaciones-sustancias-attribuidas","Una afirmación sobre sustancias en diálogo no es evidencia médica","El conde hace afirmaciones sobre opio y hachís durante el almuerzo; corresponden a su discurso de personaje, sin validación clínica.",40,1030468,1057649,"¿Qué evidencia externa sería necesaria para una conclusión médica?"],
+ ["reaccion-retrato-motivo","La reacción ante un retrato no revela por sí sola el motivo","El narrador describe la palidez y el temblor del conde al ver el retrato de Mercédès; la escena no explicita aún la causa.",41,1059000,1063500,"¿Qué pasaje posterior podría aclarar el motivo sin anticiparlo?"],
+ ["cortesia-conflicto-oculto","La cortesía pública puede coexistir con una emoción privada","El conde mantiene las formas ante los Morcerf mientras el narrador describe cambios de expresión; se evita inferir un plan concreto.",41,1069500,1079649,"¿Qué acciones posteriores distinguirían emoción de intención?"],
+ ["prudencia-tras-gratitud","Agradecer un rescate no elimina la prudencia ante una persona nueva","Mercédès agradece al conde haber ayudado a Albert y luego pide a su hijo cautela; ambas respuestas coexisten en la escena.",41,1076000,1088485,"¿Qué sabe Mercédès que Albert aún no conoce en este punto?"],
+ ["conocimiento-previo-casa","El conocimiento previo se reconoce al cotejar acciones y palabras","El conde declara desconocer la ubicación de la casa que compra, pero luego coteja la escritura con una nota previa sobre la dirección de Auteuil.",42,1092000,1098083,"¿Qué permite afirmar el cotejo y qué intención sigue abierta?"],
+ ["temor-no-prueba-culpa","El temor de Bertuccio no prueba todavía la explicación de sus actos","La compra de Auteuil altera visiblemente al mayordomo; la emoción antecede al relato de lo sucedido y no basta como prueba independiente.",42,1090000,1098083,"¿Qué detalles de su declaración podrían contrastarse dentro de la trama?"],
+ ["providencia-atribucion","Atribuir coincidencias a la Providencia es una interpretación del personaje","Bertuccio interpreta la elección de la casa y el recorrido por el jardín como destino; el conde lo cuestiona en su diálogo.",43,1103000,1110200,"¿Qué hechos del relato son observables y cuáles son interpretación religiosa?"],
+ ["confesion-bajo-presion","Una confesión obtenida bajo amenaza exige cautela al interpretarla","El conde amenaza con despedir a Bertuccio y contactar a Busoni antes de que este acceda a contar su historia; aún no se conocen todos los detalles.",43,1106000,1112885,"¿Cómo puede afectar la presión a la precisión del relato posterior?"],
+ ["acusacion-villefort-alcance","La acusación contra Villefort sigue atribuida mientras faltan detalles","Bertuccio llama infame a Villefort y alude a una venganza en Auteuil; el capítulo termina antes de exponer la secuencia completa.",43,1108000,1112885,"¿Qué afirmaciones concretas del capítulo siguiente sostienen o limitan la acusación?"]
+];
+const nodes=specs.map(([suffix,title,description,chapter,start,end,inquiry])=>({
+ id:"idea-f83-"+suffix,title,statement:description+" Interpretación de ficción, no evidencia empírica.",kind:"mecanismo",domain:"Psicología y cultura",status:"marco_analitico",origin:"desglose_editorial",
+ source:{sourceId:"libro-conde-montecristo",title:"El conde de Montecristo",author:"Alejandro Dumas",location:`Capítulo ${chapter}`,exactQuote:false},inquiry,ontology:"literary_interpretation",
+ evidence:[{sourceId:"libro-conde-montecristo",anchor:`Capítulo ${chapter}`,characterRange:[start,end],archiveSha256:sha,readAt:"2026-12-15",role:"interpretacion_literaria",description,verifiedFromCanonical:true,speaker:"Narrador y personajes de la novela de Alejandro Dumas"}]
+}));
+const ids=new Set(graph.nodes.map(n=>n.id));
+if(nodes.some(n=>ids.has(n.id)))throw Error("F83: idea duplicada");
+graph.nodes.push(...nodes);
+const pairs=[
+ ["rescate-testimonio-escena","presentacion-capital-social","El testimonio de rescate influye en la recepción del conde sin comprobar su biografía."],
+ ["presentacion-capital-social","prudencia-tras-gratitud","La integración social y la cautela familiar se presentan juntas."],
+ ["reaccion-retrato-motivo","cortesia-conflicto-oculto","Una reacción visible coexiste con la cortesía exterior; no fija su causa."],
+ ["conocimiento-previo-casa","temor-no-prueba-culpa","La información del conde sobre la casa y el temor de Bertuccio son indicios distintos."],
+ ["providencia-atribucion","confesion-bajo-presion","El marco de la Providencia precede a una confesión solicitada bajo presión."],
+ ["confesion-bajo-presion","acusacion-villefort-alcance","La presión condiciona la lectura de la acusación aún incompleta."]
+];
+graph.edges.push(...pairs.map(([a,b,note],i)=>({id:`r-f83-c39-43-${i+1}`,from:`idea-f83-${a}`,to:`idea-f83-${b}`,kind:"relaciona",note,evidence:nodes.find(n=>n.id===`idea-f83-${b}`).evidence})));
+progress.batches.push(...book.canonicalDriveReview.batches.slice(-5).map(b=>({...b})));
+progress.lastRead="2026-12-15";
+}
+
 /* F83 capítulos 9–13: lectura canónica y revisión individual. */
 (function(){
 "use strict";
@@ -33369,3 +33413,4 @@ progress.batches.push(...[
   }
 ]);progress.lastRead="2026-12-14";
 })();
+applyF83Ch39to43();
