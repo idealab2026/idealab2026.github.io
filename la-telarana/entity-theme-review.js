@@ -15017,5 +15017,15 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "f96-ia-pronostico": ["tecnologia","disciplina: pronóstico económico sobre inteligencia artificial."],
   "f96-one-world": ["cultura","publicacion: cortometraje de 1946 sobre riesgo nuclear."],
   "f96-pacto-digital": ["global","cooperacion: documento multilateral sobre coordinación digital."],
-  "f96-objecion-palantir": ["tecnologia","disciplina: pregunta sobre uso dual de herramientas tecnológicas."]
+  "f96-objecion-palantir": ["tecnologia","disciplina: pregunta sobre uso dual de herramientas tecnológicas."],
+  "f97-episodio": ["oriente","fuente_geopolitica: entrevista con el ministro iraní sobre acuerdos, guerra y seguridad regional."],
+  "f97-tucker-carlson": ["cultura","identidad: entrevistador ya catalogado en F29; aquí plantea preguntas sobre política exterior iraní."],
+  "f97-abbas-araghchi": ["oriente","actividad: ministro iraní entrevistado; sus declaraciones quedan atribuidas."],
+  "f97-mou-islamabad": ["oriente","contexto_documentado: memorando de junio de 2026 con texto oficial no publicado."],
+  "f97-estrecho-ormuz": ["oriente","contexto_documentado: vía marítima cuyo tránsito figura en las negociaciones."],
+  "f97-jcpoa": ["oriente","contexto_documentado: marco diplomático nuclear de 2015."],
+  "f97-oiea": ["global","cooperacion: organismo multilateral de verificación nuclear."],
+  "f97-propuesta-golfo": ["oriente","disciplina: propuesta diplomática iraní, no acuerdo regional verificado."],
+  "f97-f16": ["oriente","contexto_documentado: incidente militar en las inmediaciones del estrecho de Ormuz."],
+  "f97-protestas-2026": ["oriente","contexto_documentado: protestas y víctimas sujetas a investigación independiente."]
 };

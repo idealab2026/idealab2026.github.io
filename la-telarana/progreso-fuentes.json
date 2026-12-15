@@ -1,7 +1,7 @@
 {
   "version": 2,
   "updatedAt": "2026-12-15",
-  "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: transcripción original en inglés guardada y verificada en Drive institucional, sin análisis. Los textos y datos privados no se publican en la web.",
+  "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: 1.296/1.296 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. Los textos y datos privados no se publican en la web.",
   "total": 88,
   "counts": {
     "reviewedPublished": 3,
@@ -12568,9 +12568,12 @@
       "transcriptDocHasFullText": true,
       "transcriptAudioMatched": false,
       "verifiedMinuteReferences": 0,
-      "verifiedParticipants": [],
+      "verifiedParticipants": [
+        "Tucker Carlson",
+        "Abbas Araghchi"
+      ],
       "lastUpdated": "2026-12-15",
-      "qualityNotes": "Transcripción original en inglés guardada y leída de vuelta del Doc institucional; análisis, audio y QA integral aún no realizados.",
+      "qualityNotes": "1.296/1.296 segmentos del Doc canónico leídos en nueve lotes con huella. Contraste selectivo publicado; audio y QA integral pendientes.",
       "canonicalDriveReview": {
         "version": 1,
         "source": "IDEA_LAB_DRIVE_CANONICAL",
@@ -12580,13 +12583,163 @@
         "totalUnits": 1296,
         "readbackVerified": true,
         "lastRead": "2026-12-15",
-        "batches": [],
+        "batches": [
+          {
+            "start": 0,
+            "end": 160,
+            "sha256": "28bde8b77abea267e827c0be1e7acada521eda90c154fb8010d32180d4538559",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Condiciones de acuerdo y Ormuz.",
+            "startSec": 0,
+            "endSec": 317
+          },
+          {
+            "start": 160,
+            "end": 320,
+            "sha256": "8137ef1e459fb7f863ef65664b5183cdd64009680d7931ae3442e66b5b8e284e",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Responsabilidad atribuida, sanciones y Vance.",
+            "startSec": 317,
+            "endSec": 623
+          },
+          {
+            "start": 320,
+            "end": 480,
+            "sha256": "41f31e890ab8ad393c07400b6cf22dd70a06306a53bb85e8ee5ed9a8697556c5",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "JCPOA y programa nuclear.",
+            "startSec": 623,
+            "endSec": 939
+          },
+          {
+            "start": 480,
+            "end": 640,
+            "sha256": "f9cf1bc936f8587bc11843c59e1674b9148afa07002f60a3d24749f23e17993a",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Fatwa, Netanyahu y Líbano.",
+            "startSec": 939,
+            "endSec": 1254
+          },
+          {
+            "start": 640,
+            "end": 800,
+            "sha256": "4141804eef5f0773f84eb167d38b017cd9436b71cc9bead3386baff2a17f8351",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Seguridad del Golfo y asesinatos.",
+            "startSec": 1254,
+            "endSec": 1584
+          },
+          {
+            "start": 800,
+            "end": 960,
+            "sha256": "11024dae552b039e9071dc314c4327427b90788b37b1efcd1dd4917ff0456923",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Incidente F-16, escalada y diplomacia.",
+            "startSec": 1584,
+            "endSec": 1917
+          },
+          {
+            "start": 960,
+            "end": 1120,
+            "sha256": "61cbf363c3052f24bffb3519257656da7a74c3c92de23c04ce4cbd4ef372888f",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Witkoff, TNP y dólar.",
+            "startSec": 1917,
+            "endSec": 2229
+          },
+          {
+            "start": 1120,
+            "end": 1280,
+            "sha256": "d8f1c8bb6b4b613e0b6ab6e4f00d1a87db0db81ab04e1aad342a89d06393099a",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Protestas, víctimas y acusación de injerencia.",
+            "startSec": 2229,
+            "endSec": 2548
+          },
+          {
+            "start": 1280,
+            "end": 1296,
+            "sha256": "468054c7cab3672ede9ae667a01ec8dd577de3b340f2e1e916e62596fb2a738b",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Cierre de la entrevista.",
+            "startSec": 2548,
+            "endSec": 2575
+          }
+        ],
         "ingestionCheck": {
           "sha256": "e36affbbbdea8351bbbbd514f67403e19c1b576d9092f9fa3d82ba69f03bbc51",
           "checkedAt": "2026-12-15",
           "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los segmentos en inglés extraídos de YouTube. Documenta integridad de ingestión, no lectura semántica ni audio.",
           "result": "Transcripción original en inglés guardada y verificada; análisis por lotes, audio y QA editorial pendientes."
         }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-97-araghchi-carlson.js",
+      "sourceNodesDocumented": 10,
+      "sourceRelationsDocumented": 10,
+      "documentaryChecks": 6,
+      "sourceTimelineVerifiedEventsCommitted": 0,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "6a105c8038e58d1801b5865d24d648c48a35777340c601345a763786c818c9e8",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 1296,
+        "reviewedRanges": [
+          [
+            0,
+            160
+          ],
+          [
+            160,
+            320
+          ],
+          [
+            320,
+            480
+          ],
+          [
+            480,
+            640
+          ],
+          [
+            640,
+            800
+          ],
+          [
+            800,
+            960
+          ],
+          [
+            960,
+            1120
+          ],
+          [
+            1120,
+            1280
+          ],
+          [
+            1280,
+            1296
+          ]
+        ],
+        "reviewedSegments": 1296,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-15",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 1296,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "1.296/1.296 segmentos leídos en nueve lotes. Cotejo de audio y turnos pendiente. Las intenciones atribuidas a Israel y Netanyahu, cifras de víctimas, autoría de la violencia y estado nuclear no se adoptan como hechos por la sola entrevista."
       }
     }
   ],
@@ -35015,21 +35168,75 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "transcripcion_recuperada_sin_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 10,
+            "relations": 10,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
+            "statements": 12,
+            "independentChecks": 6,
             "verifiedTimelineEvents": 0,
             "captionSegments": 1296
           },
-          "nextAction": "Leer por lotes el texto canónico de Drive, extraer entidades e ideas, contrastar afirmaciones, cotejar audio y ejecutar QA editorial.",
-          "confidence": "texto_original_de_youtube_sin_cotejo_de_audio"
+          "nextAction": "Cotejar audio y nombres, buscar textos oficiales de los acuerdos y ejecutar QA editorial integral.",
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "6a105c8038e58d1801b5865d24d648c48a35777340c601345a763786c818c9e8",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 1296,
+            "reviewedRanges": [
+              [
+                0,
+                160
+              ],
+              [
+                160,
+                320
+              ],
+              [
+                320,
+                480
+              ],
+              [
+                480,
+                640
+              ],
+              [
+                640,
+                800
+              ],
+              [
+                800,
+                960
+              ],
+              [
+                960,
+                1120
+              ],
+              [
+                1120,
+                1280
+              ],
+              [
+                1280,
+                1296
+              ]
+            ],
+            "reviewedSegments": 1296,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-15",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 1296,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "1.296/1.296 segmentos leídos en nueve lotes. Cotejo de audio y turnos pendiente. Las intenciones atribuidas a Israel y Netanyahu, cifras de víctimas, autoría de la violencia y estado nuclear no se adoptan como hechos por la sola entrevista."
+          }
         },
         "canonicalDriveReview": {
           "version": 1,
@@ -35040,7 +35247,98 @@
           "totalUnits": 1296,
           "readbackVerified": true,
           "lastRead": "2026-12-15",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 160,
+              "sha256": "28bde8b77abea267e827c0be1e7acada521eda90c154fb8010d32180d4538559",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Condiciones de acuerdo y Ormuz.",
+              "startSec": 0,
+              "endSec": 317
+            },
+            {
+              "start": 160,
+              "end": 320,
+              "sha256": "8137ef1e459fb7f863ef65664b5183cdd64009680d7931ae3442e66b5b8e284e",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Responsabilidad atribuida, sanciones y Vance.",
+              "startSec": 317,
+              "endSec": 623
+            },
+            {
+              "start": 320,
+              "end": 480,
+              "sha256": "41f31e890ab8ad393c07400b6cf22dd70a06306a53bb85e8ee5ed9a8697556c5",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "JCPOA y programa nuclear.",
+              "startSec": 623,
+              "endSec": 939
+            },
+            {
+              "start": 480,
+              "end": 640,
+              "sha256": "f9cf1bc936f8587bc11843c59e1674b9148afa07002f60a3d24749f23e17993a",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Fatwa, Netanyahu y Líbano.",
+              "startSec": 939,
+              "endSec": 1254
+            },
+            {
+              "start": 640,
+              "end": 800,
+              "sha256": "4141804eef5f0773f84eb167d38b017cd9436b71cc9bead3386baff2a17f8351",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Seguridad del Golfo y asesinatos.",
+              "startSec": 1254,
+              "endSec": 1584
+            },
+            {
+              "start": 800,
+              "end": 960,
+              "sha256": "11024dae552b039e9071dc314c4327427b90788b37b1efcd1dd4917ff0456923",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Incidente F-16, escalada y diplomacia.",
+              "startSec": 1584,
+              "endSec": 1917
+            },
+            {
+              "start": 960,
+              "end": 1120,
+              "sha256": "61cbf363c3052f24bffb3519257656da7a74c3c92de23c04ce4cbd4ef372888f",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Witkoff, TNP y dólar.",
+              "startSec": 1917,
+              "endSec": 2229
+            },
+            {
+              "start": 1120,
+              "end": 1280,
+              "sha256": "d8f1c8bb6b4b613e0b6ab6e4f00d1a87db0db81ab04e1aad342a89d06393099a",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Protestas, víctimas y acusación de injerencia.",
+              "startSec": 2229,
+              "endSec": 2548
+            },
+            {
+              "start": 1280,
+              "end": 1296,
+              "sha256": "468054c7cab3672ede9ae667a01ec8dd577de3b340f2e1e916e62596fb2a738b",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Cierre de la entrevista.",
+              "startSec": 2548,
+              "endSec": 2575
+            }
+          ],
           "ingestionCheck": {
             "sha256": "e36affbbbdea8351bbbbd514f67403e19c1b576d9092f9fa3d82ba69f03bbc51",
             "checkedAt": "2026-12-15",

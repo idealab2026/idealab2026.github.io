@@ -32,12 +32,13 @@ assert.equal(f96.canonicalDriveReview.batches.length,4);
 assert.equal(f96.analysisCoverage.strictAudit.audioVerified,false);
 assert.equal(f96.analysisCoverage.strictAudit.strictComplete,false);
 assert(page.includes('fuente-96-thiel-douthat.js')&&workflow.includes('cp la-telarana/fuente-96-thiel-douthat.js'));
-for(const n of [97]){
- const row=rows.find(e=>e.order===n),review=feed.inReview.find(e=>e.order===n);
- assert(row&&review&&row.tracking.transcriptContentImported&&row.canonicalDriveReview.readbackVerified,"F"+n+": falta transcripción guardada");
- assert.equal(row.analysisCoverage.percent,0,"F"+n+": no confundir ingestión y análisis");
- assert.equal(row.canonicalDriveReview.batches.length,0,"F"+n+": no declarar lotes sin lectura analítica");
-}
+const f97=rows.find(e=>e.order===97),review97=feed.inReview.find(e=>e.order===97);
+assert(f97&&review97&&f97.analysisCoverage.percent===100);
+assert.equal(f97.analysisCoverage.strictAudit.reviewedSegments,1296);
+assert.equal(f97.canonicalDriveReview.batches.length,9);
+assert.equal(f97.analysisCoverage.strictAudit.audioVerified,false);
+assert.equal(f97.analysisCoverage.strictAudit.strictComplete,false);
+assert(page.includes('fuente-97-araghchi-carlson.js')&&workflow.includes('cp la-telarana/fuente-97-araghchi-carlson.js'));
 const f93=rows.find(e=>e.order===93),review93=feed.inReview.find(e=>e.order===93);
 assert(f93&&review93&&f93.videoId==='231fdeXwCus'&&f93.tracking.docTranscriptionCreated&&f93.tracking.transcriptContentImported);
 assert(f93.tracking.docTranscriptionUrl===null&&f93.tracking.timecodedTranscriptSegments===711&&!f93.tracking.timecodedTranscriptAudioVerified);
