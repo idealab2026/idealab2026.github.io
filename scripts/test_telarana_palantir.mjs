@@ -56,3 +56,15 @@ for(const [,k] of html.matchAll(/data-doc="(\w+)"/g))assert(sources[k]);
 new vm.Script(read("la-telarana/palantir/mapa.js"));
 assert(read("la-telarana/palantir/estudio.css").includes("prefers-reduced-motion"));
 console.log("Palantir ·",selected.size,"entidades,",slice.edges.length,"relaciones,",urls.length,"referencias,",studies.length,"hitos y",ideas.length,"ideas");
+
+const index = read("la-telarana/investigaciones/index.html");
+for (const page of ["la-telarana/index.html", "la-telarana/ideas/index.html"]) {
+ const header = read(page).split('id="site-nav"')[1].split('</nav>')[0];
+ assert.equal(header.split('href="/la-telarana/investigaciones/"').length, 2);
+}
+assert(html.includes('href="../investigaciones/"'));
+assert(index.includes('href="../palantir/"') && index.includes('href="../ideas/?estudio=palantir"'));
+assert(index.includes('href="../?estudio=palantir&amp;entidad='+root+'#inspector"'));
+for (const id of ["analisis","fuentes","cronologia"]) {
+ assert(index.includes('href="../palantir/#'+id+'"') && html.includes('id="'+id+'"'));
+}
