@@ -1,4 +1,4 @@
-/* F90: partes 1 y 2 completas y parte 3 hasta capítulo 3; lectura canónica de ficción. */
+/* F90: novela completa y anexo duplicado cotejado; lectura canónica de ficción. */
 (function(){
 "use strict";
 const graph=window.IDEALAB_IDEAS_GRAPH;
@@ -6,7 +6,7 @@ if(!graph||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw Error(
 const sourceId="libro-1984",title="1984",author="George Orwell";
 const hash="ec796b333eae6aa2e3559f0b2f8b5f43d5a4981932b598cec400c67110c2f2a7";
 const book=(window.IdeaLabBibliography||[]).find(item=>item.id===sourceId);
-if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==541368)throw Error("F90: revisión canónica desincronizada");
+if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==718909)throw Error("F90: revisión canónica desincronizada");
 graph.sourceProgress[sourceId]=book.canonicalDriveReview;
 function ev(a,b,description){return {sourceId,anchor:"Caracteres "+a+"–"+(b-1),characterRange:[a,b],archiveSha256:hash,readAt:"2026-12-15",role:"interpretacion_literaria",description,verifiedFromCanonical:true,speaker:"Narrador y personajes de la novela"};}
 const specs=[
@@ -52,7 +52,14 @@ const specs=[
  ["realidad-coaccion","Negación de hechos físicos como técnica de sometimiento","O'Brien afirma que el Partido controla la materia y alterna descripciones incompatibles de la Tierra y las estrellas. El intercambio muestra su estrategia de doblepiensa bajo coacción, no una descripción válida de la naturaleza.","Método","¿Cómo conservar una referencia externa de realidad cuando una autoridad impone narrativas contradictorias?",523000,528000],
  ["futuro-declarado","El futuro de crueldad es una proyección de O'Brien","O'Brien describe un orden perpetuo de miedo, ruptura de vínculos y castigo. El pasaje documenta su programa verbal, no que todos sus pronósticos lleguen a cumplirse.","Política","¿Qué diferencia hay entre intención declarada, capacidad institucional y resultado futuro?",527000,534000],
  ["culpa-invertida","El verdugo atribuye a la víctima el daño que causó","Después de que Winston vea su cuerpo devastado, O'Brien le dice que la culpa es suya por rebelarse. La causalidad inmediata de los golpes y privaciones corresponde a quienes lo retienen en la escena.","Psicología y cultura","¿Cómo distinguir atribución de culpa y secuencia causal documentada en testimonios de coerción?",535000,539500],
- ["traicion-julia-matiz","Confesión de datos y lealtad afectiva no son lo mismo","Winston reconoce que bajo tortura contó todo sobre Julia, pero afirma que no dejó de quererla; O'Brien acepta ese sentido restringido de no haberla traicionado. El texto diferencia divulgación forzada y sentimiento.","Psicología y cultura","¿Qué definiciones de traición se están usando y qué evidencia permite sostener cada una?",539500,541368]
+ ["traicion-julia-matiz","Confesión de datos y lealtad afectiva no son lo mismo","Winston reconoce que bajo tortura contó todo sobre Julia, pero afirma que no dejó de quererla; O'Brien acepta ese sentido restringido de no haberla traicionado. El texto diferencia divulgación forzada y sentimiento.","Psicología y cultura","¿Qué definiciones de traición se están usando y qué evidencia permite sostener cada una?",539500,541368],
+ ["aceptacion-parcial","Aceptación intelectual y resistencia afectiva","Tras recuperar fuerzas, Winston practica las consignas del Partido, pero aún odia al Hermano Mayor y grita el nombre de Julia. El texto distingue adhesión declarada, pensamiento y emoción.","Psicología y cultura","¿Qué indicadores distintos permiten estudiar declaración pública, convicción y emoción privada?",547000,557385],
+ ["temor-personal","O'Brien explota el temor concreto de Winston","En la habitación 101 O'Brien usa la amenaza de ratas. La escena muestra un método aplicado a Winston; su afirmación de que toda persona tiene un temor equivalente no se prueba para todas las personas.","Psicología y cultura","¿Qué límites éticos impiden generalizar a partir de una escena de coerción extrema?",557385,564800],
+ ["traicion-ratas","Winston pide transferir el castigo a Julia","Ante la jaula, Winston suplica que las ratas sean dirigidas contra Julia y no contra él. La puerta de la jaula se cierra sin abrirse sobre su cara; la escena sí registra su petición.","Psicología y cultura","¿Cómo distinguir amenaza, intención expresada y daño efectivamente infligido?",564800,566015],
+ ["reencuentro-julia","El reencuentro confirma una ruptura afectiva","Winston y Julia se encuentran tras salir y ambos dicen haberse traicionado; Julia describe que deseó transferir un castigo a otra persona. El relato confirma su conversación, no muestra retrospectivamente todo lo que vivió ella en prisión.","Psicología y cultura","¿Qué puede afirmarse de un testimonio personal sin reconstruir episodios no narrados?",573000,578000],
+ ["victoria-anunciada","El boletín oficial no verifica una victoria bélica","La telepantalla proclama una gran victoria en África y Winston la celebra. El capítulo documenta la emisión y la reacción; no ofrece comprobación independiente de las operaciones militares.","Método","¿Qué registros externos harían falta para contrastar un parte de guerra?",583000,587000],
+ ["final-winston","El cierre narra aceptación, no una ejecución constatada","Winston termina convencido de amar al Hermano Mayor. La imagen de una bala atravesando su cerebro aparece en una ensoñación previa; el texto no narra una ejecución efectiva al final.","Método","¿Cómo separar imagen mental, anticipación y acontecimiento narrado?",586000,587650],
+ ["anexo-duplicado","El anexo del TXT repite el libro interno","Los bloques finales vuelven a presentar los capítulos I y III ya leídos; el último añade una cabecera de 31 caracteres al anexo anterior y después lo copia exactamente. La repetición no produce nuevas ideas independientes.","Método","¿Cómo detectar duplicados antes de contabilizar nuevas evidencias?",587650,718909]
 ];
 const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f90-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)],ontology:"literary_interpretation"};});
 const pairs=[
@@ -92,7 +99,14 @@ const pairs=[
  ["realidad-coaccion","dedos-coaccion","desarrollo","La negación verbal de hechos físicos amplía el experimento coercitivo de los dedos."],
  ["futuro-declarado","poder-fin","desarrollo","O'Brien proyecta consecuencias futuras de la doctrina del poder por el poder."],
  ["culpa-invertida","confesion-coaccion","relaciona","Ambas escenas muestran cómo la autoridad convierte conductas obtenidas bajo daño en supuesta responsabilidad de la víctima."],
- ["traicion-julia-matiz","julia-declarada","objecion","La afirmación genérica de O'Brien sobre traición necesita una definición que distinga información forzada y sentimientos."]
+ ["traicion-julia-matiz","julia-declarada","objecion","La afirmación genérica de O'Brien sobre traición necesita una definición que distinga información forzada y sentimientos."],
+ ["aceptacion-parcial","doblepiensa","ejemplo","Winston ensaya aceptar consignas mientras conserva una emoción contraria."],
+ ["traicion-ratas","traicion-julia-matiz","desarrollo","La petición en la habitación 101 altera el sentido en que Winston había dicho no haber traicionado a Julia."],
+ ["temor-personal","dolor-limite","desarrollo","O'Brien pasa del dolor físico a explotar el miedo específico de Winston."],
+ ["reencuentro-julia","traicion-ratas","desarrollo","El encuentro posterior muestra la consecuencia afectiva de la petición de transferir el castigo."],
+ ["victoria-anunciada","enemigo-reasignado","requisito_probatorio","Ambos anuncios oficiales del conflicto exigen distinguir emisión propagandística y acontecimiento militar comprobado."],
+ ["final-winston","aceptacion-parcial","desarrollo","El cierre contrasta con la resistencia afectiva que Winston conservaba antes de la habitación 101."],
+ ["anexo-duplicado","coautoria-obrien","relaciona","El mismo texto de procedencia discutida reaparece en el anexo sin aportar una atribución nueva."]
 ];
 const byKey=new Map(specs.map(r=>[r[0],r]));
 const edges=pairs.map((r,i)=>{const [a,b,kind,note]=r,x=byKey.get(a),y=byKey.get(b);return {id:"r-f90-"+String(i+1).padStart(3,"0"),from:"idea-f90-"+a,to:"idea-f90-"+b,kind,note,evidence:[ev(x[5],x[6],note),ev(y[5],y[6],note)]};});

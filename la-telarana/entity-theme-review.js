@@ -15077,4 +15077,6 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-1984-parsons-orwell": ["cultura","ficcion: vecino de Winston detenido tras una denuncia familiar."]
   ,"libro-1984-hija-parsons-orwell": ["cultura","ficcion: nina que denuncia a Parsons segun su relato."]
   ,"libro-1984-ministerio-amor-orwell": ["cultura","ficcion: institucion que interroga y tortura a Winston."]
+  ,"libro-1984-cafe-castano-orwell": ["cultura","ficcion: lugar que frecuenta Winston despues de su liberacion."]
+  ,"libro-1984-boletin-africa-orwell": ["cultura","ficcion: anuncio militar de la telepantalla sin comprobacion independiente."]
 };
