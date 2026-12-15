@@ -15,6 +15,7 @@ for(const ref of refs){
 }
 assert.deepEqual(missing,[],"Scripts de La Telaraña omitidos en la distribución: "+missing.join(", "));
 assert(fs.existsSync("dist/la-telarana/source-infographics.js"),"Falta registro de infografías");
+assert(fs.existsSync("dist/la-telarana/source-analysis-links.js"),"Falta el enlace al análisis privado autorizado");
 assert(fs.readFileSync("dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png").equals(fs.readFileSync("la-telarana/infografias/f94-obama-ia-confianza-democratica.png")),"Infografía F94 ausente o alterada");
 const newScript="dist/la-telarana/redes-politicas-verificadas-20261120.js";
 const text=fs.readFileSync(newScript,"utf8");

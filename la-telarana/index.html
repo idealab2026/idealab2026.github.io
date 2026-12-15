@@ -476,7 +476,7 @@ body.graph-expanded{overflow:hidden}
 .sources-dir-controls input{flex:1 1 270px;min-width:0}
 .sources-dir-note,.sources-dir-count{font-size:.73rem;color:#b5c4d2;line-height:1.5;margin:8px 0 12px}
 .sources-dir-table-wrap{width:100%;max-height:min(67vh,680px);overflow:auto;border:1px solid #405365;border-radius:10px;overscroll-behavior:contain}
-.sources-table{width:100%;min-width:1240px;border-collapse:collapse;table-layout:fixed;font-size:.75rem}
+.sources-table{width:100%;min-width:1380px;border-collapse:collapse;table-layout:fixed;font-size:.75rem}
 .sources-table th{position:sticky;top:0;z-index:1;background:#24374a;color:#f6dfba;text-align:left;font-size:.68rem;letter-spacing:.025em;padding:12px 10px;border-bottom:1px solid #51677c}
 .sources-table td{padding:12px 10px;vertical-align:top;line-height:1.45;border-bottom:1px solid #34495d;color:#d5e4f0;overflow-wrap:anywhere}
 .sources-table tr:last-child td{border-bottom:0}
@@ -491,6 +491,7 @@ body.graph-expanded{overflow:hidden}
 .sources-table .sources-type,.sources-table .sources-creator{color:#c0d3e2}
 .sources-open-link{display:inline-flex;white-space:nowrap;color:#abd7f1!important;text-decoration:underline;text-underline-offset:3px;font-weight:720}
 .sources-unknown{color:#8fa7bb;font-size:.7rem}
+.sources-analysis-note{display:block;color:#a2b6c6;font-size:.66rem;margin-top:5px}
 .sources-none{text-align:center;color:#b3c7d8!important;padding:28px!important}
 .sources-entity-list{margin:0;padding-inline-start:1.15em}
 .sources-entity-list li+li{margin-top:3px}
@@ -505,11 +506,11 @@ body.graph-expanded{overflow:hidden}
 .sources-entity-details summary:hover{text-decoration:underline;text-underline-offset:3px}
 .sources-entity-details summary:focus-visible{outline:2px solid #efbe84;outline-offset:3px;border-radius:2px}
 .sources-entity-details[open] .sources-entity-list{margin-top:5px}
-.sources-table th:nth-child(1){width:5%}.sources-table th:nth-child(2){width:20%}
-.sources-table th:nth-child(3){width:10%}.sources-table th:nth-child(4){width:9%}
-.sources-table th:nth-child(5){width:10%}.sources-table th:nth-child(6){width:13%}
-.sources-table th:nth-child(7){width:16%}.sources-table th:nth-child(8){width:7%}
-.sources-table th:nth-child(9){width:10%}
+.sources-table th:nth-child(1){width:5%}.sources-table th:nth-child(2){width:17%}
+.sources-table th:nth-child(3){width:9%}.sources-table th:nth-child(4){width:8%}
+.sources-table th:nth-child(5){width:9%}.sources-table th:nth-child(6){width:12%}
+.sources-table th:nth-child(7){width:14%}.sources-table th:nth-child(8){width:6%}
+.sources-table th:nth-child(9){width:8%}.sources-table th:nth-child(10){width:12%}
 @media(max-width:650px){.sources-directory>summary{padding:13px 11px}.sources-directory>summary span{font-size:.67rem}.sources-dir-content{padding:11px}.sources-dir-controls{flex-direction:column;align-items:stretch}.sources-dir-controls label{justify-content:space-between}.sources-dir-controls input{flex:0 0 auto;width:100%}}
 
 /* Franja principal de navegación: fotografías, búsqueda, Rankings y Fuentes en una sola fila. */
@@ -671,7 +672,7 @@ body.graph-expanded{overflow:hidden}
 </div>
 <p class="sources-dir-note">El <strong>% analizado</strong> mide la auditoría editorial por apartados cuando existe un registro específico; en las demás fuentes, la cobertura textual revisada. No acredita la veracidad de las declaraciones ni el cierre audiovisual. «Sin medir» indica que todavía no existe una medición de cobertura fiable. Las entradas duplicadas heredan el porcentaje de la fuente canónica.</p>
 <div class="sources-dir-table-wrap" role="region" aria-label="Tabla de fuentes de La Telaraña" tabindex="0">
-<table class="sources-table"><thead><tr><th scope="col">N.º</th><th scope="col">Fuente</th><th scope="col">% analizado</th><th scope="col">Tipo</th><th scope="col">Creador / canal</th><th scope="col">Intervienen</th><th scope="col">Entidades</th><th scope="col">Enlace</th><th scope="col">Infografía</th></tr></thead><tbody id="sources-dir-body"></tbody></table>
+<table class="sources-table"><thead><tr><th scope="col">N.º</th><th scope="col">Fuente</th><th scope="col">% analizado</th><th scope="col">Tipo</th><th scope="col">Creador / canal</th><th scope="col">Intervienen</th><th scope="col">Entidades</th><th scope="col">Enlace</th><th scope="col">Infografía</th><th scope="col">Análisis de la fuente</th></tr></thead><tbody id="sources-dir-body"></tbody></table>
 </div><p class="sources-dir-count" id="sources-dir-count" aria-live="polite"></p></div></details>
 <details id="load-audit" class="load-audit" hidden><summary>Auditoría de entidades por fuente</summary><div id="load-audit-content"></div></details>
 <div id="load-status" role="status" aria-live="polite">
@@ -796,6 +797,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./entity-theme-review.js?v=20261214-f83-c38"></script>
 <script src="./graph-3d.js?v=20261213-integridad"></script>
 <script src="./source-infographics.js?v=20261214-f94"></script>
+<script src="./source-analysis-links.js?v=20261215-f91"></script>
 <script src="./source-filter.js?v=20261215-palantir-2"></script>
 <script src="./local-relations-2d.js?v=20261208-tipos15"></script>
 <script src="./fuente-76-mario-opazo.js?v=20261206-f76-temas1"></script>
@@ -814,7 +816,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-96-thiel-douthat.js?v=20261215-texto"></script>
 <script src="./fuente-97-araghchi-carlson.js?v=20261215-texto"></script>
 <script src="./source-catalog-public.js?v=20261214-f93-notas"></script>
-<script src="./source-directory.js?v=20261214-infografias"></script>
+<script src="./source-directory.js?v=20261215-analisis"></script>
 <script src="./biblioteca-capitulos.js?v=20261214-f83-c1"></script>
 <script src="./fuentes-biblioteca.js?v=20261214-f83-c38"></script>
 <script src="./rankings.js?v=20261113-rankings-1"></script>
