@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+  <title id="title">F97: Irán, negociación bajo examen</title>
+  <desc id="desc">Infografía de la entrevista de Tucker Carlson a Abbas Araghchi. Cinco afirmaciones diplomáticas se conectan con la documentación necesaria para evaluarlas. El texto se ha revisado por completo; la comprobación de audio sigue pendiente.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102635"/><stop offset="1" stop-color="#08141f"/></linearGradient>
+    <linearGradient id="wash" x2="1"><stop stop-color="#173a49"/><stop offset="1" stop-color="#112733"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#d5a96f"/></marker>
+    <style>
+      .sans{font-family:Arial,Helvetica,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}
+      .white{fill:#f4f1e8}.muted{fill:#b3c9d0}.gold{fill:#e9ba7b}.teal{fill:#69d5d3}
+      .head{font-size:58px;font-weight:700;letter-spacing:-1.6px}.sub{font-size:24px}
+      .label{font-size:21px;font-weight:700}.body{font-size:26px}.small{font-size:20px}
+    </style>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <path d="M-30 155C270 55 360 275 600 145S1000 50 1250 170" fill="none" stroke="#2b626d" stroke-width="2" opacity=".55"/>
+  <path d="M-30 1440C220 1340 410 1515 660 1395S1025 1330 1250 1455" fill="none" stroke="#2b626d" stroke-width="2" opacity=".45"/>
+  <circle cx="1110" cy="150" r="78" fill="none" stroke="#315c68" stroke-width="2"/><circle cx="1110" cy="150" r="37" fill="#1f5060"/>
+  <path d="M1092 151L1105 164 1129 135" fill="none" stroke="#78d9d4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="sans teal" x="66" y="78" font-size="24" font-weight="700">La Telaraña · Fuente 97</text>
+  <text class="serif white head" x="66" y="154">Irán: negociación</text>
+  <text class="serif white head" x="66" y="222">bajo examen</text>
+  <text class="sans muted sub" x="68" y="273">Tucker Carlson entrevista a Abbas Araghchi</text>
+  <line x1="66" x2="1134" y1="318" y2="318" stroke="#4b7780" stroke-width="2"/>
+  <text class="sans gold label" x="75" y="365">Afirmaciones de la entrevista</text>
+  <text class="sans teal label" x="660" y="365">Documentación necesaria</text>
+
+  <rect x="64" y="402" width="1072" height="175" rx="17" fill="url(#wash)" stroke="#315c68"/>
+  <circle cx="104" cy="445" r="12" fill="#d7a66e"/><text class="sans white body" x="135" y="451" font-weight="700">Memorando de junio</text>
+  <text class="sans muted small" x="135" y="488">Se alude a un texto sobre</text><text class="sans muted small" x="135" y="515">alto el fuego y sanciones.</text>
+  <line x1="560" y1="488" x2="625" y2="488" stroke="#d5a96f" stroke-width="4" marker-end="url(#arrow)"/>
+  <text class="sans white body" x="660" y="451" font-weight="700">Texto y firmantes</text>
+  <text class="sans muted small" x="660" y="488">Versiones oficiales y alcance</text><text class="sans muted small" x="660" y="515">de cada compromiso.</text>
+
+  <rect x="64" y="594" width="1072" height="175" rx="17" fill="url(#wash)" stroke="#315c68"/>
+  <circle cx="104" cy="637" r="12" fill="#d7a66e"/><text class="sans white body" x="135" y="643" font-weight="700">Programa nuclear</text>
+  <text class="sans muted small" x="135" y="680">El acuerdo anterior aparece</text><text class="sans muted small" x="135" y="707">como antecedente.</text>
+  <line x1="560" y1="680" x2="625" y2="680" stroke="#d5a96f" stroke-width="4" marker-end="url(#arrow)"/>
+  <text class="sans white body" x="660" y="643" font-weight="700">Verificación presente</text>
+  <text class="sans muted small" x="660" y="680">Informes del OIEA y acceso</text><text class="sans muted small" x="660" y="707">a material e instalaciones.</text>
+
+  <rect x="64" y="786" width="1072" height="175" rx="17" fill="url(#wash)" stroke="#315c68"/>
+  <circle cx="104" cy="829" r="12" fill="#d7a66e"/><text class="sans white body" x="135" y="835" font-weight="700">Sanciones</text>
+  <text class="sans muted small" x="135" y="872">Araghchi admite daño y niega</text><text class="sans muted small" x="135" y="899">una rendición política.</text>
+  <line x1="560" y1="872" x2="625" y2="872" stroke="#d5a96f" stroke-width="4" marker-end="url(#arrow)"/>
+  <text class="sans white body" x="660" y="835" font-weight="700">Datos económicos</text>
+  <text class="sans muted small" x="660" y="872">Separar bienestar de decisiones</text><text class="sans muted small" x="660" y="899">del gobierno.</text>
+
+  <rect x="64" y="978" width="1072" height="175" rx="17" fill="url(#wash)" stroke="#315c68"/>
+  <circle cx="104" cy="1021" r="12" fill="#d7a66e"/><text class="sans white body" x="135" y="1027" font-weight="700">Seguridad del Golfo</text>
+  <text class="sans muted small" x="135" y="1064">Se propone una estructura</text><text class="sans gold small" x="135" y="1091" font-weight="700">regional inclusiva.</text>
+  <line x1="560" y1="1064" x2="625" y2="1064" stroke="#d5a96f" stroke-width="4" marker-end="url(#arrow)"/>
+  <text class="sans white body" x="660" y="1027" font-weight="700">Respuesta de actores</text>
+  <text class="sans muted small" x="660" y="1064">Qué gobiernos aceptan, rechazan</text><text class="sans muted small" x="660" y="1091">o condicionan el plan.</text>
+
+  <rect x="64" y="1170" width="1072" height="175" rx="17" fill="url(#wash)" stroke="#315c68"/>
+  <circle cx="104" cy="1213" r="12" fill="#d7a66e"/><text class="sans white body" x="135" y="1219" font-weight="700">Protestas y víctimas</text>
+  <text class="sans muted small" x="135" y="1256">El ministro aporta una cifra</text><text class="sans muted small" x="135" y="1283">y acusa a agentes externos.</text>
+  <line x1="560" y1="1256" x2="625" y2="1256" stroke="#d5a96f" stroke-width="4" marker-end="url(#arrow)"/>
+  <text class="sans white body" x="660" y="1219" font-weight="700">Fuentes independientes</text>
+  <text class="sans muted small" x="660" y="1256">Periodo, categorías y prueba</text><text class="sans muted small" x="660" y="1283">de responsabilidad.</text>
+
+  <rect x="64" y="1370" width="1072" height="122" rx="15" fill="#d2e8e4"/>
+  <text class="serif" x="88" y="1417" fill="#143340" font-size="28" font-weight="700">La entrevista registra posiciones de sus participantes.</text>
+  <text class="sans" x="88" y="1455" fill="#244b55" font-size="23">Cada cifra e imputación exige contraste independiente.</text>
+  <text class="sans muted" x="66" y="1542" font-size="18">Lectura textual completa · Audio y revisión editorial pendientes</text>
+  <text class="sans teal" x="1135" y="1542" text-anchor="end" font-size="18">idealab2026.github.io/la-telarana</text>
+</svg>
