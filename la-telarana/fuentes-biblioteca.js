@@ -45075,14 +45075,44 @@
         "id": "winston-smith",
         "name": "Winston Smith",
         "kind": "Personaje ficticio",
+        "characterRange": [121, 128],
         "note": "La apertura de la novela sigue a Winston al llegar a su edificio y encontrar los carteles y la telepantalla."
       },
       {
         "id": "hermano-mayor",
         "name": "Hermano Mayor",
         "kind": "Personaje ficticio",
+        "characterRange": [1421, 1434],
         "note": "La imagen del líder ficticio domina los carteles de las Casas de la Victoria."
-      }
+      },
+      {"id":"policia-pensamiento","name":"Policía del Pensamiento","kind":"Organización ficticia","characterRange":[3312,3335],"note":"Aparato de vigilancia y persecución dentro de la ficción; su alcance se presenta a través de la experiencia de Winston."},
+      {"id":"ministerio-verdad","name":"Ministerio de la Verdad","kind":"Organización ficticia","characterRange":[4476,4501],"note":"Institución ficticia en cuyos Archivos Winston reescribe registros y predicciones."},
+      {"id":"oceania-orwell","name":"Oceanía (1984)","kind":"Lugar ficticio","characterRange":[4751,4758],"note":"Superestado del universo narrativo; sus alianzas bélicas se reescriben dentro del relato."},
+      {"id":"nuevalengua","name":"Nuevalengua","kind":"Concepto ficticio","characterRange":[5699,5710],"note":"Lengua planificada por el Partido; Syme expone el propósito narrativo de reducir vocabulario y pensamiento."},
+      {"id":"diario-winston","name":"Diario de Winston","kind":"Objeto ficticio","characterRange":[11049,11055],"note":"Registro privado de Winston, escrito pese a la vigilancia; no es una fuente histórica externa."},
+      {"id":"proles-orwell","name":"Proles (1984)","kind":"Grupo ficticio","characterRange":[15745,15751],"note":"Grupo social del universo de la novela en el que Winston sitúa una esperanza de rebelión, sin prueba de que vaya a producirse."},
+      {"id":"dos-minutos-odio","name":"Dos Minutos de Odio","kind":"Evento ficticio","characterRange":[16785,16804],"note":"Ritual colectivo de hostilidad organizado en el mundo narrativo."},
+      {"id":"obrien-orwell","name":"O'Brien (1984)","kind":"Personaje ficticio","characterRange":[18617,18624],"note":"Winston interpreta sus miradas como posible disidencia; en los capítulos leídos no es un hecho confirmado."},
+      {"id":"goldstein-orwell","name":"Emmanuel Goldstein (1984)","kind":"Personaje ficticio","characterRange":[20929,20938],"note":"Figura enemiga descrita en la propaganda del Partido; la Hermandad es inicialmente rumor en la percepción de Winston."},
+      {"id":"senora-parsons","name":"Señora Parsons (1984)","kind":"Personaje ficticio","characterRange":[38017,38031],"note":"Vecina de Winston; sus hijos ilustran la vigilancia familiar en el relato."},
+      {"id":"syme-orwell","name":"Syme (1984)","kind":"Personaje ficticio","characterRange":[93910,93914],"note":"Especialista de nuevalengua que explica la undécima edición del diccionario."},
+      {"id":"katharine-orwell","name":"Katharine (1984)","kind":"Personaje ficticio","characterRange":[126297,126306],"note":"Esposa separada de Winston, evocada a través de su memoria subjetiva."},
+      {"id":"jones-orwell","name":"Jones (1984)","kind":"Personaje ficticio","characterRange":[147991,147996],"note":"Uno de los tres acusados de las purgas ficticias; Winston recuerda una fotografía que contradice su confesión."},
+      {"id":"aaronson-orwell","name":"Aaronson (1984)","kind":"Personaje ficticio","characterRange":[147998,148006],"note":"Acusado en las purgas ficticias recordadas por Winston."},
+      {"id":"rutheford-orwell","name":"Rutheford (1984)","kind":"Personaje ficticio","characterRange":[148009,148018],"note":"Caricaturista y acusado de las purgas ficticias recordadas por Winston."},
+      {"id":"pisapapeles-coral","name":"Pisapapeles de coral","kind":"Objeto ficticio","characterRange":[188422,188433],"note":"Objeto antiguo que Winston compra a Charrington y asocia a un pasado no intervenido."},
+      {"id":"charrington-orwell","name":"Señor Charrington (1984)","kind":"Personaje ficticio","characterRange":[195529,195540],"note":"Dueño de la tienda de antigüedades y del cuarto sin telepantalla; su identidad real aún no se revela en la primera parte."}
+    ],
+    "relationships": [
+      {"a":"winston-smith","b":"diario-winston","type":"Ficción · Escritura privada","claimStatus":"relacion_narrativa","confidence":"documentado","characterRange":[10000,30000],"note":"Winston inicia el diario bajo vigilancia; el texto no es un testimonio histórico externo."},
+      {"a":"winston-smith","b":"ministerio-verdad","type":"Ficción · Trabajo en Archivos","claimStatus":"relacion_narrativa","confidence":"documentado","characterRange":[71407,93353],"note":"Rectifica documentos y fabrica la figura de Ogilvy dentro de la novela."},
+      {"a":"syme-orwell","b":"nuevalengua","type":"Ficción · Elaboración lingüística","claimStatus":"relacion_narrativa","confidence":"documentado","characterRange":[93353,124023],"note":"Syme explica el trabajo en la undécima edición; sus afirmaciones son parte del universo ficticio."},
+      {"a":"winston-smith","b":"obrien-orwell","type":"Ficción · Alianza imaginada","claimStatus":"interpretacion_literaria","confidence":"hipotesis","characterRange":[18000,26000],"note":"Winston cree que O'Brien puede compartir su oposición; la primera parte no confirma esa creencia."},
+      {"a":"winston-smith","b":"proles-orwell","type":"Ficción · Esperanza política","claimStatus":"interpretacion_literaria","confidence":"indicio","characterRange":[135034,145000],"note":"Winston plantea que una eventual rebelión prole podría derribar al Partido, sin saber si ocurrirá."},
+      {"a":"winston-smith","b":"katharine-orwell","type":"Ficción · Matrimonio separado","claimStatus":"relacion_narrativa","confidence":"documentado","characterRange":[124023,135034],"note":"Winston recuerda su matrimonio; sus valoraciones personales no caracterizan a todas las mujeres."},
+      {"a":"winston-smith","b":"pisapapeles-coral","type":"Ficción · Compra","claimStatus":"relacion_narrativa","confidence":"documentado","characterRange":[187000,190000],"note":"Compra el objeto en la tienda de Charrington y lo vincula con la memoria del pasado."},
+      {"a":"charrington-orwell","b":"pisapapeles-coral","type":"Ficción · Venta","claimStatus":"relacion_narrativa","confidence":"documentado","characterRange":[187000,190000],"note":"Charrington vende el pisapapeles; no se infiere su identidad ulterior a partir de esta escena."},
+      {"a":"jones-orwell","b":"aaronson-orwell","type":"Ficción · Confesiones incompatibles con fotografía recordada","claimStatus":"relacion_narrativa","confidence":"documentado","characterRange":[147000,155000],"note":"La fotografía recordada por Winston sitúa a ambos junto a Rutheford en Nueva York cuando sus confesiones decían que estaban en Eurasia."}
     ],
     "canonicalDriveReview": {
       "version": 1,
@@ -45100,7 +45130,15 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Primera extracción de entidades y atribuciones del pasaje: Primera parte, capítulo 1."
-        }
+        },
+        {"start":2050,"end":37206,"sha256":"a3a22af53d1baa178a45f14172d43f60f990bc31d20a2547801138f90f430e5e","readAt":"2026-12-15","method":"Lectura íntegra del capítulo 1 cotejada con el TXT de Drive institucional; subcadena UTF-16.","findings":"Winston, telepantalla, ministerios, diario, ritual del odio, propaganda sobre Goldstein y sospecha no confirmada sobre O'Brien."},
+        {"start":37206,"end":54583,"sha256":"e9d598f34f6862eb461e03dfd3e2bdf048d2465b82e0c7b0e3d5ef69c1bc342f","readAt":"2026-12-15","method":"Lectura íntegra del capítulo 2 cotejada con el TXT de Drive institucional; subcadena UTF-16.","findings":"Familia Parsons, niños Espías, vigilancia doméstica y racionamiento de chocolate reescrito como logro."},
+        {"start":54583,"end":71407,"sha256":"8c3cb339f23e948098468facce5e7e457852844087bab635d727ede262ddf199","readAt":"2026-12-15","method":"Lectura íntegra del capítulo 3 cotejada con el TXT de Drive institucional; subcadena UTF-16.","findings":"Recuerdos inseguros, alianzas bélicas cambiantes, doblepiensa y archivos intervenidos dentro de la ficción."},
+        {"start":71407,"end":93353,"sha256":"5ba93ca5acc976f593fb7cf7c82e5f1eb99b2c6ab1be8787fabb72313bbb95fd","readAt":"2026-12-15","method":"Lectura íntegra del capítulo 4 cotejada con el TXT de Drive institucional; subcadena UTF-16.","findings":"Trabajo de Winston en Archivos: rectificaciones, agujeros de memoria y creación ficticia de Ogilvy."},
+        {"start":93353,"end":124023,"sha256":"4cf8097f8a2da76fc1f4659bb9641f98e0670c68ef59689a1587caf4f8e29619","readAt":"2026-12-15","method":"Lectura íntegra del capítulo 5 cotejada con el TXT de Drive institucional; subcadena UTF-16.","findings":"Syme explica nuevalengua; espionaje infantil y discurso triunfalista se contraponen con escasez percibida."},
+        {"start":124023,"end":135034,"sha256":"478658f48af01480af12511a541be1d59ae2043dd371084fe1ef3211cd674883","readAt":"2026-12-15","method":"Lectura íntegra del capítulo 6 cotejada con el TXT de Drive institucional; subcadena UTF-16.","findings":"Diario, recuerdo de Katharine y control sexual; opiniones de Winston separadas de hechos narrativos."},
+        {"start":135034,"end":159879,"sha256":"ec48c480cefc9c083c2c93cb9a87d3da4b23732720c7f56cb603173c931bfd1f","readAt":"2026-12-15","method":"Lectura íntegra del capítulo 7 cotejada con el TXT de Drive institucional; subcadena UTF-16.","findings":"Hipótesis sobre los proles, propaganda histórica, fotografía recordada que refuta confesiones y defensa de la realidad externa."},
+        {"start":159879,"end":204352,"sha256":"7fe4b7871bab180944bbf289ac25be332051d64b9443ac3290a604d04398b024","readAt":"2026-12-15","method":"Lectura íntegra del capítulo 8 cotejada con el TXT de Drive institucional; subcadena UTF-16.","findings":"Entrevista inconclusa a un anciano prole, tienda de Charrington, pisapapeles, cuarto sin telepantalla y sospecha no corroborada sobre Julia."}
       ]
     }
   },
