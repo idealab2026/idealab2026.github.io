@@ -810,6 +810,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-92-cesar-vidal.js?v=20261215-texto"></script>
 <script src="./fuente-93-espinosa-monteros.js?v=20261214-zapatero"></script>
 <script src="./fuente-94-obama-ezra-klein.js?v=20261214-f94"></script>
+<script src="./fuente-95-alex-karp.js?v=20261215-texto"></script>
 <script src="./source-catalog-public.js?v=20261214-f93-notas"></script>
 <script src="./source-directory.js?v=20261214-infografias"></script>
 <script src="./biblioteca-capitulos.js?v=20261214-f83-c1"></script>
@@ -1216,6 +1217,8 @@ function load(){
  });
  var palantir=window.IDEA_TELARANA_PALANTIR;
  if(palantir)auditLoadStep(palantir.metadata.title,function(){mergeNewEpisode(palantir)},true,"extra:palantir",palantir);
+ var f95=window.IDEA_TELARANA_F95_REVIEW;
+ auditLoadStep("Fuente 95 · Alex Karp",function(){mergeNewEpisode(f95)},Boolean(f95),"f95",f95);
  auditLoadStep("Marcial Dorado · contexto documental independiente",function(){mergeNewEpisode(window.IDEA_TELARANA_DORADO_CONTEXT)},Boolean(window.IDEA_TELARANA_DORADO_CONTEXT),"extra:dorado-contexto",window.IDEA_TELARANA_DORADO_CONTEXT);
  (window.IdeaLabBibliography||[]).forEach(function(book){
   var graph=book.entityGraph;

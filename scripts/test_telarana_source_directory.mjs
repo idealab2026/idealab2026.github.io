@@ -45,7 +45,12 @@ assert(f92&&f92.sourceUrl==='https://www.youtube.com/watch?v=gfoj5hBq-Rs');
 assert(f92.progressV2.textCoverage===100&&f92.progressV2.textBasis==="caption_segments"&&!f92.progressV2.audioVerified);
 assert.equal(f92.progressV2.strictAudit.reviewedSegments,638);
 assert.equal(f92.progressV2.strictAudit.complete,false);
-for(const n of [95,96,97]){
+const f95=catalog.find(s=>s.order===95);
+assert(f95&&f95.progressV2.textCoverage===100&&f95.progressV2.textBasis==='caption_segments');
+assert.equal(f95.progressV2.strictAudit.reviewedSegments,1275);
+assert.equal(f95.progressV2.strictAudit.complete,false);
+assert.equal(f95.progressV2.audioVerified,false);
+for(const n of [96,97]){
  const row=catalog.find(s=>s.order===n);
  assert(row&&row.progressV2.textCoverage===null&&!row.progressV2.audioVerified,"F"+n+": transcripción no implica análisis");
 }
