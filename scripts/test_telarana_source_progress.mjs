@@ -25,7 +25,14 @@ assert.equal(f95.canonicalDriveReview.batches.length,8);
 assert.equal(f95.analysisCoverage.strictAudit.audioVerified,false);
 assert.equal(f95.analysisCoverage.strictAudit.strictComplete,false);
 assert(page.includes('fuente-95-alex-karp.js')&&workflow.includes('cp la-telarana/fuente-95-alex-karp.js'));
-for(const n of [96,97]){
+const f96=rows.find(e=>e.order===96),review96=feed.inReview.find(e=>e.order===96);
+assert(f96&&review96&&f96.analysisCoverage.percent===100);
+assert.equal(f96.analysisCoverage.strictAudit.reviewedSegments,530);
+assert.equal(f96.canonicalDriveReview.batches.length,4);
+assert.equal(f96.analysisCoverage.strictAudit.audioVerified,false);
+assert.equal(f96.analysisCoverage.strictAudit.strictComplete,false);
+assert(page.includes('fuente-96-thiel-douthat.js')&&workflow.includes('cp la-telarana/fuente-96-thiel-douthat.js'));
+for(const n of [97]){
  const row=rows.find(e=>e.order===n),review=feed.inReview.find(e=>e.order===n);
  assert(row&&review&&row.tracking.transcriptContentImported&&row.canonicalDriveReview.readbackVerified,"F"+n+": falta transcripción guardada");
  assert.equal(row.analysisCoverage.percent,0,"F"+n+": no confundir ingestión y análisis");

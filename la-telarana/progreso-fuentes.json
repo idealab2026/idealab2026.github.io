@@ -1,7 +1,7 @@
 {
   "version": 2,
   "updatedAt": "2026-12-15",
-  "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96–F97: transcripciones originales en inglés guardadas y verificadas en Drive institucional, sin análisis. Los textos y datos privados no se publican en la web.",
+  "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: transcripción original en inglés guardada y verificada en Drive institucional, sin análisis. Los textos y datos privados no se publican en la web.",
   "total": 88,
   "counts": {
     "reviewedPublished": 3,
@@ -12453,9 +12453,12 @@
       "transcriptDocHasFullText": true,
       "transcriptAudioMatched": false,
       "verifiedMinuteReferences": 0,
-      "verifiedParticipants": [],
+      "verifiedParticipants": [
+        "Ross Douthat",
+        "Peter Thiel"
+      ],
       "lastUpdated": "2026-12-15",
-      "qualityNotes": "Transcripción original en inglés guardada y leída de vuelta del Doc institucional; análisis, audio y QA integral aún no realizados.",
+      "qualityNotes": "530/530 segmentos del Doc canónico leídos en cuatro lotes con huella. Contraste selectivo publicado; audio y QA integral pendientes.",
       "canonicalDriveReview": {
         "version": 1,
         "source": "IDEA_LAB_DRIVE_CANONICAL",
@@ -12465,13 +12468,93 @@
         "totalUnits": 530,
         "readbackVerified": true,
         "lastRead": "2026-12-15",
-        "batches": [],
+        "batches": [
+          {
+            "start": 0,
+            "end": 160,
+            "sha256": "6c7f90bd8b0dc893c221a00a4463e5755f318f0ebddcca108fb9e9275bd6cd92",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Tesis de estancamiento, salud, política y umbral del debate.",
+            "startSec": 0,
+            "endSec": 1120
+          },
+          {
+            "start": 160,
+            "end": 320,
+            "sha256": "d8eb08cf986d4c68f7f6f80362b816a4918a9b0b174883ed071ffc199ca7ac99",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Marte, inteligencia artificial y progreso material.",
+            "startSec": 1120,
+            "endSec": 2202
+          },
+          {
+            "start": 320,
+            "end": 480,
+            "sha256": "f55af56f3ba1d3b25a843f1f485bcd4c88078bdc83e4823119787928773070ff",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Transhumanismo, teología, gobernanza y analogía nuclear.",
+            "startSec": 2202,
+            "endSec": 3337
+          },
+          {
+            "start": 480,
+            "end": 530,
+            "sha256": "46e5783e064d0432002c7b63d51da20a8b451569361ff11fa6de57102238a826",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Objeción de Douthat sobre Palantir, regulación y libertad.",
+            "startSec": 3337,
+            "endSec": 3700
+          }
+        ],
         "ingestionCheck": {
           "sha256": "c51b669c36068c6faeef8fe6e7d589ef56a541182692f6c7abef7ef880f4f5df",
           "checkedAt": "2026-12-15",
           "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los segmentos en inglés extraídos de YouTube. Documenta integridad de ingestión, no lectura semántica ni audio.",
           "result": "Transcripción original en inglés guardada y verificada; análisis por lotes, audio y QA editorial pendientes."
         }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-96-thiel-douthat.js",
+      "sourceNodesDocumented": 11,
+      "sourceRelationsDocumented": 11,
+      "documentaryChecks": 4,
+      "sourceTimelineVerifiedEventsCommitted": 0,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "b262b3001591a2905049839e967dcaa5abe15c0520be39df03e4463c04129b96",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 530,
+        "reviewedRanges": [
+          [
+            0,
+            160
+          ],
+          [
+            160,
+            320
+          ],
+          [
+            320,
+            480
+          ],
+          [
+            480,
+            530
+          ]
+        ],
+        "reviewedSegments": 530,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-15",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 530,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "530/530 segmentos leídos en cuatro lotes. Cotejo de audio, turnos y nombres pendiente. El pronóstico de IA, el recuerdo sobre Musk y la analogía de gobierno mundial quedan atribuidos, no confirmados."
       }
     },
     {
@@ -34791,21 +34874,55 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "transcripcion_recuperada_sin_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 11,
+            "relations": 11,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
+            "statements": 14,
+            "independentChecks": 4,
             "verifiedTimelineEvents": 0,
             "captionSegments": 530
           },
-          "nextAction": "Leer por lotes el texto canónico de Drive, extraer entidades e ideas, contrastar afirmaciones, cotejar audio y ejecutar QA editorial.",
-          "confidence": "texto_original_de_youtube_sin_cotejo_de_audio"
+          "nextAction": "Cotejar audio y nombres, comprobar pronósticos frente a datos posteriores y ejecutar QA editorial integral.",
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "b262b3001591a2905049839e967dcaa5abe15c0520be39df03e4463c04129b96",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 530,
+            "reviewedRanges": [
+              [
+                0,
+                160
+              ],
+              [
+                160,
+                320
+              ],
+              [
+                320,
+                480
+              ],
+              [
+                480,
+                530
+              ]
+            ],
+            "reviewedSegments": 530,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-15",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 530,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "530/530 segmentos leídos en cuatro lotes. Cotejo de audio, turnos y nombres pendiente. El pronóstico de IA, el recuerdo sobre Musk y la analogía de gobierno mundial quedan atribuidos, no confirmados."
+          }
         },
         "canonicalDriveReview": {
           "version": 1,
@@ -34816,7 +34933,48 @@
           "totalUnits": 530,
           "readbackVerified": true,
           "lastRead": "2026-12-15",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 160,
+              "sha256": "6c7f90bd8b0dc893c221a00a4463e5755f318f0ebddcca108fb9e9275bd6cd92",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Tesis de estancamiento, salud, política y umbral del debate.",
+              "startSec": 0,
+              "endSec": 1120
+            },
+            {
+              "start": 160,
+              "end": 320,
+              "sha256": "d8eb08cf986d4c68f7f6f80362b816a4918a9b0b174883ed071ffc199ca7ac99",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Marte, inteligencia artificial y progreso material.",
+              "startSec": 1120,
+              "endSec": 2202
+            },
+            {
+              "start": 320,
+              "end": 480,
+              "sha256": "f55af56f3ba1d3b25a843f1f485bcd4c88078bdc83e4823119787928773070ff",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Transhumanismo, teología, gobernanza y analogía nuclear.",
+              "startSec": 2202,
+              "endSec": 3337
+            },
+            {
+              "start": 480,
+              "end": 530,
+              "sha256": "46e5783e064d0432002c7b63d51da20a8b451569361ff11fa6de57102238a826",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Objeción de Douthat sobre Palantir, regulación y libertad.",
+              "startSec": 3337,
+              "endSec": 3700
+            }
+          ],
           "ingestionCheck": {
             "sha256": "c51b669c36068c6faeef8fe6e7d589ef56a541182692f6c7abef7ef880f4f5df",
             "checkedAt": "2026-12-15",

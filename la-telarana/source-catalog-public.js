@@ -2562,7 +2562,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=vV7YgnPUxcU",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "Interesting Times",
     "participants": [
@@ -2574,14 +2574,20 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 10,
       "targetStatements": 16,
       "targetReferences": 6,
-      "textCoverage": null,
-      "textBasis": null,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
-      "originalUnavailable": false
+      "recordedStatements": 14,
+      "recordedChecks": 4,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 530,
+        "totalSegments": 530,
+        "complete": false
+      }
     }
   },
   {
