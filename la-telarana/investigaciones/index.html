@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investigaciones · La Telaraña · IDEA LAB</title>
+<meta name="description" content="Estudios de La Telaraña con acceso al grafo, el cuaderno de investigación, las ideas, los acontecimientos y los documentos originales.">
+<link rel="canonical" href="https://idealab2026.github.io/la-telarana/investigaciones/">
+<link rel="icon" href="../icon.svg">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--text:#f2f4f6;--muted:#b9c9d6;--line:#354754;--gold:#f2c48b;--green:#80dcd5}
+body{margin:0;background:#10171f;color:var(--text);font:17px/1.53 Inter,system-ui,sans-serif}
+header,nav,.identity,.links,.actions{display:flex;align-items:center}
+header{background:linear-gradient(#182c3b,#102131);border-bottom:1px solid #324b60;padding:18px 4vw;gap:25px;min-height:90px}
+.identity{gap:20px;font:bold 29px/1.1 Georgia,serif;letter-spacing:-.035em}
+img{display:block;max-width:100%;height:auto}
+nav{margin-left:auto;gap:clamp(16px,2.1vw,38px);font-size:15px;color:var(--muted);font-weight:650}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+a:hover,.links a:hover,.actions a:hover{color:var(--gold)}
+[aria-current]{color:var(--text);text-decoration:underline;text-underline-offset:8px;text-decoration-color:var(--gold)}
+main{margin:0 auto;width:min(90%,1400px);padding:clamp(28px,4vw,70px) 0}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.07;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(42px,5.6vw,82px);padding-bottom:clamp(22px,2.8vw,42px);border-bottom:1px solid var(--line)}
+article{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:24px 5%;padding-top:clamp(26px,3vw,48px)}
+.stamp{font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.1em;text-transform:uppercase}
+time{color:var(--muted);font-weight:500;letter-spacing:.02em}
+h2{font-size:clamp(32px,3.35vw,52px);margin:18px 0}
+p{color:var(--muted);font-size:clamp(16px,1.3vw,20px);max-width:55ch;text-wrap:pretty}
+.actions{gap:12px 24px;margin-top:28px;flex-wrap:wrap;font-size:16px;font-weight:650}
+.actions .open{color:#0a2527;background:var(--green);padding:12px 20px;border-radius:6px}
+.actions .open:hover{background:#a9efea;color:#102131}
+.notebook{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--green);padding:9px 0}
+.preview{display:block;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#0e1925}
+.preview:hover{border-color:var(--green)}
+.links{grid-column:1/-1;border-block:1px solid var(--line);margin-top:16px}
+.links a{flex:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;padding:21px 24px;color:var(--muted)}
+.links a+a{border-left:1px solid var(--line)}
+.links a:after{content:"↗";color:var(--green);font-size:1.2em}
+@media(max-width:980px){
+ header{flex-wrap:wrap;gap:12px}.identity{font-size:25px}nav{width:100%;margin-left:0;flex-wrap:wrap;font-size:14px;gap:10px 24px}
+ header>img{display:none}.links a{padding:16px 10px;font-size:15px}
+}
+@media(max-width:780px){
+ article{grid-template-columns:1fr}.preview{max-width:550px;margin:auto}.links{display:block;margin-top:0}
+ .links a+a{border-left:0;border-top:1px solid var(--line)}.links a{font-size:16px;padding:14px 0}
+ .actions{margin-top:20px}.stamp{font-size:12px}
+}
+@media(max-width:490px){
+ nav{gap:10px 16px}nav a:last-child{display:none}.identity{font-size:23px}.identity img{width:104px}
+ h1{font-size:clamp(35px,10.8vw,48px)}h2{font-size:30px}
+ .actions{display:grid;grid-template-columns:1fr;text-align:center;gap:7px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="identity"><a href="../">La Telaraña</a><a href="/"><img src="../logo-idea-lab-dark.svg" width="118" height="28" alt="IDEA LAB"></a></div>
+ <nav aria-label="Navegación principal de La Telaraña">
+  <a href="../">Entidades</a><a href="../ideas/">Ideas</a><a href="./" aria-current="page">Investigaciones</a><a href="/linea-historia/">Línea de la Historia</a>
+ </nav>
+ <img src="../icon.svg" width="46" height="46" alt="">
+</header>
+<main>
+ <h1>Investigaciones</h1>
+ <article aria-labelledby="palantir">
+  <div>
+   <div class="stamp">Defensa europea &nbsp;·&nbsp; <time datetime="2026-12-15">15 dic 2026</time></div>
+   <h2 id="palantir"><a href="../palantir/">Palantir y la dependencia tecnológica de la defensa europea</a></h2>
+   <p>¿Qué costaría cambiar de proveedor? Los contratos de España, Reino Unido y la OTAN permiten examinar qué compró cada institución y qué preguntas siguen abiertas.</p>
+   <div class="actions">
+    <a class="open" href="../palantir/">Abrir el grafo <span aria-hidden="true">→</span></a>
+    <a class="notebook" href="../?estudio=palantir&amp;entidad=on-palantir#inspector">Cuaderno de investigación</a>
+   </div>
+  </div>
+  <a class="preview" href="../palantir/" aria-label="Explorar las conexiones de Palantir"><img src="palantir.webp" width="1483" height="1112" alt="Vista del grafo de Palantir con la OTAN, España, Reino Unido y otras entidades"></a>
+  <div class="links">
+   <a href="../palantir/#analisis">Análisis</a>
+   <a href="../ideas/?estudio=palantir">Mapa de ideas</a>
+   <a href="../palantir/#cronologia">Cronología</a>
+   <a href="../palantir/#fuentes">Fuentes originales</a>
+  </div>
+ </article>
+</main>
+</body>
+</html>

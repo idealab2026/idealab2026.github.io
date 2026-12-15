@@ -584,6 +584,11 @@ body.graph-expanded{overflow:hidden}
 .site-header .header-telarana-icon{width:48px;height:48px;flex:0 0 48px;margin-left:4px;object-fit:contain}
 .site-header a:focus-visible,.site-header button:focus-visible{outline:2px solid #e3aa69;outline-offset:3px}
 #graph-panel,#rankings-panel,#sources-directory,#gallery{scroll-margin-top:104px}
+#inspector{scroll-margin-top:104px}
+@media(min-width:701px) and (max-width:1399px){
+ .site-product span{display:none}
+ .site-nav{justify-content:flex-start;gap:14px}
+}
 @media(max-width:1160px){
  .site-header-inner{gap:12px;min-height:78px;padding:10px 17px}
  .site-identity{gap:10px}
@@ -594,7 +599,13 @@ body.graph-expanded{overflow:hidden}
  .site-nav-link{font-size:13px}
  .site-header .header-telarana-icon{width:42px;height:42px;flex-basis:42px}
 }
-@media(max-width:700px){
+@media(min-width:701px) and (max-width:1210px){
+ .site-header-inner{flex-wrap:wrap;row-gap:0}
+ .site-nav{order:3;flex:0 0 100%;justify-content:space-between;gap:9px}
+ .site-header .header-telarana-icon{margin-left:auto}
+ #graph-panel,#rankings-panel,#sources-directory,#gallery,#inspector{scroll-margin-top:134px}
+}
+@media(max-width:835px){
  .site-header-inner{min-height:67px;gap:9px;padding:9px 11px}
  .site-identity{gap:6px}
  .site-name{font-size:21px}
@@ -607,7 +618,7 @@ body.graph-expanded{overflow:hidden}
  .site-nav-link{justify-content:flex-start;font-size:14px;min-height:45px;padding:10px 13px;border-bottom:1px solid #2b4355}
  .site-nav-link:last-child{border-bottom:0}
  .site-header .header-telarana-icon{width:34px;height:34px;flex-basis:34px;margin-left:0}
- #graph-panel,#rankings-panel,#sources-directory,#gallery{scroll-margin-top:75px}
+ #graph-panel,#rankings-panel,#sources-directory,#gallery,#inspector{scroll-margin-top:75px}
 }
 
 /* Navegación principal: entidades e ideas son dos grafos separados, no tipos de nodo. */
@@ -665,6 +676,7 @@ body.graph-expanded{overflow:hidden}
 <button type="button" class="site-menu-toggle" id="header-menu-toggle" aria-controls="site-nav" aria-expanded="false">Menú <span aria-hidden="true">☰</span></button>
 <nav class="site-nav" id="site-nav" aria-label="Navegación principal de La Telaraña">
 <a href="../" class="site-nav-link">Entidades</a><a href="#graph-panel" class="site-nav-link is-current" id="header-map" aria-current="page">Ideas</a>
+<a class="site-nav-link" href="/la-telarana/investigaciones/">Investigaciones</a>
 <button type="button" class="site-nav-link" id="header-rankings" aria-controls="rankings-panel" aria-expanded="false">Rankings</button>
 <button type="button" class="site-nav-link" id="header-sources" aria-controls="sources-directory" aria-expanded="false">Fuentes</button>
 <button type="button" class="site-nav-link" id="header-photos" aria-controls="gallery" aria-pressed="false">Listado de ideas</button>
