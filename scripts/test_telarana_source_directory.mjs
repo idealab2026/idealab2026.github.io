@@ -222,6 +222,13 @@ assert(fs.readFileSync("."+f96Row.children[8].children[0].href,"utf8").includes(
 const f97Row=opts.body.children.find(row=>row.children[0].textContent==="F97");
 assert.equal(f97Row.children[8].children[0].href,"/la-telarana/infografias/f97-iran-negociacion-prueba.svg");
 assert(fs.readFileSync("."+f97Row.children[8].children[0].href,"utf8").includes("Irán: negociación"));
+for(const code of [95,96,97]){
+ const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);
+ const analysis=row.children[9];
+ assert.equal(analysis.children[0].href,"/la-telarana/analisis-fuente/?f="+code);
+ assert.equal(analysis.children[0].textContent,"Ver análisis visual ↗");
+ assert(analysis.children[1].textContent.includes("no se reproduce la transcripción íntegra"));
+}
 assert(html.includes('<th scope="col">Infografía</th>'));
 const helper=context.window.IdeaLabSourceFilters;
 assert.equal(helper.infographicPath(93),null);
