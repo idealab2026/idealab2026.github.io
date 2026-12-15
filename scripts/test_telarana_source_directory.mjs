@@ -225,9 +225,9 @@ assert(fs.readFileSync("."+f97Row.children[8].children[0].href,"utf8").includes(
 for(const code of [95,96,97]){
  const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);
  const analysis=row.children[9];
- assert.equal(analysis.children[0].href,"/la-telarana/analisis-fuente/?f="+code+(code===95?"&v=nativa-b-20261215":""));
+ assert.equal(analysis.children[0].href,"/la-telarana/analisis-fuente/?f="+code+(code===95?"&v=publica-20261215":""));
  assert.equal(analysis.children[0].textContent,"Ver análisis visual ↗");
- assert(analysis.children[1].textContent.includes(code===95?"Transcripción íntegra integrada en la web con clave privada":"no se reproduce la transcripción íntegra"));
+ assert(analysis.children[1].textContent.includes(code===95?"Transcripción íntegra pública con extracciones señaladas":"no se reproduce la transcripción íntegra"));
 }
 assert(html.includes('<th scope="col">Infografía</th>'));
 const helper=context.window.IdeaLabSourceFilters;

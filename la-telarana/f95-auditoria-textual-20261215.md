@@ -1,6 +1,6 @@
 # F95 · Alex Karp, Palantir y el futuro de la IA
 
-Fuente pública: [entrevista de Joe Lonsdale a Alex Karp](https://www.youtube.com/watch?v=TEfTVozgiNs). El texto original en inglés, procedente de los subtítulos automáticos de YouTube, se leyó directamente del Doc canónico institucional el 15 de diciembre de 2026. No se publica la transcripción ni la dirección privada del documento.
+Fuente pública: [entrevista de Joe Lonsdale a Alex Karp](https://www.youtube.com/watch?v=TEfTVozgiNs). El texto original en inglés, procedente de los subtítulos automáticos de YouTube, se leyó directamente del Doc canónico institucional el 15 de diciembre de 2026. La transcripción íntegra se muestra en la vista pública de análisis por instrucción expresa del propietario; la dirección privada del documento canónico no se publica.
 
 **Alcance:** 1.275 de 1.275 segmentos con marca inicial, índices de base cero y rangos semiabiertos. La huella canónica de la ingestión y lectura de vuelta registrada en el inventario es `ef778a06a7af22e8b7d9a1d3357a1e5ae14d543908df49b3228f306a6aa5f6a5`. Las huellas de la tabla son SHA-256 de las líneas de cada lote tal como las devolvió Drive, unidas por LF y sin LF final. La concatenación de los ocho lotes tiene SHA-256 `d92ed449d92b0cbc8e9f23622a3fb40dfbe0a95782c0020d9b2bb6b8197386b9`. Son bases de cálculo distintas. La cobertura certifica lectura textual; no certifica el audio, las voces ni la eficacia de los productos descritos.
 

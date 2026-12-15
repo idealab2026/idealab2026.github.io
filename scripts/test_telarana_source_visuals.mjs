@@ -35,17 +35,27 @@ for(const code of Object.keys(config)){
  }
 }
 const html=fs.readFileSync(root+"analisis-fuente/index.html","utf8");
-assert(html.includes("Pasaje resumido y localizador")&&html.toLowerCase().includes("no se reproduce la transcripción íntegra"));
+assert(html.includes("Pasaje resumido y localizador")&&html.includes('id="rows"'));
 assert(html.includes("private-view.css")&&html.includes("visual.js")&&!html.includes("transcript-excerpts-f95.js"));
 const visual=fs.readFileSync(root+"analisis-fuente/visual.js","utf8");
-assert(visual.includes('if(code==="95")')&&visual.includes('renderF95()')&&visual.includes('crypto.subtle.decrypt')&&visual.includes('native-highlight')&&visual.includes('Evento: '));
+assert(visual.includes('if(code==="95")')&&visual.includes('renderF95()')&&visual.includes('fetch("./f95-transcript.json"')&&visual.includes('native-highlight')&&visual.includes('Evento: '));
+assert(!visual.includes('native-unlock')&&!visual.includes('f95-native-key'));
 const links=fs.readFileSync(root+"source-analysis-links.js","utf8");
-assert(links.includes('95:"/la-telarana/analisis-fuente/?f=95&v=nativa-b-20261215"'));
+assert(links.includes('95:"/la-telarana/analisis-fuente/?f=95&v=publica-20261215"'));
 for(const code of ["96","97"])assert(links.includes(code+':"/la-telarana/analisis-fuente/?f='+code+'"'));
-const protectedFile=JSON.parse(fs.readFileSync(root+"analisis-fuente/f95-private.enc.json","utf8"));
-assert.equal(protectedFile.alg,"AES-256-GCM");
-assert.match(protectedFile.data,/^[A-Za-z0-9_-]+$/);
-assert(!JSON.stringify(protectedFile).includes("co-founder"));
+const transcript=JSON.parse(fs.readFileSync(root+"analisis-fuente/f95-transcript.json","utf8"));
+assert.equal(transcript.source,"F95");
+assert.equal(transcript.captionCount,1275);
+assert.equal(transcript.captions.length,1275);
+assert.equal(transcript.marks.length,config["95"].rows.length);
+assert.equal(transcript.captions[0].time,"0:00");
+assert.equal(transcript.captions.at(-1).time,"50:54");
+for(const [index,caption] of transcript.captions.entries())assert.equal(caption.index,index);
+for(const mark of transcript.marks){
+ assert(config["95"].rows.some(row=>row[0]===mark.title));
+ assert(mark.spans.length>0);
+ for(const span of mark.spans)assert(span.start>=0&&span.end>span.start&&span.end<=transcript.captions[span.index].text.length);
+}
 const pages=fs.readFileSync(".github/workflows/pages.yml","utf8");
-assert(pages.includes("cp la-telarana/analisis-fuente/index.html")&&pages.includes("f95-private.enc.json dist/la-telarana/analisis-fuente/")&&pages.includes("node scripts/test_telarana_source_visuals.mjs"));
+assert(pages.includes("cp la-telarana/analisis-fuente/index.html")&&pages.includes("f95-transcript.json dist/la-telarana/analisis-fuente/")&&pages.includes("node scripts/test_telarana_source_visuals.mjs"));
 console.log("OK: "+count+" conexiones visuales F95–F97 con pasaje, tiempo, idea y entidad.");

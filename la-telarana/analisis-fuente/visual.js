@@ -20,7 +20,7 @@ for(const tab of document.querySelectorAll("[data-source]"))if(tab.dataset.sourc
 if(code==="95"){
  document.body.classList.add("native-source");
  document.getElementById("source-lead").textContent="Texto literal completo a la izquierda; frases resaltadas y extracciones del grafo a la derecha, en la misma línea.";
- document.getElementById("method").textContent="Transcripción automática original en inglés, sin corregir. Las declaraciones se mantienen atribuidas; el audio sigue pendiente de cotejo. El texto privado se descifra en este navegador.";
+ document.getElementById("method").textContent="Transcripción automática original en inglés, sin corregir. Las declaraciones se mantienen atribuidas; el audio sigue pendiente de cotejo.";
  document.getElementById("trace-title").textContent="Transcripción y extracciones";
  document.getElementById("source-column-heading").textContent="Transcripción literal";
  document.querySelector(".column-head").classList.add("native-head");
@@ -29,22 +29,11 @@ if(code==="95"){
  return;
 }
 async function renderF95(){
- const fragmentKey=new URLSearchParams(location.hash.replace(/^#/,"")).get("clave");
- const key=fragmentKey||sessionStorage.getItem("f95-native-key");
- if(!key){unlock();return;}
  try{
-  const response=await fetch("./f95-private.enc.json",{cache:"no-store"});
-  if(!response.ok)throw Error("No se pudo cargar el archivo protegido");
-  const envelope=await response.json();
-  const raw=Uint8Array.from(atob(key.replace(/-/g,"+").replace(/_/g,"/").padEnd(44,"=")),c=>c.charCodeAt(0));
-  if(raw.length!==32)throw Error("Clave incorrecta");
-  const iv=Uint8Array.from(atob(envelope.iv.replace(/-/g,"+").replace(/_/g,"/").padEnd(16,"=")),c=>c.charCodeAt(0));
-  const data=Uint8Array.from(atob(envelope.data.replace(/-/g,"+").replace(/_/g,"/").padEnd(Math.ceil(envelope.data.length/4)*4,"=")),c=>c.charCodeAt(0));
-  const cryptoKey=await crypto.subtle.importKey("raw",raw,{name:"AES-GCM"},false,["decrypt"]);
-  const decoded=await crypto.subtle.decrypt({name:"AES-GCM",iv},cryptoKey,data);
-  const payload=JSON.parse(new TextDecoder().decode(decoded));
+  const response=await fetch("./f95-transcript.json",{cache:"no-store"});
+  if(!response.ok)throw Error("No se pudo cargar la transcripción");
+  const payload=await response.json();
   if(payload.source!=="F95"||payload.captionCount!==1275||payload.captions.length!==1275||payload.marks.length!==source.rows.length)throw Error("La transcripción no coincide con F95");
-  sessionStorage.setItem("f95-native-key",key);
   const notes=new Map(source.rows.map(row=>[row[0],row]));
   const ideas=new Map(graph.nodes.map(item=>[item.id,item]));
   const entities=new Map(review.nodes.map(item=>[item.id,item]));
@@ -93,18 +82,7 @@ async function renderF95(){
   }
   rows.replaceChildren(view);
   document.getElementById("trace-count").textContent=payload.captionCount+" líneas · "+payload.marks.length+" extracciones";
- }catch(error){console.error("F95: no se pudo abrir la vista privada",error);unlock("No se pudo abrir la transcripción. Comprueba la clave de acceso.");}
-}
-function unlock(message){
- const wrap=node("div","native-unlock");
- wrap.append(node("h3","","Abrir transcripción privada"));
- wrap.append(node("p","",message||"Introduce la clave privada para mostrar el texto dentro de esta página."));
- const form=node("form","native-unlock-form");
- const input=node("input");input.type="password";input.name="key";input.autocomplete="off";input.setAttribute("aria-label","Clave privada de F95");input.required=true;
- const button=node("button","","Abrir vista");button.type="submit";
- form.append(input,button);form.addEventListener("submit",event=>{event.preventDefault();sessionStorage.setItem("f95-native-key",input.value.trim());renderF95();});
- wrap.append(form);rows.replaceChildren(wrap);
- document.getElementById("trace-count").textContent="Acceso privado";
+ }catch(error){console.error("F95: no se pudo cargar la transcripción",error);failure("No se pudo cargar la transcripción. Vuelve a abrir la página.");}
 }
 const notes=new Map(episode.podcastNotes.map(item=>[item.title,item]));
 const ideas=new Map(graph.nodes.map(item=>[item.id,item]));

@@ -216,7 +216,7 @@ for(const i of [8,26,27,28,29,30,31,75]){
 assert(inReview.has(31)&&page.includes('fuente-31-revision-inicial.js')&&
  workflow.includes('cp la-telarana/fuente-31-revision-inicial.js dist/'),
  "F31 debe figurar abierta y distribuida en Pages");
-console.log("OK: 88 fuentes, "+reviewed.size+" revisadas, "+inReview.size+" en revisión; textos controlados y seguimiento fuera del sitio");
+console.log("OK: 88 fuentes, "+reviewed.size+" revisadas, "+inReview.size+" en revisión; seguimiento sin enlaces privados");
 
 const f94=rows.find(e=>e.order===94);
 assert(f94&&f94.videoId==='yIUOejRifIQ'&&f94.analysisCoverage.percent===100&&f94.tracking.transcriptContentImported&&!f94.reviewComplete);
