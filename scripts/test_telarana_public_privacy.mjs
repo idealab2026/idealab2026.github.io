@@ -1,4 +1,5 @@
-// La web no debe publicar enlaces a archivos de trabajo privados.
+// La web no publica archivos de trabajo privados. Una vista solo del propietario
+// se enlaza por autorización expresa; su permiso se verificó en Drive antes de publicar.
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
@@ -9,9 +10,16 @@ const scripts = [...html.matchAll(/<script\b[^>]*\bsrc=["'](\.\/[^"']+)["']/gi)]
   .map(match => match[1].split("?")[0]);
 assert(scripts.length > 20, "No se ha encontrado la lista real de módulos");
 const forbidden = /https?:\/\/(?:docs\.google\.com\/document\/d\/|drive\.google\.com\/(?:file\/d|drive\/folders)\/)/i;
+const approvedPrivateView = "https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view";
 for (const file of ["index.html", ...scripts]) {
   const content = fs.readFileSync(path.join(dir, file), "utf8");
-  assert(!forbidden.test(content), `Enlace a archivo privado en recurso público: ${file}`);
+  const analysisModule = path.basename(file) === "source-analysis-links.js";
+  const scrubbed = analysisModule ? content.replace(approvedPrivateView, "APPROVED_OWNER_ONLY_VIEW") : content;
+  assert(!forbidden.test(scrubbed), `Enlace a archivo privado en recurso público: ${file}`);
+  if(analysisModule){
+    assert.equal(content.split(approvedPrivateView).length-1,1,"Debe haber un solo enlace aprobado a F91");
+    assert(content.includes("Texto no público por derechos de autor; acceso solo del propietario."));
+  }
 }
 // El repositorio es público incluso para archivos excluidos de Pages.
 const tracker = JSON.parse(fs.readFileSync(path.join(dir, "progreso-fuentes.json"), "utf8"));
@@ -26,4 +34,4 @@ function checkPrivateIds(value) {
   }
 }
 checkPrivateIds(tracker);
-console.log(`OK: ${scripts.length} módulos y la página sin enlaces a archivos privados`);
+console.log(`OK: ${scripts.length} módulos; un enlace autorizado de acceso privado y ningún otro enlace a Drive`);
