@@ -508,6 +508,8 @@ jobs:
           cmp la-telarana/infografias/f94-obama-ia-confianza-democratica.png dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png
           test -s dist/la-telarana/infografias/f95-palantir-promesa-prueba.svg
           cmp la-telarana/infografias/f95-palantir-promesa-prueba.svg dist/la-telarana/infografias/f95-palantir-promesa-prueba.svg
+          test -s dist/la-telarana/infografias/f96-progreso-ia-poder.svg
+          cmp la-telarana/infografias/f96-progreso-ia-poder.svg dist/la-telarana/infografias/f96-progreso-ia-poder.svg
           cp la-telarana/fuentes-biblioteca.js dist/la-telarana/fuentes-biblioteca.js
           cp la-telarana/biblioteca-capitulos.js dist/la-telarana/biblioteca-capitulos.js
           test -s dist/la-telarana/fuentes-biblioteca.js
