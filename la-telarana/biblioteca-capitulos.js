@@ -234,7 +234,8 @@
    ["18. Cuando vas a creerte cualquier cosa", 274108, 297622],
    ["19. Recapitulemos", 297645, 308512],
    ["20. Confesiones y posdata", 308543, 361546],
-   ["21. La historia interminable", 361580, 379156]
+   ["21. La historia interminable", 361580, 379156],
+   ["Versión alternativa del mismo libro · traducción, notas y créditos", 379156, 728088]
   ]},
   "espana-solucion": {sha256: "2aba7b05685eed2c27cc9202c9569f6f6248ea1c824084612489cda524475eb9", sections: [
    ["1. Introducción y 1984", 26, 22348],
