@@ -506,6 +506,8 @@ jobs:
           cp -R la-telarana/infografias dist/la-telarana/
           test -s dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png
           cmp la-telarana/infografias/f94-obama-ia-confianza-democratica.png dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png
+          test -s dist/la-telarana/infografias/f95-palantir-promesa-prueba.svg
+          cmp la-telarana/infografias/f95-palantir-promesa-prueba.svg dist/la-telarana/infografias/f95-palantir-promesa-prueba.svg
           cp la-telarana/fuentes-biblioteca.js dist/la-telarana/fuentes-biblioteca.js
           cp la-telarana/biblioteca-capitulos.js dist/la-telarana/biblioteca-capitulos.js
           test -s dist/la-telarana/fuentes-biblioteca.js
