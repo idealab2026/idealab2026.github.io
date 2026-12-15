@@ -355,6 +355,7 @@ jobs:
           cp la-telarana/ideas/data-f96-review.js dist/la-telarana/ideas/data-f96-review.js
           cp la-telarana/ideas/data-f97-review.js dist/la-telarana/ideas/data-f97-review.js
           cp la-telarana/ideas/data-f83-review.js dist/la-telarana/ideas/data-f83-review.js
+          cp la-telarana/ideas/data-f90-review.js dist/la-telarana/ideas/data-f90-review.js
           cp la-telarana/ideas/data-f91-review.js dist/la-telarana/ideas/data-f91-review.js
           node --check dist/la-telarana/ideas/data-f84-review.js
           node --check dist/la-telarana/ideas/data-f92-review.js
@@ -364,6 +365,7 @@ jobs:
           node --check dist/la-telarana/ideas/data-f96-review.js
           node --check dist/la-telarana/ideas/data-f97-review.js
           node --check dist/la-telarana/ideas/data-f83-review.js
+          node --check dist/la-telarana/ideas/data-f90-review.js
           node --check dist/la-telarana/ideas/data-f91-review.js
           cp la-telarana/one-note-seed.js dist/la-telarana/one-note-seed.js
           cp la-telarana/podcast-vaquero-150.js dist/la-telarana/podcast-vaquero-150.js

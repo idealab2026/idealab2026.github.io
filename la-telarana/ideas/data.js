@@ -180594,7 +180594,15 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Extracción conceptual y formulación de una pregunta de contraste: Vigilancia permanente como recurso de ficción política."
-        }
+        },
+        {"start":2050,"end":37206,"sha256":"a3a22af53d1baa178a45f14172d43f60f990bc31d20a2547801138f90f430e5e","readAt":"2026-12-15","method":"Lectura directa del capítulo 1 del TXT de Drive; subcadena UTF-16.","findings":"Vigilancia, escritura privada, ritual del odio y dudas sobre realidad y disidencia."},
+        {"start":37206,"end":54583,"sha256":"e9d598f34f6862eb461e03dfd3e2bdf048d2465b82e0c7b0e3d5ef69c1bc342f","readAt":"2026-12-15","method":"Lectura directa del capítulo 2 del TXT de Drive; subcadena UTF-16.","findings":"Vigilancia familiar y propaganda que altera la percepción del racionamiento."},
+        {"start":54583,"end":71407,"sha256":"8c3cb339f23e948098468facce5e7e457852844087bab635d727ede262ddf199","readAt":"2026-12-15","method":"Lectura directa del capítulo 3 del TXT de Drive; subcadena UTF-16.","findings":"Memoria personal insegura y reescritura oficial de alianzas y documentos."},
+        {"start":71407,"end":93353,"sha256":"5ba93ca5acc976f593fb7cf7c82e5f1eb99b2c6ab1be8787fabb72313bbb95fd","readAt":"2026-12-15","method":"Lectura directa del capítulo 4 del TXT de Drive; subcadena UTF-16.","findings":"Fabricación institucional de registros y de una biografía dentro de la ficción."},
+        {"start":93353,"end":124023,"sha256":"4cf8097f8a2da76fc1f4659bb9641f98e0670c68ef59689a1587caf4f8e29619","readAt":"2026-12-15","method":"Lectura directa del capítulo 5 del TXT de Drive; subcadena UTF-16.","findings":"Syme explica la nuevalengua; distinguir mecanismo narrativo de teoría empírica del lenguaje."},
+        {"start":124023,"end":135034,"sha256":"478658f48af01480af12511a541be1d59ae2043dd371084fe1ef3211cd674883","readAt":"2026-12-15","method":"Lectura directa del capítulo 6 del TXT de Drive; subcadena UTF-16.","findings":"Control de la intimidad y sexualidad según el recuerdo subjetivo de Winston."},
+        {"start":135034,"end":159879,"sha256":"ec48c480cefc9c083c2c93cb9a87d3da4b23732720c7f56cb603173c931bfd1f","readAt":"2026-12-15","method":"Lectura directa del capítulo 7 del TXT de Drive; subcadena UTF-16.","findings":"Hipótesis de rebelión prole y conflicto entre prueba material, testimonio y registro oficial."},
+        {"start":159879,"end":204352,"sha256":"7fe4b7871bab180944bbf289ac25be332051d64b9443ac3290a604d04398b024","readAt":"2026-12-15","method":"Lectura directa del capítulo 8 del TXT de Drive; subcadena UTF-16.","findings":"Fallas de memoria oral, supervivencia de objetos y sospecha errónea o no corroborada sobre Julia."}
       ]
     },
     "libro-espana-solucion": {
