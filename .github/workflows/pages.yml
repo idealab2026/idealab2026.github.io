@@ -505,8 +505,7 @@ jobs:
           cp la-telarana/source-directory.js dist/la-telarana/source-directory.js
           cp la-telarana/source-analysis-links.js dist/la-telarana/source-analysis-links.js
           mkdir -p dist/la-telarana/analisis-fuente
-          cp la-telarana/analisis-fuente/index.html la-telarana/analisis-fuente/styles.css la-telarana/analisis-fuente/transcript.css la-telarana/analisis-fuente/transcript-excerpts-f95.js la-telarana/analisis-fuente/visual-data.js la-telarana/analisis-fuente/visual.js dist/la-telarana/analisis-fuente/
-          node --check dist/la-telarana/analisis-fuente/transcript-excerpts-f95.js
+          cp la-telarana/analisis-fuente/index.html la-telarana/analisis-fuente/styles.css la-telarana/analisis-fuente/private-view.css la-telarana/analisis-fuente/visual-data.js la-telarana/analisis-fuente/visual.js dist/la-telarana/analisis-fuente/
           node --check dist/la-telarana/analisis-fuente/visual-data.js
           node --check dist/la-telarana/analisis-fuente/visual.js
           cp la-telarana/source-infographics.js dist/la-telarana/source-infographics.js
