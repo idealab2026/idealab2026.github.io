@@ -1,4 +1,4 @@
-/* F90: partes 1 y 2, capítulos 1–4, lectura canónica de ficción. */
+/* F90: parte 1 y parte 2 hasta capítulo 8; lectura canónica de ficción. */
 (function(){
 "use strict";
 const graph=window.IDEALAB_IDEAS_GRAPH;
@@ -6,7 +6,7 @@ if(!graph||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw Error(
 const sourceId="libro-1984",title="1984",author="George Orwell";
 const hash="ec796b333eae6aa2e3559f0b2f8b5f43d5a4981932b598cec400c67110c2f2a7";
 const book=(window.IdeaLabBibliography||[]).find(item=>item.id===sourceId);
-if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==287220)throw Error("F90: revisión canónica desincronizada");
+if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==349605)throw Error("F90: revisión canónica desincronizada");
 graph.sourceProgress[sourceId]=book.canonicalDriveReview;
 function ev(a,b,description){return {sourceId,anchor:"Caracteres "+a+"–"+(b-1),characterRange:[a,b],archiveSha256:hash,readAt:"2026-12-15",role:"interpretacion_literaria",description,verifiedFromCanonical:true,speaker:"Narrador y personajes de la novela"};}
 const specs=[
@@ -24,7 +24,12 @@ const specs=[
  ["ficcion-industrial","Producción mecanizada de relatos","Julia describe la fabricación de novelas en el Departamento de Ficción y la subsección Pornosec. El proceso pertenece al mundo narrativo de Orwell.","Lenguaje y poder","¿Qué diferencia hay entre el proceso ficticio y sistemas reales de producción cultural?",253415,255600],
  ["rebelion-privada","Supervivencia clandestina frente a rebelión organizada","Julia descarta una organización que derrote al Partido y prefiere infringir reglas pequeñas mientras sobrevive. Winston mantiene una expectativa política distinta.","Política","¿Qué distingue resistencia cotidiana, oposición organizada y expectativa de cambio?",257099,258000],
  ["cuarto","La intimidad como refugio aparente","El cuarto de Charrington parece libre de telepantalla y ofrece privacidad a la pareja. Winston reconoce el riesgo; la escena no prueba que el lugar sea seguro.","Psicología y cultura","¿Qué indicios permitirían distinguir privacidad percibida de privacidad efectiva?",266843,270500],
- ["privilegio","Desigualdad de consumo en el universo narrativo","Julia lleva café, azúcar y otros bienes del Partido Interior, inaccesibles habitualmente para Winston. La escena muestra una jerarquía material ficticia.","Política","¿Qué documentos harían falta para contrastar desigualdad de consumo en un caso real?",275532,276500]
+ ["privilegio","Desigualdad de consumo en el universo narrativo","Julia lleva café, azúcar y otros bienes del Partido Interior, inaccesibles habitualmente para Winston. La escena muestra una jerarquía material ficticia.","Política","¿Qué documentos harían falta para contrastar desigualdad de consumo en un caso real?",275532,276500],
+ ["syme-borrado","Borrado administrativo de una persona","Tras la desaparición de Syme, su nombre deja de figurar en un registro público del universo narrativo. El mecanismo vincula coerción y archivo, sin establecer su causa o destino concretos.","Método","¿Cómo detectar ausencias deliberadas en un archivo institucional?",287220,289000],
+ ["bombas-hipotesis","Una hipótesis de personaje sobre la autoría de ataques","Julia sospecha que Oceanía puede lanzar bombas sobre su propia población. La novela registra su conjetura; el pasaje no verifica la autoría de los ataques.","Método","¿Qué evidencias independientes exigiría atribuir un ataque?",289000,293000],
+ ["invitacion-obrien","Ambigüedad de una invitación privada","O'Brien ofrece a Winston la dirección de su apartamento mediante un diccionario. Winston ve una señal de conspiración, pero el gesto no demuestra la identidad ni las intenciones de O'Brien.","Método","¿Cómo distinguir conducta observada e intención inferida en un testimonio?",307198,312743],
+ ["memoria-familiar","Culpa y memoria sin destino verificado","Winston recuerda haber quitado una ración de chocolate a su hermana. No sabe qué les ocurrió después a ella y a su madre; su culpa es una valoración personal.","Psicología y cultura","¿Cómo separar el recuerdo de un acto, la interpretación moral y un desenlace desconocido?",317500,322000],
+ ["hermandad-declarada","Declaración de alianza sin corroboración","En su apartamento, O'Brien dice que existe la Hermandad y que participa en ella. La escena documenta la declaración de un personaje, no la realidad de la organización ni su lealtad.","Método","¿Qué haría falta para corroborar una fuente que dice pertenecer a una red clandestina?",333000,337000]
 ];
 const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f90-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)],ontology:"literary_interpretation"};});
 const pairs=[
@@ -38,7 +43,11 @@ const pairs=[
  ["camuflaje","rebelion-privada","ejemplo","La apariencia ortodoxa permite a Julia sostener una resistencia privada."],
  ["ficcion-industrial","archivo","relaciona","La producción de relatos y la reescritura de registros son funciones distintas del aparato narrativo."],
  ["cuarto","vigilancia","tension","La ausencia visible de telepantalla no elimina por sí sola el riesgo de vigilancia."],
- ["privilegio","cuarto","ejemplo","Los bienes de élite aparecen en el espacio privado de la pareja como contraste material."]
+ ["privilegio","cuarto","ejemplo","Los bienes de élite aparecen en el espacio privado de la pareja como contraste material."],
+ ["syme-borrado","archivo","ejemplo","La eliminación del nombre de Syme muestra un efecto concreto de intervención de registros."],
+ ["bombas-hipotesis","sospecha","requisito_probatorio","Ambas inferencias exigen corroboración independiente antes de atribuir una intención o un autor."],
+ ["invitacion-obrien","hermandad-declarada","desarrollo","La invitación conduce a una declaración posterior, cuya veracidad sigue sin verificarse."],
+ ["memoria-familiar","memoria","relaciona","El recuerdo íntimo de Winston y el testimonio del anciano tienen límites distintos para reconstruir el pasado."]
 ];
 const byKey=new Map(specs.map(r=>[r[0],r]));
 const edges=pairs.map((r,i)=>{const [a,b,kind,note]=r,x=byKey.get(a),y=byKey.get(b);return {id:"r-f90-"+String(i+1).padStart(3,"0"),from:"idea-f90-"+a,to:"idea-f90-"+b,kind,note,evidence:[ev(x[5],x[6],note),ev(y[5],y[6],note)]};});
