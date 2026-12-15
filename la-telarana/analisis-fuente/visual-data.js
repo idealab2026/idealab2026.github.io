@@ -1,9 +1,33 @@
 /* Localizadores de las notas editoriales públicas y elementos ya publicados en los grafos. */
 window.IDEA_TELARANA_SOURCE_VISUALS={
+  "01":{
+    title:"El Sistema al desnudo: Las revelaciones que sacuden España",
+    method:"Subtítulos automáticos originales en español, sin corregir. Las acusaciones y versiones personales se atribuyen a quienes las formulan; el audio y el contraste documental integral siguen pendientes.",
+    captionCount:4146,
+    review:"IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO",
+    rows:[
+      ["Metáforas y construcción del propio relato","idea-0008","cv26-villarejo"],
+      ["Igualdad de acceso a los elementos de prueba","idea-0009","cv26-villarejo","cv26-tandem"],
+      ["Cadena de custodia y autenticidad de las pruebas","idea-0016","cv26-tandem"],
+      ["Independencia judicial frente al poder de inteligencia","idea-0018","cv26-cni"],
+      ["Inferencias financieras y prueba documental","idea-0035","cv26-emilio-botin"],
+      ["Vigilancia incidental y limitación de finalidad","idea-0039","cv26-cni"],
+      ["Inteligencia como transformación de datos en información útil","idea-0043","cv26-villarejo"],
+      ["Prisión preventiva y límites de la privación de libertad","idea-0047","cv26-villarejo"],
+      ["Desviación de finalidad en el uso de registros","idea-0057","cv26-cni"],
+      ["Conservación de archivos y transparencia histórica","idea-0059","cv26-cesid","cv26-golpe-23f"],
+      ["Motivación geopolítica no equivale a prueba causal","idea-0063","cv26-villarejo","cv26-11m-atentado"],
+      ["Consenso democrático y renuncia al poder","idea-0073","cv26-villarejo"],
+      ["Legalidad frente a legitimidad","idea-0078","cv26-villarejo"],
+      ["Contrapesos constitucionales y facultades de arbitraje","idea-0081","cv26-rey-emerito"],
+      ["Incentivo estratégico en el calendario electoral","idea-0083","cv26-pedro-sanchez"]
+    ]
+  },
   "95":{
     title:"Joe Lonsdale entrevista a Alex Karp",
     lead:"La conversación ofrece la perspectiva de dos fundadores de Palantir. Cada relación conserva la diferencia entre testimonio comercial, documentación de contexto y resultado comprobado.",
     infographic:"/la-telarana/infografias/f95-palantir-promesa-prueba.svg",
+    captionCount:1275,
     review:"IDEA_TELARANA_F95_REVIEW",
     rows:[
       ["Identidad de Alex Karp","idea-f95-interes","f95-palantir"],
@@ -22,6 +46,8 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
     title:"Ross Douthat entrevista a Peter Thiel",
     lead:"El diálogo cruza estancamiento, salud, inteligencia artificial y poder político. Las flechas muestran qué idea se extrajo y qué entidad contextualiza cada pasaje.",
     infographic:"/la-telarana/infografias/f96-progreso-ia-poder.svg",
+    captionCount:530,
+    method:"Transcripción original en inglés, sin corregir. Las declaraciones se mantienen atribuidas; el audio y la revisión editorial integral siguen pendientes.",
     review:"IDEA_TELARANA_F96_REVIEW",
     rows:[
       ["Tesis del estancamiento","idea-f96-estancamiento","f96-estancamiento"],
@@ -40,6 +66,8 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
     title:"Tucker Carlson entrevista a Abbas Araghchi",
     lead:"El ministro iraní expone propuestas, cifras y acusaciones. La vista mantiene esas posiciones atribuidas y señala las fuentes independientes que harían falta para confirmarlas.",
     infographic:"/la-telarana/infografias/f97-iran-negociacion-prueba.svg",
+    captionCount:1296,
+    method:"Transcripción original en inglés, sin corregir. Las acusaciones y cifras se mantienen atribuidas; el audio y la revisión editorial integral siguen pendientes.",
     review:"IDEA_TELARANA_F97_REVIEW",
     rows:[
       ["Condiciones de un acuerdo","idea-f97-garantias","f97-abbas-araghchi"],

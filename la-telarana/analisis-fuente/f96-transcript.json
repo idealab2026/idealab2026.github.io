@@ -1,0 +1,2760 @@
+{
+  "version": 1,
+  "source": "F96",
+  "captionCount": 530,
+  "originalSha256": "b262b3001591a2905049839e967dcaa5abe15c0520be39df03e4463c04129b96",
+  "captions": [
+    {
+      "index": 0,
+      "time": "0:00",
+      "text": "Is Silicon Valley recklessly ambitious?"
+    },
+    {
+      "index": 1,
+      "time": "0:03",
+      "text": "What should we fear more: Armageddon or stagnation?"
+    },
+    {
+      "index": 2,
+      "time": "0:10",
+      "text": "Why is one of the world’s most successful investors worrying about the Antichrist?"
+    },
+    {
+      "index": 3,
+      "time": "0:16",
+      "text": "My guest today is the co-founder of PayPal and Palantir, and an early investor in the political careers of Donald Trump and JD Vance."
+    },
+    {
+      "index": 4,
+      "time": "0:26",
+      "text": "Peter Thiel is the original tech right power player, well known for funding a range of conservative and simply contrarian ideas."
+    },
+    {
+      "index": 5,
+      "time": "0:36",
+      "text": "But we’re going to talk about his own ideas because despite the slight handicap of being a billionaire, there’s a good case that he’s the most influential right wing intellectual of the last 20 years."
+    },
+    {
+      "index": 6,
+      "time": "0:54",
+      "text": "Peter Thiel, welcome to \"Interesting Times.\" Thanks for having me. You’re very welcome. Thanks for being here."
+    },
+    {
+      "index": 7,
+      "time": "1:00",
+      "text": "So I want to start by taking you back in time, about 13 or 14 years. You wrote an essay for National Review."
+    },
+    {
+      "index": 8,
+      "time": "1:08",
+      "text": "The conservative magazine called \"The End of the Future.\" And basically the argument in that essay"
+    },
+    {
+      "index": 9,
+      "time": "1:16",
+      "text": "was that the dynamic, fast-paced, ever-changing modern world was just not nearly as dynamic as people thought,"
+    },
+    {
+      "index": 10,
+      "time": "1:24",
+      "text": "and that actually, we'd entered a period of technological stagnation."
+    },
+    {
+      "index": 11,
+      "time": "1:29",
+      "text": "That digital life was a breakthrough, but not as big a breakthrough as people had hoped."
+    },
+    {
+      "index": 12,
+      "time": "1:37",
+      "text": "And that the world was kind of stuck, basically."
+    },
+    {
+      "index": 13,
+      "time": "1:40",
+      "text": "And you weren’t the only person to make arguments like this, but it had a special potency coming from you because you were a Silicon Valley insider who had gotten rich in the digital revolution."
+    },
+    {
+      "index": 14,
+      "time": "1:53",
+      "text": "So I’m curious: In 2025, right. Do you think that diagnosis still holds?"
+    },
+    {
+      "index": 15,
+      "time": "1:59",
+      "text": "Yes, I still broadly believe in the stagnation thesis. It was never an absolute thesis."
+    },
+    {
+      "index": 16,
+      "time": "2:08",
+      "text": "So the claim was not that we were absolutely, completely stuck. It was in some ways a claim about the velocity had slowed."
+    },
+    {
+      "index": 17,
+      "time": "2:17",
+      "text": "It wasn’t 0, but that we were, I don’t know. From 1750 to 1970,"
+    },
+    {
+      "index": 18,
+      "time": "2:24",
+      "text": "200 plus years, were periods of accelerating change where we were, relentlessly. We’re moving faster."
+    },
+    {
+      "index": 19,
+      "time": "2:31",
+      "text": "The ships were faster, the railroads were faster, the cars were faster, the planes were faster. It culminates in the Concorde and the Apollo missions."
+    },
+    {
+      "index": 20,
+      "time": "2:39",
+      "text": "And then that in all sorts of dimensions, things had slowed."
+    },
+    {
+      "index": 21,
+      "time": "2:47",
+      "text": "There was, I always made an exception for the world of bits."
+    },
+    {
+      "index": 22,
+      "time": "2:51",
+      "text": "So we had computers and software and internet and mobile internet. And then the last 10, 15 years you had crypto and the A.I."
+    },
+    {
+      "index": 23,
+      "time": "3:00",
+      "text": "revolution, which I think is in some sense pretty big."
+    },
+    {
+      "index": 24,
+      "time": "3:04",
+      "text": "But the question is: Is it enough to really get out of this generalized sense of stagnation?"
+    },
+    {
+      "index": 25,
+      "time": "3:13",
+      "text": "And there’s an epistemological question you can start with on the \"Back to the Future\" essays: How do we even how do we even know whether we’re in stagnation or acceleration?"
+    },
+    {
+      "index": 26,
+      "time": "3:24",
+      "text": "Because one of the features of late modernity is that people are hyperspecialized."
+    },
+    {
+      "index": 27,
+      "time": "3:29",
+      "text": "And so, can you say that we’re not making progress in physics unless you’ve devoted half your life to studying string theory?"
+    },
+    {
+      "index": 28,
+      "time": "3:37",
+      "text": "Or what about quantum computers? Or what about cancer research and biotech and all these verticals?"
+    },
+    {
+      "index": 29,
+      "time": "3:47",
+      "text": "And then how much does progress in cancer count versus string theory? So you have to give weightings to all these things."
+    },
+    {
+      "index": 30,
+      "time": "3:55",
+      "text": "So it’s, in theory it’s an extremely, an extremely difficult question to get a handle of because - yeah, the fact that it’s so hard to answer that we"
+    },
+    {
+      "index": 31,
+      "time": "4:03",
+      "text": "have ever narrower groups of guardians guarding themselves is itself cause for skepticism."
+    },
+    {
+      "index": 32,
+      "time": "4:09",
+      "text": "And so yes, I think broadly we’re in this world that’s still pretty stuck."
+    },
+    {
+      "index": 33,
+      "time": "4:17",
+      "text": "It’s not absolutely stuck."
+    },
+    {
+      "index": 34,
+      "time": "4:19",
+      "text": "Yeah. You mentioned \"Back to the Future.\" We just showed our kids the original \"Back to the Future.\" The first one with Michael J. Fox and of course- Yeah, it was like 1955 to 1985, 30 years back."
+    },
+    {
+      "index": 35,
+      "time": "4:30",
+      "text": "And then the \"Back to Future II\" was, I think 1985 to 2015, which is now a decade in the past. And that’s where you had flying cars."
+    },
+    {
+      "index": 36,
+      "time": "4:39",
+      "text": "And the 2015 future is wildly divergent from the 1985. The 2015 future."
+    },
+    {
+      "index": 37,
+      "time": "4:44",
+      "text": "did have Biff Tannen as a Donald Trump-like figure in some kind of power. So it had some kind of prescience."
+    },
+    {
+      "index": 38,
+      "time": "4:52",
+      "text": "But yeah, the big, the big noticeable thing is just how different the built environment looks."
+    },
+    {
+      "index": 39,
+      "time": "5:00",
+      "text": "And so one of the strongest cases for stagnation that I’ve heard is that yeah, if you put someone in a time machine from"
+    },
+    {
+      "index": 40,
+      "time": "5:07",
+      "text": "various points, they would recognize themselves to be in a completely different world if they left 1860 or 18"
+    },
+    {
+      "index": 41,
+      "time": "5:14",
+      "text": "90 to 1970, if those were the 80 years of your lifetime or something like that."
+    },
+    {
+      "index": 42,
+      "time": "5:18",
+      "text": "But the world just to my kids, even as children of 2025, looking at 1985, it’s like the cars were a little different."
+    },
+    {
+      "index": 43,
+      "time": "5:25",
+      "text": "And no one has phones, but the world seems fairly similar. So that’s a kind of non-statistical."
+    },
+    {
+      "index": 44,
+      "time": "5:34",
+      "text": "But that’s the common sense. That’s the common sense understanding."
+    },
+    {
+      "index": 45,
+      "time": "5:38",
+      "text": "But are there what would convince you that we were living through a period of takeoff. Is it just economic growth. Is it productivity growth."
+    },
+    {
+      "index": 46,
+      "time": "5:46",
+      "text": "Like what are their numbers for stagnation versus dynamism that you look at. Sure it would be."
+    },
+    {
+      "index": 47,
+      "time": "5:52",
+      "text": "Well, the economic number would just be what are your living standards compared to your parents."
+    },
+    {
+      "index": 48,
+      "time": "5:58",
+      "text": "If you’re a 30-year-old millennial or how are you doing versus when your parents,"
+    },
+    {
+      "index": 49,
+      "time": "6:07",
+      "text": "your Boomer parents were 30 years old, how did they do at that time. There are intellectual questions."
+    },
+    {
+      "index": 50,
+      "time": "6:13",
+      "text": "How many breakthroughs are we having. How do we quantify these things. What are the returns of going into research."
+    },
+    {
+      "index": 51,
+      "time": "6:22",
+      "text": "There certainly are diminishing returns to going into science or going into academia generally."
+    },
+    {
+      "index": 52,
+      "time": "6:27",
+      "text": "And then maybe this is why I’m so much of it feels like this sociopathic, Malthusian kind of an institution,"
+    },
+    {
+      "index": 53,
+      "time": "6:35",
+      "text": "because you have to throw more and more and more at something to get the same returns. And at some point, people give up and the thing collapses. Well, right."
+    },
+    {
+      "index": 54,
+      "time": "6:43",
+      "text": "So let’s pick up on that."
+    },
+    {
+      "index": 55,
+      "time": "6:45",
+      "text": "Why should we want growth and dynamism because, as you’ve pointed out in some of your arguments on the subject,"
+    },
+    {
+      "index": 56,
+      "time": "6:52",
+      "text": "right, there is a kind of cultural change that happens in the Western world in the 1970s, around the time you think things slow down and start"
+    },
+    {
+      "index": 57,
+      "time": "7:01",
+      "text": "to stagnate, where people become very anxious about the costs of growth, the environmental costs, above all."
+    },
+    {
+      "index": 58,
+      "time": "7:07",
+      "text": "And the idea being end up with a widely shared perspective that we’re rich enough."
+    },
+    {
+      "index": 59,
+      "time": "7:16",
+      "text": "And if we try too hard to get that much richer, the planet won’t be able to support us. We’ll have degradation of various kinds."
+    },
+    {
+      "index": 60,
+      "time": "7:24",
+      "text": "And we should be content with where we are. So what’s wrong with that argument."
+    },
+    {
+      "index": 61,
+      "time": "7:30",
+      "text": "Well, I think there are deep reasons the stagnation happened."
+    },
+    {
+      "index": 62,
+      "time": "7:34",
+      "text": "So there are always three questions you can ask about history. What actually happened."
+    },
+    {
+      "index": 63,
+      "time": "7:37",
+      "text": "And there’s a question you get to what should be done about it."
+    },
+    {
+      "index": 64,
+      "time": "7:40",
+      "text": "But there’s also this intermediate question why did it happen."
+    },
+    {
+      "index": 65,
+      "time": "7:43",
+      "text": "People ran out of ideas, I think to some extent the institutions degraded and became risk averse."
+    },
+    {
+      "index": 66,
+      "time": "7:51",
+      "text": "And these cultural transformations we can describe."
+    },
+    {
+      "index": 67,
+      "time": "7:54",
+      "text": "But then I think to some extent, also people had some very legitimate worries about the future, where if we continue"
+    },
+    {
+      "index": 68,
+      "time": "8:01",
+      "text": "to have accelerating progress, were you accelerating towards environmental apocalypse or nuclear apocalypse or things like that."
+    },
+    {
+      "index": 69,
+      "time": "8:10",
+      "text": "But I think if we don’t find a way back to the future, I do think the society. I don’t it unravels."
+    },
+    {
+      "index": 70,
+      "time": "8:18",
+      "text": "It doesn’t work. The way middle the middle class."
+    },
+    {
+      "index": 71,
+      "time": "8:23",
+      "text": "I would define the middle class as the people who expect their kids to do better than themselves."
+    },
+    {
+      "index": 72,
+      "time": "8:28",
+      "text": "And when that expectation collapses, we no longer have a middle class society."
+    },
+    {
+      "index": 73,
+      "time": "8:33",
+      "text": "And maybe there’s I mean, maybe there’s some way you can have a feudal society in which things are always static and stuck, or maybe there’s some way you can shift to some radically different society, but it’s not the way."
+    },
+    {
+      "index": 74,
+      "time": "8:45",
+      "text": "It’s not the way the Western world."
+    },
+    {
+      "index": 75,
+      "time": "8:47",
+      "text": "It’s not the way the United States has functioned for the first 200 years of its existence."
+    },
+    {
+      "index": 76,
+      "time": "8:53",
+      "text": "So you think that ordinary people won’t accept stagnation in the end, it’s that they will rebel and pull things down around them in the course of that rebellion."
+    },
+    {
+      "index": 77,
+      "time": "9:05",
+      "text": "They may rebel or our institutions don’t work. All of our institutions are predicated on growth."
+    },
+    {
+      "index": 78,
+      "time": "9:13",
+      "text": "Our budget, our budgets are certainly predicated on growth."
+    },
+    {
+      "index": 79,
+      "time": "9:16",
+      "text": "Yeah if you say, I don’t Reagan and Obama Reagan was consumer capitalism, which is oxymoronic."
+    },
+    {
+      "index": 80,
+      "time": "9:26",
+      "text": "It was borrow you don’t save money as a capitalist. You borrow money."
+    },
+    {
+      "index": 81,
+      "time": "9:31",
+      "text": "And Obama was low tax socialism, just as oxymoronic as the consumerist capitalism of Reagan."
+    },
+    {
+      "index": 82,
+      "time": "9:40",
+      "text": "And yeah, I low tech socialism way better than high tax socialism, but I worry that it’s not sustainable."
+    },
+    {
+      "index": 83,
+      "time": "9:49",
+      "text": "At some point you either the taxes go up or the socialism ends. So it’s deeply, deeply unstable."
+    },
+    {
+      "index": 84,
+      "time": "9:58",
+      "text": "And that’s why people are they’re not optimistic. They don’t think we’ve hit some stable the Greta future."
+    },
+    {
+      "index": 85,
+      "time": "10:07",
+      "text": "Maybe it can work. This is the Greta Thunberg."
+    },
+    {
+      "index": 86,
+      "time": "10:10",
+      "text": "Just to be clear, that’s a reference to Greta Thunberg, the activist best known for anti-climate change protests."
+    },
+    {
+      "index": 87,
+      "time": "10:18",
+      "text": "Who to you, I would say represents a kind of symbol of a anti-growth, effectively"
+    },
+    {
+      "index": 88,
+      "time": "10:25",
+      "text": "authoritarian, environmentalist dominated future. Sure but we’re not there yet. We’re not there yet. It would be."
+    },
+    {
+      "index": 89,
+      "time": "10:33",
+      "text": "It would be a very, very different society if you actually lived in a kind of degrowth small Scandinavian villages."
+    },
+    {
+      "index": 90,
+      "time": "10:41",
+      "text": "I’m not sure would be North Korea, but it would be. It would be super oppressive."
+    },
+    {
+      "index": 91,
+      "time": "10:45",
+      "text": "One thing that’s always struck me is that when you have this"
+    },
+    {
+      "index": 92,
+      "time": "10:52",
+      "text": "sense of stagnation, a sense of decadence, right to use a word that I like to use for it in a society."
+    },
+    {
+      "index": 93,
+      "time": "11:01",
+      "text": "You then also have people who end up being kind of eager for a crisis, right. Eager for a moment to come along where they can."
+    },
+    {
+      "index": 94,
+      "time": "11:10",
+      "text": "They can radically redirect society from the path it’s on."
+    },
+    {
+      "index": 95,
+      "time": "11:14",
+      "text": "Because I tend to think that in rich societies you hit a certain level of wealth."
+    },
+    {
+      "index": 96,
+      "time": "11:18",
+      "text": "People become very comfortable, they become risk averse, and it’s just hard."
+    },
+    {
+      "index": 97,
+      "time": "11:22",
+      "text": "It’s hard to get out of decadence, into something, into something new, without a crisis. So the original example for me was after September 11."
+    },
+    {
+      "index": 98,
+      "time": "11:31",
+      "text": "There was this whole mentality among foreign policy conservatives that we had been decadent and stagnant, and now is our time to wake up and launch a new crusade and remake the world."
+    },
+    {
+      "index": 99,
+      "time": "11:42",
+      "text": "And obviously that ended very badly."
+    },
+    {
+      "index": 100,
+      "time": "11:44",
+      "text": "But something similar it was Bush 43 just told people to go shopping right away. So it wasn’t anti decadent for the most part."
+    },
+    {
+      "index": 101,
+      "time": "11:52",
+      "text": "So there was maybe there was some neocon foreign policy enclave in which people were LARPing as a way to get out of decadence."
+    },
+    {
+      "index": 102,
+      "time": "12:01",
+      "text": "But the dominant thing was Bush 43 people telling people just to go shopping."
+    },
+    {
+      "index": 103,
+      "time": "12:06",
+      "text": "So what risks should you be willing to take to escape decadence?"
+    },
+    {
+      "index": 104,
+      "time": "12:10",
+      "text": "It does seem like there’s a danger here where the people who want to be anti decadent have to take on a lot of risk."
+    },
+    {
+      "index": 105,
+      "time": "12:21",
+      "text": "They have to say, look, you’ve got this nice, stable, comfortable society. But guess what."
+    },
+    {
+      "index": 106,
+      "time": "12:25",
+      "text": "We’d we’d like to have a war or a crisis or a total reorganization of government and so on."
+    },
+    {
+      "index": 107,
+      "time": "12:33",
+      "text": "They have to lean into danger. I don’t know if I have to answer."
+    },
+    {
+      "index": 108,
+      "time": "12:38",
+      "text": "I don’t know if I have to give you a precise answer, but my directional answer is a lot more. We should take a lot more risk. We should be doing a lot more."
+    },
+    {
+      "index": 109,
+      "time": "12:46",
+      "text": "And I can go through all these different verticals."
+    },
+    {
+      "index": 110,
+      "time": "12:52",
+      "text": "If we look at biotech, something like dementia, Alzheimer’s, we’ve made zero progress in 40 to 50 years."
+    },
+    {
+      "index": 111,
+      "time": "13:01",
+      "text": "People are completely stuck on beta amyloid. It’s obviously not working."
+    },
+    {
+      "index": 112,
+      "time": "13:06",
+      "text": "It’s just some kind of a stupid racket where the people are just reinforcing themselves."
+    },
+    {
+      "index": 113,
+      "time": "13:12",
+      "text": "And so Yes, we need to take way more risk in that department. Well, let’s I want to ask to keep us in the concrete."
+    },
+    {
+      "index": 114,
+      "time": "13:20",
+      "text": "I want to stay with that example for a minute and ask, O.K, what does that mean. Saying we need to take more risks in anti-aging research."
+    },
+    {
+      "index": 115,
+      "time": "13:30",
+      "text": "Does it mean that the FDA has to step back and say, anyone who has a new treatment for Alzheimer’s can go ahead and sell it on the open market."
+    },
+    {
+      "index": 116,
+      "time": "13:40",
+      "text": "Like what is risk in the medical space look like. Yeah you would take you would take a lot more risk."
+    },
+    {
+      "index": 117,
+      "time": "13:48",
+      "text": "If you have disease, there probably are a lot more risks. You can take. There are a lot more risks the researchers can take."
+    },
+    {
+      "index": 118,
+      "time": "13:57",
+      "text": "Culturally, what I imagine it looks like is early modernity where people Yeah, they thought we would cure diseases."
+    },
+    {
+      "index": 119,
+      "time": "14:04",
+      "text": "They thought we would have radical life extension."
+    },
+    {
+      "index": 120,
+      "time": "14:07",
+      "text": "Immortality that was part of the project of early modernity."
+    },
+    {
+      "index": 121,
+      "time": "14:11",
+      "text": "It was Francis Bacon, Condorcet it was and maybe it was maybe it was anti-Christian, maybe it was downstream of Christianity."
+    },
+    {
+      "index": 122,
+      "time": "14:19",
+      "text": "It was competitive. If Christianity promised you a physical Resurrection science"
+    },
+    {
+      "index": 123,
+      "time": "14:26",
+      "text": "was not going to succeed unless it promised you the exact same thing. But I remember 1999, 99 2000."
+    },
+    {
+      "index": 124,
+      "time": "14:33",
+      "text": "When we were running PayPal, one of my co-founders, Luke Nozick, he was into Alcor and cryonics and people"
+    },
+    {
+      "index": 125,
+      "time": "14:40",
+      "text": "should freeze themselves and and we had one day where we took the whole company to a freezing party, a Tupperware party."
+    },
+    {
+      "index": 126,
+      "time": "14:47",
+      "text": "People sell Tupperware policies at a freezing party. They sell their. Was it just your heads. What was going to be frozen. You could get could get a full body or just a head."
+    },
+    {
+      "index": 127,
+      "time": "14:57",
+      "text": "Just the head was cheaper. It was disturbing. With a dot matrix printer didn’t quite work."
+    },
+    {
+      "index": 128,
+      "time": "15:01",
+      "text": "And so the freezing policies couldn’t be couldn’t be printed out."
+    },
+    {
+      "index": 129,
+      "time": "15:04",
+      "text": "But in retrospect, this was still technological stagnation once again. But it was."
+    },
+    {
+      "index": 130,
+      "time": "15:11",
+      "text": "But it’s also a symptom of the decline because in 1999, this was not a mainstream view, but there was still a fringe Boomer view where they still believed they could live forever."
+    },
+    {
+      "index": 131,
+      "time": "15:22",
+      "text": "And that was the last generation."
+    },
+    {
+      "index": 132,
+      "time": "15:24",
+      "text": "And so I’m always anti Boomer, but maybe there’s something we’ve lost even in this fringe Boomer narcissism where there"
+    },
+    {
+      "index": 133,
+      "time": "15:31",
+      "text": "were at least a few boomers who still believed science would cure all their diseases."
+    },
+    {
+      "index": 134,
+      "time": "15:38",
+      "text": "No one, no one who’s a millennial believes that anymore."
+    },
+    {
+      "index": 135,
+      "time": "15:41",
+      "text": "I think there are some people who believe in a different kind of immortality, though, right now."
+    },
+    {
+      "index": 136,
+      "time": "15:49",
+      "text": "I think part of the fascination with A.I."
+    },
+    {
+      "index": 137,
+      "time": "15:54",
+      "text": "is connected to a specific, a specific vision of transcending limits."
+    },
+    {
+      "index": 138,
+      "time": "16:01",
+      "text": "And I’m going to ask you about that after I ask you about politics, because one of the striking things I thought about your original"
+    },
+    {
+      "index": 139,
+      "time": "16:08",
+      "text": "argument on stagnation, which was mostly about technology and the economy, was that it could be applied to a pretty wide range of things."
+    },
+    {
+      "index": 140,
+      "time": "16:15",
+      "text": "And at the time you were writing that essay, you were interested in seasteading."
+    },
+    {
+      "index": 141,
+      "time": "16:20",
+      "text": "This idea of ideas of essentially building new polities independent of the sclerotic Western world."
+    },
+    {
+      "index": 142,
+      "time": "16:28",
+      "text": "But then you made a pivot in the 2010s."
+    },
+    {
+      "index": 143,
+      "time": "16:31",
+      "text": "So you were one of the few prominent, maybe the only prominent Silicon Valley supporter of Donald Trump."
+    },
+    {
+      "index": 144,
+      "time": "16:38",
+      "text": "In 2016, you supported a few carefully selected Republican Senate candidates."
+    },
+    {
+      "index": 145,
+      "time": "16:45",
+      "text": "One of them is now the vice president of the United States."
+    },
+    {
+      "index": 146,
+      "time": "16:49",
+      "text": "And my view as an observer of what you were doing was that you were basically being a kind of venture capitalist for politics."
+    },
+    {
+      "index": 147,
+      "time": "16:58",
+      "text": "You were saying, here are some disruptive agents who might change the political status quo, and it’s worth a certain kind of risk here."
+    },
+    {
+      "index": 148,
+      "time": "17:08",
+      "text": "Is that how you thought about it. Sure there were all sorts of levels."
+    },
+    {
+      "index": 149,
+      "time": "17:11",
+      "text": "I mean, one level was yeah, it was these hopes that we could redirect the Titanic from the iceberg it was heading to or whatever the metaphor has really"
+    },
+    {
+      "index": 150,
+      "time": "17:21",
+      "text": "changed course as a society through political, through political change."
+    },
+    {
+      "index": 151,
+      "time": "17:25",
+      "text": "Maybe a narrower a much narrower aspiration was that we could maybe at least have a conversation about this when someone like Trump said, make America great again."
+    },
+    {
+      "index": 152,
+      "time": "17:36",
+      "text": "O.K is that a positive, optimistic, ambitious agenda,"
+    },
+    {
+      "index": 153,
+      "time": "17:42",
+      "text": "or is it merely a very pessimistic assessment of where that we are no longer a great country."
+    },
+    {
+      "index": 154,
+      "time": "17:52",
+      "text": "And I didn’t have great expectations about what Trump would do in a positive way."
+    },
+    {
+      "index": 155,
+      "time": "17:58",
+      "text": "But I thought, at least for the first time in 100 years, we had a Republican who was not giving us this syrupy Bush nonsense."
+    },
+    {
+      "index": 156,
+      "time": "18:09",
+      "text": "And that was not the same as progress, but we could at least have a conversation. In retrospect, this was a preposterous fantasy."
+    },
+    {
+      "index": 157,
+      "time": "18:18",
+      "text": "I had these two thoughts and in 2016, and you often have these ideas that are just below the level of your consciousness."
+    },
+    {
+      "index": 158,
+      "time": "18:27",
+      "text": "But the two thoughts I had that I wasn’t able to combine was, number one, no, nobody would be mad at me for supporting Trump if he lost."
+    },
+    {
+      "index": 159,
+      "time": "18:37",
+      "text": "And number two, I thought he had a 50/50 chance of winning."
+    },
+    {
+      "index": 160,
+      "time": "18:40",
+      "text": "And then I had this implicit, why would nobody be mad at you if he lost."
+    },
+    {
+      "index": 161,
+      "time": "18:45",
+      "text": "It would just be such a weird thing and it wouldn’t really matter. But then I thought he had more. He had."
+    },
+    {
+      "index": 162,
+      "time": "18:52",
+      "text": "I thought he had a 50/50 chance because the problems were deep and the stagnation was frustrating."
+    },
+    {
+      "index": 163,
+      "time": "18:58",
+      "text": "And then the fantasy I had was yeah, if he won, we could have this conversation. And the reality was people weren’t ready for it."
+    },
+    {
+      "index": 164,
+      "time": "19:06",
+      "text": "And then maybe we’ve progressed to the point where we can have this conversation at this point in 2025, a decade after Trump."
+    },
+    {
+      "index": 165,
+      "time": "19:15",
+      "text": "And of course, you’re not a zombie left wing person. Ross but but this is I’ve been called many things."
+    },
+    {
+      "index": 166,
+      "time": "19:24",
+      "text": "Many things I’ll take. I’ll take whatever progress I can get. So from your perspective of. So let’s say there’s two layers."
+    },
+    {
+      "index": 167,
+      "time": "19:31",
+      "text": "There’s a basic sense of this society needs disruption. It needs risk."
+    },
+    {
+      "index": 168,
+      "time": "19:38",
+      "text": "Trump is disruption, Trump is risk and Trump is."
+    },
+    {
+      "index": 169,
+      "time": "19:41",
+      "text": "And then the second level is Trump is actually willing to say things that are true about American decline, right."
+    },
+    {
+      "index": 170,
+      "time": "19:47",
+      "text": "So do you feel like you as an investor, as a venture capitalist, got anything out of the first Trump term."
+    },
+    {
+      "index": 171,
+      "time": "19:56",
+      "text": "Like what did Trump do in his first term that you felt was anti decadent or anti stagnation? If anything, maybe the answer is nothing."
+    },
+    {
+      "index": 172,
+      "time": "20:05",
+      "text": "Well I think we I think it took longer and it was slower than I would have liked."
+    },
+    {
+      "index": 173,
+      "time": "20:12",
+      "text": "But we have, we have gotten to the place where a lot of people think something’s gone wrong."
+    },
+    {
+      "index": 174,
+      "time": "20:20",
+      "text": "And that was not the conversation I was having in 2012, 2013, 2014."
+    },
+    {
+      "index": 175,
+      "time": "20:25",
+      "text": "I had a debate with Eric Schmidt in 2012 and Marc Andreessen in 2013 and Bezos in 2014."
+    },
+    {
+      "index": 176,
+      "time": "20:32",
+      "text": "I was on the there’s a stagnation problem, and all three of them were versions of everything’s going great."
+    },
+    {
+      "index": 177,
+      "time": "20:39",
+      "text": "And I think at least those three people have, to varying degrees, updated and adjusted."
+    },
+    {
+      "index": 178,
+      "time": "20:45",
+      "text": "Silicon Valley is adjusted and Silicon Valley, though has more than adjusted."
+    },
+    {
+      "index": 179,
+      "time": "20:50",
+      "text": "A a big part of Silicon Valley on the stagnation on the stagnation, stagnation."
+    },
+    {
+      "index": 180,
+      "time": "20:55",
+      "text": "But then a big part of Silicon Valley ended up going in for Trump in 2024, including, obviously, most famously, Elon Musk."
+    },
+    {
+      "index": 181,
+      "time": "21:05",
+      "text": "Yeah, this is deeply linked to the stagnation issue in my telling."
+    },
+    {
+      "index": 182,
+      "time": "21:09",
+      "text": "I mean, these things are always super complicated, but my telling is I don’t. And again, I’m so hesitant to speak for all these people."
+    },
+    {
+      "index": 183,
+      "time": "21:16",
+      "text": "But someone like Mark Zuckerberg or Facebook meta. And in some ways, I don’t think he was very ideological."
+    },
+    {
+      "index": 184,
+      "time": "21:25",
+      "text": "He didn’t think this stuff through that much. It was the default was to be liberal."
+    },
+    {
+      "index": 185,
+      "time": "21:31",
+      "text": "And it was always what if the liberalism isn’t working, what do you do."
+    },
+    {
+      "index": 186,
+      "time": "21:36",
+      "text": "And for year after year after year, it was do more if something doesn’t work, you just need to do more of it."
+    },
+    {
+      "index": 187,
+      "time": "21:41",
+      "text": "And you up the dose and you up the dose and you spend hundreds of millions of dollars and you go completely woke and everybody hates you."
+    },
+    {
+      "index": 188,
+      "time": "21:48",
+      "text": "And at some point, it’s like, O.K, maybe this isn’t working. So they pivot. So it’s not a pro-trump thing."
+    },
+    {
+      "index": 189,
+      "time": "21:56",
+      "text": "It’s not a pro-trump thing, but it is just both in public and private conversations."
+    },
+    {
+      "index": 190,
+      "time": "22:02",
+      "text": "It is a kind of sense that Trumpism and populism in 2024,"
+    },
+    {
+      "index": 191,
+      "time": "22:08",
+      "text": "maybe not in 2016, when Peter was out there as the lone supporter."
+    },
+    {
+      "index": 192,
+      "time": "22:14",
+      "text": "But now in 2024, they can be a vehicle for technological innovation, economic dynamism."
+    },
+    {
+      "index": 193,
+      "time": "22:22",
+      "text": "So that’s your framing it really, really optimistically here."
+    },
+    {
+      "index": 194,
+      "time": "22:26",
+      "text": "So I. Well the people but I think I know you’re pessimistic. You frame this optimistically."
+    },
+    {
+      "index": 195,
+      "time": "22:32",
+      "text": "You’re just saying these people are going to be disappointed and they’re just set up for failure."
+    },
+    {
+      "index": 196,
+      "time": "22:37",
+      "text": "And things like, I mean, people expressed a lot of optimism. That’s all I’m saying."
+    },
+    {
+      "index": 197,
+      "time": "22:41",
+      "text": "Elon Musk expressed a lot of I mean, he expressed some apocalyptic anxieties about how budget deficits were going to kill us all."
+    },
+    {
+      "index": 198,
+      "time": "22:48",
+      "text": "But he came into government and people around him came into government basically saying, we have a partnership with the Trump administration, and we’re pursuing technological greatness."
+    },
+    {
+      "index": 199,
+      "time": "22:59",
+      "text": "I think they were optimistic."
+    },
+    {
+      "index": 200,
+      "time": "23:00",
+      "text": "And so I’m you’re coming from a place of greater pessimism or realism."
+    },
+    {
+      "index": 201,
+      "time": "23:06",
+      "text": "So I’m just what I’m asking for is your assessment of where we are, not their assessment."
+    },
+    {
+      "index": 202,
+      "time": "23:11",
+      "text": "But like, do you think does populism in Trump 2.0 look like a vehicle for technological dynamism to you."
+    },
+    {
+      "index": 203,
+      "time": "23:21",
+      "text": "It’s still by far the best option we have, I don’t think. I don’t know."
+    },
+    {
+      "index": 204,
+      "time": "23:28",
+      "text": "Is Harvard going to cure dementia by just puttering along, doing the same thing that hasn’t worked for 50 years."
+    },
+    {
+      "index": 205,
+      "time": "23:37",
+      "text": "So that’s just a case for it. Can’t get it, can’t get worse. Let’s do disruption."
+    },
+    {
+      "index": 206,
+      "time": "23:43",
+      "text": "But the critique of the critique of populism right now would be Silicon Valley made an alliance with the populists."
+    },
+    {
+      "index": 207,
+      "time": "23:51",
+      "text": "But in the end, the populists don’t care about science. They don’t want to spend money on science."
+    },
+    {
+      "index": 208,
+      "time": "23:56",
+      "text": "They want to kill funding to Harvard just because they don’t like Harvard."
+    },
+    {
+      "index": 209,
+      "time": "23:59",
+      "text": "And in the end, you’re not going to get the kind of investments in the future that Silicon Valley wanted."
+    },
+    {
+      "index": 210,
+      "time": "24:07",
+      "text": "Is that wrong. Yeah, but it. We have to go back to this question of, how well is this."
+    },
+    {
+      "index": 211,
+      "time": "24:16",
+      "text": "Is the science working in the background. This is where the new dealers. Whatever was wrong with them."
+    },
+    {
+      "index": 212,
+      "time": "24:21",
+      "text": "They pushed science hard and you funded it, and you gave money to people and you scaled it."
+    },
+    {
+      "index": 213,
+      "time": "24:28",
+      "text": "And whereas today, if there was an equivalent of Einstein and he wrote a letter to the White House,"
+    },
+    {
+      "index": 214,
+      "time": "24:36",
+      "text": "it would get lost in the mail room, and the Manhattan Project is unthinkable."
+    },
+    {
+      "index": 215,
+      "time": "24:41",
+      "text": "If we call something a moonshot the way this is the way Biden talked about, let’s say, cancer research, a moonshot in the 60s still meant that you went to the moon."
+    },
+    {
+      "index": 216,
+      "time": "24:51",
+      "text": "A moonshot now means something completely fictional. That’s never going to happen. No, you need a moonshot for that. It’s not like we need an Apollo program."
+    },
+    {
+      "index": 217,
+      "time": "24:58",
+      "text": "It means it’s never, ever going to happen. And so."
+    },
+    {
+      "index": 218,
+      "time": "25:01",
+      "text": "But it seems like then you’re still in the mode of for you, as opposed to maybe for some other people in Silicon Valley."
+    },
+    {
+      "index": 219,
+      "time": "25:09",
+      "text": "The value of populism is in tearing away the veils and illusions, and we’re not necessarily in the stage where"
+    },
+    {
+      "index": 220,
+      "time": "25:16",
+      "text": "you’re looking to the Trump administration to build the new, to do the Manhattan Project, to do the moonshot."
+    },
+    {
+      "index": 221,
+      "time": "25:23",
+      "text": "It’s more like populism helps us see that it was all fake. You need to try to do both. And they’re very entangled with each other."
+    },
+    {
+      "index": 222,
+      "time": "25:33",
+      "text": "And I don’t know, there’s a deregulation of nuclear power."
+    },
+    {
+      "index": 223,
+      "time": "25:38",
+      "text": "And at some point, at some point we’ll get back to building, new nuclear power plants or better designed ones, or maybe even fusion reactors."
+    },
+    {
+      "index": 224,
+      "time": "25:49",
+      "text": "And, and so, yes, there’s a deregulatory, deconstructive part."
+    },
+    {
+      "index": 225,
+      "time": "25:55",
+      "text": "And then at some point, you actually to get to construction and it’s all things like that."
+    },
+    {
+      "index": 226,
+      "time": "26:02",
+      "text": "So yeah, in some ways, in some ways you’re clearing the field and then but you’ve maybe but you’ve personally stopped funding politicians I am schizophrenic on this stuff."
+    },
+    {
+      "index": 227,
+      "time": "26:13",
+      "text": "I think it is."
+    },
+    {
+      "index": 228,
+      "time": "26:15",
+      "text": "It is it’s incredibly important and it’s incredibly toxic."
+    },
+    {
+      "index": 229,
+      "time": "26:19",
+      "text": "And so I go I go back and forth on incredibly toxic for you personally for everybody, everybody who gets involved."
+    },
+    {
+      "index": 230,
+      "time": "26:30",
+      "text": "It’s 0 sum. It’s crazy."
+    },
+    {
+      "index": 231,
+      "time": "26:32",
+      "text": "And then it’s and then in some ways because everyone hates you and associates you with Trump."
+    },
+    {
+      "index": 232,
+      "time": "26:38",
+      "text": "Like how is it toxic for you personally. It’s toxic because it’s in a zero sum world."
+    },
+    {
+      "index": 233,
+      "time": "26:47",
+      "text": "The stakes in it feel really, really high. And you end up having enemies you didn’t have before."
+    },
+    {
+      "index": 234,
+      "time": "26:55",
+      "text": "It’s toxic for all the people who get involved in different ways."
+    },
+    {
+      "index": 235,
+      "time": "26:58",
+      "text": "There is a political dimension of getting \"Back to the Future.\" I don’t know. This is a conversation I had with Elon back in 2024."
+    },
+    {
+      "index": 236,
+      "time": "27:08",
+      "text": "And we had all these conversations."
+    },
+    {
+      "index": 237,
+      "time": "27:10",
+      "text": "I had the seasteading version with Elon where I said if Trump doesn’t win, I want to just leave the country."
+    },
+    {
+      "index": 238,
+      "time": "27:18",
+      "text": "And then Elon said, there’s nowhere to go. There’s nowhere to go. This is the only place."
+    },
+    {
+      "index": 239,
+      "time": "27:23",
+      "text": "And then you always think of the right arguments to make later."
+    },
+    {
+      "index": 240,
+      "time": "27:26",
+      "text": "And it was about two hours after we had dinner and I was home that I thought of, wow, Elon, you don’t believe in going to Mars anymore."
+    },
+    {
+      "index": 241,
+      "time": "27:34",
+      "text": "2024 2024 is the year where Elon stopped believing in Mars."
+    },
+    {
+      "index": 242,
+      "time": "27:39",
+      "text": "Not as a silly science tech project, but as a political project. Mars was supposed to be a political project."
+    },
+    {
+      "index": 243,
+      "time": "27:47",
+      "text": "It was building an alternative."
+    },
+    {
+      "index": 244,
+      "time": "27:49",
+      "text": "And in 2024, Elon came to believe that if you went to Mars the socialist US government, the woke A.I., it would follow you to Mars."
+    },
+    {
+      "index": 245,
+      "time": "27:59",
+      "text": "It was the dumbest meeting with Elon that we brokered. He was doing DeepMind. This is an A.I. company."
+    },
+    {
+      "index": 246,
+      "time": "28:05",
+      "text": "Yeah this was the rough conversation was Dennis tells Ellen, I’m working on the most important project in the world. I’m building a superhuman A.I."
+    },
+    {
+      "index": 247,
+      "time": "28:13",
+      "text": "And Ellen responds to Dennis, well, I’m working on the most important project in the world. I am turning us into an interplanetary species."
+    },
+    {
+      "index": 248,
+      "time": "28:20",
+      "text": "And then Dennis said, well, my A.I. will be able to follow you to Mars and. And then Ellen went quiet."
+    },
+    {
+      "index": 249,
+      "time": "28:28",
+      "text": "But in my telling of the history, it took years for that to really hit Ellen. It took him until 2024 to process it."
+    },
+    {
+      "index": 250,
+      "time": "28:36",
+      "text": "But that doesn’t mean he doesn’t believe in Mars."
+    },
+    {
+      "index": 251,
+      "time": "28:39",
+      "text": "It just means that he decided he had to win some kind of battle over budget deficits or wokeness to get to Mars. What does Mars mean."
+    },
+    {
+      "index": 252,
+      "time": "28:47",
+      "text": "Is it a Yeah. Is it. And again, it’s what does Mars mean."
+    },
+    {
+      "index": 253,
+      "time": "28:51",
+      "text": "Well, it was is it just is it just a scientific project or is it I don’t know."
+    },
+    {
+      "index": 254,
+      "time": "28:59",
+      "text": "Is it like A.I. don’t know, high vision of a new society. Yeah Heinlein."
+    },
+    {
+      "index": 255,
+      "time": "29:03",
+      "text": "Populated by many, many libertarian paradise or something like Elon Musk. Well, I assume it was concretized that specifically."
+    },
+    {
+      "index": 256,
+      "time": "29:12",
+      "text": "But if you concretize things, then maybe you realize that Mars is supposed to be more than a science project, it’s supposed to be a political project."
+    },
+    {
+      "index": 257,
+      "time": "29:22",
+      "text": "And then when you concretize it, you have to start thinking through, well, the I woke, I will follow you, the socialist government will follow you, and then maybe you have to do something other than just going to Mars."
+    },
+    {
+      "index": 258,
+      "time": "29:32",
+      "text": "O.K., so the woke A.I. Artificial intelligence seems like one."
+    },
+    {
+      "index": 259,
+      "time": "29:40",
+      "text": "If we’re still stagnant, it’s the biggest exception to stagnation. Yes it’s the place where there’s been. Yes remarkable progress. Surprising to many people."
+    },
+    {
+      "index": 260,
+      "time": "29:49",
+      "text": "Progress it’s also the place we were just talking about politics."
+    },
+    {
+      "index": 261,
+      "time": "29:52",
+      "text": "It’s the place where the Trump administration is, I think, to a large degree, giving A.I. investors a lot of what they"
+    },
+    {
+      "index": 262,
+      "time": "30:00",
+      "text": "wanted in terms of both stepping back and doing public private partnerships."
+    },
+    {
+      "index": 263,
+      "time": "30:07",
+      "text": "So it’s a zone of progress and governmental engagement. And you are an investor in A.I."
+    },
+    {
+      "index": 264,
+      "time": "30:15",
+      "text": "What do you think you’re investing in?"
+    },
+    {
+      "index": 265,
+      "time": "30:20",
+      "text": "Well, I don’t know, there’s a lot of layers to this."
+    },
+    {
+      "index": 266,
+      "time": "30:31",
+      "text": "So I do think I know there’s one, one question we can frame is just how big how big a thing do I think AI is."
+    },
+    {
+      "index": 267,
+      "time": "30:42",
+      "text": "And I don’t my stupid answer is it’s somewhere it’s more"
+    },
+    {
+      "index": 268,
+      "time": "30:48",
+      "text": "than a nothing burger and it’s less than the total transformation of our society."
+    },
+    {
+      "index": 269,
+      "time": "30:53",
+      "text": "So my placeholder is that it’s roughly on the scale of the internet in the late 90s, which is I’m not sure it’s enough to really end the stagnation."
+    },
+    {
+      "index": 270,
+      "time": "31:03",
+      "text": "It might be enough to create some great companies."
+    },
+    {
+      "index": 271,
+      "time": "31:06",
+      "text": "And the internet added maybe a few points, percentage points to the GDP, maybe 1 percent to GDP growth every year for 10, 15 years."
+    },
+    {
+      "index": 272,
+      "time": "31:18",
+      "text": "It added some to productivity. And so that’s of roughly my placeholder for I. It’s the only thing we have. It’s a little bit unhealthy that it’s so unbalanced."
+    },
+    {
+      "index": 273,
+      "time": "31:26",
+      "text": "This is the only thing we have. I’d like to have more multi-dimensional progress. I’d like us to be going to Mars. I’d like us to be having cures for dementia."
+    },
+    {
+      "index": 274,
+      "time": "31:33",
+      "text": "If all we have is I will take it. There are risks with it. There are obviously there are dangers with this technology."
+    },
+    {
+      "index": 275,
+      "time": "31:44",
+      "text": "So you’re a skeptic. But then you are a skeptic of what you might call"
+    },
+    {
+      "index": 276,
+      "time": "31:51",
+      "text": "the superintelligence cascade theory, which basically says that if AI succeeds,"
+    },
+    {
+      "index": 277,
+      "time": "31:57",
+      "text": "it gets so smart that it gives us the progress in the world of atoms, that it’s like, all right, we can’t cure dementia."
+    },
+    {
+      "index": 278,
+      "time": "32:06",
+      "text": "We can’t figure out how to build the perfect factory that builds the rockets that go to Mars."
+    },
+    {
+      "index": 279,
+      "time": "32:13",
+      "text": "But I can and and at a certain point, you pass a certain threshold and it gives us"
+    },
+    {
+      "index": 280,
+      "time": "32:19",
+      "text": "not just more digital progress, but 64 other forms of progress."
+    },
+    {
+      "index": 281,
+      "time": "32:24",
+      "text": "It sounds like you don’t believe that, or you think that’s less likely."
+    },
+    {
+      "index": 282,
+      "time": "32:28",
+      "text": "Yeah I somehow don’t know if that’s been really the gating factor."
+    },
+    {
+      "index": 283,
+      "time": "32:37",
+      "text": "What does that mean. The gating factor. It’s probably a Silicon Valley ideology."
+    },
+    {
+      "index": 284,
+      "time": "32:42",
+      "text": "And maybe in a weird way it’s more liberal than a conservative thing."
+    },
+    {
+      "index": 285,
+      "time": "32:46",
+      "text": "But people are really fixated on IQ in Silicon Valley and that it’s all about smart people."
+    },
+    {
+      "index": 286,
+      "time": "32:54",
+      "text": "And if you have more smart people, they will. Do great things."
+    },
+    {
+      "index": 287,
+      "time": "33:00",
+      "text": "And then the economics antique argument is that people actually do worse."
+    },
+    {
+      "index": 288,
+      "time": "33:08",
+      "text": "The smarter they are, the worse they do."
+    },
+    {
+      "index": 289,
+      "time": "33:10",
+      "text": "And, it’s just they don’t know how to apply it or our society doesn’t know what to do with them and they don’t fit in."
+    },
+    {
+      "index": 290,
+      "time": "33:17",
+      "text": "And so that suggests that the gating factor isn’t IQ, but something that’s deeply wrong with our society."
+    },
+    {
+      "index": 291,
+      "time": "33:24",
+      "text": "So is that a limit on intelligence or a problem of the personality types. Well, it’s human superintelligence creates."
+    },
+    {
+      "index": 292,
+      "time": "33:32",
+      "text": "I mean, I’m very sympathetic to the idea."
+    },
+    {
+      "index": 293,
+      "time": "33:34",
+      "text": "And I made this case when I did an episode of this podcast with AI accelerationist that just throwing"
+    },
+    {
+      "index": 294,
+      "time": "33:43",
+      "text": "that certain problems can just be solved if you ramp up intelligence."
+    },
+    {
+      "index": 295,
+      "time": "33:47",
+      "text": "It’s like we ramp up intelligence and boom, Alzheimer’s is solved."
+    },
+    {
+      "index": 296,
+      "time": "33:50",
+      "text": "We ramp up intelligence and the I can, figure out the automation process that builds you a billion robots overnight."
+    },
+    {
+      "index": 297,
+      "time": "33:57",
+      "text": "I’m an intelligent skeptic in the sense I don’t think. Yeah, I think you probably have limits. It’s hard to prove one way."
+    },
+    {
+      "index": 298,
+      "time": "34:06",
+      "text": "It’s always hard to prove these things."
+    },
+    {
+      "index": 299,
+      "time": "34:08",
+      "text": "But I until we have the superintelligence, I share your intuition because I think we’ve had a lot"
+    },
+    {
+      "index": 300,
+      "time": "34:14",
+      "text": "of smart people and things have been stuck for other reasons."
+    },
+    {
+      "index": 301,
+      "time": "34:19",
+      "text": "And so maybe the problems are unsolvable, which is the pessimistic view. Maybe there is no cure for dementia at all. And it’s a deeply unsolvable problem."
+    },
+    {
+      "index": 302,
+      "time": "34:27",
+      "text": "There’s no cure for mortality."
+    },
+    {
+      "index": 303,
+      "time": "34:30",
+      "text": "Maybe it’s an unsolvable problem, or maybe it’s these cultural things."
+    },
+    {
+      "index": 304,
+      "time": "34:34",
+      "text": "So it’s not the individually smart person, but it’s how this fits into our society."
+    },
+    {
+      "index": 305,
+      "time": "34:41",
+      "text": "Do we tolerate heterodox smart people."
+    },
+    {
+      "index": 306,
+      "time": "34:44",
+      "text": "Maybe it’s maybe you need heterodox smart people to crazy experiments and if the AI is just conventionally"
+    },
+    {
+      "index": 307,
+      "time": "34:56",
+      "text": "smart, if we define wokeness, again, wokeness is too ideological, but if you just define it"
+    },
+    {
+      "index": 308,
+      "time": "35:03",
+      "text": "as conformist, maybe that’s not the kind of smartness that’s going to make a difference."
+    },
+    {
+      "index": 309,
+      "time": "35:09",
+      "text": "So do you fear, then, a plausible future where AI, in a way becomes itself stagnation,"
+    },
+    {
+      "index": 310,
+      "time": "35:17",
+      "text": "that it’s like highly intelligent, creative in a conformist way. It’s like the Netflix algorithm."
+    },
+    {
+      "index": 311,
+      "time": "35:24",
+      "text": "It makes infinite O.K movies that people watch. It generates infinite O.K IDs."
+    },
+    {
+      "index": 312,
+      "time": "35:30",
+      "text": "It puts a bunch of people out of work and makes them obsolete. But it doesn’t. It like deepens stagnation in some way. Is that a fear."
+    },
+    {
+      "index": 313,
+      "time": "35:39",
+      "text": "It’s like people just outsource. It’s quite possible that that’s certainly a risk."
+    },
+    {
+      "index": 314,
+      "time": "35:48",
+      "text": "But I guess where I end up is I still think we should be trying."
+    },
+    {
+      "index": 315,
+      "time": "35:56",
+      "text": "And that the alternative is just total stagnation."
+    },
+    {
+      "index": 316,
+      "time": "36:00",
+      "text": "So yeah, there’s all sorts of interesting things going to happen with maybe drones in a military context are combined with AI and O.K, this is kind of scary or dangerous or dystopian or it’s going to change things."
+    },
+    {
+      "index": 317,
+      "time": "36:12",
+      "text": "But if you don’t have AI, Wow, there’s just nothing going on."
+    },
+    {
+      "index": 318,
+      "time": "36:19",
+      "text": "And I don’t this is there’s a version of this discussion on the internet where did the internet lead to more conformity and more wokeness."
+    },
+    {
+      "index": 319,
+      "time": "36:30",
+      "text": "And yeah, there are all sorts of ways where it didn’t lead to quite the cornucopian diverse explosion of ideas that libertarians fantasized about in 1999."
+    },
+    {
+      "index": 320,
+      "time": "36:42",
+      "text": "But counterfactually, I would argue that it was still better than the alternative, that if we hadn’t had the internet, maybe it would have been worse."
+    },
+    {
+      "index": 321,
+      "time": "36:52",
+      "text": "I bet it’s better than the alternative. And the alternative is nothing at all. Because the."
+    },
+    {
+      "index": 322,
+      "time": "36:56",
+      "text": "Look here’s one place where the stagnation arguments are still reinforced."
+    },
+    {
+      "index": 323,
+      "time": "37:01",
+      "text": "The fact that we’re only talking about I feel, is always an implicit acknowledgment that."
+    },
+    {
+      "index": 324,
+      "time": "37:08",
+      "text": "But for we are like in almost total stagnation."
+    },
+    {
+      "index": 325,
+      "time": "37:14",
+      "text": "But the world of A.I. is clearly filled with people who"
+    },
+    {
+      "index": 326,
+      "time": "37:19",
+      "text": "at the very least seem to have a more utopian, transformative, whatever word you want to call it view of the technology than you’re expressing here."
+    },
+    {
+      "index": 327,
+      "time": "37:30",
+      "text": "And you were mentioned earlier, the idea that the modern world used to promise radical life extension and doesn’t anymore."
+    },
+    {
+      "index": 328,
+      "time": "37:38",
+      "text": "It seems very clear to me that a number of people deeply involved in artificial intelligence see it as a kind of mechanism for transhumanism,"
+    },
+    {
+      "index": 329,
+      "time": "37:46",
+      "text": "for transcendence of our mortal flesh, and either some kind of creation of a successor species or some kind of merger of mind and machine."
+    },
+    {
+      "index": 330,
+      "time": "37:57",
+      "text": "And do you think that’s just all kind of irrelevant fantasy, or do you think it’s just hype."
+    },
+    {
+      "index": 331,
+      "time": "38:06",
+      "text": "Do you think people are trying to raise money by pretending that we’re going to build a machine. God right. Is it hype."
+    },
+    {
+      "index": 332,
+      "time": "38:14",
+      "text": "Is it delusion. Is it something you worry about. I think you would. You would prefer the human race to endure. You’re hesitating."
+    },
+    {
+      "index": 333,
+      "time": "38:23",
+      "text": "Well, I Yes, I would. This is a long hesitation."
+    },
+    {
+      "index": 334,
+      "time": "38:31",
+      "text": "There’s a long hesitation. There’s so many questions. And should the human race survive."
+    },
+    {
+      "index": 335,
+      "time": "38:38",
+      "text": "Yes O.K. But I also would."
+    },
+    {
+      "index": 336,
+      "time": "38:44",
+      "text": "I also would like us to radically solve these problems. And so it’s always I don’t know."
+    },
+    {
+      "index": 337,
+      "time": "38:54",
+      "text": "Yeah transhumanism is this the ideal was this radical transformation where"
+    },
+    {
+      "index": 338,
+      "time": "39:01",
+      "text": "your human natural body gets transformed into an immortal body."
+    },
+    {
+      "index": 339,
+      "time": "39:07",
+      "text": "And there’s a critique of let’s say, the trans people in the sexual context or I don’t"
+    },
+    {
+      "index": 340,
+      "time": "39:14",
+      "text": "transvestite is someone who changes their clothes and cross-dresses, and a transsexual is someone where you change your I don’t penis into a vagina."
+    },
+    {
+      "index": 341,
+      "time": "39:24",
+      "text": "And we can then debate how well those surgeries work, but we want more transformation than that. It’s the critique is not that it’s weird and unnatural."
+    },
+    {
+      "index": 342,
+      "time": "39:33",
+      "text": "Man, it’s so pathetically little."
+    },
+    {
+      "index": 343,
+      "time": "39:35",
+      "text": "And we want more than cross-dressing or changing your sex organs."
+    },
+    {
+      "index": 344,
+      "time": "39:39",
+      "text": "We want you to be able to change your heart and change your mind and change your whole body and then orthodox Christianity."
+    },
+    {
+      "index": 345,
+      "time": "39:48",
+      "text": "By the way, the critique orthodox Christianity has of these things don’t go far enough like that. Transhumanism is just changing your body."
+    },
+    {
+      "index": 346,
+      "time": "39:57",
+      "text": "But you also need to transform your soul, and you need to transform your whole self. And so. But the other one."
+    },
+    {
+      "index": 347,
+      "time": "40:04",
+      "text": "Wait wait wait, sorry, I generally agree with your what I think is your belief that religion should be a friend to science and ideas of scientific progress."
+    },
+    {
+      "index": 348,
+      "time": "40:17",
+      "text": "I think any idea of divine Providence has to encompass the fact that we have progressed and achieved and done things that would have been unimaginable to our ancestors."
+    },
+    {
+      "index": 349,
+      "time": "40:29",
+      "text": "But it still also seems like, Yeah, the promise of Christianity in the end is you get"
+    },
+    {
+      "index": 350,
+      "time": "40:35",
+      "text": "the perfected body and the perfected soul through God’s grace."
+    },
+    {
+      "index": 351,
+      "time": "40:39",
+      "text": "And the person who tries to do it on their own with a bunch of machines is likely to end up as a dystopian character."
+    },
+    {
+      "index": 352,
+      "time": "40:47",
+      "text": "Well, it’s. Let’s articulate this."
+    },
+    {
+      "index": 353,
+      "time": "40:54",
+      "text": "And you can have a heretical form of Christianity. That says something else. I don’t know."
+    },
+    {
+      "index": 354,
+      "time": "41:01",
+      "text": "I think the word nature does not occur once in the Old Testament."
+    },
+    {
+      "index": 355,
+      "time": "41:05",
+      "text": "And so if you and there is a word"
+    },
+    {
+      "index": 356,
+      "time": "41:12",
+      "text": "in which a sense in which the way I understand, the judeo-christian inspiration is it is about transcending nature."
+    },
+    {
+      "index": 357,
+      "time": "41:24",
+      "text": "It is about overcoming things."
+    },
+    {
+      "index": 358,
+      "time": "41:25",
+      "text": "And the closest thing you can say to nature is that people are fallen and that that’s the natural thing in a Christian sense, is that you’re messed up."
+    },
+    {
+      "index": 359,
+      "time": "41:37",
+      "text": "And that’s true. But there’s some ways that with God’s help are supposed to transcend that and overcome that."
+    },
+    {
+      "index": 360,
+      "time": "41:48",
+      "text": "But the people, if you just present say you’re accepted, present company accepted."
+    },
+    {
+      "index": 361,
+      "time": "41:53",
+      "text": "Most of the people working to build the hypothetical machine."
+    },
+    {
+      "index": 362,
+      "time": "41:57",
+      "text": "God don’t think that they’re cooperating with Yahweh, Jehovah, the Lord of hosts."
+    },
+    {
+      "index": 363,
+      "time": "42:04",
+      "text": "They think they think that they’re building immortality on their own. Yeah, right. We’re jumping around a lot. A lot of things."
+    },
+    {
+      "index": 364,
+      "time": "42:11",
+      "text": "So again the critique I was saying is they’re not ambitious enough."
+    },
+    {
+      "index": 365,
+      "time": "42:15",
+      "text": "From a Christian point of view, these people are not ambitious enough. Now then we get into this question. Well, are they not. But they’re not morally and spiritually ambitious enough."
+    },
+    {
+      "index": 366,
+      "time": "42:25",
+      "text": "And are they."
+    },
+    {
+      "index": 367,
+      "time": "42:26",
+      "text": "And then are they are they still physically ambitious enough. And are they are they even still really transhumanists?"
+    },
+    {
+      "index": 368,
+      "time": "42:34",
+      "text": "And this is where O.K. Man, the cryonics thing that seems like a retro thing from 1999."
+    },
+    {
+      "index": 369,
+      "time": "42:42",
+      "text": "There isn’t that much of that going on. So they’re not transhumanists on a physical body."
+    },
+    {
+      "index": 370,
+      "time": "42:45",
+      "text": "And then, O.K, well, maybe it’s not about cryonics, maybe it’s about uploading. O.K, well, it’s not quite. I’d rather have my body."
+    },
+    {
+      "index": 371,
+      "time": "42:52",
+      "text": "I don’t want just a computer program that simulates me. So that uploading seems like a step down from cryonics, but."
+    },
+    {
+      "index": 372,
+      "time": "42:59",
+      "text": "But then even that’s it’s part of the conversation. And this is where it gets very hard to score."
+    },
+    {
+      "index": 373,
+      "time": "43:07",
+      "text": "And I don’t want to say they’re all making it up and it’s all fake, but I don’t think you think some of it’s fake."
+    },
+    {
+      "index": 374,
+      "time": "43:14",
+      "text": "I don’t think it’s fake implies people are lying. But I want to say it’s not the center of gravity."
+    },
+    {
+      "index": 375,
+      "time": "43:21",
+      "text": "Yeah and so there is. Yeah, there is a cornucopian language. There’s an optimistic language."
+    },
+    {
+      "index": 376,
+      "time": "43:28",
+      "text": "A conversation I had with Elon a few weeks ago about this was, he said, we’re going to have a billion humanoid robots in the US in 10 years."
+    },
+    {
+      "index": 377,
+      "time": "43:39",
+      "text": "And I said, well, if that’s true, you don’t need to worry about the budget deficits because we’re going to have so much growth. The growth will take care of this."
+    },
+    {
+      "index": 378,
+      "time": "43:47",
+      "text": "And then. Well, he’s still worried about the budget deficits."
+    },
+    {
+      "index": 379,
+      "time": "43:50",
+      "text": "And then this doesn’t prove that he doesn’t believe in the billion robots."
+    },
+    {
+      "index": 380,
+      "time": "43:54",
+      "text": "But it suggests that maybe he hasn’t thought it through or that he doesn’t think it’s going to be as transformative economically or that there are big error bars around it."
+    },
+    {
+      "index": 381,
+      "time": "44:05",
+      "text": "But yeah, there’s some way in which these things are not quite thought through."
+    },
+    {
+      "index": 382,
+      "time": "44:10",
+      "text": "If I had to give a critique of Silicon Valley, it’s always bad at what the meaning of tech is"
+    },
+    {
+      "index": 383,
+      "time": "44:17",
+      "text": "and the conversations, they tend to go into this microscopic thing where it’s O.K, it’s like, what are the IQ, Helo scores of the AI."
+    },
+    {
+      "index": 384,
+      "time": "44:28",
+      "text": "And exactly how do you define AGI. And we get into all these endless technical debates."
+    },
+    {
+      "index": 385,
+      "time": "44:34",
+      "text": "And there are a lot of questions that are at an intermediate level of meaning that seem to me to be very important, which is like, what does it mean for the budget deficit."
+    },
+    {
+      "index": 386,
+      "time": "44:44",
+      "text": "What does it mean for the economy. What does it mean for geopolitics."
+    },
+    {
+      "index": 387,
+      "time": "44:48",
+      "text": "One of the conversations, we had recently was and I had was, does it change the calculus"
+    },
+    {
+      "index": 388,
+      "time": "44:58",
+      "text": "for China invading Taiwan, where we have an accelerating AI revolution in the military. Is China falling behind."
+    },
+    {
+      "index": 389,
+      "time": "45:07",
+      "text": "And will this and maybe on the optimistic side, it deters China because they’ve effectively lost."
+    },
+    {
+      "index": 390,
+      "time": "45:15",
+      "text": "And on the pessimistic side it accelerates them because they know it’s now or never. If they don’t grab Taiwan now they will fall behind."
+    },
+    {
+      "index": 391,
+      "time": "45:23",
+      "text": "And either way, this is a pretty important thing. It’s not thought through. We don’t think about what AI means for geopolitics."
+    },
+    {
+      "index": 392,
+      "time": "45:30",
+      "text": "We don’t think about what it means for the macro economy."
+    },
+    {
+      "index": 393,
+      "time": "45:34",
+      "text": "And those are the kinds of questions I’d want us to push more."
+    },
+    {
+      "index": 394,
+      "time": "45:37",
+      "text": "There’s also a very macroscopic question that you’re interested in that, will pull on the religion thread a little bit here."
+    },
+    {
+      "index": 395,
+      "time": "45:46",
+      "text": "You have been giving talks recently about the concept of the Antichrist, which is a Christian concept, an apocalyptic concept."
+    },
+    {
+      "index": 396,
+      "time": "45:57",
+      "text": "What does that mean to you. What is the antichrist? How much time do we have. We’ve got as long. As much time as you have to talk about the Antichrist."
+    },
+    {
+      "index": 397,
+      "time": "46:07",
+      "text": "All right, well, I have A.I. could talk about it, but we’re near time."
+    },
+    {
+      "index": 398,
+      "time": "46:10",
+      "text": "I mean, but no, I think there’s always a question,"
+    },
+    {
+      "index": 399,
+      "time": "46:18",
+      "text": "how do we articulate some of these existential risks, some of the challenges we have."
+    },
+    {
+      "index": 400,
+      "time": "46:25",
+      "text": "And they’re all framed in this runaway dystopian science text. There’s a risk of nuclear war."
+    },
+    {
+      "index": 401,
+      "time": "46:33",
+      "text": "There’s a risk of environmental disaster. Maybe something specific like climate change."
+    },
+    {
+      "index": 402,
+      "time": "46:37",
+      "text": "Although there are lots of other ones we could come up with. There’s a risk of I don’t know, bioweapons. You have all the different sci-fi scenarios."
+    },
+    {
+      "index": 403,
+      "time": "46:45",
+      "text": "Obviously, there are certain types of risks with A.I."
+    },
+    {
+      "index": 404,
+      "time": "46:48",
+      "text": "But I always think that if we’re going to have this frame of talking about existential risks, perhaps we should also talk about the risk of another type"
+    },
+    {
+      "index": 405,
+      "time": "46:58",
+      "text": "of a bad singularity, which I would describe as the one world totalitarian state because I would say"
+    },
+    {
+      "index": 406,
+      "time": "47:05",
+      "text": "the political solution, the default political solution"
+    },
+    {
+      "index": 407,
+      "time": "47:11",
+      "text": "people have for all these existential risks is one world governance."
+    },
+    {
+      "index": 408,
+      "time": "47:18",
+      "text": "What do you do about nuclear weapons. We have a United Nations with real teeth that controls them."
+    },
+    {
+      "index": 409,
+      "time": "47:26",
+      "text": "And it’s they’re controlled by an international political order."
+    },
+    {
+      "index": 410,
+      "time": "47:31",
+      "text": "And then something like this is also, what do we do about A.I. and we need global compute governance."
+    },
+    {
+      "index": 411,
+      "time": "47:41",
+      "text": "We need a one world government to control all the computers, log every single keystroke to make sure people don’t program a dangerous A.I."
+    },
+    {
+      "index": 412,
+      "time": "47:51",
+      "text": "And I’ve been wondering whether that’s going from the frying pan into the fire."
+    },
+    {
+      "index": 413,
+      "time": "47:57",
+      "text": "And so the atheist philosophical framing is one world or none."
+    },
+    {
+      "index": 414,
+      "time": "48:03",
+      "text": "That was a short film that was put out by the Federation of American Scientists in the late 40s, starts with a nuclear bomb blowing up the world."
+    },
+    {
+      "index": 415,
+      "time": "48:11",
+      "text": "And obviously you need a one world government to stop it, one world or none."
+    },
+    {
+      "index": 416,
+      "time": "48:16",
+      "text": "And the Christian framing, which in some ways is the same question, is Antichrist or armageddon?"
+    },
+    {
+      "index": 417,
+      "time": "48:24",
+      "text": "You have the one world state of the Antichrist, or we’re sleepwalking towards Armageddon. One world or none. Anti-christ or Armageddon."
+    },
+    {
+      "index": 418,
+      "time": "48:33",
+      "text": "On one level are the same."
+    },
+    {
+      "index": 419,
+      "time": "48:35",
+      "text": "Question now, I have a lot of thoughts on this topic, but one question is and this was"
+    },
+    {
+      "index": 420,
+      "time": "48:44",
+      "text": "a plot hole in all these Antichrist books people wrote, how does the Antichrist take over the world."
+    },
+    {
+      "index": 421,
+      "time": "48:51",
+      "text": "He gives these demonic, hypnotic speeches and people just fall for it. And so it’s this plot hole. It’s this demonic."
+    },
+    {
+      "index": 422,
+      "time": "48:59",
+      "text": "It’s totally it’s implausible. It’s a very implausible plot hole. But I think we have an answer to this plot hole."
+    },
+    {
+      "index": 423,
+      "time": "49:05",
+      "text": "The way the Antichrist would take over the world is you talk about Armageddon non-stop, you talk about existential risk non-stop."
+    },
+    {
+      "index": 424,
+      "time": "49:13",
+      "text": "And this is what you need to regulate."
+    },
+    {
+      "index": 425,
+      "time": "49:16",
+      "text": "It’s the opposite of the picture of baconian science from the 17, 18th century, where the Antichrist is like"
+    },
+    {
+      "index": 426,
+      "time": "49:24",
+      "text": "some evil tech genius, evil scientist who invents this machine to take over the world. People are way too scared for that."
+    },
+    {
+      "index": 427,
+      "time": "49:33",
+      "text": "In our world, the thing that has political resonance is the opposite. It is. It is."
+    },
+    {
+      "index": 428,
+      "time": "49:39",
+      "text": "The thing that has political resonance is we need to stop science. We need to just say stop to this. And this is where Yeah, I don’t know."
+    },
+    {
+      "index": 429,
+      "time": "49:47",
+      "text": "In the 17th century, I can imagine a Doctor Strangelove Edward Teller type person taking over the world."
+    },
+    {
+      "index": 430,
+      "time": "49:55",
+      "text": "In our world, it’s far more likely to be Greta Thunberg."
+    },
+    {
+      "index": 431,
+      "time": "49:59",
+      "text": "O.K, I want to suggest a middle ground between those two options."
+    },
+    {
+      "index": 432,
+      "time": "50:02",
+      "text": "It used to be that the reasonable fear of the Antichrist was a kind of Wizard of technology, and now the reasonable fear is someone"
+    },
+    {
+      "index": 433,
+      "time": "50:12",
+      "text": "who promises to control technology, make it safe, and Usher in what, from your point of view, would be a kind of universal stagnation."
+    },
+    {
+      "index": 434,
+      "time": "50:20",
+      "text": "Well, it’s more that’s more my description of how it would happen."
+    },
+    {
+      "index": 435,
+      "time": "50:25",
+      "text": "So I think people still have a fear of a 17th century anti-christ. We’re still scared of Doctor Strangelove, right."
+    },
+    {
+      "index": 436,
+      "time": "50:32",
+      "text": "But you’re saying you’re saying the real Antichrist would play on that fear and say, you must come with me to avoid Skynet, to avoid the Terminator, to avoid nuclear armageddon?"
+    },
+    {
+      "index": 437,
+      "time": "50:42",
+      "text": "Yes And I guess my view would be looking at the world right now, that you would need a certain kind"
+    },
+    {
+      "index": 438,
+      "time": "50:49",
+      "text": "of novel technological progress to make that fear concrete."
+    },
+    {
+      "index": 439,
+      "time": "50:56",
+      "text": "So I can buy that the world could turn to someone who promised peace and regulation."
+    },
+    {
+      "index": 440,
+      "time": "51:03",
+      "text": "If the world became convinced that I was about to destroy everybody."
+    },
+    {
+      "index": 441,
+      "time": "51:08",
+      "text": "But I think to get to that point, you need one of the accelerationist apocalyptic"
+    },
+    {
+      "index": 442,
+      "time": "51:14",
+      "text": "scenarios to start to play out to get your peace and safety anti-christ, you need more technological progress."
+    },
+    {
+      "index": 443,
+      "time": "51:22",
+      "text": "Like one of the key failures of totalitarianism in the 20th century was it had a problem of knowledge. It couldn’t know what was going on."
+    },
+    {
+      "index": 444,
+      "time": "51:30",
+      "text": "All over in the world."
+    },
+    {
+      "index": 445,
+      "time": "51:31",
+      "text": "So you need the A.I. or whatever else to be capable of helping the peace and safety totalitarian rule."
+    },
+    {
+      "index": 446,
+      "time": "51:40",
+      "text": "So don’t you think you need essentially need your worst case scenario to involve some burst of progress that is then"
+    },
+    {
+      "index": 447,
+      "time": "51:51",
+      "text": "tamed and used to impose stagnant totalitarianism. You can’t just get there from where we are right now."
+    },
+    {
+      "index": 448,
+      "time": "51:59",
+      "text": "Well, it can Greta Thunberg’s on a boat in the Mediterranean. Protesting Israel the."
+    },
+    {
+      "index": 449,
+      "time": "52:07",
+      "text": "I just don’t see the promise of safety from A.I., safety from tech safety, even safety from climate change right now as a powerful universal rallying cry."
+    },
+    {
+      "index": 450,
+      "time": "52:20",
+      "text": "Absent accelerating change and real fear of total catastrophe."
+    },
+    {
+      "index": 451,
+      "time": "52:26",
+      "text": "I mean, these things are so hard to score, but I think environmentalism is pretty powerful."
+    },
+    {
+      "index": 452,
+      "time": "52:34",
+      "text": "I don’t know if it’s I don’t know if it’s absolutely powerful enough to create a one world totalitarian state. But man, it is."
+    },
+    {
+      "index": 453,
+      "time": "52:42",
+      "text": "I think it is not. It is in its current form. It is."
+    },
+    {
+      "index": 454,
+      "time": "52:45",
+      "text": "I want to say it’s the only thing people still believe in Europe."
+    },
+    {
+      "index": 455,
+      "time": "52:48",
+      "text": "They believe in the green thing more than Islamic Sharia law or more than in the Chinese Communist totalitarian takeover."
+    },
+    {
+      "index": 456,
+      "time": "52:59",
+      "text": "And the future is an idea of a future that looks different from the present."
+    },
+    {
+      "index": 457,
+      "time": "53:02",
+      "text": "The only three on offer in Europe are green, Sharia and the totalitarian Communist state."
+    },
+    {
+      "index": 458,
+      "time": "53:11",
+      "text": "And the green one is by far the strongest and in a declining, decaying Europe."
+    },
+    {
+      "index": 459,
+      "time": "53:18",
+      "text": "But it’s not a dominant player in the world. It’s always in a context."
+    },
+    {
+      "index": 460,
+      "time": "53:21",
+      "text": "And then, I don’t we had this really complicated history with the way nuclear technology worked."
+    },
+    {
+      "index": 461,
+      "time": "53:30",
+      "text": "And we O.K. We didn’t Yeah. We didn’t really get to a totalitarian one world state."
+    },
+    {
+      "index": 462,
+      "time": "53:37",
+      "text": "But by the 1970s, one account of the stagnation is that the runaway progress of technology had gotten very"
+    },
+    {
+      "index": 463,
+      "time": "53:46",
+      "text": "scary and that baconian science, it ended at Alamos. And then it was O.K. It ended there."
+    },
+    {
+      "index": 464,
+      "time": "53:54",
+      "text": "And we didn’t want to have any more. And, when Charles Manson took LSD in the late 60s"
+    },
+    {
+      "index": 465,
+      "time": "54:03",
+      "text": "and started murdering people, what he saw on LSD, what he learned was that you could be like Dostoevsky, an anti-hero in Dostoevsky, and everything was permitted."
+    },
+    {
+      "index": 466,
+      "time": "54:13",
+      "text": "And of course, not everyone became Charles Manson, but Charles Manson."
+    },
+    {
+      "index": 467,
+      "time": "54:17",
+      "text": "But crucially of the history, everyone became as deranged as Charles Manson."
+    },
+    {
+      "index": 468,
+      "time": "54:21",
+      "text": "But Charles Manson did not become the Antichrist and take over the world. I’m just. I’m just. We’re ending. We’re ending in the apocalyptic. No, but you’re my telling of the."
+    },
+    {
+      "index": 469,
+      "time": "54:30",
+      "text": "My telling of the history of the 1970s is the hippies did win and they. But we landed."
+    },
+    {
+      "index": 470,
+      "time": "54:37",
+      "text": "We landed on the moon in July of 1969. Woodstock started three weeks later."
+    },
+    {
+      "index": 471,
+      "time": "54:43",
+      "text": "And with the benefit of hindsight, that’s when progress stopped and the hippies won. And yeah, it was not literally Charles Manson."
+    },
+    {
+      "index": 472,
+      "time": "54:49",
+      "text": "But you’re just I want to stay with the Antichrist just to end."
+    },
+    {
+      "index": 473,
+      "time": "54:53",
+      "text": "Because and you’re retreating, you’re saying, O.K environmentalism is already pro stagnation and so on."
+    },
+    {
+      "index": 474,
+      "time": "55:00",
+      "text": "O.K, let’s agree with all that."
+    },
+    {
+      "index": 475,
+      "time": "55:03",
+      "text": "I’m just saying we’re not living under we’re not living under the Antichrist right now. We’re just stagnant."
+    },
+    {
+      "index": 476,
+      "time": "55:09",
+      "text": "And you’re positing that something worse could be on the horizon. That would make stagnation permanent. That would be driven by fear."
+    },
+    {
+      "index": 477,
+      "time": "55:17",
+      "text": "And I’m suggesting that for that to happen, there would have to be some burst of technological"
+    },
+    {
+      "index": 478,
+      "time": "55:24",
+      "text": "progress that was akin to Alamos that people are afraid of."
+    },
+    {
+      "index": 479,
+      "time": "55:29",
+      "text": "And I guess this is my very specific question for you, right. Is that, well, you are you’re an investor in A.I."
+    },
+    {
+      "index": 480,
+      "time": "55:37",
+      "text": "You’re deeply invested in Palantir, in military technology and technologies, of surveillance and technologies of warfare and so on."
+    },
+    {
+      "index": 481,
+      "time": "55:46",
+      "text": "And it just seems to me that when you tell me a story about the Antichrist coming to power"
+    },
+    {
+      "index": 482,
+      "time": "55:54",
+      "text": "and using the fear of technological change to impose order on the world, I feel like that Antichrist would maybe be using the tools that you were, that you were building."
+    },
+    {
+      "index": 483,
+      "time": "56:07",
+      "text": "Wouldn’t the Antichrist be like, great we’re not going to have any more technological progress."
+    },
+    {
+      "index": 484,
+      "time": "56:12",
+      "text": "But I really like what Palantir has done so far right. I mean, isn’t that a concern."
+    },
+    {
+      "index": 485,
+      "time": "56:18",
+      "text": "Wouldn’t that be the irony of history would be that the man publicly worrying about the Antichrist accidentally hastens his or her arrival."
+    },
+    {
+      "index": 486,
+      "time": "56:31",
+      "text": "There look, there are all these different scenarios. I obviously don’t think that that’s what I’m doing."
+    },
+    {
+      "index": 487,
+      "time": "56:38",
+      "text": "I mean, to be clear, I don’t think that’s I don’t think that’s what you’re doing either."
+    },
+    {
+      "index": 488,
+      "time": "56:42",
+      "text": "I’m just interested in how you get to a world willing to submit to permanent authoritarian rule."
+    },
+    {
+      "index": 489,
+      "time": "56:49",
+      "text": "Well, but again, there are these different gradations of this we can describe."
+    },
+    {
+      "index": 490,
+      "time": "56:58",
+      "text": "But is this so preposterous, what I’ve just told you,"
+    },
+    {
+      "index": 491,
+      "time": "57:04",
+      "text": "as a broad account of the stagnation that the entire world has submitted for 50 years to peace and safety."
+    },
+    {
+      "index": 492,
+      "time": "57:14",
+      "text": "This is a first Thessalonians 5’ 3. The slogan of the anti-christ is peace and safety. And we’ve submitted to."
+    },
+    {
+      "index": 493,
+      "time": "57:22",
+      "text": "The FDA regulates not just drugs in the US, but facto in the whole world. Because the rest of the world defers to the FDA."
+    },
+    {
+      "index": 494,
+      "time": "57:31",
+      "text": "The Nuclear Regulatory commission effectively regulates nuclear power plants all over the world."
+    },
+    {
+      "index": 495,
+      "time": "57:36",
+      "text": "People you can’t design a modular nuclear reactor and just build it in Argentina. They won’t trust the Argentinian regulators."
+    },
+    {
+      "index": 496,
+      "time": "57:46",
+      "text": "They’re going to defer to the US."
+    },
+    {
+      "index": 497,
+      "time": "57:48",
+      "text": "And so it is at least it’s at least a question about why we’ve had 50 years of stagnation. And one answer is we ran out of ideas."
+    },
+    {
+      "index": 498,
+      "time": "57:57",
+      "text": "The other answer is that something happened culturally where it wasn’t allowed."
+    },
+    {
+      "index": 499,
+      "time": "58:02",
+      "text": "And then the cultural answer can be a bottom up answer, that it was just some transformation of humanity"
+    },
+    {
+      "index": 500,
+      "time": "58:09",
+      "text": "into the more docile kind of a species, or it can be at least partially top down"
+    },
+    {
+      "index": 501,
+      "time": "58:18",
+      "text": "that there is this machinery of government that got changed into this stagnation thing."
+    },
+    {
+      "index": 502,
+      "time": "58:26",
+      "text": "I think something like this nuclear power was supposed to be the power of the 21st century."
+    },
+    {
+      "index": 503,
+      "time": "58:32",
+      "text": "And it somehow has gotten off, ramped all over the world on a worldwide basis."
+    },
+    {
+      "index": 504,
+      "time": "58:39",
+      "text": "So in a sense, we’re already living under a moderate rule of the Antichrist in that telling, what do you think God is in control of history."
+    },
+    {
+      "index": 505,
+      "time": "58:50",
+      "text": "I mean, this is again A.I. think there’s always room for human freedom and human choice."
+    },
+    {
+      "index": 506,
+      "time": "59:05",
+      "text": "These things are or at least where we are today."
+    },
+    {
+      "index": 507,
+      "time": "59:10",
+      "text": "These things are they’re not absolutely predetermined one way or another."
+    },
+    {
+      "index": 508,
+      "time": "59:18",
+      "text": "But God wouldn’t leave us forever under the rule of a mild, moderate Antichrist, right."
+    },
+    {
+      "index": 509,
+      "time": "59:29",
+      "text": "That can’t be how the story ends, right."
+    },
+    {
+      "index": 510,
+      "time": "59:31",
+      "text": "It’s attributing too much causation to God is always a problem."
+    },
+    {
+      "index": 511,
+      "time": "59:39",
+      "text": "I know there are different Bible verses I can give you, but I’ll give you John 1525 where Christ says,"
+    },
+    {
+      "index": 512,
+      "time": "59:46",
+      "text": "they hated me without cause and so as all these people that are persecuting Christ have no reason,"
+    },
+    {
+      "index": 513,
+      "time": "59:55",
+      "text": "no cause for why they’re persecuting Christ, and if we interpret this as a ultimate causation verse,"
+    },
+    {
+      "index": 514,
+      "time": "1:00:03",
+      "text": "they want to say, I’m persecuting because God caused me to do this. God is causing everything. And the Christian view is anti-calvinist."
+    },
+    {
+      "index": 515,
+      "time": "1:00:12",
+      "text": "God is not behind history. God is not causing everything. If you say God is causing everything, but God is. But wait. But God is."
+    },
+    {
+      "index": 516,
+      "time": "1:00:19",
+      "text": "You’re scapegoating God, but God is your scapegoat."
+    },
+    {
+      "index": 517,
+      "time": "1:00:22",
+      "text": "But God is behind Jesus Christ entering history because God was not going to leave us in a stagnation as decadent Roman Empire, right."
+    },
+    {
+      "index": 518,
+      "time": "1:00:31",
+      "text": "Well, so at some point, at some point, no, no, at some point God is going to step in. I am not, I am not, I am not that Calvinist."
+    },
+    {
+      "index": 519,
+      "time": "1:00:39",
+      "text": "And that’s not Calvinism, though. That’s just Christianity."
+    },
+    {
+      "index": 520,
+      "time": "1:00:43",
+      "text": "God God will not leave us eternally staring into screens and being lectured by Greta Thunberg, right."
+    },
+    {
+      "index": 521,
+      "time": "1:00:50",
+      "text": "He will not abandon us to that fate. It is. It is."
+    },
+    {
+      "index": 522,
+      "time": "1:00:57",
+      "text": "There is a great, I don’t know, for better and for worse."
+    },
+    {
+      "index": 523,
+      "time": "1:01:01",
+      "text": "I think there’s a great deal of scope for human action, for human freedom."
+    },
+    {
+      "index": 524,
+      "time": "1:01:08",
+      "text": "If I thought these things were deterministic, you might as well maybe just accept it."
+    },
+    {
+      "index": 525,
+      "time": "1:01:15",
+      "text": "The lines are coming."
+    },
+    {
+      "index": 526,
+      "time": "1:01:17",
+      "text": "You should just have some yoga and prayerful meditation and wait while the lines eat you up. And I don’t think that’s what you’re supposed to do."
+    },
+    {
+      "index": 527,
+      "time": "1:01:24",
+      "text": "It’s no, I agree with that."
+    },
+    {
+      "index": 528,
+      "time": "1:01:27",
+      "text": "And I think on that note, I’m just trying to be hopeful and suggesting that in trying to resist the Antichrist using your human freedom, you should have hope that you’ll succeed."
+    },
+    {
+      "index": 529,
+      "time": "1:01:39",
+      "text": "We can agree on that. Good Peter Thiel, thank you for joining me. Thank you."
+    }
+  ],
+  "marks": [
+    {
+      "title": "Tesis del estancamiento",
+      "spans": [
+        {
+          "index": 15,
+          "start": 5,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "title": "Crecimiento y clase media",
+      "spans": [
+        {
+          "index": 71,
+          "start": 39,
+          "end": 96
+        }
+      ]
+    },
+    {
+      "title": "Alzheimer: cero progreso",
+      "spans": [
+        {
+          "index": 110,
+          "start": 61,
+          "end": 103
+        }
+      ]
+    },
+    {
+      "title": "Riesgo en investigación médica",
+      "spans": [
+        {
+          "index": 114,
+          "start": 99,
+          "end": 137
+        }
+      ]
+    },
+    {
+      "title": "Marte como proyecto político",
+      "spans": [
+        {
+          "index": 240,
+          "start": 92,
+          "end": 134
+        }
+      ]
+    },
+    {
+      "title": "Impacto económico de la IA",
+      "spans": [
+        {
+          "index": 269,
+          "start": 31,
+          "end": 83
+        }
+      ]
+    },
+    {
+      "title": "Inteligencia y progreso material",
+      "spans": [
+        {
+          "index": 300,
+          "start": 3,
+          "end": 60
+        }
+      ]
+    },
+    {
+      "title": "Gobernanza de la IA y Anticristo",
+      "spans": [
+        {
+          "index": 411,
+          "start": 10,
+          "end": 59
+        }
+      ]
+    },
+    {
+      "title": "One World or None",
+      "spans": [
+        {
+          "index": 415,
+          "start": 25,
+          "end": 75
+        }
+      ]
+    },
+    {
+      "title": "Objeción sobre Palantir",
+      "spans": [
+        {
+          "index": 480,
+          "start": 63,
+          "end": 120
+        }
+      ]
+    }
+  ]
+}
