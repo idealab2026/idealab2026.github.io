@@ -18,6 +18,7 @@ assert(fs.existsSync("dist/la-telarana/source-infographics.js"),"Falta registro 
 assert(fs.existsSync("dist/la-telarana/source-analysis-links.js"),"Falta el enlace al análisis privado autorizado");
 assert(fs.readFileSync("dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png").equals(fs.readFileSync("la-telarana/infografias/f94-obama-ia-confianza-democratica.png")),"Infografía F94 ausente o alterada");
 assert(fs.readFileSync("dist/la-telarana/infografias/f95-palantir-promesa-prueba.svg").equals(fs.readFileSync("la-telarana/infografias/f95-palantir-promesa-prueba.svg")),"Infografía F95 ausente o alterada");
+assert(fs.readFileSync("dist/la-telarana/infografias/f96-progreso-ia-poder.svg").equals(fs.readFileSync("la-telarana/infografias/f96-progreso-ia-poder.svg")),"Infografía F96 ausente o alterada");
 const newScript="dist/la-telarana/redes-politicas-verificadas-20261120.js";
 const text=fs.readFileSync(newScript,"utf8");
 assert(text.includes("David Hatchwell Altaras")&&text.includes("IDEA_TELARANA_REDES_POLITICAS_VERIFICADAS"),"No se empaquetaron las nuevas conexiones verificadas");

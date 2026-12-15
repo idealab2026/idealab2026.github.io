@@ -216,6 +216,9 @@ assert.equal(fs.readFileSync("."+infographicLink.href).subarray(0,8).toString("h
 const f95Row=opts.body.children.find(row=>row.children[0].textContent==="F95");
 assert.equal(f95Row.children[8].children[0].href,"/la-telarana/infografias/f95-palantir-promesa-prueba.svg");
 assert(fs.readFileSync("."+f95Row.children[8].children[0].href,"utf8").includes("Palantir: de la"));
+const f96Row=opts.body.children.find(row=>row.children[0].textContent==="F96");
+assert.equal(f96Row.children[8].children[0].href,"/la-telarana/infografias/f96-progreso-ia-poder.svg");
+assert(fs.readFileSync("."+f96Row.children[8].children[0].href,"utf8").includes("Progreso, IA y"));
 assert(html.includes('<th scope="col">Infografía</th>'));
 const helper=context.window.IdeaLabSourceFilters;
 assert.equal(helper.infographicPath(93),null);
