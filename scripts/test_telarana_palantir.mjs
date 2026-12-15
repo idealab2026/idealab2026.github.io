@@ -23,7 +23,7 @@ for(const key of ["f26","f75"]){
  assert(part.edges.some(e=>[e.a,e.b].includes(root)));
 }
 const urls=Object.values(sources).map(d=>new URL(d.url));
-assert.equal(new Set(urls.map(u=>u.href)).size,25);
+assert.equal(new Set(urls.map(u=>u.href)).size,27);
 assert(urls.every(u=>u.protocol==="https:"&&!u.username&&!u.password&&!/drive\.google|docs\.google/.test(u.host)));
 const read=path=>fs.readFileSync(path,"utf8");
 const studies=JSON.parse(read("linea-historia/estudios-telarana.json")).items.filter(e=>e.id.startsWith("study-f75-palantir-"));

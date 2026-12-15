@@ -151,6 +151,18 @@ window.IDEA_TELARANA_PALANTIR = (() => {
       "note": "Subtítulos, 1:49:14–1:52:21. Origen de la pregunta sobre financiación, poder y contratos. La entrevista no prueba las adjudicaciones ni el acceso a datos.",
       "level": "Testimonio",
       "url": "https://www.youtube.com/watch?v=MDoOxMDOJDc&t=6554s"
+    },
+    "janes": {
+      "label": "Janes · Declaraciones sobre Polonia",
+      "note": "La crónica atribuye al ministro una valoración aproximada de 300 millones de dólares por cinco años y recoge la confirmación del proveedor sobre Maven. No es el texto del contrato.",
+      "level": "Prensa",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/security/poland-signs-agreement-to-buy-its-own-instance-of-maven-smart-system"
+    },
+    "ukparl": {
+      "label": "Parlamento británico · Pregunta 44056",
+      "note": "24 nov 2026. Defensa responde sobre la evaluación del uso de Palantir. No anuncia una rescisión.",
+      "level": "Primaria",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44056/"
     }
   };
   const metadata = {
@@ -190,11 +202,11 @@ window.IDEA_TELARANA_PALANTIR = (() => {
   const cifas=company("ce26-cifas","Centro de Inteligencia de las Fuerzas Armadas (CIFAS)","CIFAS",914,100,"El expediente de ampliación de infraestructura describe el entorno ya desplegado.","fase","publico","espana");
   link(root,es,"Suministros de software · EMAD","La Jefatura de Asuntos Económicos del EMAD adjudicó a Palantir Technologies Spain, S.L. una prueba de concepto el 18/11/2022 por 256.200 € y una solución para el SIFAS el 10/10/2023 por 16.540.000 €. Ambos importes excluyen impuestos. Procedimientos negociados sin publicidad con una oferta en cada caso.","boe23 pc23 boe22 pc22 fase bocg");
   link(es,cifas,"Uso documentado en el CIFAS","El expediente 2025/SP02002001/00000845 vincula la infraestructura del CIFAS con la solución contratada en 2023. No se computa la ampliación de equipos como otra adjudicación a Palantir.","fase boe23");
-  link(root,uk,"Licencias y soporte","El Ministerio británico firmó con Palantir Technologies UK, Ltd. el 30/12/2025 por 240.600.000 £ sin IVA. Adjudicación directa bajo el régimen especial de defensa y seguridad. Vigencia del 01/04/2026 al 31/03/2029.","uk7 uk6 gob");
+  link(root,uk,"Licencias y soporte","El Ministerio británico firmó con Palantir Technologies UK, Ltd. el 30/12/2025 por 240.600.000 £ sin IVA. Adjudicación directa bajo el régimen especial de defensa y seguridad. Vigencia del 01/04/2026 al 31/03/2029.","uk7 uk6 gob ukparl");
   link(root,nato,"Maven Smart System NATO","La NCIA y Palantir Technologies Inc. cerraron la adquisición el 25/03/2025 para el Mando Aliado de Operaciones. El comunicado del 14/04/2025 omite el precio. No permite atribuir un contrato individual a cada aliado.","mss");
   link(nato,agency,"Agencia compradora","La agencia de la OTAN identifica a Palantir Technologies Inc. como contraparte en Maven. En julio de 2026 anunció otro procedimiento competitivo, independiente de Maven.","mss eval");
   link(root,fr,"Renovación de licencias y soporte","Palantir anunció el 15/12/2025 una renovación de tres años. Interior confirmó la continuidad el 14/05/2026. La DGSI depende de Interior. Tampoco consta el precio ni la fecha exacta de firma en estas dos fuentes.","fr frir");
-  link(root,pl,"Suministro de software","El Ministerio polaco confirmó la firma con Palantir Technologies Poland el 27/11/2026. Describe software de apoyo a decisiones mediante IA. La comunicación no precisa precio ni duración y no identifica el producto como Maven.","pl");
+  link(root,pl,"Suministro de software","El Ministerio polaco confirmó la firma con Palantir Technologies Poland el 27/11/2026. Describe software de apoyo a decisiones mediante IA. La nota oficial omite el precio. Janes atribuye al ministro unos 300 millones de dólares para cinco años y recoge que el proveedor identifica el producto como Maven. Se desconoce la cifra contractual exacta.","pl janes");
   link(root,de,"Contrato policial VeRA","El Gobierno bávaro informó el 21/04/2025 de un contrato regional con Palantir Technologies GmbH hasta abril de 2027, con hasta cuatro opciones anuales. No constan el importe ni la fecha de firma en la nota. Las opciones no son renovaciones ejecutadas.","de");
   person("on-alex-karp","Alex Karp",383,118,"Cofundador y consejero delegado","Alexander Karp dirige la empresa. La tabla de abril recoge 86.907.993 acciones B en titularidad beneficiaria, incluidas opciones computables. No todas son acciones ya emitidas.","proxy q3");
   person("on-peter-thiel","Peter Thiel",241,189,"Cofundador y presidente del consejo","A 6 de abril de 2026 la tabla regulatoria atribuye a Thiel 68.871.556 acciones A y 29.128.444 B. El poder de voto depende además del acuerdo de fundadores.","proxy q3");

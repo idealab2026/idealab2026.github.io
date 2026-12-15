@@ -30,7 +30,7 @@
   [es]:["España · Defensa","10 oct 2023","16.540.000 €","sin impuestos","El EMAD adjudicó a Palantir Technologies Spain, S.L. la solución para el SIFAS por tres años. Una oferta en un procedimiento negociado sin publicidad.","sifas"],
   [uk]:["Reino Unido","30 dic 2025","240.600.000 £","sin IVA","Defensa firmó con Palantir Technologies UK, Ltd. la continuidad de licencias y soporte. Adjudicación directa del 1 de abril de 2026 al 31 de marzo de 2029.","mod"],
   [nato]:["OTAN · Maven","25 mar 2025","Precio sin publicar","en la nota de la NCIA","La agencia de la OTAN cerró con Palantir Technologies Inc. la adquisición de Maven Smart System NATO para el Mando Aliado de Operaciones. Lo anunció el 14 de abril.","maven"],
-  [pl]:["Polonia","27 nov 2026","Importe sin precisar","en el comunicado",null,"polonia"],
+  [pl]:["Polonia","27 nov 2026","Cinco años","según el ministro",null,"polonia"],
   [fr]:["Francia · DGSI","15 dic 2025","Tres años","renovación anunciada",null,"dgsi"]
  };
  const level={hecho:["Hecho documentado",""],indicio:["Indicio","ind"],hipotesis:["Hipótesis","hyp"]};
