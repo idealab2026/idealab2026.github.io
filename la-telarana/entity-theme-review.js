@@ -15064,4 +15064,9 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-1984-rutheford-orwell": ["cultura","ficcion: caricaturista acusado en las purgas del mundo narrativo."]
   ,"libro-1984-pisapapeles-coral": ["cultura","ficcion: objeto que simboliza la memoria material en la novela."]
   ,"libro-1984-charrington-orwell": ["cultura","ficcion: anticuario del mundo narrativo."]
+  ,"libro-1984-julia-orwell": ["cultura","ficcion: personaje cuya actividad pública encubre disidencia privada."]
+  ,"libro-1984-liga-juvenil-antisexo-orwell": ["cultura","ficcion: organización del Partido en la novela."]
+  ,"libro-1984-departamento-ficcion-orwell": ["cultura","ficcion: productor mecánico de novelas en el universo narrativo."]
+  ,"libro-1984-pornosec-orwell": ["cultura","ficcion: subsección narrativa del Departamento de Ficción."]
+  ,"libro-1984-cuarto-charrington-orwell": ["cultura","ficcion: refugio aparentemente privado de la novela."]
 };

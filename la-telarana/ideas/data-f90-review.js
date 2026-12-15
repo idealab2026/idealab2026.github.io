@@ -1,10 +1,13 @@
-/* F90: primera parte de 1984, lectura canónica de ficción. */
+/* F90: partes 1 y 2, capítulos 1–4, lectura canónica de ficción. */
 (function(){
 "use strict";
 const graph=window.IDEALAB_IDEAS_GRAPH;
 if(!graph||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw Error("F90: falta grafo base");
 const sourceId="libro-1984",title="1984",author="George Orwell";
 const hash="ec796b333eae6aa2e3559f0b2f8b5f43d5a4981932b598cec400c67110c2f2a7";
+const book=(window.IdeaLabBibliography||[]).find(item=>item.id===sourceId);
+if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==287220)throw Error("F90: revisión canónica desincronizada");
+graph.sourceProgress[sourceId]=book.canonicalDriveReview;
 function ev(a,b,description){return {sourceId,anchor:"Caracteres "+a+"–"+(b-1),characterRange:[a,b],archiveSha256:hash,readAt:"2026-12-15",role:"interpretacion_literaria",description,verifiedFromCanonical:true,speaker:"Narrador y personajes de la novela"};}
 const specs=[
  ["vigilancia","Vigilancia y autocensura","La telepantalla y la Policía del Pensamiento condicionan los gestos de Winston. La novela permite estudiar el mecanismo como ficción, no estimar su frecuencia real.","Política","¿Qué estudios empíricos miden cambios de conducta ante vigilancia?",2050,37206],
@@ -15,15 +18,27 @@ const specs=[
  ["proles","La esperanza política depositada en una mayoría","Winston imagina una rebelión prole y observa que la energía colectiva se dispersa en urgencias cotidianas. La posibilidad de rebelión queda abierta.","Política","¿Qué condiciones permiten coordinación política de mayorías dispersas?",135034,145000],
  ["fotografia","Prueba material frente a confesión oficial","Winston recuerda una fotografía incompatible con las confesiones de tres acusados, pero la destruyó. El contraste documental ocurre dentro del relato.","Método","¿Cómo conservar procedencia e integridad de una prueba frente a documentos oficiales contradictorios?",147000,159879],
  ["memoria","Límites de la memoria oral para comparar épocas","El anciano aporta recuerdos concretos, pero no puede responder si antes de la Revolución se vivía mejor. La escena no invalida todo testimonio oral.","Historia","¿Qué series, archivos y entrevistas complementan comparaciones históricas?",169000,187000],
- ["sospecha","Una sospecha del protagonista no acredita vigilancia","Winston interpreta la presencia de Julia junto a la tienda como espionaje. Es una inferencia suya, no una revelación de la escena.","Método","¿Qué observaciones independientes permitirían confirmar o descartar la sospecha?",196000,204352]
+ ["sospecha","Una sospecha del protagonista no acredita vigilancia","Winston interpreta la presencia de Julia junto a la tienda como espionaje. Es una inferencia suya, no una revelación de la escena.","Método","¿Qué observaciones independientes permitirían confirmar o descartar la sospecha?",196000,204352],
+ ["mensaje","Comunicación clandestina bajo vigilancia","Julia entrega una nota de amor a Winston y ambos deben concertar sus encuentros entre telepantallas y multitudes. La organización clandestina que imagina Winston no queda probada por la nota.","Psicología y cultura","¿Cómo modifica la vigilancia las formas de comunicación privada?",209607,211000],
+ ["camuflaje","Ortodoxia pública y disidencia privada","Julia explica que su participación visible en la Liga Juvenil Antisexo protege su conducta contraria al Partido. Es una estrategia de personaje dentro de la ficción.","Psicología y cultura","¿Qué fuentes permitirían estudiar el fingimiento público bajo coerción real?",236598,238000],
+ ["ficcion-industrial","Producción mecanizada de relatos","Julia describe la fabricación de novelas en el Departamento de Ficción y la subsección Pornosec. El proceso pertenece al mundo narrativo de Orwell.","Lenguaje y poder","¿Qué diferencia hay entre el proceso ficticio y sistemas reales de producción cultural?",253415,255600],
+ ["rebelion-privada","Supervivencia clandestina frente a rebelión organizada","Julia descarta una organización que derrote al Partido y prefiere infringir reglas pequeñas mientras sobrevive. Winston mantiene una expectativa política distinta.","Política","¿Qué distingue resistencia cotidiana, oposición organizada y expectativa de cambio?",257099,258000],
+ ["cuarto","La intimidad como refugio aparente","El cuarto de Charrington parece libre de telepantalla y ofrece privacidad a la pareja. Winston reconoce el riesgo; la escena no prueba que el lugar sea seguro.","Psicología y cultura","¿Qué indicios permitirían distinguir privacidad percibida de privacidad efectiva?",266843,270500],
+ ["privilegio","Desigualdad de consumo en el universo narrativo","Julia lleva café, azúcar y otros bienes del Partido Interior, inaccesibles habitualmente para Winston. La escena muestra una jerarquía material ficticia.","Política","¿Qué documentos harían falta para contrastar desigualdad de consumo en un caso real?",275532,276500]
 ];
-const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f90-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Primera parte · caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)],ontology:"literary_interpretation"};});
+const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f90-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)],ontology:"literary_interpretation"};});
 const pairs=[
  ["vigilancia","familia","ejemplo","La escena familiar amplía la vigilancia a la vida doméstica."],
  ["archivo","fotografia","objecion","La fotografía recordada contradice una confesión incorporada al archivo oficial."],
  ["archivo","memoria","relaciona","Ambas escenas preguntan cómo reconstruir un pasado cuando faltan registros fiables."],
  ["vigilancia","sospecha","requisito_probatorio","El entorno vigilado explica el temor, pero no verifica cada sospecha."],
- ["lengua","archivo","relaciona","El lenguaje y el registro son dos instrumentos narrativos distintos de control de significado."]
+ ["lengua","archivo","relaciona","El lenguaje y el registro son dos instrumentos narrativos distintos de control de significado."],
+ ["vigilancia","mensaje","condiciona","El entorno vigilado determina el modo de entregar y leer la nota."],
+ ["sospecha","mensaje","objecion","La nota revela la motivación inmediata de Julia y debilita la sospecha inicial de espionaje, sin probar todas las condiciones futuras."],
+ ["camuflaje","rebelion-privada","ejemplo","La apariencia ortodoxa permite a Julia sostener una resistencia privada."],
+ ["ficcion-industrial","archivo","relaciona","La producción de relatos y la reescritura de registros son funciones distintas del aparato narrativo."],
+ ["cuarto","vigilancia","tension","La ausencia visible de telepantalla no elimina por sí sola el riesgo de vigilancia."],
+ ["privilegio","cuarto","ejemplo","Los bienes de élite aparecen en el espacio privado de la pareja como contraste material."]
 ];
 const byKey=new Map(specs.map(r=>[r[0],r]));
 const edges=pairs.map((r,i)=>{const [a,b,kind,note]=r,x=byKey.get(a),y=byKey.get(b);return {id:"r-f90-"+String(i+1).padStart(3,"0"),from:"idea-f90-"+a,to:"idea-f90-"+b,kind,note,evidence:[ev(x[5],x[6],note),ev(y[5],y[6],note)]};});
