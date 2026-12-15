@@ -14989,5 +14989,14 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "pltr-athea": [
     "tecnologia",
     "actividad"
-  ]
+  ],
+  "f92-episodio": ["global","fuente_geopolitica: entrevista sobre relaciones exteriores y conflictos; sus afirmaciones quedan atribuidas."],
+  "f92-cumbre-shenzhen-2026": ["global","diplomacia: reunión documentada entre dirigentes de China, Rusia y Estados Unidos."],
+  "f92-guerra-iran-2026": ["oriente","contexto_documentado: conflicto entre Estados Unidos, Israel e Irán iniciado en febrero de 2026."],
+  "f92-midterms-2026": ["sociedad","contexto_documentado: proceso electoral legislativo de Estados Unidos."],
+  "f92-cij-2024": ["oriente","contexto_documentado: opinión sobre el territorio palestino ocupado."],
+  "f92-rand-extending-russia": ["global","fuente_geopolitica: estudio de opciones estratégicas relativo a Rusia; no orden ejecutiva."],
+  "f92-un-2758": ["global","diplomacia: resolución multilateral sobre representación de China ante la ONU."],
+  "f92-save-children-2026": ["sociedad","publicacion: informe mundial sobre violaciones graves contra niños en conflictos."],
+  "f92-ayuda-israel-2019-2028": ["oriente","contexto_documentado: memorando de asistencia militar estadounidense a Israel."]
 };

@@ -42,7 +42,13 @@ assert.equal(catalog.find(s=>s.order===49).sourceUrl,null);
 assert(catalog.some(s=>s.type==="Documento PDF")&&catalog.some(s=>s.type==="Artículo o web"));
 const f92=catalog.find(s=>s.order===92);
 assert(f92&&f92.sourceUrl==='https://www.youtube.com/watch?v=gfoj5hBq-Rs');
-assert(f92.progressV2.textCoverage===null&&!f92.progressV2.audioVerified);
+assert(f92.progressV2.textCoverage===100&&f92.progressV2.textBasis==="caption_segments"&&!f92.progressV2.audioVerified);
+assert.equal(f92.progressV2.strictAudit.reviewedSegments,638);
+assert.equal(f92.progressV2.strictAudit.complete,false);
+for(const n of [95,96,97]){
+ const row=catalog.find(s=>s.order===n);
+ assert(row&&row.progressV2.textCoverage===null&&!row.progressV2.audioVerified,"F"+n+": transcripción no implica análisis");
+}
 const f93=catalog.find(s=>s.order===93);
 assert(f93&&f93.sourceUrl==='https://www.youtube.com/watch?v=231fdeXwCus');
 assert(f93.creator==='Aladetres'&&f93.participants.includes('Iván Espinosa de los Monteros'));

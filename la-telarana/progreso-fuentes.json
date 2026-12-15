@@ -1,12 +1,12 @@
 {
   "version": 2,
   "updatedAt": "2026-12-15",
-  "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92 y F93 conservan en Drive institucional las transcripciones automáticas íntegras mostradas por YouTube (638 y 711 segmentos), sin cotejo del audio ni revisión de afirmaciones. El registro privado y los textos no se publican en la web. F94: transcripción recuperada y auditoría textual registrada. F95–F97: alta de catálogo; documentos privados creados, transcripciones pendientes y sin análisis.",
+  "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95–F97: transcripciones originales en inglés guardadas y verificadas en Drive institucional, sin análisis. Los textos y datos privados no se publican en la web.",
   "total": 88,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 79,
-    "notStarted": 6,
+    "inReview": 82,
+    "notStarted": 3,
     "pending": 85,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -11891,8 +11891,165 @@
         "Roberto Vaquero",
         "César Vidal"
       ],
-      "lastUpdated": "2026-12-13",
-      "qualityNotes": "638 segmentos con marcas de inicio recuperados directamente del panel de transcripción de YouTube y leídos de vuelta del Doc privado institucional. No se ha cotejado el audio, las voces, los nombres ni las alegaciones políticas. Las cifras y afirmaciones del episodio no son hechos verificados."
+      "lastUpdated": "2026-12-15",
+      "qualityNotes": "638/638 segmentos del Doc canónico leídos en ocho lotes con huella. Contraste selectivo publicado; audio, voces, declaraciones privadas y QA integral pendientes. No se acreditan acusaciones graves.",
+      "sourcePrimaryModule": "la-telarana/fuente-92-cesar-vidal.js",
+      "sourceNodesDocumented": 11,
+      "sourceRelationsDocumented": 10,
+      "documentaryChecks": 12,
+      "sourceTimelineVerifiedEventsCommitted": 0,
+      "crossSourceTimelineReferences": [
+        "study-f77-cumbre-shenzhen-2026",
+        "study-f77-ataques-iran-2026"
+      ],
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "1d1aabdb0972b24d6d00c25c4133c80e20b4babdb196833cbda6f4d754fb83af",
+        "unit": "caption_segments",
+        "totalUnits": 638,
+        "readbackVerified": true,
+        "lastRead": "2026-12-15",
+        "batches": [
+          {
+            "start": 0,
+            "end": 80,
+            "sha256": "5537be2c1252d8d8483be3d0cb2c353033479c9522e658cfb8348af5eba986ed",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Cumbre, Taiwán, guerra de Irán y deliberaciones no acreditadas.",
+            "startSec": 0,
+            "endSec": 640
+          },
+          {
+            "start": 80,
+            "end": 160,
+            "sha256": "2b1e110cee0dfddc284b965c8adc0312a0ce4a3278a7e007d3035bd395524734",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Elecciones, financiación política y educación pública; acusaciones no acreditadas.",
+            "startSec": 640,
+            "endSec": 1247
+          },
+          {
+            "start": 160,
+            "end": 240,
+            "sha256": "8c9197d8ccf7696c36a841c28d8673fd6c48b82540996ef1b468c40db6f65432",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Asentamientos, infancia y alegaciones económicas sobre Hispanoamérica.",
+            "startSec": 1247,
+            "endSec": 1888
+          },
+          {
+            "start": 240,
+            "end": 320,
+            "sha256": "bd8f73b2a771dd36b28867db0dc66fded05b72c2998a1051478f6082a45e327f",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Ayuda militar, Patagonia, Argentina y cifras de apoyo español a Ucrania.",
+            "startSec": 1888,
+            "endSec": 2526
+          },
+          {
+            "start": 320,
+            "end": 400,
+            "sha256": "7aa4fdb2e4cedcfd827a2cdaa3461fb76a37c49fc12ade841652e2db0f861e1f",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "RAND, Ucrania y acusaciones personales que no se convierten en hechos.",
+            "startSec": 2526,
+            "endSec": 3152
+          },
+          {
+            "start": 400,
+            "end": 480,
+            "sha256": "6ee5f25d6cd3049f46e32e82726401a99d6751b63b0aba2f10cd65dd2342e926",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Polonia, Venezuela, derecho internacional e intervenciones militares.",
+            "startSec": 3152,
+            "endSec": 3798
+          },
+          {
+            "start": 480,
+            "end": 560,
+            "sha256": "58b5e78519c68ee1677f388187413e69fe39a05d8ee64f39c4f7b1cc7c6ab090",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Taiwán, resolución 2758, África y modelos económicos comparados.",
+            "startSec": 3798,
+            "endSec": 4418
+          },
+          {
+            "start": 560,
+            "end": 638,
+            "sha256": "d408d5979768ab0cda07f84b1deda6698c5678ff1a3b0cef94b67515d47ca435",
+            "readAt": "2026-12-15",
+            "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+            "findings": "Estándar de crímenes contra civiles e interpretaciones religiosas atribuidas.",
+            "startSec": 4418,
+            "endSec": 5031
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "ee0be9ef4e0ae2a4015d67d09dec962b7ac3b8aaecef13cea11112b7188477da",
+          "checkedAt": "2026-12-13",
+          "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los 638 segmentos capturados del panel visible de YouTube. El lote documenta integridad de ingestión, no análisis semántico ni cotejo de audio.",
+          "result": "Transcripción automática íntegra recuperada; lectura analítica, voces, nombres, cifras y afirmaciones pendientes de revisar."
+        }
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "1d1aabdb0972b24d6d00c25c4133c80e20b4babdb196833cbda6f4d754fb83af",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 638,
+        "reviewedRanges": [
+          [
+            0,
+            80
+          ],
+          [
+            80,
+            160
+          ],
+          [
+            160,
+            240
+          ],
+          [
+            240,
+            320
+          ],
+          [
+            320,
+            400
+          ],
+          [
+            400,
+            480
+          ],
+          [
+            480,
+            560
+          ],
+          [
+            560,
+            638
+          ]
+        ],
+        "reviewedSegments": 638,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-15",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 638,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "638/638 segmentos auditados en ocho lotes. Cotejo de audio y voces pendiente. Contraste selectivo: afirmaciones sobre inteligencia, financiación, empresas, agua, minería, cifras de ayuda y delitos personales sin corroboración suficiente. No se dan por hechos probados."
+      }
     },
     {
       "order": 93,
@@ -12112,6 +12269,102 @@
             "findings": "Atención, Lippmann y Murdoch, libertad de expresión, regulación mediática, lectura, empatía, literatura y populismo."
           }
         ]
+      }
+    },
+    {
+      "order": 95,
+      "videoId": "TEfTVozgiNs",
+      "title": "Alex Karp On The Future Of AI And Building A Multi Billion-Dollar Company",
+      "sourceUrl": "https://www.youtube.com/watch?v=TEfTVozgiNs",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [],
+      "lastUpdated": "2026-12-15",
+      "qualityNotes": "Transcripción original en inglés guardada y leída de vuelta del Doc institucional; análisis, audio y QA integral aún no realizados.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "ef778a06a7af22e8b7d9a1d3357a1e5ae14d543908df49b3228f306a6aa5f6a5",
+        "unit": "caption_segments",
+        "totalUnits": 1275,
+        "readbackVerified": true,
+        "lastRead": "2026-12-15",
+        "batches": [],
+        "ingestionCheck": {
+          "sha256": "84bc62a989ca0744991cfe4060f90c94860e3d03e7a1a76e7d2ffc8bd1c116d1",
+          "checkedAt": "2026-12-15",
+          "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los segmentos en inglés extraídos de YouTube. Documenta integridad de ingestión, no lectura semántica ni audio.",
+          "result": "Transcripción original en inglés guardada y verificada; análisis por lotes, audio y QA editorial pendientes."
+        }
+      }
+    },
+    {
+      "order": 96,
+      "videoId": "vV7YgnPUxcU",
+      "title": "A.I., Mars and Immortality: Are We Dreaming Big Enough? | Interesting Times with Ross Douthat",
+      "sourceUrl": "https://www.youtube.com/watch?v=vV7YgnPUxcU",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [],
+      "lastUpdated": "2026-12-15",
+      "qualityNotes": "Transcripción original en inglés guardada y leída de vuelta del Doc institucional; análisis, audio y QA integral aún no realizados.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "b262b3001591a2905049839e967dcaa5abe15c0520be39df03e4463c04129b96",
+        "unit": "caption_segments",
+        "totalUnits": 530,
+        "readbackVerified": true,
+        "lastRead": "2026-12-15",
+        "batches": [],
+        "ingestionCheck": {
+          "sha256": "c51b669c36068c6faeef8fe6e7d589ef56a541182692f6c7abef7ef880f4f5df",
+          "checkedAt": "2026-12-15",
+          "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los segmentos en inglés extraídos de YouTube. Documenta integridad de ingestión, no lectura semántica ni audio.",
+          "result": "Transcripción original en inglés guardada y verificada; análisis por lotes, audio y QA editorial pendientes."
+        }
+      }
+    },
+    {
+      "order": 97,
+      "videoId": "ZNk047sMs04",
+      "title": "Tucker Carlson Interviews Iran’s Foreign Minister Abbas Araghchi",
+      "sourceUrl": "https://www.youtube.com/watch?v=ZNk047sMs04",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [],
+      "lastUpdated": "2026-12-15",
+      "qualityNotes": "Transcripción original en inglés guardada y leída de vuelta del Doc institucional; análisis, audio y QA integral aún no realizados.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "6a105c8038e58d1801b5865d24d648c48a35777340c601345a763786c818c9e8",
+        "unit": "caption_segments",
+        "totalUnits": 1296,
+        "readbackVerified": true,
+        "lastRead": "2026-12-15",
+        "batches": [],
+        "ingestionCheck": {
+          "sha256": "e36affbbbdea8351bbbbd514f67403e19c1b576d9092f9fa3d82ba69f03bbc51",
+          "checkedAt": "2026-12-15",
+          "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los segmentos en inglés extraídos de YouTube. Documenta integridad de ingestión, no lectura semántica ni audio.",
+          "result": "Transcripción original en inglés guardada y verificada; análisis por lotes, audio y QA editorial pendientes."
+        }
       }
     }
   ],
@@ -13180,41 +13433,7 @@
     "expandedNotebookEntryTotal": 67
   },
   "originalCatalogTotal": 33,
-  "pendingSources": [
-    {
-      "order": 95,
-      "videoId": "TEfTVozgiNs",
-      "title": "Alex Karp On The Future Of AI And Building A Multi Billion-Dollar Company",
-      "sourceUrl": "https://www.youtube.com/watch?v=TEfTVozgiNs",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": false,
-      "transcriptDocHasFullText": false,
-      "lastUpdated": "2026-12-14"
-    },
-    {
-      "order": 96,
-      "videoId": "vV7YgnPUxcU",
-      "title": "A.I., Mars and Immortality: Are We Dreaming Big Enough? | Interesting Times with Ross Douthat",
-      "sourceUrl": "https://www.youtube.com/watch?v=vV7YgnPUxcU",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": false,
-      "transcriptDocHasFullText": false,
-      "lastUpdated": "2026-12-14"
-    },
-    {
-      "order": 97,
-      "videoId": "ZNk047sMs04",
-      "title": "Tucker Carlson Interviews Iran’s Foreign Minister Abbas Araghchi",
-      "sourceUrl": "https://www.youtube.com/watch?v=ZNk047sMs04",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": false,
-      "transcriptDocHasFullText": false,
-      "lastUpdated": "2026-12-14"
-    }
-  ],
+  "pendingSources": [],
   "inventory": {
     "identifiedOn": "2026-11-09",
     "source": "Inventario exportado desde NotebookLM, respaldado por CSV local en Descargas del Mac",
@@ -33708,7 +33927,7 @@
           "complete": false,
           "inReview": true,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-13",
+          "lastUpdated": "2026-12-15",
           "driveReadbackVerified": true,
           "transcriptCharactersReadBack": 81216,
           "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
@@ -33719,21 +33938,71 @@
           "timecodedTranscriptSha256": "1d1aabdb0972b24d6d00c25c4133c80e20b4babdb196833cbda6f4d754fb83af"
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "transcripcion_recuperada_sin_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
-          "confidence": "texto_automatico_de_youtube_sin_cotejo_de_audio",
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 11,
+            "relations": 10,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
+            "statements": 21,
+            "independentChecks": 12,
             "verifiedTimelineEvents": 0,
             "captionSegments": 638
           },
-          "nextAction": "Cotejar audio y nombres, revisar atribución de voces, contrastar las alegaciones con fuentes independientes y realizar QA editorial antes de elevar la cobertura analítica."
+          "nextAction": "Cotejar audio y nombres, completar el contraste documental pendiente y QA integral; no convertir acusaciones en hechos.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "1d1aabdb0972b24d6d00c25c4133c80e20b4babdb196833cbda6f4d754fb83af",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 638,
+            "reviewedRanges": [
+              [
+                0,
+                80
+              ],
+              [
+                80,
+                160
+              ],
+              [
+                160,
+                240
+              ],
+              [
+                240,
+                320
+              ],
+              [
+                320,
+                400
+              ],
+              [
+                400,
+                480
+              ],
+              [
+                480,
+                560
+              ],
+              [
+                560,
+                638
+              ]
+            ],
+            "reviewedSegments": 638,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-15",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 638,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "638/638 segmentos auditados en ocho lotes. Cotejo de audio y voces pendiente. Contraste selectivo: afirmaciones sobre inteligencia, financiación, empresas, agua, minería, cifras de ayuda y delitos personales sin corroboración suficiente. No se dan por hechos probados."
+          }
         },
         "canonicalDriveReview": {
           "version": 1,
@@ -33743,8 +34012,89 @@
           "unit": "caption_segments",
           "totalUnits": 638,
           "readbackVerified": true,
-          "lastRead": "2026-12-13",
-          "batches": [],
+          "lastRead": "2026-12-15",
+          "batches": [
+            {
+              "start": 0,
+              "end": 80,
+              "sha256": "5537be2c1252d8d8483be3d0cb2c353033479c9522e658cfb8348af5eba986ed",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Cumbre, Taiwán, guerra de Irán y deliberaciones no acreditadas.",
+              "startSec": 0,
+              "endSec": 640
+            },
+            {
+              "start": 80,
+              "end": 160,
+              "sha256": "2b1e110cee0dfddc284b965c8adc0312a0ce4a3278a7e007d3035bd395524734",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Elecciones, financiación política y educación pública; acusaciones no acreditadas.",
+              "startSec": 640,
+              "endSec": 1247
+            },
+            {
+              "start": 160,
+              "end": 240,
+              "sha256": "8c9197d8ccf7696c36a841c28d8673fd6c48b82540996ef1b468c40db6f65432",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Asentamientos, infancia y alegaciones económicas sobre Hispanoamérica.",
+              "startSec": 1247,
+              "endSec": 1888
+            },
+            {
+              "start": 240,
+              "end": 320,
+              "sha256": "bd8f73b2a771dd36b28867db0dc66fded05b72c2998a1051478f6082a45e327f",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Ayuda militar, Patagonia, Argentina y cifras de apoyo español a Ucrania.",
+              "startSec": 1888,
+              "endSec": 2526
+            },
+            {
+              "start": 320,
+              "end": 400,
+              "sha256": "7aa4fdb2e4cedcfd827a2cdaa3461fb76a37c49fc12ade841652e2db0f861e1f",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "RAND, Ucrania y acusaciones personales que no se convierten en hechos.",
+              "startSec": 2526,
+              "endSec": 3152
+            },
+            {
+              "start": 400,
+              "end": 480,
+              "sha256": "6ee5f25d6cd3049f46e32e82726401a99d6751b63b0aba2f10cd65dd2342e926",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Polonia, Venezuela, derecho internacional e intervenciones militares.",
+              "startSec": 3152,
+              "endSec": 3798
+            },
+            {
+              "start": 480,
+              "end": 560,
+              "sha256": "58b5e78519c68ee1677f388187413e69fe39a05d8ee64f39c4f7b1cc7c6ab090",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Taiwán, resolución 2758, África y modelos económicos comparados.",
+              "startSec": 3798,
+              "endSec": 4418
+            },
+            {
+              "start": 560,
+              "end": 638,
+              "sha256": "d408d5979768ab0cda07f84b1deda6698c5678ff1a3b0cef94b67515d47ca435",
+              "readAt": "2026-12-15",
+              "method": "Lectura directa de Drive; líneas RAW unidas por LF sin salto final; sin cotejo de audio.",
+              "findings": "Estándar de crímenes contra civiles e interpretaciones religiosas atribuidas.",
+              "startSec": 4418,
+              "endSec": 5031
+            }
+          ],
           "ingestionCheck": {
             "sha256": "ee0be9ef4e0ae2a4015d67d09dec962b7ac3b8aaecef13cea11112b7188477da",
             "checkedAt": "2026-12-13",
@@ -34082,26 +34432,32 @@
         "videoId": "TEfTVozgiNs",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
-        "fullTranscriptAvailable": false,
+        "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
-          "transcriptContentImported": false,
+          "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-14",
-          "driveReadbackVerified": false,
-          "timecodedTranscriptReadbackVerified": false,
-          "timecodedTranscriptAudioVerified": false
+          "lastUpdated": "2026-12-15",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 57142,
+          "timecodedTranscriptFormat": "YouTube_original_English_auto_generated",
+          "timecodedTranscriptSegments": 1275,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "ef778a06a7af22e8b7d9a1d3357a1e5ae14d543908df49b3228f306a6aa5f6a5",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
           "percent": 0,
-          "state": "pendiente_transcripcion_manual",
-          "readyForDeepReview": false,
+          "state": "transcripcion_recuperada_sin_analisis",
+          "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
             "entities": 0,
@@ -34110,9 +34466,27 @@
             "statements": 0,
             "independentChecks": 0,
             "verifiedTimelineEvents": 0,
-            "captionSegments": 0
+            "captionSegments": 1275
           },
-          "nextAction": "Recibir la transcripción original en el documento de Drive institucional, verificar su contenido por lectura de vuelta y registrar la huella antes del análisis."
+          "nextAction": "Leer por lotes el texto canónico de Drive, extraer entidades e ideas, contrastar afirmaciones, cotejar audio y ejecutar QA editorial.",
+          "confidence": "texto_original_de_youtube_sin_cotejo_de_audio"
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "ef778a06a7af22e8b7d9a1d3357a1e5ae14d543908df49b3228f306a6aa5f6a5",
+          "unit": "caption_segments",
+          "totalUnits": 1275,
+          "readbackVerified": true,
+          "lastRead": "2026-12-15",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "84bc62a989ca0744991cfe4060f90c94860e3d03e7a1a76e7d2ffc8bd1c116d1",
+            "checkedAt": "2026-12-15",
+            "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los segmentos en inglés extraídos de YouTube. Documenta integridad de ingestión, no lectura semántica ni audio.",
+            "result": "Transcripción original en inglés guardada y verificada; análisis por lotes, audio y QA editorial pendientes."
+          }
         }
       },
       {
@@ -34124,26 +34498,32 @@
         "videoId": "vV7YgnPUxcU",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
-        "fullTranscriptAvailable": false,
+        "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
-          "transcriptContentImported": false,
+          "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-14",
-          "driveReadbackVerified": false,
-          "timecodedTranscriptReadbackVerified": false,
-          "timecodedTranscriptAudioVerified": false
+          "lastUpdated": "2026-12-15",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 55924,
+          "timecodedTranscriptFormat": "YouTube_original_English_visible_transcript_panel",
+          "timecodedTranscriptSegments": 530,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "b262b3001591a2905049839e967dcaa5abe15c0520be39df03e4463c04129b96",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
           "percent": 0,
-          "state": "pendiente_transcripcion_manual",
-          "readyForDeepReview": false,
+          "state": "transcripcion_recuperada_sin_analisis",
+          "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
             "entities": 0,
@@ -34152,9 +34532,27 @@
             "statements": 0,
             "independentChecks": 0,
             "verifiedTimelineEvents": 0,
-            "captionSegments": 0
+            "captionSegments": 530
           },
-          "nextAction": "Recibir la transcripción original en el documento de Drive institucional, verificar su contenido por lectura de vuelta y registrar la huella antes del análisis."
+          "nextAction": "Leer por lotes el texto canónico de Drive, extraer entidades e ideas, contrastar afirmaciones, cotejar audio y ejecutar QA editorial.",
+          "confidence": "texto_original_de_youtube_sin_cotejo_de_audio"
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "b262b3001591a2905049839e967dcaa5abe15c0520be39df03e4463c04129b96",
+          "unit": "caption_segments",
+          "totalUnits": 530,
+          "readbackVerified": true,
+          "lastRead": "2026-12-15",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "c51b669c36068c6faeef8fe6e7d589ef56a541182692f6c7abef7ef880f4f5df",
+            "checkedAt": "2026-12-15",
+            "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los segmentos en inglés extraídos de YouTube. Documenta integridad de ingestión, no lectura semántica ni audio.",
+            "result": "Transcripción original en inglés guardada y verificada; análisis por lotes, audio y QA editorial pendientes."
+          }
         }
       },
       {
@@ -34166,26 +34564,32 @@
         "videoId": "ZNk047sMs04",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
-        "fullTranscriptAvailable": false,
+        "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
-          "transcriptContentImported": false,
+          "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-14",
-          "driveReadbackVerified": false,
-          "timecodedTranscriptReadbackVerified": false,
-          "timecodedTranscriptAudioVerified": false
+          "lastUpdated": "2026-12-15",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 42314,
+          "timecodedTranscriptFormat": "YouTube_original_English_authored_or_unspecified",
+          "timecodedTranscriptSegments": 1296,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "6a105c8038e58d1801b5865d24d648c48a35777340c601345a763786c818c9e8",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
           "percent": 0,
-          "state": "pendiente_transcripcion_manual",
-          "readyForDeepReview": false,
+          "state": "transcripcion_recuperada_sin_analisis",
+          "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
             "entities": 0,
@@ -34194,9 +34598,27 @@
             "statements": 0,
             "independentChecks": 0,
             "verifiedTimelineEvents": 0,
-            "captionSegments": 0
+            "captionSegments": 1296
           },
-          "nextAction": "Recibir la transcripción original en el documento de Drive institucional, verificar su contenido por lectura de vuelta y registrar la huella antes del análisis."
+          "nextAction": "Leer por lotes el texto canónico de Drive, extraer entidades e ideas, contrastar afirmaciones, cotejar audio y ejecutar QA editorial.",
+          "confidence": "texto_original_de_youtube_sin_cotejo_de_audio"
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "6a105c8038e58d1801b5865d24d648c48a35777340c601345a763786c818c9e8",
+          "unit": "caption_segments",
+          "totalUnits": 1296,
+          "readbackVerified": true,
+          "lastRead": "2026-12-15",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "e36affbbbdea8351bbbbd514f67403e19c1b576d9092f9fa3d82ba69f03bbc51",
+            "checkedAt": "2026-12-15",
+            "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los segmentos en inglés extraídos de YouTube. Documenta integridad de ingestión, no lectura semántica ni audio.",
+            "result": "Transcripción original en inglés guardada y verificada; análisis por lotes, audio y QA editorial pendientes."
+          }
         }
       }
     ]
@@ -34764,7 +35186,7 @@
   },
   "analysisProgress": {
     "method": "proxy_v1_2026-11-12",
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-15",
     "description": "Índice heurístico orientado a decidir la siguiente fuente, no medición de porcentaje real de audio o texto revisado. La mera disponibilidad de una transcripción no suma puntos al análisis.",
     "weights": {
       "inicio": 5,
@@ -35295,25 +35717,31 @@
         "sourceOrder": 95,
         "videoId": "TEfTVozgiNs",
         "document": null,
-        "state": "awaiting_manual_transcription",
+        "state": "original_english_youtube_transcript_saved_analysis_open",
         "titleVerified": true,
-        "needsAudioVerification": true
+        "needsAudioVerification": true,
+        "manualTextCharacters": 57142,
+        "manualTimeMarkers": 1275
       },
       {
         "sourceOrder": 96,
         "videoId": "vV7YgnPUxcU",
         "document": null,
-        "state": "awaiting_manual_transcription",
+        "state": "original_english_youtube_transcript_saved_analysis_open",
         "titleVerified": true,
-        "needsAudioVerification": true
+        "needsAudioVerification": true,
+        "manualTextCharacters": 55924,
+        "manualTimeMarkers": 530
       },
       {
         "sourceOrder": 97,
         "videoId": "ZNk047sMs04",
         "document": null,
-        "state": "awaiting_manual_transcription",
+        "state": "original_english_youtube_transcript_saved_analysis_open",
         "titleVerified": true,
-        "needsAudioVerification": true
+        "needsAudioVerification": true,
+        "manualTextCharacters": 42314,
+        "manualTimeMarkers": 1296
       }
     ]
   }
