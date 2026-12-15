@@ -1,4 +1,4 @@
-/* F89: lectura canónica de la primera edición completa, capítulos 1–21. Las anécdotas y cifras se atribuyen al autor. */
+/* F89: primera edición leída y segunda traducción cotejada, con introducción y notas examinadas. Las anécdotas y cifras se atribuyen al autor. */
 (function(){
 "use strict";
 const graph=window.IDEALAB_IDEAS_GRAPH;
@@ -6,7 +6,7 @@ if(!graph||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw Error(
 const sourceId="libro-psicologia-dinero",title="La psicología del dinero",author="Morgan Housel";
 const hash="536343c42199a53b24f8d244f12275d2c51a44e979424dc1bccb70f5e8ec2663";
 const book=(window.IdeaLabBibliography||[]).find(item=>item.id===sourceId);
-if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==379156)throw Error("F89: revisión canónica desincronizada");
+if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==728088)throw Error("F89: revisión canónica desincronizada");
 graph.sourceProgress=graph.sourceProgress||{};
 graph.sourceProgress[sourceId]=book.canonicalDriveReview;
 function ev(a,b,description){return {sourceId,anchor:"Caracteres "+a+"–"+(b-1),characterRange:[a,b],archiveSha256:hash,readAt:"2026-12-15",role:"interpretacion_atribuida",description,verifiedFromCanonical:true,speaker:"Morgan Housel; edición española con errores de OCR"};}
@@ -62,7 +62,9 @@ const specs=[
  ["confesiones","La cartera personal de Housel ilustra una preferencia, no una regla","El autor explica su elección de liquidez, ahorro y fondos indexados por independencia familiar; incluso advierte que otras personas pueden optar de otra forma.","Finanzas","¿Qué parte de la elección depende de su contexto y tolerancia al riesgo?",308512,326000],
  ["posdata","La posdata ofrece una interpretación de la economía estadounidense","Housel conecta crédito, consumo, desigualdad y expectativas desde 1945; las cifras y mecanismos causales deben cotejarse con series y estudios externos.","Historia","¿Qué evidencia distingue correlación, causa y cambio institucional?",326000,361546],
  ["modelos","Los modelos de inversión requieren revisión contextual","El capítulo adicional narra cambios en dividendos, índices y reglas de valoración; el CAPE es un ejemplo del autor, no una prueba aquí de que un umbral actual sea inútil.","Finanzas","¿En qué periodos y regímenes funciona cada modelo?",361546,373000],
- ["expectativas","Planificar escenarios difiere de predecir fechas exactas","Housel prefiere expectativas amplias y capacidad de adaptación frente a pronósticos fechados; esa preferencia no asigna una probabilidad concreta a una recesión.","Método","¿Qué colchón permitiría responder a varios escenarios plausibles?",373000,379156]
+ ["expectativas","Planificar escenarios difiere de predecir fechas exactas","Housel prefiere expectativas amplias y capacidad de adaptación frente a pronósticos fechados; esa preferencia no asigna una probabilidad concreta a una recesión.","Método","¿Qué colchón permitiría responder a varios escenarios plausibles?",373000,379156],
+ ["conducta","La conducta financiera no se reduce a resolver fórmulas","La introducción de la traducción alternativa contrapone el conocimiento técnico con decisiones influidas por emociones, contexto y hábitos. Read y Fuscone son relatos elegidos por el autor, no una prueba causal general.","Psicología y cultura","¿Qué evidencia separaría habilidad, entorno, riesgo y azar en esos casos?",383000,393706],
+ ["notas","La bibliografía del libro ofrece pistas, no verificación automática","Las 77 notas de la segunda versión permiten localizar estudios y datos citados; varias referencias están deformadas por OCR y sus resultados siguen pendientes de cotejo en la auditoría editorial.","Método","¿Qué fuente original y qué página respaldan cada cifra concreta?",717400,725000]
 ];
 const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f89-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)]};});
 const pairs=[
@@ -100,7 +102,10 @@ const pairs=[
  ["consejo","confesiones","ejemplo","Housel presenta su propia cartera como ejemplo condicionado por metas personales."],
  ["posdata","narrativa","relaciona","La posdata es una interpretación histórica que debe distinguirse de datos comprobados."],
  ["modelos","expectativas","desarrollo","Revisar modelos y formular expectativas amplias reduce falsa precisión."],
- ["juegos","consejo","relaciona","Objetivos y plazos personales importan tanto al invertir como al recibir asesoramiento."]
+ ["juegos","consejo","relaciona","Objetivos y plazos personales importan tanto al invertir como al recibir asesoramiento."],
+ ["conducta","experiencia","relaciona","La introducción enmarca las experiencias individuales examinadas en el primer capítulo."],
+ ["notas","estudio","requisito_probatorio","La nota bibliográfica señala el trabajo que habría que leer para evaluar la afirmación empírica."],
+ ["notas","evidencia-fondos","requisito_probatorio","La bibliografía identifica análisis de Morningstar aún no cotejados directamente."]
 ];
 const byKey=new Map(specs.map(r=>[r[0],r]));
 const edges=pairs.map((r,i)=>{const [a,b,kind,note]=r,x=byKey.get(a),y=byKey.get(b);return {id:"r-f89-"+String(i+1).padStart(3,"0"),from:"idea-f89-"+a,to:"idea-f89-"+b,kind,note,evidence:[ev(x[5],x[6],note),ev(y[5],y[6],note)]};});

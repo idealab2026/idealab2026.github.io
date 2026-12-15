@@ -15107,4 +15107,5 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-psicologia-dinero-jay-katz-housel": ["sociedad","disciplina: autor usado en una analogía sobre decisiones personales."]
   ,"libro-psicologia-dinero-john-burr-williams-housel": ["finanzas","contexto_historico: valoración por flujos descontados según el autor."]
   ,"libro-psicologia-dinero-robert-shiller-housel": ["finanzas","disciplina: economista asociado al CAPE en el capítulo adicional."]
+  ,"libro-psicologia-dinero-richard-fuscone-housel": ["finanzas","contexto_historico: caso usado en la introducción alternativa; motivación atribuida."]
 };
