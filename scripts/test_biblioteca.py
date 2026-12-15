@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import unittest
+from sync_biblioteca import spanish_episode
 from pathlib import Path
 from urllib.parse import urlsplit, parse_qs
 
@@ -44,6 +45,23 @@ class BibliotecaTests(unittest.TestCase):
                 split = urlsplit(p)
                 self.assertEqual(split.hostname, "www.youtube.com")
                 self.assertIn("list", parse_qs(split.query))
+
+    def test_montecristo_spanish_metadata(self):
+        monte = next(b for b in self.data["books"] if b["slug"] == "conde-montecristo")
+        episodes = {c["id"]: c for c in monte["chapters"]}
+        graphics = json.loads((CATALOG.parent / "infografias/index.json").read_text())["books"][monte["slug"]]["chapters"]
+        for vid, number, name, day, duration in [
+                ("BSoTWtrNVPc", 72, "La señora de Saint-Méran", "2026-10-15", "PT8M14S"),
+                ("IvHKCY7hbhU", 73, "La promesa", "2026-12-07", "PT8M16S"),
+                ("q3UfI9HIEQo", 74, "La bóveda de la familia Villefort", "2026-12-15", "PT7M9S")]:
+            ch = episodes[vid]
+            self.assertEqual(ch["title"], f"El conde de Montecristo — Capítulo {number}: {name}")
+            self.assertEqual((ch["number"], ch["date"][:10], ch["duration"]), (number, day, duration))
+            self.assertTrue(spanish_episode(ch["title"], ch["description"], ch["date"]))
+            self.assertEqual(graphics[vid], f"./infografias/conde-montecristo/{vid}.png")
+        self.assertFalse(spanish_episode("The Count of Monte Cristo — Chapter 73: The Promise", "English", "2026-12-07"))
+        self.assertFalse(spanish_episode(episodes["IvHKCY7hbhU"]["title"], " ", "2026-12-07"))
+        self.assertFalse(spanish_episode(episodes["IvHKCY7hbhU"]["title"], "La promesa", ""))
 
     def test_amazon_es_links(self):
         from urllib.parse import unquote

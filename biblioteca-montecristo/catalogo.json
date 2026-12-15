@@ -4,7 +4,7 @@
   "channelId": "UC_Z6Sw20aaDQYg49671pzzg",
   "channelUrl": "https://www.youtube.com/channel/UC_Z6Sw20aaDQYg49671pzzg",
   "source": "YouTube public playlists; supplemented by initially verified vidIQ catalog",
-  "lastSynced": "2026-12-07",
+  "lastSynced": "2026-12-15",
   "books": [
     {
       "slug": "conde-montecristo",
@@ -483,12 +483,21 @@
         },
         {
           "id": "IvHKCY7hbhU",
-          "number": null,
-          "title": "The Count of Monte Cristo — Chapter 73: The Promise",
-          "description": "",
-          "date": "",
-          "duration": null,
+          "number": 73,
+          "title": "El conde de Montecristo — Capítulo 73: La promesa",
+          "description": "Desesperado por el inminente matrimonio de Valentine con Franz d’Épinay, Maximilien Morrel acude en secreto al jardín de los Villefort. Valentine le confiesa que el contrato se firmará esa misma noche, lo que lleva a Morrel a amenazar con quitarse la vida. Para evitar la tragedia, la joven acepta huir con él si no logra aplazar la boda. Maximilien logra infiltrarse en la residencia tras la repentina muerte de la marquesa de Saint-Méran. Juntos acuden ante el anciano Noirtier, quien, mediante firmes señas, les jura solemnemente que impedirá la firma del contrato y les exige aguardar con una absoluta confianza.\n\nFrases representativas\n\n• \"—...mi abuela, con la que contaba yo como un poderoso aliado, no solamente se ha declarado a su favor, sino que la desea hasta tal punto, que en cuanto llegue el señor d’Épinay será firmado el contrato.\"\n• \"—...en lo más escondido de un bosque, a la orilla de algún foso me saltaré la tapa de los sesos, tan cierto como que soy hijo del hombre más honrado que ha vivido en Francia.\"\n• \"—Viviréis, Maximilien, y no seré de nadie sino de vos. ¿A qué hora? ¿Cuándo? ¿En este momento? Hablad, mandad, estoy pronta.\"\n• \"—...el señor de Noirtier ha parecido experimentar alguna simpatía hacia mí; y antes de huir se lo dirás todo; su consentimiento te servirá de escudo...\"\n• \"—...le amo, y no seré de nadie sino de él. Si me obligan a casarme con otro, me moriré o me mataré.\"\n• \"—¿Nos vendrá de vos nuestra salvación? —Sí. —¿Estáis seguro de ello? —Sí. —¿Nos dais vuestra palabra? —Sí.\"\n\n#ElCondeDeMontecristo #AlejandroDumas #LaPromesa #ValentineDeVillefort #MaximilienMorrel #Noirtier #LiteraturaClasica #ResumenDeLibros #NovelaHistorica #YouTubeLiterario #AudioLibros",
+          "date": "2026-12-07T18:16:25Z",
+          "duration": "PT8M16S",
           "url": "https://www.youtube.com/watch?v=IvHKCY7hbhU"
+        },
+        {
+          "id": "q3UfI9HIEQo",
+          "number": 74,
+          "title": "El conde de Montecristo — Capítulo 74: La bóveda de la familia Villefort",
+          "description": "Quienes acuden al entierro de la marquesa de Saint-Méran se encuentran con dos féretros. También ha llegado el cuerpo de su marido, el marqués. En el cementerio, Albert presenta a Maximilien Morrel al prometido de Valentine. Morrel recuerda su juramento y saluda a Franz d’Épinay sin dejar traslucir sus celos. Ya en casa, Villefort reúne al notario y a los testigos para firmar el contrato matrimonial. Asegura que su padre ni recuerda el nombre del novio. Entonces se abre la puerta del salón. Barrois trae un recado de Noirtier y pronuncia el nombre completo de Franz con todos sus títulos.\n\nFrases representativas\n\n• «Aquel hombre había visto ya a Valentine, había hablado con ella.»\n• «Pero ¿y el luto?»\n• «La ceremonia que se había concluido poco antes les parecía menos triste que la que iba a empezar.»\n• «…lo que yo busco es la felicidad.»\n• «…el señor Noirtier de Villefort desea hablar inmediatamente al señor Franz de Quesnel, barón d’Épinay.»\n\n#ElCondeDeMontecristo #AlejandroDumas #Villefort #Valentine #MaximilienMorrel #Noirtier #LiteraturaClásica",
+          "date": "2026-12-15T16:54:47Z",
+          "duration": "PT7M9S",
+          "url": "https://www.youtube.com/watch?v=q3UfI9HIEQo"
         }
       ],
       "amazonUrl": "https://www.amazon.es/s?i=stripbooks&k=El%20conde%20de%20Montecristo%20Alejandro%20Dumas"

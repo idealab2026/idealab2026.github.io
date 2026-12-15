@@ -87,16 +87,18 @@ class EpisodeMappingTests(unittest.TestCase):
 
     def test_real_montecristo_tomo_ii_filenames(self):
         videos = [c for c in MONTE["chapters"]
-                  if (m.chapter_interval(c["title"]) or (0,))[0] >= 51]
+                  if 51 <= (m.chapter_interval(c["title"]) or (0,))[0] <= 100]
         sources = [{"id": f"sourceid{number:08d}", "title": f"{number}.pdf",
                     "source_type": "pdf", "url": None}
                    for number in range(51, 101)]
         matched, unmatched = m.suggestions(videos, sources)
-        self.assertEqual(len(videos), 21)
-        self.assertEqual(len(matched), 21)
+        self.assertGreaterEqual(len(videos), 23)
+        self.assertEqual(len(matched), len(videos))
         self.assertEqual(unmatched, [])
         self.assertEqual(matched["oVMG6QzBK64"], ["sourceid00000051"])
         self.assertEqual(matched["BSoTWtrNVPc"], ["sourceid00000072"])
+        self.assertEqual(matched["IvHKCY7hbhU"], ["sourceid00000073"])
+        self.assertEqual(matched["q3UfI9HIEQo"], ["sourceid00000074"])
         self.assertNotIn("sourceid00000052", [src for ids in matched.values() for src in ids])
 
     def test_numeric_pdf_duplicates_must_be_rejected(self):
