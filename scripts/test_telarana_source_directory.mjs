@@ -127,7 +127,7 @@ for(const book of books){
 }
 const chapters=context.window.IdeaLabBookChapters;
 const sapiens=books.find(book=>book.slug==="sapiens");
-assert.equal(books.reduce((count,book)=>count+book.progress.sections.length,0),221);
+assert.equal(books.reduce((count,book)=>count+book.progress.sections.length,0),222);
 assert.equal(books.find(book=>book.slug==="1984").progress.sections.length,26,"F90 incluye los dos bloques finales del TXT");
 assert(books.every(book=>new Set(book.progress.sections.map(section=>section.title)).size===book.progress.sections.length));
 assert.equal(sapiens.progress.sections.length,21);
