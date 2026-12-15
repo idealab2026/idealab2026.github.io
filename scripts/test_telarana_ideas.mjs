@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 const home = fs.readFileSync("la-telarana/index.html","utf8");
 const ideas = fs.readFileSync("la-telarana/ideas/index.html","utf8");
-const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f92-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f94-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f95-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f96-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f97-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f83-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f90-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f91-review.js","utf8");
+const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f92-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f94-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f95-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f96-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f97-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f83-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f89-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f90-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f91-review.js","utf8");
 const pages = fs.readFileSync(".github/workflows/pages.yml","utf8");
 assert(home.includes('<th scope="col">Infografía</th>')&&ideas.includes('<th scope="col">Infografía</th>'));
 assert(home.includes('src="./source-infographics.js?')&&ideas.includes('src="../source-infographics.js?'));
@@ -364,6 +364,9 @@ assert(graph.nodes.some(n=>n.id==="idea-f96-alzheimer"&&n.evidence.some(e=>e.sou
 assert(ideas.includes('src="./data-f97-review.js')&&pages.includes('cp la-telarana/ideas/data-f97-review.js'));
 assert(graph.sourceProgress.F97.batches.length===9&&graph.sourceProgress.F97.batches.at(-1).end===1296);
 assert(graph.nodes.some(n=>n.id==="idea-f97-protestas"&&n.evidence.some(e=>e.sourceId==="F97")));
+assert(ideas.includes('src="./data-f89-review.js')&&pages.includes('cp la-telarana/ideas/data-f89-review.js'));
+assert(graph.sourceProgress["libro-psicologia-dinero"].batches.at(-1).end===90253);
+assert(graph.nodes.some(n=>n.id==="idea-f89-margen"&&n.evidence.some(e=>e.sourceId==="libro-psicologia-dinero")));
 assert(ideas.includes('src="./data-f90-review.js')&&pages.includes('cp la-telarana/ideas/data-f90-review.js'));
 assert(graph.sourceProgress["libro-1984"].batches.at(-1).end===718909);
 assert(graph.nodes.some(n=>n.id==="idea-f90-fotografia"&&n.evidence.some(e=>e.sourceId==="libro-1984")));
