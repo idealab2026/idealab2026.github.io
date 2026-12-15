@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c1b27">
+  <title>Análisis de la fuente · La Telaraña</title>
+  <link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=20261215-podcast3">
+</head>
+<body>
+  <a class="skip" href="#trace">Ir a las conexiones</a>
+  <header class="topbar">
+    <a class="brand" href="../">La Telaraña</a>
+    <a class="back" href="../ideas/">Volver al listado de fuentes</a>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="section-name">Lectura documentada</p>
+        <h1 id="page-title">Análisis de la fuente</h1>
+        <p id="source-title" class="source-title"></p>
+        <p id="source-lead" class="lead"></p>
+        <nav class="source-tabs" aria-label="Elegir podcast">
+          <a href="?f=95" data-source="95">F95 · Karp</a>
+          <a href="?f=96" data-source="96">F96 · Thiel</a>
+          <a href="?f=97" data-source="97">F97 · Araghchi</a>
+        </nav>
+        <div class="actions">
+          <a id="video-link" class="primary" target="_blank" rel="noopener noreferrer">Abrir vídeo original</a>
+          <a id="infographic-link" target="_blank" rel="noopener noreferrer">Ver infografía</a>
+        </div>
+      </div>
+      <div class="intro-diagram" aria-hidden="true"><span class="diagram-source">Pasaje</span><span class="diagram-arrow">⟶</span><span class="diagram-result">Elemento</span></div>
+    </section>
+    <p class="method">A la izquierda aparecen resúmenes editoriales de pasajes con enlace al momento del vídeo; a la derecha, la idea y la entidad asociadas en el grafo. Cada flecha documenta una extracción, no confirma por sí sola la afirmación. No se reproduce la transcripción íntegra. El audio sigue pendiente de cotejo.</p>
+    <section id="trace" aria-labelledby="trace-title">
+      <div class="trace-heading"><h2 id="trace-title">Del pasaje al grafo</h2><p id="trace-count"></p></div>
+      <div class="column-head" aria-hidden="true"><span>Pasaje resumido y localizador</span><span></span><span>Elemento incorporado</span></div>
+      <div id="rows" class="rows"></div>
+    </section>
+  </main>
+  <footer>La Telaraña · IDEA LAB · Las declaraciones se mantienen atribuidas a quien las formula.</footer>
+  <script>window.IDEALAB_IDEAS_GRAPH={nodes:[],edges:[],sourceProgress:{}};</script>
+  <script src="../fuente-95-alex-karp.js?v=20261215-texto"></script>
+  <script src="../fuente-96-thiel-douthat.js?v=20261215-texto"></script>
+  <script src="../fuente-97-araghchi-carlson.js?v=20261215-texto"></script>
+  <script src="../ideas/data-f95-review.js?v=20261215-texto"></script>
+  <script src="../ideas/data-f96-review.js?v=20261215-texto"></script>
+  <script src="../ideas/data-f97-review.js?v=20261215-texto"></script>
+  <script src="./visual-data.js?v=20261215-podcast3"></script>
+  <script src="./visual.js?v=20261215-podcast3"></script>
+</body>
+</html>

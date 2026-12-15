@@ -16,6 +16,8 @@ for(const ref of refs){
 assert.deepEqual(missing,[],"Scripts de La Telaraña omitidos en la distribución: "+missing.join(", "));
 assert(fs.existsSync("dist/la-telarana/source-infographics.js"),"Falta registro de infografías");
 assert(fs.existsSync("dist/la-telarana/source-analysis-links.js"),"Falta el enlace al análisis privado autorizado");
+for(const name of ["index.html","styles.css","visual-data.js","visual.js"])
+ assert(fs.existsSync("dist/la-telarana/analisis-fuente/"+name),"Falta la vista de análisis de fuentes: "+name);
 assert(fs.readFileSync("dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png").equals(fs.readFileSync("la-telarana/infografias/f94-obama-ia-confianza-democratica.png")),"Infografía F94 ausente o alterada");
 assert(fs.readFileSync("dist/la-telarana/infografias/f95-palantir-promesa-prueba.svg").equals(fs.readFileSync("la-telarana/infografias/f95-palantir-promesa-prueba.svg")),"Infografía F95 ausente o alterada");
 assert(fs.readFileSync("dist/la-telarana/infografias/f96-progreso-ia-poder.svg").equals(fs.readFileSync("la-telarana/infografias/f96-progreso-ia-poder.svg")),"Infografía F96 ausente o alterada");
