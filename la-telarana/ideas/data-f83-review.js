@@ -8115,7 +8115,7 @@ const pairs=[
  ["confesion-bajo-presion","acusacion-villefort-alcance","La presión condiciona la lectura de la acusación aún incompleta."]
 ];
 graph.edges.push(...pairs.map(([a,b,note],i)=>({id:`r-f83-c39-43-${i+1}`,from:`idea-f83-${a}`,to:`idea-f83-${b}`,kind:"relaciona",note,evidence:nodes.find(n=>n.id===`idea-f83-${b}`).evidence})));
-progress.batches.push(...book.canonicalDriveReview.batches.slice(-5).map(b=>({...b})));
+progress.batches.push(...book.canonicalDriveReview.batches.filter(b=>b.start>=985128&&b.end<=1112885).map(b=>({...b})));
 progress.lastRead="2026-12-15";
 }
 
@@ -33414,3 +33414,43 @@ progress.batches.push(...[
 ]);progress.lastRead="2026-12-14";
 })();
 applyF83Ch39to43();
+
+/* F83, capítulos 44–48: lectura conceptual de ficción; testimonios, acción y comentario editorial diferenciados. */
+(function(){
+"use strict";
+const graph=window.IDEALAB_IDEAS_GRAPH,progress=graph.sourceProgress["libro-conde-montecristo"];
+const book=window.IdeaLabBibliography.find(b=>b.slug==="conde-montecristo");
+const sha="68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731";
+if(!progress||progress.batches.at(-1).end!==1112885||book.canonicalDriveReview.batches.at(-1).end!==1262460)throw Error("F83: cursor 44–48 no reconciliado");
+const specs=[
+ ["agravio-relato-bertuccio","Un agravio histórico citado dentro de la ficción necesita atribución","Bertuccio sitúa el asesinato de su hermano entre violencias de 1815; la muerte familiar es parte de su relato novelado, y las notas históricas no la acreditan.",44,1112885,1121500],
+ ["venganza-justicia-distinta","La omisión judicial alegada no convierte la vendetta en justicia","Bertuccio recuerda la respuesta que atribuye a Villefort y decide perseguirlo; la decisión de apuñalarlo es propia del personaje.",44,1119000,1128000],
+ ["rescate-nino-no-clinica","Un rescate narrativo no establece un procedimiento clínico","Bertuccio cuenta que encontró con vida al recién nacido y lo atendió; los detalles del relato no se emplean como instrucción sanitaria.",44,1126500,1131500],
+ ["caracterizacion-benedetto-fuente","La descripción moral de Benedetto procede de una voz implicada","Bertuccio lo retrata como niño cruel y explica su crianza; son recuerdos y juicios de su tutor, no diagnóstico ni causalidad probada.",44,1136000,1143000],
+ ["observacion-frente-confesion","Ver las consecuencias de una agresión no equivale a presenciarla","Bertuccio estaba dormido cuando oye los ruidos en la posada; encuentra a Joannès y la Carconte heridos, y atribuye después la autoría a la confesión de Caderousse.",45,1164000,1175000],
+ ["cargo-por-indicios-incompletos","Los indicios materiales requieren reconstruir quién actuó","Los gendarmes detienen a Bertuccio cubierto de sangre; la narración explica una vía alternativa para esa sangre y la investigación continúa.",45,1168000,1174000],
+ ["rectificacion-supervivencia-villefort","Una inferencia de muerte debe corregirse ante información posterior","Bertuccio cree que mató a Villefort en Auteuil; el conde señala al final del relato que el magistrado no ha muerto.",45,1179000,1183000],
+ ["credito-ilimitado-negociacion","Un crédito ilimitado requiere condiciones operativas concretas","Danglars cuestiona la carta de crédito; el conde fija seis millones como previsión del primer año y pide quinientos mil para el día siguiente.",46,1199000,1210000],
+ ["origen-fortuna-autodeclarado","Una historia del origen de la fortuna sigue siendo autodeclarada","El conde afirma a Danglars que su riqueza procede de un tesoro familiar; la escena documenta su respuesta, sin comprobarla.",46,1207000,1211750],
+ ["incentivos-control-servicio","Recompensa y amenaza pueden coexistir en una relación de servicio","El conde promete un fondo futuro a Baptistin y amenaza con despedirlo si comenta sus actos; su descripción de Ali como esclavo es una afirmación del personaje.",46,1191000,1197000],
+ ["rescate-plan-causa-incierta","Preparar un rescate no prueba haber causado el peligro","El conde ordena a Ali detener los caballos antes del incidente; el capítulo muestra el rescate pero no el origen de la estampida.",47,1221000,1230000],
+ ["elixir-eficacia-no-generalizable","La reacción de Édouard no acredita eficacia médica general","Édouard recupera el sentido tras recibir una gota de un preparado del conde; el texto no identifica la sustancia ni permite extrapolar un tratamiento.",47,1225000,1232000],
+ ["reputacion-relato-circulante","La reputación crece al circular versiones de un mismo episodio","Héloïse escribe a la baronesa y el círculo parisino y la prensa repiten el rescate; esas versiones no añaden prueba sobre la causa del accidente.",47,1230000,1236738],
+ ["providencia-autorizacion","La pretensión de actuar como Providencia es una postura del conde","Ante Villefort, el conde afirma querer recompensar y castigar como agente providencial; la conversación no demuestra una misión divina.",48,1246000,1258500],
+ ["talion-vs-justicia","El diálogo enfrenta ley estatal y represalia personal","Villefort defiende el trabajo jurídico y el conde el talión; ambos argumentos pertenecen a los personajes y no se trasladan como conclusión normativa.",48,1243000,1250000],
+ ["discapacidad-juicio-personaje","El juicio de Villefort sobre la discapacidad revela su perspectiva","Villefort describe a Noirtier tras una parálisis con términos despectivos; se atribuyen a él y no se aceptan como descripción médica o moral.",48,1257500,1262460]
+];
+const nodes=specs.map(([suffix,title,description,chapter,start,end])=>({id:"idea-f83-"+suffix,title,statement:description+" Interpretación de ficción, no evidencia empírica.",kind:"mecanismo",domain:"Psicología y cultura",status:"marco_analitico",origin:"desglose_editorial",source:{sourceId:"libro-conde-montecristo",title:"El conde de Montecristo",author:"Alejandro Dumas",location:`Capítulo ${chapter}`,exactQuote:false},inquiry:"¿Qué observación y qué testimonio sostienen esta lectura, y cuál es su límite?",ontology:"literary_interpretation",evidence:[{sourceId:"libro-conde-montecristo",anchor:`Capítulo ${chapter}`,characterRange:[start,end],archiveSha256:sha,readAt:"2026-12-15",role:"interpretacion_literaria",description,verifiedFromCanonical:true,speaker:"Narrador y personajes de la novela de Alejandro Dumas"}]}));
+const ids=new Set(graph.nodes.map(n=>n.id));
+if(nodes.some(n=>ids.has(n.id)))throw Error("F83: idea duplicada");
+graph.nodes.push(...nodes);
+const pairs=[
+ ["agravio-relato-bertuccio","venganza-justicia-distinta","La queja por inacción judicial antecede a la decisión de venganza del personaje."],
+ ["observacion-frente-confesion","cargo-por-indicios-incompletos","La detención inicial se basa en indicios que el relato explica de otra manera."],
+ ["rescate-plan-causa-incierta","reputacion-relato-circulante","La difusión pública amplifica el rescate sin aclarar la causa del desbocamiento."],
+ ["providencia-autorizacion","talion-vs-justicia","La misión proclamada por el conde se opone a la justicia institucional en el diálogo."]
+];
+graph.edges.push(...pairs.map(([a,b,note],i)=>({id:`r-f83-c44-48-${i+1}`,from:`idea-f83-${a}`,to:`idea-f83-${b}`,kind:"relaciona",note,evidence:nodes.find(n=>n.id===`idea-f83-${b}`).evidence})));
+progress.batches.push(...book.canonicalDriveReview.batches.slice(-5).map(b=>({...b})));
+progress.lastRead="2026-12-15";
+})();

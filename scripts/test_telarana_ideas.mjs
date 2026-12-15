@@ -140,14 +140,14 @@ assert.equal(monteChapters.sections[0].percent,100,"F83 capítulo 1 conceptual c
 assert.equal(monteChapters.sections[1].percent,100,"F83 capítulo 2 conceptual completo");
 assert.equal(monteChapters.sections[2].percent,100,"F83 capítulo 3 conceptual completo");
 for(let i=3;i<38;i++)assert.equal(monteChapters.sections[i].percent,100,"F83 capítulo "+(i+1)+" conceptual completo");
-for(let i=38;i<43;i++)assert.equal(monteChapters.sections[i].percent,100,"F83 capítulo "+(i+1)+" conceptual completo");
-assert.equal(monteChapters.sections[43].percent,0,"F83 capítulo 44 no auditado");
+for(let i=38;i<48;i++)assert.equal(monteChapters.sections[i].percent,100,"F83 capítulo "+(i+1)+" conceptual completo");
+assert.equal(monteChapters.sections[48].percent,0,"F83 capítulo 49 no auditado");
 assert.match(monteChapters.sections[1].title,/^2\./);
 assert.equal(progress[monte.id].batches[0].end,3400,"Conservar lote previo F83");
 assert.equal(progress[monte.id].batches[1].end,19056);
 assert.equal(progress[monte.id].batches[2].end,32795);
 assert.equal(progress[monte.id].batches[3].end,54594);
-assert.deepEqual(Array.from(progress[monte.id].batches.slice(4).map(b=>b.end)),[67750,94187,117431,140718,163285,176260,195433,212167,226074,246334,270442,308237,329827,368452,395230,417281,428173,454999,472262,490150,511185,525183,552938,584493,597791,626249,658170,716830,729603,801615,855409,890042,933053,970530,985128,1030468,1057649,1088485,1098083,1112885]);
+assert.deepEqual(Array.from(progress[monte.id].batches.slice(4).map(b=>b.end)),[67750,94187,117431,140718,163285,176260,195433,212167,226074,246334,270442,308237,329827,368452,395230,417281,428173,454999,472262,490150,511185,525183,552938,584493,597791,626249,658170,716830,729603,801615,855409,890042,933053,970530,985128,1030468,1057649,1088485,1098083,1112885,1160843,1185670,1211750,1236738,1262460]);
 assert(graph.nodes.some(n=>n.id==="idea-f83-testimonio-incentivo-patrimonial"&&n.evidence.some(e=>e.characterRange[0]>=525183)));
 assert(graph.nodes.some(n=>n.id==="idea-f83-registro-oficial-error"&&n.evidence.some(e=>e.characterRange[0]>=584493)));
 assert(graph.nodes.some(n=>n.id==="idea-f83-conocimiento-capital-inalienable"&&n.evidence.some(e=>e.characterRange[0]>=395230)));
