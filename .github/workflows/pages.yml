@@ -441,6 +441,8 @@ jobs:
           cp la-telarana/fuente-80-feijoo-jordi.js dist/la-telarana/fuente-80-feijoo-jordi.js
           node scripts/test_telarana_palantir.mjs
           cp la-telarana/palantir.js dist/la-telarana/
+          mkdir -p dist/la-telarana/investigaciones
+          cp la-telarana/investigaciones/index.html la-telarana/investigaciones/palantir.webp dist/la-telarana/investigaciones/
           mkdir -p dist/la-telarana/palantir
           cp la-telarana/palantir/index.html la-telarana/palantir/mapa.js la-telarana/palantir/estudio.css dist/la-telarana/palantir/
           cp la-telarana/marcial-dorado-contexto-20261208.js dist/la-telarana/marcial-dorado-contexto-20261208.js
