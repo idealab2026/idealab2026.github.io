@@ -45124,8 +45124,35 @@
         "id": "milton-friedman",
         "name": "Milton Friedman",
         "kind": "Persona",
+        "characterRange": [28, 43],
         "note": "Espinosa de los Monteros cita el ejemplo del lápiz que usa Friedman para explicar la coordinación a través del mercado."
-      }
+      },
+      {"id":"yuri-bezmenov","name":"Yuri Bezmenov","characterRange":[4697,4710],"kind":"Persona","note":"El autor usa la entrevista de 1984 como marco interpretativo; sus porcentajes de actividad de la KGB y su extrapolación al presente no quedan probados por el libro."},
+      {"id":"kgb","name":"KGB","characterRange":[5467,5470],"kind":"Organización","note":"Servicio de inteligencia soviético citado a través de las declaraciones de Bezmenov."},
+      {"id":"sydney-schanberg","name":"Sydney Schanberg","characterRange":[15304,15320],"kind":"Persona","note":"Periodista que aparece en el recuerdo autobiográfico del autor sobre Camboya y la película The Killing Fields."},
+      {"id":"dith-pran","name":"Dith Pran","characterRange":[15346,15355],"kind":"Persona","note":"Periodista camboyano cuya experiencia se relata en el capítulo inicial."},
+      {"id":"khmer-rouge","name":"Jemeres Rojos","characterRange":[15473,15484],"kind":"Organización","note":"Régimen camboyano invocado en el argumento anticomunista del autor; magnitudes y episodios requieren fuentes independientes."},
+      {"id":"george-orwell","name":"George Orwell","characterRange":[19241,19254],"kind":"Persona","note":"Autor de 1984; la comparación de su ficción con la política española actual es una opinión de Espinosa de los Monteros."},
+      {"id":"al-ries","name":"Al Ries","characterRange":[22572,22579],"kind":"Persona","note":"Coautor de Las 22 leyes inmutables del marketing citado en el razonamiento sobre percepción."},
+      {"id":"jack-trout","name":"Jack Trout","characterRange":[22559,22569],"kind":"Persona","note":"Coautor de Las 22 leyes inmutables del marketing citado junto a Al Ries."},
+      {"id":"pablo-iglesias","name":"Pablo Iglesias Turrión","characterRange":[32005,32019],"kind":"Persona","note":"El libro reproduce intervenciones políticas y les atribuye una intención de manipulación; esta última es interpretación del autor."},
+      {"id":"inigo-errejon","name":"Íñigo Errejón","characterRange":[37182,37189],"kind":"Persona","note":"El libro cita un discurso sobre organización política y añade una imputación de uso de dinero público que no queda acreditada por el pasaje."},
+      {"id":"antonio-gramsci","name":"Antonio Gramsci","characterRange":[55404,55419],"kind":"Persona","note":"Pensador al que el libro vincula con su tesis de cambio cultural; la cadena causal contemporánea no está demostrada."},
+      {"id":"agenda-2030","name":"Agenda 2030","characterRange":[58762,58773],"kind":"Documento","note":"Marco de Naciones Unidas invocado por el autor; la meta 3.7 debe leerse en su formulación oficial, sin equiparar automáticamente salud reproductiva con aborto."},
+      {"id":"greta-thunberg","name":"Greta Thunberg","characterRange":[73640,73654],"kind":"Persona","note":"Activista ambiental mencionada en una crítica valorativa del autor."},
+      {"id":"black-lives-matter","name":"Black Lives Matter","characterRange":[75052,75070],"kind":"Organización","note":"Movimiento mencionado; el libro infiere dirección y financiación ideológica sin presentar prueba suficiente en el pasaje."},
+      {"id":"blackrock","name":"BlackRock","characterRange":[103836,103845],"kind":"Organización","note":"Gestora citada en el debate ESG y el episodio del fondo escolar de Texas; los importes y fechas requieren cotejo con las fuentes originales."},
+      {"id":"escuela-salamanca","name":"Escuela de Salamanca","characterRange":[127889,127909],"kind":"Movimiento intelectual","note":"Tradición intelectual española que el autor sitúa en una genealogía de la libertad; las prioridades históricas son interpretativas."},
+      {"id":"francisco-vitoria","name":"Francisco de Vitoria","characterRange":[128503,128523],"kind":"Persona","note":"Pensador de la Escuela de Salamanca citado por su reflexión sobre el derecho de gentes y los pueblos americanos."},
+      {"id":"fidel-castro","name":"Fidel Castro","characterRange":[144144,144156],"kind":"Persona","note":"Figura central del apartado sobre Cuba; las cifras de muertes y las imputaciones de apoyo a grupos requieren verificación diferenciada."},
+      {"id":"che-guevara","name":"Che Guevara","characterRange":[17637,17648],"kind":"Persona","note":"El libro cita su discurso de 1964 y formula valoraciones políticas; la literalidad y contexto de la cita exigen fuente primaria."}
+    ],
+    "relationships": [
+      {"a":"sydney-schanberg","b":"dith-pran","type":"Colaboración relatada","claimStatus":"mencion_en_obra","confidence":"indicio","characterRange":[15290,16300],"note":"El libro relata su trabajo periodístico y la separación posterior en Camboya; la secuencia concreta se atribuye al autor."},
+      {"a":"yuri-bezmenov","b":"kgb","type":"Antigua vinculación relatada","claimStatus":"mencion_en_obra","confidence":"indicio","characterRange":[4600,5700],"note":"Se presenta a Bezmenov como exagente; los porcentajes de actividad que cita no se verifican aquí."},
+      {"a":"al-ries","b":"jack-trout","type":"Coautoría mencionada","claimStatus":"mencion_en_obra","confidence":"indicio","characterRange":[22400,22900],"note":"El autor los presenta juntos al explicar la ley de la percepción."},
+      {"a":"francisco-vitoria","b":"escuela-salamanca","type":"Pertenencia intelectual mencionada","claimStatus":"mencion_en_obra","confidence":"indicio","characterRange":[127800,129000],"note":"El libro presenta a Vitoria dentro de la Escuela de Salamanca; la prioridad histórica atribuida queda pendiente de contraste."},
+      {"a":"fidel-castro","b":"che-guevara","type":"Alianza política relatada","claimStatus":"mencion_en_obra","confidence":"indicio","characterRange":[144000,145500],"note":"El libro vincula a ambos en la revolución cubana y formula acusaciones cuyo alcance requiere fuentes independientes."}
     ],
     "canonicalDriveReview": {
       "version": 1,
@@ -45143,7 +45170,10 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Primera extracción de entidades y atribuciones del pasaje: «Introducción y 1984», parábola del lápiz."
-        }
+        },
+        {"start":3550,"end":22384,"sha256":"798e2a3e506966c3086890876bff4c1a702e09051467d078b1c720c0067e0d15","readAt":"2026-12-15","method":"Lectura íntegra del apartado 1 cotejado con el TXT de Drive institucional; SHA-256 de subcadena UTF-16.","findings":"Bezmenov, Camboya y recuerdos de 1984; separación de testimonio, ficción de Orwell e interpretación política."},
+        {"start":22384,"end":106367,"sha256":"b7541620c28a9c78b75c97186a364a18e92c03d0fd258be2f5a38ebb5cd8ddcf","readAt":"2026-12-15","method":"Lectura íntegra del apartado 2 cotejado con el TXT de Drive institucional; SHA-256 de subcadena UTF-16.","findings":"Percepción, lenguaje político, activismo, Agenda 2030 y ESG; imputaciones causales atribuidas y meta 3.7 contrastada."},
+        {"start":106367,"end":153219,"sha256":"77f05ea0610b6ff5b94c30b9b3dd3ef7525efd779235c5d54ef284f5f3db3069","readAt":"2026-12-15","method":"Lectura íntegra del apartado 3 cotejado con el TXT de Drive institucional; SHA-256 de subcadena UTF-16.","findings":"Historia e identidad españolas, Escuela de Salamanca, América y Cuba; cifras e imputaciones históricas pendientes de contraste específico."}
       ]
     }
   }

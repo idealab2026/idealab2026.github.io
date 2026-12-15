@@ -180613,7 +180613,10 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Extracción conceptual y formulación de una pregunta de contraste: El sistema de precios como mecanismo de coordinación."
-        }
+        },
+        {"start":3550,"end":22384,"sha256":"798e2a3e506966c3086890876bff4c1a702e09051467d078b1c720c0067e0d15","readAt":"2026-12-15","method":"Lectura directa del texto de Drive, cotejado carácter por carácter con el TXT de custodia.","findings":"Bezmenov, Camboya y Orwell; atribución de testimonio y analogía."},
+        {"start":22384,"end":106367,"sha256":"b7541620c28a9c78b75c97186a364a18e92c03d0fd258be2f5a38ebb5cd8ddcf","readAt":"2026-12-15","method":"Lectura directa del texto de Drive, cotejado carácter por carácter con el TXT de custodia.","findings":"Percepción, lenguaje político, activismo, ODS y ESG; contraste selectivo."},
+        {"start":106367,"end":153219,"sha256":"77f05ea0610b6ff5b94c30b9b3dd3ef7525efd779235c5d54ef284f5f3db3069","readAt":"2026-12-15","method":"Lectura directa del texto de Drive, cotejado carácter por carácter con el TXT de custodia.","findings":"Identidad e historia de España, Escuela de Salamanca y Cuba; cifras pendientes."}
       ]
     }
   }

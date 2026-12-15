@@ -15028,4 +15028,23 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "f97-propuesta-golfo": ["oriente","disciplina: propuesta diplomática iraní, no acuerdo regional verificado."],
   "f97-f16": ["oriente","contexto_documentado: incidente militar en las inmediaciones del estrecho de Ormuz."],
   "f97-protestas-2026": ["oriente","contexto_documentado: protestas y víctimas sujetas a investigación independiente."]
+  ,"libro-espana-solucion-yuri-bezmenov": ["historia","actividad: exagente soviético citado por el autor; su testimonio no valida extrapolaciones actuales."]
+  ,"libro-espana-solucion-kgb": ["historia","contexto_historico: servicio soviético mencionado mediante la entrevista de Bezmenov."]
+  ,"libro-espana-solucion-sydney-schanberg": ["cultura","actividad: periodista cuya experiencia en Camboya se relata en el libro."]
+  ,"libro-espana-solucion-dith-pran": ["cultura","actividad: periodista camboyano cuya experiencia se relata en el libro."]
+  ,"libro-espana-solucion-khmer-rouge": ["historia","contexto_documentado: régimen camboyano mencionado; los episodios se mantienen atribuidos."]
+  ,"libro-espana-solucion-george-orwell": ["cultura","actividad: novelista y referente de una analogía política atribuida."]
+  ,"libro-espana-solucion-al-ries": ["cultura","actividad: escritor de marketing citado sobre percepción."]
+  ,"libro-espana-solucion-jack-trout": ["cultura","actividad: escritor de marketing citado sobre percepción."]
+  ,"libro-espana-solucion-pablo-iglesias": ["espana","actividad: político español citado sobre discurso político."]
+  ,"libro-espana-solucion-inigo-errejon": ["espana","actividad: político español citado sobre organización política."]
+  ,"libro-espana-solucion-antonio-gramsci": ["sociedad","instituciones_civiles: pensador referido por su influencia política y cultural; identidad compartida con F78."]
+  ,"libro-espana-solucion-agenda-2030": ["global","cooperacion: agenda multilateral de Naciones Unidas, cuya meta 3.7 se contrasta con su texto oficial."]
+  ,"libro-espana-solucion-greta-thunberg": ["sociedad","actividad: activista ambiental mencionada en una crítica valorativa."]
+  ,"libro-espana-solucion-black-lives-matter": ["sociedad","actividad: movimiento social al que el autor atribuye una dirección ideológica."]
+  ,"libro-espana-solucion-blackrock": ["finanzas","actividad: gestora citada por sus contratos con un fondo escolar estadounidense."]
+  ,"libro-espana-solucion-escuela-salamanca": ["historia","disciplina: movimiento intelectual histórico español."]
+  ,"libro-espana-solucion-francisco-vitoria": ["historia","actividad: teólogo y jurista de la Escuela de Salamanca."]
+  ,"libro-espana-solucion-fidel-castro": ["historia","actividad: dirigente cubano referido en afirmaciones históricas que requieren contraste."]
+  ,"libro-espana-solucion-che-guevara": ["historia","actividad: revolucionario citado mediante un discurso que requiere fuente primaria."]
 };
