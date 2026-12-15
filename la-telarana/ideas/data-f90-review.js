@@ -1,4 +1,4 @@
-/* F90: partes 1 y 2 completas y parte 3 hasta capítulo 2; lectura canónica de ficción. */
+/* F90: partes 1 y 2 completas y parte 3 hasta capítulo 3; lectura canónica de ficción. */
 (function(){
 "use strict";
 const graph=window.IDEALAB_IDEAS_GRAPH;
@@ -6,7 +6,7 @@ if(!graph||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw Error(
 const sourceId="libro-1984",title="1984",author="George Orwell";
 const hash="ec796b333eae6aa2e3559f0b2f8b5f43d5a4981932b598cec400c67110c2f2a7";
 const book=(window.IdeaLabBibliography||[]).find(item=>item.id===sourceId);
-if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==515152)throw Error("F90: revisión canónica desincronizada");
+if(!book||book.canonicalDriveReview?.sha256!==hash||book.canonicalDriveReview.batches.at(-1).end!==541368)throw Error("F90: revisión canónica desincronizada");
 graph.sourceProgress[sourceId]=book.canonicalDriveReview;
 function ev(a,b,description){return {sourceId,anchor:"Caracteres "+a+"–"+(b-1),characterRange:[a,b],archiveSha256:hash,readAt:"2026-12-15",role:"interpretacion_literaria",description,verifiedFromCanonical:true,speaker:"Narrador y personajes de la novela"};}
 const specs=[
@@ -46,7 +46,13 @@ const specs=[
  ["dedos-coaccion","Coacción sobre percepción y respuesta","O'Brien utiliza dolor y sugestión para que Winston acepte contar cinco dedos donde hay cuatro. La escena muestra un proceso de sometimiento de un personaje, sin demostrar una ley psicológica universal.","Psicología y cultura","¿Cómo separar percepción, declaración por miedo y recuerdo posterior bajo coacción?",494500,500000],
  ["conversion-declarada","El objetivo del interrogatorio según O'Brien","O'Brien dice que el Partido quiere convertir interiormente a sus opositores antes de eliminarlos. Es una declaración de un ejecutor en el universo ficticio, no prueba independiente de que todos los casos sigan ese patrón.","Política","¿Qué evidencia permitiría comprobar una política institucional más allá del discurso de un agente?",500000,507700],
  ["julia-declarada","La supuesta traición de Julia sigue sin verificarse","O'Brien asegura a Winston que Julia ya lo traicionó, pero el capítulo no muestra un testimonio directo de ella. La afirmación debe conservar su atribución a O'Brien.","Método","¿Cómo comprobar una declaración de un interrogador sobre una tercera persona ausente?",512500,513400],
- ["hermandad-enigma","La existencia de la Hermandad permanece abierta","Al preguntarle Winston si la Hermandad existe, O'Brien responde que no lo sabrá nunca. Sus afirmaciones anteriores sobre la organización quedan sin corroboración.","Método","¿Qué cambia en una inferencia cuando su fuente retira la posibilidad de verificación?",513800,514500]
+ ["hermandad-enigma","La existencia de la Hermandad permanece abierta","Al preguntarle Winston si la Hermandad existe, O'Brien responde que no lo sabrá nunca. Sus afirmaciones anteriores sobre la organización quedan sin corroboración.","Método","¿Qué cambia en una inferencia cuando su fuente retira la posibilidad de verificación?",513800,514500],
+ ["coautoria-obrien","Una nueva declaración cambia la atribución del libro","O'Brien dice haber colaborado en el libro que lleva el nombre de Goldstein. Es una declaración posterior de un torturador, no una prueba material de autoría; la portada por sí sola tampoco la probaba.","Método","¿Qué pruebas de procedencia permitirían atribuir un manuscrito más allá de portada y confesión?",516500,517200],
+ ["poder-fin","El poder como fin según la doctrina de O'Brien","O'Brien afirma que el Partido busca el poder por sí mismo. La escena permite atribuirle esa doctrina, pero no convertir cada motivación de cada agente en un hecho demostrado.","Política","¿Qué evidencia separaría retórica institucional, incentivos y conducta real?",519300,522000],
+ ["realidad-coaccion","Negación de hechos físicos como técnica de sometimiento","O'Brien afirma que el Partido controla la materia y alterna descripciones incompatibles de la Tierra y las estrellas. El intercambio muestra su estrategia de doblepiensa bajo coacción, no una descripción válida de la naturaleza.","Método","¿Cómo conservar una referencia externa de realidad cuando una autoridad impone narrativas contradictorias?",523000,528000],
+ ["futuro-declarado","El futuro de crueldad es una proyección de O'Brien","O'Brien describe un orden perpetuo de miedo, ruptura de vínculos y castigo. El pasaje documenta su programa verbal, no que todos sus pronósticos lleguen a cumplirse.","Política","¿Qué diferencia hay entre intención declarada, capacidad institucional y resultado futuro?",527000,534000],
+ ["culpa-invertida","El verdugo atribuye a la víctima el daño que causó","Después de que Winston vea su cuerpo devastado, O'Brien le dice que la culpa es suya por rebelarse. La causalidad inmediata de los golpes y privaciones corresponde a quienes lo retienen en la escena.","Psicología y cultura","¿Cómo distinguir atribución de culpa y secuencia causal documentada en testimonios de coerción?",535000,539500],
+ ["traicion-julia-matiz","Confesión de datos y lealtad afectiva no son lo mismo","Winston reconoce que bajo tortura contó todo sobre Julia, pero afirma que no dejó de quererla; O'Brien acepta ese sentido restringido de no haberla traicionado. El texto diferencia divulgación forzada y sentimiento.","Psicología y cultura","¿Qué definiciones de traición se están usando y qué evidencia permite sostener cada una?",539500,541368]
 ];
 const nodes=specs.map(r=>{const [key,label,statement,domain,inquiry,a,b]=r;return {id:"idea-f90-"+key,title:label,statement,kind:"concepto",domain,status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title,author,location:"Caracteres "+a+"–"+(b-1),exactQuote:false},inquiry,evidence:[ev(a,b,statement)],ontology:"literary_interpretation"};});
 const pairs=[
@@ -80,7 +86,13 @@ const pairs=[
  ["dedos-coaccion","doblepiensa","ejemplo","O'Brien intenta imponer una respuesta contradictoria mediante dolor y manipulación de memoria."],
  ["conversion-declarada","confesion-coaccion","relaciona","O'Brien afirma que busca conversión interior; las confesiones firmadas prueban solo conducta bajo coacción."],
  ["julia-declarada","sospecha","requisito_probatorio","Una afirmación de O'Brien sobre Julia requiere corroboración como las sospechas previas de Winston."],
- ["hermandad-enigma","hermandad-declarada","objecion","O'Brien deja sin verificar su declaración anterior de pertenencia a la Hermandad."]
+ ["hermandad-enigma","hermandad-declarada","objecion","O'Brien deja sin verificar su declaración anterior de pertenencia a la Hermandad."],
+ ["coautoria-obrien","guerra-excedente","requisito_probatorio","La nueva atribución obliga a mantener las tesis del libro como texto inserto cuya procedencia es disputada."],
+ ["poder-fin","motivo-abierto","desarrollo","O'Brien ofrece una respuesta al porqué que Winston no encontraba en los capítulos del libro leído."],
+ ["realidad-coaccion","dedos-coaccion","desarrollo","La negación verbal de hechos físicos amplía el experimento coercitivo de los dedos."],
+ ["futuro-declarado","poder-fin","desarrollo","O'Brien proyecta consecuencias futuras de la doctrina del poder por el poder."],
+ ["culpa-invertida","confesion-coaccion","relaciona","Ambas escenas muestran cómo la autoridad convierte conductas obtenidas bajo daño en supuesta responsabilidad de la víctima."],
+ ["traicion-julia-matiz","julia-declarada","objecion","La afirmación genérica de O'Brien sobre traición necesita una definición que distinga información forzada y sentimientos."]
 ];
 const byKey=new Map(specs.map(r=>[r[0],r]));
 const edges=pairs.map((r,i)=>{const [a,b,kind,note]=r,x=byKey.get(a),y=byKey.get(b);return {id:"r-f90-"+String(i+1).padStart(3,"0"),from:"idea-f90-"+a,to:"idea-f90-"+b,kind,note,evidence:[ev(x[5],x[6],note),ev(y[5],y[6],note)]};});
