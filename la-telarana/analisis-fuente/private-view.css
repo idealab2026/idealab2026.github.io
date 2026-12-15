@@ -28,4 +28,6 @@
 .native-element{margin:0 0 2px;color:var(--text);font-size:12px;line-height:1.23}
 .native-element:last-child{margin-bottom:0}
 .native-element b{color:var(--teal)}
+.source-f01 .native-row,.source-f01 .column-head.native-head{grid-template-columns:88px minmax(0,1fr) 54px minmax(250px,320px)}
 @media(max-width:820px){.column-head.native-head{display:none}.native-row{grid-template-columns:61px minmax(0,1fr) 28px;gap:5px}.native-results{grid-column:2/4;padding:0 0 5px}.native-results:empty{display:none}.native-arrow{font-size:18px}.native-row:not(.native-selected) .native-arrow{display:none}.native-time{font-size:10px}}
+@media(max-width:820px){.source-f01 .native-row{grid-template-columns:84px minmax(0,1fr) 28px}}
