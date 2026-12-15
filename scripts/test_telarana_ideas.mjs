@@ -81,9 +81,9 @@ assert(!matchSources(new Set(),new Set(["F01"])));
  allButton.fire("click");assert.equal(controls.keys(),null);assert.equal(changes,4);
 }
 const context={window:{}};
-vm.runInNewContext(dataset,context,{timeout:3000});
 vm.runInNewContext(fs.readFileSync("la-telarana/biblioteca-capitulos.js","utf8"),context);
 vm.runInNewContext(fs.readFileSync("la-telarana/fuentes-biblioteca.js","utf8"),context);
+vm.runInNewContext(dataset,context,{timeout:3000});
 const books=context.window.IdeaLabBibliography;
 const bookIds=new Set(books.map(b=>b.id));
 const isSource=id=>/^F\d{2,}$/.test(id)||bookIds.has(id);
@@ -365,7 +365,7 @@ assert(ideas.includes('src="./data-f97-review.js')&&pages.includes('cp la-telara
 assert(graph.sourceProgress.F97.batches.length===9&&graph.sourceProgress.F97.batches.at(-1).end===1296);
 assert(graph.nodes.some(n=>n.id==="idea-f97-protestas"&&n.evidence.some(e=>e.sourceId==="F97")));
 assert(ideas.includes('src="./data-f90-review.js')&&pages.includes('cp la-telarana/ideas/data-f90-review.js'));
-assert(graph.sourceProgress["libro-1984"].batches.at(-1).end===204352);
+assert(graph.sourceProgress["libro-1984"].batches.at(-1).end===287220);
 assert(graph.nodes.some(n=>n.id==="idea-f90-fotografia"&&n.evidence.some(e=>e.sourceId==="libro-1984")));
 assert(ideas.includes('src="./data-f91-review.js')&&pages.includes('cp la-telarana/ideas/data-f91-review.js'));
 assert(graph.sourceProgress["libro-espana-solucion"].batches.at(-1).end===153219);
