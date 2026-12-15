@@ -45335,6 +45335,38 @@
 ];
 
  const base = "https://idealab2026.github.io";
+ /* F83, capítulos 39–43. La novela y sus declaraciones permanecen en la ontología de ficción. */
+ const monte39 = records.find((book) => book.slug === "conde-montecristo");
+ if (!monte39 || monte39.canonicalDriveReview.batches.at(-1).end !== 985128) throw Error("F83: cursor anterior no reconciliado");
+ const monteSha = monte39.canonicalDriveReview.sha256;
+ const monteSource = base + "/biblioteca-montecristo/?libro=conde-montecristo";
+ const narrative = [
+  ["reunion-paris-conde", "Presentación parisina del conde", "Acontecimiento ficticio", 39, 985128, 1030468, "Albert reúne a sus amistades y el conde llega a la hora prometida; las dudas de los invitados sobre sus títulos y riqueza quedan como opiniones de personajes."],
+  ["chateau-renaud", "Château-Renaud", "Personaje ficticio", 39, 985128, 1030468, "Relata que Maximilien Morrel le salvó la vida en Argelia; la historia es su testimonio dentro de la novela."],
+  ["beauchamp", "Beauchamp", "Personaje ficticio", 39, 985128, 1030468, "Periodista presente en la reunión de Albert; pregunta por el relato de Château-Renaud."],
+  ["debray", "Debray", "Personaje ficticio", 39, 985128, 1030468, "Secretario ministerial del círculo de Albert; anuncia que investigará al conde."],
+  ["eugenie-danglars", "Eugénie Danglars", "Personaje ficticio", 40, 1030468, 1057649, "Albert menciona un proyecto de matrimonio; en estos capítulos no se ha celebrado."],
+  ["retrato-mercedes", "Retrato de Mercédès en la habitación de Albert", "Objeto ficticio", 41, 1057649, 1088485, "El conde reacciona al verlo; la identidad de la retratada la confirma Albert, pero el motivo de la reacción no se declara en esta escena."],
+  ["visita-morcerf-conde", "Primera visita del conde a los Morcerf", "Acontecimiento ficticio", 41, 1057649, 1088485, "Albert presenta al conde a sus padres; Mercédès manifiesta emoción y luego recomienda prudencia a su hijo."],
+  ["casa-auteuil", "Casa de Auteuil, calle de La Fontaine 28", "Lugar ficticio", 42, 1088485, 1098083, "El conde compra la casa en la trama; el número y la titularidad pertenecen al universo narrativo y no acreditan un inmueble histórico."],
+  ["confesion-bertuccio-auteuil", "Relato de Bertuccio sobre Auteuil", "Declaración ficticia", 43, 1098083, 1112885, "Bertuccio afirma que ejecutó una venganza en el jardín, pero aquí todavía no expone todos sus hechos; el conde lo presiona para que hable."]
+ ];
+ monte39.entities.push(...narrative.map(([id,name,kind,chapter,start,end,note]) => ({id,name,kind,subtitle:`Universo narrativo · F83 · capítulo ${chapter}`,note:`Capítulo ${chapter} · ${note}`,characterRange:[start,end],archiveSha256:monteSha,ontology:"fiction"})));
+ monte39.relationships.push(...[
+  {a:"chateau-renaud",b:"hijo-morrel",type:"Ficción · Testimonio de rescate",note:"Château-Renaud narra que Maximilien lo rescató en Argelia; es un testimonio del personaje, no un acontecimiento histórico.",characterRange:[1009739,1014000]},
+  {a:"albert-morcerf",b:"eugenie-danglars",type:"Ficción · Matrimonio propuesto",note:"Albert se refiere a un posible matrimonio futuro; no se presenta como matrimonio consumado.",characterRange:[1006168,1008000]},
+  {a:"retrato-mercedes",b:"mercedes",type:"Ficción · Retrato",note:"Albert identifica a Mercédès como la retratada.",characterRange:[1060000,1063500]},
+  {a:"visita-morcerf-conde",b:"monte-cristo",type:"Ficción · Presentación",note:"El conde conoce a los padres de Albert; las emociones no prueban por sí solas su motivación.",characterRange:[1070000,1081000]},
+  {a:"casa-auteuil",b:"bertuccio",type:"Ficción · Recuerdo declarado",note:"Bertuccio manifiesta temor y después afirma haber actuado allí; el alcance de su relato se aclara en capítulos posteriores.",characterRange:[1098000,1112885]},
+  {a:"confesion-bertuccio-auteuil",b:"villefort",type:"Ficción · Acusación atribuida",note:"Bertuccio acusa a Villefort; este capítulo aún no aporta corroboración independiente.",characterRange:[1108000,1112885]}
+  ].map((r)=>({...r,source:monteSource,confidence:"documentado",claimStatus:"relacion_narrativa",archiveSha256:monteSha})));
+ monte39.canonicalDriveReview.batches.push(...[
+  [985128,1030468,"3c3ea957e47785570fd1f643d2b4fbf9ba6af7cd42526daacbc73e685caaff5c","Capítulo 39 · Los invitados: reunión, testimonio de rescate y presentación del conde."],
+  [1030468,1057649,"e1f5cf67517410e8f25d356f4cf63dbf8610f9da5853990a2f286dc69a2ba44a","Capítulo 40 · El almuerzo: afirmaciones atribuidas, vínculo con Morrel y proyecto matrimonial."],
+  [1057649,1088485,"d2606719afc0e967878342f379a71d9f49c3d845c6f620ca9ffddd5567074462","Capítulo 41 · La presentación: retrato de Mercédès, encuentro familiar y consejo de prudencia."],
+  [1088485,1098083,"5ffc79dc3a1e6f35646a72b243fb6220e2a16a3463a84326472cc84f000b2113","Capítulo 42 · El señor Bertuccio: compra de Auteuil y temor del mayordomo."],
+  [1098083,1112885,"37d74f5390d0d277a27dcac3b9cb83f7e360d48a1b71a32692878fb3664d4928","Capítulo 43 · La casa de Auteuil: acusación de Bertuccio y declaración incompleta bajo presión."]
+ ].map(([start,end,sha256,findings])=>({start,end,sha256,readAt:"2026-12-15",method:"Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16. Narración y notas editoriales separadas.",findings})));
  function position(date) {
   const [year, month, day] = date.split("-").map(Number);
   if (!month) return year;

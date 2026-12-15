@@ -10,7 +10,8 @@ assert.equal(monte.progress.sections[0].percent,100,"F83 capítulo 1 de entidade
 assert.equal(monte.progress.sections[1].percent,100,"F83 capítulo 2 de entidades completo");
 assert.equal(monte.progress.sections[2].percent,100,"F83 capítulo 3 de entidades completo");
 for(let i=3;i<38;i++)assert.equal(monte.progress.sections[i].percent,100,"F83 capítulo "+(i+1)+" de entidades completo");
-assert.equal(monte.progress.sections[38].percent,0,"F83 capítulo 39 pendiente");
+for(let i=38;i<43;i++)assert.equal(monte.progress.sections[i].percent,100,"F83 capítulo "+(i+1)+" de entidades completo");
+assert.equal(monte.progress.sections[43].percent,0,"F83 capítulo 44 pendiente");
 assert(monte.entityGraph.nodes.some(n=>n.id==="libro-conde-montecristo-identidad-simbad"&&n.ontology==="fiction"),"Alias de Edmond identificado como ficción");
 assert(monte.entityGraph.nodes.some(n=>n.id==="libro-conde-montecristo-luigi-vampa"&&n.ontology==="fiction"),"Vampa sigue siendo ficticio");
 assert(monte.entityGraph.nodes.some(n=>n.id==="libro-conde-montecristo-pharaon-restituido"),"La nave restituida se distingue de la original");
