@@ -37,16 +37,41 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
     infographic:"/la-telarana/infografias/f03-entrevista-y-evidencia.png"
   },
   "04":{
-    title:"La cara oculta de la Historia · El duque de Lerma y la corrupción política",
+    title:"La cara oculta de la Historia · Corrupción política en España",
     url:"https://www.youtube.com/watch?v=DLgQ78xC-54",evidence:true,captionCount:2347,example:"f04-edge-guest",
     method:"Subtítulos automáticos. Los comienzos de capítulo funcionan como localizadores editoriales. La cronología distingue hechos documentados e interpretaciones.",
-    infographic:"/la-telarana/infografias/f04-lerma-poder-y-patrimonio.png"
+    infographic:"/la-telarana/infografias/f04-corrupcion-en-la-historia-de-espana.png"
   },
   "05":{
     title:"Mapa de la corrupción del PSOE · Análisis de la publicación del Partido Popular",
     url:"https://latramapsoe.es/",evidence:true,documentary:true,captionCount:0,
     method:"Captura documental del 5 de diciembre de 2026. La selección y las cifras son del editor del portal. Consultar las resoluciones para distinguir investigación, acusación, condena y firmeza. La copia literal se conserva en privado.",
     infographic:"/la-telarana/infografias/f05-mapa-politico-y-prueba-judicial.png"
+  },
+  "06":{
+    title:"The Wild Project #253 · Entrevista a José Manuel Villarejo",
+    url:"https://www.youtube.com/watch?v=fxvXXVrkRb4",evidence:true,referencesOnly:true,captionCount:6975,
+    infographic:"/la-telarana/infografias/f06-villarejo-testimonio-y-prueba.png"
+  },
+  "07":{
+    title:"The Wild Project #312 · Entrevista a Javier Chicote",
+    url:"https://www.youtube.com/watch?v=oGIlCmHsc4g",evidence:true,referencesOnly:true,captionCount:8451,
+    infographic:"/la-telarana/infografias/f07-chicote-periodismo-de-investigacion.png"
+  },
+  "08":{
+    title:"Vaquero Podcast #67 · Entrevista a José Manuel Villarejo",
+    url:"https://www.youtube.com/watch?v=i4aTDf0yBac",evidence:true,referencesOnly:true,captionCount:2926,
+    infographic:"/la-telarana/infografias/f08-venezuela-villarejo-documentos.png"
+  },
+  "09":{
+    title:"Vaquero Podcast · Villarejo sobre inteligencia y archivos",
+    url:"https://www.youtube.com/watch?v=10vGOskN6hY",evidence:true,referencesOnly:true,captionCount:3972,
+    infographic:"/la-telarana/infografias/f09-inteligencia-archivos-y-adamuz.png"
+  },
+  "10":{
+    title:"La historia oculta de España · Juan Manuel de Prada",
+    url:"https://www.youtube.com/watch?v=_pK1VQpH5X4",evidence:true,referencesOnly:true,captionCount:2294,
+    infographic:"/la-telarana/infografias/f10-de-prada-novela-e-historia.png"
   },
   "95":{
     title:"Joe Lonsdale entrevista a Alex Karp",

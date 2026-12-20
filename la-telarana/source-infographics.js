@@ -3,7 +3,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "01": "/la-telarana/infografias/f01-villarejo-archivos-y-poder.png",
   "02": "/la-telarana/infografias/f02-ceuta-entrevista-y-documentos.png",
   "03": "/la-telarana/infografias/f03-entrevista-y-evidencia.png",
-  "04": "/la-telarana/infografias/f04-lerma-poder-y-patrimonio.png",
+  "04": "/la-telarana/infografias/f04-corrupcion-en-la-historia-de-espana.png",
   "05": "/la-telarana/infografias/f05-mapa-politico-y-prueba-judicial.png",
   "06": "/la-telarana/infografias/f06-villarejo-testimonio-y-prueba.png",
   "07": "/la-telarana/infografias/f07-chicote-periodismo-de-investigacion.png",

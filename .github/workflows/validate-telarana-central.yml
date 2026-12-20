@@ -8,6 +8,10 @@ on:
       - 'scripts/test_telarana_themes.mjs'
       - 'scripts/test_telarana_infographics.mjs'
       - 'scripts/test_telarana_source_directory.mjs'
+      - 'scripts/test_telarana_source_visuals.mjs'
+      - 'scripts/build_telarana_f01_analysis_map.mjs'
+      - 'scripts/build_telarana_source_evidence_maps.mjs'
+      - 'scripts/telarana_literal_evidence.mjs'
       - 'scripts/telarana_source_infographic_editorial.json'
       - 'scripts/render_telarana_source_infographics.swift'
       - 'scripts/test_telarana_source05.mjs'
@@ -63,6 +67,8 @@ jobs:
         run: |
           node scripts/test_telarana_infographics.mjs
           node scripts/test_telarana_source_directory.mjs
+      - name: Validar inventarios y pasajes de las vistas de análisis
+        run: node scripts/test_telarana_source_visuals.mjs
       - name: Verificar búsqueda y eje mensual de la cronología
         run: |
           node scripts/test_historia_busqueda.mjs
