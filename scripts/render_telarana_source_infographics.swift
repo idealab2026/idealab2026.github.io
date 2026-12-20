@@ -1,6 +1,6 @@
 import AppKit
 
-// swift scripts/render_telarana_source_infographics.swift <editorial.json> <ilustraciones> <salida>
+// swift scripts/render_telarana_source_infographics.swift <editorial.json> <ilustraciones> <salida> [Fxx]
 // Las ilustraciones se pasan como F01.png, F02.png, etc.
 struct Tile: Decodable {
     let title: String
@@ -79,8 +79,7 @@ func type(_ string: String, _ bounds: NSRect, _ size: CGFloat, _ color: NSColor 
 func symbol(_ name: String, _ frame: NSRect, _ fill: NSColor) {
     guard let image = NSImage(systemSymbolName: name, accessibilityDescription: nil)?
         .withSymbolConfiguration(.init(pointSize: frame.height, weight: .semibold)) else {
-        fputs("Símbolo no disponible: \(name)\n", stderr)
-        return
+        fatalError("Símbolo no disponible: \(name)")
     }
     let layer = NSImage(size: image.size, flipped: true) { bounds in
         image.draw(in: bounds)
@@ -192,8 +191,11 @@ func compose(_ item: Poster, _ art: NSImage) -> NSImage {
 }
 
 let arguments = CommandLine.arguments
-precondition(arguments.count == 4, "Uso: swift render_telarana_source_infographics.swift <editorial.json> <ilustraciones> <salida>")
-let posters = try JSONDecoder().decode([Poster].self, from: Data(contentsOf: URL(fileURLWithPath: arguments[1])))
+precondition((4...5).contains(arguments.count),
+             "Uso: swift render_telarana_source_infographics.swift <editorial.json> <ilustraciones> <salida> [Fxx]")
+let editorial = try JSONDecoder().decode([Poster].self, from: Data(contentsOf: URL(fileURLWithPath: arguments[1])))
+let posters = arguments.count == 5 ? editorial.filter { "F" + $0.code == arguments[4] } : editorial
+precondition(!posters.isEmpty, "El guion no contiene la fuente solicitada")
 let illustrations = URL(fileURLWithPath: arguments[2], isDirectory: true)
 let output = URL(fileURLWithPath: arguments[3], isDirectory: true)
 for poster in posters {

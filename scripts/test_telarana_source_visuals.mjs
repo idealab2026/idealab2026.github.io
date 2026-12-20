@@ -11,18 +11,12 @@ const newModules={
  "04":[["podcast-duque-lerma-historia.js","IDEA_TELARANA_SOURCE04_HISTORICAL"]],
  "05":[["source05-psoe-map-context.js","IDEA_TELARANA_SOURCE05_EDITORIAL"]]
 };
-for(const name of ["ideas/data.js","podcast-coronel-villarejo-2026.js","fuente-95-alex-karp.js","fuente-96-thiel-douthat.js","fuente-97-araghchi-carlson.js","ideas/data-f95-review.js","ideas/data-f96-review.js","ideas/data-f97-review.js","analisis-fuente/visual-data.js","source-infographics.js",...Object.values(newModules).flat().map(x=>x[0])])
+for(const name of ["ideas/data.js","podcast-coronel-villarejo-2026.js","fuente-95-alex-karp.js","fuente-96-thiel-douthat.js","fuente-97-araghchi-carlson.js","ideas/data-f95-review.js","ideas/data-f96-review.js","ideas/data-f97-review.js","analisis-fuente/visual-data.js",...Object.values(newModules).flat().map(x=>x[0])])
  vm.runInNewContext(fs.readFileSync(root+name,"utf8"),context,{timeout:10000,filename:name});
 
 const config=window.IDEA_TELARANA_SOURCE_VISUALS;
 assert(!("privateVisual" in config["95"]),"La vista F95 ya no depende de la previsualización PDF de Drive");
 assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","95","96","97"].sort());
-for(const [code,source] of Object.entries(config)){
- assert.equal(source.infographic,window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[code]);
- const png=fs.readFileSync("."+source.infographic);
- assert.equal(png.subarray(0,8).toString("hex"),"89504e470d0a1a0a");
- assert(png.readUInt32BE(16)>=1000&&png.readUInt32BE(20)>png.readUInt32BE(16),`Infografía F${code} no vertical`);
-}
 const graphIdeas=new Map(window.IDEALAB_IDEAS_GRAPH.nodes.map(item=>[item.id,item]));
 let count=0;
 for(const code of ["01","95","96","97"]){
@@ -171,4 +165,4 @@ assert.equal(transcript.captions.at(-1).time,"50:54");
 const pages=fs.readFileSync(".github/workflows/pages.yml","utf8");
 assert(pages.includes("cp la-telarana/analisis-fuente/index.html")&&pages.includes("f01-transcript.json")&&pages.includes("f01-analysis-map.json")&&pages.includes("f96-transcript.json")&&pages.includes("f97-transcript.json dist/la-telarana/analisis-fuente/")&&pages.includes("node scripts/test_telarana_source_visuals.mjs"));
 assert(pages.includes("for source in 02 03 04")&&pages.includes("test ! -e dist/la-telarana/analisis-fuente/f05-transcript.json"));
-console.log("OK: inventarios y evidencias de F01–F05, ocho infografías, texto documental F05 excluido de Pages y "+(count-15)+" conexiones de F95–F97.");
+console.log("OK: inventarios y evidencias de F01–F05, texto documental F05 excluido de Pages y "+(count-15)+" conexiones de F95–F97.");

@@ -82,6 +82,8 @@ jobs:
         run: node scripts/test_telarana_source_filter.mjs
       - name: Validar catálogo público tabular de fuentes y barra de controles compacta
         run: node scripts/test_telarana_source_directory.mjs
+      - name: Validar guiones e infografías editoriales
+        run: node scripts/test_telarana_infographics.mjs
       - name: Validar las conexiones visuales F95-F97
         run: node scripts/test_telarana_source_visuals.mjs
       - name: Validar entrevistas electorales F80-F82 y sus hitos históricos
@@ -515,10 +517,6 @@ jobs:
           node --check dist/la-telarana/analisis-fuente/visual.js
           cp la-telarana/source-infographics.js dist/la-telarana/source-infographics.js
           cp -R la-telarana/infografias dist/la-telarana/
-          for image in f01-villarejo-archivos-y-poder.png f02-ceuta-entrevista-y-documentos.png f03-entrevista-y-evidencia.png f04-lerma-poder-y-patrimonio.png f05-mapa-politico-y-prueba-judicial.png f94-obama-ia-confianza-democratica.png f95-palantir-promesa-prueba.png f96-progreso-ia-poder.png f97-iran-negociacion-prueba.png; do
-            test -s "dist/la-telarana/infografias/${image}"
-            cmp "la-telarana/infografias/${image}" "dist/la-telarana/infografias/${image}"
-          done
           cp la-telarana/fuentes-biblioteca.js dist/la-telarana/fuentes-biblioteca.js
           cp la-telarana/biblioteca-capitulos.js dist/la-telarana/biblioteca-capitulos.js
           test -s dist/la-telarana/fuentes-biblioteca.js
