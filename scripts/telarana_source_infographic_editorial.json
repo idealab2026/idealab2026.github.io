@@ -298,56 +298,61 @@
   },
   {
     "code": "04",
-    "file": "f04-lerma-poder-y-patrimonio.png",
+    "file": "f04-corrupcion-en-la-historia-de-espana.png",
     "tags": "HISTORIA  ·  F04",
-    "title": "Lerma, la Corte\ny el patrimonio",
-    "credit": "La cara oculta de la Historia · Margarita Torres Sevilla",
-    "accent": "813E24",
-    "tint": "F0E1CF",
-    "thesis": "Las escrituras vallisoletanas sitúan una compra, el traslado de la Corte y una venta a Felipe III. La secuencia permite examinar la relación entre patrimonio y poder.",
-    "section": "La historia en seis piezas",
+    "title": "Corrupción en la\nhistoria de España",
+    "credit": "Pedro Baños entrevista a Margarita Torres Sevilla",
+    "accent": "713D32",
+    "tint": "F0E2D6",
+    "thesis": "El episodio recorre seis casos, de las cuentas del Gran Capitán al estraperlo. Cada uno muestra una forma distinta de entrelazar poder, dinero y favores.",
+    "section": "Seis casos, de la Corte a las Cortes",
     "keys": [
       {
-        "title": "20 DIC 1600 · Compra",
-        "body": "Lerma adquiere en Valladolid las casas principales del marqués de Camarasa.",
-        "icon": "house"
+        "title": "El Gran Capitán",
+        "body": "El episodio evoca la leyenda de sus cuentas. El archivo conserva cuentas de sus campañas en Italia.",
+        "icon": "doc.text"
       },
       {
-        "title": "10 ENE 1601 · Traslado",
-        "body": "Se promulga la decisión de trasladar la Corte de Madrid a Valladolid.",
-        "icon": "arrow.right.arrow.left"
+        "title": "Antonio Pérez",
+        "body": "El secretario de Felipe II y la princesa de Éboli fueron detenidos en 1579.",
+        "icon": "lock"
       },
       {
-        "title": "11 DIC 1601 · Venta",
-        "body": "Lerma otorga la escritura de venta de bienes vallisoletanos a Felipe III.",
-        "icon": "signature"
-      },
-      {
-        "title": "El valido",
-        "body": "El episodio usa la figura de Lerma para explicar el acceso al monarca y el patronazgo.",
-        "icon": "person.text.rectangle"
-      },
-      {
-        "title": "La ciudad de la Corte",
-        "body": "El movimiento de la Corte cambia el centro de decisiones y el contexto de los negocios.",
+        "title": "Pedro de Villamizar",
+        "body": "Un asesinato en León en 1607 sirve para explorar rivalidades entre regidores.",
         "icon": "building.columns"
       },
       {
-        "title": "La interpretación",
-        "body": "Las escrituras fechan operaciones. Para explicar los motivos hay que ampliar el expediente.",
-        "icon": "magnifyingglass"
+        "title": "El duque de Lerma",
+        "body": "El valido de Felipe III ilustra el patronazgo cortesano y las operaciones patrimoniales.",
+        "icon": "house"
+      },
+      {
+        "title": "María Cristina",
+        "body": "La regencia y el matrimonio con Fernando Muñoz dan paso a sus negocios y su patrimonio.",
+        "icon": "person.2"
+      },
+      {
+        "title": "El estraperlo",
+        "body": "Una ruleta promovida por Daniel Strauss llegó a las Cortes como escándalo político en 1935.",
+        "icon": "circle.grid.3x3"
       }
     ],
     "topics": [
       {
-        "title": "Felipe III",
+        "title": "Cuentas y leyenda",
         "body": "",
-        "icon": "crown"
+        "icon": "doc.text"
       },
       {
-        "title": "Duque de Lerma",
+        "title": "Secretaría real",
         "body": "",
-        "icon": "person"
+        "icon": "archivebox"
+      },
+      {
+        "title": "Concejo de León",
+        "body": "",
+        "icon": "building.columns"
       },
       {
         "title": "Valimiento",
@@ -355,45 +360,40 @@
         "icon": "person.2"
       },
       {
-        "title": "Valladolid",
+        "title": "Patronazgo",
         "body": "",
-        "icon": "map"
+        "icon": "network"
       },
       {
-        "title": "Compra y venta",
+        "title": "Regencia",
         "body": "",
-        "icon": "signature"
+        "icon": "crown"
       },
       {
-        "title": "Corte itinerante",
-        "body": "",
-        "icon": "arrow.right.arrow.left"
-      },
-      {
-        "title": "Patrimonio",
+        "title": "Negocios y patrimonio",
         "body": "",
         "icon": "house"
       },
       {
-        "title": "Archivo de Simancas",
+        "title": "Estraperlo",
         "body": "",
-        "icon": "archivebox"
+        "icon": "magnifyingglass"
       }
     ],
-    "reading": "Las piezas del archivo",
+    "reading": "Qué permiten comprobar los archivos",
     "notes": [
       {
-        "title": "Unidad 13.3 · Toma de posesión",
-        "body": "La escritura de venta inserta en el documento permite identificar la operación de adquisición y su fecha.",
-        "icon": "doc.text"
+        "title": "Poder y patrimonio",
+        "body": "Simancas conserva escrituras de compra y venta de Lerma. Los estudios sobre María Cristina y Muñoz reconstruyen sus inversiones.",
+        "icon": "archivebox"
       },
       {
-        "title": "Unidad 13.1 · Venta al rey",
-        "body": "La pieza reúne la venta y la aceptación regia. El Archivo de Simancas contextualiza estos documentos con el traslado de la Corte.",
-        "icon": "archivebox"
+        "title": "Testimonios y expedientes",
+        "body": "El Archivo Histórico Nacional documenta las detenciones de 1579. Las Cortes conservan el expediente de la ruleta de Strauss.",
+        "icon": "doc.text.magnifyingglass"
       }
     ],
-    "footer": "Ordenar los documentos aclara qué ocurrió y deja abierta la discusión sobre por qué ocurrió."
+    "footer": "La entrevista reúne relatos de épocas distintas. Para compararlos, importa quién tenía el poder, cómo se usó y qué dejaron escrito los documentos."
   },
   {
     "code": "05",

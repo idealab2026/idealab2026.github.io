@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import vm from "node:vm";
+import {evidenceText, passageFromSpans, reviewedAliases} from "./telarana_literal_evidence.mjs";
 
 const root="la-telarana/";
 const context={window:{}};
@@ -14,6 +15,7 @@ const timeline=new Map(JSON.parse(fs.readFileSync("linea-historia/estudios-telar
 assert(review&&graph&&progress&&transcript.captionCount===transcript.captions.length);
 const video=review.metadata.url;
 const captions=transcript.captions;
+const findMention=evidenceText(captions);
 const seconds=time=>time.split(":").reduce((n,part)=>n*60+Number(part),0);
 const times=captions.map(c=>seconds(c.time));
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
@@ -112,17 +114,20 @@ function reviewedAnchor(item,note){
 }
 function locate(item,type){
  const note=podcastNote(item);
- if(!note)return {index:null,mode:"externo",url:item.source||""};
- const time=note.captionStartSec??note.timeSec;
  const reviewed=reviewedAnchor(item,note);
  if(reviewed)return reviewed;
- if(type==="entidad"&&["Persona","Organización"].includes(item.kind)&&item.name.length>=3){
-  const spans=exactMatchNear(item.name,time,25)||exactMatchNear(item.name,time,times.at(-1),true);
+ if(type==="entidad"){
+  const time=note?.captionStartSec??note?.timeSec;
+  const spans=(Number.isFinite(time)?exactMatchNear(item.name,time,25):null)||
+   findMention(item.name,{kind:item.kind,time,aliases:reviewedAliases(item.id)});
   if(spans){
-   const index=spans[0].index;
-   return {index,range:[index,spans.at(-1).index+1],mode:"mencion",spans,observation:`El subtítulo contiene el nombre «${item.name}».`,url:`${video}&t=${times[index]}s`,note};
+   const literal=spans.map(span=>captions[span.index].text.slice(span.start,span.end)).join(" ");
+   const documentEvidence=item.source&&!item.source.startsWith(video)&&item.source.startsWith("https://")
+     ?{label:"Fuente de contraste",url:item.source}:undefined;
+   return {...passageFromSpans(spans,captions,video,`El subtítulo contiene «${literal}».`),documentEvidence,note};
   }
  }
+ if(!note)return {index:null,mode:"externo",url:item.source||""};
  return {index:null,mode:"temporal",locatorTime:new Date(note.timeSec*1000).toISOString().slice(11,19),url:note.source,note};
 }
 const entries=[];

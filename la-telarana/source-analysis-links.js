@@ -10,12 +10,18 @@ var publicViews={
   3:"/la-telarana/analisis-fuente/?f=03&v=evidencia",
   4:"/la-telarana/analisis-fuente/?f=04&v=evidencia",
   5:"/la-telarana/analisis-fuente/?f=05&v=evidencia",
+  6:"/la-telarana/analisis-fuente/?f=06&v=evidencia-literal",
+  7:"/la-telarana/analisis-fuente/?f=07&v=evidencia-literal",
+  8:"/la-telarana/analisis-fuente/?f=08&v=evidencia-literal",
+  9:"/la-telarana/analisis-fuente/?f=09&v=evidencia-literal",
+  10:"/la-telarana/analisis-fuente/?f=10&v=evidencia-literal",
   95:"/la-telarana/analisis-fuente/?f=95&v=publica-20261215",
   96:"/la-telarana/analisis-fuente/?f=96&v=publica-20261215",
   97:"/la-telarana/analisis-fuente/?f=97&v=publica-20261215"
 };
 function cell(source){
  var td=document.createElement("td"),url=privateViews[source.order]||publicViews[source.order];
+ var locatorsOnly=source.order>=6&&source.order<=10;
  td.className="sources-analysis";
  if(url){
   var a=document.createElement("a");
@@ -23,12 +29,12 @@ function cell(source){
   a.href=url;a.target="_blank";a.rel="noopener noreferrer";
   a.textContent=privateViews[source.order]?"Ver análisis privado ↗":"Ver análisis visual ↗";
   var label="F"+String(source.order).padStart(2,"0");
-  a.setAttribute("aria-label",privateViews[source.order]?"Abrir el análisis visual privado de "+label+" en Drive":source.order===5?"Abrir el análisis y las referencias documentales de "+label:"Abrir la vista pública de "+label+" con transcripción íntegra");
+  a.setAttribute("aria-label",privateViews[source.order]?"Abrir el análisis visual privado de "+label+" en Drive":source.order===5?"Abrir el análisis y las referencias documentales de "+label:locatorsOnly?"Abrir las extracciones y localizadores de "+label:"Abrir la vista pública de "+label+" con transcripción íntegra");
   td.appendChild(a);
  }
  var note=document.createElement("small");
  note.className="sources-analysis-note";
- note.textContent=source.book?"Texto no público por derechos de autor; acceso solo del propietario.":source.order===5?"Análisis documental público. La copia literal se conserva en privado.":url?"Transcripción íntegra pública con extracciones señaladas.":"Vista de análisis en preparación.";
+ note.textContent=source.book?"Texto no público por derechos de autor; acceso solo del propietario.":source.order===5?"Análisis documental público. La copia literal se conserva en privado.":locatorsOnly?"Localizadores públicos. La transcripción íntegra está en Drive institucional.":url?"Transcripción íntegra pública con extracciones señaladas.":"Vista de análisis en preparación.";
  td.appendChild(note);
  return td;
 }
