@@ -594,6 +594,105 @@
     "footer": "La trayectoria, las grabaciones y las hipótesis del invitado requieren comprobaciones distintas."
   },
   {
+    "code": "07",
+    "file": "f07-chicote-periodismo-de-investigacion.png",
+    "tags": "PÓDCAST  ·  F07",
+    "title": "Chicote, investigar\npara publicar",
+    "credit": "Jordi Wild · The Wild Project #312",
+    "accent": "225C53",
+    "tint": "E0ECE5",
+    "thesis": "Javier Chicote explica cómo combina personas y documentos para investigar. Su visita a Guantánamo y sus reportajes sobre corrupción sirven de ejemplos.",
+    "section": "Seis claves del trabajo periodístico",
+    "keys": [
+      {
+        "title": "Fuentes de una historia",
+        "body": "Chicote distingue las fuentes personales de los documentos y explica cómo se combinan.",
+        "icon": "person.2"
+      },
+      {
+        "title": "Confianza y reserva",
+        "body": "La relación con un confidente facilita información que el periodista debe contrastar.",
+        "icon": "lock.shield"
+      },
+      {
+        "title": "La visita a Guantánamo",
+        "body": "El invitado cuenta cómo llegó al centro y cómo se organizó su visita periodística.",
+        "icon": "map"
+      },
+      {
+        "title": "Investigar Barajas",
+        "body": "El episodio usa la visita de Delcy Rodríguez para hablar del trabajo de reconstrucción.",
+        "icon": "newspaper"
+      },
+      {
+        "title": "Gürtel y los documentos",
+        "body": "Chicote recuerda cómo la lectura del sumario le dio contexto para entender sus hallazgos.",
+        "icon": "folder"
+      },
+      {
+        "title": "El debate parlamentario",
+        "body": "Gürtel figura en el debate que desembocó en la moción de censura de junio de 2018.",
+        "icon": "building.columns"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Guantánamo",
+        "body": "",
+        "icon": "map"
+      },
+      {
+        "title": "Periodismo",
+        "body": "",
+        "icon": "newspaper"
+      },
+      {
+        "title": "Fuentes confidenciales",
+        "body": "",
+        "icon": "lock.shield"
+      },
+      {
+        "title": "Trabajo de campo",
+        "body": "",
+        "icon": "location"
+      },
+      {
+        "title": "Barajas",
+        "body": "",
+        "icon": "airplane"
+      },
+      {
+        "title": "Gürtel",
+        "body": "",
+        "icon": "folder"
+      },
+      {
+        "title": "Congreso",
+        "body": "",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Contraste",
+        "body": "",
+        "icon": "checkmark.seal"
+      }
+    ],
+    "reading": "Dos maneras de comprobar",
+    "notes": [
+      {
+        "title": "El relato del reportero",
+        "body": "El episodio recoge el acceso a Guantánamo desde la perspectiva de Chicote. Otras pruebas pueden aclarar el alcance de lo que vio.",
+        "icon": "mic"
+      },
+      {
+        "title": "El registro del Congreso",
+        "body": "El Congreso documenta la moción de 2018. Los hechos probados de Gürtel constan en las resoluciones del caso.",
+        "icon": "doc.text"
+      }
+    ],
+    "footer": "Distinguir lo que una persona cuenta, lo que un reportaje documenta y lo que una resolución acredita mejora la lectura de cada caso."
+  },
+  {
     "code": "95",
     "file": "f95-palantir-promesa-prueba.png",
     "tags": "PÓDCAST  ·  F95",
