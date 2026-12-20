@@ -85,7 +85,7 @@ async function renderTranscript(){
  }catch(error){console.error("F"+code+": no se pudo cargar la transcripción",error);failure("No se pudo cargar la transcripción. Vuelve a abrir la página.");}
 }
 async function renderFullF01(transcript){
- const response=await fetch("./f01-analysis-map.json?v=referencias",{cache:"no-store"});
+ const response=await fetch("./f01-analysis-map.json?v=pasajes",{cache:"no-store"});
  if(!response.ok)throw Error("No se pudo cargar el inventario F01");
  const map=await response.json();
  const expected={entidad:review.nodes.length,relacion:review.edges.length,idea:graph.nodes.filter(item=>item.evidence?.some(e=>e.sourceId==="F01")).length,acontecimiento:99};
@@ -96,19 +96,27 @@ async function renderFullF01(transcript){
   if(found.size!==items.length||items.some(item=>!found.has(item.id)))throw Error("Inventario incompleto: "+type);
  }
  if(ids("idea").size!==expected.idea||ids("acontecimiento").size!==expected.acontecimiento)throw Error("Faltan ideas o acontecimientos F01");
- const byIndex=new Map(),spansByIndex=new Map();
+ const byIndex=new Map(),spansByIndex=new Map(),rangesByIndex=new Map();
  for(const item of map.entries){
   if(item.index===null)continue;
   if(!Number.isInteger(item.index)||item.index<0||item.index>=transcript.captions.length)throw Error("Localizador inválido: "+item.id);
   if(!byIndex.has(item.index))byIndex.set(item.index,[]);
   byIndex.get(item.index).push(item);
+  if(item.range){
+   const [start,end]=item.range;
+   if(start!==item.index||!Number.isInteger(end)||end<=start||end>transcript.captions.length)throw Error("Tramo inválido: "+item.id);
+   for(let index=start;index<end;index++){
+    if(!rangesByIndex.has(index))rangesByIndex.set(index,[]);
+    rangesByIndex.get(index).push(item);
+   }
+  }
   for(const span of item.spans||[]){
    if(!spansByIndex.has(span.index))spansByIndex.set(span.index,[]);
    spansByIndex.get(span.index).push({...span,item});
   }
  }
  document.getElementById("source-lead").textContent="Transcripción completa y 430 elementos del análisis publicado: entidades, relaciones, ideas y acontecimientos.";
- document.getElementById("method").textContent="Las flechas señalan pasajes resaltados. Las fichas con minutaje o tramo indican dónde consultar la referencia editorial. Las declaraciones se mantienen atribuidas y el audio sigue pendiente de cotejo.";
+ document.getElementById("method").textContent="Abre una ficha para destacar todas las líneas de su pasaje. El color resalta las palabras localizadas y el margen marca el tramo completo. Las fichas de minutaje editorial indican un punto de consulta.";
  document.getElementById("trace-count").textContent=`${expected.entidad} entidades · ${expected.relacion} relaciones · ${expected.idea} ideas (${map.entries.filter(item=>item.type==="idea").length} referencias) · ${expected.acontecimiento} acontecimientos`;
  const filter=document.createElement("nav");filter.className="inventory-filter";filter.setAttribute("aria-label","Filtrar elementos del análisis");
  for(const [type,label,count] of [["todas","Todos",Object.values(expected).reduce((a,b)=>a+b,0)],["entidad","Entidades",expected.entidad],["relacion","Relaciones",expected.relacion],["idea","Ideas",expected.idea],["acontecimiento","Acontecimientos",expected.acontecimiento]]){
@@ -119,22 +127,43 @@ async function renderFullF01(transcript){
  document.querySelector(".column-head").before(filter);
  const view=document.createDocumentFragment();
  const updateRows=[];
+ let focused=null;
+ let currentType="todas";
  for(const caption of transcript.captions){
   const items=byIndex.get(caption.index)||[];
   const spans=spansByIndex.get(caption.index)||[];
+  const ranges=rangesByIndex.get(caption.index)||[];
   const line=node("article","native-row");line.id="segment-"+caption.index;
   const time=node("a","native-time","["+caption.time+"]");time.href=review.metadata.url+"&t="+caption.time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0)+"s";time.target="_blank";time.rel="noopener noreferrer";
   const words=node("div","native-words");
   const arrow=node("span","native-arrow");arrow.setAttribute("aria-hidden","true");
-  const right=node("div","native-results");for(const item of items)right.append(inventoryCard(item));
+  const right=node("div","native-results");
+  for(const item of items){
+   const card=inventoryCard(item);
+   card.addEventListener("toggle",()=>{
+    if(card.open){
+     if(focused&&focused.card!==card)focused.card.open=false;
+     focused=item.range?{card,item}:null;
+    }else if(focused?.card===card)focused=null;
+    else return;
+    paintRows();
+   });
+   right.append(card);
+  }
   words.textContent=caption.text;
-  if(items.length||spans.length){
-   updateRows.push(type=>{
-    const visible=item=>type==="todas"||type===item.type;
-    const activeSpans=spans.filter(span=>visible(span.item));
+  if(items.length||spans.length||ranges.length){
+   updateRows.push(()=>{
+    const visible=item=>currentType==="todas"||currentType===item.type;
+    const relevant=item=>focused?focused.item===item:visible(item);
+    const activeSpans=spans.filter(span=>relevant(span.item));
+    const activeRanges=ranges.filter(relevant);
     fillEvidenceWords(words,caption.text,activeSpans);
     line.classList.toggle("native-selected",activeSpans.length>0);
-    arrow.textContent=activeSpans.some(span=>span.item.index===caption.index)?"⟶":"";
+    line.classList.toggle("evidence-range",activeRanges.length>0);
+    line.classList.toggle("evidence-focused",Boolean(focused&&activeRanges.length));
+    line.classList.toggle("evidence-first",activeRanges.some(item=>item.range[0]===caption.index));
+    line.classList.toggle("evidence-last",activeRanges.some(item=>item.range[1]-1===caption.index));
+    arrow.textContent=items.some(item=>item.range&&relevant(item))?"⟶":"";
    });
   }
   line.append(time,words,arrow,right);view.append(line);
@@ -159,10 +188,18 @@ async function renderFullF01(transcript){
  applyFilter("todas",filter.querySelector("button"));
  document.getElementById(location.hash.slice(1))?.scrollIntoView();
 
+ function paintRows(){
+  for(const update of updateRows)update();
+ }
  function applyFilter(type,button){
+  currentType=type;
+  if(focused&&type!=="todas"&&focused.item.type!==type){
+   focused.card.open=false;
+   focused=null;
+  }
   for(const other of filter.querySelectorAll("button"))other.setAttribute("aria-pressed",String(other===button));
   for(const card of document.querySelectorAll(".inventory-card"))card.hidden=type!=="todas"&&card.dataset.type!==type;
-  for(const update of updateRows)update(type);
+  paintRows();
   for(const {context,link,cards} of sections){
    context.hidden=!cards.querySelector(".inventory-card:not([hidden])");
    link.hidden=context.hidden;
@@ -191,7 +228,10 @@ function inventoryCard(item){
  summary.append(node("span","inventory-kind",label),document.createTextNode(" "+item.title));
  if(item.type==="idea"&&item.reference>1)summary.append(node("small",""," · ref. "+item.reference));
  const provenance={presentador:"Presentador · identificación del episodio",mencion:"Mención literal",literal:"Pasaje literal",temporal:"Minutaje editorial",tramo:"Tramo del análisis"}[item.mode];
- if(provenance)summary.append(node("small","inventory-provenance",provenance));
+ if(provenance){
+  const lineCount=item.range?item.range[1]-item.range[0]:0;
+  summary.append(node("small","inventory-provenance",lineCount>1?`${provenance} · ${lineCount} líneas`:provenance));
+ }
  card.append(summary);
  const body=node("div","inventory-detail");
  if(item.subtitle)body.append(node("p","",item.subtitle));
