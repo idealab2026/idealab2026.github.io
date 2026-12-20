@@ -69,11 +69,14 @@ assert.equal(f01.entries.filter(item=>item.type==="idea").length,122,"Deben esta
 const f01captions=JSON.parse(fs.readFileSync(root+"analisis-fuente/f01-transcript.json","utf8")).captions;
 const textAt=span=>f01captions[span.index].text.slice(span.start,span.end);
 const host=f01.entries.find(item=>item.id==="cv26-pedro-banos");
-assert.equal(host.mode,"presentador");
-assert.deepEqual(host.range,[43,45]);
-assert.equal(f01captions[host.index].time,"00:01:18");
-assert.equal(textAt(host.spans[0]),"al canal del Coronel.");
-assert.equal(host.url,`${f01review.metadata.url}&t=78s`);
+assert.equal(host.mode,"revisado");
+assert.deepEqual(host.range,[62,68]);
+assert(host.spans.map(textAt).includes("don Pedro"));
+assert.match(host.episodeEvidence.contribution,/nombre completo a Pedro Baños/);
+const interview=f01.entries.find(item=>item.id==="cv26-edge-001");
+assert.deepEqual(interview.range,[62,68]);
+assert.deepEqual(interview.spans.map(textAt),["comisario Villarejo, José Manuel","bienvenido al canal del coronel","don Pedro","agradezco la presentación"]);
+assert.equal(interview.episodeEvidence.label,"Ficha del episodio F01");
 const guest=f01.entries.find(item=>item.id==="cv26-villarejo");
 assert.deepEqual(guest.range,[48,50]);
 assert.deepEqual(guest.spans.map(textAt),["José Manuel","Villarejo"]);
@@ -83,11 +86,16 @@ for(const item of f01.entries.filter(item=>item.type==="idea")){
  assert.equal(item.index,item.range[0]);
  assert((item.spans||[]).every(span=>span.index>=item.range[0]&&span.index<item.range[1]));
 }
-const timeSec=time=>time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0);
-for(const item of f01.entries.filter(item=>item.mode==="temporal")){
- const seconds=Number(new URL(item.url).searchParams.get("t").replace(/s$/,""));
- assert(Math.abs(timeSec(f01captions[item.index].time)-seconds)<=3,`F01: ${item.id} se aparta de su minutaje editorial`);
- assert(!item.spans?.length,`F01: ${item.id} resalta texto sin cita localizada`);
+for(const item of f01.entries){
+ if(!item.range){
+  assert.equal(item.index,null,`Una ficha sin pasaje no debe apuntar a una línea: ${item.id}`);
+  assert(!item.spans?.length);
+  if(item.mode==="temporal")assert(item.locatorTime&&new URL(item.url).searchParams.has("t"));
+ }else{
+  const [start,end]=item.range;
+  assert(start===item.index&&end>start&&end<=f01captions.length&&item.observation);
+  for(const span of item.spans||[])assert(span.index>=start&&span.index<end&&span.start<span.end&&span.end<=f01captions[span.index].text.length);
+ }
 }
 for(const item of f01.entries.filter(item=>item.type==="acontecimiento")){
  const event=f01timeline.get(item.id);
