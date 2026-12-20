@@ -129,11 +129,11 @@ async function renderPublishedEvidence(transcript){
   document.getElementById("source-column-heading").textContent="Texto literal";
  }
  if(!hasText)document.querySelector(".column-head").hidden=true;
- document.getElementById("trace-count").textContent=`${expected.entidad} entidades · ${expected.relacion} relaciones · ${expected.idea} ideas (${map.entries.filter(item=>item.type==="idea").length} referencias) · ${expected.acontecimiento} acontecimientos`;
+ document.getElementById("trace-count").textContent=`${expected.entidad} entidades · ${expected.relacion} relaciones · ${expected.idea} ideas (${map.entries.filter(item=>item.type==="idea").length} referencias) · ${expected.acontecimiento} ${expected.acontecimiento===1?"acontecimiento":"acontecimientos"}`;
  const linkedItems=new Set(references.map(reference=>reference.item.id));
  const outsideItems=new Set(map.entries.filter(item=>!linkedItems.has(item.id)&&["documental","externo","ficha","archivo","pasaje-privado"].includes(item.mode)).map(item=>item.id));
  const coverage=node("span","inventory-coverage",`${linkedItems.size} con pasaje · ${outsideItems.size} con referencia externa, editorial o privada · ${total-linkedItems.size-outsideItems.size} con pasaje por delimitar`);
- document.getElementById("trace-count").append(coverage);
+ document.getElementById("trace-count").append(document.createTextNode(" "),coverage);
  const filter=document.createElement("nav");filter.className="inventory-filter";filter.setAttribute("aria-label","Filtrar elementos del análisis");
  for(const [type,label,count] of [["todas","Todos",total],["entidad","Entidades",expected.entidad],["relacion","Relaciones",expected.relacion],["idea","Ideas",expected.idea],["acontecimiento","Acontecimientos",expected.acontecimiento]]){
   const button=node("button","inventory-button",`${label} · ${count}`);button.type="button";button.dataset.filter=type;button.setAttribute("aria-pressed",type==="todas"?"true":"false");

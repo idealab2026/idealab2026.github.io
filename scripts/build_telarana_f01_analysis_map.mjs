@@ -59,6 +59,22 @@ assert(review.metadata.guests.includes("Pedro Baños"));
 // Every manually delimited passage is checked against the literal subtitles.
 // These locators support the stated observation, while the graph note can cover other passages.
 const reviewedPassages={
+ "cv26-sanz-roldan":{
+  range:[493,494],quotes:[[493,"señor San Roldán"]],
+  observation:"Villarejo menciona al antiguo director del CNI. La transcripción escribe «San Roldán» y la ficha normaliza el apellido a Sanz Roldán."
+ },
+ "cv26-robles":{
+  range:[2965,2966],quotes:[[2965,"Robles"]],
+  observation:"El invitado menciona a Robles en el intercambio sobre responsables públicos. La ficha identifica a Margarita Robles."
+ },
+ "cv26-risto-mejide":{
+  range:[157,160],quotes:[[158,"Evaristo"],[159,"todo es mentira, Risto"]],
+  observation:"Villarejo alude a Risto y al programa Todo es mentira. La combinación del nombre y el programa identifica al presentador."
+ },
+ "cv26-carrero":{
+  range:[2176,2178],quotes:[[2177,"atentado de Carrero"]],
+  observation:"El presentador pregunta por el atentado de Carrero Blanco. La referencia identifica a la persona aludida en la pregunta."
+ },
  "cv26-pedro-banos":{
   range:[62,68],quotes:[[64,"bienvenido al canal del coronel"],[65,"don Pedro"],[67,"agradezco la presentación"]],
   observation:"El presentador da la bienvenida al invitado. El invitado le da las gracias por la presentación y se dirige a él como «don Pedro».",episodeEvidence:episodeIdentification
