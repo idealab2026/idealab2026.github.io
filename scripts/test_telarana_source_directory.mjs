@@ -227,6 +227,13 @@ assert.equal(f01Analysis.children[0].href,"/la-telarana/analisis-fuente/?f=01&v=
 assert(f01Analysis.children[1].textContent.includes("Transcripción íntegra pública"));
 const f01Row=opts.body.children.find(item=>item.children[0].textContent==="F01");
 assert.equal(f01Row.children[9].children[0].href,f01Analysis.children[0].href);
+for(const code of ["02","03","04","05"]){
+ const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);
+ const infographic=row.children[8].children[0];
+ assert(infographic.href.startsWith("/la-telarana/infografias/f"+code+"-"));
+ assert(fs.existsSync("."+infographic.href));
+ assert.equal(row.children[9].children[0].href,"/la-telarana/analisis-fuente/?f="+code+"&v=evidencia");
+}
 for(const code of [95,96,97]){
  const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);
  const analysis=row.children[9];
