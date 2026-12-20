@@ -1,3 +1,4 @@
+.native-source{--analysis-color-entidad:#91dedc;--analysis-color-idea:#cbb6f2;--analysis-color-relacion:#f4bd7d;--analysis-color-acontecimiento:#b9a2e3}
 .native-source main{max-width:1360px;padding-bottom:50px}
 .native-source .intro{display:block;padding:24px 0 15px}
 .native-source .intro-diagram{display:none}
@@ -56,22 +57,15 @@
 .source-f01 .inventory-destinations{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0 10px;font-size:12px}
 .source-f01 .inventory-destinations a{color:var(--teal)}
 .source-f01 .inventory-provenance{display:block;margin-left:12px;font-size:10px}
-.source-f01 .inventory-card{border-left:2px solid var(--teal);background:#193844;color:var(--text);font-size:11px;line-height:1.28}
+.source-f01 .inventory-card{border-left:2px solid var(--connector-color);background:#193844;color:var(--text);font-size:11px;line-height:1.28}
 .source-f01 .inventory-card[hidden]{display:none}
 .source-f01 .inventory-card summary{padding:4px 6px;cursor:pointer;overflow-wrap:anywhere;list-style-position:inside}
 .source-f01 .inventory-card summary:hover{background:#244858}
-.source-f01 .inventory-card.evidence-owner{box-shadow:inset 0 0 0 1px var(--teal)}
-.source-f01 .inventory-card[data-evidence-reference]{border-left-color:var(--connector-color)}
-.source-f01 .inventory-card[data-evidence-reference] .inventory-kind{color:var(--connector-color)}
-.source-f01 .inventory-card[data-evidence-reference].evidence-owner{box-shadow:inset 0 0 0 1px var(--connector-color)}
+.source-f01 .inventory-card.evidence-owner{box-shadow:inset 0 0 0 1px var(--connector-color)}
 .source-f01 .inventory-reference{display:inline-block;min-width:16px;margin-right:5px;padding:0 2px;border:1px solid currentColor;border-radius:3px;color:var(--connector-color);font:650 10px/1.3 ui-monospace,Consolas,monospace;text-align:center}
 .source-f01 .inventory-observation{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;color:var(--muted);margin:3px 0 0 12px;font-size:11px}
-.source-f01 .inventory-kind{font-weight:750;color:var(--teal)}
+.source-f01 .inventory-kind{font-weight:750;color:var(--connector-color)}
 .source-f01 .inventory-card small{color:var(--muted)}
-.source-f01 .inventory-relacion{border-left-color:#e8b478}
-.source-f01 .inventory-relacion .inventory-kind{color:#e8b478}
-.source-f01 .inventory-acontecimiento{border-left-color:#b9a2e3}
-.source-f01 .inventory-acontecimiento .inventory-kind{color:#b9a2e3}
 .source-f01 .inventory-detail{padding:2px 8px 8px 12px;border-top:1px solid #426471}
 .source-f01 .inventory-detail p{margin:5px 0;color:var(--muted)}
 .source-f01 .inventory-detail a{color:var(--teal)}
