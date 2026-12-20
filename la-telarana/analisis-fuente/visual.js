@@ -96,27 +96,9 @@ async function renderFullF01(transcript){
   if(found.size!==items.length||items.some(item=>!found.has(item.id)))throw Error("Inventario incompleto: "+type);
  }
  if(ids("idea").size!==expected.idea||ids("acontecimiento").size!==expected.acontecimiento)throw Error("Faltan ideas o acontecimientos F01");
- const byIndex=new Map(),spansByIndex=new Map(),rangesByIndex=new Map();
- for(const item of map.entries){
-  if(item.index===null)continue;
-  if(!Number.isInteger(item.index)||item.index<0||item.index>=transcript.captions.length)throw Error("Localizador inválido: "+item.id);
-  if(!byIndex.has(item.index))byIndex.set(item.index,[]);
-  byIndex.get(item.index).push(item);
-  if(item.range){
-   const [start,end]=item.range;
-   if(start!==item.index||!Number.isInteger(end)||end<=start||end>transcript.captions.length)throw Error("Tramo inválido: "+item.id);
-   for(let index=start;index<end;index++){
-    if(!rangesByIndex.has(index))rangesByIndex.set(index,[]);
-    rangesByIndex.get(index).push(item);
-   }
-  }
-  for(const span of item.spans||[]){
-   if(!spansByIndex.has(span.index))spansByIndex.set(span.index,[]);
-   spansByIndex.get(span.index).push({...span,item});
-  }
- }
+ const {references,byIndex,spansByIndex,rangesByIndex}=indexF01Evidence(map.entries,transcript.captions);
  document.getElementById("source-lead").textContent="Transcripción completa y 430 elementos del análisis publicado: entidades, relaciones, ideas y acontecimientos.";
- document.getElementById("method").textContent="Abre una ficha para seguir su evidencia. Una flecha señala una línea y una llave abarca un pasaje de varias líneas. La ficha indica qué aporta el episodio o una fuente externa.";
+ document.getElementById("method").textContent="Cada ficha tiene su propio conector. La flecha señala una línea y la llave abarca un pasaje completo. El color y el número identifican la ficha correspondiente.";
  document.getElementById("trace-count").textContent=`${expected.entidad} entidades · ${expected.relacion} relaciones · ${expected.idea} ideas (${map.entries.filter(item=>item.type==="idea").length} referencias) · ${expected.acontecimiento} acontecimientos`;
  const filter=document.createElement("nav");filter.className="inventory-filter";filter.setAttribute("aria-label","Filtrar elementos del análisis");
  for(const [type,label,count] of [["todas","Todos",Object.values(expected).reduce((a,b)=>a+b,0)],["entidad","Entidades",expected.entidad],["relacion","Relaciones",expected.relacion],["idea","Ideas",expected.idea],["acontecimiento","Acontecimientos",expected.acontecimiento]]){
@@ -127,42 +109,53 @@ async function renderFullF01(transcript){
  document.querySelector(".column-head").before(filter);
  const view=document.createDocumentFragment();
  const updateRows=[];
- let focused=null;
- const connector=createEvidenceConnector();
+ const lineNodes=new Map(),noteGroups=[];
+ const allCards=[];
+ const connectors=node("div","evidence-connectors");
+ connectors.setAttribute("aria-hidden","true");
+ let focused=null,layoutFrame=0;
  for(const caption of transcript.captions){
-  const items=byIndex.get(caption.index)||[];
+  const starting=byIndex.get(caption.index)||[];
   const spans=spansByIndex.get(caption.index)||[];
   const ranges=rangesByIndex.get(caption.index)||[];
   const line=node("article","native-row");line.id="segment-"+caption.index;
   const time=node("a","native-time","["+caption.time+"]");time.href=review.metadata.url+"&t="+caption.time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0)+"s";time.target="_blank";time.rel="noopener noreferrer";
   const words=node("div","native-words");
   const gutter=node("span","evidence-gutter");gutter.setAttribute("aria-hidden","true");
-  const right=node("div","native-results");
-  for(const item of items){
-   const [start,end]=item.range;
-   const time=`${transcript.captions[start].time}${end-start>1?"–"+transcript.captions[end-1].time:""}`;
-   right.append(makeCard(item,time));
+  lineNodes.set(caption.index,{line,words,gutter,time});
+  line.append(time,words,gutter);
+  if(starting.length){
+   const right=node("div","native-results");
+   for(const reference of starting){
+    reference.card=makeCard(reference.item,reference);
+    reference.connector=createEvidenceConnector(reference);
+    right.append(reference.card);
+    connectors.append(reference.connector);
+   }
+   noteGroups.push({line,right,references:starting});
+   line.append(right);
   }
   words.textContent=caption.text;
-  if(items.length||spans.length||ranges.length){
+  if(ranges.length){
    updateRows.push(()=>{
-    const relevant=item=>focused?.item===item;
-    const activeSpans=spans.filter(span=>relevant(span.item));
-    const activeRanges=ranges.filter(relevant);
+    const activeRanges=ranges.filter(reference=>!reference.card.hidden);
+    const activeSpans=spans.filter(span=>!span.reference.card.hidden);
     fillEvidenceWords(words,caption.text,activeSpans);
-    line.classList.toggle("native-selected",activeSpans.length>0);
     line.classList.toggle("evidence-range",activeRanges.length>0);
-    line.classList.toggle("evidence-focused",Boolean(focused&&activeRanges.length));
-    line.classList.toggle("evidence-first",activeRanges.some(item=>item.range[0]===caption.index));
-    line.classList.toggle("evidence-last",activeRanges.some(item=>item.range[1]-1===caption.index));
+    line.classList.toggle("evidence-focused",activeRanges.includes(focused));
+    if(activeRanges.length)words.style.setProperty("--passage-color",(activeRanges.includes(focused)?focused:activeRanges[0]).color);
    });
   }
-  line.append(time,words,gutter,right);view.append(line);
+  view.append(line);
  }
- rows.replaceChildren(view,connector);
+ rows.replaceChildren(view,connectors);
  const sections=[];
  const destinations=node("div","inventory-destinations");
  filter.after(destinations);
+ const example=node("a","","Ver el pasaje de la entrevista a Villarejo");
+ example.href="#evidence-cv26-edge-001";
+ example.addEventListener("click",()=>{if(location.hash===example.hash)openLinkedEvidence();});
+ destinations.append(example);
  for(const [mode,id,title,description] of [
   ["temporal","editorial-locators","Referencias con minutaje editorial","Estas fichas conservan el minuto anotado en el análisis. Su pasaje de evidencia está por delimitar."],
   ["documental","documented-events","Acontecimientos de la cronología","Acontecimientos asociados a F01 en la cronología, cada uno con su fuente de contraste."],
@@ -178,23 +171,36 @@ async function renderFullF01(transcript){
   sections.push({context,link,cards});
  }
  applyFilter("todas",filter.querySelector("button"));
- document.getElementById(location.hash.slice(1))?.scrollIntoView();
- const resize=new ResizeObserver(()=>positionEvidenceConnector(connector,focused));
+ openLinkedEvidence();
+ window.addEventListener("hashchange",openLinkedEvidence);
+ const resize=new ResizeObserver(scheduleLayout);
  resize.observe(rows);
 
- function makeCard(item,time){
-  const card=inventoryCard(item,time);
+ function openLinkedEvidence(){
+  const target=document.getElementById(location.hash.slice(1));
+  if(!target)return;
+  const line=target.closest(".native-row");
+  const card=target.matches(".inventory-card")?target:
+   line?.querySelector(".inventory-relacion")||line?.querySelector(".inventory-card");
+  if(card){
+   if(card.hidden)applyFilter("todas",filter.querySelector("button"));
+   card.open=true;
+  }
+  (line||target).scrollIntoView();
+ }
+
+ function makeCard(item,reference){
+  const card=inventoryCard(item,reference);
+  allCards.push(card);
+  if(!reference)return card;
   card.addEventListener("toggle",()=>{
    if(card.open){
-    // Keep a single active passage even when several cards start on the same line.
-    if(focused&&focused.card!==card){
-     focused.card.classList.remove("evidence-owner");
-     focused.card.open=false;
-    }
-    focused=item.range?{card,item}:null;
-    if(focused)card.classList.add("evidence-owner");
-   }else if(focused?.card===card){
-    card.classList.remove("evidence-owner");
+    if(focused&&focused!==reference)focused.card.open=false;
+    setEvidenceFocus(focused,false);
+    focused=reference;
+    setEvidenceFocus(focused,true);
+   }else if(focused===reference){
+    setEvidenceFocus(focused,false);
     focused=null;
    }else return;
    paintRows();
@@ -202,18 +208,32 @@ async function renderFullF01(transcript){
   return card;
  }
 
+ function setEvidenceFocus(reference,active){
+  if(!reference)return;
+  reference.card.classList.toggle("evidence-owner",active);
+  reference.connector.classList.toggle("evidence-connector-active",active);
+ }
  function paintRows(){
   for(const update of updateRows)update();
-  positionEvidenceConnector(connector,focused);
+  scheduleLayout();
+ }
+ function scheduleLayout(){
+  if(layoutFrame)return;
+  layoutFrame=requestAnimationFrame(()=>{
+   layoutFrame=0;
+   layoutF01Evidence(noteGroups,references,lineNodes);
+  });
  }
  function applyFilter(type,button){
   if(focused&&type!=="todas"&&focused.item.type!==type){
-   focused.card.classList.remove("evidence-owner");
+   setEvidenceFocus(focused,false);
    focused.card.open=false;
    focused=null;
   }
   for(const other of filter.querySelectorAll("button"))other.setAttribute("aria-pressed",String(other===button));
-  for(const card of document.querySelectorAll(".inventory-card"))card.hidden=type!=="todas"&&card.dataset.type!==type;
+  for(const card of allCards)card.hidden=type!=="todas"&&card.dataset.type!==type;
+  for(const {right,references:group} of noteGroups)right.hidden=group.every(reference=>reference.card.hidden);
+  for(const reference of references)reference.connector.classList.toggle("evidence-connector-hidden",reference.card.hidden);
   paintRows();
   for(const {context,link,cards} of sections){
    context.hidden=!cards.querySelector(".inventory-card:not([hidden])");
@@ -221,52 +241,107 @@ async function renderFullF01(transcript){
   }
  }
 }
-function createEvidenceConnector(){
+function indexF01Evidence(entries,captions){
+ const byIndex=new Map(),spansByIndex=new Map(),rangesByIndex=new Map();
+ const lanes=[];
+ const colors=["#91dedc","#f4bd7d","#cbb6f2","#c1df93","#f3a5bf","#9cbaf3"];
+ const add=(map,index,value)=>{
+  if(!map.has(index))map.set(index,[]);
+  map.get(index).push(value);
+ };
+ const references=entries.filter(item=>item.index!==null).sort((a,b)=>a.index-b.index).map((item,ordinal)=>{
+  const [start,end]=item.range||[];
+  if(!Number.isInteger(start)||start<0||start!==item.index||!Number.isInteger(end)||end<=start||end>captions.length)throw Error("Tramo inválido: "+item.id);
+  // Passages that overlap, including identical intervals, get separate lanes.
+  const available=lanes.findIndex(last=>last<=start);
+  const lane=available===-1?lanes.length:available;
+  lanes[lane]=end;
+  const time=end===start+1?captions[start].time:`${captions[start].time}–${captions[end-1].time}`;
+  const reference={item,start,end,lane,number:String(ordinal+1),color:colors[lane%colors.length],time};
+  add(byIndex,start,reference);
+  for(let index=start;index<end;index++)add(rangesByIndex,index,reference);
+  for(const span of item.spans||[]){
+   if(span.index<start||span.index>=end||span.start<0||span.end<=span.start||span.end>captions[span.index].text.length)throw Error("Resaltado inválido: "+item.id);
+   add(spansByIndex,span.index,{...span,reference});
+  }
+  return reference;
+ });
+ return {references,byIndex,spansByIndex,rangesByIndex};
+}
+function createEvidenceConnector(reference){
  const ns="http://www.w3.org/2000/svg";
  const svg=document.createElementNS(ns,"svg");
  svg.classList.add("evidence-connector");
- svg.setAttribute("aria-hidden","true");
- svg.append(document.createElementNS(ns,"path"));
+ svg.dataset.reference=reference.number;
+ svg.dataset.card=reference.card.id;
+ svg.dataset.shape=reference.end-reference.start===1?"flecha":"llave";
+ svg.style.setProperty("--connector-color",reference.color);
+ for(const tag of ["path","rect","text"])svg.append(document.createElementNS(ns,tag));
+ svg.lastElementChild.textContent=reference.number;
  return svg;
 }
-function positionEvidenceConnector(svg,focused){
- if(!focused){svg.removeAttribute("data-shape");return;}
- const [start,end]=focused.item.range;
- const first=document.getElementById("segment-"+start);
- const last=document.getElementById("segment-"+(end-1));
- const gutter=first.querySelector(".evidence-gutter").getBoundingClientRect();
- const parent=rows.getBoundingClientRect();
- const midpoint=row=>{
-  const time=row.querySelector(".native-time").getBoundingClientRect();
-  return time.top+time.height/2;
- };
- const textY=midpoint(first);
- const width=Math.max(16,Math.min(38,gutter.width));
- const svgPath=svg.querySelector("path");
- let top,height;
- if(end-start===1){
-  const summary=focused.card.querySelector("summary").getBoundingClientRect();
-  const targetY=summary.left>=gutter.right-1?summary.top+summary.height/2:textY;
-  top=Math.min(textY,targetY)-6;
-  height=Math.abs(targetY-textY)+12;
-  const from=textY-top,to=targetY-top;
-  const elbow=width*.53;
-  const tip=width-3;
-  svg.dataset.shape="flecha";
-  svgPath.setAttribute("d",`M2 ${from} H${elbow} V${to} H${tip} M${tip-4} ${to-4} L${tip} ${to} L${tip-4} ${to+4}`);
- }else{
-  top=first.querySelector(".native-words").getBoundingClientRect().top;
-  height=last.querySelector(".native-words").getBoundingClientRect().bottom-top;
-  const inner=5,stem=width*.43,tip=width*.75;
-  const bottom=height-2,middle=height/2;
-  const curve=Math.min(8,(bottom-2)/5);
-  svg.dataset.shape="llave";
-  svgPath.setAttribute("d",`M${inner} 2 Q${stem} 2 ${stem} ${2+curve} V${middle-curve} Q${stem} ${middle} ${tip} ${middle} Q${stem} ${middle} ${stem} ${middle+curve} V${bottom-curve} Q${stem} ${bottom} ${inner} ${bottom}`);
+function layoutF01Evidence(groups,references,lines){
+ const wide=matchMedia("(min-width:821px)").matches;
+ const origin=rows.getBoundingClientRect();
+ let next=0,padding=0;
+ if(wide){
+  const measures=groups.filter(group=>!group.right.hidden).map(group=>({right:group.right,top:group.line.getBoundingClientRect().top-origin.top,height:group.right.getBoundingClientRect().height}));
+  for(const {right,top,height} of measures){
+   const aligned=Math.max(top+2,next);
+   right.style.top=`${aligned-top}px`;
+   next=aligned+height+6;
+  }
+  const last=lines.get(lines.size-1).line;
+  padding=Math.max(0,Math.ceil(next-(last.getBoundingClientRect().bottom-origin.top)));
  }
- svg.setAttribute("width",width);
+ if(rows.style.paddingBottom!==`${padding}px`)rows.style.paddingBottom=`${padding}px`;
+ const laneCount=references.reduce((max,reference)=>Math.max(max,reference.lane+1),1);
+ const geometry=references.filter(reference=>!reference.card.hidden).map(reference=>({
+  reference,
+  first:lines.get(reference.start).words.getBoundingClientRect(),
+  last:lines.get(reference.end-1).words.getBoundingClientRect(),
+  gutter:lines.get(reference.start).gutter.getBoundingClientRect(),
+  card:reference.card.querySelector("summary").getBoundingClientRect()
+ }));
+ for(const bounds of geometry)drawF01Connector(bounds,origin,wide,laneCount);
+}
+function drawF01Connector({reference,first,last,gutter,card},origin,wide,laneCount){
+ const svg=reference.connector;
+ const multiline=reference.end-reference.start>1;
+ const edge=wide?card.left-gutter.left-3:gutter.width-2;
+ const laneStep=Math.min(11,Math.max(3,(edge-(wide?35:45))/laneCount));
+ const lane=3+laneStep*reference.lane;
+ const stem=lane+6,tip=lane+12;
+ const firstY=multiline?first.top+2:(first.top+first.bottom)/2;
+ const lastY=multiline?last.bottom-2:firstY;
+ const center=(firstY+lastY)/2;
+ const cardY=wide?card.top+12:center+(multiline?(reference.lane%2?7:-7):0);
+ const top=Math.min(firstY,cardY)-9;
+ const height=Math.max(lastY,cardY)-top+9;
+ const y1=firstY-top,y2=lastY-top,mid=center-top,target=cardY-top;
+ const tagWidth=reference.number.length*6+8;
+ const targetX=wide?edge:edge-tagWidth-2;
+ const path=svg.firstElementChild,tag=svg.children[1],label=svg.lastElementChild;
+ let d;
+ if(multiline){
+  const curve=Math.min(7,(y2-y1)/5);
+  d=`M${lane} ${y1} Q${stem} ${y1} ${stem} ${y1+curve} V${mid-curve} Q${stem} ${mid} ${tip} ${mid} Q${stem} ${mid} ${stem} ${mid+curve} V${y2-curve} Q${stem} ${y2} ${lane} ${y2}`;
+  d+=` M${tip} ${mid} C${tip+7} ${mid} ${targetX-9} ${target} ${targetX} ${target}`;
+ }else{
+  d=`M${lane} ${mid} C${lane+6} ${mid} ${targetX-8} ${target} ${targetX} ${target} M${targetX-4} ${target-3} L${targetX} ${target} L${targetX-4} ${target+3}`;
+ }
+ path.setAttribute("d",d);
+ tag.setAttribute("x",targetX+2);
+ tag.setAttribute("y",target-7);
+ tag.setAttribute("width",tagWidth);
+ tag.setAttribute("height",14);
+ tag.setAttribute("rx",3);
+ label.setAttribute("x",targetX+2+tagWidth/2);
+ label.setAttribute("y",target+3.5);
+ svg.setAttribute("width",edge+2);
  svg.setAttribute("height",height);
- svg.style.left=`${gutter.left-parent.left}px`;
- svg.style.top=`${top-parent.top}px`;
+ svg.style.left=`${gutter.left-origin.left}px`;
+ svg.style.top=`${top-origin.top}px`;
 }
 function fillEvidenceWords(element,text,spans){
  if(!spans.length){element.textContent=text;return;}
@@ -277,30 +352,43 @@ function fillEvidenceWords(element,text,spans){
   const matching=spans.filter(span=>span.start<=start&&span.end>=end);
   const value=text.slice(start,end);
   if(matching.length){
-   content.append(node("mark","native-highlight",value));
+   const mark=node("mark","native-highlight evidence-word",value);
+   const colors=[...new Set(matching.map(span=>span.reference.color))];
+   mark.style.setProperty("--word-evidence",colors[0]);
+   const stops=colors.flatMap((color,i)=>[`${color} ${i/colors.length*100}%`,`${color} ${(i+1)/colors.length*100}%`]);
+   mark.style.setProperty("--evidence-underline",`linear-gradient(90deg,${stops.join(",")})`);
+   content.append(mark);
   }else content.append(document.createTextNode(value));
  }
  element.replaceChildren(content);
 }
-function inventoryCard(item,time){
+function inventoryCard(item,reference){
  const card=node("details","inventory-card inventory-"+item.type);card.dataset.type=item.type;card.dataset.itemId=item.id;
+ card.id="evidence-"+item.id+(item.reference>1?"-ref-"+item.reference:"");
+ if(reference){
+  card.dataset.evidenceReference=reference.number;
+  card.style.setProperty("--connector-color",reference.color);
+ }
  const summary=node("summary","");
  const label={entidad:"Entidad",relacion:"Relación",idea:"Idea",acontecimiento:"Acontecimiento"}[item.type];
+ if(reference)summary.append(node("span","inventory-reference",reference.number));
  summary.append(node("span","inventory-kind",label),document.createTextNode(" "+item.title));
  if(item.type==="idea"&&item.reference>1)summary.append(node("small",""," · ref. "+item.reference));
  const provenance={revisado:"Pasaje revisado",mencion:"Mención literal",temporal:`Minutaje editorial · ${item.locatorTime}`,tramo:"Pasaje del análisis"}[item.mode];
  if(provenance){
   const lineCount=item.range?item.range[1]-item.range[0]:0;
   const parts=[provenance];
+  if(reference)parts.push(reference.time);
   if(lineCount)parts.push(lineCount===1?"1 línea":`${lineCount} líneas`);
   if(item.episodeEvidence)parts.push("Ficha del episodio");
   summary.append(node("small","inventory-provenance",parts.join(" · ")));
  }
+ if(reference&&item.observation)summary.append(node("span","inventory-observation",item.observation));
  card.append(summary);
  const body=node("div","inventory-detail");
  if(item.subtitle)body.append(node("p","",item.subtitle));
  if(item.observation){
-  body.append(node("b","inventory-field","Qué aporta el pasaje"),node("p","",`${time} · ${item.observation}`));
+  body.append(node("b","inventory-field","Qué aporta el pasaje"),node("p","",`${reference.time} · ${item.observation}`));
  }
  if(item.episodeEvidence){
   const episode=item.episodeEvidence;

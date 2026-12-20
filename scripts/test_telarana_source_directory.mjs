@@ -223,7 +223,7 @@ const f97Row=opts.body.children.find(row=>row.children[0].textContent==="F97");
 assert.equal(f97Row.children[8].children[0].href,"/la-telarana/infografias/f97-iran-negociacion-prueba.svg");
 assert(fs.readFileSync("."+f97Row.children[8].children[0].href,"utf8").includes("Irán: negociación"));
 const f01Analysis=context.window.IdeaLabSourceAnalysis.cell({order:1,book:false});
-assert.equal(f01Analysis.children[0].href,"/la-telarana/analisis-fuente/?f=01&v=inventario-completo");
+assert.equal(f01Analysis.children[0].href,"/la-telarana/analisis-fuente/?f=01&v=llaves-individuales");
 assert(f01Analysis.children[1].textContent.includes("Transcripción íntegra pública"));
 const f01Row=opts.body.children.find(item=>item.children[0].textContent==="F01");
 assert.equal(f01Row.children[9].children[0].href,f01Analysis.children[0].href);
