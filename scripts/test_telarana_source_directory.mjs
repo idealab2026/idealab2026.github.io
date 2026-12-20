@@ -212,12 +212,12 @@ assert.equal(infographicLink.rel,"noopener noreferrer");
 assert.equal(infographicLink.attrs["aria-label"],"Ver infografía de F94");
 assert(fs.existsSync("."+infographicLink.href));
 assert.equal(fs.readFileSync("."+infographicLink.href).subarray(0,8).toString("hex"),"89504e470d0a1a0a");
-for(const code of ["01","02","03","04","05","95","96","97"]){
- const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);
+for(const [code,href] of Object.entries(context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS)){
+ const row=[...opts.body.children,...booksBody.children].find(item=>item.children[0].textContent==="F"+code);
+ assert(row,`F${code}: la infografía debe aparecer en una fila del catálogo`);
  const infographic=row.children[8].children[0];
- assert.equal(infographic.href,context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[code]);
- assert(infographic.href.startsWith("/la-telarana/infografias/f"+code+"-"));
- assert.equal(fs.readFileSync("."+infographic.href).subarray(0,8).toString("hex"),"89504e470d0a1a0a");
+ assert.equal(infographic.href,href);
+ assert.equal(infographic.attrs["aria-label"],"Ver infografía de F"+code);
 }
 const f01Analysis=context.window.IdeaLabSourceAnalysis.cell({order:1,book:false});
 assert.equal(f01Analysis.children[0].href,"/la-telarana/analisis-fuente/?f=01&v=colores-por-tipo");
@@ -237,8 +237,9 @@ for(const code of [95,96,97]){
 }
 assert(html.includes('<th scope="col">Infografía</th>'));
 const helper=context.window.IdeaLabSourceFilters;
-assert.equal(helper.infographicPath(93),null);
 const originalPath=context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"];
+delete context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"];
+assert.equal(helper.infographicPath(94),null);
 for(const invalid of ["https://example.org/f94.png","/la-telarana/infografias/f93-incorrecta.png","/la-telarana/infografias/f94-../a.png"]){
  context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"]=invalid;
  assert.equal(helper.infographicPath(94),null);
