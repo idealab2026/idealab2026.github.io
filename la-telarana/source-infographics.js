@@ -9,6 +9,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "07": "/la-telarana/infografias/f07-chicote-periodismo-de-investigacion.png",
   "08": "/la-telarana/infografias/f08-venezuela-villarejo-documentos.png",
   "09": "/la-telarana/infografias/f09-inteligencia-archivos-y-adamuz.png",
+  "10": "/la-telarana/infografias/f10-de-prada-novela-e-historia.png",
   "94": "/la-telarana/infografias/f94-obama-ia-confianza-democratica.png",
   "95": "/la-telarana/infografias/f95-palantir-promesa-prueba.png",
   "96": "/la-telarana/infografias/f96-progreso-ia-poder.png",

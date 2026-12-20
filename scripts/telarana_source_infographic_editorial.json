@@ -891,6 +891,105 @@
     "footer": "Una pista permite buscar evidencia. El alcance de una conclusión depende del documento, el testimonio y la verificación disponible."
   },
   {
+    "code": "10",
+    "file": "f10-de-prada-novela-e-historia.png",
+    "tags": "HISTORIA  ·  F10",
+    "title": "De la novela\na la historia",
+    "credit": "Pedro Baños entrevista a Juan Manuel de Prada",
+    "accent": "624658",
+    "tint": "EEE4E9",
+    "thesis": "Juan Manuel de Prada parte de un personaje de ficción para hablar de la División Azul y la posguerra. Después, la conversación se abre al presente.",
+    "section": "Seis claves de la conversación",
+    "keys": [
+      {
+        "title": "Un protagonista ficticio",
+        "body": "De Prada explica cómo un pícaro se convierte en el hilo narrativo de su novela.",
+        "icon": "book"
+      },
+      {
+        "title": "La División Azul",
+        "body": "La novela sitúa parte de la trama en la unidad. El autor enlaza ficción y contexto histórico.",
+        "icon": "map"
+      },
+      {
+        "title": "Cautiverio y regreso",
+        "body": "El relato menciona el retorno de prisioneros en el Semíramis e incorpora ese episodio a la trama.",
+        "icon": "archivebox"
+      },
+      {
+        "title": "Madrid de posguerra",
+        "body": "El escritor describe un Madrid que conserva huellas de la posguerra y empieza a abrirse al mundo.",
+        "icon": "building.columns"
+      },
+      {
+        "title": "De ayer a hoy",
+        "body": "Los interlocutores usan analogías históricas para interpretar la política contemporánea.",
+        "icon": "clock"
+      },
+      {
+        "title": "El apagón ibérico",
+        "body": "El episodio apunta posibles causas. El informe europeo estudia varios factores que interactuaron.",
+        "icon": "bolt"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Juan Manuel de Prada",
+        "body": "",
+        "icon": "person"
+      },
+      {
+        "title": "Novela picaresca",
+        "body": "",
+        "icon": "book"
+      },
+      {
+        "title": "División Azul",
+        "body": "",
+        "icon": "map"
+      },
+      {
+        "title": "Semíramis",
+        "body": "",
+        "icon": "sailboat"
+      },
+      {
+        "title": "Madrid",
+        "body": "",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Posguerra",
+        "body": "",
+        "icon": "calendar"
+      },
+      {
+        "title": "Memoria pública",
+        "body": "",
+        "icon": "archivebox"
+      },
+      {
+        "title": "Apagón ibérico",
+        "body": "",
+        "icon": "bolt"
+      }
+    ],
+    "reading": "Ficción y prueba histórica",
+    "notes": [
+      {
+        "title": "La novela y su contexto",
+        "body": "La entrevista explica cómo se construye un personaje dentro de un marco histórico. Las fechas y sucesos se cotejan con el archivo.",
+        "icon": "book"
+      },
+      {
+        "title": "El presente exige datos",
+        "body": "El informe europeo sobre el apagón analiza varios factores, entre ellos las oscilaciones y el control de tensión.",
+        "icon": "doc.text"
+      }
+    ],
+    "footer": "La ficción propone una mirada sobre el pasado. La interpretación histórica gana precisión cuando se apoya en documentos."
+  },
+  {
     "code": "95",
     "file": "f95-palantir-promesa-prueba.png",
     "tags": "PÓDCAST  ·  F95",
