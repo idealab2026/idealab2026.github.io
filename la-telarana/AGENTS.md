@@ -30,3 +30,11 @@ Esta norma se aplica a todas las fuentes y agentes, incluidas las automatizacion
 
 ## Ritmo de análisis literario (14-12-2026)
 - Por decisión del usuario, F83 se procesa en lotes de cinco capítulos consecutivos, con lectura, extracción, rangos y SHA-256 individuales y un commit de conjunto. Reducir lote sólo si la extensión o complejidad impide la revisión efectiva. No inferir el progreso por la cantidad de nodos.
+
+## Método para las vistas de análisis de fuentes
+
+- Aplicar el modelo de F01 «Llaves individuales» a cada nueva vista. Mostrar la transcripción literal en la columna izquierda, respetando sus líneas y minutajes cuando existan. Colocar las fichas del análisis a la derecha. Los resaltados y conectores aparecen al cargar, con las fichas cerradas. Mantener el acceso autorizado al texto de cada fuente, incluidas las vistas privadas de libros protegidos.
+- Cada ficha con evidencia delimitada recibe su propio conector. Una flecha corresponde a una sola línea. Una llave abarca todas las líneas necesarias del pasaje. Los pasajes independientes conservan sus propios conectores y los solapamientos usan carriles separados y referencias numeradas. Señalar las palabras literales cuando estén localizadas y marcar el tramo completo cuando la evidencia abarque varias líneas.
+- Usar siempre turquesa `#91dedc` para entidades, violeta `#cbb6f2` para ideas y ámbar `#f4bd7d` para relaciones. Aplicar el mismo color al conector, al resaltado y a la ficha de cada referencia. El carril se elige por el solapamiento y el número identifica la ficha. Reutilizar la paleta `--analysis-color-*` de `analisis-fuente/private-view.css`.
+- Delimitar el pasaje que sustenta la extracción y explicar en la ficha qué aporta. Si parte de la identificación depende de la ficha del episodio, indicarlo junto a la extracción y explicar el dato que aporta. Distinguir las referencias externas y el contexto editorial. Conservar los minutajes sin pasaje en su apartado de consulta, sin asignarles un conector a la transcripción.
+- Mantener en la vista todos los elementos del análisis publicado y comprobar que coincidan sus recuentos. Antes de dar por publicada una vista, verificar desde su enlace normal que el texto señalado y los conectores aparecen sin abrir fichas. Comprobar un pasaje de una línea, uno de varias y un solapamiento cuando la fuente los tenga.

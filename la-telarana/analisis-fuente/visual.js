@@ -98,7 +98,7 @@ async function renderFullF01(transcript){
  if(ids("idea").size!==expected.idea||ids("acontecimiento").size!==expected.acontecimiento)throw Error("Faltan ideas o acontecimientos F01");
  const {references,byIndex,spansByIndex,rangesByIndex}=indexF01Evidence(map.entries,transcript.captions);
  document.getElementById("source-lead").textContent="Transcripción completa y 430 elementos del análisis publicado: entidades, relaciones, ideas y acontecimientos.";
- document.getElementById("method").textContent="Cada ficha tiene su propio conector. La flecha señala una línea y la llave abarca un pasaje completo. El color y el número identifican la ficha correspondiente.";
+ document.getElementById("method").textContent="La flecha señala una línea y la llave abarca un pasaje completo. El turquesa identifica entidades, el violeta ideas y el ámbar relaciones. El número identifica la ficha correspondiente.";
  document.getElementById("trace-count").textContent=`${expected.entidad} entidades · ${expected.relacion} relaciones · ${expected.idea} ideas (${map.entries.filter(item=>item.type==="idea").length} referencias) · ${expected.acontecimiento} acontecimientos`;
  const filter=document.createElement("nav");filter.className="inventory-filter";filter.setAttribute("aria-label","Filtrar elementos del análisis");
  for(const [type,label,count] of [["todas","Todos",Object.values(expected).reduce((a,b)=>a+b,0)],["entidad","Entidades",expected.entidad],["relacion","Relaciones",expected.relacion],["idea","Ideas",expected.idea],["acontecimiento","Acontecimientos",expected.acontecimiento]]){
@@ -143,7 +143,12 @@ async function renderFullF01(transcript){
     fillEvidenceWords(words,caption.text,activeSpans);
     line.classList.toggle("evidence-range",activeRanges.length>0);
     line.classList.toggle("evidence-focused",activeRanges.includes(focused));
-    if(activeRanges.length)words.style.setProperty("--passage-color",(activeRanges.includes(focused)?focused:activeRanges[0]).color);
+    if(activeRanges.length){
+     const first=activeRanges[0];
+     const color=activeRanges.includes(focused)?focused.color:
+      activeRanges.every(reference=>reference.item.type===first.item.type)?first.color:"var(--muted)";
+     words.style.setProperty("--passage-color",color);
+    }
    });
   }
   view.append(line);
@@ -244,7 +249,6 @@ async function renderFullF01(transcript){
 function indexF01Evidence(entries,captions){
  const byIndex=new Map(),spansByIndex=new Map(),rangesByIndex=new Map();
  const lanes=[];
- const colors=["#91dedc","#f4bd7d","#cbb6f2","#c1df93","#f3a5bf","#9cbaf3"];
  const add=(map,index,value)=>{
   if(!map.has(index))map.set(index,[]);
   map.get(index).push(value);
@@ -257,7 +261,7 @@ function indexF01Evidence(entries,captions){
   const lane=available===-1?lanes.length:available;
   lanes[lane]=end;
   const time=end===start+1?captions[start].time:`${captions[start].time}–${captions[end-1].time}`;
-  const reference={item,start,end,lane,number:String(ordinal+1),color:colors[lane%colors.length],time};
+  const reference={item,start,end,lane,number:String(ordinal+1),color:`var(--analysis-color-${item.type})`,time};
   add(byIndex,start,reference);
   for(let index=start;index<end;index++)add(rangesByIndex,index,reference);
   for(const span of item.spans||[]){
@@ -365,10 +369,8 @@ function fillEvidenceWords(element,text,spans){
 function inventoryCard(item,reference){
  const card=node("details","inventory-card inventory-"+item.type);card.dataset.type=item.type;card.dataset.itemId=item.id;
  card.id="evidence-"+item.id+(item.reference>1?"-ref-"+item.reference:"");
- if(reference){
-  card.dataset.evidenceReference=reference.number;
-  card.style.setProperty("--connector-color",reference.color);
- }
+ if(reference)card.dataset.evidenceReference=reference.number;
+ card.style.setProperty("--connector-color",`var(--analysis-color-${item.type})`);
  const summary=node("summary","");
  const label={entidad:"Entidad",relacion:"Relación",idea:"Idea",acontecimiento:"Acontecimiento"}[item.type];
  if(reference)summary.append(node("span","inventory-reference",reference.number));
