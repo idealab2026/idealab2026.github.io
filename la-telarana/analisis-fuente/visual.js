@@ -1,16 +1,18 @@
 (function(){
 "use strict";
-const code=new URLSearchParams(location.search).get("f")||"95";
+const code=document.body.dataset.privateSource||new URLSearchParams(location.search).get("f")||"95";
 const source=(window.IDEA_TELARANA_SOURCE_VISUALS||{})[code];
 const rows=document.getElementById("rows");
 function node(tag,className,value){const el=document.createElement(tag);if(className)el.className=className;if(value!=null)el.textContent=value;return el;}
 function failure(message){rows.replaceChildren(node("p","empty",message));document.getElementById("trace-count").textContent="No disponible";}
-if(!source){failure("Esta fuente no tiene una vista pública. Selecciona F01, F95, F96 o F97.");return;}
+if(!source){failure("Esta fuente todavía no tiene una vista de análisis disponible.");return;}
 const review=window[source.review];
 const graph=window.IDEALAB_IDEAS_GRAPH;
-if(!review||!graph||!Array.isArray(review.nodes)||!Array.isArray(graph.nodes)){failure("No se pudieron cargar las conexiones de esta fuente. Vuelve a abrir la página.");return;}
+if(!source.evidence&&(!Array.isArray(review?.nodes)||!Array.isArray(graph?.nodes))){failure("No se pudieron cargar las conexiones de esta fuente. Vuelve a abrir la página.");return;}
+const originalUrl=source.url||review.metadata.url;
 document.title="F"+code+" · Análisis de la fuente · La Telaraña";
 document.body.classList.add("native-source","source-f"+code);
+if(source.evidence||code==="01")document.body.classList.add("evidence-source");
 document.getElementById("source-title").textContent=source.title;
 document.getElementById("source-lead").textContent="Texto literal completo a la izquierda; frases resaltadas y extracciones del grafo a la derecha, en la misma línea.";
 document.getElementById("method").textContent=source.method||"Transcripción automática original en inglés, sin corregir. Las declaraciones se mantienen atribuidas; el audio sigue pendiente de cotejo.";
@@ -18,7 +20,8 @@ document.getElementById("trace-title").textContent="Transcripción y extraccione
 document.getElementById("source-column-heading").textContent="Transcripción literal";
 document.querySelector(".column-head").classList.add("native-head");
 rows.classList.add("native-rows");
-const video=document.getElementById("video-link");video.href=review.metadata.url;
+const video=document.getElementById("video-link");video.href=originalUrl;
+if(source.documentary)video.textContent="Abrir sitio original";
 const infographic=document.getElementById("infographic-link");
 if(source.infographic)infographic.href=source.infographic;
 else infographic.hidden=true;
@@ -27,11 +30,20 @@ renderTranscript();
 
 async function renderTranscript(){
  try{
+  if(source.evidence){
+   const embedded=document.getElementById("private-published-transcript");
+   let transcript={captionCount:0,captions:[]};
+   if(embedded)transcript=JSON.parse(embedded.textContent);
+   else if(!source.documentary)transcript=await readEvidenceJSON("./f"+code+"-transcript.json");
+   if(transcript.captions.length!==transcript.captionCount||(!source.documentary&&(transcript.source!=="F"+code||transcript.captionCount!==source.captionCount)))throw Error("Transcripción incompleta: F"+code);
+   await renderPublishedEvidence(transcript);
+   return;
+  }
   const response=await fetch("./f"+code+"-transcript.json",{cache:"no-store"});
   if(!response.ok)throw Error("No se pudo cargar la transcripción");
   const payload=await response.json();
   if(payload.source!=="F"+code||payload.captionCount!==source.captionCount||payload.captions.length!==source.captionCount||payload.marks.length!==source.rows.length)throw Error("La transcripción no coincide con F"+code);
-  if(code==="01"){await renderFullF01(payload);return;}
+  if(code==="01"){await renderPublishedEvidence(payload);return;}
   const notes=new Map(source.rows.map(row=>[row[0],row]));
   const ideas=new Map(graph.nodes.map(item=>[item.id,item]));
   const entities=new Map(review.nodes.map(item=>[item.id,item]));
@@ -84,24 +96,40 @@ async function renderTranscript(){
   document.getElementById("trace-count").textContent=payload.captionCount+" líneas · "+payload.marks.length+" extracciones";
  }catch(error){console.error("F"+code+": no se pudo cargar la transcripción",error);failure("No se pudo cargar la transcripción. Vuelve a abrir la página.");}
 }
-async function renderFullF01(transcript){
- const response=await fetch("./f01-analysis-map.json?v=evidencia",{cache:"no-store"});
- if(!response.ok)throw Error("No se pudo cargar el inventario F01");
- const map=await response.json();
- const expected={entidad:review.nodes.length,relacion:review.edges.length,idea:graph.nodes.filter(item=>item.evidence?.some(e=>e.sourceId==="F01")).length,acontecimiento:99};
- if(map.source!=="F01"||map.captionCount!==transcript.captionCount||Object.keys(expected).some(type=>map.counts[type]!==expected[type]))throw Error("El inventario F01 no coincide con el análisis publicado");
+async function readEvidenceJSON(url){
+ const response=await fetch(url,{cache:"no-store"});
+ if(!response.ok)throw Error("No se pudo cargar la fuente F"+code);
+ return response.json();
+}
+async function renderPublishedEvidence(transcript){
+ const embedded=document.getElementById("private-published-analysis");
+ const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=fuentes-01-05`);
+ const expected=map.counts;
+ const categories=["entidad","relacion","idea","acontecimiento"];
  const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
- for(const [type,items] of [["entidad",review.nodes],["relacion",review.edges]]){
-  const found=ids(type);
-  if(found.size!==items.length||items.some(item=>!found.has(item.id)))throw Error("Inventario incompleto: "+type);
+ if(map.source!=="F"+code||map.captionCount!==transcript.captionCount||categories.some(type=>ids(type).size!==expected[type]))throw Error("El inventario no coincide con el análisis publicado: F"+code);
+ if(code==="01"){
+  for(const [type,items] of [["entidad",review.nodes],["relacion",review.edges]]){
+   const found=ids(type);
+   if(found.size!==items.length||items.some(item=>!found.has(item.id)))throw Error("Inventario incompleto: "+type);
+  }
+  if(expected.idea!==graph.nodes.filter(item=>item.evidence?.some(e=>e.sourceId==="F01")).length||expected.acontecimiento!==99)throw Error("Faltan ideas o acontecimientos F01");
  }
- if(ids("idea").size!==expected.idea||ids("acontecimiento").size!==expected.acontecimiento)throw Error("Faltan ideas o acontecimientos F01");
  const {references,byIndex,spansByIndex,rangesByIndex}=indexF01Evidence(map.entries,transcript.captions);
- document.getElementById("source-lead").textContent="Transcripción completa y 430 elementos del análisis publicado: entidades, relaciones, ideas y acontecimientos.";
- document.getElementById("method").textContent="La flecha señala una línea y la llave abarca un pasaje completo. El turquesa identifica entidades, el violeta ideas y el ámbar relaciones. El número identifica la ficha correspondiente.";
+ const lanes=references.reduce((max,reference)=>Math.max(max,reference.lane+1),1);
+ document.body.style.setProperty("--f01-gutter",`${Math.max(78,48+lanes*9)}px`);
+ const total=Object.values(expected).reduce((a,b)=>a+b,0);
+ const hasText=transcript.captions.length>0;
+ document.getElementById("source-lead").textContent=hasText?`${source.documentary?"Copia documental privada":"Subtítulos completos"} y ${total} elementos del análisis publicado.`:`${total} elementos del análisis publicado, con localizadores, fuentes y contrastes.`;
+ document.getElementById("method").textContent=hasText?`${source.method||"Subtítulos automáticos. Audio pendiente de cotejo."} La flecha marca una línea y la llave abarca un pasaje. Turquesa para entidades, violeta para ideas y ámbar para relaciones.`:source.method;
+ if(source.documentary){
+  document.getElementById("trace-title").textContent=hasText?"Texto y extracciones":"Extracciones del documento";
+  document.getElementById("source-column-heading").textContent="Texto literal";
+ }
+ if(!hasText)document.querySelector(".column-head").hidden=true;
  document.getElementById("trace-count").textContent=`${expected.entidad} entidades · ${expected.relacion} relaciones · ${expected.idea} ideas (${map.entries.filter(item=>item.type==="idea").length} referencias) · ${expected.acontecimiento} acontecimientos`;
  const filter=document.createElement("nav");filter.className="inventory-filter";filter.setAttribute("aria-label","Filtrar elementos del análisis");
- for(const [type,label,count] of [["todas","Todos",Object.values(expected).reduce((a,b)=>a+b,0)],["entidad","Entidades",expected.entidad],["relacion","Relaciones",expected.relacion],["idea","Ideas",expected.idea],["acontecimiento","Acontecimientos",expected.acontecimiento]]){
+ for(const [type,label,count] of [["todas","Todos",total],["entidad","Entidades",expected.entidad],["relacion","Relaciones",expected.relacion],["idea","Ideas",expected.idea],["acontecimiento","Acontecimientos",expected.acontecimiento]]){
   const button=node("button","inventory-button",`${label} · ${count}`);button.type="button";button.dataset.filter=type;button.setAttribute("aria-pressed",type==="todas"?"true":"false");
   button.addEventListener("click",()=>applyFilter(type,button));
   filter.append(button);
@@ -119,7 +147,8 @@ async function renderFullF01(transcript){
   const spans=spansByIndex.get(caption.index)||[];
   const ranges=rangesByIndex.get(caption.index)||[];
   const line=node("article","native-row");line.id="segment-"+caption.index;
-  const time=node("a","native-time","["+caption.time+"]");time.href=review.metadata.url+"&t="+caption.time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0)+"s";time.target="_blank";time.rel="noopener noreferrer";
+  const time=source.documentary?node("span","native-time",caption.time):node("a","native-time","["+caption.time+"]");
+  if(!source.documentary){time.href=originalUrl+"&t="+caption.time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0)+"s";time.target="_blank";time.rel="noopener noreferrer";}
   const words=node("div","native-words");
   const gutter=node("span","evidence-gutter");gutter.setAttribute("aria-hidden","true");
   lineNodes.set(caption.index,{line,words,gutter,time});
@@ -157,19 +186,26 @@ async function renderFullF01(transcript){
  const sections=[];
  const destinations=node("div","inventory-destinations");
  filter.after(destinations);
- const example=node("a","","Ver el pasaje de la entrevista a Villarejo");
- example.href="#evidence-cv26-edge-001";
- example.addEventListener("click",()=>{if(location.hash===example.hash)openLinkedEvidence();});
- destinations.append(example);
+ if(source.example||code==="01"){
+  const example=node("a","","Ver un pasaje con evidencia");
+  example.href="#evidence-"+(source.example||"cv26-edge-001");
+  example.addEventListener("click",()=>{if(location.hash===example.hash)openLinkedEvidence();});
+  destinations.append(example);
+ }
  for(const [mode,id,title,description] of [
+  ["archivo","documentary-references","Referencias al documento","Los rangos remiten a la copia de trabajo del texto. El sitio original se consulta desde el enlace de la fuente."],
+  ["ficha","episode-references","Ficha del episodio","El título, la sinopsis o los créditos aportan la identificación indicada en cada ficha."],
+  ["pendiente","pending-passages","Pasajes por delimitar","Elementos publicados que todavía carecen de un tramo literal delimitado."],
   ["temporal","editorial-locators","Referencias con minutaje editorial","Estas fichas conservan el minuto anotado en el análisis. Su pasaje de evidencia está por delimitar."],
-  ["documental","documented-events","Acontecimientos de la cronología","Acontecimientos asociados a F01 en la cronología, cada uno con su fuente de contraste."],
-  ["externo","external-context","Contexto documentado fuera del podcast","Entidades y relaciones respaldadas por referencias externas al episodio."]
+  ["documental","documented-events","Acontecimientos de la cronología","Hitos asociados con sus fuentes de contraste."],
+  ["externo","external-context","Contrastes y contexto externo","Entidades y relaciones documentadas mediante referencias externas a la fuente."]
  ]){
+  const entries=map.entries.filter(entry=>entry.mode===mode&&!entry.range);
+  if(!entries.length)continue;
   const context=node("section","external-context");context.id=id;
   context.append(node("h3","",title),node("p","",description));
   const cards=node("div","external-cards");
-  for(const item of map.entries.filter(entry=>entry.mode===mode))cards.append(makeCard(item));
+  for(const item of entries)cards.append(makeCard(item));
   context.append(cards);
   document.getElementById("trace").append(context);
   const link=node("a","","Ir a "+title.toLocaleLowerCase("es"));link.href="#"+id;destinations.append(link);
@@ -285,6 +321,7 @@ function createEvidenceConnector(reference){
  return svg;
 }
 function layoutF01Evidence(groups,references,lines){
+ if(!lines.size)return;
  const wide=matchMedia("(min-width:821px)").matches;
  const origin=rows.getBoundingClientRect();
  let next=0,padding=0;
@@ -313,7 +350,7 @@ function drawF01Connector({reference,first,last,gutter,card},origin,wide,laneCou
  const svg=reference.connector;
  const multiline=reference.end-reference.start>1;
  const edge=wide?card.left-gutter.left-3:gutter.width-2;
- const laneStep=Math.min(11,Math.max(3,(edge-(wide?35:45))/laneCount));
+ const laneStep=Math.min(11,Math.max(1.6,(edge-(wide?35:42))/laneCount));
  const lane=3+laneStep*reference.lane;
  const stem=lane+6,tip=lane+12;
  const firstY=multiline?first.top+2:(first.top+first.bottom)/2;
@@ -376,7 +413,7 @@ function inventoryCard(item,reference){
  if(reference)summary.append(node("span","inventory-reference",reference.number));
  summary.append(node("span","inventory-kind",label),document.createTextNode(" "+item.title));
  if(item.type==="idea"&&item.reference>1)summary.append(node("small",""," · ref. "+item.reference));
- const provenance={revisado:"Pasaje revisado",mencion:"Mención literal",temporal:`Minutaje editorial · ${item.locatorTime}`,tramo:"Pasaje del análisis"}[item.mode];
+ const provenance={revisado:"Pasaje revisado",mencion:"Mención literal",temporal:`Localizador editorial · ${item.locatorTime}`,tramo:"Pasaje del análisis",ficha:"Identificación editorial",archivo:item.locatorTime||"Localizador documental",pendiente:"Pasaje por delimitar"}[item.mode];
  if(provenance){
   const lineCount=item.range?item.range[1]-item.range[0]:0;
   const parts=[provenance];
@@ -390,7 +427,8 @@ function inventoryCard(item,reference){
  const body=node("div","inventory-detail");
  if(item.subtitle)body.append(node("p","",item.subtitle));
  if(item.observation){
-  body.append(node("b","inventory-field","Qué aporta el pasaje"),node("p","",`${reference.time} · ${item.observation}`));
+  const time=reference?.time||item.locatorTime;
+  body.append(node("b","inventory-field",reference?"Qué aporta el pasaje":"Referencia registrada"),node("p","",time?`${time} · ${item.observation}`:item.observation));
  }
  if(item.episodeEvidence){
   const episode=item.episodeEvidence;

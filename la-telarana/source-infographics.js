@@ -1,5 +1,9 @@
 /* Material gráfico editorial de fuentes; solo rutas públicas propias, sin enlaces privados ni cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "02": "/la-telarana/infografias/f02-ceuta-entrevista-y-documentos.png",
+  "03": "/la-telarana/infografias/f03-entrevista-y-evidencia.png",
+  "04": "/la-telarana/infografias/f04-lerma-poder-y-patrimonio.png",
+  "05": "/la-telarana/infografias/f05-mapa-politico-y-prueba-judicial.png",
   "94": "/la-telarana/infografias/f94-obama-ia-confianza-democratica.png",
   "95": "/la-telarana/infografias/f95-palantir-promesa-prueba.svg",
   "96": "/la-telarana/infografias/f96-progreso-ia-poder.svg",

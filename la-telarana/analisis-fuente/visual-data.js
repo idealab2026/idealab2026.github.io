@@ -23,6 +23,30 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
       ["Incentivo estratégico en el calendario electoral","idea-0083","cv26-pedro-sanchez"]
     ]
   },
+  "02":{
+    title:"Elecciones 2026: el escándalo que podría sacudir España",
+    url:"https://www.youtube.com/watch?v=qARZpON9_j0",evidence:true,captionCount:2487,example:"ce26-edge-1",
+    method:"Subtítulos automáticos. La entrevista incluye alegaciones. El contraste documental figura en las fichas y el audio sigue pendiente de cotejo.",
+    infographic:"/la-telarana/infografias/f02-ceuta-entrevista-y-documentos.png"
+  },
+  "03":{
+    title:"Vaquero Podcast #145 · Entrevista a Joaquín Abad",
+    url:"https://www.youtube.com/watch?v=vUxPc3dTw5Y",evidence:true,captionCount:3224,example:"rv145-edge-interview",
+    method:"Subtítulos automáticos y declaraciones atribuidas. El título editorial y las especulaciones de los interlocutores no son pruebas. Audio pendiente de cotejo.",
+    infographic:"/la-telarana/infografias/f03-entrevista-y-evidencia.png"
+  },
+  "04":{
+    title:"La cara oculta de la Historia · El duque de Lerma y la corrupción política",
+    url:"https://www.youtube.com/watch?v=DLgQ78xC-54",evidence:true,captionCount:2347,example:"f04-edge-guest",
+    method:"Subtítulos automáticos. Los comienzos de capítulo funcionan como localizadores editoriales. La cronología distingue hechos documentados e interpretaciones.",
+    infographic:"/la-telarana/infografias/f04-lerma-poder-y-patrimonio.png"
+  },
+  "05":{
+    title:"Mapa de la corrupción del PSOE · Análisis de la publicación del Partido Popular",
+    url:"https://latramapsoe.es/",evidence:true,documentary:true,captionCount:0,
+    method:"Captura documental del 5 de diciembre de 2026. La selección y las cifras son del editor del portal. Consultar las resoluciones para distinguir investigación, acusación, condena y firmeza. La copia literal se conserva en privado.",
+    infographic:"/la-telarana/infografias/f05-mapa-politico-y-prueba-judicial.png"
+  },
   "95":{
     title:"Joe Lonsdale entrevista a Alex Karp",
     lead:"La conversación ofrece la perspectiva de dos fundadores de Palantir. Cada relación conserva la diferencia entre testimonio comercial, documentación de contexto y resultado comprobado.",
