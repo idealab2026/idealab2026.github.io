@@ -5,7 +5,7 @@ var privateViews={
   91:"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view"
 };
 var publicViews={
-  1:"/la-telarana/analisis-fuente/?f=01&v=publica-20261215",
+  1:"/la-telarana/analisis-fuente/?f=01&v=inventario-completo",
   95:"/la-telarana/analisis-fuente/?f=95&v=publica-20261215",
   96:"/la-telarana/analisis-fuente/?f=96&v=publica-20261215",
   97:"/la-telarana/analisis-fuente/?f=97&v=publica-20261215"

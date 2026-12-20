@@ -48,11 +48,37 @@ assert(html.includes("private-view.css")&&html.includes("visual.js")&&!html.incl
 const visual=fs.readFileSync(root+"analisis-fuente/visual.js","utf8");
 assert(visual.includes('renderTranscript()')&&visual.includes('fetch("./f"+code+"-transcript.json"')&&visual.includes('native-highlight')&&visual.includes('Evento / trama: '));
 assert(!visual.includes('native-unlock')&&!visual.includes('f95-native-key'));
+const f01=JSON.parse(fs.readFileSync(root+"analisis-fuente/f01-analysis-map.json","utf8"));
+const f01review=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;
+const f01progress=JSON.parse(fs.readFileSync(root+"progreso-fuentes.json","utf8")).reviewed.find(row=>row.order===1);
+const f01timeline=new Map(JSON.parse(fs.readFileSync("linea-historia/estudios-telarana.json","utf8")).items.map(event=>[event.id,event]));
+const inventory={
+ entidad:f01review.nodes.map(item=>item.id),
+ relacion:f01review.edges.map(item=>item.id),
+ idea:window.IDEALAB_IDEAS_GRAPH.nodes.filter(item=>item.evidence?.some(e=>e.sourceId==="F01")).map(item=>item.id),
+ acontecimiento:f01progress.timelineEventIds
+};
+for(const [type,ids] of Object.entries(inventory)){
+ const mapped=f01.entries.filter(item=>item.type===type);
+ assert.deepEqual([...new Set(mapped.map(item=>item.id))].sort(),[...ids].sort(),`F01: inventario incompleto de ${type}`);
+ assert.equal(f01.counts[type],ids.length);
+ assert(mapped.every(item=>item.index===null||Number.isInteger(item.index)&&item.index>=0&&item.index<f01.captionCount));
+}
+assert.equal(f01.captionCount,4146);
+assert.equal(f01.entries.filter(item=>item.type==="idea").length,122,"Deben estar todas las referencias F01 de las ideas");
+for(const item of f01.entries.filter(item=>item.type==="acontecimiento")){
+ const event=f01timeline.get(item.id);
+ assert(event?.investigation?.confirmedBy?.url===item.url,`Contraste externo ausente en ${item.id}`);
+}
+const externalOnly=f01.entries.filter(item=>item.index===null);
+assert.equal(externalOnly.length,10);
+assert(externalOnly.every(item=>item.mode==="externo"&&item.url&&!item.url.startsWith(f01review.metadata.url)),"El contexto externo no debe anclarse falsamente al vídeo");
+assert(visual.includes('fetch("./f01-analysis-map.json"')&&visual.includes('Contexto documentado fuera del podcast'));
 const links=fs.readFileSync(root+"source-analysis-links.js","utf8");
-for(const code of ["01","95","96","97"])assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v=publica-20261215"'));
+for(const code of ["01","95","96","97"])assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(code==="01"?"inventario-completo":"publica-20261215")+'"'));
 const transcript=JSON.parse(fs.readFileSync(root+"analisis-fuente/f95-transcript.json","utf8"));
 assert.equal(transcript.captions[0].time,"0:00");
 assert.equal(transcript.captions.at(-1).time,"50:54");
 const pages=fs.readFileSync(".github/workflows/pages.yml","utf8");
-assert(pages.includes("cp la-telarana/analisis-fuente/index.html")&&pages.includes("f01-transcript.json")&&pages.includes("f96-transcript.json")&&pages.includes("f97-transcript.json dist/la-telarana/analisis-fuente/")&&pages.includes("node scripts/test_telarana_source_visuals.mjs"));
-console.log("OK: "+count+" conexiones visuales F01/F95–F97 con texto literal, tiempo y elementos del grafo.");
+assert(pages.includes("cp la-telarana/analisis-fuente/index.html")&&pages.includes("f01-transcript.json")&&pages.includes("f01-analysis-map.json")&&pages.includes("f96-transcript.json")&&pages.includes("f97-transcript.json dist/la-telarana/analisis-fuente/")&&pages.includes("node scripts/test_telarana_source_visuals.mjs"));
+console.log("OK: F01 muestra el inventario completo (116 entidades, 136 relaciones, 79 ideas, 99 acontecimientos), más "+(count-15)+" conexiones de F95–F97.");
