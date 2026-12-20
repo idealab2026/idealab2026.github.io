@@ -5,6 +5,7 @@ import json
 import re
 import time
 from datetime import datetime, timezone
+from .schemas import SmiCaptureContext
 
 DATASETS = {
     'midas.algorithms.coverage': ('midas/coverage/', 'entries'),
@@ -12,6 +13,7 @@ DATASETS = {
     'telarana.sources.public': ('telarana/sources/', 'array'),
     'spain.population.public': ('spain/population/', 'records'),
     'spain.prices.base2021.public': ('spain/prices-base2021/', 'records'),
+    'spain.minimum-wage.smi.annual': ('spain/minimum-wage-smi/', 'records'),
     'spain.labour.epa.annual': ('spain/labour-epa/', 'records'),
     'spain.wages.epa2024.capture': ('spain/wages-epa2024/', 'records'),
     'spain.public-finance.2024': ('spain/public-finance-2024/', 'finance'),
@@ -121,6 +123,14 @@ class HubCatalog:
                             raise HubInvalid('Invalid temporal context')
                         context = {'primary_snapshot_checked_on': checked,
                                    'historical_availability': available, 'temporal_note': note}
+                    if dataset_id == 'spain.minimum-wage.smi.annual':
+                        document = _json(snapshot_raw)
+                        provenance = document.get('provenance')
+                        if not isinstance(provenance, dict):
+                            raise HubInvalid('Missing SMI provenance')
+                        context = SmiCaptureContext.model_validate(provenance).model_dump(mode='json', by_alias=True)
+                        if {item['observed_year'] for item in context['legal_publications']} != set(range(2018, 2027)):
+                            raise HubInvalid('Incomplete SMI legal dates')
                     entry = {'manifest': manifest, 'rows': rows, 'clock': time.monotonic(),
                              'capture_context': context,
                              'verified_at': datetime.now(timezone.utc).isoformat()}

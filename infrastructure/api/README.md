@@ -23,7 +23,7 @@ docker run --rm --read-only --tmpfs /tmp -p 127.0.0.1:8080:8080 idea-lab-api:0.1
 - GET /v1/midas/results/{slot}: catalog result, retaining null values. The actual live paper ranking uses other sources and is deliberately not yet exposed.
 - GET /v1/psicohistoria/predictions: frozen NEWCONF2027 probabilities, validated against the public manifest SHA-256; optional country_id, offset, limit. Not realized outcomes or proof of predictive skill.
 - GET /health: process-only health, not dependency readiness.
-- GET /v1/datasets: fixed list of ten published partial datasets.
+- GET /v1/datasets: fixed list of twelve published partial datasets.
 - GET /v1/datasets/{dataset_id}/records: verified records with offset, limit and optional q search. Each response identifies the snapshot hash, source, validation time and whether an older verified in-process copy was used because refresh failed. Cache is temporary and is lost on restart; this is not a backup or a scientific validation.
 
 For the EPA wage capture, `capture_context` preserves the primary note's publication date, its temporal note and the unknown historical availability. The original `reference_period` is retained in each row; it is not the observation year. Other datasets return no capture context unless explicitly supported.
@@ -31,6 +31,8 @@ For the EPA wage capture, `capture_context` preserves the primary note's publica
 The dataset endpoints are an experimental implementation, not a public deployment. They do not provide authenticated writes, a live SQL server, durable caching, distributed rate limits or an operating SLA.
 
 The repository uses dependency version pins and a Python patch-version base tag. For byte-identical image builds pin an approved digest, OS packages and hashed wheel lockfile. Tests use synthetic fixtures explicitly; the separate smoke test reads live public files. No API accepts arbitrary URLs or private input.
+
+The SMI capture returns its complete temporal and legal provenance, including the partial review and unknown historical availability. An invalid or missing context rejects the snapshot; a previously verified cached capture retains its context when marked stale. This is an experimental local service, not a deployed public API.
 
 ## Cloud Run — prepared, not deployed
 Cloud Run Free Tier requires an active billing account; excess CPU, memory, requests, network and Artifact Registry may be billable. Alerts do not guarantee zero cost. See https://cloud.google.com/run/pricing and https://docs.cloud.google.com/free/docs/free-cloud-features. Do not execute cloud deployment commands without separate billing authorization. Container listens on the injected PORT. Example configuration (documentation only): request-based billing, minimum instances 0, maximum 1, 1 CPU, 512 MiB memory, authenticated invocation, no public exposure by default. Local execution is the zero-infrastructure-cost demonstration.

@@ -68,6 +68,55 @@ class LabourCaptureContext(PublicModel):
     historical_availability: None = None
     temporal_note: str = Field(min_length=1, max_length=500)
 
+class SmiSourceIndex(PublicModel):
+    url: str = Field(pattern=r'^https://www\.mites\.gob\.es/')
+    stated_updated_on: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+    checked_on: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+
+class SmiSourceTable(PublicModel):
+    url: str = Field(pattern=r'^https://www\.mites\.gob\.es/')
+    checked_on: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+
+class SmiReuseNotice(PublicModel):
+    organization: str = Field(min_length=1, max_length=200)
+    attribution: str = Field(min_length=1, max_length=300)
+    attribution_url: HttpUrl
+    notice_url: HttpUrl
+
+class SmiLegalPublication(PublicModel):
+    observed_year: int = Field(ge=2018, le=2026)
+    norm_id: str = Field(pattern=r'^BOE-A-\d{4}-\d+$')
+    publication_date: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+    effects_start: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+    effects_end: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+    official_url: str = Field(pattern=r'^https://www\.boe\.es/')
+
+class SmiLegalExtension(PublicModel):
+    norm_id: str = Field(pattern=r'^BOE-A-\d{4}-\d+$')
+    publication_date: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+    official_url: str = Field(pattern=r'^https://www\.boe\.es/')
+    note: str = Field(min_length=1, max_length=500)
+
+class SmiLegalCorrection(PublicModel):
+    norm_id: str = Field(pattern=r'^BOE-A-\d{4}-\d+$')
+    publication_date: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+    official_url: str = Field(pattern=r'^https://www\.boe\.es/')
+
+class SmiCaptureContext(PublicModel):
+    schema_version: Literal["idealab.spain.minimum-wage.provenance.v1"] = Field(alias="schema")
+    values_checked_on: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+    legal_dates_checked_on: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+    source_index: SmiSourceIndex
+    source_table: SmiSourceTable
+    historical_availability: None
+    temporal_note: str = Field(min_length=1, max_length=1500)
+    legal_review: str = Field(min_length=1, max_length=1000)
+    projection_note: str = Field(min_length=1, max_length=1000)
+    reuse_notices: list[SmiReuseNotice] = Field(min_length=2, max_length=2)
+    legal_publications: list[SmiLegalPublication] = Field(min_length=9, max_length=9)
+    legal_extensions: list[SmiLegalExtension] = Field(min_length=1, max_length=1)
+    legal_corrections: list[SmiLegalCorrection] = Field(min_length=1, max_length=1)
+
 class DatasetRecords(PublicModel):
     dataset_id: str
     total: int = Field(ge=0)
@@ -78,7 +127,7 @@ class DatasetRecords(PublicModel):
     canonical_source: str | None = None
     scope: str | None = None
     quality: str | None = None
-    capture_context: CaptureContext | LabourCaptureContext | None = None
+    capture_context: CaptureContext | LabourCaptureContext | SmiCaptureContext | None = None
     source_retrieved_at: str | None = None
     verified_at: datetime
     stale: bool

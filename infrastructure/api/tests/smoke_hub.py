@@ -1,4 +1,4 @@
-"""Exercise the eleven public sources through the isolated running container."""
+"""Exercise the twelve public sources through the isolated running container."""
 import json
 import urllib.request
 
@@ -7,7 +7,7 @@ def get(path):
         return json.load(response)
 
 datasets = get('/v1/datasets')
-assert len(datasets) == 11 and len(set(datasets)) == 11
+assert len(datasets) == 12 and len(set(datasets)) == 12
 counts = {}
 for dataset in datasets:
     page = get('/v1/datasets/' + dataset + '/records?limit=1')
@@ -22,6 +22,11 @@ for dataset in datasets:
         assert page['capture_context']['primary_snapshot_checked_on'] == '2026-12-01'
         assert page['capture_context']['historical_availability'] is None
         assert page['capture_context']['temporal_note']
+    elif dataset == 'spain.minimum-wage.smi.annual':
+        assert page['total'] == 18
+        assert page['capture_context']['historical_availability'] is None
+        assert len(page['capture_context']['legal_publications']) == 9
+        assert page['capture_context']['legal_review']
     else:
         assert page['capture_context'] is None
     assert len(page['items']) == 1 and len(page['sha256']) == 64 and page['stale'] is False
