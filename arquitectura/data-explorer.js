@@ -88,7 +88,7 @@
   const select=container.querySelector("#dataset-select"),search=container.querySelector("#dataset-search");
   const message=container.querySelector("#dataset-message"),tbody=container.querySelector("tbody");
   const prev=container.querySelector("#dataset-prev"),next=container.querySelector("#dataset-next"),retry=container.querySelector("#dataset-retry");
-  const page=container.querySelector("#dataset-page"),manifestLink=container.querySelector("#dataset-manifest"),context=container.querySelector("#dataset-context");
+  const page=container.querySelector("#dataset-page"),manifestLink=container.querySelector("#dataset-manifest"),context=container.querySelector("#dataset-context"),contextText=container.querySelector("#dataset-context-text");
   let data=[],index=0,request=0,loaded=false;
   for(const [i,set] of SETS.entries()){const option=document.createElement("option");option.value=String(i);option.textContent=set.name;select.append(option)}
   function render(){
@@ -108,12 +108,11 @@
    const n=++request,set=SETS[Number(select.value)];loaded=false;data=[];index=0;retry.disabled=true;render();
    message.textContent="Cargando y verificando la instantánea…";
    manifestLink.href=BASE+set.path+"manifest.json";
-   context.replaceChildren();context.hidden=true;
+   contextText.replaceChildren();context.hidden=true;
    try{const result=await load(set,fetcher,subtle);if(n!==request)return;data=result.rows;loaded=true;
     if(result.context){
-     for(const value of [result.context.temporal_note,result.context.legal_review,result.context.projection_note]){const p=document.createElement("p");p.textContent=value;context.append(p)}
-     const p=document.createElement("p");p.append("Fuentes: ");
-     for(const [label,url] of [["Ministerio de Trabajo y Economía Social","https://www.mites.gob.es/es/extras/avisolegal.htm"],["Agencia Estatal Boletín Oficial del Estado","https://www.boe.es/informacion/aviso_legal/"]]){const a=document.createElement("a");a.href=url;a.textContent=label;p.append(a,document.createTextNode(" · "))}context.append(p);context.hidden=false;
+     for(const value of [result.context.temporal_note,result.context.legal_review,result.context.projection_note]){const p=document.createElement("p");p.textContent=value;contextText.append(p)}
+     context.hidden=false;
     }render()}
    catch(_error){if(n!==request)return;message.textContent="No se pudo verificar este conjunto. Vuelve a intentarlo o abre su manifiesto.";renderError()}
    finally{if(n===request)retry.disabled=false}
