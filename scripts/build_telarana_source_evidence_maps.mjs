@@ -42,7 +42,10 @@ const checked={
  "02":{
   "ce26-edge-1":{range:[73,80],quotes:[[77,"bienvenido una vez más"],[79,"invitación en su prestigioso canal"]],observation:"El presentador da la bienvenida al comisario Villarejo y el invitado responde sobre la invitación. La sinopsis atribuye la presentación a Pedro Baños.",credit:true},
   "ce26-pedro-banos":{range:[73,80],quotes:[[77,"bienvenido una vez más"]],observation:"El presentador introduce y recibe al invitado. La sinopsis identifica a Pedro Baños como anfitrión.",credit:true},
-  "ce26-full-a01":{range:[80,84],quotes:[[82,"escrito con mi buen amigo Joaquín Abad"]],observation:"El invitado atribuye a Joaquín Abad la coautoría del libro presentado."}
+  "ce26-full-a01":{range:[80,84],quotes:[[82,"escrito con mi buen amigo Joaquín Abad"]],observation:"El invitado atribuye a Joaquín Abad la coautoría del libro presentado."},
+  "ce26-libro-ceuta-invadida":{range:[68,69],quotes:[[68,"Ceuta invadida"]],observation:"El presentador enuncia el título de la obra que presenta al inicio."},
+  "ce26-full-a02":{range:[68,84],quotes:[[68,"Ceuta invadida"],[80,"efectivamente este libro"],[82,"escrito con mi buen amigo Joaquín Abad"]],observation:"Primero se da el título del libro y luego Villarejo dice que lo escribió junto a Joaquín Abad."},
+  "ce26-full-a03":{range:[80,83],quotes:[[80,"efectivamente este libro"],[82,"escrito con mi buen amigo Joaquín Abad"]],observation:"Villarejo presenta a Joaquín Abad como coautor de la obra. El pasaje registra esa atribución."}
  },
  "03":{
   "rv145-edge-interview":{range:[30,36],quotes:[[31,"episodio de Vaquero Podcast"],[34,"Joaquín Abad"]],observation:"El anfitrión presenta un nuevo episodio y nombra al invitado, Joaquín Abad. La ficha identifica a Roberto Vaquero como presentador.",credit:true},
@@ -55,10 +58,16 @@ const checked={
   "f04-edge-host":{range:[61,66],quotes:[[62,"paso a nuestra queridísima Margarita"],[65,"bienvenida una vez más"]],observation:"El anfitrión da paso a Margarita Torres en el canal. La ficha identifica al anfitrión como Pedro Baños.",credit:true},
   "f04-pedro-banos":{range:[61,66],quotes:[[65,"bienvenida una vez más"]],observation:"El anfitrión da paso a la invitada. La identificación por nombre procede de la ficha del episodio.",credit:true},
   "f04-margarita-torres":{range:[40,43],quotes:[[41,"Margarita Torres"]],observation:"El presentador nombra a la invitada. La ficha del episodio precisa su nombre completo.",credit:true},
+  "f04-episodio":{range:[65,70],quotes:[[68,"episodio de la cara"],[69,"oculta de la historia"]],observation:"La apertura identifica el programa. La ficha del episodio aporta el título y la fecha de publicación.",credit:true},
   "f04-gran-capitan":{range:[155,156],quotes:[[155,"Gonzalo Fernández de Córdoba"]],observation:"Mención literal de Gonzalo Fernández de Córdoba. El pasaje anterior lo presenta como el Gran Capitán."},
   "f04-edge-gran-capitan-episode":{range:[154,156],quotes:[[154,"la figura del gran capitán"],[155,"Gonzalo Fernández de Córdoba"]],observation:"La historiadora propone hablar de la figura del Gran Capitán y lo identifica inmediatamente por su nombre."},
   "f04-ana-mendoza":{range:[621,624],quotes:[[622,"princesa de"],[623,"Évolly"]],observation:"La historiadora menciona la detención de la princesa de Éboli. El subtítulo escribe «Évolly» y el archivo permite identificarla."},
-  "f04-alejandro-lerroux":{range:[2062,2068],quotes:[[2062,"straperlo"],[2067,"Legu Le Rus"]],observation:"La historiadora vincula la ruleta del estraperlo con la caída del político. La ficha histórica identifica a Alejandro Lerroux y el subtítulo deforma su apellido."}
+  "f04-alejandro-lerroux":{range:[2062,2068],quotes:[[2062,"straperlo"],[2067,"Legu Le Rus"]],observation:"La historiadora vincula la ruleta del estraperlo con la caída del político. La ficha histórica identifica a Alejandro Lerroux y el subtítulo deforma su apellido."},
+  "f04-edge-unresolved-topic":{range:[890,893],quotes:[[891,"Pedro de Villamizar y Tobar"]],observation:"La historiadora presenta al personaje con este nombre. La identificación histórica sigue siendo parcial."},
+  "f04-lerma":{range:[1235,1238],quotes:[[1235,"el duque del herm"],[1237,"Francisco de Sandoval"]],observation:"La historiadora identifica al duque por su nombre. El subtítulo deforma el título y la referencia histórica aporta el nombre completo."},
+  "f04-edge-lerma-topic":{range:[1235,1238],quotes:[[1235,"el duque del herm"],[1237,"Francisco de Sandoval"]],observation:"La historiadora abre el bloque dedicado al duque y lo identifica. El capítulo de la publicación anuncia este tema.",credit:true},
+  "f04-straperlo":{range:[2062,2064],quotes:[[2062,"straperlo"],[2063,"una ruleta"]],observation:"La historiadora vincula el término con el juego de la ruleta. La referencia parlamentaria documenta el expediente."},
+  "f04-edge-straperlo-topic":{range:[2052,2056],quotes:[[2053,"del extraperlo"]],observation:"El diálogo introduce el estraperlo al pasar a la Segunda República. La ficha indica el inicio del capítulo.",credit:true}
  }
 };
 const checkedEvents={
