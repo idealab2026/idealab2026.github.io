@@ -31,6 +31,7 @@ async function renderTranscript(){
   if(!response.ok)throw Error("No se pudo cargar la transcripción");
   const payload=await response.json();
   if(payload.source!=="F"+code||payload.captionCount!==source.captionCount||payload.captions.length!==source.captionCount||payload.marks.length!==source.rows.length)throw Error("La transcripción no coincide con F"+code);
+  if(code==="01"){await renderFullF01(payload);return;}
   const notes=new Map(source.rows.map(row=>[row[0],row]));
   const ideas=new Map(graph.nodes.map(item=>[item.id,item]));
   const entities=new Map(review.nodes.map(item=>[item.id,item]));
@@ -82,5 +83,80 @@ async function renderTranscript(){
   rows.replaceChildren(view);
   document.getElementById("trace-count").textContent=payload.captionCount+" líneas · "+payload.marks.length+" extracciones";
  }catch(error){console.error("F"+code+": no se pudo cargar la transcripción",error);failure("No se pudo cargar la transcripción. Vuelve a abrir la página.");}
+}
+async function renderFullF01(transcript){
+ const response=await fetch("./f01-analysis-map.json",{cache:"no-store"});
+ if(!response.ok)throw Error("No se pudo cargar el inventario F01");
+ const map=await response.json();
+ const expected={entidad:review.nodes.length,relacion:review.edges.length,idea:graph.nodes.filter(item=>item.evidence?.some(e=>e.sourceId==="F01")).length,acontecimiento:99};
+ if(map.source!=="F01"||map.captionCount!==transcript.captionCount||Object.keys(expected).some(type=>map.counts[type]!==expected[type]))throw Error("El inventario F01 no coincide con el análisis publicado");
+ const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
+ for(const [type,items] of [["entidad",review.nodes],["relacion",review.edges]]){
+  const found=ids(type);
+  if(found.size!==items.length||items.some(item=>!found.has(item.id)))throw Error("Inventario incompleto: "+type);
+ }
+ if(ids("idea").size!==expected.idea||ids("acontecimiento").size!==expected.acontecimiento)throw Error("Faltan ideas o acontecimientos F01");
+ const byIndex=new Map(),external=[];
+ for(const item of map.entries){
+  if(item.index===null){external.push(item);continue;}
+  if(!Number.isInteger(item.index)||item.index<0||item.index>=transcript.captions.length)throw Error("Localizador inválido: "+item.id);
+  if(!byIndex.has(item.index))byIndex.set(item.index,[]);
+  byIndex.get(item.index).push(item);
+ }
+ document.getElementById("source-lead").textContent="Transcripción completa y 430 elementos del análisis publicado: entidades, relaciones, ideas y acontecimientos.";
+ document.getElementById("method").textContent="El color turquesa señala una frase literal localizada; el ámbar señala un tramo o momento asociado, sin atribuir a esa frase una conclusión que no contiene. Los acontecimientos se contrastan con sus fuentes externas. El audio sigue pendiente de cotejo.";
+ document.getElementById("trace-count").textContent=`${expected.entidad} entidades · ${expected.relacion} relaciones · ${expected.idea} ideas (${map.entries.filter(item=>item.type==="idea").length} referencias) · ${expected.acontecimiento} acontecimientos`;
+ const filter=document.createElement("nav");filter.className="inventory-filter";filter.setAttribute("aria-label","Filtrar elementos del análisis");
+ for(const [type,label,count] of [["todas","Todos",Object.values(expected).reduce((a,b)=>a+b,0)],["entidad","Entidades",expected.entidad],["relacion","Relaciones",expected.relacion],["idea","Ideas",expected.idea],["acontecimiento","Acontecimientos",expected.acontecimiento]]){
+  const button=node("button","inventory-button",`${label} · ${count}`);button.type="button";button.dataset.filter=type;button.setAttribute("aria-pressed",type==="todas"?"true":"false");
+  button.addEventListener("click",()=>{for(const other of filter.querySelectorAll("button"))other.setAttribute("aria-pressed",String(other===button));for(const card of document.querySelectorAll(".inventory-card"))card.hidden=type!=="todas"&&card.dataset.type!==type;for(const line of rows.querySelectorAll(".native-row"))line.classList.toggle("native-selected",[...line.querySelectorAll(".inventory-card")].some(card=>!card.hidden));});
+  filter.append(button);
+ }
+ document.querySelector(".column-head").before(filter);
+ const view=document.createDocumentFragment();
+ for(const caption of transcript.captions){
+  const items=byIndex.get(caption.index)||[];
+  const line=node("article","native-row"+(items.length?" native-selected":""));line.id="segment-"+caption.index;
+  const time=node("a","native-time","["+caption.time+"]");time.href=review.metadata.url+"&t="+caption.time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0)+"s";time.target="_blank";time.rel="noopener noreferrer";
+  const words=node("div","native-words");
+  if(items.length){
+   const exact=items.find(item=>item.mode==="literal"&&item.span&&item.span.end<=caption.text.length);
+   if(exact){words.append(document.createTextNode(caption.text.slice(0,exact.span.start)),node("mark","native-highlight",caption.text.slice(exact.span.start,exact.span.end)),document.createTextNode(caption.text.slice(exact.span.end)));}
+   else {
+    const match=findTerm(caption.text,items);
+    if(match){words.append(document.createTextNode(caption.text.slice(0,match.start)),node("mark","native-highlight-context",caption.text.slice(match.start,match.end)),document.createTextNode(caption.text.slice(match.end)));}
+    else words.append(node("mark","native-highlight-context",caption.text));
+   }
+  }else words.textContent=caption.text;
+  const arrow=node("span","native-arrow"+(items.every(item=>item.mode!=="literal")?" native-arrow-context":""),items.length?"⟶":"");arrow.setAttribute("aria-hidden","true");
+  const right=node("div","native-results");for(const item of items)right.append(inventoryCard(item));
+  line.append(time,words,arrow,right);view.append(line);
+ }
+ rows.replaceChildren(view);
+ const context=node("section","external-context");context.id="external-context";
+ context.append(node("h3","","Contexto documentado fuera del podcast"),node("p","","Estos elementos figuran en el análisis publicado, pero sus referencias son externas. No se les asigna una frase de la transcripción."));
+ const cards=node("div","external-cards");for(const item of external)cards.append(inventoryCard(item));context.append(cards);rows.after(context);
+}
+function findTerm(text,items){
+ const lower=text.toLocaleLowerCase("es");
+ const candidates=items.flatMap(item=>`${item.title} ${item.subtitle}`.split(/[^\p{L}\p{N}]+/u)).filter(term=>term.length>=4).sort((a,b)=>b.length-a.length);
+ for(const term of candidates){const start=lower.indexOf(term.toLocaleLowerCase("es"));if(start>=0)return {start,end:start+term.length};}
+ return null;
+}
+function inventoryCard(item){
+ const card=node("details","inventory-card inventory-"+item.type);card.dataset.type=item.type;card.dataset.itemId=item.id;
+ const summary=node("summary","");
+ const label={entidad:"Entidad",relacion:"Relación",idea:"Idea",acontecimiento:"Acontecimiento"}[item.type];
+ summary.append(node("span","inventory-kind",label),document.createTextNode(" "+item.title));
+ if(item.type==="idea"&&item.reference>1)summary.append(node("small",""," · ref. "+item.reference));
+ card.append(summary);
+ const body=node("div","inventory-detail");
+ if(item.subtitle)body.append(node("p","",item.subtitle));
+ if(item.detail)body.append(node("p","",item.detail));
+ if(item.evidence)body.append(node("p","","Evidencia registrada: "+item.evidence));
+ if(item.limits)body.append(node("p","","Límite: "+item.limits));
+ if(item.status)body.append(node("p","inventory-status","Estado: "+item.status.replaceAll("_"," ")));
+ if(item.url&&/^https:\/\//.test(item.url)){const link=node("a","",item.sourceLabel?"Fuente de contraste ↗":"Abrir referencia ↗");link.href=item.url;link.target="_blank";link.rel="noopener noreferrer";body.append(link);}
+ card.append(body);return card;
 }
 })();
