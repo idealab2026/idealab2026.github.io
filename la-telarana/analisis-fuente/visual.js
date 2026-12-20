@@ -163,6 +163,10 @@ async function renderFullF01(transcript){
  const sections=[];
  const destinations=node("div","inventory-destinations");
  filter.after(destinations);
+ const example=node("a","","Ver la evidencia de la entrevista a Villarejo");
+ example.href="#evidence-cv26-edge-001";
+ example.addEventListener("click",()=>{if(location.hash===example.hash)openLinkedEvidence();});
+ destinations.append(example);
  for(const [mode,id,title,description] of [
   ["temporal","editorial-locators","Referencias con minutaje editorial","Estas fichas conservan el minuto anotado en el análisis. Su pasaje de evidencia está por delimitar."],
   ["documental","documented-events","Acontecimientos de la cronología","Acontecimientos asociados a F01 en la cronología, cada uno con su fuente de contraste."],
@@ -178,9 +182,27 @@ async function renderFullF01(transcript){
   sections.push({context,link,cards});
  }
  applyFilter("todas",filter.querySelector("button"));
- document.getElementById(location.hash.slice(1))?.scrollIntoView();
+ if(location.hash)openLinkedEvidence();
+ else {
+  const firstCard=rows.querySelector(".inventory-card");
+  if(firstCard)firstCard.open=true;
+ }
+ window.addEventListener("hashchange",openLinkedEvidence);
  const resize=new ResizeObserver(()=>positionEvidenceConnector(connector,focused));
  resize.observe(rows);
+
+ function openLinkedEvidence(){
+  const target=document.getElementById(location.hash.slice(1));
+  if(!target)return;
+  const row=target.closest(".native-row");
+  const card=target.matches(".inventory-card")?target:
+   row?.querySelector(".inventory-relacion")||row?.querySelector(".inventory-card");
+  if(card){
+   if(card.hidden)applyFilter("todas",filter.querySelector("button"));
+   card.open=true;
+  }
+  (row||target).scrollIntoView();
+ }
 
  function makeCard(item,time){
   const card=inventoryCard(item,time);
@@ -284,6 +306,7 @@ function fillEvidenceWords(element,text,spans){
 }
 function inventoryCard(item,time){
  const card=node("details","inventory-card inventory-"+item.type);card.dataset.type=item.type;card.dataset.itemId=item.id;
+ card.id="evidence-"+item.id+(item.reference>1?"-ref-"+item.reference:"");
  const summary=node("summary","");
  const label={entidad:"Entidad",relacion:"Relación",idea:"Idea",acontecimiento:"Acontecimiento"}[item.type];
  summary.append(node("span","inventory-kind",label),document.createTextNode(" "+item.title));
