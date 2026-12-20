@@ -67,11 +67,22 @@ for(const [type,ids] of Object.entries(inventory)){
 assert.equal(f01.captionCount,4146);
 assert.equal(f01.entries.filter(item=>item.type==="idea").length,122,"Deben estar todas las referencias F01 de las ideas");
 const f01captions=JSON.parse(fs.readFileSync(root+"analisis-fuente/f01-transcript.json","utf8")).captions;
+const textAt=span=>f01captions[span.index].text.slice(span.start,span.end);
 const host=f01.entries.find(item=>item.id==="cv26-pedro-banos");
 assert.equal(host.mode,"presentador");
-assert.equal(f01captions[host.index].time,"00:01:20");
-assert.equal(f01captions[host.index].text.slice(host.spans[0].start,host.spans[0].end),"al canal del Coronel.");
-assert.equal(host.url,`${f01review.metadata.url}&t=80s`);
+assert.deepEqual(host.range,[43,45]);
+assert.equal(f01captions[host.index].time,"00:01:18");
+assert.equal(textAt(host.spans[0]),"al canal del Coronel.");
+assert.equal(host.url,`${f01review.metadata.url}&t=78s`);
+const guest=f01.entries.find(item=>item.id==="cv26-villarejo");
+assert.deepEqual(guest.range,[48,50]);
+assert.deepEqual(guest.spans.map(textAt),["José Manuel","Villarejo"]);
+for(const item of f01.entries.filter(item=>item.type==="idea")){
+ const evidence=graphIdeas.get(item.id).evidence.filter(e=>e.sourceId==="F01")[item.reference-1];
+ assert.deepEqual(item.range,Array.from(evidence.segmentRange),`F01: el pasaje debe conservar toda la evidencia de ${item.id}`);
+ assert.equal(item.index,item.range[0]);
+ assert((item.spans||[]).every(span=>span.index>=item.range[0]&&span.index<item.range[1]));
+}
 const timeSec=time=>time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0);
 for(const item of f01.entries.filter(item=>item.mode==="temporal")){
  const seconds=Number(new URL(item.url).searchParams.get("t").replace(/s$/,""));

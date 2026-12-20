@@ -21,18 +21,28 @@ function nearest(time){let lo=0,hi=times.length;while(lo<hi){const mid=(lo+hi)>>
 function exactMatchNear(phrase, time, windowSec){
  const normalizedPhrase=normalize(phrase);
  const escaped=normalizedPhrase.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
- const pattern=new RegExp(`(?<![\\p{L}\\p{N}])${escaped}(?![\\p{L}\\p{N}])`,"u");
- let best=null;
+ const pattern=new RegExp(`(?<![\\p{L}\\p{N}])${escaped}(?![\\p{L}\\p{N}])`,"gu");
+ const lines=[];
+ let passage="";
  for(let index=nearest(time-windowSec);index<captions.length&&times[index]<=time+windowSec;index++){
-  const distance=Math.abs(times[index]-time);
-  if(distance>windowSec||(best&&distance>=best.distance))continue;
-  const match=pattern.exec(normalize(captions[index].text));
-  if(match)best={index,start:match.index,end:match.index+match[0].length,distance};
+  if(times[index]<time-windowSec)continue;
+  if(passage)passage+=index>0&&times[index]-times[index-1]>8?"\n":" ";
+  const start=passage.length;
+  passage+=normalize(captions[index].text);
+  lines.push({index,start,end:passage.length});
  }
- if(!best)return null;
- const {index,start,end}=best;
- // Span offsets must address the displayed text, even if normalization changed its length.
- return normalize(captions[index].text.slice(start,end))===normalizedPhrase?{index,start,end}:null;
+ let best=null;
+ for(const match of passage.matchAll(pattern)){
+  const start=match.index,end=start+match[0].length;
+  const spans=lines.filter(line=>start<line.end&&end>line.start).map(line=>({
+   index:line.index,start:Math.max(start,line.start)-line.start,end:Math.min(end,line.end)-line.start
+  }));
+  if(!spans.length)continue;
+  const distance=Math.min(...spans.map(span=>Math.abs(times[span.index]-time)));
+  const reconstructed=spans.map(span=>captions[span.index].text.slice(span.start,span.end)).join(" ");
+  if(normalize(reconstructed)===normalizedPhrase&&(!best||distance<best.distance))best={spans,distance};
+ }
+ return best?.spans||null;
 }
 function podcastNote(item){
  return item.podcastNotes?.find(note=>note.source?.startsWith(video)&&Number.isFinite(note.timeSec));
@@ -45,13 +55,17 @@ function locate(item,type){
   // The host is credited by name in the episode metadata. His greeting supports his role.
   assert(review.metadata.guests.includes(item.name));
   const greeting=item.podcastNotes.find(entry=>entry.transcriptSearch==="al canal del Coronel.");
-  const span=greeting&&exactMatchNear(greeting.transcriptSearch,time,8);
-  assert(span,"Falta el saludo del presentador de F01");
-  return {index:span.index,mode:"presentador",spans:[span],url:`${video}&t=${times[span.index]}s`,note};
+  const spans=greeting&&exactMatchNear(greeting.transcriptSearch,time,8);
+  const welcome=captions[nearest(time)];
+  assert(spans&&welcome.text.startsWith("Queridos amigos")&&welcome.index+1===spans[0].index,"Falta el saludo del presentador de F01");
+  return {index:welcome.index,range:[welcome.index,spans.at(-1).index+1],mode:"presentador",spans,url:`${video}&t=${times[welcome.index]}s`,note};
  }
  if(type==="entidad"&&["Persona","Organización"].includes(item.kind)&&item.name.length>=3){
-  const span=exactMatchNear(item.name,time,12);
-  if(span)return {index:span.index,mode:"mencion",spans:[span],url:`${video}&t=${times[span.index]}s`,note};
+  const spans=exactMatchNear(item.name,time,25);
+  if(spans){
+   const index=spans[0].index;
+   return {index,range:[index,spans.at(-1).index+1],mode:"mencion",spans,url:`${video}&t=${times[index]}s`,note};
+  }
  }
  return {index:nearest(time),mode:"temporal",url:note.source,note};
 }
@@ -80,9 +94,9 @@ for(const idea of graph.nodes){
  for(let number=0;number<evidence.length;number++){
   const e=evidence[number];
   const spans=number===0?exact.get(idea.id):null;
-  const index=spans?.[0].index??e.segmentRange[0];
-  assert(index>=e.segmentRange[0]-5&&index<e.segmentRange[1]+5,`Idea fuera de evidencia: ${idea.id}`);
-  entries.push({id:idea.id,type:"idea",reference:number+1,title:idea.title,subtitle:idea.domain||idea.kind||"Idea",status:e.role||idea.status||"",detail:idea.statement||"",index,mode:spans?"literal":"tramo",spans,url:`${video}&t=${times[index]}s`,evidence:e.description||"",evidenceRange:e.anchor});
+  const [start,end]=e.segmentRange;
+  assert((spans||[]).every(span=>span.index>=start&&span.index<end),`Idea fuera de evidencia: ${idea.id}`);
+  entries.push({id:idea.id,type:"idea",reference:number+1,title:idea.title,subtitle:idea.domain||idea.kind||"Idea",status:e.role||idea.status||"",detail:idea.statement||"",index:start,range:e.segmentRange,mode:spans?"literal":"tramo",spans,url:`${video}&t=${times[start]}s`,evidence:e.description||"",evidenceRange:e.anchor});
  }
 }
 for(const id of progress.timelineEventIds){
