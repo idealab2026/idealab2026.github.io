@@ -515,18 +515,10 @@ jobs:
           node --check dist/la-telarana/analisis-fuente/visual.js
           cp la-telarana/source-infographics.js dist/la-telarana/source-infographics.js
           cp -R la-telarana/infografias dist/la-telarana/
-          for image in f02-ceuta-entrevista-y-documentos.png f03-entrevista-y-evidencia.png f04-lerma-poder-y-patrimonio.png f05-mapa-politico-y-prueba-judicial.png; do
+          for image in f01-villarejo-archivos-y-poder.png f02-ceuta-entrevista-y-documentos.png f03-entrevista-y-evidencia.png f04-lerma-poder-y-patrimonio.png f05-mapa-politico-y-prueba-judicial.png f94-obama-ia-confianza-democratica.png f95-palantir-promesa-prueba.png f96-progreso-ia-poder.png f97-iran-negociacion-prueba.png; do
             test -s "dist/la-telarana/infografias/${image}"
             cmp "la-telarana/infografias/${image}" "dist/la-telarana/infografias/${image}"
           done
-          test -s dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png
-          cmp la-telarana/infografias/f94-obama-ia-confianza-democratica.png dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png
-          test -s dist/la-telarana/infografias/f95-palantir-promesa-prueba.svg
-          cmp la-telarana/infografias/f95-palantir-promesa-prueba.svg dist/la-telarana/infografias/f95-palantir-promesa-prueba.svg
-          test -s dist/la-telarana/infografias/f96-progreso-ia-poder.svg
-          cmp la-telarana/infografias/f96-progreso-ia-poder.svg dist/la-telarana/infografias/f96-progreso-ia-poder.svg
-          test -s dist/la-telarana/infografias/f97-iran-negociacion-prueba.svg
-          cmp la-telarana/infografias/f97-iran-negociacion-prueba.svg dist/la-telarana/infografias/f97-iran-negociacion-prueba.svg
           cp la-telarana/fuentes-biblioteca.js dist/la-telarana/fuentes-biblioteca.js
           cp la-telarana/biblioteca-capitulos.js dist/la-telarana/biblioteca-capitulos.js
           test -s dist/la-telarana/fuentes-biblioteca.js

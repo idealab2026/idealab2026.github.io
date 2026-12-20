@@ -17,13 +17,18 @@ for(const name of ["ideas/data.js","podcast-coronel-villarejo-2026.js","fuente-9
 const config=window.IDEA_TELARANA_SOURCE_VISUALS;
 assert(!("privateVisual" in config["95"]),"La vista F95 ya no depende de la previsualización PDF de Drive");
 assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","95","96","97"].sort());
+for(const [code,source] of Object.entries(config)){
+ assert.equal(source.infographic,window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[code]);
+ const png=fs.readFileSync("."+source.infographic);
+ assert.equal(png.subarray(0,8).toString("hex"),"89504e470d0a1a0a");
+ assert(png.readUInt32BE(16)>=1000&&png.readUInt32BE(20)>png.readUInt32BE(16),`Infografía F${code} no vertical`);
+}
 const graphIdeas=new Map(window.IDEALAB_IDEAS_GRAPH.nodes.map(item=>[item.id,item]));
 let count=0;
 for(const code of ["01","95","96","97"]){
  const source=config[code],review=window[source.review];
  assert(review&&(code==="01"||review.metadata.sourceOrder===Number(code)));
  assert(review.metadata.url.startsWith("https://www.youtube.com/watch?v="));
- if(source.infographic){assert(source.infographic.startsWith("/la-telarana/infografias/f"+code+"-"));assert(fs.statSync("."+source.infographic).size>1000);}
  const episode=review.nodes.find(item=>item.kind==="Fuente"&&Array.isArray(item.podcastNotes));
  const notes=new Map((episode?.podcastNotes||[]).map(item=>[item.title,item]));
  const entities=new Map(review.nodes.map(item=>[item.id,item]));
@@ -119,10 +124,6 @@ for(const [code,modules] of Object.entries(newModules)){
  const source=config[code],id="F"+code;
  assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v=evidencia"'));
  assert(html.includes('data-source="'+code+'"'));
- assert.equal(window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[code],source.infographic);
- const png=fs.readFileSync("."+source.infographic);
- assert.equal(png.subarray(0,8).toString("hex"),"89504e470d0a1a0a");
- assert(png.readUInt32BE(16)>=1000&&png.readUInt32BE(20)>=800);
  const mapText=fs.readFileSync(root+`analisis-fuente/f${code}-analysis-map.json`,"utf8");
  assert(!/drive\.google\.com|docs\.google\.com|notebooklm\.google\.com|ide[a]?lab\.research2026@gmail\.com/i.test(mapText),`Identificador privado en ${id}`);
  const map=JSON.parse(mapText);
@@ -170,4 +171,4 @@ assert.equal(transcript.captions.at(-1).time,"50:54");
 const pages=fs.readFileSync(".github/workflows/pages.yml","utf8");
 assert(pages.includes("cp la-telarana/analisis-fuente/index.html")&&pages.includes("f01-transcript.json")&&pages.includes("f01-analysis-map.json")&&pages.includes("f96-transcript.json")&&pages.includes("f97-transcript.json dist/la-telarana/analisis-fuente/")&&pages.includes("node scripts/test_telarana_source_visuals.mjs"));
 assert(pages.includes("for source in 02 03 04")&&pages.includes("test ! -e dist/la-telarana/analisis-fuente/f05-transcript.json"));
-console.log("OK: inventarios y evidencias de F01–F05, cuatro infografías, texto documental F05 excluido de Pages y "+(count-15)+" conexiones de F95–F97.");
+console.log("OK: inventarios y evidencias de F01–F05, ocho infografías, texto documental F05 excluido de Pages y "+(count-15)+" conexiones de F95–F97.");

@@ -1,0 +1,794 @@
+[
+  {
+    "code": "01",
+    "file": "f01-villarejo-archivos-y-poder.png",
+    "tags": "PÓDCAST  ·  F01",
+    "title": "Villarejo, archivos\ny poder",
+    "credit": "Pedro Baños entrevista a José Manuel Villarejo",
+    "accent": "294754",
+    "tint": "E0E9E9",
+    "thesis": "Villarejo reconstruye su trayectoria y su papel en casos públicos. La entrevista permite seguir su versión y preguntar qué documentos sostienen cada afirmación.",
+    "section": "Seis claves de la entrevista",
+    "keys": [
+      {
+        "title": "La voz del invitado",
+        "body": "Villarejo relata su carrera policial y sus vínculos con servicios de inteligencia.",
+        "icon": "person.text.rectangle"
+      },
+      {
+        "title": "Archivos y custodia",
+        "body": "El acceso a las grabaciones importa tanto como su origen, integridad y custodia.",
+        "icon": "archivebox"
+      },
+      {
+        "title": "Tándem y Kitchen",
+        "body": "El invitado cuenta su versión de procedimientos en los que está directamente interesado.",
+        "icon": "folder"
+      },
+      {
+        "title": "Control de la inteligencia",
+        "body": "La charla plantea cómo se supervisa el uso de información sensible.",
+        "icon": "eye"
+      },
+      {
+        "title": "Monarquía y 23-F",
+        "body": "Los recuerdos e interpretaciones se leen junto al contexto histórico documentado.",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Las hipótesis sobre el 11-M",
+        "body": "La entrevista recoge atribuciones cuya responsabilidad exige pruebas propias.",
+        "icon": "questionmark.diamond"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Inteligencia",
+        "body": "",
+        "icon": "eye"
+      },
+      {
+        "title": "Prueba judicial",
+        "body": "",
+        "icon": "checkmark.seal"
+      },
+      {
+        "title": "Grabaciones",
+        "body": "",
+        "icon": "waveform"
+      },
+      {
+        "title": "Archivos",
+        "body": "",
+        "icon": "archivebox"
+      },
+      {
+        "title": "Monarquía",
+        "body": "",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Control institucional",
+        "body": "",
+        "icon": "lock.shield"
+      },
+      {
+        "title": "Tándem",
+        "body": "",
+        "icon": "folder"
+      },
+      {
+        "title": "Relato autobiográfico",
+        "body": "",
+        "icon": "person.text.rectangle"
+      }
+    ],
+    "reading": "Entrevista y expediente",
+    "notes": [
+      {
+        "title": "Lo que aporta el episodio",
+        "body": "Identifica las posiciones del presentador y del invitado, los asuntos planteados y el lenguaje con que se defienden.",
+        "icon": "mic"
+      },
+      {
+        "title": "Lo que aporta un documento",
+        "body": "Una resolución o un registro con fecha permite comprobar una actuación concreta. Su alcance depende del caso y de lo que acredita.",
+        "icon": "doc.text.magnifyingglass"
+      }
+    ],
+    "footer": "Para seguir una afirmación, localiza quién la hace, en qué momento y qué evidencia permite comprobarla."
+  },
+  {
+    "code": "02",
+    "file": "f02-ceuta-entrevista-y-documentos.png",
+    "tags": "PÓDCAST  ·  F02",
+    "title": "Ceuta, de la crisis\nal expediente",
+    "credit": "Pedro Baños entrevista a José Manuel Villarejo",
+    "accent": "126365",
+    "tint": "DEEEE7",
+    "thesis": "La crisis de Ceuta aparece en tres registros distintos. La entrevista ofrece la interpretación de Villarejo, el Gobierno publica una medida y la Eurocámara fija su posición.",
+    "section": "De la frontera a las instituciones",
+    "keys": [
+      {
+        "title": "El punto de partida",
+        "body": "Villarejo presenta su libro y da su versión de la crisis fronteriza de julio de 2026.",
+        "icon": "book"
+      },
+      {
+        "title": "La lectura del invitado",
+        "body": "Su explicación conecta la crisis con intereses políticos. Esa atribución pertenece al invitado.",
+        "icon": "person.text.rectangle"
+      },
+      {
+        "title": "La medida del Gobierno",
+        "body": "El Real Decreto 681/2026 declara la situación de interés para la Seguridad Nacional.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "El alcance del decreto",
+        "body": "El acto fija el marco de coordinación publicado y permite localizar la respuesta estatal.",
+        "icon": "network"
+      },
+      {
+        "title": "La Eurocámara",
+        "body": "La resolución de septiembre recoge la posición del Parlamento Europeo y sus peticiones.",
+        "icon": "building.columns"
+      },
+      {
+        "title": "La prueba de cada tesis",
+        "body": "Cifras, intenciones y responsabilidades requieren respaldo específico.",
+        "icon": "magnifyingglass"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Ceuta y el Estrecho",
+        "body": "",
+        "icon": "map"
+      },
+      {
+        "title": "Frontera",
+        "body": "",
+        "icon": "location"
+      },
+      {
+        "title": "Migración",
+        "body": "",
+        "icon": "person.2"
+      },
+      {
+        "title": "Seguridad nacional",
+        "body": "",
+        "icon": "shield"
+      },
+      {
+        "title": "Coordinación",
+        "body": "",
+        "icon": "network"
+      },
+      {
+        "title": "Real Decreto 681/2026",
+        "body": "",
+        "icon": "doc.text"
+      },
+      {
+        "title": "Eurocámara",
+        "body": "",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Evidencia independiente",
+        "body": "",
+        "icon": "checkmark.seal"
+      }
+    ],
+    "reading": "Dos documentos para leer junto al episodio",
+    "notes": [
+      {
+        "title": "La declaración del Gobierno",
+        "body": "El Real Decreto 681/2026 permite identificar la medida oficial, su alcance y el marco de coordinación establecido.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "La posición de la Eurocámara",
+        "body": "El expediente 2026/2870(RSP) fija la resolución y permite distinguir su lenguaje político de la prueba de cada atribución.",
+        "icon": "building.columns"
+      }
+    ],
+    "footer": "El vídeo, el decreto y la resolución responden preguntas diferentes sobre la misma crisis."
+  },
+  {
+    "code": "03",
+    "file": "f03-entrevista-y-evidencia.png",
+    "tags": "PÓDCAST  ·  F03",
+    "title": "Joaquín Abad\nante el micrófono",
+    "credit": "Roberto Vaquero · Vaquero Podcast #145",
+    "accent": "733C4C",
+    "tint": "F0E2E5",
+    "thesis": "La entrevista reúne recuerdos, interpretaciones y afirmaciones de Joaquín Abad sobre política y monarquía. Cada clase de afirmación admite una comprobación distinta.",
+    "section": "Seis pistas para leer el episodio",
+    "keys": [
+      {
+        "title": "La presentación",
+        "body": "Los subtítulos y la ficha editorial permiten identificar a Roberto Vaquero y a Joaquín Abad.",
+        "icon": "person.2"
+      },
+      {
+        "title": "Titular y conversación",
+        "body": "El título enmarca el episodio. Las posiciones concretas se atribuyen a quien las expresa.",
+        "icon": "text.alignleft"
+      },
+      {
+        "title": "Memoria del invitado",
+        "body": "Sus recuerdos abren preguntas sobre fechas, documentos y testigos.",
+        "icon": "bubble.left"
+      },
+      {
+        "title": "Nueva Izquierda",
+        "body": "La hemeroteca permite documentar la integración de Nueva Izquierda en el PSOE.",
+        "icon": "newspaper"
+      },
+      {
+        "title": "Proclamación de Felipe VI",
+        "body": "La biografía institucional de Casa Real sitúa este hito en la cronología pública.",
+        "icon": "calendar"
+      },
+      {
+        "title": "Lo que requiere respaldo",
+        "body": "Las imputaciones y los datos sensibles deben cotejarse con evidencia independiente.",
+        "icon": "magnifyingglass"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Periodismo",
+        "body": "",
+        "icon": "newspaper"
+      },
+      {
+        "title": "Memoria",
+        "body": "",
+        "icon": "clock"
+      },
+      {
+        "title": "Monarquía",
+        "body": "",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Partidos políticos",
+        "body": "",
+        "icon": "person.3"
+      },
+      {
+        "title": "Hemeroteca",
+        "body": "",
+        "icon": "archivebox"
+      },
+      {
+        "title": "Cronología pública",
+        "body": "",
+        "icon": "calendar"
+      },
+      {
+        "title": "Atribución",
+        "body": "",
+        "icon": "quote.bubble"
+      },
+      {
+        "title": "Contraste",
+        "body": "",
+        "icon": "checkmark.seal"
+      }
+    ],
+    "reading": "Del relato al registro",
+    "notes": [
+      {
+        "title": "Pasajes y ficha del episodio",
+        "body": "Sirven para identificar interlocutores y recuperar el contexto de una declaración sin separar la frase de la pregunta que la precede.",
+        "icon": "mic"
+      },
+      {
+        "title": "Hemeroteca y fuentes públicas",
+        "body": "Servimedia y Casa Real documentan los antecedentes citados. Cada registro respalda el hito concreto al que se refiere.",
+        "icon": "doc.text"
+      }
+    ],
+    "footer": "La fecha de un hecho público y la interpretación que se hace de él requieren lecturas distintas."
+  },
+  {
+    "code": "04",
+    "file": "f04-lerma-poder-y-patrimonio.png",
+    "tags": "HISTORIA  ·  F04",
+    "title": "Lerma, la Corte\ny el patrimonio",
+    "credit": "La cara oculta de la Historia · Margarita Torres Sevilla",
+    "accent": "813E24",
+    "tint": "F0E1CF",
+    "thesis": "Las escrituras vallisoletanas sitúan una compra, el traslado de la Corte y una venta a Felipe III. La secuencia permite examinar la relación entre patrimonio y poder.",
+    "section": "La historia en seis piezas",
+    "keys": [
+      {
+        "title": "20 DIC 1600 · Compra",
+        "body": "Lerma adquiere en Valladolid las casas principales del marqués de Camarasa.",
+        "icon": "house"
+      },
+      {
+        "title": "10 ENE 1601 · Traslado",
+        "body": "Se promulga la decisión de trasladar la Corte de Madrid a Valladolid.",
+        "icon": "arrow.right.arrow.left"
+      },
+      {
+        "title": "11 DIC 1601 · Venta",
+        "body": "Lerma otorga la escritura de venta de bienes vallisoletanos a Felipe III.",
+        "icon": "signature"
+      },
+      {
+        "title": "El valido",
+        "body": "El episodio usa la figura de Lerma para explicar el acceso al monarca y el patronazgo.",
+        "icon": "person.text.rectangle"
+      },
+      {
+        "title": "La ciudad de la Corte",
+        "body": "El movimiento de la Corte cambia el centro de decisiones y el contexto de los negocios.",
+        "icon": "building.columns"
+      },
+      {
+        "title": "La interpretación",
+        "body": "Las escrituras fechan operaciones. Para explicar los motivos hay que ampliar el expediente.",
+        "icon": "magnifyingglass"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Felipe III",
+        "body": "",
+        "icon": "crown"
+      },
+      {
+        "title": "Duque de Lerma",
+        "body": "",
+        "icon": "person"
+      },
+      {
+        "title": "Valimiento",
+        "body": "",
+        "icon": "person.2"
+      },
+      {
+        "title": "Valladolid",
+        "body": "",
+        "icon": "map"
+      },
+      {
+        "title": "Compra y venta",
+        "body": "",
+        "icon": "signature"
+      },
+      {
+        "title": "Corte itinerante",
+        "body": "",
+        "icon": "arrow.right.arrow.left"
+      },
+      {
+        "title": "Patrimonio",
+        "body": "",
+        "icon": "house"
+      },
+      {
+        "title": "Archivo de Simancas",
+        "body": "",
+        "icon": "archivebox"
+      }
+    ],
+    "reading": "Las piezas del archivo",
+    "notes": [
+      {
+        "title": "Unidad 13.3 · Toma de posesión",
+        "body": "La escritura de venta inserta en el documento permite identificar la operación de adquisición y su fecha.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "Unidad 13.1 · Venta al rey",
+        "body": "La pieza reúne la venta y la aceptación regia. El Archivo de Simancas contextualiza estos documentos con el traslado de la Corte.",
+        "icon": "archivebox"
+      }
+    ],
+    "footer": "Ordenar los documentos aclara qué ocurrió y deja abierta la discusión sobre por qué ocurrió."
+  },
+  {
+    "code": "05",
+    "file": "f05-mapa-politico-y-prueba-judicial.png",
+    "tags": "DOCUMENTO  ·  F05",
+    "title": "Un mapa político\nbajo contraste judicial",
+    "credit": "Publicación del Partido Popular · Captura del 5 de diciembre de 2026",
+    "accent": "394E70",
+    "tint": "E5EAF1",
+    "thesis": "El portal del Partido Popular reúne causas y personas bajo un encuadre político. La ficha de cada caso se contrasta con su estado procesal y con la resolución pertinente.",
+    "section": "Cómo está construido el mapa",
+    "keys": [
+      {
+        "title": "19 fichas de causas",
+        "body": "El número corresponde a la captura analizada del portal y a la selección de su editor.",
+        "icon": "folder"
+      },
+      {
+        "title": "131 registros",
+        "body": "El directorio indexa personas. Cada ficha necesita su propia comprobación procesal.",
+        "icon": "person.text.rectangle"
+      },
+      {
+        "title": "Investigación",
+        "body": "La apertura de diligencias o la inclusión en una causa sitúan una fase procesal.",
+        "icon": "magnifyingglass"
+      },
+      {
+        "title": "Acusación",
+        "body": "Una petición de pena expresa la posición de una parte en el procedimiento.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "Condena y firmeza",
+        "body": "Una condena se comprueba en la resolución, junto con su fecha y los recursos que procedan.",
+        "icon": "checkmark.seal"
+      },
+      {
+        "title": "La suma del portal",
+        "body": "El máximo teórico es un cálculo del editor. Las penas impuestas se leen en cada fallo.",
+        "icon": "sum"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Portal de partido",
+        "body": "",
+        "icon": "newspaper"
+      },
+      {
+        "title": "Directorio",
+        "body": "",
+        "icon": "person.3"
+      },
+      {
+        "title": "Causas judiciales",
+        "body": "",
+        "icon": "folder"
+      },
+      {
+        "title": "Investigación",
+        "body": "",
+        "icon": "magnifyingglass"
+      },
+      {
+        "title": "Acusación",
+        "body": "",
+        "icon": "doc.text"
+      },
+      {
+        "title": "Sentencia",
+        "body": "",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Firmeza",
+        "body": "",
+        "icon": "checkmark.seal"
+      },
+      {
+        "title": "Fecha de captura",
+        "body": "",
+        "icon": "calendar"
+      }
+    ],
+    "reading": "Dos capas de evidencia",
+    "notes": [
+      {
+        "title": "El inventario del editor",
+        "body": "La copia fechada permite reconstruir qué seleccionó y cómo lo presentó el portal en ese momento.",
+        "icon": "archivebox"
+      },
+      {
+        "title": "Los documentos judiciales",
+        "body": "El análisis aporta contraste parcial para las 19 causas. Cada situación personal requiere leer su resolución y las actuaciones posteriores.",
+        "icon": "doc.text.magnifyingglass"
+      }
+    ],
+    "footer": "Antes de interpretar una ficha, comprueba el procedimiento, la fecha, la resolución y su grado de firmeza."
+  },
+  {
+    "code": "95",
+    "file": "f95-palantir-promesa-prueba.png",
+    "tags": "PÓDCAST  ·  F95",
+    "title": "Palantir, de la\npromesa a la prueba",
+    "credit": "Joe Lonsdale entrevista a Alex Karp",
+    "accent": "145956",
+    "tint": "E1EFEB",
+    "thesis": "Dos fundadores cuentan cómo nació Palantir y qué atribuyen a su software. La entrevista reúne decisiones, recuerdos e indicadores cuyo respaldo hay que valorar por separado.",
+    "section": "Seis claves sobre Palantir",
+    "keys": [
+      {
+        "title": "La cultura fundadora",
+        "body": "Karp atribuye parte del desarrollo a equipos poco convencionales y a la perseverancia.",
+        "icon": "person.3"
+      },
+      {
+        "title": "Compras de Defensa",
+        "body": "El litigio contractual permite examinar el acceso de alternativas comerciales a las compras.",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Software sobre el terreno",
+        "body": "La conversación presenta el trabajo con usuarios como vía para adaptar el software.",
+        "icon": "person.2"
+      },
+      {
+        "title": "AIP y controles",
+        "body": "La descripción de modelos y permisos abre preguntas sobre seguridad en cada despliegue.",
+        "icon": "lock.shield"
+      },
+      {
+        "title": "Camas hospitalarias",
+        "body": "Karp cita un 13–14 %. La unidad, la base y el periodo determinan qué significa.",
+        "icon": "chart.bar"
+      },
+      {
+        "title": "El caso de Ucrania",
+        "body": "La colaboración forense y la ventaja militar son afirmaciones que requieren pruebas distintas.",
+        "icon": "doc.text.magnifyingglass"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Palantir",
+        "body": "",
+        "icon": "network"
+      },
+      {
+        "title": "Cultura fundadora",
+        "body": "",
+        "icon": "person.3"
+      },
+      {
+        "title": "Compras públicas",
+        "body": "",
+        "icon": "building.columns"
+      },
+      {
+        "title": "AIP",
+        "body": "",
+        "icon": "cpu"
+      },
+      {
+        "title": "Control de acceso",
+        "body": "",
+        "icon": "lock.shield"
+      },
+      {
+        "title": "Hospitales",
+        "body": "",
+        "icon": "cross.case"
+      },
+      {
+        "title": "Ucrania",
+        "body": "",
+        "icon": "map"
+      },
+      {
+        "title": "Resultados medidos",
+        "body": "",
+        "icon": "chart.bar"
+      }
+    ],
+    "reading": "Qué permitiría comprobarlo",
+    "notes": [
+      {
+        "title": "Contratos y evaluaciones",
+        "body": "Un expediente prueba decisiones de compra. Para evaluar el rendimiento hacen falta métricas de implantación, coste y resultado.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "Series y auditoría",
+        "body": "El dato sanitario necesita un denominador. La seguridad y los usos forenses requieren registros de acceso, configuración y cadena de custodia.",
+        "icon": "checkmark.shield"
+      }
+    ],
+    "footer": "La entrevista muestra la posición de los fundadores. Los resultados se evalúan con datos independientes de cada caso."
+  },
+  {
+    "code": "96",
+    "file": "f96-progreso-ia-poder.png",
+    "tags": "PÓDCAST  ·  F96",
+    "title": "Progreso, IA\ny poder",
+    "credit": "Ross Douthat entrevista a Peter Thiel",
+    "accent": "54416F",
+    "tint": "ECE5F3",
+    "thesis": "Thiel sostiene que el avance fuera del software se ha frenado. La conversación examina cómo medir el progreso y qué efectos podrían tener la IA y la concentración del poder.",
+    "section": "Seis preguntas que abre la conversación",
+    "keys": [
+      {
+        "title": "¿Qué avance cuenta?",
+        "body": "La tesis del estancamiento exige indicadores comparables de salud, energía e industria.",
+        "icon": "chart.line.uptrend.xyaxis"
+      },
+      {
+        "title": "El caso del alzhéimer",
+        "body": "Una afirmación general sobre ausencia de progreso se contrasta con resultados de ensayos.",
+        "icon": "cross.case"
+      },
+      {
+        "title": "El relato sobre Marte",
+        "body": "Thiel recuerda una charla privada con Musk. Los planes públicos permiten otra comprobación.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "La promesa de la IA",
+        "body": "El impacto económico depende de adopción, costes y productividad medida por sector.",
+        "icon": "cpu"
+      },
+      {
+        "title": "Gobernanza y poder",
+        "body": "Douthat y Thiel exploran la comparación entre cooperación internacional y gobierno mundial.",
+        "icon": "globe"
+      },
+      {
+        "title": "Analogías y creencias",
+        "body": "Parte del argumento recurre a imágenes religiosas. Su función es interpretativa.",
+        "icon": "book"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Estancamiento",
+        "body": "",
+        "icon": "hourglass"
+      },
+      {
+        "title": "Progreso material",
+        "body": "",
+        "icon": "gearshape"
+      },
+      {
+        "title": "Alzhéimer",
+        "body": "",
+        "icon": "cross.case"
+      },
+      {
+        "title": "Marte",
+        "body": "",
+        "icon": "sparkle"
+      },
+      {
+        "title": "IA",
+        "body": "",
+        "icon": "cpu"
+      },
+      {
+        "title": "Productividad",
+        "body": "",
+        "icon": "chart.bar"
+      },
+      {
+        "title": "Gobernanza",
+        "body": "",
+        "icon": "globe"
+      },
+      {
+        "title": "Religión y política",
+        "body": "",
+        "icon": "book"
+      }
+    ],
+    "reading": "Hipótesis, pronósticos y medidas",
+    "notes": [
+      {
+        "title": "Probar una tesis histórica",
+        "body": "Comparar sectores requiere fijar qué se mide y en qué periodo. El progreso clínico, técnico y económico tiene indicadores distintos.",
+        "icon": "chart.line.uptrend.xyaxis"
+      },
+      {
+        "title": "Poner a prueba una previsión",
+        "body": "Las capacidades de la IA se distinguen de su adopción. Para valorar efectos se necesitan costes, resultados netos y cambios por sector.",
+        "icon": "magnifyingglass"
+      }
+    ],
+    "footer": "La pregunta por el progreso se vuelve verificable al especificar el ámbito, el indicador y el periodo de comparación."
+  },
+  {
+    "code": "97",
+    "file": "f97-iran-negociacion-prueba.png",
+    "tags": "PÓDCAST  ·  F97",
+    "title": "Irán y la\nnegociación",
+    "credit": "Tucker Carlson entrevista a Abbas Araghchi",
+    "accent": "405C60",
+    "tint": "E3ECE8",
+    "thesis": "El ministro iraní presenta la posición de su gobierno ante la negociación. Los acuerdos, la verificación nuclear y las consecuencias de las sanciones requieren fuentes diferentes.",
+    "section": "Seis frentes de la entrevista",
+    "keys": [
+      {
+        "title": "Memorando de junio",
+        "body": "El ministro alude a un texto sobre alto el fuego y sanciones. Importan sus firmantes.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "Programa nuclear",
+        "body": "El acuerdo anterior sirve de antecedente. El estado actual requiere informes de verificación.",
+        "icon": "checkmark.shield"
+      },
+      {
+        "title": "Efecto de las sanciones",
+        "body": "El ministro reconoce daño económico y rechaza la idea de rendición política.",
+        "icon": "chart.bar"
+      },
+      {
+        "title": "Seguridad del Golfo",
+        "body": "Se plantea una fórmula regional inclusiva. Su alcance depende de la respuesta de otros gobiernos.",
+        "icon": "globe"
+      },
+      {
+        "title": "Protestas y víctimas",
+        "body": "Las cifras que aporta el ministro deben leerse con su periodo, categorías y fuentes.",
+        "icon": "person.3"
+      },
+      {
+        "title": "Responsabilidades",
+        "body": "Una acusación sobre participación externa necesita evidencia propia e independiente.",
+        "icon": "magnifyingglass"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Irán",
+        "body": "",
+        "icon": "map"
+      },
+      {
+        "title": "Alto el fuego",
+        "body": "",
+        "icon": "flag"
+      },
+      {
+        "title": "Memorando",
+        "body": "",
+        "icon": "doc.text"
+      },
+      {
+        "title": "OIEA",
+        "body": "",
+        "icon": "checkmark.shield"
+      },
+      {
+        "title": "Sanciones",
+        "body": "",
+        "icon": "chart.bar"
+      },
+      {
+        "title": "Golfo",
+        "body": "",
+        "icon": "globe"
+      },
+      {
+        "title": "Protestas",
+        "body": "",
+        "icon": "person.3"
+      },
+      {
+        "title": "Diplomacia",
+        "body": "",
+        "icon": "bubble.left.and.bubble.right"
+      }
+    ],
+    "reading": "Separar la posición del documento",
+    "notes": [
+      {
+        "title": "Textos y versiones oficiales",
+        "body": "El texto firmado y sus anexos permiten comprobar compromisos, plazos y mecanismos de cumplimiento.",
+        "icon": "doc.text.magnifyingglass"
+      },
+      {
+        "title": "Observación independiente",
+        "body": "Los informes del OIEA, las series económicas y las fuentes sobre víctimas responden a preguntas distintas.",
+        "icon": "checkmark.seal"
+      }
+    ],
+    "footer": "La entrevista identifica la postura del ministro. Los términos del acuerdo y sus efectos se comprueban por separado."
+  }
+]

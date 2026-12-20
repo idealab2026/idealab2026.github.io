@@ -5,6 +5,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
     method:"Subtítulos automáticos originales en español, sin corregir. Las acusaciones y versiones personales se atribuyen a quienes las formulan; el audio y el contraste documental integral siguen pendientes.",
     captionCount:4146,
     review:"IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO",
+    infographic:"/la-telarana/infografias/f01-villarejo-archivos-y-poder.png",
     rows:[
       ["Metáforas y construcción del propio relato","idea-0008","cv26-villarejo"],
       ["Igualdad de acceso a los elementos de prueba","idea-0009","cv26-villarejo","cv26-tandem"],
@@ -50,7 +51,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
   "95":{
     title:"Joe Lonsdale entrevista a Alex Karp",
     lead:"La conversación ofrece la perspectiva de dos fundadores de Palantir. Cada relación conserva la diferencia entre testimonio comercial, documentación de contexto y resultado comprobado.",
-    infographic:"/la-telarana/infografias/f95-palantir-promesa-prueba.svg",
+    infographic:"/la-telarana/infografias/f95-palantir-promesa-prueba.png",
     captionCount:1275,
     review:"IDEA_TELARANA_F95_REVIEW",
     rows:[
@@ -69,7 +70,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
   "96":{
     title:"Ross Douthat entrevista a Peter Thiel",
     lead:"El diálogo cruza estancamiento, salud, inteligencia artificial y poder político. Las flechas muestran qué idea se extrajo y qué entidad contextualiza cada pasaje.",
-    infographic:"/la-telarana/infografias/f96-progreso-ia-poder.svg",
+    infographic:"/la-telarana/infografias/f96-progreso-ia-poder.png",
     captionCount:530,
     method:"Transcripción original en inglés, sin corregir. Las declaraciones se mantienen atribuidas; el audio y la revisión editorial integral siguen pendientes.",
     review:"IDEA_TELARANA_F96_REVIEW",
@@ -89,7 +90,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
   "97":{
     title:"Tucker Carlson entrevista a Abbas Araghchi",
     lead:"El ministro iraní expone propuestas, cifras y acusaciones. La vista mantiene esas posiciones atribuidas y señala las fuentes independientes que harían falta para confirmarlas.",
-    infographic:"/la-telarana/infografias/f97-iran-negociacion-prueba.svg",
+    infographic:"/la-telarana/infografias/f97-iran-negociacion-prueba.png",
     captionCount:1296,
     method:"Transcripción original en inglés, sin corregir. Las acusaciones y cifras se mantienen atribuidas; el audio y la revisión editorial integral siguen pendientes.",
     review:"IDEA_TELARANA_F97_REVIEW",
