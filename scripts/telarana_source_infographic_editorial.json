@@ -495,6 +495,105 @@
     "footer": "Antes de interpretar una ficha, comprueba el procedimiento, la fecha, la resolución y su grado de firmeza."
   },
   {
+    "code": "06",
+    "file": "f06-villarejo-testimonio-y-prueba.png",
+    "tags": "PÓDCAST  ·  F06",
+    "title": "Villarejo,\ntestimonio y prueba",
+    "credit": "Jordi Wild · The Wild Project #253",
+    "accent": "30495D",
+    "tint": "E3EAF0",
+    "thesis": "Villarejo repasa su carrera policial, el trabajo de inteligencia y varios casos públicos. Los documentos permiten contrastar hechos concretos de su relato.",
+    "section": "Seis claves de la entrevista",
+    "keys": [
+      {
+        "title": "Carrera policial",
+        "body": "Villarejo cuenta su entrada en la Policía y su paso por el sindicalismo policial.",
+        "icon": "person.text.rectangle"
+      },
+      {
+        "title": "Inteligencia y control",
+        "body": "El diálogo aborda la función del CNI. Su marco legal permite situar el debate.",
+        "icon": "eye"
+      },
+      {
+        "title": "Operación Cataluña",
+        "body": "El episodio discute la operación. La comisión del Congreso aporta contexto parlamentario.",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Grabaciones",
+        "body": "Los audios y archivos aparecen en el relato. Cada pieza requiere origen y contexto.",
+        "icon": "archivebox"
+      },
+      {
+        "title": "El 11-M",
+        "body": "El invitado plantea hipótesis. Las sentencias son la referencia para los hechos probados.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "Versión y hallazgo",
+        "body": "Una entrevista permite localizar afirmaciones y buscar el documento que las respalda.",
+        "icon": "magnifyingglass"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Carrera policial",
+        "body": "",
+        "icon": "person"
+      },
+      {
+        "title": "Sindicalismo policial",
+        "body": "",
+        "icon": "person.2"
+      },
+      {
+        "title": "Inteligencia",
+        "body": "",
+        "icon": "eye"
+      },
+      {
+        "title": "Control parlamentario",
+        "body": "",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Operación Cataluña",
+        "body": "",
+        "icon": "folder"
+      },
+      {
+        "title": "Grabaciones",
+        "body": "",
+        "icon": "waveform"
+      },
+      {
+        "title": "11-M",
+        "body": "",
+        "icon": "calendar"
+      },
+      {
+        "title": "Prueba documental",
+        "body": "",
+        "icon": "checkmark.seal"
+      }
+    ],
+    "reading": "El testimonio frente a los documentos",
+    "notes": [
+      {
+        "title": "Lo que acredita el BOE",
+        "body": "El BOE de 1972 incluye a Villarejo entre los aprobados. Su trayectoria posterior se comprueba por otros registros.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "Las sentencias del 11-M",
+        "body": "Las sentencias del 11-M recogen los hechos probados del caso. Las hipótesis que se formulan después requieren evidencia propia.",
+        "icon": "doc.text.magnifyingglass"
+      }
+    ],
+    "footer": "La trayectoria, las grabaciones y las hipótesis del invitado requieren comprobaciones distintas."
+  },
+  {
     "code": "95",
     "file": "f95-palantir-promesa-prueba.png",
     "tags": "PÓDCAST  ·  F95",

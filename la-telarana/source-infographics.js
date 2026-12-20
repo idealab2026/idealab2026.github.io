@@ -5,6 +5,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "03": "/la-telarana/infografias/f03-entrevista-y-evidencia.png",
   "04": "/la-telarana/infografias/f04-lerma-poder-y-patrimonio.png",
   "05": "/la-telarana/infografias/f05-mapa-politico-y-prueba-judicial.png",
+  "06": "/la-telarana/infografias/f06-villarejo-testimonio-y-prueba.png",
   "94": "/la-telarana/infografias/f94-obama-ia-confianza-democratica.png",
   "95": "/la-telarana/infografias/f95-palantir-promesa-prueba.png",
   "96": "/la-telarana/infografias/f96-progreso-ia-poder.png",
