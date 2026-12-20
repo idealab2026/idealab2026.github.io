@@ -30,8 +30,8 @@ assert.equal(src.metadata.transcriptAvailable,true,"La transcripción privada de
 assert.equal(src.metadata.transcriptCharacters,84334);
 assert.equal(src.metadata.transcriptVerifiedAgainstAudio,false,"No fabricated audio verification");
 assert.equal(src.metadata.chapterTimecodesVerifiedFromDescription,true);
-assert.equal(src.nodes.length,73);
-assert.equal(src.edges.length,92);
+assert.equal(src.nodes.length,92);
+assert.equal(src.edges.length,110);
 assert.equal(src.metadata.chapters.length,7);
 assert.equal(src.unresolved.length,1);
 assert.equal(src.unresolved[0].timeSec,1790);
@@ -63,6 +63,17 @@ assert(events.some(e=>e.id==="study-v4-lerma-venta-corona-1601"));
 assert(events.every(e=>e.investigation.status==="hecho_documentado"&&e.investigation.sourceUrl===src.metadata.url));
 assert(events.every(e=>e.investigation.relatedTelarana.every(id=>ids.has(id))),"Timeline points to unknown identities");
 const row=p.sourceCatalog.entries.find(x=>x.order===4);
+const tracked=p.inReview.find(x=>x.order===4);
+assert.deepEqual([row.contextEntities,row.contextRelations],[src.nodes.length,src.edges.length]);
+assert.deepEqual([row.analysisCoverage.signals.entities,row.analysisCoverage.signals.relations],[src.nodes.length,src.edges.length]);
+assert.deepEqual([tracked.graphNodesDocumented,tracked.graphRelationsDocumented],[src.nodes.length,src.edges.length]);
+for(const item of [...src.nodes,...src.edges]){
+ for(const note of item.podcastNotes.filter(n=>n.transcriptLocator?.quotes)){
+  assert(note.transcriptVerified&&!note.audioVerified&&!note.minuteVerified);
+  assert.equal(note.transcriptSource,src.metadata.url+"&t="+note.timeSec+"s");
+  assert.equal(note.episodeId,src.metadata.id);
+ }
+}
 assert(row.tracking.initiated&&row.tracking.docTranscriptionCreated&&row.tracking.inReview);
 assert.equal(row.tracking.transcriptContentImported,true);
 assert.equal(row.tracking.complete,false);
@@ -76,4 +87,4 @@ assert(page.includes("podcast-duque-lerma-historia.js?v="));
 const modules=JSON.parse((/var modules=(\[[^\n]+\]);/.exec(page)||[])[1]||"[]");
 assert(modules.some(m=>m.key==="IDEA_TELARANA_SOURCE04_HISTORICAL"&&m.kind==="mergeNewEpisode")&&page.includes("mergeNewEpisode(doc)"),"La fuente no se carga mediante el registro modular: IDEA_TELARANA_SOURCE04_HISTORICAL");
 assert(!page.includes("source-review-rows")&&!page.includes("progreso-fuentes.json"),"No publish internal source tracker");
-console.log("OK: fuente04, ASR íntegro en Drive, 4 atribuciones nuevas, Villamizar parcial y Fernando VII corregido; sin audio validado");
+console.log("OK F04 · "+src.nodes.length+" nodos · "+src.edges.length+" relaciones · cobertura textual y cotejo de audio separados");

@@ -201,6 +201,7 @@ assert(opts.count.textContent.includes("88 de 88 entradas"));
 const f75Row=opts.body.children.find(row=>row.children[0].textContent==="F75");
 assert(f75Row.children[2].children.some(element=>element.textContent==="100 % analizado"));
 assert(f75Row.children[2].children.some(element=>element.textContent.includes("1362/1362 segmentos")));
+assert(f75Row.children[2].children.some(element=>element.textContent.includes("lectura del texto")),"Separar lectura y revisión de extracciones");
 const first=opts.body.children[0];assert.equal(first.children.length,10);
 const infographicRow=opts.body.children.find(row=>row.children[0].textContent==="F94");
 assert.equal(infographicRow.children.length,10);

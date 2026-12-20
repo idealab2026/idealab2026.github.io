@@ -81,9 +81,12 @@ const checkedEvents={
 };
 
 function verifiedSpans(captions,pin,id) {
+ const [from,to]=pin.range;
+ assert(Number.isInteger(from)&&Number.isInteger(to)&&from>=0&&from<to&&to<=captions.length&&pin.quotes.length,`Rango incoherente: ${id}`);
  return pin.quotes.map(([index,text])=>{
+  assert(Number.isInteger(index)&&index>=from&&index<to&&text.length,`Cita fuera de rango: ${id}`);
   const start=captions[index].text.indexOf(text);
-  assert(start>=0&&index>=pin.range[0]&&index<pin.range[1],`Cita incoherente: ${id}`);
+  assert(start>=0,`Cita incoherente: ${id}`);
   return {index,start,end:start+text.length};
  });
 }
@@ -199,15 +202,34 @@ function build(code,raw){
   if(originalNote)return {index:null,mode:"temporal",locatorTime:timestring(originalNote.timeSec),url:webUrl(originalNote.source,original)};
   return {index:null,mode:"pendiente",url};
  }
+ // A person can be cited in several separate passages. Preserve each reviewed
+ // locator, while using the graph ID to count the person only once.
+ function addItem(item,record){
+  const located=notes(item).filter(note=>note.episodeId===episodeId&&note.transcriptLocator?.quotes);
+  const pinned=checked[code]?.[item.id];
+  if(!located.length||pinned){
+   const anchor=attach(item,record.type);
+   if(record.type==="entidad")anchors.set(item.id,anchor);
+   entries.push({...record,...anchor,...(located.length?{reference:1}:{})});
+   if(!located.length)return;
+  }
+  for(const [index,note] of located.entries()){
+   const {segmentIndex:start,endSegmentExclusive:end,timecode,quotes}=note.transcriptLocator;
+   const range=[start,end];
+   const spans=verifiedSpans(captions,{range,quotes},item.id);
+   assert(captions[start].time===timecode&&note.timeSec===captions[start].start&&note.text,`Localizador incoherente: ${item.id}`);
+   const anchor={index:start,range,spans,mode:"revisado",observation:note.text,url:asrAnchor(range),...separateEvidence(item)};
+   if(record.type==="entidad"&&!anchors.has(item.id))anchors.set(item.id,anchor);
+   entries.push({...record,status:note.status,reference:index+(pinned?2:1),...anchor});
+  }
+ }
  for(const entity of nodeIndex.values()){
-  const anchor=attach(entity,"entidad");
-  anchors.set(entity.id,anchor);
-  entries.push({id:entity.id,type:"entidad",title:entity.name,subtitle:entity.kind,status:notes(entity)[0]?.status||"",detail:entity.note||"",...anchor});
+  addItem(entity,{id:entity.id,type:"entidad",title:entity.name,subtitle:entity.kind,status:notes(entity)[0]?.status||"",detail:entity.note||""});
  }
  for(const edge of edgeIndex.values()){
   const a=nodeIndex.get(edge.a),b=nodeIndex.get(edge.b);
   assert(a&&b,`Relación sin extremos: ${edge.id}`);
-  entries.push({id:edge.id,type:"relacion",title:`${a.name} → ${b.name}`,subtitle:edge.type,status:edge.claimStatus||edge.confidence,detail:edge.note||"",...attach(edge,"relacion")});
+  addItem(edge,{id:edge.id,type:"relacion",title:`${a.name} → ${b.name}`,subtitle:edge.type,status:edge.claimStatus||edge.confidence,detail:edge.note||""});
  }
  for(const idea of ideas){
   const evidence=(idea.evidence||[]).filter(e=>e.sourceId===sourceId);

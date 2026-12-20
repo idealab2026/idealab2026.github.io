@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import vm from "node:vm";
+import {loadTelaranaGraph} from "./load-telarana-graph.mjs";
+import {evidenceText} from "./telarana_literal_evidence.mjs";
 
 const root="la-telarana/";
 const window={};
@@ -174,6 +176,57 @@ for(const [code,modules] of Object.entries(newModules)){
   assert.match(person.documentEvidence.url,/^https:\/\/pares\.cultura\.gob\.es\//);
   assert.deepEqual(episode.range,[154,156],"La introducción del personaje abarca dos líneas");
   assert(episode.spans.length===2);
+
+  // An inventory can match a deficient source module. Start from the captions
+  // and people already known from other sources, independently of F04's nodes.
+  const graph=loadTelaranaGraph();
+  const catalog=graph.entries.find(row=>row.order===4);
+  const findName=evidenceText(txt.captions);
+  const missing=[];
+  for(const node of graph.nodes){
+   if(node.kind!=="Persona"||!node.name.includes(" "))continue;
+   // Epithets after a comma are separate references, even when the words
+   // happen to start the next sentence after the full name.
+   const fullName=node.name.split(/,\s+(?=(?:el|la)\s+)/i)[0];
+   const mentions=findName(fullName,{allLiteral:true});
+   if(!mentions.length)continue;
+   const records=map.entries.filter(item=>item.type==="entidad"&&graph.aliases[item.id]===node.id);
+   if(!catalog.entities.includes(node.name))missing.push(node.name);
+   for(const mention of mentions){
+    const marked=records.some(record=>mention.every(word=>record.spans?.some(span=>
+     span.index===word.index&&span.start<=word.start&&span.end>=word.end)));
+    if(!marked)missing.push(node.name+" · "+txt.captions[mention[0].index].time);
+   }
+  }
+  assert.deepEqual(missing,[],"F04: revisar personas reconocibles en el texto ausentes del catálogo o sin pasaje");
+  const napoleon=map.entries.filter(item=>item.type==="entidad"&&item.title==="Napoleón Bonaparte");
+  const occurrences=txt.captions.filter(line=>/\bNapoleón\b/u.test(line.text));
+  assert.equal(occurrences.length,2);
+  assert.deepEqual(napoleon.map(item=>item.range),occurrences.map(line=>[line.index,line.index+1]));
+  assert.deepEqual(napoleon.map(item=>item.reference),[1,2]);
+  assert.deepEqual(napoleon.map(item=>item.spans.map(s=>txt.captions[s.index].text.slice(s.start,s.end))),[["Napoleón Bonaparte"],["Napoleón"]]);
+  assert.deepEqual(napoleon.map(item=>item.url.split("&t=")[1]),["3718s","3735s"]);
+  assert.equal(new Set(napoleon.map(item=>item.id)).size,1);
+  assert.equal(graph.nodes.filter(node=>node.name==="Napoleón Bonaparte").length,1);
+  assert.equal(catalog.entities.filter(name=>name==="Napoleón Bonaparte").length,1);
+  assert.equal(catalog.nodes,map.counts.entidad);
+  assert.equal(catalog.edges,map.counts.relacion);
+  for(const record of raw[0].nodes.filter(node=>node.referenceOnly)){
+   const original=graph.modules.filter(m=>m.raw!==raw[0]).flatMap(m=>m.raw.nodes||[]).find(n=>n.id===record.id&&!n.referenceOnly);
+   const merged=graph.nodes.find(n=>n.id===record.id);
+   assert(original&&merged,"Falta el perfil original de "+record.id);
+   assert.equal(merged.source,original.source,"Conservar la procedencia de "+record.id);
+  }
+  const personNode=graph.nodes.find(node=>node.name==="Napoleón Bonaparte");
+  assert.deepEqual(Array.from(personNode.podcastNotes.filter(n=>n.episodeId===raw[0].metadata.id),n=>n.timeSec),[3718,3735]);
+  assert(personNode.podcastNotes.some(n=>n.episodeId.includes("f50-")),"Conservar las referencias previas a Napoleón");
+  assert.deepEqual(map.entries.find(item=>item.id==="f04-edge-comparacion-napoleon").range,[1744,1749]);
+  const bayonne=map.entries.find(item=>item.id==="f04-edge-bayona");
+  assert.deepEqual(bayonne.range,[1752,1758]);
+  assert.match(bayonne.documentEvidence.url,/cultura\.gob\.es/);
+  assert.match(bayonne.detail,/Carlos IV/);
+  assert.match(txt.captions[1755].text,/Fernando VI,/);
+  assert.equal(map.entries.filter(item=>item.type==="entidad"&&item.title==="Fernando VI").length,0);
  }
  for(const item of map.entries){
   if(!item.range){assert.equal(item.index,null);continue;}
