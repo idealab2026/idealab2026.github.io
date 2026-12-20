@@ -157,6 +157,7 @@ async function renderFullF01(transcript){
   sections.push({context,link,cards});
  }
  applyFilter("todas",filter.querySelector("button"));
+ document.getElementById(location.hash.slice(1))?.scrollIntoView();
 
  function applyFilter(type,button){
   for(const other of filter.querySelectorAll("button"))other.setAttribute("aria-pressed",String(other===button));
