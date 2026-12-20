@@ -1,4 +1,4 @@
-/* IDEA LAB · F04: contexto histórico independiente y revisión textual parcial; audio pendiente. */
+/* IDEA LAB · F04: contexto histórico independiente y revisión textual y concordancia de nombres; audio pendiente. */
 window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
   "metadata": {
     "id": "canal-coronel-margarita-torres-lerma-2024-04-04",
@@ -60,6 +60,33 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
       "topic3d": "historia",
       "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:23:29 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 5009,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=5009s",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=5009s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La despedida identifica al presentador por su nombre y apellido.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2346,
+            "endSegmentExclusive": 2347,
+            "timecode": "01:23:29",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2346,
+                "Pedro Baños"
+              ]
+            ]
+          }
+        },
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · capítulo 0:00:00; no es una cita literal",
@@ -144,6 +171,728 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:09:24 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 564,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=564s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El presentador adelanta el nombre del siguiente protagonista.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 267,
+            "endSegmentExclusive": 268,
+            "timecode": "00:09:24",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                267,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:10:55 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 655,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=655s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La pregunta da paso al bloque sobre Antonio Pérez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 311,
+            "endSegmentExclusive": 312,
+            "timecode": "00:10:55",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                311,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:11:20 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 680,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=680s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La historiadora introduce el debate sobre sus orígenes.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 322,
+            "endSegmentExclusive": 323,
+            "timecode": "00:11:20",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                322,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:11:40 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 700,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=700s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La alusión aparece al presentar dos versiones sobre la princesa de Éboli.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 331,
+            "endSegmentExclusive": 332,
+            "timecode": "00:11:40",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                331,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:12:33 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 753,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=753s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La invitada ofrece su interpretación del carácter de Pérez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 356,
+            "endSegmentExclusive": 357,
+            "timecode": "00:12:33",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                356,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:12:55 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 775,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=775s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La historiadora comenta la cercanía de Pérez a la princesa.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 368,
+            "endSegmentExclusive": 370,
+            "timecode": "00:12:55",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                368,
+                "Antonio"
+              ],
+              [
+                369,
+                "Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:13:51 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 831,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=831s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El nombre aparece al explicar la sucesión del príncipe de Éboli.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 396,
+            "endSegmentExclusive": 397,
+            "timecode": "00:13:51",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                396,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:14:51 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 891,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=891s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La conversación pasa al uso que habría hecho de su cargo.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 426,
+            "endSegmentExclusive": 427,
+            "timecode": "00:14:51",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                426,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:17:28 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1048,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1048s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El nombre aparece junto al de don Juan de Austria.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 500,
+            "endSegmentExclusive": 502,
+            "timecode": "00:17:28",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                500,
+                "Antonio"
+              ],
+              [
+                501,
+                "Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:17:42 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1062,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1062s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se le atribuye una versión de los hechos comunicada al rey.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 506,
+            "endSegmentExclusive": 507,
+            "timecode": "00:17:42",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                506,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:19:20 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1160,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1160s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La invitada reconstruye unas palabras de Pérez al rey.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 552,
+            "endSegmentExclusive": 553,
+            "timecode": "00:19:20",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                552,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:20:26 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1226,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1226s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El nombre se menciona al describir la enemistad con don Juan.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 582,
+            "endSegmentExclusive": 583,
+            "timecode": "00:20:26",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                582,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:21:38 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1298,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1298s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El pasaje trata la orden de detener a Pérez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 615,
+            "endSegmentExclusive": 616,
+            "timecode": "00:21:38",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                615,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:21:45 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1305,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1305s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se describe una representación pictórica de la detención.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 619,
+            "endSegmentExclusive": 621,
+            "timecode": "00:21:45",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                619,
+                "Antonio"
+              ],
+              [
+                620,
+                "Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:21:51 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1311,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1311s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La detención de Pérez se menciona junto a la de la princesa.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 621,
+            "endSegmentExclusive": 622,
+            "timecode": "00:21:51",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                621,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:22:42 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1362,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1362s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El diálogo vuelve al origen familiar de Pérez y al fuero de Aragón.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 646,
+            "endSegmentExclusive": 647,
+            "timecode": "00:22:42",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                646,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:23:48 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1428,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1428s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La invitada da a la revuelta el nombre de Pérez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 676,
+            "endSegmentExclusive": 678,
+            "timecode": "00:23:48",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                676,
+                "Antonio"
+              ],
+              [
+                677,
+                "Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:25:03 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1503,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1503s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La conversación sitúa a Pérez en Francia.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 714,
+            "endSegmentExclusive": 715,
+            "timecode": "00:25:03",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                714,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:26:36 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1596,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1596s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se menciona como conjetura su presencia en uno de los navíos.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 758,
+            "endSegmentExclusive": 759,
+            "timecode": "00:26:36",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                758,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:26:50 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1610,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1610s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se compara a Pérez con otros personajes del episodio.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 764,
+            "endSegmentExclusive": 765,
+            "timecode": "00:26:50",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                764,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:27:11 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1631,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1631s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La obra se identifica por el nombre del autor.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 773,
+            "endSegmentExclusive": 774,
+            "timecode": "00:27:11",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                773,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:27:18 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1638,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1638s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se vuelve a nombrar al autor al valorar el impacto de las Relaciones.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 776,
+            "endSegmentExclusive": 778,
+            "timecode": "00:27:18",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                776,
+                "Antonio"
+              ],
+              [
+                777,
+                "Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:27:37 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1657,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1657s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se cierra con su nombre la valoración de los escritos.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 785,
+            "endSegmentExclusive": 786,
+            "timecode": "00:27:37",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                785,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:28:07 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1687,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1687s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El presentador valora el efecto posterior de sus actuaciones.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 800,
+            "endSegmentExclusive": 801,
+            "timecode": "00:28:07",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                800,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:29:18 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1758,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1758s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La invitada ofrece una valoración final de Pérez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 835,
+            "endSegmentExclusive": 836,
+            "timecode": "00:29:18",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                835,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:47:38 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2858,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2858s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "En el bloque sobre Lerma se retoma a Pérez como ejemplo de red clientelar.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1343,
+            "endSegmentExclusive": 1344,
+            "timecode": "00:47:38",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1343,
+                "Antonio Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · capítulo 0:09:26; no es una cita literal",
           "publishedAt": "2024-04-04",
           "timeSec": 566,
@@ -219,6 +968,91 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:16:42 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1002,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1002s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El nombre del rey y el ordinal están en líneas consecutivas.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 479,
+            "endSegmentExclusive": 481,
+            "timecode": "00:16:42",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                479,
+                "Felipe"
+              ],
+              [
+                480,
+                "II"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:19:36 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1176,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1176s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Nueva mención del rey en la comparación con su hermano.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 559,
+            "endSegmentExclusive": 560,
+            "timecode": "00:19:36",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                559,
+                "Felipe II"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:23:27 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1407,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1407s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se nombra al rey al explicar el conflicto en torno a Pérez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 666,
+            "endSegmentExclusive": 667,
+            "timecode": "00:23:27",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                666,
+                "Felipe II"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · capítulo 0:09:26; no es una cita literal",
           "publishedAt": "2024-04-04",
           "timeSec": 566,
@@ -238,6 +1072,45 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/106908",
       "topic3d": "politica",
       "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:23:40 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1420,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/106908",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1420s",
+          "status": "identificacion_contextual",
+          "text": "La descripción de la revuelta aragonesa en torno a Antonio Pérez permite reconocer las alteraciones de Aragón. La fecha procede del contexto documental.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 672,
+            "endSegmentExclusive": 678,
+            "timecode": "00:23:40",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                672,
+                "Aragón"
+              ],
+              [
+                675,
+                "revuelta"
+              ],
+              [
+                676,
+                "Antonio"
+              ],
+              [
+                677,
+                "Pérez"
+              ]
+            ]
+          }
+        },
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · capítulo 0:09:26; no es una cita literal",
@@ -366,6 +1239,37 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:48:54 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2934,
+          "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/exposiciones-actividades/exposiciones-virtuales/palacio-real.html",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2934s",
+          "status": "identificacion_contextual",
+          "text": "La relación con Margarita de Austria y el contexto de Lerma sitúan la mención en el reinado de Felipe III. El ordinal sale deformado en los subtítulos.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1377,
+            "endSegmentExclusive": 1379,
+            "timecode": "00:48:54",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1377,
+                "la reina"
+              ],
+              [
+                1378,
+                "Margarita, la esposa de Felipe Io"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · capítulo 0:42:37; no es una cita literal",
           "publishedAt": "2024-04-04",
           "timeSec": 2557,
@@ -487,6 +1391,68 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:03:10 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3790,
+          "source": "https://doi.org/10.55509/ayer/1099",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3790s",
+          "status": "identificacion_contextual",
+          "text": "El nombre del militar se reparte entre dos líneas.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1783,
+            "endSegmentExclusive": 1785,
+            "timecode": "01:03:10",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1783,
+                "Agustín"
+              ],
+              [
+                1784,
+                "Fernando Muñoz"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:06:13 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3973,
+          "source": "https://doi.org/10.55509/ayer/1099",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3973s",
+          "status": "identificacion_contextual",
+          "text": "El nombre vuelve a aparecer completo al hablar de su actividad empresarial.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1867,
+            "endSegmentExclusive": 1869,
+            "timecode": "01:06:13",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1867,
+                "Agustín Fernando"
+              ],
+              [
+                1868,
+                "Muñoz"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · capítulo 1:01:14; no es una cita literal",
           "publishedAt": "2024-04-04",
           "timeSec": 3674,
@@ -586,6 +1552,99 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:13:36 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4416,
+          "source": "https://www.congreso.es/es/cem/vidparl1933",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4416s",
+          "status": "identificacion_contextual",
+          "text": "La entrevista explica la formación de la palabra estraperlo. La documentación parlamentaria permite identificar al primer socio.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2074,
+            "endSegmentExclusive": 2076,
+            "timecode": "01:13:36",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2074,
+                "Straus"
+              ],
+              [
+                2075,
+                "Perlovic"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:15:44 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4544,
+          "source": "https://www.congreso.es/es/cem/vidparl1933",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4544s",
+          "status": "identificacion_contextual",
+          "text": "El diálogo atribuye una versión del reparto a Strauss. Falta acreditar que esos pagos se produjeran.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2132,
+            "endSegmentExclusive": 2135,
+            "timecode": "01:15:44",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2132,
+                "Straus"
+              ],
+              [
+                2134,
+                "ruleta"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:17:12 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4632,
+          "source": "https://www.congreso.es/es/cem/vidparl1933",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4632s",
+          "status": "identificacion_contextual",
+          "text": "Se atribuye a Strauss el envío de una carta. La conversación reconstruye su contenido.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2171,
+            "endSegmentExclusive": 2174,
+            "timecode": "01:17:12",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2171,
+                "Straus"
+              ],
+              [
+                2173,
+                "carta"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · capítulo 1:11:14; no es una cita literal",
           "publishedAt": "2024-04-04",
           "timeSec": 4274,
@@ -683,6 +1742,172 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49569/imprimir",
       "topic3d": "historia",
       "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:05:21 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 321,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49569/imprimir",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=321s",
+          "status": "identificacion_contextual",
+          "text": "Tras el nombre propio, el sobrenombre se repite entre dos líneas.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 155,
+            "endSegmentExclusive": 157,
+            "timecode": "00:05:21",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                155,
+                "El gran"
+              ],
+              [
+                156,
+                "capitán"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:07:22 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 442,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49569/imprimir",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=442s",
+          "status": "identificacion_contextual",
+          "text": "Se introduce la respuesta atribuida al Gran Capitán.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 211,
+            "endSegmentExclusive": 212,
+            "timecode": "00:07:22",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                211,
+                "gran capitán"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:08:34 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 514,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49569/imprimir",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=514s",
+          "status": "identificacion_contextual",
+          "text": "El diálogo contrapone su conducta a la de otros personajes del episodio.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 244,
+            "endSegmentExclusive": 245,
+            "timecode": "00:08:34",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                244,
+                "gran capitán"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:16:21 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 981,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49569/imprimir",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=981s",
+          "status": "identificacion_contextual",
+          "text": "Se vuelve al ejemplo del Gran Capitán al hablar de don Juan de Austria.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 468,
+            "endSegmentExclusive": 469,
+            "timecode": "00:16:21",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                468,
+                "gran capitán"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:17:08 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1028,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49569/imprimir",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1028s",
+          "status": "identificacion_contextual",
+          "text": "El diálogo compara las intenciones atribuidas al Gran Capitán y a don Juan.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 491,
+            "endSegmentExclusive": 492,
+            "timecode": "00:17:08",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                491,
+                "gran capitán"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:01:42 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3702,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49569/imprimir",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3702s",
+          "status": "identificacion_contextual",
+          "text": "La comparación contrapone al Gran Capitán con el militar del siguiente relato.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1741,
+            "endSegmentExclusive": 1742,
+            "timecode": "01:01:42",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1741,
+                "gran capitán"
+              ]
+            ]
+          }
+        },
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
@@ -1000,6 +2225,37 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:48:54 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2934,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46052",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2934s",
+          "status": "identificacion_contextual",
+          "text": "La entrevista la identifica como reina y esposa de Felipe. La referencia histórica precisa quién fue Margarita de Austria.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1377,
+            "endSegmentExclusive": 1379,
+            "timecode": "00:48:54",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1377,
+                "la reina"
+              ],
+              [
+                1378,
+                "Margarita, la esposa de Felipe Io"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
           "publishedAt": "2024-04-04",
           "timeSec": null,
@@ -1030,6 +2286,41 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:46:16 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2776,
+          "source": "https://pares.mcu.es/ParesBusquedas20/catalogo/autoridad/46013",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2776s",
+          "status": "identificacion_contextual",
+          "text": "Los dos sobrenombres y el siglo aclaran el ordinal que el subtítulo deforma.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1304,
+            "endSegmentExclusive": 1307,
+            "timecode": "00:46:16",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1304,
+                "rey Pedro Io"
+              ],
+              [
+                1305,
+                "el justiciero o el cruel"
+              ],
+              [
+                1306,
+                "siglo XIV"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
           "publishedAt": "2024-04-04",
           "timeSec": null,
@@ -1049,6 +2340,37 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "source": "https://www.scielo.org.mx/scielo.php?pid=S2448-65582016000200429&script=sci_arttext",
       "topic3d": "historia",
       "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:47:05 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2825,
+          "source": "https://www.scielo.org.mx/scielo.php?pid=S2448-65582016000200429&script=sci_arttext",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2825s",
+          "status": "identificacion_contextual",
+          "text": "El título se reparte entre líneas. La referencia histórica precisa el nombre completo del valido.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1326,
+            "endSegmentExclusive": 1328,
+            "timecode": "00:47:05",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1326,
+                "Duque de"
+              ],
+              [
+                1327,
+                "Olivares"
+              ]
+            ]
+          }
+        },
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
@@ -1165,6 +2487,37 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:58:46 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3526,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3526s",
+          "status": "identificacion_contextual",
+          "text": "La entrevista solo dice «el Papa». La documentación del nombramiento de Lerma identifica al pontífice como Pablo V.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1655,
+            "endSegmentExclusive": 1657,
+            "timecode": "00:58:46",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1655,
+                "el Papa le otorga el capelo"
+              ],
+              [
+                1656,
+                "cardenalicio"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
           "publishedAt": "2024-04-04",
           "timeSec": null,
@@ -1184,6 +2537,37 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3942159",
       "topic3d": "historia",
       "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:58:46 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3526,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3942159",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3526s",
+          "status": "identificacion_contextual",
+          "text": "La descripción del capelo corresponde al nombramiento del duque de Lerma. La fecha procede del documento histórico.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1655,
+            "endSegmentExclusive": 1657,
+            "timecode": "00:58:46",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1655,
+                "el Papa le otorga el capelo"
+              ],
+              [
+                1656,
+                "cardenalicio"
+              ]
+            ]
+          }
+        },
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
@@ -1228,6 +2612,45 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:02:05 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3725,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46890",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3725s",
+          "status": "identificacion_contextual",
+          "text": "El subtítulo dice «Fernando VI». La ficha de PARES identifica a Fernando VII como marido de María Cristina de Borbón-Dos Sicilias. Falta cotejar el audio.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1752,
+            "endSegmentExclusive": 1756,
+            "timecode": "01:02:05",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1752,
+                "María Cristina de Borbón"
+              ],
+              [
+                1753,
+                "Sicilias"
+              ],
+              [
+                1754,
+                "viuda"
+              ],
+              [
+                1755,
+                "Fernando VI"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
           "publishedAt": "2024-04-04",
           "timeSec": null,
@@ -1247,6 +2670,60 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46344",
       "topic3d": "historia",
       "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:03:35 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3815,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46344",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3815s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se nombra a Isabel II al explicar la regencia de su madre.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1795,
+            "endSegmentExclusive": 1796,
+            "timecode": "01:03:35",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1795,
+                "Isabel II"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:10:49 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4249,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46344",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4249s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El episodio vuelve a mencionar a la reina al hablar de su caída.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1995,
+            "endSegmentExclusive": 1996,
+            "timecode": "01:10:49",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1995,
+                "Isabel II"
+              ]
+            ]
+          }
+        },
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
@@ -1298,6 +2775,68 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
       "topic3d": "historia",
       "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:05:43 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3943,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3943s",
+          "status": "identificacion_contextual",
+          "text": "La conversación introduce el nombre de la partida.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1854,
+            "endSegmentExclusive": 1855,
+            "timecode": "01:05:43",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1854,
+                "bolsillo secreto"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:09:36 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4176,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4176s",
+          "status": "identificacion_contextual",
+          "text": "La expresión vuelve a emplearse para designar los fondos de la reina.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1961,
+            "endSegmentExclusive": 1964,
+            "timecode": "01:09:36",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1961,
+                "Reina María Cristina"
+              ],
+              [
+                1962,
+                "fondos reservados"
+              ],
+              [
+                1963,
+                "bolsillo secreto"
+              ]
+            ]
+          }
+        },
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
@@ -1486,6 +3025,33 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:09:34 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4174,
+          "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4174s",
+          "status": "identificacion_contextual",
+          "text": "El apellido de Prim figura en la enumeración de adversarios de los Borbones.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1960,
+            "endSegmentExclusive": 1961,
+            "timecode": "01:09:34",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1960,
+                "PRIM"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
           "publishedAt": "2024-04-04",
           "timeSec": null,
@@ -1514,6 +3080,41 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
       "topic3d": "historia",
       "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:08:54 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4134,
+          "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4134s",
+          "status": "identificacion_contextual",
+          "text": "La referencia a la casa de Saboya tras la revolución de 1868 permite identificar a Amadeo I. El subtítulo escribe «Mao de Saboya».",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1941,
+            "endSegmentExclusive": 1944,
+            "timecode": "01:08:54",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1941,
+                "la gloriosa"
+              ],
+              [
+                1942,
+                "1868"
+              ],
+              [
+                1943,
+                "Mao de Saboya"
+              ]
+            ]
+          }
+        },
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
@@ -1558,6 +3159,37 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:13:36 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4416,
+          "source": "https://www.congreso.es/es/cem/vidparl1933",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4416s",
+          "status": "identificacion_contextual",
+          "text": "La segunda parte del acrónimo identifica al socio de Strauss. La documentación parlamentaria permite contrastar la grafía del apellido.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2074,
+            "endSegmentExclusive": 2076,
+            "timecode": "01:13:36",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2074,
+                "Straus"
+              ],
+              [
+                2075,
+                "Perlovic"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
           "publishedAt": "2024-04-04",
           "timeSec": null,
@@ -1579,6 +3211,37 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:16:25 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4585,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4585s",
+          "status": "identificacion_contextual",
+          "text": "La invitada da el nombre de pila y el parentesco. El dictamen del Congreso aporta el apellido.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2149,
+            "endSegmentExclusive": 2151,
+            "timecode": "01:16:25",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2149,
+                "Aurelio"
+              ],
+              [
+                2150,
+                "sobrino"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
           "publishedAt": "2024-04-04",
           "timeSec": null,
@@ -1598,6 +3261,37 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
       "topic3d": "historia",
       "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:16:20 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4580,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4580s",
+          "status": "identificacion_contextual",
+          "text": "La transcripción divide el nombre y deforma el apellido. El dictamen parlamentario permite identificarlo. La mención del porcentaje requiere corroboración.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2147,
+            "endSegmentExclusive": 2149,
+            "timecode": "01:16:20",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2147,
+                "Joan"
+              ],
+              [
+                2148,
+                "Pichiipon"
+              ]
+            ]
+          }
+        },
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
@@ -1852,6 +3546,33 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:17:02 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4622,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4622s",
+          "status": "identificacion_contextual",
+          "text": "Mención del establecimiento al narrar el cierre del juego.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2166,
+            "endSegmentExclusive": 2167,
+            "timecode": "01:17:02",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2166,
+                "casino de San Sebastián"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
           "publishedAt": "2024-04-04",
           "timeSec": null,
@@ -1881,6 +3602,1456 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "text": "ASR 01:12:36–01:23:33: El dictamen acredita que se practicó el juego durante algunos días en Formentor, con publicidad recogida en periódicos. No implica responsabilidad penal de todos los trabajadores o propietarios. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
+    },
+    {
+      "id": "libro-conde-montecristo-maquiavelo",
+      "name": "Nicolás Maquiavelo",
+      "kind": "Persona",
+      "subtitle": "Autor citado al hablar del poder",
+      "note": "El presentador alude a su lectura de Maquiavelo al explicar por qué un dirigente puede acabar apartando a quienes le ayudaron a ascender. La editorial identifica la obra de Pedro Baños.",
+      "photo": "",
+      "source": "https://rosameron.com/obra/el-poder/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:10:11 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 611,
+          "source": "https://rosameron.com/obra/el-poder/",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=611s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El presentador recuerda el libro en el que hablaba de Maquiavelo. El subtítulo escribe «Maquiabelo».",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 290,
+            "endSegmentExclusive": 292,
+            "timecode": "00:10:11",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                291,
+                "Maquiabelo"
+              ]
+            ]
+          }
+        }
+      ],
+      "referenceOnly": true
+    },
+    {
+      "id": "f04-gonzalo-perez",
+      "name": "Gonzalo Pérez",
+      "kind": "Persona",
+      "subtitle": "Secretario y traductor de la Odisea",
+      "note": "La entrevista presenta a Gonzalo Pérez como padre reconocido de Antonio Pérez y traductor de Homero. La historia de la traducción documenta su versión castellana de la Odisea.",
+      "photo": "",
+      "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:11:47 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 707,
+          "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=707s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El relato identifica a Gonzalo Pérez como padre reconocido del secretario.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 335,
+            "endSegmentExclusive": 338,
+            "timecode": "00:11:47",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                336,
+                "Gonzalo Pérez"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:22:42 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1362,
+          "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1362s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Al tratar los fueros de Aragón, la conversación vuelve a la filiación alegada por Antonio Pérez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 646,
+            "endSegmentExclusive": 654,
+            "timecode": "00:22:42",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                646,
+                "Antonio Pérez"
+              ],
+              [
+                650,
+                "Gonzalo Pérez y Gonzalo Pérez"
+              ],
+              [
+                651,
+                "aragonés"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "libro-conde-montecristo-homero",
+      "name": "Homero",
+      "kind": "Persona",
+      "subtitle": "Poeta al que se atribuye la Odisea",
+      "note": "La conversación cita a Homero para ilustrar la formación de Gonzalo Pérez. El nexo entre ambos es la traducción castellana de la Odisea.",
+      "photo": "",
+      "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:12:04 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 724,
+          "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=724s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El nombre de Homero aparece junto al título de la obra traducida.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 343,
+            "endSegmentExclusive": 344,
+            "timecode": "00:12:04",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                343,
+                "Homero"
+              ]
+            ]
+          }
+        }
+      ],
+      "referenceOnly": true
+    },
+    {
+      "id": "libro-conde-montecristo-odisea",
+      "name": "Odisea (obra atribuida a Homero)",
+      "kind": "Obra",
+      "subtitle": "Poema épico griego",
+      "note": "En el relato sobre el entorno familiar de Antonio Pérez, la traducción de este poema ilustra los conocimientos de griego de Gonzalo Pérez.",
+      "photo": "",
+      "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:12:02 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 722,
+          "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=722s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se identifica la obra a la que se refiere la traducción al castellano.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 342,
+            "endSegmentExclusive": 345,
+            "timecode": "00:12:02",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                343,
+                "odisea de Homero"
+              ],
+              [
+                344,
+                "español"
+              ]
+            ]
+          }
+        }
+      ],
+      "referenceOnly": true
+    },
+    {
+      "id": "f04-ruy-gomez-silva",
+      "name": "Ruy Gómez de Silva",
+      "kind": "Persona",
+      "subtitle": "Príncipe de Éboli",
+      "note": "Príncipe de Éboli y figura de la corte de Felipe II. El relato plantea una hipótesis de paternidad sobre Antonio Pérez. La documentación citada permite identificar al príncipe y su título.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47187",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:13:08 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 788,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47187",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=788s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El nombre y el título permiten identificar al príncipe de Éboli pese a los errores de los subtítulos.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 374,
+            "endSegmentExclusive": 376,
+            "timecode": "00:13:08",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                374,
+                "Ruis Gómez de Silva"
+              ],
+              [
+                375,
+                "príncipe de Evelyi"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:13:46 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 826,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47187",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=826s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La conversación vuelve al príncipe de Éboli cuando aborda la sucesión al frente de su facción.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 394,
+            "endSegmentExclusive": 396,
+            "timecode": "00:13:46",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                395,
+                "príncipe de Éboli, en 1573"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f76-juan-austria",
+      "name": "Juan de Austria",
+      "kind": "Persona",
+      "subtitle": "Mando de la flota aliada en Lepanto",
+      "note": "Militar presentado en la entrevista por su papel en Lepanto. En la historia de Antonio Pérez, su secretario Juan de Escobedo ocupa un lugar central.",
+      "photo": "",
+      "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:16:29 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 989,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=989s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La conversación introduce a don Juan de Austria por su nombre.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 472,
+            "endSegmentExclusive": 473,
+            "timecode": "00:16:29",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                472,
+                "Don Juan de Austria"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:16:42 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1002,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1002s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "En la comparación con Felipe II se cita por su nombre a don Juan.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 479,
+            "endSegmentExclusive": 480,
+            "timecode": "00:16:42",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                479,
+                "don Juan de Austria"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:17:21 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1041,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1041s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La historiadora rechaza que don Juan intentara arrebatar el trono a su hermano.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 496,
+            "endSegmentExclusive": 497,
+            "timecode": "00:17:21",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                496,
+                "don Juan de Austria"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:17:30 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1050,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1050s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se retoma a don Juan de Austria al presentar a Escobedo.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 501,
+            "endSegmentExclusive": 502,
+            "timecode": "00:17:30",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                501,
+                "don Juan de Austria"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:18:47 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1127,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1127s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La invitada reconstruye un diálogo sobre el hermano del rey.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 537,
+            "endSegmentExclusive": 539,
+            "timecode": "00:18:47",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                537,
+                "Don Juan"
+              ],
+              [
+                538,
+                "de Austria"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:18:53 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1133,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1133s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Nueva alusión en el mismo diálogo reconstruido.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 540,
+            "endSegmentExclusive": 541,
+            "timecode": "00:18:53",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                540,
+                "Juan de Austria"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:19:04 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1144,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1144s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se alude al encuentro que la historiadora interpreta como un error.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 544,
+            "endSegmentExclusive": 545,
+            "timecode": "00:19:04",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                544,
+                "don Juan de Austria"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:19:28 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1168,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1168s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El nombre aparece en las palabras que se atribuyen a Antonio Pérez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 555,
+            "endSegmentExclusive": 556,
+            "timecode": "00:19:28",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                555,
+                "don Juan de Austria"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:20:16 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1216,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1216s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El nombre de don Juan de Austria continúa en la línea siguiente.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 577,
+            "endSegmentExclusive": 579,
+            "timecode": "00:20:16",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                577,
+                "Don"
+              ],
+              [
+                578,
+                "Juan de Austria"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:21:01 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1261,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1261s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se le nombra al hablar de las denuncias de varios nobles.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 598,
+            "endSegmentExclusive": 599,
+            "timecode": "00:21:01",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                598,
+                "don Juan de Austria"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:21:15 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1275,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1275s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El relato alude a unas cartas atribuidas a don Juan.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 604,
+            "endSegmentExclusive": 606,
+            "timecode": "00:21:15",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                604,
+                "don Juan"
+              ],
+              [
+                605,
+                "de Austria"
+              ]
+            ]
+          }
+        }
+      ],
+      "referenceOnly": true
+    },
+    {
+      "id": "f41-lepanto",
+      "name": "Batalla de Lepanto",
+      "kind": "Acontecimiento",
+      "subtitle": "Combate naval de 1571",
+      "note": "La conversación sitúa a don Juan de Austria en la batalla naval de Lepanto. La Armada documenta el mando y la fecha de la victoria de la coalición.",
+      "photo": "",
+      "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:16:29 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 989,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=989s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La referencia al vencedor y al lugar del combate ocupa dos líneas.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 472,
+            "endSegmentExclusive": 474,
+            "timecode": "00:16:29",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                472,
+                "vencedor de"
+              ],
+              [
+                473,
+                "Lepanto"
+              ]
+            ]
+          }
+        }
+      ],
+      "referenceOnly": true
+    },
+    {
+      "id": "f04-juan-escobedo",
+      "name": "Juan de Escobedo",
+      "kind": "Persona",
+      "subtitle": "Secretario de don Juan de Austria",
+      "note": "El episodio presenta a Escobedo como secretario de don Juan de Austria y relata su muerte. La identificación del secretario se sostiene al margen de los diálogos reconstruidos en la entrevista.",
+      "photo": "",
+      "source": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/abrir_pdf.php?id=ANU-I-1991-10014100200",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:17:30 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1050,
+          "source": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/abrir_pdf.php?id=ANU-I-1991-10014100200",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1050s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El cargo permite identificar a Escobedo en relación con don Juan de Austria.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 501,
+            "endSegmentExclusive": 503,
+            "timecode": "00:17:30",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                501,
+                "don Juan de Austria"
+              ],
+              [
+                502,
+                "su secretario de Escobedo"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:18:42 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1122,
+          "source": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/abrir_pdf.php?id=ANU-I-1991-10014100200",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1122s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Apellido del secretario en el diálogo reconstruido por la invitada.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 535,
+            "endSegmentExclusive": 536,
+            "timecode": "00:18:42",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                535,
+                "Escobedo"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:18:55 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1135,
+          "source": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/abrir_pdf.php?id=ANU-I-1991-10014100200",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1135s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Segunda mención al secretario al hablar del hermano del rey.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 541,
+            "endSegmentExclusive": 542,
+            "timecode": "00:18:55",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                541,
+                "Escobedo"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:19:25 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1165,
+          "source": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/abrir_pdf.php?id=ANU-I-1991-10014100200",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1165s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El apellido se repite en otra intervención atribuida a Antonio Pérez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 554,
+            "endSegmentExclusive": 555,
+            "timecode": "00:19:25",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                554,
+                "Escobedo"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:20:00 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1200,
+          "source": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/abrir_pdf.php?id=ANU-I-1991-10014100200",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1200s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El subtítulo escribe el nombre y el apellido sin la preposición «de».",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 570,
+            "endSegmentExclusive": 571,
+            "timecode": "00:20:00",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                570,
+                "Juan Escobedo"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:35:19 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2119,
+          "source": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/abrir_pdf.php?id=ANU-I-1991-10014100200",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2119s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El caso de Escobedo se recupera como comparación en el relato de Villamizar.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 994,
+            "endSegmentExclusive": 996,
+            "timecode": "00:35:19",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                994,
+                "Juan"
+              ],
+              [
+                995,
+                "Escobedo"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-capitan-obregon",
+      "name": "Capitán Obregón (León)",
+      "kind": "Persona",
+      "subtitle": "Mención por cargo y apellido",
+      "note": "La entrevista incluye a un capitán de apellido Obregón en una enumeración de figuras del regimiento leonés. Su nombre de pila y su identidad civil quedan por documentar.",
+      "photo": "",
+      "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "topic3d": "pendiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:32:25 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1945,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1945s",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1945s",
+          "status": "identidad_parcial",
+          "text": "Se identifica el cargo y el apellido en la enumeración de regidores.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 920,
+            "endSegmentExclusive": 921,
+            "timecode": "00:32:25",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                920,
+                "Capitán Obregón"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-capitan-alvarez",
+      "name": "Capitán Álvarez (León)",
+      "kind": "Persona",
+      "subtitle": "Mención por cargo y apellido",
+      "note": "En el pasaje dedicado al concejo de León se cita a un capitán de apellido Álvarez. La transcripción permite registrar esta mención con la identidad aún por precisar.",
+      "photo": "",
+      "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "topic3d": "pendiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:32:25 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1945,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1945s",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1945s",
+          "status": "identidad_parcial",
+          "text": "El subtítulo nombra al capitán Álvarez a continuación de Obregón.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 920,
+            "endSegmentExclusive": 921,
+            "timecode": "00:32:25",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                920,
+                "Capitán Álvarez"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-gabriel-guzman",
+      "name": "Gabriel de Guzmán",
+      "kind": "Persona",
+      "subtitle": "Nombre citado en el relato de León",
+      "note": "El episodio asocia este nombre con el señorío de Toral de los Guzmanes. El estudio enlazado documenta el contexto de la muerte de Villamizar. La identificación individual y el papel atribuido quedan pendientes de contraste.",
+      "photo": "",
+      "source": "https://revistas.usal.es/uno/index.php/Studia_Historica/article/download/shhmo201941271101/21520/74321#page=12",
+      "topic3d": "pendiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:34:40 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2080,
+          "source": "https://revistas.usal.es/uno/index.php/Studia_Historica/article/download/shhmo201941271101/21520/74321#page=12",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2080s",
+          "status": "identidad_por_contrastar",
+          "text": "El relato introduce al personaje por el señorío y por su nombre.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 975,
+            "endSegmentExclusive": 977,
+            "timecode": "00:34:40",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                975,
+                "señor de Toral de"
+              ],
+              [
+                976,
+                "los Guzmanes"
+              ],
+              [
+                976,
+                "Gabriel de Guzmán"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f50-julio-cesar",
+      "name": "Julio César",
+      "kind": "Persona",
+      "subtitle": "Dirigente romano citado como comparación",
+      "note": "La entrevista recurre al asesinato de Julio César para ilustrar la acción conjunta de varios conspiradores en su reconstrucción de la muerte de Villamizar.",
+      "photo": "",
+      "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Roman_Art_A_Resource_for_Educators.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:35:28 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2128,
+          "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Roman_Art_A_Resource_for_Educators.pdf",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2128s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El asesinato de César sirve como analogía en el relato sobre León.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 999,
+            "endSegmentExclusive": 1000,
+            "timecode": "00:35:28",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                999,
+                "Julio César"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:35:58 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2158,
+          "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Roman_Art_A_Resource_for_Educators.pdf",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2158s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se recupera la comparación al hablar de los conspiradores.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1012,
+            "endSegmentExclusive": 1015,
+            "timecode": "00:35:58",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1013,
+                "caída de César"
+              ],
+              [
+                1014,
+                "conspiradores"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:39:55 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2395,
+          "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Roman_Art_A_Resource_for_Educators.pdf",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2395s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La alusión vuelve a aparecer al comentar el destino de los conspiradores.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1125,
+            "endSegmentExclusive": 1127,
+            "timecode": "00:39:55",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1125,
+                "Julio"
+              ],
+              [
+                1126,
+                "César"
+              ]
+            ]
+          }
+        }
+      ],
+      "referenceOnly": true
+    },
+    {
+      "id": "f04-diego-lorenzana",
+      "name": "Diego Rodríguez de Lorenzana",
+      "kind": "Persona",
+      "subtitle": "Nombre citado en el relato de León",
+      "note": "En el relato sobre Villamizar aparecen las formas Diego de Lorenzana y Diego Rodríguez de Lorenzana. La identificación y la autoría del escrito que se le atribuye requieren cotejo documental.",
+      "photo": "",
+      "source": "https://revistas.usal.es/uno/index.php/Studia_Historica/article/download/shhmo201941271101/21520/74321#page=12",
+      "topic3d": "pendiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:36:43 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2203,
+          "source": "https://revistas.usal.es/uno/index.php/Studia_Historica/article/download/shhmo201941271101/21520/74321#page=12",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2203s",
+          "status": "identidad_por_contrastar",
+          "text": "El relato introduce la forma abreviada del nombre.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1032,
+            "endSegmentExclusive": 1033,
+            "timecode": "00:36:43",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1032,
+                "Diego de Lorenzana"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:40:05 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2405,
+          "source": "https://revistas.usal.es/uno/index.php/Studia_Historica/article/download/shhmo201941271101/21520/74321#page=12",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2405s",
+          "status": "identidad_por_contrastar",
+          "text": "El pasaje aporta el nombre más extenso al aludir a un supuesto escrito.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1130,
+            "endSegmentExclusive": 1132,
+            "timecode": "00:40:05",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1130,
+                "Diego Rodríguez de"
+              ],
+              [
+                1131,
+                "Lorenzana"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f50-napoleon",
+      "name": "Napoleón Bonaparte",
+      "kind": "Persona",
+      "subtitle": "Militar y emperador francés · 1769–1821",
+      "note": "El episodio usa a Napoleón como término de comparación por la rapidez de un ascenso militar. Después vuelve a nombrarlo al tratar la crisis de la Corona española de 1808. Son dos referencias a la misma persona.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47184",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:01:58 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3718,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47184",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3718s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se cita el nombre completo al comparar la rapidez de un ascenso militar.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1748,
+            "endSegmentExclusive": 1749,
+            "timecode": "01:01:58",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1748,
+                "Napoleón Bonaparte"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:02:15 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3735,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47184",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3735s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La segunda mención se refiere al papel de Napoleón en la crisis de la Corona española.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1757,
+            "endSegmentExclusive": 1758,
+            "timecode": "01:02:15",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1757,
+                "Napoleón"
+              ]
+            ]
+          }
+        }
+      ],
+      "referenceOnly": true
+    },
+    {
+      "id": "f04-guerra-independencia",
+      "name": "Guerra de la Independencia española",
+      "kind": "Acontecimiento",
+      "subtitle": "Conflicto de 1808–1814",
+      "note": "El episodio evoca la lucha por la restitución de Fernando VII en el trono. La ficha de PARES sitúa su regreso a España al término de la guerra.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46890",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:02:21 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3741,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46890",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3741s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El nombre del conflicto se completa en la segunda línea.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1759,
+            "endSegmentExclusive": 1761,
+            "timecode": "01:02:21",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1759,
+                "Guerra de la"
+              ],
+              [
+                1760,
+                "Independencia"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-sanchez-toca",
+      "name": "General Sánchez de Toca",
+      "kind": "Persona",
+      "subtitle": "Militar mencionado por su apellido",
+      "note": "En el bloque sobre la familia de Fernando Muñoz, el presentador recuerda a un general que conoció. Falta precisar su nombre completo y documentar el parentesco al que se refiere.",
+      "photo": "",
+      "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "topic3d": "pendiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:05:10 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3910,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3910s",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3910s",
+          "status": "identidad_parcial",
+          "text": "La identificación se limita al grado militar y al apellido compuesto.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1838,
+            "endSegmentExclusive": 1839,
+            "timecode": "01:05:10",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1838,
+                "general Sánchez de Toca"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-narvaez",
+      "name": "Ramón María Narváez",
+      "kind": "Persona",
+      "subtitle": "General y dirigente moderado durante el reinado de Isabel II",
+      "note": "La referencia al general en el reinado de Isabel II permite proponer esta identificación. PARES documenta sus cargos. La imputación económica de la entrevista queda pendiente de verificación.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49605",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:09:46 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4186,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49605",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4186s",
+          "status": "identificacion_contextual",
+          "text": "La transcripción deja incompleto el apellido. El cargo y el periodo apuntan al general Narváez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1966,
+            "endSegmentExclusive": 1967,
+            "timecode": "01:09:46",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1966,
+                "general Narvae"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-companys",
+      "name": "Lluís Companys",
+      "kind": "Persona",
+      "subtitle": "Presidente de la Generalitat de Cataluña",
+      "note": "La referencia a la ruleta de Sitges permite identificar a Companys. La fuente de contraste documenta la negativa del gobierno catalán a autorizarla. La decisión individual que le atribuye la conversación requiere otro respaldo.",
+      "photo": "",
+      "source": "https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/lescandol-de-lestraperlo",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:16:04 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4564,
+          "source": "https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/lescandol-de-lestraperlo",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4564s",
+          "status": "identificacion_contextual",
+          "text": "La combinación de gobierno, Cataluña y el intento de instalar la ruleta en Sitges permite interpretar «Compines» como Companys.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2140,
+            "endSegmentExclusive": 2143,
+            "timecode": "01:16:04",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2140,
+                "gobierno de Compines"
+              ],
+              [
+                2141,
+                "ruleta en Cataluña"
+              ],
+              [
+                2142,
+                "Siches y Compines"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:18:26 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4706,
+          "source": "https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/lescandol-de-lestraperlo",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4706s",
+          "status": "identificacion_contextual",
+          "text": "La entrevista vuelve a aludir a la negativa del gobierno catalán.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2204,
+            "endSegmentExclusive": 2208,
+            "timecode": "01:18:26",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2205,
+                "Compines"
+              ],
+              [
+                2207,
+                "Compines"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cv26-carrillo",
+      "name": "Santiago Carrillo",
+      "kind": "Persona",
+      "subtitle": "Político citado en la valoración de Lerroux",
+      "note": "Se atribuye a Santiago Carrillo un juicio sobre Alejandro Lerroux. La ficha del Congreso identifica al político. La formulación atribuida queda pendiente de cotejo con la fuente original.",
+      "photo": "",
+      "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=344&idLegislatura=I&mostrarAgenda=false",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:20:22 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4822,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=344&idLegislatura=I&mostrarAgenda=false",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4822s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se introduce a Carrillo como autor de una valoración sobre Lerroux.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2258,
+            "endSegmentExclusive": 2259,
+            "timecode": "01:20:22",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2258,
+                "Santiago Carrillo"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:20:32 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4832,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=344&idLegislatura=I&mostrarAgenda=false",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4832s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La conversación repite la atribución. El nombre y el apellido aparecen en dos líneas.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2263,
+            "endSegmentExclusive": 2265,
+            "timecode": "01:20:32",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2263,
+                "Santiago"
+              ],
+              [
+                2264,
+                "Carrillo"
+              ]
+            ]
+          }
+        }
+      ],
+      "referenceOnly": true
     }
   ],
   "edges": [
@@ -3129,6 +6300,45 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "podcastNotes": [
         {
           "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:02:05 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3725,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46890",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3725s",
+          "status": "identificacion_contextual",
+          "text": "La condición de viuda vincula a María Cristina con el rey. La documentación aclara que fue Fernando VII.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1752,
+            "endSegmentExclusive": 1756,
+            "timecode": "01:02:05",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1752,
+                "María Cristina de Borbón"
+              ],
+              [
+                1753,
+                "Sicilias"
+              ],
+              [
+                1754,
+                "viuda"
+              ],
+              [
+                1755,
+                "Fernando VI"
+              ]
+            ]
+          }
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
           "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
           "publishedAt": "2024-04-04",
           "timeSec": null,
@@ -3905,6 +7115,882 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
           "status": "alegacion",
           "text": "ASR 01:12:36–01:23:33: El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-maquiavelo",
+      "a": "f04-pedro-banos",
+      "b": "libro-conde-montecristo-maquiavelo",
+      "type": "Lectura de Maquiavelo",
+      "confidence": "documentado",
+      "note": "Baños evoca el libro en que trató las ideas de Maquiavelo sobre el poder. El subtítulo escribe «Maquiabelo». La ficha editorial permite identificar al autor citado.",
+      "source": "https://rosameron.com/obra/el-poder/",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:10:11 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 611,
+          "source": "https://rosameron.com/obra/el-poder/",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=611s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El presentador recuerda un libro en el que hablaba de Maquiavelo.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 290,
+            "endSegmentExclusive": 292,
+            "timecode": "00:10:11",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                290,
+                "Yo ponía en el libro"
+              ],
+              [
+                291,
+                "hablaba de Maquiabelo"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-gonzalo-odisea",
+      "a": "f04-gonzalo-perez",
+      "b": "libro-conde-montecristo-odisea",
+      "type": "Traducción al castellano",
+      "confidence": "documentado",
+      "note": "En el relato sobre el padre de Antonio Pérez se menciona su traducción de la Odisea. La historia de la traducción en España documenta la versión castellana de Gonzalo Pérez.",
+      "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:11:47 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 707,
+          "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=707s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se atribuye al padre de Antonio Pérez la traducción castellana de la Odisea.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 335,
+            "endSegmentExclusive": 345,
+            "timecode": "00:11:47",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                336,
+                "Gonzalo Pérez"
+              ],
+              [
+                342,
+                "traducir"
+              ],
+              [
+                343,
+                "odisea de Homero a al castellano"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-homero-odisea",
+      "a": "f04-episodio",
+      "b": "libro-conde-montecristo-homero",
+      "type": "Mención de Homero al hablar de la Odisea",
+      "confidence": "documentado",
+      "note": "El episodio se refiere al poema por su título y por el nombre del autor al que tradicionalmente se atribuye.",
+      "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:12:04 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 724,
+          "source": "https://phte.upf.edu/hte/siglos-de-oro/garcia-sanchez/",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=724s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Homero aparece como autor del poema que tradujo Gonzalo Pérez.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 343,
+            "endSegmentExclusive": 344,
+            "timecode": "00:12:04",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                343,
+                "odisea de Homero"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-eboli-perez",
+      "a": "f04-ruy-gomez-silva",
+      "b": "f04-antonio-perez",
+      "type": "Ascenso en la facción del príncipe de Éboli",
+      "confidence": "documentado",
+      "note": "La historiadora sitúa el ascenso de Antonio Pérez al frente de la facción tras la muerte del príncipe de Éboli. Este vínculo recoge el relevo político. La hipótesis de paternidad queda sin confirmar.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:13:46 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 826,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=826s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se describe el ascenso de Pérez tras la muerte del príncipe de Éboli.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 394,
+            "endSegmentExclusive": 402,
+            "timecode": "00:13:46",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                395,
+                "príncipe de Éboli"
+              ],
+              [
+                396,
+                "Antonio Pérez"
+              ],
+              [
+                399,
+                "pasa a encabezar"
+              ],
+              [
+                400,
+                "facción"
+              ],
+              [
+                401,
+                "las palomas"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-lepanto",
+      "a": "f76-juan-austria",
+      "b": "f41-lepanto",
+      "type": "Mando de la flota de la Liga Santa",
+      "confidence": "documentado",
+      "note": "La conversación identifica a don Juan de Austria por la victoria de Lepanto. La Armada documenta el mando en la batalla naval de 1571.",
+      "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:16:29 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 989,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--02dia-de-las-fuerzas-armadas-2017--01historia-armada",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=989s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La invitada presenta a don Juan como vencedor de Lepanto.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 472,
+            "endSegmentExclusive": 474,
+            "timecode": "00:16:29",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                472,
+                "Don Juan de Austria, el vencedor de"
+              ],
+              [
+                473,
+                "Lepanto"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-escobedo",
+      "a": "f04-juan-escobedo",
+      "b": "f76-juan-austria",
+      "type": "Secretario de don Juan de Austria",
+      "confidence": "documentado",
+      "note": "La entrevista identifica al secretario por el apellido Escobedo. La referencia histórica completa el nombre de Juan de Escobedo.",
+      "source": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/abrir_pdf.php?id=ANU-I-1991-10014100200",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:17:30 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1050,
+          "source": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/abrir_pdf.php?id=ANU-I-1991-10014100200",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1050s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Escobedo aparece como secretario de don Juan de Austria.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 501,
+            "endSegmentExclusive": 503,
+            "timecode": "00:17:30",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                501,
+                "don Juan de Austria"
+              ],
+              [
+                502,
+                "su secretario de Escobedo"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-obregon",
+      "a": "f04-episodio",
+      "b": "f04-capitan-obregon",
+      "type": "Mención en el concejo de León",
+      "confidence": "documentado",
+      "note": "El nombre de Obregón se cita con el grado de capitán al hablar de las familias de León. El pasaje solo permite asegurar el grado y el apellido.",
+      "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:32:17 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1937,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1937s",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1937s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La enumeración de los capitanes de León empieza por Obregón.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 916,
+            "endSegmentExclusive": 921,
+            "timecode": "00:32:17",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                916,
+                "León"
+              ],
+              [
+                919,
+                "un par de capitanes"
+              ],
+              [
+                920,
+                "Capitán Obregón"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-alvarez",
+      "a": "f04-episodio",
+      "b": "f04-capitan-alvarez",
+      "type": "Mención en el concejo de León",
+      "confidence": "documentado",
+      "note": "La entrevista enumera a dos capitanes. El segundo aparece con el apellido Álvarez. La identidad completa sigue pendiente.",
+      "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:32:24 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 1944,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1944s",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=1944s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se cita a Álvarez junto a Obregón.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 919,
+            "endSegmentExclusive": 921,
+            "timecode": "00:32:24",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                919,
+                "un par de capitanes"
+              ],
+              [
+                920,
+                "Capitán Álvarez"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-guzman",
+      "a": "f04-episodio",
+      "b": "f04-gabriel-guzman",
+      "type": "Identificación propuesta del señor de Toral",
+      "confidence": "documentado",
+      "note": "En la reconstrucción de la vida municipal leonesa, la invitada asocia el nombre Gabriel de Guzmán con el señor de Toral. El estudio enlazado aporta contexto sobre el concejo. Queda por contrastar la identificación.",
+      "source": "https://revistas.usal.es/uno/index.php/Studia_Historica/article/download/shhmo201941271101/21520/74321#page=12",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:34:38 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2078,
+          "source": "https://revistas.usal.es/uno/index.php/Studia_Historica/article/download/shhmo201941271101/21520/74321#page=12",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2078s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El relato asocia a Gabriel de Guzmán con el señorío de Toral.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 974,
+            "endSegmentExclusive": 977,
+            "timecode": "00:34:38",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                974,
+                "concejales"
+              ],
+              [
+                975,
+                "señor de Toral de"
+              ],
+              [
+                976,
+                "los Guzmanes, por Gabriel de Guzmán"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-cesar",
+      "a": "f04-villamizar-epigrafe",
+      "b": "f50-julio-cesar",
+      "type": "Comparación entre dos muertes",
+      "confidence": "documentado",
+      "note": "La entrevista compara la muerte de Villamizar con la de César por la intervención de varios conspiradores. La comparación es un recurso narrativo y carece de valor probatorio sobre los autores.",
+      "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:35:58 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2158,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2158s",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2158s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La muerte de César sirve para ilustrar la de Villamizar.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1012,
+            "endSegmentExclusive": 1017,
+            "timecode": "00:35:58",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1013,
+                "caída de César"
+              ],
+              [
+                1014,
+                "conspiradores"
+              ],
+              [
+                1015,
+                "Villamizar"
+              ],
+              [
+                1016,
+                "cayó muerto"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-lorenzana",
+      "a": "f04-episodio",
+      "b": "f04-diego-lorenzana",
+      "type": "Relato atribuido a Lorenzana",
+      "confidence": "documentado",
+      "note": "La invitada atribuye a Diego Rodríguez de Lorenzana un relato escrito de los hechos. Queda por localizar el escrito y comprobar su autoría.",
+      "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 00:40:03 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 2403,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2403s",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=2403s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La invitada atribuye un relato escrito a Lorenzana.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1129,
+            "endSegmentExclusive": 1134,
+            "timecode": "00:40:03",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1130,
+                "Diego Rodríguez de"
+              ],
+              [
+                1131,
+                "Lorenzana nos cuenta de su puño y letra"
+              ],
+              [
+                1132,
+                "todo"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-comparacion-napoleon",
+      "a": "f04-episodio",
+      "b": "f50-napoleon",
+      "type": "Comparación con un ascenso militar",
+      "confidence": "documentado",
+      "note": "Al contar el paso de sargento a teniente general se menciona a Napoleón para exagerar la rapidez del ascenso. El ascenso narrado corresponde al militar del que hablan, identificado después como Agustín Fernando Muñoz.",
+      "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:01:49 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3709,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3709s",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3709s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El nombre de Napoleón sirve para poner de relieve la rapidez del ascenso de otro militar.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1744,
+            "endSegmentExclusive": 1749,
+            "timecode": "01:01:49",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1744,
+                "pasó de"
+              ],
+              [
+                1745,
+                "sargento a teniente general"
+              ],
+              [
+                1747,
+                "méritos de guerra"
+              ],
+              [
+                1748,
+                "Ni Napoleón Bonaparte"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-bayona",
+      "a": "f04-fernando-vii",
+      "b": "f50-napoleon",
+      "type": "Crisis de la Corona y abdicaciones de Bayona (1808)",
+      "confidence": "documentado",
+      "note": "El subtítulo dice «Fernando VI» y habla de «vender» la Corona. El matrimonio con María Cristina identifica a Fernando VII. El Ministerio de Cultura documenta las renuncias de Bayona de 1808. Fernando VII renunció en favor de Carlos IV y este cedió sus derechos a Napoleón.",
+      "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/centros/cida/4-difusion-cooperacion/4-1-guias-de-lectura/guerra-independencia/dias-5-6-de-mayo-1808.html",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "contraste_documental",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:02:05 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3725,
+          "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/centros/cida/4-difusion-cooperacion/4-1-guias-de-lectura/guerra-independencia/dias-5-6-de-mayo-1808.html",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3725s",
+          "status": "contraste_documental",
+          "text": "La entrevistada habla de una venta de la Corona a Napoleón. El documento de contraste aclara la sucesión de renuncias.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1752,
+            "endSegmentExclusive": 1758,
+            "timecode": "01:02:05",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1752,
+                "María Cristina de Borbón"
+              ],
+              [
+                1753,
+                "Sicilias"
+              ],
+              [
+                1754,
+                "viuda"
+              ],
+              [
+                1755,
+                "Fernando VI"
+              ],
+              [
+                1756,
+                "vender la corona española"
+              ],
+              [
+                1757,
+                "Napoleón"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-independencia",
+      "a": "f04-fernando-vii",
+      "b": "f04-guerra-independencia",
+      "type": "Restitución en el trono español",
+      "confidence": "documentado",
+      "note": "La entrevistada recuerda a quienes lucharon por devolver el trono al rey. La ficha de Fernando VII permite situar su regreso al término de la guerra y aclarar el ordinal del subtítulo.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46890",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:02:12 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3732,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46890",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3732s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El diálogo vincula la guerra con la restitución del rey.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1755,
+            "endSegmentExclusive": 1762,
+            "timecode": "01:02:12",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1755,
+                "Fernando VI"
+              ],
+              [
+                1759,
+                "Guerra de la"
+              ],
+              [
+                1760,
+                "Independencia por devolverle el trono"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-sanchez-toca",
+      "a": "f04-episodio",
+      "b": "f04-sanchez-toca",
+      "type": "Recuerdo personal del presentador",
+      "confidence": "documentado",
+      "note": "En una digresión sobre la familia del duque de Riánsares se menciona al general Sánchez de Toca. Quedan por documentar su filiación y el parentesco concreto.",
+      "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:05:01 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 3901,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3901s",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=3901s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "El presentador recuerda al general por lo que aprendió de él.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1832,
+            "endSegmentExclusive": 1839,
+            "timecode": "01:05:01",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1833,
+                "descendiente"
+              ],
+              [
+                1837,
+                "más aprendí"
+              ],
+              [
+                1838,
+                "general Sánchez de Toca"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-narvaez",
+      "a": "f04-episodio",
+      "b": "f04-narvaez",
+      "type": "Alusión en el relato sobre fondos reservados",
+      "confidence": "documentado",
+      "note": "La transcripción dice «general Narvae». La época y el cargo apuntan a Narváez. PARES documenta la identidad del general. La mención de pagos sigue siendo una afirmación de la entrevista.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49605",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:09:36 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4176,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49605",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4176s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "La entrevista menciona al general al hablar de los fondos de la reina.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 1961,
+            "endSegmentExclusive": 1967,
+            "timecode": "01:09:36",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                1961,
+                "Reina María Cristina"
+              ],
+              [
+                1962,
+                "fondos reservados"
+              ],
+              [
+                1963,
+                "bolsillo secreto"
+              ],
+              [
+                1966,
+                "general Narvae"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-companys",
+      "a": "f04-episodio",
+      "b": "f04-companys",
+      "type": "Autorización de la ruleta en Cataluña",
+      "confidence": "documentado",
+      "note": "El episodio menciona al Gobierno catalán y el intento de instalar la ruleta en Sitges. El contraste permite reconocer a Companys bajo la forma «Compines». La atribución de una decisión personal queda abierta.",
+      "source": "https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/lescandol-de-lestraperlo",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:16:04 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4564,
+          "source": "https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/lescandol-de-lestraperlo",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4564s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se evoca la negativa del Gobierno catalán a autorizar la ruleta.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2140,
+            "endSegmentExclusive": 2144,
+            "timecode": "01:16:04",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2140,
+                "gobierno de Compines"
+              ],
+              [
+                2141,
+                "ruleta en Cataluña"
+              ],
+              [
+                2142,
+                "Siches y Compines se se negó"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-carrillo",
+      "a": "cv26-carrillo",
+      "b": "f04-alejandro-lerroux",
+      "type": "Valoración atribuida a Carrillo",
+      "confidence": "documentado",
+      "note": "Al hablar del dirigente radical, la conversación atribuye un juicio a Santiago Carrillo. La ficha del Congreso identifica al político. La cita original sigue pendiente de localizar.",
+      "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=344&idLegislatura=I&mostrarAgenda=false",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_la_transcripcion",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "sourceOrder": 4,
+          "title": "Fuente 04 · subtítulos de 01:20:01 · no es una cita literal",
+          "publishedAt": "2024-04-04",
+          "timeSec": 4801,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=344&idLegislatura=I&mostrarAgenda=false",
+          "transcriptSource": "https://www.youtube.com/watch?v=DLgQ78xC-54&t=4801s",
+          "status": "mencion_en_la_transcripcion",
+          "text": "Se atribuye a Carrillo una opinión sobre Lerroux.",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 2250,
+            "endSegmentExclusive": 2265,
+            "timecode": "01:20:01",
+            "indexBasis": "zero_based",
+            "quotes": [
+              [
+                2251,
+                "emperador del paralelo"
+              ],
+              [
+                2258,
+                "Santiago Carrillo"
+              ],
+              [
+                2263,
+                "lo dice Santiago"
+              ],
+              [
+                2264,
+                "Carrillo"
+              ]
+            ]
+          }
         }
       ]
     }

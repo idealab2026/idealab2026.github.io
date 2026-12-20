@@ -693,7 +693,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./podcast-coronel-elecciones-2026-preliminar.js?v=20261201-f02-audit1"></script>
 <script src="./podcast-coronel-elecciones-2026-transcript-review.js?v=20261201-f02-audit-final"></script>
 <script src="./podcast-vaquero-145-editorial.js?v=20261202-f03-texto-3224"></script>
-<script src="./podcast-duque-lerma-historia.js?v=20261203-f04-2347"></script>
+<script src="./podcast-duque-lerma-historia.js?v=20261220-f04-menciones"></script>
 <script src="./source05-psoe-map-context.js?v=20261205-f05-texto-web"></script>
 <script src="./podcast-wild-253-villarejo.js?v=20261205-f06-text6975"></script>
 <script src="./podcast-wild-312-chicote.js?v=20261205-f07-texto8451-huellas"></script>
@@ -794,7 +794,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./archivos-medicos-f71-f74-20261120.js?v=20261120-1"></script>
 <script src="./fuente-37-contrastes-20261124.js?v=20261124-1"></script>
 <script src="./layout-seed-v2.js?v=20261109-1"></script>
-<script src="./entity-theme-review.js?v=20261214-f83-c38"></script>
+<script src="./entity-theme-review.js?v=20261220-f04-menciones"></script>
 <script src="./graph-3d.js?v=20261213-integridad"></script>
 <script src="./source-infographics.js?v=f04-resumen-completo"></script>
 <script src="./source-analysis-links.js?v=evidencia-literal"></script>
@@ -816,7 +816,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-96-thiel-douthat.js?v=20261215-texto"></script>
 <script src="./fuente-97-araghchi-carlson.js?v=20261215-texto"></script>
 <script src="./source-catalog-public.js?v=20261214-f93-notas"></script>
-<script src="./source-directory.js?v=20261215-analisis"></script>
+<script src="./source-directory.js?v=20261220-cobertura"></script>
 <script src="./biblioteca-capitulos.js?v=20261215-f89-anexo"></script>
 <script src="./fuentes-biblioteca.js?v=20261215-f83-c48"></script>
 <script src="./rankings.js?v=20261113-rankings-1"></script>
@@ -889,6 +889,8 @@ function sanitizeIndependentBiography(value){
 }
 // Identificadores originales de todos los módulos ya fusionados en esta carga.
 var canonicalEpisodeIds=new Map();
+// Un pasaje de otra fuente puede llegar antes que la ficha original del mismo ID.
+var pendingEntityProfiles=new WeakSet();
 function rememberEpisodeId(original,canonical){canonicalEpisodeIds.set(original,canonical);}
 function resolveEpisodeId(id,local,byId){
  var resolved=local.get(id)||canonicalEpisodeIds.get(id)||id;
@@ -1016,6 +1018,15 @@ function mergeNewEpisode(v){
   var matched=byId.get(n.id)||byId.get(canonical)||byName.get(key)||byName.get(aliases[key]||key);
   if(matched){
    translated.set(n.id,matched.id);rememberEpisodeId(n.id,matched.id);
+   if(matched.id===n.id&&!n.referenceOnly&&pendingEntityProfiles.has(matched)){
+    // Recuperar el perfil original sin perder los pasajes ya acumulados.
+    matched.subtitle=String(n.subtitle||"").slice(0,240);
+    matched.note=String(n.note||"").slice(0,3000);
+    matched.source=String(n.source||"").slice(0,600);
+    matched.topic3d=String(n.topic3d||"").slice(0,40);
+    matched.photo=safePhoto(n.photo);
+    pendingEntityProfiles.delete(matched);
+   }
    // Nunca sustituir biografías anteriores ni convertir el relato de la entrevista en biografía.
    var incomingBio=sanitizeIndependentBiography(n.verifiedBiography);
    if(matched.kind==="Persona"&&incomingBio&&!matched.verifiedBiography)matched.verifiedBiography=incomingBio;
@@ -1031,6 +1042,7 @@ function mergeNewEpisode(v){
    photo:safePhoto(n.photo),x:Number(n.x)||150,y:Number(n.y)||150,
    topic3d:String(n.topic3d||"").slice(0,40)
   };
+  if(n.referenceOnly)pendingEntityProfiles.add(copy);
   data.nodes.push(copy);byId.set(copy.id,copy);byName.set(key,copy);translated.set(n.id,copy.id);rememberEpisodeId(n.id,copy.id);nodeAdded++;
  });
  var edgesByPair=new Map();

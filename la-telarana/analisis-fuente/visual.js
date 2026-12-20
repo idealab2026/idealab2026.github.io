@@ -103,7 +103,7 @@ async function readEvidenceJSON(url){
 }
 async function renderPublishedEvidence(transcript){
  const embedded=document.getElementById("private-published-analysis");
- const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=evidencia-literal`);
+ const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=referencias-20261220`);
  const expected=map.counts;
  const categories=["entidad","relacion","idea","acontecimiento"];
  const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
@@ -421,8 +421,10 @@ function fillEvidenceWords(element,text,spans){
   const value=text.slice(start,end);
   if(matching.length){
    const mark=node("mark","native-highlight evidence-word",value);
+   // Keep the named entity legible when a longer relation also spans its name.
+   const entity=matching.find(span=>span.reference.item.type==="entidad");
    const colors=[...new Set(matching.map(span=>span.reference.color))];
-   mark.style.setProperty("--word-evidence",colors[0]);
+   mark.style.setProperty("--word-evidence",entity?.reference.color||colors[0]);
    const stops=colors.flatMap((color,i)=>[`${color} ${i/colors.length*100}%`,`${color} ${(i+1)/colors.length*100}%`]);
    mark.style.setProperty("--evidence-underline",`linear-gradient(90deg,${stops.join(",")})`);
    content.append(mark);
@@ -439,7 +441,7 @@ function inventoryCard(item,reference){
  const label={entidad:"Entidad",relacion:"Relación",idea:"Idea",acontecimiento:"Acontecimiento"}[item.type];
  if(reference)summary.append(node("span","inventory-reference",reference.number));
  summary.append(node("span","inventory-kind",label),document.createTextNode(" "+item.title));
- if(item.type==="idea"&&item.reference>1)summary.append(node("small",""," · ref. "+item.reference));
+ if(item.reference>1)summary.append(node("small",""," · ref. "+item.reference));
  const provenance={revisado:"Pasaje revisado",mencion:"Mención literal",temporal:`Localizador editorial · ${item.locatorTime}`,tramo:"Pasaje del análisis",ficha:"Identificación editorial",archivo:item.locatorTime||"Localizador documental","pasaje-privado":item.locatorTime,pendiente:"Pasaje por delimitar",externo:"Referencia externa",documental:"Referencia de la cronología"}[item.mode];
  if(provenance){
   const lineCount=item.range?item.range[1]-item.range[0]:0;
@@ -475,7 +477,10 @@ function inventoryCard(item,reference){
   body.append(node("p","",item.detail));
  }
  if(item.limits)body.append(node("p","","Límite: "+item.limits));
- if(item.status)body.append(node("p","inventory-status","Estado: "+item.status.replaceAll("_"," ")));
+ if(item.status){
+  const statuses={mencion_en_la_transcripcion:"mención en la transcripción",identificacion_contextual:"identificación por contexto",identidad_por_contrastar:"identidad pendiente de contraste"};
+  body.append(node("p","inventory-status","Estado: "+(statuses[item.status]||item.status.replaceAll("_"," "))));
+ }
  if(item.url&&/^https:\/\//.test(item.url)){const link=node("a","",item.sourceLabel?"Fuente de contraste ↗":"Abrir referencia ↗");link.href=item.url;link.target="_blank";link.rel="noopener noreferrer";body.append(link);}
  card.append(body);return card;
 }

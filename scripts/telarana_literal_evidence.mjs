@@ -159,9 +159,10 @@ export function evidenceText(captions) {
         }
     }
 
-    return (name, {kind = "", time, aliases = []} = {}) => {
-        if (!name || publicLabel.test(kind)) return null;
-        const forms = [...new Set([...labelForms(name), ...aliases])];
+    return (name, {kind = "", time, aliases = [], allLiteral = false} = {}) => {
+        if (!name || publicLabel.test(kind)) return allLiteral ? [] : null;
+        const forms = allLiteral ? [name] : [...new Set([...labelForms(name), ...aliases])];
+        const mentions = [];
         let result;
         for (const [priority, form] of forms.entries()) {
             const target = tokens(form).map(match => normalize(match[0]));
@@ -180,17 +181,18 @@ export function evidenceText(captions) {
                 if (single && !uppercase && start.text !== form && (!Number.isFinite(time) || gap > 25)) continue;
                 // Prefer a nearby recorded passage and then the primary name before aliases.
                 const score = (gap > 25 ? 100000 : 0) + priority * 10000 + Math.min(gap, 9999);
-                if (result && result.score <= score) continue;
+                if (!allLiteral && result && result.score <= score) continue;
                 const spans = [];
                 for (const word of words.slice(offset, offset + target.length)) {
                     const last = spans.at(-1);
                     if (last?.index === word.index) last.end = word.end;
                     else spans.push({index: word.index, start: word.start, end: word.end});
                 }
-                result = {score, spans};
+                if (allLiteral) mentions.push(spans);
+                else result = {score, spans};
             }
         }
-        return result?.spans || null;
+        return allLiteral ? mentions : result?.spans || null;
     };
 }
 

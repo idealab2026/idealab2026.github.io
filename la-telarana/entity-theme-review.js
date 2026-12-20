@@ -697,6 +697,17 @@ window.IDEA_TELARANA_THEME_REVIEW = {
     "espana",
     "documentacion_espanola"
   ],
+  "f04-capitan-alvarez": ["pendiente", "identidad_pendiente: F04, mención por cargo y apellido."],
+  "f04-capitan-obregon": ["pendiente", "identidad_pendiente: F04, mención por cargo y apellido."],
+  "f04-companys": ["historia", "contexto_historico: F04, presidente de la Generalitat de Cataluña."],
+  "f04-diego-lorenzana": ["pendiente", "identidad_pendiente: F04, nombre citado en el relato de León."],
+  "f04-gabriel-guzman": ["pendiente", "identidad_pendiente: F04, nombre citado en el relato de León."],
+  "f04-gonzalo-perez": ["historia", "contexto_historico: F04, secretario y traductor de la Odisea."],
+  "f04-guerra-independencia": ["historia", "contexto_historico: F04, conflicto de 1808–1814."],
+  "f04-juan-escobedo": ["historia", "contexto_historico: F04, secretario de don Juan de Austria."],
+  "f04-narvaez": ["historia", "contexto_historico: F04, general y dirigente moderado durante el reinado de Isabel II."],
+  "f04-ruy-gomez-silva": ["historia", "contexto_historico: F04, príncipe de Éboli."],
+  "f04-sanchez-toca": ["pendiente", "identidad_pendiente: F04, militar mencionado por su apellido."],
   "f04-agustin-sanchez-cia": [
     "inteligencia",
     "actividad"
