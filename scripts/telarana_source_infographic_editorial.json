@@ -792,6 +792,105 @@
     "footer": "Para evaluar una afirmación del episodio conviene identificar el pasaje, la persona que la formula y la documentación que le corresponde."
   },
   {
+    "code": "09",
+    "file": "f09-inteligencia-archivos-y-adamuz.png",
+    "tags": "PÓDCAST  ·  F09",
+    "title": "Inteligencia, archivos\ny versiones",
+    "credit": "Roberto Vaquero entrevista a José Manuel Villarejo",
+    "accent": "4E6254",
+    "tint": "E8ECDD",
+    "thesis": "Villarejo discute inteligencia y política, cita fuentes indirectas y ofrece su lectura de Adamuz. Cada tema requiere un tipo diferente de comprobación.",
+    "section": "Qué se discute en el episodio",
+    "keys": [
+      {
+        "title": "Inteligencia exterior",
+        "body": "El invitado menciona a servicios marroquíes. Sus versiones requieren corroboración.",
+        "icon": "globe"
+      },
+      {
+        "title": "Información privada",
+        "body": "Las alusiones personales se registran como alegaciones. Su difusión exige respaldo.",
+        "icon": "lock.shield"
+      },
+      {
+        "title": "Testimonio de terceros",
+        "body": "Parte del relato se apoya en información que Villarejo atribuye a otras personas.",
+        "icon": "person.2"
+      },
+      {
+        "title": "Archivos y control",
+        "body": "El diálogo plantea el acceso a materiales sensibles y quién debe custodiar esos archivos.",
+        "icon": "archivebox"
+      },
+      {
+        "title": "El accidente de Adamuz",
+        "body": "Villarejo propone una lectura política. La investigación técnica examina las causas.",
+        "icon": "train.side.front.car"
+      },
+      {
+        "title": "Qué aporta el registro",
+        "body": "Una ficha permite saber quién interviene y qué se menciona. La prueba se busca aparte.",
+        "icon": "doc.text"
+      }
+    ],
+    "topics": [
+      {
+        "title": "Marruecos",
+        "body": "",
+        "icon": "globe"
+      },
+      {
+        "title": "Inteligencia",
+        "body": "",
+        "icon": "eye"
+      },
+      {
+        "title": "CNI",
+        "body": "",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Fuentes indirectas",
+        "body": "",
+        "icon": "bubble.left"
+      },
+      {
+        "title": "Privacidad",
+        "body": "",
+        "icon": "lock.shield"
+      },
+      {
+        "title": "Archivos",
+        "body": "",
+        "icon": "archivebox"
+      },
+      {
+        "title": "Adamuz",
+        "body": "",
+        "icon": "train.side.front.car"
+      },
+      {
+        "title": "Verificación",
+        "body": "",
+        "icon": "checkmark.seal"
+      }
+    ],
+    "reading": "Separar versión y constatación",
+    "notes": [
+      {
+        "title": "Cómo leer una alusión",
+        "body": "Importa distinguir si el invitado vio el hecho, consultó un documento o se apoya en un tercero. Cada caso pide un contraste diferente.",
+        "icon": "mic"
+      },
+      {
+        "title": "El comunicado inicial",
+        "body": "El comunicado de Transportes del 19 de enero documenta el descarrilamiento de Adamuz y las primeras actuaciones de la comisión.",
+        "icon": "doc.text"
+      }
+    ],
+    "footer": "Una pista permite buscar evidencia. El alcance de una conclusión depende del documento, el testimonio y la verificación disponible."
+  },
+  {
     "code": "95",
     "file": "f95-palantir-promesa-prueba.png",
     "tags": "PÓDCAST  ·  F95",
