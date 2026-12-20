@@ -66,14 +66,27 @@ for(const [type,ids] of Object.entries(inventory)){
 }
 assert.equal(f01.captionCount,4146);
 assert.equal(f01.entries.filter(item=>item.type==="idea").length,122,"Deben estar todas las referencias F01 de las ideas");
+const f01captions=JSON.parse(fs.readFileSync(root+"analisis-fuente/f01-transcript.json","utf8")).captions;
+const host=f01.entries.find(item=>item.id==="cv26-pedro-banos");
+assert.equal(host.mode,"presentador");
+assert.equal(f01captions[host.index].time,"00:01:20");
+assert.equal(f01captions[host.index].text.slice(host.spans[0].start,host.spans[0].end),"al canal del Coronel.");
+assert.equal(host.url,`${f01review.metadata.url}&t=80s`);
+const timeSec=time=>time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0);
+for(const item of f01.entries.filter(item=>item.mode==="temporal")){
+ const seconds=Number(new URL(item.url).searchParams.get("t").replace(/s$/,""));
+ assert(Math.abs(timeSec(f01captions[item.index].time)-seconds)<=3,`F01: ${item.id} se aparta de su minutaje editorial`);
+ assert(!item.spans?.length,`F01: ${item.id} resalta texto sin cita localizada`);
+}
 for(const item of f01.entries.filter(item=>item.type==="acontecimiento")){
  const event=f01timeline.get(item.id);
  assert(event?.investigation?.confirmedBy?.url===item.url,`Contraste externo ausente en ${item.id}`);
+ assert.equal(item.index,null,"Un vínculo a una entidad del episodio no es un localizador del acontecimiento");
 }
-const externalOnly=f01.entries.filter(item=>item.index===null);
+const externalOnly=f01.entries.filter(item=>item.mode==="externo");
 assert.equal(externalOnly.length,10);
-assert(externalOnly.every(item=>item.mode==="externo"&&item.url&&!item.url.startsWith(f01review.metadata.url)),"El contexto externo no debe anclarse falsamente al vídeo");
-assert(visual.includes('fetch("./f01-analysis-map.json"')&&visual.includes('Contexto documentado fuera del podcast'));
+assert(externalOnly.every(item=>item.index===null&&item.url&&!item.url.startsWith(f01review.metadata.url)),"El contexto externo no debe anclarse falsamente al vídeo");
+assert(visual.includes('fetch("./f01-analysis-map.json?')&&visual.includes('Contexto documentado fuera del podcast'));
 const links=fs.readFileSync(root+"source-analysis-links.js","utf8");
 for(const code of ["01","95","96","97"])assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(code==="01"?"inventario-completo":"publica-20261215")+'"'));
 const transcript=JSON.parse(fs.readFileSync(root+"analisis-fuente/f95-transcript.json","utf8"));
