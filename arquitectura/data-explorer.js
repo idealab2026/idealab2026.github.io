@@ -11,6 +11,7 @@
   {id:"spain.public-finance.2024",name:"España en Datos · finanzas públicas",path:"spain/public-finance-2024/",kind:"finance"},
   {id:"spain.labour.epa.annual",name:"España en Datos · tasas laborales EPA",path:"spain/labour-epa/",kind:"spain"},
   {id:"spain.wages.epa2024.capture",name:"España en Datos · salarios EPA",path:"spain/wages-epa2024/",kind:"spain"},
+  {id:"spain.minimum-wage.smi.annual",name:"España en Datos · salario mínimo",path:"spain/minimum-wage-smi/",kind:"smi"},
   {id:"biblioteca.infographics.index",name:"Biblioteca · índice de infografías",path:"biblioteca/infographics/",kind:"images"},
   {id:"biblioteca.catalog.metadata",name:"Biblioteca · libros y vídeos",path:"biblioteca/catalog-metadata/",kind:"books"},
   {id:"history.timeline.dates",name:"Línea de la Historia · fechas",path:"history/timeline-dates/",kind:"timeline"}
@@ -24,6 +25,7 @@
    case "candidates":return doc.candidates.map(x=>row(x.id,x.name,"Investigación · "+x.status));
    case "telarana":return doc.map(x=>row("F"+String(x.order).padStart(2,"0"),x.title,x.type));
    case "spain":return doc.records.map(x=>row(x.year,x.indicator_name,x.value+" "+x.unit+" · "+x.status));
+   case "smi":return doc.records.map(x=>row(x.year,x.indicator_name,x.value+" "+x.unit+(x.indicator_id==="smi_anual_14_pagas_Total"?" · referencia anualizada (14 pagas)":"")+" · "+x.notes));
    case "finance":return [
     ...doc.hechos.map(x=>row(x.indicador_id,x.indicador,x.valor+" "+x.unidad+" · "+x.estado_dato+" · "+x.vintage)),
     ...doc.fuentes.map(x=>row(x.source_id,x.titulo,"Fuente · "+x.organismo)),
@@ -73,9 +75,11 @@
   const raw=await getBytes(BASE+set.path+manifest.snapshot,fetcher);
   const actual=[...new Uint8Array(await subtle.digest("SHA-256",raw))].map(x=>x.toString(16).padStart(2,"0")).join("");
   if(actual!==sha)throw Error("La huella de la instantánea no coincide.");
-  const result=rows(set.kind,parse(raw));
+  const doc=parse(raw);
+  if(set.kind==="smi"&&(!doc.provenance||typeof doc.provenance.temporal_note!=="string"||typeof doc.provenance.legal_review!=="string"||typeof doc.provenance.projection_note!=="string"))throw Error("Falta el contexto de la captura.");
+  const result=rows(set.kind,doc);
   if(result.length!==manifest.records)throw Error("El número de registros no coincide.");
-  return {rows:result,manifest};
+  return {rows:result,manifest,context:set.kind==="smi"?doc.provenance:null};
  }
  function filter(items,query){const q=norm(query).trim();return q?items.filter(x=>norm([x.id,x.name,x.detail].join(" ")).includes(q)):items;}
  function init(document,fetcher,subtle){
@@ -84,7 +88,7 @@
   const select=container.querySelector("#dataset-select"),search=container.querySelector("#dataset-search");
   const message=container.querySelector("#dataset-message"),tbody=container.querySelector("tbody");
   const prev=container.querySelector("#dataset-prev"),next=container.querySelector("#dataset-next"),retry=container.querySelector("#dataset-retry");
-  const page=container.querySelector("#dataset-page"),manifestLink=container.querySelector("#dataset-manifest");
+  const page=container.querySelector("#dataset-page"),manifestLink=container.querySelector("#dataset-manifest"),context=container.querySelector("#dataset-context");
   let data=[],index=0,request=0,loaded=false;
   for(const [i,set] of SETS.entries()){const option=document.createElement("option");option.value=String(i);option.textContent=set.name;select.append(option)}
   function render(){
@@ -104,7 +108,13 @@
    const n=++request,set=SETS[Number(select.value)];loaded=false;data=[];index=0;retry.disabled=true;render();
    message.textContent="Cargando y verificando la instantánea…";
    manifestLink.href=BASE+set.path+"manifest.json";
-   try{const result=await load(set,fetcher,subtle);if(n!==request)return;data=result.rows;loaded=true;render()}
+   context.replaceChildren();context.hidden=true;
+   try{const result=await load(set,fetcher,subtle);if(n!==request)return;data=result.rows;loaded=true;
+    if(result.context){
+     for(const value of [result.context.temporal_note,result.context.legal_review,result.context.projection_note]){const p=document.createElement("p");p.textContent=value;context.append(p)}
+     const p=document.createElement("p");p.append("Fuentes: ");
+     for(const [label,url] of [["Ministerio de Trabajo y Economía Social","https://www.mites.gob.es/es/extras/avisolegal.htm"],["Agencia Estatal Boletín Oficial del Estado","https://www.boe.es/informacion/aviso_legal/"]]){const a=document.createElement("a");a.href=url;a.textContent=label;p.append(a,document.createTextNode(" · "))}context.append(p);context.hidden=false;
+    }render()}
    catch(_error){if(n!==request)return;message.textContent="No se pudo verificar este conjunto. Vuelve a intentarlo o abre su manifiesto.";renderError()}
    finally{if(n===request)retry.disabled=false}
   }

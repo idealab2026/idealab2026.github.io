@@ -31,10 +31,25 @@ test("finanzas distingue hechos, fuentes y figuras no sumables",()=>{
  assert.equal(records.length,3); assert.match(records[0].detail,/ajuste_tecnico/);
  assert.match(records[2].detail,/no sumable/);
 });
-test("consulta los once snapshots públicos reales",{skip:process.env.IDEALAB_EXPLORER_PUBLIC_PROBE!=="1"},async()=>{
- assert.equal(explorer.SETS.length,11);
+test("consulta los doce snapshots públicos reales",{skip:process.env.IDEALAB_EXPLORER_PUBLIC_PROBE!=="1"},async()=>{
+ assert.equal(explorer.SETS.length,12);
  for(const entry of explorer.SETS){
   const result=await explorer.load(entry,(url,opts)=>fetch(new URL(url,"https://idealab2026.github.io"),opts),webcrypto.subtle);
   assert.ok(result.rows.length>0,entry.id);
  }
+});
+
+test("SMI muestra la referencia anualizada y las notas de 2021",()=>{
+ const smi=explorer.SETS.find(x=>x.id==="spain.minimum-wage.smi.annual");assert.ok(smi);
+ const result=explorer.rows(smi.kind,{records:[{year:"2021",indicator_id:"smi_anual_14_pagas_Total",indicator_name:"SMI anual",value:"13510",unit:"€",notes:"En septiembre cambió el SMI"}]});
+ assert.match(result[0].detail,/referencia anualizada/);assert.match(result[0].detail,/septiembre/);
+});
+test("SMI rechaza una captura sin contexto y conserva su procedencia",async()=>{
+ const s=explorer.SETS.find(x=>x.kind==="smi");
+ const make=(doc)=>{const body=Buffer.from(JSON.stringify(doc)),sha=createHash("sha256").update(body).digest("hex"),meta={schema:"idealab.dataset.snapshot.v1",dataset_id:s.id,sha256:sha,snapshot:`snapshots/${sha}.json`,records:1};return async url=>new Response(url.endsWith("manifest.json")?JSON.stringify(meta):body,{status:200})};
+ const record={year:"2021",indicator_id:"smi_anual_14_pagas_Total",indicator_name:"SMI anual",value:"13510",unit:"€",notes:"septiembre"};
+ await assert.rejects(()=>explorer.load(s,make({records:[record]}),webcrypto.subtle));
+ const provenance={temporal_note:"aviso",legal_review:"parcial",projection_note:"proyección"};
+ const result=await explorer.load(s,make({records:[record],provenance}),webcrypto.subtle);
+ assert.deepEqual(result.context,provenance);
 });
