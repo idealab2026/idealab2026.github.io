@@ -506,10 +506,19 @@ jobs:
           cp la-telarana/source-analysis-links.js dist/la-telarana/source-analysis-links.js
           mkdir -p dist/la-telarana/analisis-fuente
           cp la-telarana/analisis-fuente/index.html la-telarana/analisis-fuente/styles.css la-telarana/analisis-fuente/private-view.css la-telarana/analisis-fuente/visual-data.js la-telarana/analisis-fuente/visual.js la-telarana/analisis-fuente/f01-transcript.json la-telarana/analisis-fuente/f01-analysis-map.json la-telarana/analisis-fuente/f95-transcript.json la-telarana/analisis-fuente/f96-transcript.json la-telarana/analisis-fuente/f97-transcript.json dist/la-telarana/analisis-fuente/
+          for source in 02 03 04; do
+            cp "la-telarana/analisis-fuente/f${source}-transcript.json" "la-telarana/analisis-fuente/f${source}-analysis-map.json" dist/la-telarana/analisis-fuente/
+          done
+          cp la-telarana/analisis-fuente/f05-analysis-map.json dist/la-telarana/analisis-fuente/
+          test ! -e dist/la-telarana/analisis-fuente/f05-transcript.json
           node --check dist/la-telarana/analisis-fuente/visual-data.js
           node --check dist/la-telarana/analisis-fuente/visual.js
           cp la-telarana/source-infographics.js dist/la-telarana/source-infographics.js
           cp -R la-telarana/infografias dist/la-telarana/
+          for image in f02-ceuta-entrevista-y-documentos.png f03-entrevista-y-evidencia.png f04-lerma-poder-y-patrimonio.png f05-mapa-politico-y-prueba-judicial.png; do
+            test -s "dist/la-telarana/infografias/${image}"
+            cmp "la-telarana/infografias/${image}" "dist/la-telarana/infografias/${image}"
+          done
           test -s dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png
           cmp la-telarana/infografias/f94-obama-ia-confianza-democratica.png dist/la-telarana/infografias/f94-obama-ia-confianza-democratica.png
           test -s dist/la-telarana/infografias/f95-palantir-promesa-prueba.svg

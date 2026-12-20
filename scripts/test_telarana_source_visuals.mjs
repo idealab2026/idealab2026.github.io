@@ -5,15 +5,21 @@ import vm from "node:vm";
 const root="la-telarana/";
 const window={};
 const context={window};
-for(const name of ["ideas/data.js","podcast-coronel-villarejo-2026.js","fuente-95-alex-karp.js","fuente-96-thiel-douthat.js","fuente-97-araghchi-carlson.js","ideas/data-f95-review.js","ideas/data-f96-review.js","ideas/data-f97-review.js","analisis-fuente/visual-data.js"])
+const newModules={
+ "02":[["podcast-coronel-elecciones-2026-preliminar.js","IDEA_TELARANA_EPISODE_CEUTA_2026"],["podcast-coronel-elecciones-2026-transcript-review.js","IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW"]],
+ "03":[["podcast-vaquero-145-editorial.js","IDEA_TELARANA_SOURCE03_EDITORIAL"]],
+ "04":[["podcast-duque-lerma-historia.js","IDEA_TELARANA_SOURCE04_HISTORICAL"]],
+ "05":[["source05-psoe-map-context.js","IDEA_TELARANA_SOURCE05_EDITORIAL"]]
+};
+for(const name of ["ideas/data.js","podcast-coronel-villarejo-2026.js","fuente-95-alex-karp.js","fuente-96-thiel-douthat.js","fuente-97-araghchi-carlson.js","ideas/data-f95-review.js","ideas/data-f96-review.js","ideas/data-f97-review.js","analisis-fuente/visual-data.js","source-infographics.js",...Object.values(newModules).flat().map(x=>x[0])])
  vm.runInNewContext(fs.readFileSync(root+name,"utf8"),context,{timeout:10000,filename:name});
 
 const config=window.IDEA_TELARANA_SOURCE_VISUALS;
 assert(!("privateVisual" in config["95"]),"La vista F95 ya no depende de la previsualización PDF de Drive");
-assert.deepEqual(Object.keys(config).sort(),["01","95","96","97"].sort());
+assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","95","96","97"].sort());
 const graphIdeas=new Map(window.IDEALAB_IDEAS_GRAPH.nodes.map(item=>[item.id,item]));
 let count=0;
-for(const code of Object.keys(config)){
+for(const code of ["01","95","96","97"]){
  const source=config[code],review=window[source.review];
  assert(review&&(code==="01"||review.metadata.sourceOrder===Number(code)));
  assert(review.metadata.url.startsWith("https://www.youtube.com/watch?v="));
@@ -105,12 +111,63 @@ for(const item of f01.entries.filter(item=>item.type==="acontecimiento")){
 const externalOnly=f01.entries.filter(item=>item.mode==="externo");
 assert.equal(externalOnly.length,10);
 assert(externalOnly.every(item=>item.index===null&&item.url&&!item.url.startsWith(f01review.metadata.url)),"El contexto externo no debe anclarse falsamente al vídeo");
-assert(visual.includes('fetch("./f01-analysis-map.json?')&&visual.includes('Contexto documentado fuera del podcast'));
+assert(visual.includes('f${code}-analysis-map.json')&&visual.includes('Contrastes y contexto externo'));
 const links=fs.readFileSync(root+"source-analysis-links.js","utf8");
 for(const code of ["01","95","96","97"])assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(code==="01"?"colores-por-tipo":"publica-20261215")+'"'));
+const progress=JSON.parse(fs.readFileSync(root+"progreso-fuentes.json","utf8"));
+for(const [code,modules] of Object.entries(newModules)){
+ const source=config[code],id="F"+code;
+ assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v=evidencia"'));
+ assert(html.includes('data-source="'+code+'"'));
+ assert.equal(window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[code],source.infographic);
+ const png=fs.readFileSync("."+source.infographic);
+ assert.equal(png.subarray(0,8).toString("hex"),"89504e470d0a1a0a");
+ assert(png.readUInt32BE(16)>=1000&&png.readUInt32BE(20)>=800);
+ const mapText=fs.readFileSync(root+`analisis-fuente/f${code}-analysis-map.json`,"utf8");
+ assert(!/drive\.google\.com|docs\.google\.com|notebooklm\.google\.com|ide[a]?lab\.research2026@gmail\.com/i.test(mapText),`Identificador privado en ${id}`);
+ const map=JSON.parse(mapText);
+ const raw=modules.map(([,key])=>window[key]);
+ const refs=window.IDEALAB_IDEAS_GRAPH.nodes.flatMap(idea=>(idea.evidence||[]).filter(e=>e.sourceId===id).map((e,index)=>[idea.id,index+1,e]));
+ const recordIds={entidad:raw.flatMap(x=>x.nodes.map(n=>n.id)),relacion:raw.flatMap(x=>x.edges.map(n=>n.id)),idea:refs.map(x=>x[0]),acontecimiento:progress.timeline.eventsBySource[String(Number(code))]};
+ for(const [type,rawIds] of Object.entries(recordIds)){
+  const expectedIds=[...new Set(rawIds)].sort();
+  assert.deepEqual([...new Set(map.entries.filter(x=>x.type===type).map(x=>x.id))].sort(),expectedIds,`${id}: inventario de ${type}`);
+  assert.equal(map.counts[type],expectedIds.length);
+ }
+ assert.equal(map.source,id);
+ assert.equal(map.referenceCount,map.entries.length);
+ assert.equal(map.entries.filter(x=>x.type==="idea").length,refs.length);
+ const textPath=root+`analisis-fuente/f${code}-transcript.json`;
+ if(code==="05"){
+  assert(source.documentary&&!fs.existsSync(textPath)&&map.captionCount===0);
+  assert(map.entries.every(e=>e.index===null&&!e.range&&!e.spans));
+  assert(map.entries.filter(e=>e.type==="idea").every(e=>e.mode==="archivo"&&e.locatorTime?.startsWith("Caracteres ")));
+  continue;
+ }
+ const txt=JSON.parse(fs.readFileSync(textPath,"utf8"));
+ assert.equal(txt.source,id);
+ const item=progress.sourceCatalog.entries.find(x=>x.order===Number(code));
+ const audit=progress.inReview.find(x=>x.order===Number(code)).strictAudit||item.analysisCoverage.strictAudit;
+ assert.equal(txt.sourceTextSha256,audit.sha256);
+ assert.equal(txt.captionCount,audit.totalSegments);
+ assert.equal(txt.captionCount,source.captionCount);
+ assert.equal(txt.captions.length,map.captionCount);
+ assert(txt.captions.every((row,i)=>row.index===i&&/^\d\d:\d\d:\d\d$/.test(row.time)&&row.end>=row.time&&typeof row.text==="string"));
+ for(const [ideaId,number,evidence] of refs){
+  assert.deepEqual(map.entries.find(x=>x.id===ideaId&&x.reference===number).range,[...evidence.segmentRange]);
+ }
+ assert(map.entries.find(x=>x.id===source.example)?.mode==="revisado",`${id}: ejemplo con evidencia registrada`);
+ for(const item of map.entries){
+  if(!item.range){assert.equal(item.index,null);continue;}
+  const [start,end]=item.range;
+  assert(item.observation&&start===item.index&&start<end&&end<=txt.captionCount);
+  assert((item.spans||[]).every(span=>span.index>=start&&span.index<end&&span.start>=0&&span.end>span.start&&span.end<=txt.captions[span.index].text.length));
+ }
+}
 const transcript=JSON.parse(fs.readFileSync(root+"analisis-fuente/f95-transcript.json","utf8"));
 assert.equal(transcript.captions[0].time,"0:00");
 assert.equal(transcript.captions.at(-1).time,"50:54");
 const pages=fs.readFileSync(".github/workflows/pages.yml","utf8");
 assert(pages.includes("cp la-telarana/analisis-fuente/index.html")&&pages.includes("f01-transcript.json")&&pages.includes("f01-analysis-map.json")&&pages.includes("f96-transcript.json")&&pages.includes("f97-transcript.json dist/la-telarana/analisis-fuente/")&&pages.includes("node scripts/test_telarana_source_visuals.mjs"));
-console.log("OK: F01 muestra el inventario completo (116 entidades, 136 relaciones, 79 ideas, 99 acontecimientos), más "+(count-15)+" conexiones de F95–F97.");
+assert(pages.includes("for source in 02 03 04")&&pages.includes("test ! -e dist/la-telarana/analisis-fuente/f05-transcript.json"));
+console.log("OK: inventarios y evidencias de F01–F05, cuatro infografías, texto documental F05 excluido de Pages y "+(count-15)+" conexiones de F95–F97.");
