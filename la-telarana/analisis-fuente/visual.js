@@ -85,7 +85,7 @@ async function renderTranscript(){
  }catch(error){console.error("F"+code+": no se pudo cargar la transcripción",error);failure("No se pudo cargar la transcripción. Vuelve a abrir la página.");}
 }
 async function renderFullF01(transcript){
- const response=await fetch("./f01-analysis-map.json?v=pasajes",{cache:"no-store"});
+ const response=await fetch("./f01-analysis-map.json?v=evidencia",{cache:"no-store"});
  if(!response.ok)throw Error("No se pudo cargar el inventario F01");
  const map=await response.json();
  const expected={entidad:review.nodes.length,relacion:review.edges.length,idea:graph.nodes.filter(item=>item.evidence?.some(e=>e.sourceId==="F01")).length,acontecimiento:99};
@@ -116,7 +116,7 @@ async function renderFullF01(transcript){
   }
  }
  document.getElementById("source-lead").textContent="Transcripción completa y 430 elementos del análisis publicado: entidades, relaciones, ideas y acontecimientos.";
- document.getElementById("method").textContent="Abre una ficha para destacar todas las líneas de su pasaje. El color resalta las palabras localizadas y el margen marca el tramo completo. Las fichas de minutaje editorial indican un punto de consulta.";
+ document.getElementById("method").textContent="Abre una ficha para seguir su evidencia. Una flecha señala una línea y una llave abarca un pasaje de varias líneas. La ficha indica qué aporta el episodio o una fuente externa.";
  document.getElementById("trace-count").textContent=`${expected.entidad} entidades · ${expected.relacion} relaciones · ${expected.idea} ideas (${map.entries.filter(item=>item.type==="idea").length} referencias) · ${expected.acontecimiento} acontecimientos`;
  const filter=document.createElement("nav");filter.className="inventory-filter";filter.setAttribute("aria-label","Filtrar elementos del análisis");
  for(const [type,label,count] of [["todas","Todos",Object.values(expected).reduce((a,b)=>a+b,0)],["entidad","Entidades",expected.entidad],["relacion","Relaciones",expected.relacion],["idea","Ideas",expected.idea],["acontecimiento","Acontecimientos",expected.acontecimiento]]){
@@ -128,7 +128,7 @@ async function renderFullF01(transcript){
  const view=document.createDocumentFragment();
  const updateRows=[];
  let focused=null;
- let currentType="todas";
+ const connector=createEvidenceConnector();
  for(const caption of transcript.captions){
   const items=byIndex.get(caption.index)||[];
   const spans=spansByIndex.get(caption.index)||[];
@@ -136,25 +136,17 @@ async function renderFullF01(transcript){
   const line=node("article","native-row");line.id="segment-"+caption.index;
   const time=node("a","native-time","["+caption.time+"]");time.href=review.metadata.url+"&t="+caption.time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0)+"s";time.target="_blank";time.rel="noopener noreferrer";
   const words=node("div","native-words");
-  const arrow=node("span","native-arrow");arrow.setAttribute("aria-hidden","true");
+  const gutter=node("span","evidence-gutter");gutter.setAttribute("aria-hidden","true");
   const right=node("div","native-results");
   for(const item of items){
-   const card=inventoryCard(item);
-   card.addEventListener("toggle",()=>{
-    if(card.open){
-     if(focused&&focused.card!==card)focused.card.open=false;
-     focused=item.range?{card,item}:null;
-    }else if(focused?.card===card)focused=null;
-    else return;
-    paintRows();
-   });
-   right.append(card);
+   const [start,end]=item.range;
+   const time=`${transcript.captions[start].time}${end-start>1?"–"+transcript.captions[end-1].time:""}`;
+   right.append(makeCard(item,time));
   }
   words.textContent=caption.text;
   if(items.length||spans.length||ranges.length){
    updateRows.push(()=>{
-    const visible=item=>currentType==="todas"||currentType===item.type;
-    const relevant=item=>focused?focused.item===item:visible(item);
+    const relevant=item=>focused?.item===item;
     const activeSpans=spans.filter(span=>relevant(span.item));
     const activeRanges=ranges.filter(relevant);
     fillEvidenceWords(words,caption.text,activeSpans);
@@ -163,23 +155,23 @@ async function renderFullF01(transcript){
     line.classList.toggle("evidence-focused",Boolean(focused&&activeRanges.length));
     line.classList.toggle("evidence-first",activeRanges.some(item=>item.range[0]===caption.index));
     line.classList.toggle("evidence-last",activeRanges.some(item=>item.range[1]-1===caption.index));
-    arrow.textContent=items.some(item=>item.range&&relevant(item))?"⟶":"";
    });
   }
-  line.append(time,words,arrow,right);view.append(line);
+  line.append(time,words,gutter,right);view.append(line);
  }
- rows.replaceChildren(view);
+ rows.replaceChildren(view,connector);
  const sections=[];
  const destinations=node("div","inventory-destinations");
  filter.after(destinations);
  for(const [mode,id,title,description] of [
+  ["temporal","editorial-locators","Referencias con minutaje editorial","Estas fichas conservan el minuto anotado en el análisis. Su pasaje de evidencia está por delimitar."],
   ["documental","documented-events","Acontecimientos de la cronología","Acontecimientos asociados a F01 en la cronología, cada uno con su fuente de contraste."],
   ["externo","external-context","Contexto documentado fuera del podcast","Entidades y relaciones respaldadas por referencias externas al episodio."]
  ]){
   const context=node("section","external-context");context.id=id;
   context.append(node("h3","",title),node("p","",description));
   const cards=node("div","external-cards");
-  for(const item of map.entries.filter(entry=>entry.mode===mode))cards.append(inventoryCard(item));
+  for(const item of map.entries.filter(entry=>entry.mode===mode))cards.append(makeCard(item));
   context.append(cards);
   document.getElementById("trace").append(context);
   const link=node("a","","Ir a "+title.toLocaleLowerCase("es"));link.href="#"+id;destinations.append(link);
@@ -187,13 +179,36 @@ async function renderFullF01(transcript){
  }
  applyFilter("todas",filter.querySelector("button"));
  document.getElementById(location.hash.slice(1))?.scrollIntoView();
+ const resize=new ResizeObserver(()=>positionEvidenceConnector(connector,focused));
+ resize.observe(rows);
+
+ function makeCard(item,time){
+  const card=inventoryCard(item,time);
+  card.addEventListener("toggle",()=>{
+   if(card.open){
+    // Keep a single active passage even when several cards start on the same line.
+    if(focused&&focused.card!==card){
+     focused.card.classList.remove("evidence-owner");
+     focused.card.open=false;
+    }
+    focused=item.range?{card,item}:null;
+    if(focused)card.classList.add("evidence-owner");
+   }else if(focused?.card===card){
+    card.classList.remove("evidence-owner");
+    focused=null;
+   }else return;
+   paintRows();
+  });
+  return card;
+ }
 
  function paintRows(){
   for(const update of updateRows)update();
+  positionEvidenceConnector(connector,focused);
  }
  function applyFilter(type,button){
-  currentType=type;
   if(focused&&type!=="todas"&&focused.item.type!==type){
+   focused.card.classList.remove("evidence-owner");
    focused.card.open=false;
    focused=null;
   }
@@ -206,6 +221,53 @@ async function renderFullF01(transcript){
   }
  }
 }
+function createEvidenceConnector(){
+ const ns="http://www.w3.org/2000/svg";
+ const svg=document.createElementNS(ns,"svg");
+ svg.classList.add("evidence-connector");
+ svg.setAttribute("aria-hidden","true");
+ svg.append(document.createElementNS(ns,"path"));
+ return svg;
+}
+function positionEvidenceConnector(svg,focused){
+ if(!focused){svg.removeAttribute("data-shape");return;}
+ const [start,end]=focused.item.range;
+ const first=document.getElementById("segment-"+start);
+ const last=document.getElementById("segment-"+(end-1));
+ const gutter=first.querySelector(".evidence-gutter").getBoundingClientRect();
+ const parent=rows.getBoundingClientRect();
+ const midpoint=row=>{
+  const time=row.querySelector(".native-time").getBoundingClientRect();
+  return time.top+time.height/2;
+ };
+ const textY=midpoint(first);
+ const width=Math.max(16,Math.min(38,gutter.width));
+ const svgPath=svg.querySelector("path");
+ let top,height;
+ if(end-start===1){
+  const summary=focused.card.querySelector("summary").getBoundingClientRect();
+  const targetY=summary.left>=gutter.right-1?summary.top+summary.height/2:textY;
+  top=Math.min(textY,targetY)-6;
+  height=Math.abs(targetY-textY)+12;
+  const from=textY-top,to=targetY-top;
+  const elbow=width*.53;
+  const tip=width-3;
+  svg.dataset.shape="flecha";
+  svgPath.setAttribute("d",`M2 ${from} H${elbow} V${to} H${tip} M${tip-4} ${to-4} L${tip} ${to} L${tip-4} ${to+4}`);
+ }else{
+  top=first.querySelector(".native-words").getBoundingClientRect().top;
+  height=last.querySelector(".native-words").getBoundingClientRect().bottom-top;
+  const inner=5,stem=width*.43,tip=width*.75;
+  const bottom=height-2,middle=height/2;
+  const curve=Math.min(8,(bottom-2)/5);
+  svg.dataset.shape="llave";
+  svgPath.setAttribute("d",`M${inner} 2 Q${stem} 2 ${stem} ${2+curve} V${middle-curve} Q${stem} ${middle} ${tip} ${middle} Q${stem} ${middle} ${stem} ${middle+curve} V${bottom-curve} Q${stem} ${bottom} ${inner} ${bottom}`);
+ }
+ svg.setAttribute("width",width);
+ svg.setAttribute("height",height);
+ svg.style.left=`${gutter.left-parent.left}px`;
+ svg.style.top=`${top-parent.top}px`;
+}
 function fillEvidenceWords(element,text,spans){
  if(!spans.length){element.textContent=text;return;}
  const boundaries=[...new Set([0,text.length,...spans.flatMap(span=>[span.start,span.end])])].sort((a,b)=>a-b);
@@ -215,29 +277,41 @@ function fillEvidenceWords(element,text,spans){
   const matching=spans.filter(span=>span.start<=start&&span.end>=end);
   const value=text.slice(start,end);
   if(matching.length){
-   const style=matching.every(span=>span.item.mode==="presentador")?"native-highlight-context":"native-highlight";
-   content.append(node("mark",style,value));
+   content.append(node("mark","native-highlight",value));
   }else content.append(document.createTextNode(value));
  }
  element.replaceChildren(content);
 }
-function inventoryCard(item){
+function inventoryCard(item,time){
  const card=node("details","inventory-card inventory-"+item.type);card.dataset.type=item.type;card.dataset.itemId=item.id;
  const summary=node("summary","");
  const label={entidad:"Entidad",relacion:"Relación",idea:"Idea",acontecimiento:"Acontecimiento"}[item.type];
  summary.append(node("span","inventory-kind",label),document.createTextNode(" "+item.title));
  if(item.type==="idea"&&item.reference>1)summary.append(node("small",""," · ref. "+item.reference));
- const provenance={presentador:"Presentador · identificación del episodio",mencion:"Mención literal",literal:"Pasaje literal",temporal:"Minutaje editorial",tramo:"Tramo del análisis"}[item.mode];
+ const provenance={revisado:"Pasaje revisado",mencion:"Mención literal",temporal:`Minutaje editorial · ${item.locatorTime}`,tramo:"Pasaje del análisis"}[item.mode];
  if(provenance){
   const lineCount=item.range?item.range[1]-item.range[0]:0;
-  summary.append(node("small","inventory-provenance",lineCount>1?`${provenance} · ${lineCount} líneas`:provenance));
+  const parts=[provenance];
+  if(lineCount)parts.push(lineCount===1?"1 línea":`${lineCount} líneas`);
+  if(item.episodeEvidence)parts.push("Ficha del episodio");
+  summary.append(node("small","inventory-provenance",parts.join(" · ")));
  }
  card.append(summary);
  const body=node("div","inventory-detail");
  if(item.subtitle)body.append(node("p","",item.subtitle));
- if(item.detail)body.append(node("p","",item.detail));
- if(item.evidence)body.append(node("p","","Evidencia registrada: "+item.evidence));
- if(item.evidenceRange)body.append(node("p","",item.evidenceRange));
+ if(item.observation){
+  body.append(node("b","inventory-field","Qué aporta el pasaje"),node("p","",`${time} · ${item.observation}`));
+ }
+ if(item.episodeEvidence){
+  const episode=item.episodeEvidence;
+  const link=node("a","inventory-field",episode.label+" ↗");
+  link.href=episode.url;link.target="_blank";link.rel="noopener noreferrer";
+  body.append(link,node("p","",episode.contribution));
+ }
+ if(item.detail){
+  if(item.type!=="acontecimiento")body.append(node("b","inventory-field",item.type==="idea"?"Idea formulada en el análisis":"Contexto de la ficha en el grafo"));
+  body.append(node("p","",item.detail));
+ }
  if(item.limits)body.append(node("p","","Límite: "+item.limits));
  if(item.status)body.append(node("p","inventory-status","Estado: "+item.status.replaceAll("_"," ")));
  if(item.url&&/^https:\/\//.test(item.url)){const link=node("a","",item.sourceLabel?"Fuente de contraste ↗":"Abrir referencia ↗");link.href=item.url;link.target="_blank";link.rel="noopener noreferrer";body.append(link);}
