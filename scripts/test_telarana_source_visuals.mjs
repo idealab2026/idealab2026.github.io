@@ -107,7 +107,7 @@ assert.equal(externalOnly.length,10);
 assert(externalOnly.every(item=>item.index===null&&item.url&&!item.url.startsWith(f01review.metadata.url)),"El contexto externo no debe anclarse falsamente al vídeo");
 assert(visual.includes('fetch("./f01-analysis-map.json?')&&visual.includes('Contexto documentado fuera del podcast'));
 const links=fs.readFileSync(root+"source-analysis-links.js","utf8");
-for(const code of ["01","95","96","97"])assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(code==="01"?"inventario-completo":"publica-20261215")+'"'));
+for(const code of ["01","95","96","97"])assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(code==="01"?"llaves-individuales":"publica-20261215")+'"'));
 const transcript=JSON.parse(fs.readFileSync(root+"analisis-fuente/f95-transcript.json","utf8"));
 assert.equal(transcript.captions[0].time,"0:00");
 assert.equal(transcript.captions.at(-1).time,"50:54");
