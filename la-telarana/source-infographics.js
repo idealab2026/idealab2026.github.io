@@ -7,6 +7,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "05": "/la-telarana/infografias/f05-mapa-politico-y-prueba-judicial.png",
   "06": "/la-telarana/infografias/f06-villarejo-testimonio-y-prueba.png",
   "07": "/la-telarana/infografias/f07-chicote-periodismo-de-investigacion.png",
+  "08": "/la-telarana/infografias/f08-venezuela-villarejo-documentos.png",
   "94": "/la-telarana/infografias/f94-obama-ia-confianza-democratica.png",
   "95": "/la-telarana/infografias/f95-palantir-promesa-prueba.png",
   "96": "/la-telarana/infografias/f96-progreso-ia-poder.png",
