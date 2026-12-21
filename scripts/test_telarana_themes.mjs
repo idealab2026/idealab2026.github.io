@@ -5,6 +5,33 @@ import vm from "node:vm";
 import {loadTelaranaGraph} from "./load-telarana-graph.mjs";
 
 const {nodes, edges, entries, aliases, tracker, window, html} = loadTelaranaGraph();
+{
+ const book=window.IdeaLabBibliography.find(b=>b.order===91);
+ const entry=entries.find(x=>x.id===book.id);
+ const chapter=book.entityGraph.nodes.filter(n=>n.chapterReferences?.some(ref=>ref.chapter===3));
+ const scoped=tracker.filter(nodes,edges,new Set([book.id]));
+ assert.equal(chapter.length,182,"F91 · identidades citadas en el capítulo 3");
+ assert.equal(new Set(chapter.map(n=>aliases[n.id]||n.id)).size,182,"Evitar duplicación por alias");
+ assert.equal(new Set(entry.chapterEntities).size,182);
+ assert(entry.entities.includes("Agenda 2030")&&!entry.entities.includes(book.title));
+ assert(entry.chapterEntities.includes("Rebelión en la granja")&&!entry.chapterEntities.includes("Agenda 2030"));
+ assert.equal(aliases[book.id+"-c03-mediterraneo"],"libro-conde-montecristo-mediterraneo");
+ const refs=chapter.flatMap(n=>n.chapterReferences),hash=book.canonicalDriveReview.sha256;
+ assert.equal(refs.length,336);
+ assert(refs.every(r=>r.archiveSha256===hash&&r.characterRange[0]>=106367&&r.characterRange[0]<r.characterRange[1]&&r.characterRange[1]<=153219));
+ for(const item of chapter){
+  const node=scoped.nodes.find(n=>n.id===(aliases[item.id]||item.id));
+  assert(entry.chapterEntities.includes(node.name)&&entry.entities.includes(node.name),node.name);
+  const notes=node.podcastNotes.filter(note=>note.episodeId===book.id);
+  assert.equal(notes.length,item.chapterReferences.length,"Conservar cada pasaje de "+node.name);
+  assert(notes.every(n=>n.timeSec===null&&n.status==="mencion_en_obra"));
+ }
+ const links=book.relationships.filter(r=>r.chapter3Range);
+ assert.equal(links.length,49,"F91 · relaciones entre entidades distintas de la obra");
+ assert(links.every(r=>r.claimStatus==="mencion_en_obra"&&r.chapter3Range[0]>=106367&&r.chapter3Range[1]<=153219));
+ assert.equal(scoped.nodes.length,book.entityGraph.nodes.length);
+ assert.equal(scoped.edges.length,book.entityGraph.edges.length);
+}
 const monte=window.IdeaLabBibliography.find(b=>b.slug==="conde-montecristo");
 assert.equal(monte.progress.sections[0].percent,100,"F83 capítulo 1 de entidades completo");
 assert.equal(monte.progress.sections[1].percent,100,"F83 capítulo 2 de entidades completo");

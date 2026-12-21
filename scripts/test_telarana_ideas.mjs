@@ -89,6 +89,22 @@ const books=context.window.IdeaLabBibliography;
 const bookIds=new Set(books.map(b=>b.id));
 const isSource=id=>/^F\d{2,}$/.test(id)||bookIds.has(id);
 const graph=context.window.IDEALAB_IDEAS_GRAPH;
+{
+ const book=books.find(b=>b.order===91), inChapter=e=>e.sourceId===book.id&&e.chapter===3;
+ const items=graph.nodes.filter(n=>n.evidence.some(inChapter));
+ const ids=new Set(items.map(n=>n.id)),evidence=items.flatMap(n=>n.evidence.filter(inChapter));
+ assert.equal(items.length,25,"F91 · ideas del capítulo 3");
+ assert.equal(evidence.length,37);
+ assert(evidence.every(e=>e.archiveSha256===book.canonicalDriveReview.sha256&&e.characterRange[0]>=106367&&e.characterRange[1]<=153219));
+ for(const key of ["salamanca","prosperidad","cuba"]){
+  const idea=items.find(n=>n.id==="idea-f91-"+key);
+  assert(idea.evidence.some(e=>!inChapter(e)),"Respetar evidencia previa de "+idea.id);
+ }
+ const links=graph.edges.filter(e=>e.id.startsWith("r-f91-c03-"));
+ assert.equal(links.length,26);
+ assert(links.every(e=>ids.has(e.from)&&ids.has(e.to)&&e.evidence.length===2&&e.evidence.every(inChapter)));
+ assert.deepEqual(new Set(links.flatMap(e=>[e.from,e.to])),ids,"Ideas de F91 sin relación conceptual");
+}
 assert.equal(graph.schemaVersion,1);
 assert(ideas.includes('src="./data-f84-review.js'),"Falta módulo de revisión conceptual F84");
 assert(graph.nodes.some(n=>n.id==="idea-f84-qa-disonancia"&&n.kind==="concepto"&&n.evidence.some(e=>e.sourceId==="libro-sapiens")),"Falta disonancia cognitiva F84");
