@@ -46,7 +46,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
     title:"Mapa de la corrupción del PSOE · Análisis de la publicación del Partido Popular",
     url:"https://latramapsoe.es/",evidence:true,documentary:true,captionCount:0,
     method:"Captura documental del 5 de diciembre de 2026. La selección y las cifras son del editor del portal. Consultar las resoluciones para distinguir investigación, acusación, condena y firmeza. La copia literal se conserva en privado.",
-    infographic:"/la-telarana/infografias/f05-mapa-politico-y-prueba-judicial.png"
+    infographic:"/la-telarana/infografias/f05-resumen-mapa-del-pp-en-cifras.png"
   },
   "06":{
     title:"The Wild Project #253 · Entrevista a José Manuel Villarejo",

@@ -258,102 +258,67 @@
   },
   {
     "code": "05",
-    "file": "f05-mapa-politico-y-prueba-judicial.png",
+    "file": "f05-resumen-mapa-del-pp-en-cifras.png",
     "tags": "DOCUMENTO  ·  F05",
-    "title": "Un mapa político\nbajo contraste judicial",
-    "credit": "Publicación del Partido Popular · Captura del 5 de diciembre de 2026",
+    "title": "Las 19 causas\ndel mapa del PP",
+    "credit": "Partido Popular · Mapa de la corrupción\nCaptura del 5 de diciembre de 2026",
     "accent": "394E70",
     "tint": "E5EAF1",
-    "thesis": "El portal del Partido Popular reúne causas y personas bajo un encuadre político. La ficha de cada caso se contrasta con su estado procesal y con la resolución pertinente.",
-    "section": "Cómo está construido el mapa",
+    "thesis": "El PP agrupa 131 personas en 19 causas y piezas sobre el entorno del PSOE y del Gobierno. Ocho fichas aparecen en más de un procedimiento.",
+    "section": "Del contrato de emergencia al rescate aéreo",
     "keys": [
       {
-        "title": "19 fichas de causas",
-        "body": "El número corresponde a la captura analizada del portal y a la selección de su editor.",
-        "icon": "folder"
+        "title": "Las mascarillas",
+        "period": "Línea 43",
+        "body": "El PP sitúa el origen del caso Koldo en las compras de emergencia durante la pandemia. La pieza principal recoge presuntas comisiones a intermediarios.",
+        "icon": "shippingbox"
       },
       {
-        "title": "131 registros",
-        "body": "El directorio indexa personas. Cada ficha necesita su propia comprobación procesal.",
-        "icon": "person.text.rectangle"
+        "title": "La obra pública",
+        "period": "Línea 44",
+        "body": "Otra pieza del caso Koldo reúne 22 contratos de obra pública. La sospecha es que la misma red habría favorecido a determinadas constructoras en las adjudicaciones.",
+        "icon": "building.2"
       },
       {
-        "title": "Investigación",
-        "body": "La apertura de diligencias o la inclusión en una causa sitúan una fase procesal.",
-        "icon": "magnifyingglass"
+        "title": "El IVA del combustible",
+        "period": "Línea 46",
+        "body": "El PP cifra en 182 millones de euros el presunto fraude de IVA en hidrocarburos. Con 31 personas investigadas según el portal, es la causa más numerosa del mapa.",
+        "icon": "fuelpump"
       },
       {
-        "title": "Acusación",
-        "body": "Una petición de pena expresa la posición de una parte en el procedimiento.",
+        "title": "Dos aerolíneas",
+        "period": "Línea 49",
+        "body": "El mapa separa el rescate de Plus Ultra, donde señala posibles influencias y blanqueo, de la ayuda a Air Europa, para la que cita una petición de actas y correos.",
+        "icon": "airplane"
+      },
+      {
+        "title": "Los fondos europeos",
+        "period": "Línea 55",
+        "body": "Dentro del caso Begoña, el PP destaca una adjudicación de Red.es a una empresa vinculada a Juan Carlos Barrabés. El contrato se financió con fondos europeos.",
         "icon": "doc.text"
       },
       {
-        "title": "Condena y firmeza",
-        "body": "Una condena se comprueba en la resolución, junto con su fecha y los recursos que procedan.",
-        "icon": "checkmark.seal"
-      },
-      {
-        "title": "La suma del portal",
-        "body": "El máximo teórico es un cálculo del editor. Las penas impuestas se leen en cada fallo.",
-        "icon": "sum"
+        "title": "Los pagos de Correos",
+        "period": "Línea 58",
+        "body": "La última pieza que recoge el mapa se abrió, según el PP, en noviembre de 2026. Atribuye a Correos presuntos pagos sin contrato y vincula a dos personas.",
+        "icon": "envelope"
       }
     ],
-    "topics": [
+    "topics": [],
+    "reading": "De dónde salen los 2.444 años",
+    "notes": [
       {
-        "title": "Portal de partido",
-        "body": "",
-        "icon": "newspaper"
-      },
-      {
-        "title": "Directorio",
-        "body": "",
+        "title": "Dos bases distintas",
+        "body": "La explicación del PP habla de 97 personas. Cuatro líneas después, el desglose usa como base el directorio de 131.",
         "icon": "person.3"
       },
       {
-        "title": "Causas judiciales",
-        "body": "",
-        "icon": "folder"
-      },
-      {
-        "title": "Investigación",
-        "body": "",
-        "icon": "magnifyingglass"
-      },
-      {
-        "title": "Acusación",
-        "body": "",
-        "icon": "doc.text"
-      },
-      {
-        "title": "Sentencia",
-        "body": "",
-        "icon": "building.columns"
-      },
-      {
-        "title": "Firmeza",
-        "body": "",
-        "icon": "checkmark.seal"
-      },
-      {
-        "title": "Fecha de captura",
-        "body": "",
-        "icon": "calendar"
+        "title": "El peso de dos delitos",
+        "body": "La malversación suma 696 años teóricos y la organización criminal, 688. Juntas aportan más de la mitad del total.",
+        "icon": "sum"
       }
     ],
-    "reading": "Dos capas de evidencia",
-    "notes": [
-      {
-        "title": "El inventario del editor",
-        "body": "La copia fechada permite reconstruir qué seleccionó y cómo lo presentó el portal en ese momento.",
-        "icon": "archivebox"
-      },
-      {
-        "title": "Los documentos judiciales",
-        "body": "El análisis aporta contraste parcial para las 19 causas. Cada situación personal requiere leer su resolución y las actuaciones posteriores.",
-        "icon": "doc.text.magnifyingglass"
-      }
-    ],
-    "footer": "Antes de interpretar una ficha, comprueba el procedimiento, la fecha, la resolución y su grado de firmeza."
+    "footer": "El PP clasifica a 114 personas como investigadas, a 2 como procesadas y a 15 como condenadas. Los 2.444 años son una suma de máximos teóricos."
   },
   {
     "code": "06",
