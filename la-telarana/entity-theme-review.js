@@ -1381,6 +1381,10 @@ window.IDEA_TELARANA_THEME_REVIEW = {
     "espana",
     "documentacion_espanola"
   ],
+  "f05-hc-borme-2025": [
+    "espana",
+    "documentacion_espanola"
+  ],
   "f05-hc-borme-capital-2021": [
     "espana",
     "documentacion_espanola"

@@ -7065,7 +7065,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     },
     {
       "id": "f05-hc-borme-2020",
-      "name": "Cambio de administrador de Villafuel",
+      "name": "Cambio de administrador de Villafuel (2020)",
       "kind": "Documento",
       "subtitle": "26/11/2020 · BORME 414887",
       "note": "Publicación de cese de Jesús Callejón Amorós y nombramiento de Pedro Antonio Marín Alba como administrador único; asiento de 19/11/2020. Acredita cargo registral, no control efectivo ni responsabilidad penal.",
@@ -7105,7 +7105,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     },
     {
       "id": "f05-hc-borme-2025",
-      "name": "Cambio de administrador de Villafuel",
+      "name": "Cambio de administrador de Villafuel (2025)",
       "kind": "Documento",
       "subtitle": "21/01/2025 · BORME 28376",
       "note": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal. La inscripción acredita el cambio societario, no los hechos investigados ni su resultado.",
