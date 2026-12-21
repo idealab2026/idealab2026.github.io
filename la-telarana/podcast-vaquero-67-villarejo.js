@@ -1,4 +1,4 @@
-/* IDEA LAB · Fuente 08: menciones editoriales documentadas, sin transcripción del episodio; fallo judicial externo separado. */
+/* IDEA LAB · Fuente 08: subtítulos con minutaje, ficha editorial y resoluciones externas diferenciadas. */
 window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
   "metadata": {
     "id": "vaquero-67-villarejo-2025-10",
@@ -127,12 +127,12 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · referencia editorial sin transcripción",
+          "title": "Fuente 08 · ficha editorial del episodio",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
           "status": "metadato_editorial_no_transcripcion",
-          "text": "La plataforma iVoox identifica un episodio del Vaquero Podcast con Roberto Vaquero como anfitrión y José Manuel Villarejo como invitado, publicado en su catálogo el 22 de octubre de 2025. El título nombra a Maduro, Zapatero e Iglesias. La sinopsis anuncia alegaciones sobre Venezuela y Podemos, sin aportar grabaciones, declaraciones textuales ni pruebas. No se dispone todavía de una transcripción íntegra ni de minutos para reconstruir el contenido."
+          "text": "La plataforma iVoox identifica un episodio del Vaquero Podcast con Roberto Vaquero como anfitrión y José Manuel Villarejo como invitado, publicado en su catálogo el 22 de octubre de 2025. El título nombra a Maduro, Zapatero e Iglesias. La sinopsis anuncia alegaciones sobre Venezuela y Podemos, sin aportar grabaciones, declaraciones textuales ni pruebas. La revisión de los pasajes utiliza además 2.926 subtítulos con marcas de tiempo, pendientes de cotejo con el audio."
         }
       ]
     },
@@ -148,7 +148,7 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · referencia editorial sin transcripción",
+          "title": "Fuente 08 · ficha editorial del episodio",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
@@ -171,19 +171,19 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "name": "José Manuel Villarejo",
       "kind": "Persona",
       "subtitle": "Excomisario · invitado del episodio",
-      "note": "Excomisario de la Policía Nacional española y figura pública vinculada a la investigación judicial de la denominada Operación Tándem. La ficha editorial del episodio #67 lo identifica como entrevistado. El hecho de que se anuncien declaraciones sobre Maduro, Zapatero, Iglesias o Podemos no demuestra la veracidad de acusaciones políticas, financieras o delictivas; el audio aún no se ha transcrito en nuestro repositorio documental.",
+      "note": "Excomisario de la Policía Nacional española y figura pública vinculada a la investigación judicial de la denominada Operación Tándem. La ficha editorial del episodio #67 lo identifica como entrevistado. El hecho de que se anuncien declaraciones sobre Maduro, Zapatero, Iglesias o Podemos no demuestra la veracidad de acusaciones políticas, financieras o delictivas. La copia de subtítulos permite localizar las intervenciones y queda pendiente su cotejo con el audio.",
       "source": "https://www.congreso.es/es/fotonoticias?_fotonoticias_fotonId=3623&_fotonoticias_mvcPath=detalle&p_p_id=fotonoticias&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
       "photo": "",
       "topic3d": "politica",
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · referencia editorial sin transcripción",
+          "title": "Fuente 08 · ficha editorial del episodio",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.congreso.es/es/fotonoticias?_fotonoticias_fotonId=3623&_fotonoticias_mvcPath=detalle&p_p_id=fotonoticias&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
           "status": "metadato_editorial_no_transcripcion",
-          "text": "Excomisario de la Policía Nacional española y figura pública vinculada a la investigación judicial de la denominada Operación Tándem. La ficha editorial del episodio #67 lo identifica como entrevistado. El hecho de que se anuncien declaraciones sobre Maduro, Zapatero, Iglesias o Podemos no demuestra la veracidad de acusaciones políticas, financieras o delictivas; el audio aún no se ha transcrito en nuestro repositorio documental."
+          "text": "Excomisario de la Policía Nacional española y figura pública vinculada a la investigación judicial de la denominada Operación Tándem. La ficha editorial del episodio #67 lo identifica como entrevistado. El hecho de que se anuncien declaraciones sobre Maduro, Zapatero, Iglesias o Podemos no demuestra la veracidad de acusaciones políticas, financieras o delictivas. La copia de subtítulos permite localizar las intervenciones y queda pendiente su cotejo con el audio."
         },
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
@@ -309,7 +309,7 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · referencia editorial sin transcripción",
+          "title": "Fuente 08 · ficha editorial del episodio",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
@@ -332,19 +332,19 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "name": "José Luis Rodríguez Zapatero",
       "kind": "Persona",
       "subtitle": "Expresidente del Gobierno español · mencionado en título y sinopsis",
-      "note": "José Luis Rodríguez Zapatero, dirigente del PSOE, fue presidente del Gobierno de España entre 2004 y 2011. Su nombre figura en el título y la sinopsis promocional del episodio. En ausencia del texto íntegro no cabe reconstruir lo que Villarejo le atribuyó ni presentar como comprobados posibles vínculos económicos o políticos con Venezuela. Toda relación distinta a su mención editorial exige evidencia independiente.",
+      "note": "José Luis Rodríguez Zapatero, dirigente del PSOE, fue presidente del Gobierno de España entre 2004 y 2011. Su nombre figura en el título y la sinopsis promocional del episodio. La conversación incluye una pregunta sobre las consecuencias que tendría para él un cambio político en Venezuela. Las hipótesis que expone el invitado requieren comprobación independiente.",
       "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
       "photo": "",
       "topic3d": "politica",
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · referencia editorial sin transcripción",
+          "title": "Fuente 08 · ficha editorial del episodio",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
           "status": "metadato_editorial_no_transcripcion",
-          "text": "José Luis Rodríguez Zapatero, dirigente del PSOE, fue presidente del Gobierno de España entre 2004 y 2011. Su nombre figura en el título y la sinopsis promocional del episodio. En ausencia del texto íntegro no cabe reconstruir lo que Villarejo le atribuyó ni presentar como comprobados posibles vínculos económicos o políticos con Venezuela. Toda relación distinta a su mención editorial exige evidencia independiente."
+          "text": "José Luis Rodríguez Zapatero, dirigente del PSOE, fue presidente del Gobierno de España entre 2004 y 2011. Su nombre figura en el título y la sinopsis promocional del episodio. La conversación incluye una pregunta sobre las consecuencias que tendría para él un cambio político en Venezuela. Las hipótesis que expone el invitado requieren comprobación independiente."
         },
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
@@ -369,7 +369,7 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · referencia editorial sin transcripción",
+          "title": "Fuente 08 · ficha editorial del episodio",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
@@ -408,7 +408,7 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · referencia editorial sin transcripción",
+          "title": "Fuente 08 · ficha editorial del episodio",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.poderjudicial.es/stfls/AUDIENCIA%20NACIONAL/JURISPRUDENCIA/2022-6-27%20Provid%20JCI%206%20archivo.pdf",
@@ -438,7 +438,7 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · referencia editorial sin transcripción",
+          "title": "Fuente 08 · ficha editorial del episodio",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.poderjudicial.es/stfls/AUDIENCIA%20NACIONAL/JURISPRUDENCIA/2022-6-27%20Provid%20JCI%206%20archivo.pdf",
@@ -504,7 +504,7 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · sin minutaje ni atribución textual",
+          "title": "Fuente 08 · contexto documental",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
@@ -526,7 +526,7 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · sin minutaje ni atribución textual",
+          "title": "Fuente 08 · contexto documental",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
@@ -541,19 +541,19 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "b": "f08-maduro",
       "type": "Mencionado en título promocional",
       "confidence": "documentado",
-      "note": "Nicolás Maduro aparece en el título original. No existe aquí transcripción que permita afirmar el contenido de las declaraciones que se realizan acerca de él ni relación directa con otros actores.",
+      "note": "Nicolás Maduro aparece en el título original. Los subtítulos recogen una pregunta sobre su continuidad en el poder y una predicción del entrevistado. La mención no acredita una relación con las demás personas citadas.",
       "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
       "episodeId": "vaquero-67-villarejo-2025-10",
       "claimStatus": "mencion_editorial_o_contraste_judicial_no_prueba_de_acusacion",
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · sin minutaje ni atribución textual",
+          "title": "Fuente 08 · contexto documental",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
           "status": "hecho_editorial_o_judicial",
-          "text": "Nicolás Maduro aparece en el título original. No existe aquí transcripción que permita afirmar el contenido de las declaraciones que se realizan acerca de él ni relación directa con otros actores."
+          "text": "Nicolás Maduro aparece en el título original. Los subtítulos recogen una pregunta sobre su continuidad en el poder y una predicción del entrevistado. La mención no acredita una relación con las demás personas citadas."
         }
       ]
     },
@@ -570,7 +570,7 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · sin minutaje ni atribución textual",
+          "title": "Fuente 08 · contexto documental",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
@@ -592,7 +592,7 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · sin minutaje ni atribución textual",
+          "title": "Fuente 08 · contexto documental",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
@@ -607,19 +607,19 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "b": "f08-podemos",
       "type": "Partido mencionado en descripción",
       "confidence": "documentado",
-      "note": "La descripción de la distribuidora alude a Podemos como uno de los asuntos que supuestamente se comentan. La mención no demuestra acusaciones ni valida el relato promocional.",
+      "note": "La sinopsis menciona a Podemos. En la entrevista, Villarejo dice haber recibido información sobre reuniones. Ese testimonio por sí solo no demuestra la existencia de financiación irregular.",
       "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
       "episodeId": "vaquero-67-villarejo-2025-10",
       "claimStatus": "mencion_editorial_o_contraste_judicial_no_prueba_de_acusacion",
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · sin minutaje ni atribución textual",
+          "title": "Fuente 08 · contexto documental",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
           "status": "hecho_editorial_o_judicial",
-          "text": "La descripción de la distribuidora alude a Podemos como uno de los asuntos que supuestamente se comentan. La mención no demuestra acusaciones ni valida el relato promocional."
+          "text": "La sinopsis menciona a Podemos. En la entrevista, Villarejo dice haber recibido información sobre reuniones. Ese testimonio por sí solo no demuestra la existencia de financiación irregular."
         }
       ]
     },
@@ -636,7 +636,7 @@ window.IDEA_TELARANA_SOURCE08_EDITORIAL = {
       "podcastNotes": [
         {
           "episodeId": "vaquero-67-villarejo-2025-10",
-          "title": "Fuente 08 · sin minutaje ni atribución textual",
+          "title": "Fuente 08 · contexto documental",
           "publishedAt": "2025-10-22",
           "timeSec": null,
           "source": "https://www.poderjudicial.es/stfls/AUDIENCIA%20NACIONAL/JURISPRUDENCIA/2022-6-27%20Provid%20JCI%206%20archivo.pdf",

@@ -172,7 +172,8 @@ function build(code,raw){
   return url&&!url.startsWith(original)?{documentEvidence:{label:"Fuente de contraste",url}}:{};
  };
  function attach(item,type){
-  const originalNote=notes(item).find(note=>note.episodeId===episodeId&&note.source?.startsWith(original)&&Number.isFinite(note.timeSec));
+  // Keep the original occurrence when a new passage expands on a short mention.
+  const originalNote=notes(item).find(note=>!note.passageReview&&note.episodeId===episodeId&&note.source?.startsWith(original)&&Number.isFinite(note.timeSec));
   const pin=checked[code]?.[item.id];
   if(pin){
    const spans=verifiedSpans(captions,pin,item.id);

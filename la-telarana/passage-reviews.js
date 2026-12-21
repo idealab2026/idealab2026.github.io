@@ -30016,6 +30016,63 @@ const reviews = {
             }
           ],
           "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        },
+        {
+          "range": [
+            6,
+            11
+          ],
+          "time": "00:00:16",
+          "spans": [
+            {
+              "index": 6,
+              "start": 13,
+              "end": 34
+            },
+            {
+              "index": 7,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 7,
+              "start": 12,
+              "end": 31
+            },
+            {
+              "index": 8,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El avance presenta una pregunta sobre la continuidad de Maduro y la predicción del invitado.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            695,
+            698
+          ],
+          "time": "00:29:13",
+          "spans": [
+            {
+              "index": 695,
+              "start": 12,
+              "end": 38
+            },
+            {
+              "index": 696,
+              "start": 12,
+              "end": 25
+            },
+            {
+              "index": 697,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "La respuesta formula una previsión y conserva la expresión de probabilidad del entrevistado.",
+          "support": "testimonio"
         }
       ],
       "f08-edge-maduro": [
@@ -30033,6 +30090,99 @@ const reviews = {
             }
           ],
           "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        },
+        {
+          "range": [
+            6,
+            11
+          ],
+          "time": "00:00:16",
+          "spans": [
+            {
+              "index": 6,
+              "start": 13,
+              "end": 34
+            },
+            {
+              "index": 7,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 7,
+              "start": 12,
+              "end": 31
+            },
+            {
+              "index": 8,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El avance presenta una pregunta sobre la continuidad de Maduro y la predicción del invitado.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            695,
+            698
+          ],
+          "time": "00:29:13",
+          "spans": [
+            {
+              "index": 695,
+              "start": 12,
+              "end": 38
+            },
+            {
+              "index": 696,
+              "start": 12,
+              "end": 25
+            },
+            {
+              "index": 697,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "La respuesta formula una previsión y conserva la expresión de probabilidad del entrevistado.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            811,
+            819
+          ],
+          "time": "00:33:58",
+          "spans": [
+            {
+              "index": 812,
+              "start": 27,
+              "end": 33
+            },
+            {
+              "index": 813,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 813,
+              "start": 9,
+              "end": 36
+            },
+            {
+              "index": 815,
+              "start": 4,
+              "end": 23
+            },
+            {
+              "index": 817,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El presentador plantea un escenario hipotético y el invitado matiza su respuesta. La pregunta vincula dos temas de la entrevista y no acredita una operación conjunta.",
+          "support": "testimonio"
         }
       ],
       "f08-zapatero": [
@@ -30050,6 +30200,83 @@ const reviews = {
             }
           ],
           "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        },
+        {
+          "range": [
+            811,
+            819
+          ],
+          "time": "00:33:58",
+          "spans": [
+            {
+              "index": 812,
+              "start": 27,
+              "end": 33
+            },
+            {
+              "index": 813,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 813,
+              "start": 9,
+              "end": 36
+            },
+            {
+              "index": 815,
+              "start": 4,
+              "end": 23
+            },
+            {
+              "index": 817,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El presentador plantea un escenario hipotético y el invitado matiza su respuesta. La pregunta vincula dos temas de la entrevista y no acredita una operación conjunta.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            842,
+            855
+          ],
+          "time": "00:35:04",
+          "spans": [
+            {
+              "index": 842,
+              "start": 30,
+              "end": 38
+            },
+            {
+              "index": 843,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 843,
+              "start": 19,
+              "end": 32
+            },
+            {
+              "index": 850,
+              "start": 0,
+              "end": 33
+            },
+            {
+              "index": 851,
+              "start": 33,
+              "end": 39
+            },
+            {
+              "index": 852,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Villarejo relata el contenido de una comunicación que dice haber visto y rectifica el nombre al hablar. El pasaje conserva la rectificación y la atribución indirecta.",
+          "support": "testimonio"
         }
       ],
       "f08-edge-zapatero": [
@@ -30067,6 +30294,83 @@ const reviews = {
             }
           ],
           "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        },
+        {
+          "range": [
+            811,
+            819
+          ],
+          "time": "00:33:58",
+          "spans": [
+            {
+              "index": 812,
+              "start": 27,
+              "end": 33
+            },
+            {
+              "index": 813,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 813,
+              "start": 9,
+              "end": 36
+            },
+            {
+              "index": 815,
+              "start": 4,
+              "end": 23
+            },
+            {
+              "index": 817,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El presentador plantea un escenario hipotético y el invitado matiza su respuesta. La pregunta vincula dos temas de la entrevista y no acredita una operación conjunta.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            842,
+            855
+          ],
+          "time": "00:35:04",
+          "spans": [
+            {
+              "index": 842,
+              "start": 30,
+              "end": 38
+            },
+            {
+              "index": 843,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 843,
+              "start": 19,
+              "end": 32
+            },
+            {
+              "index": 850,
+              "start": 0,
+              "end": 33
+            },
+            {
+              "index": 851,
+              "start": 33,
+              "end": 39
+            },
+            {
+              "index": 852,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Villarejo relata el contenido de una comunicación que dice haber visto y rectifica el nombre al hablar. El pasaje conserva la rectificación y la atribución indirecta.",
+          "support": "testimonio"
         }
       ],
       "f08-podemos": [
@@ -30084,6 +30388,155 @@ const reviews = {
             }
           ],
           "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        },
+        {
+          "range": [
+            0,
+            6
+          ],
+          "time": "00:00:00",
+          "spans": [
+            {
+              "index": 0,
+              "start": 7,
+              "end": 23
+            },
+            {
+              "index": 1,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 2,
+              "start": 33,
+              "end": 38
+            },
+            {
+              "index": 3,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3,
+              "start": 19,
+              "end": 38
+            }
+          ],
+          "observation": "En el avance, Villarejo afirma haber recibido información sobre reuniones. En este pasaje habla de contactos, sin citar el procedimiento sobre financiación.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            396,
+            412
+          ],
+          "time": "00:16:00",
+          "spans": [
+            {
+              "index": 396,
+              "start": 26,
+              "end": 30
+            },
+            {
+              "index": 397,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 398,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 400,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 400,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 408,
+              "start": 17,
+              "end": 33
+            },
+            {
+              "index": 409,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "El entrevistado amplía el relato sobre supuestas reuniones en Venezuela. La providencia judicial recogida en el contexto de la fuente trata una cuestión distinta.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            468,
+            477
+          ],
+          "time": "00:19:30",
+          "spans": [
+            {
+              "index": 469,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "index": 469,
+              "start": 29,
+              "end": 33
+            },
+            {
+              "index": 470,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 474,
+              "start": 0,
+              "end": 38
+            }
+          ],
+          "observation": "Villarejo reproduce un consejo que dice haber dado ante una posible extradición. El pasaje permite identificar al partido y al interlocutor, sin acreditar el contenido de la información.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            624,
+            630
+          ],
+          "time": "00:26:06",
+          "spans": [
+            {
+              "index": 624,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 625,
+              "start": 3,
+              "end": 8
+            },
+            {
+              "index": 626,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 627,
+              "start": 20,
+              "end": 37
+            },
+            {
+              "index": 628,
+              "start": 30,
+              "end": 38
+            }
+          ],
+          "observation": "El invitado atribuye a Hugo datos sobre los asistentes a reuniones. La frase resulta insuficiente para deducir una transferencia de dinero.",
+          "support": "testimonio"
         }
       ],
       "f08-edge-podemos": [
@@ -30101,6 +30554,155 @@ const reviews = {
             }
           ],
           "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        },
+        {
+          "range": [
+            0,
+            6
+          ],
+          "time": "00:00:00",
+          "spans": [
+            {
+              "index": 0,
+              "start": 7,
+              "end": 23
+            },
+            {
+              "index": 1,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 2,
+              "start": 33,
+              "end": 38
+            },
+            {
+              "index": 3,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3,
+              "start": 19,
+              "end": 38
+            }
+          ],
+          "observation": "En el avance, Villarejo afirma haber recibido información sobre reuniones. En este pasaje habla de contactos, sin citar el procedimiento sobre financiación.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            396,
+            412
+          ],
+          "time": "00:16:00",
+          "spans": [
+            {
+              "index": 396,
+              "start": 26,
+              "end": 30
+            },
+            {
+              "index": 397,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 398,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 400,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 400,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 408,
+              "start": 17,
+              "end": 33
+            },
+            {
+              "index": 409,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "El entrevistado amplía el relato sobre supuestas reuniones en Venezuela. La providencia judicial recogida en el contexto de la fuente trata una cuestión distinta.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            468,
+            477
+          ],
+          "time": "00:19:30",
+          "spans": [
+            {
+              "index": 469,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "index": 469,
+              "start": 29,
+              "end": 33
+            },
+            {
+              "index": 470,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 474,
+              "start": 0,
+              "end": 38
+            }
+          ],
+          "observation": "Villarejo reproduce un consejo que dice haber dado ante una posible extradición. El pasaje permite identificar al partido y al interlocutor, sin acreditar el contenido de la información.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            624,
+            630
+          ],
+          "time": "00:26:06",
+          "spans": [
+            {
+              "index": 624,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 625,
+              "start": 3,
+              "end": 8
+            },
+            {
+              "index": 626,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 627,
+              "start": 20,
+              "end": 37
+            },
+            {
+              "index": 628,
+              "start": 30,
+              "end": 38
+            }
+          ],
+          "observation": "El invitado atribuye a Hugo datos sobre los asistentes a reuniones. La frase resulta insuficiente para deducir una transferencia de dinero.",
+          "support": "testimonio"
         }
       ],
       "f50-napoleon": [
@@ -30258,6 +30860,298 @@ const reviews = {
             "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/10237",
             "label": "Asamblea Nacional francesa · Joseph Fouché"
           }
+        }
+      ],
+      "f08-hugo-carvajal": [
+        {
+          "range": [
+            442,
+            447
+          ],
+          "time": "00:18:12",
+          "spans": [
+            {
+              "index": 443,
+              "start": 7,
+              "end": 36
+            },
+            {
+              "index": 444,
+              "start": 0,
+              "end": 29
+            },
+            {
+              "index": 445,
+              "start": 25,
+              "end": 35
+            },
+            {
+              "index": 446,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "Villarejo identifica al interlocutor por nombre, apodo y cargo y describe dónde dice haber coincidido con él. El testimonio se distingue de la documentación judicial estadounidense.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            537,
+            545
+          ],
+          "time": "00:22:31",
+          "spans": [
+            {
+              "index": 538,
+              "start": 30,
+              "end": 33
+            },
+            {
+              "index": 539,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 540,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 541,
+              "start": 31,
+              "end": 37
+            }
+          ],
+          "observation": "El entrevistado evoca un intento de extradición y duda sobre el cargo diplomático. En este fragmento no habla de una declaración de culpabilidad.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2457,
+            2461
+          ],
+          "time": "01:40:33",
+          "spans": [
+            {
+              "index": 2457,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 2458,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2459,
+              "start": 0,
+              "end": 26
+            }
+          ],
+          "observation": "Cerca del final, el invitado vuelve a mencionar el tiempo que dice haber compartido con Carvajal.",
+          "support": "testimonio"
+        }
+      ],
+      "f08-mencion-carvajal": [
+        {
+          "range": [
+            442,
+            447
+          ],
+          "time": "00:18:12",
+          "spans": [
+            {
+              "index": 443,
+              "start": 7,
+              "end": 36
+            },
+            {
+              "index": 444,
+              "start": 0,
+              "end": 29
+            },
+            {
+              "index": 445,
+              "start": 25,
+              "end": 35
+            },
+            {
+              "index": 446,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "Villarejo identifica al interlocutor por nombre, apodo y cargo y describe dónde dice haber coincidido con él. El testimonio se distingue de la documentación judicial estadounidense.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            537,
+            545
+          ],
+          "time": "00:22:31",
+          "spans": [
+            {
+              "index": 538,
+              "start": 30,
+              "end": 33
+            },
+            {
+              "index": 539,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 540,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 541,
+              "start": 31,
+              "end": 37
+            }
+          ],
+          "observation": "El entrevistado evoca un intento de extradición y duda sobre el cargo diplomático. En este fragmento no habla de una declaración de culpabilidad.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            549,
+            568
+          ],
+          "time": "00:23:06",
+          "spans": [
+            {
+              "index": 551,
+              "start": 3,
+              "end": 16
+            },
+            {
+              "index": 556,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 560,
+              "start": 26,
+              "end": 32
+            },
+            {
+              "index": 563,
+              "start": 21,
+              "end": 36
+            },
+            {
+              "index": 566,
+              "start": 16,
+              "end": 29
+            }
+          ],
+          "observation": "El nombre, la supuesta intervención del servicio de inteligencia y la atribución al propio interesado aparecen separados. El conjunto permite leer la alegación como testimonio indirecto.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2457,
+            2461
+          ],
+          "time": "01:40:33",
+          "spans": [
+            {
+              "index": 2457,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 2458,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2459,
+              "start": 0,
+              "end": 26
+            }
+          ],
+          "observation": "Cerca del final, el invitado vuelve a mencionar el tiempo que dice haber compartido con Carvajal.",
+          "support": "testimonio"
+        }
+      ],
+      "f08-antonio-tejero": [
+        {
+          "range": [
+            1249,
+            1260
+          ],
+          "time": "00:51:18",
+          "spans": [
+            {
+              "index": 1252,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 1252,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 1253,
+              "start": 4,
+              "end": 18
+            },
+            {
+              "index": 1254,
+              "start": 21,
+              "end": 35
+            },
+            {
+              "index": 1258,
+              "start": 20,
+              "end": 26
+            }
+          ],
+          "observation": "El invitado interpreta qué habría entendido Tejero e identifica a quienes menciona en ese contexto. Los subtítulos permiten localizar su interpretación sin demostrar la intención de los aludidos.",
+          "support": "testimonio"
+        }
+      ],
+      "f08-mencion-tejero": [
+        {
+          "range": [
+            1249,
+            1260
+          ],
+          "time": "00:51:18",
+          "spans": [
+            {
+              "index": 1252,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 1252,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 1253,
+              "start": 4,
+              "end": 18
+            },
+            {
+              "index": 1254,
+              "start": 21,
+              "end": 35
+            },
+            {
+              "index": 1258,
+              "start": 20,
+              "end": 26
+            }
+          ],
+          "observation": "El invitado interpreta qué habría entendido Tejero e identifica a quienes menciona en ese contexto. Los subtítulos permiten localizar su interpretación sin demostrar la intención de los aludidos.",
+          "support": "testimonio"
         }
       ]
     },
@@ -30430,7 +31324,14 @@ const reviews = {
         "disposition": "alta en la fuente",
         "occurrences": 1
       }
-    ]
+    ],
+    "passageAudit": true,
+    "documentNotes": {
+      "f08-archivo-2022": "La providencia acredita el archivo de la causa. Las menciones a reuniones en la entrevista no describen esa decisión judicial.",
+      "f08-edge-archivo": "El vínculo entre el partido y el archivo se establece con la resolución judicial. Las alusiones a Podemos en la entrevista tienen otro alcance.",
+      "study-v8-archivo-causa-financiacion-podemos-2022": "La fecha y el alcance del archivo proceden de la providencia enlazada. El episodio aborda otras alegaciones y no relata ese acto procesal.",
+      "study-f08-carvajal-declaracion-culpabilidad-2025": "El invitado habla de Carvajal y de su extradición. La declaración de culpabilidad corresponde al comunicado estadounidense y carece de pasaje propio en la entrevista."
+    }
   },
   "09": {
     "metadata": {
