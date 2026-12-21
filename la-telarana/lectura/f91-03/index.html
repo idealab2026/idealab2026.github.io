@@ -9,8 +9,8 @@
 <meta name="theme-color" content="#0c1b27">
 <title>F91 · España tiene solución · Capítulo 3 · La Telaraña</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="./lector.css?v=1">
-<script src="./lector.js?v=1" defer></script>
+<link rel="stylesheet" href="./lector.css?v=2">
+<script src="./lector.js?v=2" defer></script>
 </head>
 <body>
 <header>
@@ -25,7 +25,7 @@
   <p class="label">F91 · Capítulo 3</p>
   <h1 id="book">España tiene solución</h1>
   <p class="author">Iván Espinosa de los Monteros</p>
-  <p id="status" role="status">Comprobando la copia de este navegador…</p>
+  <p id="status" role="status">Preparando la lectura…</p>
   <noscript>Activa JavaScript para consultar las fichas y los pasajes.</noscript>
   <div id="importer" hidden>
    <h2>Vincula tu copia privada</h2>
@@ -35,15 +35,17 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h4"/></svg>
     <span id="filename">Elegir archivo HTML</span>
    </label>
-   <details>
-    <summary>Cómo abrirlo en el iPad</summary>
-    <p>Guarda el HTML privado de Drive en Archivos. Pulsa «Elegir archivo HTML» y selecciónalo allí. Usa siempre el mismo navegador y perfil.</p>
-   </details>
   </div>
   <form id="unlock" hidden>
-   <label>Contraseña de esta copia<input id="password" type="password" autocomplete="current-password" required></label>
-   <button class="primary" type="submit">Abrir capítulo</button>
-   <button id="recover" class="quiet" type="button">Volver a vincular el HTML original</button>
+   <label id="password-label" for="password">Contraseña del capítulo</label>
+   <div class="pass-field">
+    <input id="password" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" autocorrect="off" enterkeyhint="go" required>
+    <button id="reveal" type="button" aria-controls="password" aria-label="Mostrar contraseña">Mostrar</button>
+   </div>
+   <button id="submit-password" class="primary" type="submit">Abrir capítulo</button>
+   <small id="privacy">La contraseña se comprueba en tu dispositivo.</small>
+   <button id="switch-copy" class="quiet" type="button" hidden>Usar la contraseña del capítulo</button>
+   <button id="recover" class="quiet" type="button">Usar una copia local</button>
   </form>
   <form id="access" hidden>
    <fieldset>
@@ -51,7 +53,7 @@
     <label class="choice"><input name="access" type="radio" value="auto" checked>
      <span>Abrir directamente<small>Quien use este perfil podrá leer el capítulo sin contraseña.</small></span></label>
     <label class="choice"><input name="access" type="radio" value="password">
-     <span>Pedir contraseña al abrir<small>Protege la copia guardada en este navegador. El archivo original no cambia.</small></span></label>
+     <span>Pedir contraseña al abrir<small>Elige una contraseña para este navegador. La contraseña del capítulo seguirá siendo la misma.</small></span></label>
     <div id="credentials" hidden>
      <label>Nueva contraseña<input type="password" id="secret" autocomplete="new-password" minlength="12" placeholder="12 caracteres como mínimo"></label>
      <label>Repetir contraseña<input type="password" id="repeat" autocomplete="new-password"></label>
@@ -60,10 +62,11 @@
      <span>Abrir solo esta vez<small>No guardar una copia en este navegador.</small></span></label>
    </fieldset>
    <button type="submit" class="primary" id="save" disabled>Abrir capítulo</button>
+   <button type="button" class="quiet" id="lock" hidden>Bloquear lectura</button>
    <button type="button" class="quiet" id="forget" hidden>Eliminar la copia de este navegador</button>
   </form>
   <div id="remove" hidden>
-   <p>Para volver a leer el capítulo aquí tendrás que seleccionar tu archivo HTML. Se conservará el original.</p>
+   <p>Solo se eliminará la copia de este navegador. Podrás volver a leer el capítulo con su contraseña o con el archivo original.</p>
    <button type="button" id="confirm" class="primary">Eliminar la copia local</button>
   </div>
   <p id="message" role="alert" hidden></p>
@@ -71,5 +74,6 @@
  </section>
  <iframe title="Análisis visual del capítulo 3 de España tiene solución" id="reader" referrerpolicy="no-referrer" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" hidden></iframe>
 </main>
+<template id="ciphertext"></template>
 </body>
 </html>

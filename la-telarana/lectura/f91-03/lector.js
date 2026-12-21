@@ -1,16 +1,28 @@
-/* F91 · Visor local. El catálogo no contiene la copia ni sus claves. */
+/* F91 · La edición cifrada se abre aquí. Solo se guarda una copia local si se solicita. */
 (() => {
  "use strict";
  const get = id => document.getElementById(id);
  const reader = get("reader");
  const access = get("access");
  const file = get("file");
+ const password = get("password");
+ const ciphertext = get("ciphertext").content.textContent.trim();
  const option = mode => access.querySelector('input[value="' + mode + '"]');
  const digest = "7fd1aa00c5f37808dce9d6e1b4a9acc02f9da759873363431d19c2ef816e2c88";
  const encoder = new TextEncoder();
  const id = "F91-03";
- const channel = typeof BroadcastChannel === "function" ? new BroadcastChannel("lectura-" + id) : null;
- let saved = null, current = null, url = null, busy = false;
+ let channel = null;
+ try { channel = new BroadcastChannel("lectura-" + id); } catch { /* Almacenamiento restringido. */ }
+ let saved = null, current = null, url = null, busy = false, chapter = false;
+ function entry() {
+  if (saved?.mode === "password") return "locked";
+  return ciphertext ? "chapter" : "import";
+ }
+ function reveal(visible) {
+  password.type = visible ? "text" : "password";
+  get("reveal").textContent = visible ? "Ocultar" : "Mostrar";
+  get("reveal").setAttribute("aria-label", get("reveal").textContent + " contraseña");
+ }
  function message(text = "") {
   get("message").textContent = text;
   get("message").hidden = !text;
@@ -23,15 +35,21 @@
   get("setup").hidden = reading;
   get("status").hidden = true;
   get("importer").hidden = mode !== "import";
-  get("unlock").hidden = mode !== "locked";
+  chapter = mode === "chapter";
+  get("unlock").hidden = !chapter && mode !== "locked";
+  get("password-label").textContent = chapter ? "Contraseña del capítulo" : "Contraseña de este navegador";
+  get("switch-copy").hidden = !ciphertext || saved?.mode !== "password";
+  get("switch-copy").textContent = chapter ? "Usar la contraseña de este navegador" : "Usar la contraseña del capítulo";
   access.hidden = mode !== "import" && !editing;
   get("remove").hidden = mode !== "remove";
-  get("cancel").hidden = !(editing || mode === "remove" || (mode === "import" && saved));
+  get("cancel").hidden = !(editing || mode === "remove" || (mode === "import" && entry() !== "import"));
   get("forget").hidden = !editing || !saved;
+  get("lock").hidden = !editing || saved?.mode === "auto" || entry() === "import";
   option("once").closest("label").hidden = editing;
   get("save").textContent = editing ? "Guardar y volver a la lectura" : "Abrir capítulo";
   get("save").disabled = !editing && !file.files.length;
-  get("password").value = "";
+  password.value = "";
+  reveal(false);
   get("secret").value = "";
   get("repeat").value = "";
   get("stage").scrollTop = 0;
@@ -71,8 +89,8 @@
    };
   });
  }
- // La contraseña protege únicamente la copia de este navegador. En acceso directo
- // el perfil conserva una CryptoKey no exportable junto a los datos cifrados.
+ // La lectura con la contraseña del capítulo no persiste claves ni texto.
+ // El acceso directo ya configurado conserva su CryptoKey local no exportable.
  async function derive(password, salt) {
   const base = await crypto.subtle.importKey("raw", encoder.encode(password), "PBKDF2", false, ["deriveKey"]);
   return crypto.subtle.deriveKey({name:"PBKDF2", salt, iterations:600000, hash:"SHA-256"},
@@ -98,6 +116,14 @@
   const bytes = await crypto.subtle.decrypt(params(record.iv), key, record.data);
   if (!await checked(bytes)) throw new Error("edition");
   return bytes;
+ }
+ function chapterRecord() {
+  // F91C03v1. El paquete contiene sal, IV y datos con la etiqueta de autenticación.
+  const raw = Uint8Array.from(atob(ciphertext), ch => ch.charCodeAt(0));
+  if (raw.length !== 359366 || new TextDecoder().decode(raw.subarray(0,8)) !== "F91C03v1") {
+   throw new Error("edition");
+  }
+  return {mode:"password", salt:raw.subarray(8,24), iv:raw.subarray(24,36), data:raw.subarray(36)};
  }
  function discard() {
   reader.removeAttribute("src");
@@ -172,30 +198,49 @@
    else open(bytes);
   });
  });
+ get("reveal").onclick = () => reveal(password.type === "password");
+ get("switch-copy").onclick = () => show(chapter ? "locked" : "chapter");
  get("unlock").addEventListener("submit", event => {
   event.preventDefault();
   run(async () => {
-   try { open(await unseal(saved, get("password").value)); }
-   catch { get("password").value = ""; message("No se pudo abrir la copia. Comprueba la contraseña o vuelve a vincular el HTML original."); }
+   const button = get("submit-password");
+   // Solo la contraseña generada para la edición admite guiones y espacios opcionales.
+   const secret = chapter ? password.value.toLowerCase().replace(/[\s\u2010-\u2015-]/g, "") : password.value;
+   button.textContent = "Abriendo…";
+   try {
+    const record = chapter ? chapterRecord() : saved;
+    open(await unseal(record, secret));
+   } catch (error) {
+    password.value = "";
+    reveal(false);
+    if (error.message === "edition") message("No se pudo verificar esta edición. Recarga la página.");
+    else message(chapter ? "Comprueba la contraseña del capítulo e inténtalo de nuevo." :
+     "Comprueba la contraseña de este navegador o usa la del capítulo.");
+   } finally { button.textContent = "Abrir capítulo"; }
   });
  });
  get("recover").onclick = () => show("import");
  get("options").onclick = () => show("editing");
+ get("lock").onclick = () => { discard(); show(entry()); };
  get("forget").onclick = () => show("remove");
  get("cancel").onclick = () => {
   file.value = "";
   selectFile();
-  show(current ? "reading" : "locked");
+  show(current ? "reading" : entry());
  };
  get("confirm").onclick = () => run(async () => {
   await storage("remove");
   discard();
   saved = null;
   channel?.postMessage("changed");
-  show("import");
+  show(entry());
   message("La copia se ha eliminado de este navegador.");
  });
  if (channel) channel.onmessage = () => { discard(); location.reload(); };
+ window.addEventListener("pagehide", () => {
+  password.value = get("secret").value = get("repeat").value = "";
+  discard();
+ });
  window.addEventListener("pageshow", e => { if (e.persisted) location.reload(); });
  async function init() {
   if (window.self !== window.top || !window.isSecureContext || !window.crypto?.subtle) {
@@ -204,13 +249,12 @@
   }
   try {
    saved = await storage("read");
-   if (saved?.mode === "password") show("locked");
-   else if (saved?.mode === "auto") open(await unseal(saved));
-   else show("import");
+   if (saved?.mode === "auto") open(await unseal(saved));
+   else show(entry());
   } catch {
    saved = null;
-   show("import");
-   message("No hay una copia local disponible. Puedes abrir el archivo original solo esta vez.");
+   show(entry());
+   if (!ciphertext) message("No hay una copia local disponible. Puedes abrir el archivo original solo esta vez.");
   }
  }
  init();

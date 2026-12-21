@@ -11,7 +11,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;pa
 h1{font-size:clamp(31px,5vw,43px);margin:5px 0}
 h2{font-size:20px;margin:0}
 p{margin:6px 0 18px;color:var(--muted)}
-.label{font-size:13px;font-weight:750;color:var(--gold);letter-spacing:.13em;text-transform:uppercase;margin-bottom:9px}
+.label{font-size:15px;font-weight:700;color:var(--gold);margin-bottom:9px}
 .author{padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:22px}
 fieldset{border:0;padding:0;min-width:0;margin:20px 0 12px}
 legend,label{font-weight:620}
@@ -19,7 +19,7 @@ legend{font-size:16px;padding:0;margin:0 0 4px}
 button,input{font:inherit}
 input[type=password]{display:block;width:100%;padding:10px 12px;background:#102633;border:1px solid #618393;border-radius:7px;margin:5px 0 10px;color:inherit;font-weight:400}
 input[type=radio]{flex:none;width:18px;height:18px;margin:3px 0 0;accent-color:var(--teal)}
-button,summary,.picker,.choice{cursor:pointer}
+button,.picker,.choice{cursor:pointer}
 button,.picker{display:flex;justify-content:center;align-items:center;gap:8px;min-height:44px;border-radius:8px;border:0;font-weight:660}
 button{color:inherit;background:none;padding:7px 10px}
 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -27,16 +27,21 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 .picker input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
 :focus-visible,.picker:focus-within{outline:2px solid var(--gold);outline-offset:3px}
 .choice{display:flex;gap:11px;padding:8px 0}
-small,details{font-size:14px;font-weight:420;color:var(--muted)}
+small{font-size:14px;font-weight:420;color:var(--muted)}
 small{display:block;margin-top:1px}
-details{margin-top:12px}
-summary,.quiet{font-weight:620;color:var(--teal)}
+.quiet{font-weight:620;color:var(--teal)}
 .primary{width:100%;color:#0a2329;background:var(--teal);padding:11px;margin:9px 0}
 button:disabled{opacity:.5;cursor:default}
 .primary:not(:disabled):hover,.picker:hover{filter:brightness(1.12)}
 .quiet{margin:auto;font-size:15px}
 header .quiet{margin:0;min-height:36px;border:1px solid var(--line)}
 .quiet:hover{background:#173643}
+.pass-field{display:flex;align-items:center;margin:7px 0 15px;border:1px solid #618393;border-radius:8px;background:#102633}
+.pass-field:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+#password{flex:1;min-width:0;width:100%;margin:0;padding:12px;border:0;background:transparent;color:inherit;outline:0}
+#reveal{font-size:14px;padding:8px 14px;color:var(--teal)}
+#privacy{text-align:center;margin:12px 0 16px}
+#recover{color:var(--muted);font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
 #credentials{padding:8px 0 10px 29px}
 #message{font-size:15px;color:#ffcb98;margin:14px 0}
 #forget{color:#f3be9c}
