@@ -103,7 +103,7 @@ async function readEvidenceJSON(url){
 }
 async function renderPublishedEvidence(transcript){
  const embedded=document.getElementById("private-published-analysis");
- const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-f09`);
+ const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-f10`);
  const expected=map.counts;
  const categories=["entidad","relacion","idea","acontecimiento"];
  const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
