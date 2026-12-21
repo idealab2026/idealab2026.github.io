@@ -65,102 +65,67 @@
   },
   {
     "code": "02",
-    "file": "f02-ceuta-entrevista-y-documentos.png",
+    "file": "f02-resumen-ceuta-frontera-y-elecciones.png",
     "tags": "PÓDCAST  ·  F02",
-    "title": "Ceuta, de la crisis\nal expediente",
-    "credit": "Pedro Baños entrevista a José Manuel Villarejo",
+    "title": "Ceuta, la frontera\ny las elecciones",
+    "credit": "José Manuel Villarejo y Pedro Baños\nEl Canal del Coronel",
     "accent": "126365",
     "tint": "DEEEE7",
-    "thesis": "La crisis de Ceuta aparece en tres registros distintos. La entrevista ofrece la interpretación de Villarejo, el Gobierno publica una medida y la Eurocámara fija su posición.",
-    "section": "De la frontera a las instituciones",
+    "thesis": "Villarejo sostiene que el CNI advirtió al Gobierno de lo que se preparaba en Ceuta. Atribuye la tardanza de la respuesta a decisiones políticas de los mandos.",
+    "section": "Quién recibió las alertas y cómo reaccionó",
     "keys": [
       {
-        "title": "El punto de partida",
-        "body": "Villarejo presenta su libro y da su versión de la crisis fronteriza de julio de 2026.",
-        "icon": "book"
+        "title": "Los avisos del CNI",
+        "period": "3:17",
+        "body": "Villarejo defiende a los agentes destinados en Marruecos. Dice que sus contactos le contaron lo que habían detectado y que parte de esa información llegó a su libro con Joaquín Abad.",
+        "icon": "antenna.radiowaves.left.and.right"
       },
       {
-        "title": "La lectura del invitado",
-        "body": "Su explicación conecta la crisis con intereses políticos. Esa atribución pertenece al invitado.",
-        "icon": "person.text.rectangle"
+        "title": "El puerto de Tánger",
+        "period": "9:59",
+        "body": "El volumen de contenedores limita las inspecciones. Villarejo vincula el crecimiento del puerto marroquí con la pugna por el tráfico que pasa por Algeciras, Valencia y Barcelona.",
+        "icon": "shippingbox"
       },
       {
-        "title": "La medida del Gobierno",
-        "body": "El Real Decreto 681/2026 declara la situación de interés para la Seguridad Nacional.",
-        "icon": "doc.text"
+        "title": "El cálculo electoral",
+        "period": "29:12",
+        "body": "Villarejo sospecha que una crisis fronteriza podría servir de pretexto para aplazar las elecciones. Su conjetura sobre las intenciones de Sánchez carece de prueba directa.",
+        "icon": "calendar"
       },
       {
-        "title": "El alcance del decreto",
-        "body": "El acto fija el marco de coordinación publicado y permite localizar la respuesta estatal.",
-        "icon": "network"
-      },
-      {
-        "title": "La Eurocámara",
-        "body": "La resolución de septiembre recoge la posición del Parlamento Europeo y sus peticiones.",
-        "icon": "building.columns"
-      },
-      {
-        "title": "La prueba de cada tesis",
-        "body": "Cifras, intenciones y responsabilidades requieren respaldo específico.",
-        "icon": "magnifyingglass"
-      }
-    ],
-    "topics": [
-      {
-        "title": "Ceuta y el Estrecho",
-        "body": "",
-        "icon": "map"
-      },
-      {
-        "title": "Frontera",
-        "body": "",
-        "icon": "location"
-      },
-      {
-        "title": "Migración",
-        "body": "",
-        "icon": "person.2"
-      },
-      {
-        "title": "Seguridad nacional",
-        "body": "",
+        "title": "Los medios de Ceuta",
+        "period": "29:54",
+        "body": "Baños recuerda que los Regulares cuentan con una compañía especializada en disturbios. Ambos creen que los medios disponibles permitían responder antes.",
         "icon": "shield"
       },
       {
-        "title": "Coordinación",
-        "body": "",
-        "icon": "network"
+        "title": "El margen del tráfico",
+        "period": "42:37",
+        "body": "Villarejo pone un ejemplo. Si la droga que cuesta mil en origen se vende por veinte mil en destino, queda dinero de sobra para comprar complicidades en el trayecto.",
+        "icon": "banknote"
       },
       {
-        "title": "Real Decreto 681/2026",
-        "body": "",
-        "icon": "doc.text"
-      },
-      {
-        "title": "Eurocámara",
-        "body": "",
-        "icon": "building.columns"
-      },
-      {
-        "title": "Evidencia independiente",
-        "body": "",
-        "icon": "checkmark.seal"
+        "title": "La reunión de marzo",
+        "period": "49:01",
+        "body": "Sitúa una reunión preparatoria en Marruecos el 15 de marzo de 2026. Asegura que el CNI conocía quién acudió y avisó al Gobierno. Lo atribuye a sus contactos.",
+        "icon": "person.3"
       }
     ],
-    "reading": "Dos documentos para leer junto al episodio",
+    "topics": [],
+    "reading": "Otras dos decisiones en juego",
     "notes": [
       {
-        "title": "La declaración del Gobierno",
-        "body": "El Real Decreto 681/2026 permite identificar la medida oficial, su alcance y el marco de coordinación establecido.",
-        "icon": "doc.text"
+        "title": "El paso del Estrecho",
+        "body": "Villarejo propone presionar a Rabat con las rutas de mercancías, el suministro de gas y la conexión eléctrica con España.",
+        "icon": "globe"
       },
       {
-        "title": "La posición de la Eurocámara",
-        "body": "El expediente 2026/2870(RSP) fija la resolución y permite distinguir su lenguaje político de la prueba de cada atribución.",
-        "icon": "building.columns"
+        "title": "Los pisos en alquiler",
+        "body": "A su juicio, quien ahorró para completar su pensión con una renta puede dejar el piso vacío si teme tardar años en recuperarlo.",
+        "icon": "house"
       }
     ],
-    "footer": "El vídeo, el decreto y la resolución responden preguntas diferentes sobre la misma crisis."
+    "footer": "Para Villarejo, Ceuta puso a prueba al Gobierno y a los ciudadanos. Suspende al primero y destaca las muestras de apoyo que recibió la ciudad desde el resto de España."
   },
   {
     "code": "03",

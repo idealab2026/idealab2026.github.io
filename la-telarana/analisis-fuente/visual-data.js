@@ -28,7 +28,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
     title:"Elecciones 2026: el escándalo que podría sacudir España",
     url:"https://www.youtube.com/watch?v=qARZpON9_j0",evidence:true,captionCount:2487,example:"ce26-edge-1",
     method:"Subtítulos automáticos. La entrevista incluye alegaciones. El contraste documental figura en las fichas y el audio sigue pendiente de cotejo.",
-    infographic:"/la-telarana/infografias/f02-ceuta-entrevista-y-documentos.png"
+    infographic:"/la-telarana/infografias/f02-resumen-ceuta-frontera-y-elecciones.png"
   },
   "03":{
     title:"Vaquero Podcast #145 · Entrevista a Joaquín Abad",
