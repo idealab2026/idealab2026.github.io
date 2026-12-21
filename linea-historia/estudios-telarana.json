@@ -25821,6 +25821,42 @@
           "limits": "El invitado recuerda la dimisión al comentar la investigación. La fecha exacta procede de los Archivos Nacionales."
         }
       }
+    },
+    {
+      "id": "study-f10-semiramis-barcelona-1954",
+      "y": 1954.2493150684932,
+      "t": "Llegada del Semíramis a Barcelona con repatriados de la Unión Soviética",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 10 · contraste documental",
+      "d": "El 2 de abril de 1954 el Semíramis llegó a Barcelona con repatriados de la Unión Soviética, entre ellos prisioneros de la División Azul. Una fotografía del Museo del Ejército documenta a Agustín Muñoz Grandes durante el recibimiento.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1954-04-02",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 10,
+        "sourceTitle": "La historia oculta de España · Juan Manuel de Prada",
+        "sourceUrl": "https://www.youtube.com/watch?v=_pK1VQpH5X4",
+        "confirmedBy": {
+          "label": "Museo del Ejército · Biblioteca Virtual de Defensa · fotografía del recibimiento",
+          "url": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?id=33483"
+        },
+        "relatedTelarana": [
+          "f10-division-azul",
+          "sf1821-agustin-munoz-grandes"
+        ],
+        "methodologicalLimits": "La fotografía documenta el recibimiento y la presencia de Muñoz Grandes. No permite deducir quiénes faltaron ni los motivos que el episodio atribuye a otras personas.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:10:45",
+          "seconds": 645,
+          "videoUrl": "https://www.youtube.com/watch?v=_pK1VQpH5X4&t=645s",
+          "sourceOrder": 10,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se identifican el barco, la ciudad y la persona que recibe a los retornados. La fecha se verifica en la ficha de la fotografía."
+        }
+      }
     }
   ]
 }

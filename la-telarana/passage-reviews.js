@@ -11453,6 +11453,1350 @@ const reviews = {
         "occurrences": 1
       }
     ]
+  },
+  "10": {
+    "metadata": {
+      "id": "idealab-f10-source",
+      "title": "La historia oculta de España · Juan Manuel de Prada",
+      "url": "https://www.youtube.com/watch?v=_pK1VQpH5X4",
+      "publishedAt": ""
+    },
+    "nodes": [
+      {
+        "id": "on-donald-trump",
+        "name": "Donald Trump",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración.",
+        "claimStatus": "opinion_atribuida",
+        "referenceOnly": true
+      },
+      {
+        "id": "f21-putin",
+        "name": "Vladímir Putin",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "Putin aparece al discutir la política europea hacia Rusia y el uso de paralelismos históricos.",
+        "claimStatus": "opinion_atribuida",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-pedro-sanchez",
+        "name": "Pedro Sánchez",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "El presentador formula una pregunta sobre la duración de la legislatura al mencionar a Sánchez.",
+        "claimStatus": "opinion_atribuida",
+        "referenceOnly": true
+      },
+      {
+        "id": "f75-milei",
+        "name": "Javier Milei",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "El subtítulo usa una grafía ambigua. El perfil propone a Javier Milei por el contexto de la conversación sobre las nuevas derechas, pendiente de escuchar el audio.",
+        "claimStatus": "identidad_pendiente",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-nicolas-maduro",
+        "name": "Nicolás Maduro",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "El invitado distingue su valoración personal de Maduro de su posición sobre una intervención extranjera.",
+        "claimStatus": "opinion_atribuida",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-carrero",
+        "name": "Luis Carrero Blanco",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil.",
+        "claimStatus": "declaracion_de_parte",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-agustin-munoz-grandes",
+        "name": "Agustín Muñoz Grandes",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "El rango y los apellidos identifican a Muñoz Grandes al comentar el recibimiento a los retornados.",
+        "claimStatus": "declaracion_de_parte",
+        "referenceOnly": true
+      },
+      {
+        "id": "f13-stalin",
+        "name": "Iósif Stalin",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "La muerte de Stalin es la referencia temporal que utiliza el entrevistado en su relato sobre los prisioneros.",
+        "claimStatus": "opinion_atribuida",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-nikita-jrushchov",
+        "name": "Nikita Jrushchov",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "El perfil interpreta una transcripción fonética del apellido en el contexto de la sucesión soviética. La decisión se atribuye al relato.",
+        "claimStatus": "declaracion_de_parte",
+        "referenceOnly": true
+      },
+      {
+        "id": "f13-churchill",
+        "name": "Winston Churchill",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "Churchill aparece en un comentario sobre las preferencias de Franco y su correspondencia.",
+        "claimStatus": "opinion_atribuida",
+        "referenceOnly": true
+      },
+      {
+        "id": "f11-primo",
+        "name": "José Antonio Primo de Rivera",
+        "kind": "Persona",
+        "subtitle": "Persona · F10",
+        "note": "El nombre compuesto, el contexto falangista y la referencia a los años treinta explican la identificación del perfil.",
+        "claimStatus": "opinion_atribuida",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "sf10-on-donald-trump",
+        "a": "f10-episodio",
+        "b": "on-donald-trump",
+        "type": "Mención de persona en la fuente 10",
+        "note": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración.",
+        "claimStatus": "opinion_atribuida",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf10-f21-putin",
+        "a": "f10-episodio",
+        "b": "f21-putin",
+        "type": "Mención de persona en la fuente 10",
+        "note": "Putin aparece al discutir la política europea hacia Rusia y el uso de paralelismos históricos.",
+        "claimStatus": "opinion_atribuida",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf10-on-pedro-sanchez",
+        "a": "f10-episodio",
+        "b": "on-pedro-sanchez",
+        "type": "Mención de persona en la fuente 10",
+        "note": "El presentador formula una pregunta sobre la duración de la legislatura al mencionar a Sánchez.",
+        "claimStatus": "opinion_atribuida",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf10-f75-milei",
+        "a": "f10-episodio",
+        "b": "f75-milei",
+        "type": "Posible identidad citada en la fuente 10",
+        "note": "El subtítulo usa una grafía ambigua. El perfil propone a Javier Milei por el contexto de la conversación sobre las nuevas derechas, pendiente de escuchar el audio.",
+        "claimStatus": "identidad_pendiente",
+        "confidence": "hipotesis",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf10-on-nicolas-maduro",
+        "a": "f10-episodio",
+        "b": "on-nicolas-maduro",
+        "type": "Mención de persona en la fuente 10",
+        "note": "El invitado distingue su valoración personal de Maduro de su posición sobre una intervención extranjera.",
+        "claimStatus": "opinion_atribuida",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf10-cv26-carrero",
+        "a": "f10-episodio",
+        "b": "cv26-carrero",
+        "type": "Mención de persona en la fuente 10",
+        "note": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil.",
+        "claimStatus": "declaracion_de_parte",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf10-sf1821-agustin-munoz-grandes",
+        "a": "f10-episodio",
+        "b": "sf1821-agustin-munoz-grandes",
+        "type": "Mención de persona en la fuente 10",
+        "note": "El rango y los apellidos identifican a Muñoz Grandes al comentar el recibimiento a los retornados.",
+        "claimStatus": "declaracion_de_parte",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf10-f13-stalin",
+        "a": "f10-episodio",
+        "b": "f13-stalin",
+        "type": "Mención de persona en la fuente 10",
+        "note": "La muerte de Stalin es la referencia temporal que utiliza el entrevistado en su relato sobre los prisioneros.",
+        "claimStatus": "opinion_atribuida",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf10-sf1821-nikita-jrushchov",
+        "a": "f10-episodio",
+        "b": "sf1821-nikita-jrushchov",
+        "type": "Mención de persona en la fuente 10",
+        "note": "El perfil interpreta una transcripción fonética del apellido en el contexto de la sucesión soviética. La decisión se atribuye al relato.",
+        "claimStatus": "declaracion_de_parte",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf10-f13-churchill",
+        "a": "f10-episodio",
+        "b": "f13-churchill",
+        "type": "Mención de persona en la fuente 10",
+        "note": "Churchill aparece en un comentario sobre las preferencias de Franco y su correspondencia.",
+        "claimStatus": "opinion_atribuida",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf10-f11-primo",
+        "a": "f10-episodio",
+        "b": "f11-primo",
+        "type": "Mención de persona en la fuente 10",
+        "note": "El nombre compuesto, el contexto falangista y la referencia a los años treinta explican la identificación del perfil.",
+        "claimStatus": "opinion_atribuida",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "f10-rev-informe",
+        "a": "cv26-carrero",
+        "b": "f10-franco",
+        "type": "Informe descrito en la entrevista",
+        "note": "El episodio atribuye a Carrero un razonamiento basado en los recursos disponibles para combatir. La conversación con Franco se presenta como relato histórico.",
+        "confidence": "documentado",
+        "claimStatus": "relato_historico"
+      },
+      {
+        "id": "f10-rev-cartas",
+        "a": "f10-franco",
+        "b": "f13-churchill",
+        "type": "Correspondencia mencionada en el episodio",
+        "note": "El interlocutor alude a un intercambio epistolar durante la guerra. Quedan por contrastar las cartas y su contenido.",
+        "confidence": "documentado",
+        "claimStatus": "relato_historico"
+      },
+      {
+        "id": "f10-rev-analogia",
+        "a": "f21-putin",
+        "b": "f10-hitler",
+        "type": "Analogía histórica cuestionada",
+        "note": "El invitado critica un paralelismo entre dirigentes de épocas distintas. La referencia es retórica.",
+        "confidence": "documentado",
+        "claimStatus": "comparacion_cuestionada"
+      }
+    ],
+    "passages": {
+      "on-donald-trump": [
+        {
+          "range": [
+            1023,
+            1024
+          ],
+          "time": "00:40:02",
+          "spans": [
+            {
+              "index": 1023,
+              "start": 22,
+              "end": 27
+            }
+          ],
+          "observation": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración."
+        },
+        {
+          "range": [
+            1156,
+            1157
+          ],
+          "time": "00:45:21",
+          "spans": [
+            {
+              "index": 1156,
+              "start": 17,
+              "end": 22
+            }
+          ],
+          "observation": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración."
+        },
+        {
+          "range": [
+            1431,
+            1432
+          ],
+          "time": "00:56:13",
+          "spans": [
+            {
+              "index": 1431,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración."
+        },
+        {
+          "range": [
+            1526,
+            1527
+          ],
+          "time": "00:59:52",
+          "spans": [
+            {
+              "index": 1526,
+              "start": 7,
+              "end": 12
+            }
+          ],
+          "observation": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración."
+        },
+        {
+          "range": [
+            1617,
+            1618
+          ],
+          "time": "01:03:43",
+          "spans": [
+            {
+              "index": 1617,
+              "start": 19,
+              "end": 24
+            }
+          ],
+          "observation": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración."
+        }
+      ],
+      "sf10-on-donald-trump": [
+        {
+          "range": [
+            1023,
+            1024
+          ],
+          "time": "00:40:02",
+          "spans": [
+            {
+              "index": 1023,
+              "start": 22,
+              "end": 27
+            }
+          ],
+          "observation": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración."
+        },
+        {
+          "range": [
+            1156,
+            1157
+          ],
+          "time": "00:45:21",
+          "spans": [
+            {
+              "index": 1156,
+              "start": 17,
+              "end": 22
+            }
+          ],
+          "observation": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración."
+        },
+        {
+          "range": [
+            1431,
+            1432
+          ],
+          "time": "00:56:13",
+          "spans": [
+            {
+              "index": 1431,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración."
+        },
+        {
+          "range": [
+            1526,
+            1527
+          ],
+          "time": "00:59:52",
+          "spans": [
+            {
+              "index": 1526,
+              "start": 7,
+              "end": 12
+            }
+          ],
+          "observation": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración."
+        },
+        {
+          "range": [
+            1617,
+            1618
+          ],
+          "time": "01:03:43",
+          "spans": [
+            {
+              "index": 1617,
+              "start": 19,
+              "end": 24
+            }
+          ],
+          "observation": "El entrevistado emplea a Trump como ejemplo político y comenta actuaciones de su administración."
+        }
+      ],
+      "f21-putin": [
+        {
+          "range": [
+            1782,
+            1783
+          ],
+          "time": "01:10:39",
+          "spans": [
+            {
+              "index": 1782,
+              "start": 11,
+              "end": 16
+            }
+          ],
+          "observation": "Putin aparece al discutir la política europea hacia Rusia y el uso de paralelismos históricos."
+        },
+        {
+          "range": [
+            1842,
+            1843
+          ],
+          "time": "01:13:09",
+          "spans": [
+            {
+              "index": 1842,
+              "start": 3,
+              "end": 8
+            }
+          ],
+          "observation": "Putin aparece al discutir la política europea hacia Rusia y el uso de paralelismos históricos."
+        },
+        {
+          "range": [
+            1843,
+            1844
+          ],
+          "time": "01:13:12",
+          "spans": [
+            {
+              "index": 1843,
+              "start": 28,
+              "end": 33
+            }
+          ],
+          "observation": "Putin aparece al discutir la política europea hacia Rusia y el uso de paralelismos históricos."
+        }
+      ],
+      "sf10-f21-putin": [
+        {
+          "range": [
+            1782,
+            1783
+          ],
+          "time": "01:10:39",
+          "spans": [
+            {
+              "index": 1782,
+              "start": 11,
+              "end": 16
+            }
+          ],
+          "observation": "Putin aparece al discutir la política europea hacia Rusia y el uso de paralelismos históricos."
+        },
+        {
+          "range": [
+            1842,
+            1843
+          ],
+          "time": "01:13:09",
+          "spans": [
+            {
+              "index": 1842,
+              "start": 3,
+              "end": 8
+            }
+          ],
+          "observation": "Putin aparece al discutir la política europea hacia Rusia y el uso de paralelismos históricos."
+        },
+        {
+          "range": [
+            1843,
+            1844
+          ],
+          "time": "01:13:12",
+          "spans": [
+            {
+              "index": 1843,
+              "start": 28,
+              "end": 33
+            }
+          ],
+          "observation": "Putin aparece al discutir la política europea hacia Rusia y el uso de paralelismos históricos."
+        }
+      ],
+      "on-pedro-sanchez": [
+        {
+          "range": [
+            2041,
+            2042
+          ],
+          "time": "01:21:16",
+          "spans": [
+            {
+              "index": 2041,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El presentador formula una pregunta sobre la duración de la legislatura al mencionar a Sánchez."
+        }
+      ],
+      "sf10-on-pedro-sanchez": [
+        {
+          "range": [
+            2041,
+            2042
+          ],
+          "time": "01:21:16",
+          "spans": [
+            {
+              "index": 2041,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El presentador formula una pregunta sobre la duración de la legislatura al mencionar a Sánchez."
+        }
+      ],
+      "f75-milei": [
+        {
+          "range": [
+            1021,
+            1026
+          ],
+          "time": "00:39:58",
+          "spans": [
+            {
+              "index": 1022,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1023,
+              "start": 22,
+              "end": 27
+            },
+            {
+              "index": 1024,
+              "start": 18,
+              "end": 23
+            }
+          ],
+          "observation": "La grafía del nombre es incierta. La conversación aporta el contexto político y se conserva la identificación provisional."
+        }
+      ],
+      "sf10-f75-milei": [
+        {
+          "range": [
+            1021,
+            1026
+          ],
+          "time": "00:39:58",
+          "spans": [
+            {
+              "index": 1022,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1023,
+              "start": 22,
+              "end": 27
+            },
+            {
+              "index": 1024,
+              "start": 18,
+              "end": 23
+            }
+          ],
+          "observation": "La grafía del nombre es incierta. La conversación aporta el contexto político y se conserva la identificación provisional."
+        }
+      ],
+      "on-nicolas-maduro": [
+        {
+          "range": [
+            1529,
+            1530
+          ],
+          "time": "01:00:05",
+          "spans": [
+            {
+              "index": 1529,
+              "start": 17,
+              "end": 23
+            }
+          ],
+          "observation": "El invitado distingue su valoración personal de Maduro de su posición sobre una intervención extranjera."
+        },
+        {
+          "range": [
+            1533,
+            1534
+          ],
+          "time": "01:00:16",
+          "spans": [
+            {
+              "index": 1533,
+              "start": 32,
+              "end": 38
+            }
+          ],
+          "observation": "El invitado distingue su valoración personal de Maduro de su posición sobre una intervención extranjera."
+        },
+        {
+          "range": [
+            1578,
+            1579
+          ],
+          "time": "01:02:18",
+          "spans": [
+            {
+              "index": 1578,
+              "start": 27,
+              "end": 33
+            }
+          ],
+          "observation": "El invitado distingue su valoración personal de Maduro de su posición sobre una intervención extranjera."
+        },
+        {
+          "range": [
+            1580,
+            1581
+          ],
+          "time": "01:02:24",
+          "spans": [
+            {
+              "index": 1580,
+              "start": 19,
+              "end": 25
+            }
+          ],
+          "observation": "El invitado distingue su valoración personal de Maduro de su posición sobre una intervención extranjera."
+        }
+      ],
+      "sf10-on-nicolas-maduro": [
+        {
+          "range": [
+            1529,
+            1530
+          ],
+          "time": "01:00:05",
+          "spans": [
+            {
+              "index": 1529,
+              "start": 17,
+              "end": 23
+            }
+          ],
+          "observation": "El invitado distingue su valoración personal de Maduro de su posición sobre una intervención extranjera."
+        },
+        {
+          "range": [
+            1533,
+            1534
+          ],
+          "time": "01:00:16",
+          "spans": [
+            {
+              "index": 1533,
+              "start": 32,
+              "end": 38
+            }
+          ],
+          "observation": "El invitado distingue su valoración personal de Maduro de su posición sobre una intervención extranjera."
+        },
+        {
+          "range": [
+            1578,
+            1579
+          ],
+          "time": "01:02:18",
+          "spans": [
+            {
+              "index": 1578,
+              "start": 27,
+              "end": 33
+            }
+          ],
+          "observation": "El invitado distingue su valoración personal de Maduro de su posición sobre una intervención extranjera."
+        },
+        {
+          "range": [
+            1580,
+            1581
+          ],
+          "time": "01:02:24",
+          "spans": [
+            {
+              "index": 1580,
+              "start": 19,
+              "end": 25
+            }
+          ],
+          "observation": "El invitado distingue su valoración personal de Maduro de su posición sobre una intervención extranjera."
+        }
+      ],
+      "cv26-carrero": [
+        {
+          "range": [
+            304,
+            305
+          ],
+          "time": "00:11:29",
+          "spans": [
+            {
+              "index": 304,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            305,
+            306
+          ],
+          "time": "00:11:31",
+          "spans": [
+            {
+              "index": 305,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            436,
+            438
+          ],
+          "time": "00:16:39",
+          "spans": [
+            {
+              "index": 436,
+              "start": 33,
+              "end": 40
+            },
+            {
+              "index": 437,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            452,
+            453
+          ],
+          "time": "00:17:11",
+          "spans": [
+            {
+              "index": 452,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            453,
+            454
+          ],
+          "time": "00:17:14",
+          "spans": [
+            {
+              "index": 453,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            456,
+            458
+          ],
+          "time": "00:17:18",
+          "spans": [
+            {
+              "index": 456,
+              "start": 31,
+              "end": 38
+            },
+            {
+              "index": 457,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            458,
+            459
+          ],
+          "time": "00:17:22",
+          "spans": [
+            {
+              "index": 458,
+              "start": 26,
+              "end": 40
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        }
+      ],
+      "sf10-cv26-carrero": [
+        {
+          "range": [
+            304,
+            305
+          ],
+          "time": "00:11:29",
+          "spans": [
+            {
+              "index": 304,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            305,
+            306
+          ],
+          "time": "00:11:31",
+          "spans": [
+            {
+              "index": 305,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            436,
+            438
+          ],
+          "time": "00:16:39",
+          "spans": [
+            {
+              "index": 436,
+              "start": 33,
+              "end": 40
+            },
+            {
+              "index": 437,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            452,
+            453
+          ],
+          "time": "00:17:11",
+          "spans": [
+            {
+              "index": 452,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            453,
+            454
+          ],
+          "time": "00:17:14",
+          "spans": [
+            {
+              "index": 453,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            456,
+            458
+          ],
+          "time": "00:17:18",
+          "spans": [
+            {
+              "index": 456,
+              "start": 31,
+              "end": 38
+            },
+            {
+              "index": 457,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        },
+        {
+          "range": [
+            458,
+            459
+          ],
+          "time": "00:17:22",
+          "spans": [
+            {
+              "index": 458,
+              "start": 26,
+              "end": 40
+            }
+          ],
+          "observation": "El interlocutor cita a Carrero Blanco al tratar los pronósticos sobre la guerra. El nombre propio se completa con el perfil."
+        }
+      ],
+      "sf1821-agustin-munoz-grandes": [
+        {
+          "range": [
+            289,
+            290
+          ],
+          "time": "00:10:59",
+          "spans": [
+            {
+              "index": 289,
+              "start": 8,
+              "end": 21
+            }
+          ],
+          "observation": "El rango y los apellidos identifican a Muñoz Grandes al comentar el recibimiento a los retornados."
+        }
+      ],
+      "sf10-sf1821-agustin-munoz-grandes": [
+        {
+          "range": [
+            289,
+            290
+          ],
+          "time": "00:10:59",
+          "spans": [
+            {
+              "index": 289,
+              "start": 8,
+              "end": 21
+            }
+          ],
+          "observation": "El rango y los apellidos identifican a Muñoz Grandes al comentar el recibimiento a los retornados."
+        }
+      ],
+      "f13-stalin": [
+        {
+          "range": [
+            275,
+            276
+          ],
+          "time": "00:10:28",
+          "spans": [
+            {
+              "index": 275,
+              "start": 17,
+              "end": 23
+            }
+          ],
+          "observation": "La muerte de Stalin es la referencia temporal que utiliza el entrevistado en su relato sobre los prisioneros."
+        }
+      ],
+      "sf10-f13-stalin": [
+        {
+          "range": [
+            275,
+            276
+          ],
+          "time": "00:10:28",
+          "spans": [
+            {
+              "index": 275,
+              "start": 17,
+              "end": 23
+            }
+          ],
+          "observation": "La muerte de Stalin es la referencia temporal que utiliza el entrevistado en su relato sobre los prisioneros."
+        }
+      ],
+      "sf1821-nikita-jrushchov": [
+        {
+          "range": [
+            275,
+            280
+          ],
+          "time": "00:10:28",
+          "spans": [
+            {
+              "index": 275,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "index": 275,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 276,
+              "start": 10,
+              "end": 17
+            },
+            {
+              "index": 279,
+              "start": 26,
+              "end": 37
+            }
+          ],
+          "observation": "El nombre transcrito se resuelve mediante el contexto político y el perfil del episodio. La identificación queda sujeta al cotejo de audio."
+        }
+      ],
+      "sf10-sf1821-nikita-jrushchov": [
+        {
+          "range": [
+            275,
+            280
+          ],
+          "time": "00:10:28",
+          "spans": [
+            {
+              "index": 275,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "index": 275,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 276,
+              "start": 10,
+              "end": 17
+            },
+            {
+              "index": 279,
+              "start": 26,
+              "end": 37
+            }
+          ],
+          "observation": "El nombre transcrito se resuelve mediante el contexto político y el perfil del episodio. La identificación queda sujeta al cotejo de audio."
+        }
+      ],
+      "f13-churchill": [
+        {
+          "range": [
+            489,
+            490
+          ],
+          "time": "00:18:23",
+          "spans": [
+            {
+              "index": 489,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "Churchill aparece en un comentario sobre las preferencias de Franco y su correspondencia."
+        }
+      ],
+      "sf10-f13-churchill": [
+        {
+          "range": [
+            489,
+            490
+          ],
+          "time": "00:18:23",
+          "spans": [
+            {
+              "index": 489,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "Churchill aparece en un comentario sobre las preferencias de Franco y su correspondencia."
+        }
+      ],
+      "f11-primo": [
+        {
+          "range": [
+            570,
+            574
+          ],
+          "time": "00:21:24",
+          "spans": [
+            {
+              "index": 570,
+              "start": 25,
+              "end": 36
+            },
+            {
+              "index": 571,
+              "start": 32,
+              "end": 36
+            },
+            {
+              "index": 572,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 573,
+              "start": 18,
+              "end": 25
+            }
+          ],
+          "observation": "El nombre de pila se reparte en dos segmentos. El perfil completa los apellidos a partir del contexto."
+        }
+      ],
+      "sf10-f11-primo": [
+        {
+          "range": [
+            570,
+            574
+          ],
+          "time": "00:21:24",
+          "spans": [
+            {
+              "index": 570,
+              "start": 25,
+              "end": 36
+            },
+            {
+              "index": 571,
+              "start": 32,
+              "end": 36
+            },
+            {
+              "index": 572,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 573,
+              "start": 18,
+              "end": 25
+            }
+          ],
+          "observation": "El nombre de pila se reparte en dos segmentos. El perfil completa los apellidos a partir del contexto."
+        }
+      ],
+      "f10-rev-informe": [
+        {
+          "range": [
+            448,
+            460
+          ],
+          "time": "00:17:02",
+          "spans": [
+            {
+              "index": 449,
+              "start": 4,
+              "end": 24
+            },
+            {
+              "index": 452,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 452,
+              "start": 25,
+              "end": 31
+            },
+            {
+              "index": 458,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "Se describe un pronóstico razonado y su presentación a Franco. El testimonio no permite comprobar por sí solo el escrito citado."
+        }
+      ],
+      "f10-rev-cartas": [
+        {
+          "range": [
+            487,
+            492
+          ],
+          "time": "00:18:19",
+          "spans": [
+            {
+              "index": 487,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 489,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 490,
+              "start": 0,
+              "end": 24
+            }
+          ],
+          "observation": "El pasaje identifica a los corresponsales y el periodo aproximado. La atribución de simpatías es una interpretación."
+        }
+      ],
+      "f10-rev-analogia": [
+        {
+          "range": [
+            1841,
+            1847
+          ],
+          "time": "01:13:06",
+          "spans": [
+            {
+              "index": 1842,
+              "start": 3,
+              "end": 8
+            },
+            {
+              "index": 1843,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "index": 1844,
+              "start": 13,
+              "end": 25
+            }
+          ],
+          "observation": "El entrevistado reproduce la comparación para cuestionarla. El sentido de la crítica depende también de las líneas siguientes."
+        }
+      ],
+      "study-f10-semiramis-barcelona-1954": [
+        {
+          "range": [
+            283,
+            291
+          ],
+          "time": "00:10:45",
+          "spans": [
+            {
+              "index": 284,
+              "start": 22,
+              "end": 31
+            },
+            {
+              "index": 287,
+              "start": 8,
+              "end": 17
+            },
+            {
+              "index": 289,
+              "start": 8,
+              "end": 21
+            }
+          ],
+          "observation": "Se identifican el barco, la ciudad y la persona que recibe a los retornados. La fecha se verifica en la ficha de la fotografía."
+        }
+      ]
+    },
+    "ideas": [
+      {
+        "id": "idea-f10-rev-comparacion",
+        "title": "Citar una comparación puede ser una forma de rechazarla",
+        "statement": "La conversación reproduce un paralelismo entre Putin y Hitler para criticarlo. Si la cita termina en la comparación, la ficha atribuye al hablante la tesis que está discutiendo.",
+        "kind": "concepto",
+        "domain": "Análisis del discurso",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F10",
+          "title": "La historia oculta de España · Juan Manuel de Prada",
+          "location": "01:13:06–01:13:18",
+          "exactQuote": false
+        },
+        "inquiry": "¿Dónde acaba la opinión reproducida y empieza la valoración de quien la cita?",
+        "evidence": [
+          {
+            "sourceId": "F10",
+            "anchor": "01:13:06–01:13:18",
+            "segmentRange": [
+              1841,
+              1847
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El entrevistado reproduce la comparación para cuestionarla. El sentido de la crítica depende también de las líneas siguientes."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "r-f10-rev-comparacion",
+        "from": "idea-f10-rev-comparacion",
+        "to": "idea-0093",
+        "kind": "complementa",
+        "note": "Antes de evaluar un parecido hace falta identificar quién lo propone y quién lo cuestiona.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F10",
+            "anchor": "01:13:06–01:13:18",
+            "segmentRange": [
+              1841,
+              1847
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El entrevistado reproduce la comparación para cuestionarla. El sentido de la crítica depende también de las líneas siguientes."
+          }
+        ]
+      }
+    ],
+    "decisions": []
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
