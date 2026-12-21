@@ -27551,6 +27551,1493 @@ const reviews = {
           ],
           "observation": "El invitado recuerda la dimisión al comentar la investigación. La fecha exacta procede de los Archivos Nacionales."
         }
+      ],
+      "twp312-journalism": [
+        {
+          "range": [
+            6373,
+            6385
+          ],
+          "time": "03:55:15",
+          "spans": [
+            {
+              "index": 6373,
+              "start": 24,
+              "end": 39
+            },
+            {
+              "index": 6374,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 6378,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 6381,
+              "start": 12,
+              "end": 31
+            }
+          ],
+          "observation": "Chicote vincula la confianza de sus informantes con el compromiso de mantener su identidad en reserva incluso ante una citación.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            5216,
+            5224
+          ],
+          "time": "03:11:25",
+          "spans": [
+            {
+              "index": 5218,
+              "start": 12,
+              "end": 40
+            },
+            {
+              "index": 5219,
+              "start": 23,
+              "end": 32
+            },
+            {
+              "index": 5222,
+              "start": 14,
+              "end": 25
+            },
+            {
+              "index": 5223,
+              "start": 10,
+              "end": 19
+            }
+          ],
+          "observation": "Al reconstruir cómo recibió una pista, omite detalles que podrían revelar quién se la proporcionó. Es un ejemplo de la práctica descrita.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            6728,
+            6734
+          ],
+          "time": "04:08:22",
+          "spans": [
+            {
+              "index": 6729,
+              "start": 6,
+              "end": 24
+            },
+            {
+              "index": 6730,
+              "start": 9,
+              "end": 35
+            },
+            {
+              "index": 6733,
+              "start": 20,
+              "end": 39
+            }
+          ],
+          "observation": "Expone dos límites profesionales, proteger a quien informa y evitar cualquier coacción al recabar datos.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-edge-method": [
+        {
+          "range": [
+            6373,
+            6385
+          ],
+          "time": "03:55:15",
+          "spans": [
+            {
+              "index": 6373,
+              "start": 24,
+              "end": 39
+            },
+            {
+              "index": 6374,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 6378,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 6381,
+              "start": 12,
+              "end": 31
+            }
+          ],
+          "observation": "Chicote vincula la confianza de sus informantes con el compromiso de mantener su identidad en reserva incluso ante una citación.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            5216,
+            5224
+          ],
+          "time": "03:11:25",
+          "spans": [
+            {
+              "index": 5218,
+              "start": 12,
+              "end": 40
+            },
+            {
+              "index": 5219,
+              "start": 23,
+              "end": 32
+            },
+            {
+              "index": 5222,
+              "start": 14,
+              "end": 25
+            },
+            {
+              "index": 5223,
+              "start": 10,
+              "end": 19
+            }
+          ],
+          "observation": "Al reconstruir cómo recibió una pista, omite detalles que podrían revelar quién se la proporcionó. Es un ejemplo de la práctica descrita.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            6728,
+            6734
+          ],
+          "time": "04:08:22",
+          "spans": [
+            {
+              "index": 6729,
+              "start": 6,
+              "end": 24
+            },
+            {
+              "index": 6730,
+              "start": 9,
+              "end": 35
+            },
+            {
+              "index": 6733,
+              "start": 20,
+              "end": 39
+            }
+          ],
+          "observation": "Expone dos límites profesionales, proteger a quien informa y evitar cualquier coacción al recabar datos.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-edge-abc": [
+        {
+          "range": [
+            405,
+            411
+          ],
+          "time": "00:14:28",
+          "spans": [
+            {
+              "index": 405,
+              "start": 24,
+              "end": 31
+            },
+            {
+              "index": 406,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 407,
+              "start": 18,
+              "end": 28
+            }
+          ],
+          "observation": "El propio invitado identifica el medio y el área que dirige en el momento de la entrevista.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-koldo-garcia": [
+        {
+          "range": [
+            2763,
+            2772
+          ],
+          "time": "01:39:25",
+          "spans": [
+            {
+              "index": 2765,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 2765,
+              "start": 11,
+              "end": 16
+            },
+            {
+              "index": 2766,
+              "start": 23,
+              "end": 38
+            },
+            {
+              "index": 2767,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 2770,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Chicote presenta a Koldo como interlocutor de sus reportajes y cuenta cómo le comunicó su intención de publicar. El subtítulo altera la inicial del nombre.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2908,
+            2912
+          ],
+          "time": "01:44:42",
+          "spans": [
+            {
+              "index": 2909,
+              "start": 29,
+              "end": 35
+            },
+            {
+              "index": 2910,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "index": 2910,
+              "start": 30,
+              "end": 35
+            }
+          ],
+          "observation": "El nombre se entiende por el cargo que le atribuye y su vínculo con Ábalos. Se conserva la grafía del subtítulo.",
+          "support": "contexto"
+        }
+      ],
+      "twp312-edge-koldo": [
+        {
+          "range": [
+            2763,
+            2772
+          ],
+          "time": "01:39:25",
+          "spans": [
+            {
+              "index": 2765,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 2765,
+              "start": 11,
+              "end": 16
+            },
+            {
+              "index": 2766,
+              "start": 23,
+              "end": 38
+            },
+            {
+              "index": 2767,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 2770,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Chicote presenta a Koldo como interlocutor de sus reportajes y cuenta cómo le comunicó su intención de publicar. El subtítulo altera la inicial del nombre.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2908,
+            2912
+          ],
+          "time": "01:44:42",
+          "spans": [
+            {
+              "index": 2909,
+              "start": 29,
+              "end": 35
+            },
+            {
+              "index": 2910,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "index": 2910,
+              "start": 30,
+              "end": 35
+            }
+          ],
+          "observation": "El nombre se entiende por el cargo que le atribuye y su vínculo con Ábalos. Se conserva la grafía del subtítulo.",
+          "support": "contexto"
+        }
+      ],
+      "twp312-delcy-rodriguez": [
+        {
+          "range": [
+            3249,
+            3255
+          ],
+          "time": "01:57:31",
+          "spans": [
+            {
+              "index": 3249,
+              "start": 13,
+              "end": 26
+            },
+            {
+              "index": 3250,
+              "start": 7,
+              "end": 20
+            },
+            {
+              "index": 3251,
+              "start": 10,
+              "end": 37
+            },
+            {
+              "index": 3252,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El invitado atribuye a su propio trabajo la publicación de la noticia sobre el viaje de la vicepresidenta venezolana.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3295,
+            3301
+          ],
+          "time": "01:59:06",
+          "spans": [
+            {
+              "index": 3296,
+              "start": 18,
+              "end": 25
+            },
+            {
+              "index": 3297,
+              "start": 6,
+              "end": 29
+            },
+            {
+              "index": 3298,
+              "start": 30,
+              "end": 34
+            },
+            {
+              "index": 3299,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 3299,
+              "start": 16,
+              "end": 33
+            },
+            {
+              "index": 3300,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "La forma abreviada del nombre y el apellido se reparten entre dos líneas. El aeropuerto y el cargo completan la identificación dentro del relato.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-edge-delcy": [
+        {
+          "range": [
+            3249,
+            3255
+          ],
+          "time": "01:57:31",
+          "spans": [
+            {
+              "index": 3249,
+              "start": 13,
+              "end": 26
+            },
+            {
+              "index": 3250,
+              "start": 7,
+              "end": 20
+            },
+            {
+              "index": 3251,
+              "start": 10,
+              "end": 37
+            },
+            {
+              "index": 3252,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El invitado atribuye a su propio trabajo la publicación de la noticia sobre el viaje de la vicepresidenta venezolana.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3295,
+            3301
+          ],
+          "time": "01:59:06",
+          "spans": [
+            {
+              "index": 3296,
+              "start": 18,
+              "end": 25
+            },
+            {
+              "index": 3297,
+              "start": 6,
+              "end": 29
+            },
+            {
+              "index": 3298,
+              "start": 30,
+              "end": 34
+            },
+            {
+              "index": 3299,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 3299,
+              "start": 16,
+              "end": 33
+            },
+            {
+              "index": 3300,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "La forma abreviada del nombre y el apellido se reparten entre dos líneas. El aeropuerto y el cargo completan la identificación dentro del relato.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-edge-ucm-topic": [
+        {
+          "range": [
+            3738,
+            3746
+          ],
+          "time": "02:15:13",
+          "spans": [
+            {
+              "index": 3738,
+              "start": 22,
+              "end": 28
+            },
+            {
+              "index": 3739,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3742,
+              "start": 18,
+              "end": 29
+            },
+            {
+              "index": 3743,
+              "start": 0,
+              "end": 21
+            }
+          ],
+          "observation": "Chicote identifica la institución en la que sitúa la actividad docente y recuerda su propio vínculo académico.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            3750,
+            3756
+          ],
+          "time": "02:15:37",
+          "spans": [
+            {
+              "index": 3751,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 3751,
+              "start": 23,
+              "end": 30
+            },
+            {
+              "index": 3752,
+              "start": 26,
+              "end": 33
+            },
+            {
+              "index": 3753,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "En la continuación del relato sobre la universidad, distingue versiones sobre quién propuso la cátedra.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3839,
+            3849
+          ],
+          "time": "02:18:34",
+          "spans": [
+            {
+              "index": 3841,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "index": 3843,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 3846,
+              "start": 25,
+              "end": 35
+            },
+            {
+              "index": 3847,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 3848,
+              "start": 27,
+              "end": 38
+            }
+          ],
+          "observation": "El periodista explica qué comunicación dice haber publicado para documentar la colaboración universitaria.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-miguel-bernad": [
+        {
+          "range": [
+            3953,
+            3960
+          ],
+          "time": "02:22:39",
+          "spans": [
+            {
+              "index": 3953,
+              "start": 26,
+              "end": 39
+            },
+            {
+              "index": 3954,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 3958,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "El diálogo identifica al dirigente con el sindicato. La referencia de contraste resuelve la grafía del apellido, transcrito con una letra adicional.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            3968,
+            3975
+          ],
+          "time": "02:23:10",
+          "spans": [
+            {
+              "index": 3972,
+              "start": 17,
+              "end": 34
+            },
+            {
+              "index": 3973,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "observation": "El periodista atribuye al protagonista del relato la creación del sindicato y comenta el origen de su nombre.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            4002,
+            4012
+          ],
+          "time": "02:24:29",
+          "spans": [
+            {
+              "index": 4003,
+              "start": 20,
+              "end": 34
+            },
+            {
+              "index": 4006,
+              "start": 6,
+              "end": 15
+            },
+            {
+              "index": 4009,
+              "start": 8,
+              "end": 27
+            },
+            {
+              "index": 4010,
+              "start": 23,
+              "end": 40
+            },
+            {
+              "index": 4011,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "Chicote explica cómo conoció a Bernad y describe la relación que dice haber mantenido con él como fuente.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-edge-bernard": [
+        {
+          "range": [
+            3953,
+            3960
+          ],
+          "time": "02:22:39",
+          "spans": [
+            {
+              "index": 3953,
+              "start": 26,
+              "end": 39
+            },
+            {
+              "index": 3954,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 3958,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "El diálogo identifica al dirigente con el sindicato. La referencia de contraste resuelve la grafía del apellido, transcrito con una letra adicional.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            3968,
+            3975
+          ],
+          "time": "02:23:10",
+          "spans": [
+            {
+              "index": 3972,
+              "start": 17,
+              "end": 34
+            },
+            {
+              "index": 3973,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "observation": "El periodista atribuye al protagonista del relato la creación del sindicato y comenta el origen de su nombre.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            4002,
+            4012
+          ],
+          "time": "02:24:29",
+          "spans": [
+            {
+              "index": 4003,
+              "start": 20,
+              "end": 34
+            },
+            {
+              "index": 4006,
+              "start": 6,
+              "end": 15
+            },
+            {
+              "index": 4009,
+              "start": 8,
+              "end": 27
+            },
+            {
+              "index": 4010,
+              "start": 23,
+              "end": 40
+            },
+            {
+              "index": 4011,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "Chicote explica cómo conoció a Bernad y describe la relación que dice haber mantenido con él como fuente.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-edge-bernad-org": [
+        {
+          "range": [
+            3953,
+            3960
+          ],
+          "time": "02:22:39",
+          "spans": [
+            {
+              "index": 3953,
+              "start": 26,
+              "end": 39
+            },
+            {
+              "index": 3954,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 3958,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "El diálogo identifica al dirigente con el sindicato. La referencia de contraste resuelve la grafía del apellido, transcrito con una letra adicional.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            3968,
+            3975
+          ],
+          "time": "02:23:10",
+          "spans": [
+            {
+              "index": 3972,
+              "start": 17,
+              "end": 34
+            },
+            {
+              "index": 3973,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "observation": "El periodista atribuye al protagonista del relato la creación del sindicato y comenta el origen de su nombre.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-luis-pineda": [
+        {
+          "range": [
+            4156,
+            4160
+          ],
+          "time": "02:30:13",
+          "spans": [
+            {
+              "index": 4156,
+              "start": 21,
+              "end": 25
+            },
+            {
+              "index": 4156,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 4158,
+              "start": 0,
+              "end": 31
+            }
+          ],
+          "observation": "El invitado nombra a Pineda y describe la asociación, abreviada en los subtítulos. La denominación completa y el cargo se comprueban en la referencia externa.",
+          "support": "mixta"
+        }
+      ],
+      "twp312-ausbanc": [
+        {
+          "range": [
+            4156,
+            4160
+          ],
+          "time": "02:30:13",
+          "spans": [
+            {
+              "index": 4156,
+              "start": 21,
+              "end": 25
+            },
+            {
+              "index": 4156,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 4158,
+              "start": 0,
+              "end": 31
+            }
+          ],
+          "observation": "El invitado nombra a Pineda y describe la asociación, abreviada en los subtítulos. La denominación completa y el cargo se comprueban en la referencia externa.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            4157,
+            4168
+          ],
+          "time": "02:30:18",
+          "spans": [
+            {
+              "index": 4158,
+              "start": 0,
+              "end": 31
+            },
+            {
+              "index": 4160,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 4164,
+              "start": 19,
+              "end": 35
+            },
+            {
+              "index": 4165,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El ejemplo explica el modelo de publicidad y las calificaciones que el entrevistado atribuye a las publicaciones de la asociación.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-edge-pineda": [
+        {
+          "range": [
+            4156,
+            4160
+          ],
+          "time": "02:30:13",
+          "spans": [
+            {
+              "index": 4156,
+              "start": 21,
+              "end": 25
+            },
+            {
+              "index": 4156,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 4158,
+              "start": 0,
+              "end": 31
+            }
+          ],
+          "observation": "El invitado nombra a Pineda y describe la asociación, abreviada en los subtítulos. La denominación completa y el cargo se comprueban en la referencia externa.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            4157,
+            4168
+          ],
+          "time": "02:30:18",
+          "spans": [
+            {
+              "index": 4158,
+              "start": 0,
+              "end": 31
+            },
+            {
+              "index": 4160,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 4164,
+              "start": 19,
+              "end": 35
+            },
+            {
+              "index": 4165,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El ejemplo explica el modelo de publicidad y las calificaciones que el entrevistado atribuye a las publicaciones de la asociación.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-edge-pineda-ausbanc": [
+        {
+          "range": [
+            4156,
+            4160
+          ],
+          "time": "02:30:13",
+          "spans": [
+            {
+              "index": 4156,
+              "start": 21,
+              "end": 25
+            },
+            {
+              "index": 4156,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 4158,
+              "start": 0,
+              "end": 31
+            }
+          ],
+          "observation": "El invitado nombra a Pineda y describe la asociación, abreviada en los subtítulos. La denominación completa y el cargo se comprueban en la referencia externa.",
+          "support": "mixta"
+        }
+      ],
+      "twp312-francisco-correa": [
+        {
+          "range": [
+            5940,
+            5955
+          ],
+          "time": "03:38:43",
+          "spans": [
+            {
+              "index": 5944,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 5948,
+              "start": 10,
+              "end": 24
+            },
+            {
+              "index": 5950,
+              "start": 21,
+              "end": 34
+            },
+            {
+              "index": 5953,
+              "start": 27,
+              "end": 35
+            },
+            {
+              "index": 5954,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Chicote identifica al empresario y describe la función de intermediación que le atribuye en su reconstrucción de Gürtel.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            6006,
+            6008
+          ],
+          "time": "03:41:11",
+          "spans": [
+            {
+              "index": 6006,
+              "start": 26,
+              "end": 38
+            },
+            {
+              "index": 6007,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "El apellido y la función que le atribuye el periodista aparecen en dos subtítulos consecutivos.",
+          "support": "contexto"
+        }
+      ],
+      "twp312-edge-correa-case": [
+        {
+          "range": [
+            5940,
+            5955
+          ],
+          "time": "03:38:43",
+          "spans": [
+            {
+              "index": 5944,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 5948,
+              "start": 10,
+              "end": 24
+            },
+            {
+              "index": 5950,
+              "start": 21,
+              "end": 34
+            },
+            {
+              "index": 5953,
+              "start": 27,
+              "end": 35
+            },
+            {
+              "index": 5954,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Chicote identifica al empresario y describe la función de intermediación que le atribuye en su reconstrucción de Gürtel.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            6006,
+            6008
+          ],
+          "time": "03:41:11",
+          "spans": [
+            {
+              "index": 6006,
+              "start": 26,
+              "end": 38
+            },
+            {
+              "index": 6007,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "El apellido y la función que le atribuye el periodista aparecen en dos subtítulos consecutivos.",
+          "support": "contexto"
+        }
+      ],
+      "twp312-juan-jose-moreno": [
+        {
+          "range": [
+            6090,
+            6100
+          ],
+          "time": "03:44:14",
+          "spans": [
+            {
+              "index": 6090,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "index": 6094,
+              "start": 16,
+              "end": 30
+            },
+            {
+              "index": 6095,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 6096,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 6099,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "Chicote identifica a los dos concejales al explicar el origen de Gürtel. Para Moreno usa la forma familiar Juanjo.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            6118,
+            6124
+          ],
+          "time": "03:45:13",
+          "spans": [
+            {
+              "index": 6118,
+              "start": 33,
+              "end": 36
+            },
+            {
+              "index": 6119,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 6120,
+              "start": 3,
+              "end": 29
+            },
+            {
+              "index": 6121,
+              "start": 30,
+              "end": 39
+            },
+            {
+              "index": 6122,
+              "start": 0,
+              "end": 21
+            }
+          ],
+          "observation": "La segunda mención explica el desacuerdo que, según Chicote, motivó la iniciativa de los concejales.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-edge-moreno-topic": [
+        {
+          "range": [
+            6090,
+            6100
+          ],
+          "time": "03:44:14",
+          "spans": [
+            {
+              "index": 6090,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "index": 6094,
+              "start": 16,
+              "end": 30
+            },
+            {
+              "index": 6095,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 6096,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 6099,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "Chicote identifica a los dos concejales al explicar el origen de Gürtel. Para Moreno usa la forma familiar Juanjo.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            6118,
+            6124
+          ],
+          "time": "03:45:13",
+          "spans": [
+            {
+              "index": 6118,
+              "start": 33,
+              "end": 36
+            },
+            {
+              "index": 6119,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 6120,
+              "start": 3,
+              "end": 29
+            },
+            {
+              "index": 6121,
+              "start": 30,
+              "end": 39
+            },
+            {
+              "index": 6122,
+              "start": 0,
+              "end": 21
+            }
+          ],
+          "observation": "La segunda mención explica el desacuerdo que, según Chicote, motivó la iniciativa de los concejales.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-edge-penas-topic": [
+        {
+          "range": [
+            6132,
+            6143
+          ],
+          "time": "03:45:49",
+          "spans": [
+            {
+              "index": 6132,
+              "start": 27,
+              "end": 37
+            },
+            {
+              "index": 6138,
+              "start": 9,
+              "end": 18
+            },
+            {
+              "index": 6139,
+              "start": 10,
+              "end": 39
+            },
+            {
+              "index": 6140,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El invitado describe la relación personal y el momento en que Peñas empieza a registrar las conversaciones.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            6158,
+            6163
+          ],
+          "time": "03:46:48",
+          "spans": [
+            {
+              "index": 6159,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 6159,
+              "start": 12,
+              "end": 24
+            },
+            {
+              "index": 6159,
+              "start": 29,
+              "end": 39
+            }
+          ],
+          "observation": "Al retomar el relato de las grabaciones, el periodista menciona a Peñas y al abogado que lo acompañaba.",
+          "support": "testimonio"
+        }
+      ],
+      "twp312-mocion-2018": [
+        {
+          "range": [
+            2897,
+            2900
+          ],
+          "time": "01:44:14",
+          "spans": [
+            {
+              "index": 2897,
+              "start": 28,
+              "end": 37
+            },
+            {
+              "index": 2898,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 2898,
+              "start": 21,
+              "end": 37
+            },
+            {
+              "index": 2899,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "La conversación sitúa el cambio de Gobierno en 2018. El día de la votación se comprueba en el registro del Congreso.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            4416,
+            4419
+          ],
+          "time": "02:40:34",
+          "spans": [
+            {
+              "index": 4416,
+              "start": 0,
+              "end": 31
+            },
+            {
+              "index": 4417,
+              "start": 0,
+              "end": 28
+            }
+          ],
+          "observation": "Chicote vuelve a fechar la moción al contar en qué medio trabajaba entonces.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            4659,
+            4662
+          ],
+          "time": "02:49:31",
+          "spans": [
+            {
+              "index": 4660,
+              "start": 14,
+              "end": 38
+            },
+            {
+              "index": 4661,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El entrevistado concreta el mes al ordenar temporalmente sus publicaciones sobre el nuevo Gobierno.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            6068,
+            6080
+          ],
+          "time": "03:43:26",
+          "spans": [
+            {
+              "index": 6068,
+              "start": 22,
+              "end": 33
+            },
+            {
+              "index": 6071,
+              "start": 22,
+              "end": 39
+            },
+            {
+              "index": 6076,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 6077,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 6079,
+              "start": 0,
+              "end": 31
+            }
+          ],
+          "observation": "Chicote relaciona el debate de la moción con la sentencia de Gürtel. Su valoración política y el registro parlamentario tienen alcances distintos.",
+          "support": "mixta"
+        }
+      ],
+      "twp312-edge-censure": [
+        {
+          "range": [
+            6068,
+            6080
+          ],
+          "time": "03:43:26",
+          "spans": [
+            {
+              "index": 6068,
+              "start": 22,
+              "end": 33
+            },
+            {
+              "index": 6071,
+              "start": 22,
+              "end": 39
+            },
+            {
+              "index": 6076,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 6077,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 6079,
+              "start": 0,
+              "end": 31
+            }
+          ],
+          "observation": "Chicote relaciona el debate de la moción con la sentencia de Gürtel. Su valoración política y el registro parlamentario tienen alcances distintos.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            6085,
+            6092
+          ],
+          "time": "03:44:03",
+          "spans": [
+            {
+              "index": 6086,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 6087,
+              "start": 26,
+              "end": 35
+            },
+            {
+              "index": 6088,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 6089,
+              "start": 4,
+              "end": 25
+            },
+            {
+              "index": 6090,
+              "start": 14,
+              "end": 20
+            }
+          ],
+          "observation": "En el cierre del argumento, el invitado enlaza el fallo con el relevo de Gobierno. Se conserva la atribución de esa interpretación.",
+          "support": "testimonio"
+        }
       ]
     },
     "ideas": [
@@ -27736,7 +29223,12 @@ const reviews = {
         "disposition": "alta en la fuente",
         "occurrences": 1
       }
-    ]
+    ],
+    "passageAudit": true,
+    "documentNotes": {
+      "study-v7-guantanamo-primeros-detenidos-2002": "El reportaje relata la visita de Chicote a Guantánamo. La fecha y el número de los primeros detenidos proceden de la historia institucional de la base.",
+      "study-v7-premio-chicote-apm-2019": "La fecha y la denominación del premio figuran en el anuncio de la asociación profesional. No se identifica una intervención que relate esa concesión."
+    }
   },
   "08": {
     "metadata": {

@@ -14,6 +14,11 @@ export function applyPassages(review,entries,captions,graph,code){
  const {metadata,passages}=review;
  const id="F"+code;
  const byId=new Map(entries.map(e=>[e.id,e]));
+ for(const [key,note] of Object.entries(review.documentNotes||{})){
+  const record=byId.get(key);
+  assert(note&&record?.url&&!record.range&&!passages[key]&&["externo","documental"].includes(record.mode),id+" nota documental fuera de contexto "+key);
+  record.documentNote=note;
+ }
  for(const n of review.nodes){
   assert(!byId.has(n.id),id+" entidad duplicada "+n.id);
   const rec={id:n.id,type:"entidad",title:n.name,subtitle:n.kind,detail:n.note,status:n.claimStatus||"mencion_en_la_transcripcion"};
