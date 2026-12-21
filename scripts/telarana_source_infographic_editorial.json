@@ -322,102 +322,67 @@
   },
   {
     "code": "06",
-    "file": "f06-villarejo-testimonio-y-prueba.png",
+    "file": "f06-resumen-villarejo-encargos-y-archivos.png",
     "tags": "PÓDCAST  ·  F06",
-    "title": "Villarejo,\ntestimonio y prueba",
-    "credit": "Jordi Wild · The Wild Project #253",
+    "title": "Los encargos\nde Villarejo",
+    "credit": "José Manuel Villarejo y Jordi Wild\nThe Wild Project #253",
     "accent": "30495D",
     "tint": "E3EAF0",
-    "thesis": "Villarejo repasa su carrera policial, el trabajo de inteligencia y varios casos públicos. Los documentos permiten contrastar hechos concretos de su relato.",
-    "section": "Seis claves de la entrevista",
+    "thesis": "Villarejo dice que guardó una copia de cada trabajo durante 40 años. Sostiene que sus notas permiten reconstruir quién le encargó cada operación y con qué fin.",
+    "section": "De la Policía a los servicios de inteligencia",
     "keys": [
       {
-        "title": "Carrera policial",
-        "body": "Villarejo cuenta su entrada en la Policía y su paso por el sindicalismo policial.",
-        "icon": "person.text.rectangle"
+        "title": "El primer uniforme",
+        "period": "5:52",
+        "body": "Ingresó en la Policía en 1972. Con la llegada de la democracia participó en las primeras asociaciones policiales y se enfrentó a sus superiores por organizarse.",
+        "icon": "person.3"
       },
       {
-        "title": "Inteligencia y control",
-        "body": "El diálogo aborda la función del CNI. Su marco legal permite situar el debate.",
-        "icon": "eye"
+        "title": "La seguridad del rey",
+        "period": "31:21",
+        "body": "Los escoltas se ocupan de la protección inmediata. Un segundo grupo vigila la casa, el lugar de trabajo y los trayectos del rey, los tres puntos más vulnerables.",
+        "icon": "shield"
       },
       {
-        "title": "Operación Cataluña",
-        "body": "El episodio discute la operación. La comisión del Congreso aporta contexto parlamentario.",
+        "title": "Francia y los GAL",
+        "period": "46:18",
+        "body": "Villarejo cree que los GAL forzaron a Francia a cooperar contra ETA. Reconoce que hubo víctimas inocentes y sostiene que se desvió parte de los fondos reservados.",
+        "icon": "globe.europe.africa"
+      },
+      {
+        "title": "El control del CNI",
+        "period": "1:32:31",
+        "body": "Si se ocultan el presupuesto, las identidades y las operaciones, ¿quién puede pedir cuentas? Villarejo propone que un grupo de diputados acceda a esa información.",
         "icon": "building.columns"
       },
       {
-        "title": "Grabaciones",
-        "body": "Los audios y archivos aparecen en el relato. Cada pieza requiere origen y contexto.",
-        "icon": "archivebox"
-      },
-      {
-        "title": "El 11-M",
-        "body": "El invitado plantea hipótesis. Las sentencias son la referencia para los hechos probados.",
+        "title": "La operación Kitchen",
+        "period": "1:43:32",
+        "body": "Dice que Interior le pidió encontrar documentos de Bárcenas. Afirma que lo apartaron al pedir por escrito que un juez recibiera lo relacionado con Gürtel.",
         "icon": "doc.text"
       },
       {
-        "title": "Versión y hallazgo",
-        "body": "Una entrevista permite localizar afirmaciones y buscar el documento que las respalda.",
+        "title": "La operación Cataluña",
+        "period": "2:13:21",
+        "body": "Según Villarejo, el Gobierno le encargó reunir información para frenar al independentismo. A la pregunta de si le pidieron falsearla, responde que en principio no.",
         "icon": "magnifyingglass"
       }
     ],
-    "topics": [
-      {
-        "title": "Carrera policial",
-        "body": "",
-        "icon": "person"
-      },
-      {
-        "title": "Sindicalismo policial",
-        "body": "",
-        "icon": "person.2"
-      },
-      {
-        "title": "Inteligencia",
-        "body": "",
-        "icon": "eye"
-      },
-      {
-        "title": "Control parlamentario",
-        "body": "",
-        "icon": "building.columns"
-      },
-      {
-        "title": "Operación Cataluña",
-        "body": "",
-        "icon": "folder"
-      },
-      {
-        "title": "Grabaciones",
-        "body": "",
-        "icon": "waveform"
-      },
-      {
-        "title": "11-M",
-        "body": "",
-        "icon": "calendar"
-      },
-      {
-        "title": "Prueba documental",
-        "body": "",
-        "icon": "checkmark.seal"
-      }
-    ],
-    "reading": "El testimonio frente a los documentos",
+    "topics": [],
+    "reading": "Una acusación y un archivo incautado",
     "notes": [
       {
-        "title": "Lo que acredita el BOE",
-        "body": "El BOE de 1972 incluye a Villarejo entre los aprobados. Su trayectoria posterior se comprueba por otros registros.",
-        "icon": "doc.text"
+        "title": "Su hipótesis del 11-M",
+        "body": "Acusa a los servicios franceses y marroquíes de organizar el atentado. Su testimonio no demuestra esa autoría.",
+        "icon": "globe"
       },
       {
-        "title": "Las sentencias del 11-M",
-        "body": "Las sentencias del 11-M recogen los hechos probados del caso. Las hipótesis que se formulan después requieren evidencia propia.",
-        "icon": "doc.text.magnifyingglass"
+        "title": "Dentro de la caja fuerte",
+        "body": "Cuenta que le incautaron los discos, las notas de inteligencia y las microcintas ordenadas por fecha en cajas de camisas.",
+        "icon": "archivebox"
       }
     ],
-    "footer": "La trayectoria, las grabaciones y las hipótesis del invitado requieren comprobaciones distintas."
+    "footer": "Villarejo se opone a la independencia de Cataluña por el coste para ambas partes. Destaca cuánto debe la industria española a la innovación catalana."
   },
   {
     "code": "07",

@@ -51,7 +51,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
   "06":{
     title:"The Wild Project #253 · Entrevista a José Manuel Villarejo",
     url:"https://www.youtube.com/watch?v=fxvXXVrkRb4",evidence:true,referencesOnly:true,captionCount:6975,
-    infographic:"/la-telarana/infografias/f06-villarejo-testimonio-y-prueba.png"
+    infographic:"/la-telarana/infografias/f06-resumen-villarejo-encargos-y-archivos.png"
   },
   "07":{
     title:"The Wild Project #312 · Entrevista a Javier Chicote",
