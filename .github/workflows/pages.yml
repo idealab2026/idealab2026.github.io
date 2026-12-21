@@ -522,6 +522,13 @@ jobs:
           node --check dist/la-telarana/analisis-fuente/visual.js
           cp la-telarana/source-infographics.js dist/la-telarana/source-infographics.js
           cp -R la-telarana/infografias dist/la-telarana/
+          # Actualizar los enlaces guardados de cada fuente cuando se publique su resumen.
+          for summary in dist/la-telarana/infografias/f[0-9][0-9]-resumen-*.png; do
+            test -f "$summary" || continue
+            for prior in "${summary%%-resumen-*}"-*.png; do
+              if [[ "$prior" != *-resumen-* ]]; then cp "$summary" "$prior"; fi
+            done
+          done
           # Los enlaces antiguos de F04 deben abrir la misma edición que los catálogos.
           for old in f04-lerma-poder-y-patrimonio.png f04-corrupcion-en-la-historia-de-espana.png; do
             cp dist/la-telarana/infografias/f04-seis-casos-de-corrupcion-en-espana.png "dist/la-telarana/infografias/$old"

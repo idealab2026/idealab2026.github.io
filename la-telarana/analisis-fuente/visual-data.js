@@ -5,7 +5,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
     method:"Subtítulos automáticos originales en español, sin corregir. Las acusaciones y versiones personales se atribuyen a quienes las formulan; el audio y el contraste documental integral siguen pendientes.",
     captionCount:4146,
     review:"IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO",
-    infographic:"/la-telarana/infografias/f01-villarejo-archivos-y-poder.png",
+    infographic:"/la-telarana/infografias/f01-resumen-villarejo-y-los-archivos.png",
     rows:[
       ["Metáforas y construcción del propio relato","idea-0008","cv26-villarejo"],
       ["Igualdad de acceso a los elementos de prueba","idea-0009","cv26-villarejo","cv26-tandem"],
