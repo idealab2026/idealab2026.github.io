@@ -17827,8 +17827,8 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 53,
-            "relations": 53,
+            "entities": 64,
+            "relations": 64,
             "biographies": 3,
             "statements": 13,
             "independentChecks": 68,
@@ -18521,6 +18521,23 @@
             "segmentsWithinLegacyIntervals": 3614,
             "remainingReconciliationSegments": 0,
             "notCertifiedAsCanonical": true
+          }
+        },
+        "passageReview": {
+          "readAt": "2026-12-21",
+          "priorCounts": {
+            "entidad": 53,
+            "relacion": 53,
+            "idea": 191,
+            "acontecimiento": 34
+          },
+          "nameCases": 9,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 64,
+            "relacion": 64,
+            "idea": 192,
+            "acontecimiento": 34
           }
         }
       },

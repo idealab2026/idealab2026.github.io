@@ -3765,6 +3765,1432 @@ const reviews = {
         "occurrences": 4
       }
     ]
+  },
+  "06": {
+    "metadata": {
+      "id": "wild-project-253-villarejo-2024",
+      "title": "The Wild Project #253 ft Comisario Villarejo",
+      "url": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+      "publishedAt": "2024-01-04"
+    },
+    "nodes": [
+      {
+        "id": "on-pedro-sanchez",
+        "name": "Pedro Sánchez",
+        "kind": "Persona",
+        "subtitle": "Persona · F06",
+        "note": "Sánchez aparece en las opiniones políticas del entrevistado.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-felipe-gonzalez",
+        "name": "Felipe González",
+        "kind": "Persona",
+        "subtitle": "Persona · F06",
+        "note": "El invitado recuerda contactos de su etapa policial y sindical y menciona a González.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "vf150-pablo-iglesias",
+        "name": "Pablo Iglesias",
+        "kind": "Persona",
+        "subtitle": "Persona · F06",
+        "note": "Se menciona a Iglesias al hablar del caso Dina y, más adelante, de Podemos.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-rajoy",
+        "name": "Mariano Rajoy",
+        "kind": "Persona",
+        "subtitle": "Persona · F06",
+        "note": "El interlocutor sitúa una victoria de Rajoy en un año que difiere del registro electoral. Se mantiene la discrepancia.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-barcenas",
+        "name": "Luis Bárcenas",
+        "kind": "Persona",
+        "subtitle": "Persona · F06",
+        "note": "El apellido de Bárcenas aparece al tratar el caso Kitchen.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-carvajal",
+        "name": "Hugo Carvajal",
+        "kind": "Persona",
+        "subtitle": "Persona · F06",
+        "note": "El invitado afirma haber coincidido con Carvajal en prisión. Se registra su testimonio.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f44-marco-antonio",
+        "name": "Marco Antonio",
+        "kind": "Persona",
+        "subtitle": "Persona · F06",
+        "note": "El nombre y la alusión a veinte siglos apuntan al personaje romano. La autoría de la frase atribuida queda por verificar.",
+        "claimStatus": "atribucion_sin_verificar",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-alberto-pozas",
+        "name": "Alberto Pozas",
+        "kind": "Persona",
+        "subtitle": "Persona · F06",
+        "note": "El entrevistado menciona a Pozas cuando explica de quién dice haber recibido información.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-javier-lopez-madrid",
+        "name": "Javier López Madrid",
+        "kind": "Persona",
+        "subtitle": "Persona · F06",
+        "note": "El nombre aparece en una pregunta que formula una acusación y da paso a una respuesta de rechazo. Se conserva el carácter de pregunta.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "twp312-gurtel",
+        "name": "Caso Gürtel",
+        "kind": "Acontecimiento",
+        "subtitle": "Acontecimiento · F06",
+        "note": "El invitado cita el caso para argumentar sobre el uso de información. Sus valoraciones se mantienen atribuidas.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-kitchen",
+        "name": "Operación Kitchen",
+        "kind": "Trama",
+        "subtitle": "Trama · F06",
+        "note": "La entrevista aborda Kitchen en relación con Bárcenas y la utilización de información.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f06-rev-sanchez",
+        "a": "twp253-episodio",
+        "b": "on-pedro-sanchez",
+        "type": "Mención en el episodio",
+        "note": "Sánchez aparece en las opiniones políticas del entrevistado.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f06-rev-iglesias",
+        "a": "twp253-episodio",
+        "b": "vf150-pablo-iglesias",
+        "type": "Mención en el episodio",
+        "note": "Se menciona a Iglesias al hablar del caso Dina y, más adelante, de Podemos.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f06-rev-lopez-madrid",
+        "a": "twp253-episodio",
+        "b": "sf1821-javier-lopez-madrid",
+        "type": "Mención en el episodio",
+        "note": "El nombre aparece en una pregunta que formula una acusación y da paso a una respuesta de rechazo. Se conserva el carácter de pregunta.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f06-rev-gonzalez",
+        "a": "twp253-villarejo",
+        "b": "on-felipe-gonzalez",
+        "type": "Entrevista relatada por el invitado",
+        "note": "Villarejo dice que habló en persona con González al inicio de su etapa de gobierno.",
+        "confidence": "documentado",
+        "claimStatus": "testimonio"
+      },
+      {
+        "id": "f06-rev-elecciones",
+        "a": "cv26-rajoy",
+        "b": "twp253-elecciones-2011",
+        "type": "Referencia electoral con corrección de fecha",
+        "note": "La conversación identifica la victoria por Rajoy y la mayoría. La fecha se toma de la documentación electoral.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f06-rev-barcenas",
+        "a": "twp253-villarejo",
+        "b": "cv26-barcenas",
+        "type": "Coincidencia que describe el entrevistado",
+        "note": "El invitado matiza la naturaleza del encuentro al relatar que estaban en el mismo restaurante.",
+        "confidence": "documentado",
+        "claimStatus": "testimonio"
+      },
+      {
+        "id": "f06-rev-carvajal",
+        "a": "twp253-villarejo",
+        "b": "cv26-carvajal",
+        "type": "Coincidencia en prisión según el entrevistado",
+        "note": "Villarejo afirma que coincidió con Carvajal en prisión y que intercambiaron datos. El contenido de ese intercambio queda por contrastar.",
+        "confidence": "documentado",
+        "claimStatus": "testimonio"
+      },
+      {
+        "id": "f06-rev-marco-antonio",
+        "a": "twp253-episodio",
+        "b": "f44-marco-antonio",
+        "type": "Cita atribuida durante la conversación",
+        "note": "El nombre y la distancia temporal explican la identificación. El episodio no aporta una obra ni una referencia que autentique la cita.",
+        "confidence": "documentado",
+        "claimStatus": "atribucion_sin_verificar"
+      },
+      {
+        "id": "f06-rev-pozas",
+        "a": "twp253-villarejo",
+        "b": "sf1821-alberto-pozas",
+        "type": "Origen de información según el invitado",
+        "note": "Villarejo nombra a Pozas como intermediario. El pasaje no demuestra quién obtuvo la información originalmente.",
+        "confidence": "documentado",
+        "claimStatus": "testimonio"
+      },
+      {
+        "id": "f06-rev-kitchen",
+        "a": "twp253-episodio",
+        "b": "cv26-kitchen",
+        "type": "Caso introducido por el entrevistador",
+        "note": "La pregunta comienza con el nombre del caso y la respuesta incluye a Bárcenas.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f06-rev-gurtel",
+        "a": "twp253-episodio",
+        "b": "twp312-gurtel",
+        "type": "Caso comentado en la entrevista",
+        "note": "El entrevistado opina sobre la utilización de información y menciona Gürtel.",
+        "confidence": "documentado",
+        "claimStatus": "opinion_atribuida"
+      }
+    ],
+    "passages": {
+      "on-pedro-sanchez": [
+        {
+          "range": [
+            4935,
+            4936
+          ],
+          "time": "03:35:41",
+          "spans": [
+            {
+              "index": 4935,
+              "start": 13,
+              "end": 26
+            }
+          ],
+          "observation": "La referencia sitúa una campaña de Sánchez en el relato sobre Pozas."
+        },
+        {
+          "range": [
+            4936,
+            4937
+          ],
+          "time": "03:35:45",
+          "spans": [
+            {
+              "index": 4936,
+              "start": 20,
+              "end": 33
+            }
+          ],
+          "observation": "El entrevistado concreta la campaña electoral a la que se refiere."
+        },
+        {
+          "range": [
+            6261,
+            6262
+          ],
+          "time": "04:32:11",
+          "spans": [
+            {
+              "index": 6261,
+              "start": 22,
+              "end": 35
+            }
+          ],
+          "observation": "Sánchez aparece en las opiniones políticas del entrevistado."
+        },
+        {
+          "range": [
+            6266,
+            6268
+          ],
+          "time": "04:32:22",
+          "spans": [
+            {
+              "index": 6266,
+              "start": 32,
+              "end": 37
+            },
+            {
+              "index": 6267,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Sánchez aparece en las opiniones políticas del entrevistado."
+        },
+        {
+          "range": [
+            6353,
+            6355
+          ],
+          "time": "04:36:08",
+          "spans": [
+            {
+              "index": 6353,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 6354,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Sánchez aparece en las opiniones políticas del entrevistado."
+        },
+        {
+          "range": [
+            6498,
+            6499
+          ],
+          "time": "04:42:44",
+          "spans": [
+            {
+              "index": 6498,
+              "start": 17,
+              "end": 30
+            }
+          ],
+          "observation": "Sánchez aparece en las opiniones políticas del entrevistado."
+        }
+      ],
+      "on-felipe-gonzalez": [
+        {
+          "range": [
+            957,
+            958
+          ],
+          "time": "00:42:07",
+          "spans": [
+            {
+              "index": 957,
+              "start": 25,
+              "end": 40
+            }
+          ],
+          "observation": "El invitado recuerda contactos de su etapa policial y sindical y menciona a González."
+        },
+        {
+          "range": [
+            1491,
+            1493
+          ],
+          "time": "01:05:45",
+          "spans": [
+            {
+              "index": 1491,
+              "start": 26,
+              "end": 32
+            },
+            {
+              "index": 1492,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Habla de grabaciones que dice no haber recuperado. Su contenido queda sin verificar."
+        },
+        {
+          "range": [
+            1515,
+            1517
+          ],
+          "time": "01:06:48",
+          "spans": [
+            {
+              "index": 1515,
+              "start": 27,
+              "end": 33
+            },
+            {
+              "index": 1516,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El invitado recuerda contactos de su etapa policial y sindical y menciona a González."
+        }
+      ],
+      "vf150-pablo-iglesias": [
+        {
+          "range": [
+            4884,
+            4885
+          ],
+          "time": "03:33:27",
+          "spans": [
+            {
+              "index": 4884,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "Se menciona a Iglesias al hablar del caso Dina y, más adelante, de Podemos."
+        },
+        {
+          "range": [
+            4899,
+            4900
+          ],
+          "time": "03:34:05",
+          "spans": [
+            {
+              "index": 4899,
+              "start": 4,
+              "end": 18
+            }
+          ],
+          "observation": "Se menciona a Iglesias al hablar del caso Dina y, más adelante, de Podemos."
+        },
+        {
+          "range": [
+            6300,
+            6302
+          ],
+          "time": "04:33:50",
+          "spans": [
+            {
+              "index": 6300,
+              "start": 27,
+              "end": 32
+            },
+            {
+              "index": 6301,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El presentador solicita una valoración política de Iglesias y de Podemos."
+        },
+        {
+          "range": [
+            6360,
+            6361
+          ],
+          "time": "04:36:29",
+          "spans": [
+            {
+              "index": 6360,
+              "start": 2,
+              "end": 16
+            }
+          ],
+          "observation": "Se menciona a Iglesias al hablar del caso Dina y, más adelante, de Podemos."
+        }
+      ],
+      "cv26-rajoy": [
+        {
+          "range": [
+            2812,
+            2813
+          ],
+          "time": "02:03:44",
+          "spans": [
+            {
+              "index": 2812,
+              "start": 13,
+              "end": 26
+            }
+          ],
+          "observation": "El interlocutor sitúa una victoria de Rajoy en un año que difiere del registro electoral. Se mantiene la discrepancia."
+        }
+      ],
+      "cv26-barcenas": [
+        {
+          "range": [
+            2334,
+            2335
+          ],
+          "time": "01:42:48",
+          "spans": [
+            {
+              "index": 2334,
+              "start": 4,
+              "end": 17
+            }
+          ],
+          "observation": "El apellido de Bárcenas aparece al tratar el caso Kitchen."
+        },
+        {
+          "range": [
+            2455,
+            2456
+          ],
+          "time": "01:48:14",
+          "spans": [
+            {
+              "index": 2455,
+              "start": 12,
+              "end": 25
+            }
+          ],
+          "observation": "Al preguntarle si habló con Bárcenas, el invitado matiza que coincidieron en una ocasión."
+        }
+      ],
+      "cv26-carvajal": [
+        {
+          "range": [
+            4975,
+            4977
+          ],
+          "time": "03:37:22",
+          "spans": [
+            {
+              "index": 4975,
+              "start": 32,
+              "end": 36
+            },
+            {
+              "index": 4976,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El invitado afirma haber coincidido con Carvajal en prisión. Se registra su testimonio."
+        }
+      ],
+      "f44-marco-antonio": [
+        {
+          "range": [
+            6296,
+            6297
+          ],
+          "time": "04:33:38",
+          "spans": [
+            {
+              "index": 6296,
+              "start": 3,
+              "end": 16
+            }
+          ],
+          "observation": "El nombre y la alusión a veinte siglos apuntan al personaje romano. La autoría de la frase atribuida queda por verificar."
+        }
+      ],
+      "sf1821-alberto-pozas": [
+        {
+          "range": [
+            4933,
+            4934
+          ],
+          "time": "03:35:34",
+          "spans": [
+            {
+              "index": 4933,
+              "start": 9,
+              "end": 22
+            }
+          ],
+          "observation": "El entrevistado menciona a Pozas cuando explica de quién dice haber recibido información."
+        }
+      ],
+      "sf1821-javier-lopez-madrid": [
+        {
+          "range": [
+            3969,
+            3971
+          ],
+          "time": "02:54:52",
+          "spans": [
+            {
+              "index": 3969,
+              "start": 24,
+              "end": 36
+            },
+            {
+              "index": 3970,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El nombre aparece en una pregunta que formula una acusación y da paso a una respuesta de rechazo. Se conserva el carácter de pregunta."
+        }
+      ],
+      "f06-rev-sanchez": [
+        {
+          "range": [
+            4935,
+            4936
+          ],
+          "time": "03:35:41",
+          "spans": [
+            {
+              "index": 4935,
+              "start": 13,
+              "end": 26
+            }
+          ],
+          "observation": "La referencia sitúa una campaña de Sánchez en el relato sobre Pozas."
+        },
+        {
+          "range": [
+            4936,
+            4937
+          ],
+          "time": "03:35:45",
+          "spans": [
+            {
+              "index": 4936,
+              "start": 20,
+              "end": 33
+            }
+          ],
+          "observation": "El entrevistado concreta la campaña electoral a la que se refiere."
+        },
+        {
+          "range": [
+            6261,
+            6262
+          ],
+          "time": "04:32:11",
+          "spans": [
+            {
+              "index": 6261,
+              "start": 22,
+              "end": 35
+            }
+          ],
+          "observation": "Sánchez aparece en las opiniones políticas del entrevistado."
+        },
+        {
+          "range": [
+            6266,
+            6268
+          ],
+          "time": "04:32:22",
+          "spans": [
+            {
+              "index": 6266,
+              "start": 32,
+              "end": 37
+            },
+            {
+              "index": 6267,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Sánchez aparece en las opiniones políticas del entrevistado."
+        },
+        {
+          "range": [
+            6353,
+            6355
+          ],
+          "time": "04:36:08",
+          "spans": [
+            {
+              "index": 6353,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 6354,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Sánchez aparece en las opiniones políticas del entrevistado."
+        },
+        {
+          "range": [
+            6498,
+            6499
+          ],
+          "time": "04:42:44",
+          "spans": [
+            {
+              "index": 6498,
+              "start": 17,
+              "end": 30
+            }
+          ],
+          "observation": "Sánchez aparece en las opiniones políticas del entrevistado."
+        }
+      ],
+      "f06-rev-iglesias": [
+        {
+          "range": [
+            4884,
+            4885
+          ],
+          "time": "03:33:27",
+          "spans": [
+            {
+              "index": 4884,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "Se menciona a Iglesias al hablar del caso Dina y, más adelante, de Podemos."
+        },
+        {
+          "range": [
+            4899,
+            4900
+          ],
+          "time": "03:34:05",
+          "spans": [
+            {
+              "index": 4899,
+              "start": 4,
+              "end": 18
+            }
+          ],
+          "observation": "Se menciona a Iglesias al hablar del caso Dina y, más adelante, de Podemos."
+        },
+        {
+          "range": [
+            6300,
+            6302
+          ],
+          "time": "04:33:50",
+          "spans": [
+            {
+              "index": 6300,
+              "start": 27,
+              "end": 32
+            },
+            {
+              "index": 6301,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El presentador solicita una valoración política de Iglesias y de Podemos."
+        },
+        {
+          "range": [
+            6360,
+            6361
+          ],
+          "time": "04:36:29",
+          "spans": [
+            {
+              "index": 6360,
+              "start": 2,
+              "end": 16
+            }
+          ],
+          "observation": "Se menciona a Iglesias al hablar del caso Dina y, más adelante, de Podemos."
+        }
+      ],
+      "f06-rev-lopez-madrid": [
+        {
+          "range": [
+            3969,
+            3971
+          ],
+          "time": "02:54:52",
+          "spans": [
+            {
+              "index": 3969,
+              "start": 24,
+              "end": 36
+            },
+            {
+              "index": 3970,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El nombre aparece en una pregunta que formula una acusación y da paso a una respuesta de rechazo. Se conserva el carácter de pregunta."
+        }
+      ],
+      "f06-rev-gonzalez": [
+        {
+          "range": [
+            955,
+            961
+          ],
+          "time": "00:41:59",
+          "spans": [
+            {
+              "index": 956,
+              "start": 22,
+              "end": 32
+            },
+            {
+              "index": 957,
+              "start": 10,
+              "end": 40
+            },
+            {
+              "index": 959,
+              "start": 7,
+              "end": 16
+            }
+          ],
+          "observation": "El invitado recuerda la reunión al describir su papel sindical. La fuente aporta su recuerdo."
+        }
+      ],
+      "f06-rev-elecciones": [
+        {
+          "range": [
+            2810,
+            2814
+          ],
+          "time": "02:03:37",
+          "spans": [
+            {
+              "index": 2811,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2811,
+              "start": 5,
+              "end": 25
+            },
+            {
+              "index": 2812,
+              "start": 13,
+              "end": 26
+            }
+          ],
+          "observation": "El relato desplaza a 2012 la victoria por mayoría absoluta. La referencia electoral de la cronología la sitúa en noviembre de 2011."
+        }
+      ],
+      "study-twp253-elecciones-2011": [
+        {
+          "range": [
+            2810,
+            2814
+          ],
+          "time": "02:03:37",
+          "spans": [
+            {
+              "index": 2811,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2811,
+              "start": 5,
+              "end": 25
+            },
+            {
+              "index": 2812,
+              "start": 13,
+              "end": 26
+            }
+          ],
+          "observation": "El relato desplaza a 2012 la victoria por mayoría absoluta. La referencia electoral de la cronología la sitúa en noviembre de 2011."
+        }
+      ],
+      "twp253-elecciones-2011": [
+        {
+          "range": [
+            2810,
+            2814
+          ],
+          "time": "02:03:37",
+          "spans": [
+            {
+              "index": 2811,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2811,
+              "start": 5,
+              "end": 25
+            },
+            {
+              "index": 2812,
+              "start": 13,
+              "end": 26
+            }
+          ],
+          "observation": "El relato desplaza a 2012 la victoria por mayoría absoluta. La referencia electoral de la cronología la sitúa en noviembre de 2011."
+        }
+      ],
+      "twp253-tramo7-1": [
+        {
+          "range": [
+            2810,
+            2814
+          ],
+          "time": "02:03:37",
+          "spans": [
+            {
+              "index": 2811,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2811,
+              "start": 5,
+              "end": 25
+            },
+            {
+              "index": 2812,
+              "start": 13,
+              "end": 26
+            }
+          ],
+          "observation": "El relato desplaza a 2012 la victoria por mayoría absoluta. La referencia electoral de la cronología la sitúa en noviembre de 2011."
+        }
+      ],
+      "f06-rev-barcenas": [
+        {
+          "range": [
+            2455,
+            2462
+          ],
+          "time": "01:48:14",
+          "spans": [
+            {
+              "index": 2455,
+              "start": 12,
+              "end": 25
+            },
+            {
+              "index": 2456,
+              "start": 7,
+              "end": 23
+            },
+            {
+              "index": 2457,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 2458,
+              "start": 27,
+              "end": 37
+            }
+          ],
+          "observation": "Ante una pregunta sobre si habían hablado, el invitado describe una coincidencia en un restaurante. Ese relato no permite dar por supuesta una reunión acordada."
+        }
+      ],
+      "f06-rev-carvajal": [
+        {
+          "range": [
+            4975,
+            4980
+          ],
+          "time": "03:37:22",
+          "spans": [
+            {
+              "index": 4975,
+              "start": 32,
+              "end": 36
+            },
+            {
+              "index": 4976,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 4976,
+              "start": 22,
+              "end": 28
+            },
+            {
+              "index": 4978,
+              "start": 13,
+              "end": 26
+            }
+          ],
+          "observation": "El testimonio identifica el lugar y el tipo de contacto alegado."
+        }
+      ],
+      "f06-rev-marco-antonio": [
+        {
+          "range": [
+            6296,
+            6300
+          ],
+          "time": "04:33:38",
+          "spans": [
+            {
+              "index": 6296,
+              "start": 3,
+              "end": 16
+            },
+            {
+              "index": 6298,
+              "start": 25,
+              "end": 34
+            }
+          ],
+          "observation": "Atribución oral a una figura de la Antigüedad. La identificación del personaje no valida la cita."
+        }
+      ],
+      "f06-rev-pozas": [
+        {
+          "range": [
+            4932,
+            4941
+          ],
+          "time": "03:35:32",
+          "spans": [
+            {
+              "index": 4933,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "index": 4938,
+              "start": 12,
+              "end": 23
+            },
+            {
+              "index": 4939,
+              "start": 11,
+              "end": 26
+            },
+            {
+              "index": 4940,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Se distingue la persona mencionada como transmisor de la información de quien pudo obtenerla."
+        }
+      ],
+      "study-twp253-drive-burgos": [
+        {
+          "range": [
+            278,
+            281
+          ],
+          "time": "00:12:18",
+          "spans": [
+            {
+              "index": 279,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 279,
+              "start": 23,
+              "end": 27
+            }
+          ],
+          "observation": "El año y la alusión al proceso permiten resolver el topónimo truncado del subtítulo. La cronología aporta la fecha de inicio."
+        }
+      ],
+      "twp253-drive-burgos": [
+        {
+          "range": [
+            278,
+            281
+          ],
+          "time": "00:12:18",
+          "spans": [
+            {
+              "index": 279,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 279,
+              "start": 23,
+              "end": 27
+            }
+          ],
+          "observation": "El año y la alusión al proceso permiten resolver el topónimo truncado del subtítulo. La cronología aporta la fecha de inicio."
+        }
+      ],
+      "twp253-drive-audit-edge-twp253-drive-burgos": [
+        {
+          "range": [
+            278,
+            281
+          ],
+          "time": "00:12:18",
+          "spans": [
+            {
+              "index": 279,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 279,
+              "start": 23,
+              "end": 27
+            }
+          ],
+          "observation": "El año y la alusión al proceso permiten resolver el topónimo truncado del subtítulo. La cronología aporta la fecha de inicio."
+        }
+      ],
+      "study-twp253-boe-ingreso-1972": [
+        {
+          "range": [
+            131,
+            135
+          ],
+          "time": "00:05:49",
+          "spans": [
+            {
+              "index": 132,
+              "start": 26,
+              "end": 33
+            },
+            {
+              "index": 133,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El invitado fecha su incorporación a la Policía. Su inclusión en la lista de aprobados se comprueba en el documento oficial."
+        }
+      ],
+      "twp253-boe-ingreso-1972": [
+        {
+          "range": [
+            131,
+            135
+          ],
+          "time": "00:05:49",
+          "spans": [
+            {
+              "index": 132,
+              "start": 26,
+              "end": 33
+            },
+            {
+              "index": 133,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El invitado fecha su incorporación a la Policía. Su inclusión en la lista de aprobados se comprueba en el documento oficial."
+        }
+      ],
+      "twp253-tramo1-0": [
+        {
+          "range": [
+            131,
+            135
+          ],
+          "time": "00:05:49",
+          "spans": [
+            {
+              "index": 132,
+              "start": 26,
+              "end": 33
+            },
+            {
+              "index": 133,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El invitado fecha su incorporación a la Policía. Su inclusión en la lista de aprobados se comprueba en el documento oficial."
+        }
+      ],
+      "twp312-gurtel": [
+        {
+          "range": [
+            2380,
+            2381
+          ],
+          "time": "01:44:55",
+          "spans": [
+            {
+              "index": 2380,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El caso se menciona en la conversación con el nombre sin tilde en el subtítulo."
+        },
+        {
+          "range": [
+            2446,
+            2447
+          ],
+          "time": "01:47:53",
+          "spans": [
+            {
+              "index": 2446,
+              "start": 26,
+              "end": 32
+            }
+          ],
+          "observation": "El caso se menciona en la conversación con el nombre sin tilde en el subtítulo."
+        },
+        {
+          "range": [
+            2451,
+            2452
+          ],
+          "time": "01:48:05",
+          "spans": [
+            {
+              "index": 2451,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2451,
+              "start": 15,
+              "end": 21
+            }
+          ],
+          "observation": "El caso se menciona en la conversación con el nombre sin tilde en el subtítulo."
+        },
+        {
+          "range": [
+            2479,
+            2480
+          ],
+          "time": "01:49:13",
+          "spans": [
+            {
+              "index": 2479,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El caso se menciona en la conversación con el nombre sin tilde en el subtítulo."
+        },
+        {
+          "range": [
+            2516,
+            2517
+          ],
+          "time": "01:51:00",
+          "spans": [
+            {
+              "index": 2516,
+              "start": 3,
+              "end": 9
+            }
+          ],
+          "observation": "El caso se menciona en la conversación con el nombre sin tilde en el subtítulo."
+        }
+      ],
+      "cv26-kitchen": [
+        {
+          "range": [
+            2326,
+            2327
+          ],
+          "time": "01:42:27",
+          "spans": [
+            {
+              "index": 2326,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "El entrevistador plantea el ejemplo por el nombre de la operación."
+        },
+        {
+          "range": [
+            2333,
+            2334
+          ],
+          "time": "01:42:44",
+          "spans": [
+            {
+              "index": 2333,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2333,
+              "start": 25,
+              "end": 32
+            }
+          ],
+          "observation": "El entrevistador plantea el ejemplo por el nombre de la operación."
+        }
+      ],
+      "f06-rev-kitchen": [
+        {
+          "range": [
+            2332,
+            2337
+          ],
+          "time": "01:42:42",
+          "spans": [
+            {
+              "index": 2333,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2334,
+              "start": 4,
+              "end": 17
+            },
+            {
+              "index": 2336,
+              "start": 9,
+              "end": 24
+            }
+          ],
+          "observation": "Se identifica el asunto que se discute, sin atribuir una actuación a la persona citada."
+        }
+      ],
+      "f06-rev-gurtel": [
+        {
+          "range": [
+            2445,
+            2452
+          ],
+          "time": "01:47:50",
+          "spans": [
+            {
+              "index": 2446,
+              "start": 21,
+              "end": 32
+            },
+            {
+              "index": 2448,
+              "start": 3,
+              "end": 31
+            },
+            {
+              "index": 2451,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El invitado interpreta la finalidad de la información. La mención del caso no prueba esa finalidad."
+        }
+      ]
+    },
+    "ideas": [
+      {
+        "id": "idea-f06-rev-coincidencia",
+        "title": "Estar en el mismo lugar no acredita una reunión concertada",
+        "statement": "La respuesta sobre el restaurante distingue tres hechos que exigen pruebas distintas. Dos personas pueden compartir un lugar, reconocerse o haber concertado una conversación.",
+        "kind": "concepto",
+        "domain": "Valor de los testimonios",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F06",
+          "title": "The Wild Project #253 ft Comisario Villarejo",
+          "location": "01:48:14–01:48:28",
+          "exactQuote": false
+        },
+        "inquiry": "¿Qué permite comprobar el registro sobre la presencia, el reconocimiento y el contenido de una conversación?",
+        "evidence": [
+          {
+            "sourceId": "F06",
+            "anchor": "01:48:14–01:48:28",
+            "segmentRange": [
+              2455,
+              2462
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "Ante una pregunta sobre si habían hablado, el invitado describe una coincidencia en un restaurante. Ese relato no permite dar por supuesta una reunión acordada."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "r-f06-rev-coincidencia",
+        "from": "idea-f06-rev-coincidencia",
+        "to": "idea-0114",
+        "kind": "complementa",
+        "note": "La coincidencia espacial basta para situar una escena. Atribuirle intención requiere evidencia adicional.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F06",
+            "anchor": "01:48:14–01:48:28",
+            "segmentRange": [
+              2455,
+              2462
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "Ante una pregunta sobre si habían hablado, el invitado describe una coincidencia en un restaurante. Ese relato no permite dar por supuesta una reunión acordada."
+          }
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "name": "Pedro Sánchez",
+        "id": "on-pedro-sanchez",
+        "disposition": "alta en la fuente",
+        "occurrences": 6
+      },
+      {
+        "name": "Felipe González",
+        "id": "on-felipe-gonzalez",
+        "disposition": "alta en la fuente",
+        "occurrences": 3
+      },
+      {
+        "name": "Pablo Iglesias",
+        "id": "vf150-pablo-iglesias",
+        "disposition": "alta en la fuente",
+        "occurrences": 4
+      },
+      {
+        "name": "Mariano Rajoy",
+        "id": "cv26-rajoy",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Luis Bárcenas",
+        "id": "cv26-barcenas",
+        "disposition": "alta en la fuente",
+        "occurrences": 2
+      },
+      {
+        "name": "Hugo Carvajal",
+        "id": "cv26-carvajal",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Marco Antonio",
+        "id": "f44-marco-antonio",
+        "disposition": "alusión histórica con autoría pendiente",
+        "occurrences": 1
+      },
+      {
+        "name": "Alberto Pozas",
+        "id": "sf1821-alberto-pozas",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Javier López Madrid",
+        "id": "sf1821-javier-lopez-madrid",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      }
+    ]
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
