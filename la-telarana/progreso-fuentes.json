@@ -12747,9 +12747,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 861,
+    "committedVerifiedEvents": 862,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 545,
+    "fromSourceInReview": 546,
     "fromBibliography": 183,
     "publishedInPages": false,
     "eventsBySource": {
@@ -13155,7 +13155,8 @@
         "study-f09-psoe-primary-2017"
       ],
       "10": [
-        "study-f10-division-azul-1941"
+        "study-f10-division-azul-1941",
+        "study-f10-semiramis-barcelona-1954"
       ],
       "11": [
         "study-f11-constitucion-1931"
@@ -19397,8 +19398,8 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 7,
-            "relations": 6,
+            "entities": 18,
+            "relations": 20,
             "biographies": 0,
             "statements": 16,
             "independentChecks": 5,
@@ -19547,7 +19548,25 @@
             }
           ],
           "readbackCharacters": 129967
-        }
+        },
+        "passageReview": {
+          "readAt": "2026-12-21",
+          "priorCounts": {
+            "entidad": 7,
+            "relacion": 6,
+            "idea": 73,
+            "acontecimiento": 1
+          },
+          "nameCases": 0,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 18,
+            "relacion": 20,
+            "idea": 74,
+            "acontecimiento": 2
+          }
+        },
+        "timelineVerifiedEvents": 2
       },
       {
         "order": 11,

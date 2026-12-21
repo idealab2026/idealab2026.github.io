@@ -242,6 +242,13 @@ for(const [code,modules] of Object.entries(newModules)){
 // Compare against the graph after all modules and aliases have loaded, including
 // profiles that were absent from the source's original standalone script.
 const joined=loadTelaranaGraph();
+// Lote de nombres detectados en F01–F10. Una fila puede contener varias menciones.
+const nameBatch=["01","02","03","04","05","06","07","08","09","10"].map(code=>{
+ const decisions=additions[code].decisions;
+ assert.equal(new Set(decisions.map(d=>d.id)).size,decisions.length,"Incidencia duplicada en F"+code);
+ return [decisions.length,decisions.reduce((sum,d)=>sum+d.occurrences,0)];
+});
+assert.deepEqual(nameBatch,[[2,2],[1,2],[8,15],[0,0],[9,32],[9,20],[21,41],[8,19],[3,7],[0,0]],"61 incidencias y 138 apariciones revisadas");
 for(const [code,review] of Object.entries(additions)){
  const source="F"+code;
  const map=JSON.parse(fs.readFileSync(root+"analisis-fuente/f"+code+"-analysis-map.json","utf8"));
@@ -269,6 +276,7 @@ for(const [code,review] of Object.entries(additions)){
  for(const {id,name} of review.decisions){
   assert(entities.has(joined.aliases[id]||id),source+" identidad ausente para "+name);
   assert(review.passages[id]?.length,source+" falta referencia para "+name);
+  assert(review.passages[id].some(pin=>pin.spans?.length),source+" nombre sin marcar para "+name);
  }
  for(const [id,pins] of Object.entries(review.passages)){
   for(const pin of pins){
