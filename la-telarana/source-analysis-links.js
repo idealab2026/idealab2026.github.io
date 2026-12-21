@@ -7,7 +7,7 @@ var privateViews={
 var publicViews={
   1:"/la-telarana/analisis-fuente/?f=01&v=pasajes-01167",
   2:"/la-telarana/analisis-fuente/?f=02&v=pasajes-f02",
-  3:"/la-telarana/analisis-fuente/?f=03&v=evidencia",
+  3:"/la-telarana/analisis-fuente/?f=03&v=pasajes-f03",
   4:"/la-telarana/analisis-fuente/?f=04&v=evidencia",
   5:"/la-telarana/analisis-fuente/?f=05&v=evidencia",
   6:"/la-telarana/analisis-fuente/?f=06&v=evidencia-literal",

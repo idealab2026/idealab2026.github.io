@@ -39,7 +39,8 @@ export function applyPassages(review,entries,captions,graph,code){
    if(base.type==="acontecimiento"||base.mode==="externo"){
     if(base.url&&!base.url.startsWith(metadata.url))value.documentEvidence={url:base.url,label:base.sourceLabel||"Fuente de contraste"};
    }
-   if(code!=="01"&&pin.support&&base.mode==="ficha"){
+   if(code!=="01"&&pin.episodeEvidence?.url===base.url)delete value.documentEvidence;
+   if(code!=="01"&&pin.support&&(base.mode==="ficha"||pin.episodeEvidence?.url===base.url)){
     value.status="mencion_en_la_transcripcion";
     value.detail="";
    }
