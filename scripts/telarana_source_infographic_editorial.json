@@ -770,101 +770,66 @@
   },
   {
     "code": "97",
-    "file": "f97-iran-negociacion-prueba.png",
+    "file": "f97-resumen-araghchi-ormuz-y-la-negociacion.png",
     "tags": "PÓDCAST  ·  F97",
-    "title": "Irán y la\nnegociación",
-    "credit": "Tucker Carlson entrevista a Abbas Araghchi",
+    "title": "Las condiciones\nde Irán en Ormuz",
+    "credit": "Abbas Araghchi y Tucker Carlson\nLa posición del Gobierno iraní",
     "accent": "405C60",
     "tint": "E3ECE8",
-    "thesis": "El ministro iraní presenta la posición de su gobierno ante la negociación. Los acuerdos, la verificación nuclear y las consecuencias de las sanciones requieren fuentes diferentes.",
-    "section": "Seis frentes de la entrevista",
+    "thesis": "Araghchi ofrece reabrir el estrecho de Ormuz y retomar las negociaciones si Washington cumple los compromisos que, según el ministro iraní, ya había aceptado en Islamabad.",
+    "section": "Qué pide Teherán para llegar a un acuerdo",
     "keys": [
       {
-        "title": "Memorando de junio",
-        "body": "El ministro alude a un texto sobre alto el fuego y sanciones. Importan sus firmantes.",
+        "title": "Un nuevo borrador",
+        "period": "4:03",
+        "body": "Irán ha recuperado partes del memorando de Islamabad y añadido peticiones estadounidenses. Araghchi afirma que la ruptura del pacto anterior agravó la desconfianza.",
         "icon": "doc.text"
       },
       {
-        "title": "Programa nuclear",
-        "body": "El acuerdo anterior sirve de antecedente. El estado actual requiere informes de verificación.",
+        "title": "El coste de las sanciones",
+        "period": "6:37",
+        "body": "El ministro reconoce el daño económico. Sostiene que 47 años de sanciones no han forzado la rendición de Irán y que frenar las exportaciones de crudo tampoco lo hará.",
+        "icon": "banknote"
+      },
+      {
+        "title": "La vía nuclear",
+        "period": "13:55",
+        "body": "Araghchi recuerda que el mediador omaní anunció avances en Ginebra y que al día siguiente hubo un ataque. Aún cree posible pactar garantías de uso pacífico.",
         "icon": "checkmark.shield"
       },
       {
-        "title": "Efecto de las sanciones",
-        "body": "El ministro reconoce daño económico y rechaza la idea de rendición política.",
-        "icon": "chart.bar"
-      },
-      {
-        "title": "Seguridad del Golfo",
-        "body": "Se plantea una fórmula regional inclusiva. Su alcance depende de la respuesta de otros gobiernos.",
-        "icon": "globe"
-      },
-      {
-        "title": "Protestas y víctimas",
-        "body": "Las cifras que aporta el ministro deben leerse con su periodo, categorías y fuentes.",
-        "icon": "person.3"
-      },
-      {
-        "title": "Responsabilidades",
-        "body": "Una acusación sobre participación externa necesita evidencia propia e independiente.",
-        "icon": "magnifyingglass"
-      }
-    ],
-    "topics": [
-      {
-        "title": "Irán",
-        "body": "",
+        "title": "El frente libanés",
+        "period": "20:44",
+        "body": "Teherán exige el fin simultáneo de los combates en Irán y Líbano. El ministro considera que las operaciones israelíes contra Irán y contra Hezbolá forman una sola guerra.",
         "icon": "map"
       },
       {
-        "title": "Alto el fuego",
-        "body": "",
-        "icon": "flag"
-      },
-      {
-        "title": "Memorando",
-        "body": "",
-        "icon": "doc.text"
-      },
-      {
-        "title": "OIEA",
-        "body": "",
-        "icon": "checkmark.shield"
-      },
-      {
-        "title": "Sanciones",
-        "body": "",
-        "icon": "chart.bar"
-      },
-      {
-        "title": "Golfo",
-        "body": "",
+        "title": "La seguridad del Golfo",
+        "period": "22:47",
+        "body": "Araghchi propone que Irán, Irak y los países del Consejo de Cooperación del Golfo organicen la defensa regional. Cuestiona la protección de las bases de EE. UU.",
         "icon": "globe"
       },
       {
-        "title": "Protestas",
-        "body": "",
+        "title": "El bloqueo de Ormuz",
+        "period": "36:59",
+        "body": "Según el ministro, el cierre casi total del estrecho encarece el petróleo, los fertilizantes y los seguros. Por eso cree que la región no puede vivir en una tregua indefinida.",
+        "icon": "shippingbox"
+      }
+    ],
+    "topics": [],
+    "reading": "La versión oficial sobre las protestas",
+    "notes": [
+      {
+        "title": "Las primeras marchas",
+        "body": "Araghchi describe ocho días de protestas pacíficas y diálogo con comerciantes. Cifra el balance final en unos 3.000 muertos.",
         "icon": "person.3"
       },
       {
-        "title": "Diplomacia",
-        "body": "",
-        "icon": "bubble.left.and.bubble.right"
+        "title": "La injerencia que denuncia",
+        "body": "Araghchi acusa al Mosad y a la CIA de fomentar la violencia. Es una acusación del ministro sin confirmación independiente.",
+        "icon": "magnifyingglass"
       }
     ],
-    "reading": "Separar la posición del documento",
-    "notes": [
-      {
-        "title": "Textos y versiones oficiales",
-        "body": "El texto firmado y sus anexos permiten comprobar compromisos, plazos y mecanismos de cumplimiento.",
-        "icon": "doc.text.magnifyingglass"
-      },
-      {
-        "title": "Observación independiente",
-        "body": "Los informes del OIEA, las series económicas y las fuentes sobre víctimas responden a preguntas distintas.",
-        "icon": "checkmark.seal"
-      }
-    ],
-    "footer": "La entrevista identifica la postura del ministro. Los términos del acuerdo y sus efectos se comprueban por separado."
+    "footer": "Araghchi ve la negociación en un punto incierto. Advierte de que un incidente aislado en el Golfo podría reanudar los combates."
   }
 ]
