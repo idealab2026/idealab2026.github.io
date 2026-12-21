@@ -271,8 +271,10 @@ function build(code,raw){
   const {range,spans,...entry}=x;
   const locatorTime=documentary?entry.locatorTime||`Líneas ${range[0]+1}–${range[1]} de la copia privada`:
    range[1]-range[0]===1?captions[range[0]].time:`${captions[range[0]].time}–${captions[range[1]-1].time}`;
-  const observation=documentary&&entry.type==="idea"?entry.observation:
-   documentary?"Referencia localizada en la copia documental de trabajo.":"Pasaje delimitado en la vista privada. El enlace abre ese momento del vídeo original.";
+  // Only release the new editorial observations, never a private excerpt.
+  const editorial=additions[code]?.passages?.[entry.id]?.find(pin=>String(pin.range)===String(range));
+  const observation=editorial?.observation||(documentary&&entry.type==="idea"?entry.observation:
+   documentary?"Referencia localizada en la copia documental de trabajo.":"Pasaje delimitado en la vista privada. El enlace abre ese momento del vídeo original.");
   return {...entry,index:null,mode:documentary?"archivo":"pasaje-privado",locatorTime,observation};
  }):entries;
  const map={source:sourceId,captionCount:privateText?0:captions.length,counts,referenceCount:entries.length,entries:publicEntries};

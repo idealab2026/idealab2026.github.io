@@ -263,7 +263,8 @@ for(const [code,review] of Object.entries(additions)){
  }
  for(const [id,pins] of Object.entries(review.passages)){
   for(const pin of pins){
-   assert(map.entries.some(e=>e.id===id&&(e.range?String(e.range)===String(pin.range):e.locatorTime?.startsWith(pin.time))),source+" pasaje perdido "+id);
+   const locator=code==="05"?"Líneas "+(pin.range[0]+1)+"–"+pin.range[1]+" de la copia privada":pin.time;
+   assert(map.entries.some(e=>e.id===id&&e.observation===pin.observation&&(e.range?String(e.range)===String(pin.range):e.locatorTime?.startsWith(locator))),source+" pasaje perdido "+id);
   }
  }
 }

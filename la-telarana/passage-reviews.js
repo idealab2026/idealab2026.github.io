@@ -2587,6 +2587,1184 @@ const reviews = {
       }
     ],
     "decisions": []
+  },
+  "05": {
+    "metadata": {
+      "id": "web-psoe-map-2026-source05",
+      "title": "Mapa de la corrupción del PSOE",
+      "url": "https://latramapsoe.es/",
+      "publishedAt": "2026-06-14"
+    },
+    "nodes": [
+      {
+        "id": "on-pedro-sanchez",
+        "name": "Pedro Sánchez",
+        "kind": "Persona",
+        "subtitle": "Persona · F05",
+        "note": "La portada delimita el ámbito de la recopilación al nombrar al presidente del Gobierno. La mención en el encabezado no le atribuye una situación procesal.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-jose-luis-rodriguez-zapatero",
+        "name": "José Luis Rodríguez Zapatero",
+        "kind": "Persona",
+        "subtitle": "Persona · F05",
+        "note": "La web incluye al expresidente en una ficha y lo menciona en la descripción de una pieza separada. Se recoge la clasificación del editor.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "vf150-begona-gomez",
+        "name": "Begoña Gómez",
+        "kind": "Persona",
+        "subtitle": "Persona · F05",
+        "note": "La web nombra a Gómez. Se separa la identidad de la persona de los expedientes que la citan.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-leire-diez",
+        "name": "Leire Díez",
+        "kind": "Persona",
+        "subtitle": "Persona · F05",
+        "note": "La ficha de Díez reúne referencias a varios procedimientos. La situación de cada uno requiere su resolución específica.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-dolset",
+        "name": "Javier Pérez Dolset",
+        "kind": "Persona",
+        "subtitle": "Persona · F05",
+        "note": "La ficha de Pérez Dolset en el índice personal remite a un procedimiento de Madrid. La mención registra la clasificación del editor.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f05-rev-portada",
+        "a": "f05-portal",
+        "b": "on-pedro-sanchez",
+        "type": "Referencia del portal",
+        "note": "La portada delimita el ámbito de la recopilación al nombrar al presidente del Gobierno. La mención en el encabezado no le atribuye una situación procesal.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f05-rev-zapatero",
+        "a": "f05-portal",
+        "b": "on-jose-luis-rodriguez-zapatero",
+        "type": "Referencia del portal",
+        "note": "La web incluye al expresidente en una ficha y lo menciona en la descripción de una pieza separada. Se recoge la clasificación del editor.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f05-rev-gomez",
+        "a": "f05-portal",
+        "b": "vf150-begona-gomez",
+        "type": "Referencia del portal",
+        "note": "La web nombra a Gómez. Se separa la identidad de la persona de los expedientes que la citan.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f05-rev-diez",
+        "a": "f05-portal",
+        "b": "cv26-leire-diez",
+        "type": "Referencia del portal",
+        "note": "La ficha de Díez reúne referencias a varios procedimientos. La situación de cada uno requiere su resolución específica.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f05-rev-dolset",
+        "a": "f05-portal",
+        "b": "cv26-dolset",
+        "type": "Referencia del portal",
+        "note": "La ficha de Pérez Dolset en el índice personal remite a un procedimiento de Madrid. La mención registra la clasificación del editor.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f05-rev-distincion",
+        "a": "f05-portal",
+        "b": "vf150-begona-gomez",
+        "type": "Aclaración de alcance en la ficha de Red.es",
+        "note": "La ficha delimita expresamente la atribución procesal de esta pieza. Se conserva esa salvedad al indexar el nombre.",
+        "confidence": "documentado",
+        "claimStatus": "aclaracion_del_editor"
+      }
+    ],
+    "passages": {
+      "on-pedro-sanchez": [
+        {
+          "range": [
+            13,
+            14
+          ],
+          "time": "Línea 14",
+          "spans": [
+            {
+              "index": 13,
+              "start": 172,
+              "end": 185
+            }
+          ],
+          "observation": "La portada delimita el ámbito de la recopilación al nombrar al presidente del Gobierno. La mención en el encabezado no le atribuye una situación procesal."
+        }
+      ],
+      "on-jose-luis-rodriguez-zapatero": [
+        {
+          "range": [
+            53,
+            54
+          ],
+          "time": "Línea 54",
+          "spans": [
+            {
+              "index": 53,
+              "start": 335,
+              "end": 363
+            }
+          ],
+          "observation": "La web incluye al expresidente en una ficha y lo menciona en la descripción de una pieza separada. Se recoge la clasificación del editor."
+        },
+        {
+          "range": [
+            220,
+            221
+          ],
+          "time": "Línea 221",
+          "spans": [
+            {
+              "index": 220,
+              "start": 6,
+              "end": 34
+            }
+          ],
+          "observation": "El nombre de la ficha personal se distingue del de los procedimientos que enumera el portal."
+        }
+      ],
+      "vf150-begona-gomez": [
+        {
+          "range": [
+            40,
+            41
+          ],
+          "time": "Línea 41",
+          "spans": [
+            {
+              "index": 40,
+              "start": 106,
+              "end": 118
+            }
+          ],
+          "observation": "La web nombra a Gómez. Se separa la identidad de la persona de los expedientes que la citan."
+        },
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 320,
+              "end": 332
+            },
+            {
+              "index": 54,
+              "start": 855,
+              "end": 867
+            }
+          ],
+          "observation": "El editor aclara expresamente que Gómez queda fuera de la imputación que describe para la pieza de Red.es."
+        },
+        {
+          "range": [
+            126,
+            127
+          ],
+          "time": "Línea 127",
+          "spans": [
+            {
+              "index": 126,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "La web nombra a Gómez. Se separa la identidad de la persona de los expedientes que la citan."
+        },
+        {
+          "range": [
+            233,
+            234
+          ],
+          "time": "Línea 234",
+          "spans": [
+            {
+              "index": 233,
+              "start": 6,
+              "end": 18
+            }
+          ],
+          "observation": "La web nombra a Gómez. Se separa la identidad de la persona de los expedientes que la citan."
+        },
+        {
+          "range": [
+            234,
+            235
+          ],
+          "time": "Línea 235",
+          "spans": [
+            {
+              "index": 234,
+              "start": 38,
+              "end": 50
+            }
+          ],
+          "observation": "La referencia de Barrabés menciona a Gómez como contexto de su propia ficha."
+        }
+      ],
+      "cv26-leire-diez": [
+        {
+          "range": [
+            55,
+            56
+          ],
+          "time": "Línea 56",
+          "spans": [
+            {
+              "index": 55,
+              "start": 537,
+              "end": 547
+            }
+          ],
+          "observation": "El nombre también se utiliza al titular una investigación. El título de un caso y la persona son registros distintos."
+        },
+        {
+          "range": [
+            57,
+            58
+          ],
+          "time": "Línea 58",
+          "spans": [
+            {
+              "index": 57,
+              "start": 116,
+              "end": 126
+            },
+            {
+              "index": 57,
+              "start": 348,
+              "end": 358
+            }
+          ],
+          "observation": "El portal comunica una citación sobre contratación de Correos."
+        },
+        {
+          "range": [
+            94,
+            95
+          ],
+          "time": "Línea 95",
+          "spans": [
+            {
+              "index": 94,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "La ficha de Díez reúne referencias a varios procedimientos. La situación de cada uno requiere su resolución específica."
+        },
+        {
+          "range": [
+            247,
+            248
+          ],
+          "time": "Línea 248",
+          "spans": [
+            {
+              "index": 247,
+              "start": 6,
+              "end": 16
+            }
+          ],
+          "observation": "La ficha de Díez reúne referencias a varios procedimientos. La situación de cada uno requiere su resolución específica."
+        }
+      ],
+      "cv26-dolset": [
+        {
+          "range": [
+            299,
+            300
+          ],
+          "time": "Línea 300",
+          "spans": [
+            {
+              "index": 299,
+              "start": 6,
+              "end": 25
+            }
+          ],
+          "observation": "La ficha de Pérez Dolset en el índice personal remite a un procedimiento de Madrid. La mención registra la clasificación del editor."
+        }
+      ],
+      "f05-cerdan": [
+        {
+          "range": [
+            104,
+            105
+          ],
+          "time": "Línea 105",
+          "spans": [
+            {
+              "index": 104,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Santos Cerdán León. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            222,
+            223
+          ],
+          "time": "Línea 223",
+          "spans": [
+            {
+              "index": 222,
+              "start": 6,
+              "end": 19
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Santos Cerdán León. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            223,
+            224
+          ],
+          "time": "Línea 224",
+          "spans": [
+            {
+              "index": 223,
+              "start": 38,
+              "end": 51
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Santos Cerdán León. Se conserva la identidad que consta en la documentación."
+        }
+      ],
+      "f05-koldo-garcia": [
+        {
+          "range": [
+            42,
+            43
+          ],
+          "time": "Línea 43",
+          "spans": [
+            {
+              "index": 42,
+              "start": 342,
+              "end": 354
+            },
+            {
+              "index": 42,
+              "start": 469,
+              "end": 481
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Koldo García Izaguirre. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            120,
+            121
+          ],
+          "time": "Línea 121",
+          "spans": [
+            {
+              "index": 120,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Koldo García Izaguirre. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            224,
+            225
+          ],
+          "time": "Línea 225",
+          "spans": [
+            {
+              "index": 224,
+              "start": 6,
+              "end": 18
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Koldo García Izaguirre. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            231,
+            232
+          ],
+          "time": "Línea 232",
+          "spans": [
+            {
+              "index": 231,
+              "start": 33,
+              "end": 45
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Koldo García Izaguirre. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            232,
+            233
+          ],
+          "time": "Línea 233",
+          "spans": [
+            {
+              "index": 232,
+              "start": 33,
+              "end": 45
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Koldo García Izaguirre. Se conserva la identidad que consta en la documentación."
+        }
+      ],
+      "f05-abalos": [
+        {
+          "range": [
+            42,
+            43
+          ],
+          "time": "Línea 43",
+          "spans": [
+            {
+              "index": 42,
+              "start": 312,
+              "end": 328
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de José Luis Ábalos Meco. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            114,
+            115
+          ],
+          "time": "Línea 115",
+          "spans": [
+            {
+              "index": 114,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de José Luis Ábalos Meco. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            221,
+            222
+          ],
+          "time": "Línea 222",
+          "spans": [
+            {
+              "index": 221,
+              "start": 6,
+              "end": 22
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de José Luis Ábalos Meco. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            224,
+            225
+          ],
+          "time": "Línea 225",
+          "spans": [
+            {
+              "index": 224,
+              "start": 43,
+              "end": 59
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de José Luis Ábalos Meco. Se conserva la identidad que consta en la documentación."
+        }
+      ],
+      "f05-victor-aldama": [
+        {
+          "range": [
+            42,
+            43
+          ],
+          "time": "Línea 43",
+          "spans": [
+            {
+              "index": 42,
+              "start": 371,
+              "end": 387
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Víctor de Aldama Delgado. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            136,
+            137
+          ],
+          "time": "Línea 137",
+          "spans": [
+            {
+              "index": 136,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Víctor de Aldama Delgado. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            225,
+            226
+          ],
+          "time": "Línea 226",
+          "spans": [
+            {
+              "index": 225,
+              "start": 6,
+              "end": 22
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Víctor de Aldama Delgado. Se conserva la identidad que consta en la documentación."
+        },
+        {
+          "range": [
+            273,
+            274
+          ],
+          "time": "Línea 274",
+          "spans": [
+            {
+              "index": 273,
+              "start": 41,
+              "end": 57
+            }
+          ],
+          "observation": "El índice y las fichas utilizan formas abreviadas de Víctor de Aldama Delgado. Se conserva la identidad que consta en la documentación."
+        }
+      ],
+      "f05-rev-portada": [
+        {
+          "range": [
+            13,
+            14
+          ],
+          "time": "Línea 14",
+          "spans": [
+            {
+              "index": 13,
+              "start": 172,
+              "end": 185
+            }
+          ],
+          "observation": "La portada delimita el ámbito de la recopilación al nombrar al presidente del Gobierno. La mención en el encabezado no le atribuye una situación procesal."
+        }
+      ],
+      "f05-rev-zapatero": [
+        {
+          "range": [
+            53,
+            54
+          ],
+          "time": "Línea 54",
+          "spans": [
+            {
+              "index": 53,
+              "start": 335,
+              "end": 363
+            }
+          ],
+          "observation": "La web incluye al expresidente en una ficha y lo menciona en la descripción de una pieza separada. Se recoge la clasificación del editor."
+        },
+        {
+          "range": [
+            220,
+            221
+          ],
+          "time": "Línea 221",
+          "spans": [
+            {
+              "index": 220,
+              "start": 6,
+              "end": 34
+            }
+          ],
+          "observation": "El nombre de la ficha personal se distingue del de los procedimientos que enumera el portal."
+        }
+      ],
+      "f05-rev-gomez": [
+        {
+          "range": [
+            40,
+            41
+          ],
+          "time": "Línea 41",
+          "spans": [
+            {
+              "index": 40,
+              "start": 106,
+              "end": 118
+            }
+          ],
+          "observation": "La web nombra a Gómez. Se separa la identidad de la persona de los expedientes que la citan."
+        },
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 320,
+              "end": 332
+            },
+            {
+              "index": 54,
+              "start": 855,
+              "end": 867
+            }
+          ],
+          "observation": "El editor aclara expresamente que Gómez queda fuera de la imputación que describe para la pieza de Red.es."
+        },
+        {
+          "range": [
+            126,
+            127
+          ],
+          "time": "Línea 127",
+          "spans": [
+            {
+              "index": 126,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "La web nombra a Gómez. Se separa la identidad de la persona de los expedientes que la citan."
+        },
+        {
+          "range": [
+            233,
+            234
+          ],
+          "time": "Línea 234",
+          "spans": [
+            {
+              "index": 233,
+              "start": 6,
+              "end": 18
+            }
+          ],
+          "observation": "La web nombra a Gómez. Se separa la identidad de la persona de los expedientes que la citan."
+        },
+        {
+          "range": [
+            234,
+            235
+          ],
+          "time": "Línea 235",
+          "spans": [
+            {
+              "index": 234,
+              "start": 38,
+              "end": 50
+            }
+          ],
+          "observation": "La referencia de Barrabés menciona a Gómez como contexto de su propia ficha."
+        }
+      ],
+      "f05-rev-diez": [
+        {
+          "range": [
+            55,
+            56
+          ],
+          "time": "Línea 56",
+          "spans": [
+            {
+              "index": 55,
+              "start": 537,
+              "end": 547
+            }
+          ],
+          "observation": "El nombre también se utiliza al titular una investigación. El título de un caso y la persona son registros distintos."
+        },
+        {
+          "range": [
+            57,
+            58
+          ],
+          "time": "Línea 58",
+          "spans": [
+            {
+              "index": 57,
+              "start": 116,
+              "end": 126
+            },
+            {
+              "index": 57,
+              "start": 348,
+              "end": 358
+            }
+          ],
+          "observation": "El portal comunica una citación sobre contratación de Correos."
+        },
+        {
+          "range": [
+            94,
+            95
+          ],
+          "time": "Línea 95",
+          "spans": [
+            {
+              "index": 94,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "La ficha de Díez reúne referencias a varios procedimientos. La situación de cada uno requiere su resolución específica."
+        },
+        {
+          "range": [
+            247,
+            248
+          ],
+          "time": "Línea 248",
+          "spans": [
+            {
+              "index": 247,
+              "start": 6,
+              "end": 16
+            }
+          ],
+          "observation": "La ficha de Díez reúne referencias a varios procedimientos. La situación de cada uno requiere su resolución específica."
+        }
+      ],
+      "f05-rev-dolset": [
+        {
+          "range": [
+            299,
+            300
+          ],
+          "time": "Línea 300",
+          "spans": [
+            {
+              "index": 299,
+              "start": 6,
+              "end": 25
+            }
+          ],
+          "observation": "La ficha de Pérez Dolset en el índice personal remite a un procedimiento de Madrid. La mención registra la clasificación del editor."
+        }
+      ],
+      "f05-redes-pieza": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 231,
+              "end": 242
+            },
+            {
+              "index": 54,
+              "start": 279,
+              "end": 303
+            },
+            {
+              "index": 54,
+              "start": 39,
+              "end": 45
+            }
+          ],
+          "observation": "El portal fecha la apertura de la pieza sobre contratación de Red.es. El alcance del procedimiento se comprueba por separado."
+        }
+      ],
+      "study-f05-redes-apertura-2026": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 231,
+              "end": 242
+            },
+            {
+              "index": 54,
+              "start": 279,
+              "end": 303
+            },
+            {
+              "index": 54,
+              "start": 39,
+              "end": 45
+            }
+          ],
+          "observation": "El portal fecha la apertura de la pieza sobre contratación de Red.es. El alcance del procedimiento se comprueba por separado."
+        }
+      ],
+      "f05-rev-distincion": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 39,
+              "end": 45
+            },
+            {
+              "index": 54,
+              "start": 855,
+              "end": 909
+            }
+          ],
+          "observation": "El portal distingue a la persona que da nombre a la causa matriz de las personas a las que atribuye una imputación en esta pieza."
+        }
+      ],
+      "f05-cloacas-economica": [
+        {
+          "range": [
+            55,
+            56
+          ],
+          "time": "Línea 56",
+          "spans": [
+            {
+              "index": 55,
+              "start": 70,
+              "end": 89
+            },
+            {
+              "index": 55,
+              "start": 235,
+              "end": 260
+            },
+            {
+              "index": 55,
+              "start": 421,
+              "end": 428
+            },
+            {
+              "index": 55,
+              "start": 537,
+              "end": 547
+            }
+          ],
+          "observation": "El texto refiere la apertura de una pieza económica y el rastreo de cuentas. La fecha del acto y la de su comunicación pueden diferir."
+        }
+      ],
+      "study-f05-cloacas-apertura-2026": [
+        {
+          "range": [
+            55,
+            56
+          ],
+          "time": "Línea 56",
+          "spans": [
+            {
+              "index": 55,
+              "start": 70,
+              "end": 89
+            },
+            {
+              "index": 55,
+              "start": 235,
+              "end": 260
+            },
+            {
+              "index": 55,
+              "start": 421,
+              "end": 428
+            },
+            {
+              "index": 55,
+              "start": 537,
+              "end": 547
+            }
+          ],
+          "observation": "El texto refiere la apertura de una pieza económica y el rastreo de cuentas. La fecha del acto y la de su comunicación pueden diferir."
+        }
+      ],
+      "f05-koldo-mascarillas": [
+        {
+          "range": [
+            42,
+            43
+          ],
+          "time": "Línea 43",
+          "spans": [
+            {
+              "index": 42,
+              "start": 17,
+              "end": 28
+            },
+            {
+              "index": 42,
+              "start": 58,
+              "end": 81
+            }
+          ],
+          "observation": "La ficha presenta el objeto de la pieza principal. Se distingue la petición de la Fiscalía de la decisión judicial."
+        }
+      ],
+      "f05-km-abalos": [
+        {
+          "range": [
+            221,
+            222
+          ],
+          "time": "Línea 222",
+          "spans": [
+            {
+              "index": 221,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 221,
+              "start": 93,
+              "end": 102
+            },
+            {
+              "index": 221,
+              "start": 117,
+              "end": 128
+            }
+          ],
+          "observation": "La ficha asocia esta persona a la pieza de mascarillas y la clasifica como condenada. El fallo enlazado permite precisar el alcance para cada persona."
+        }
+      ],
+      "study-f05-koldo-sentencia-2026": [
+        {
+          "range": [
+            221,
+            222
+          ],
+          "time": "Línea 222",
+          "spans": [
+            {
+              "index": 221,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 221,
+              "start": 93,
+              "end": 102
+            },
+            {
+              "index": 221,
+              "start": 117,
+              "end": 128
+            }
+          ],
+          "observation": "La ficha asocia esta persona a la pieza de mascarillas y la clasifica como condenada. El fallo enlazado permite precisar el alcance para cada persona."
+        }
+      ],
+      "f05-km-koldo": [
+        {
+          "range": [
+            224,
+            225
+          ],
+          "time": "Línea 225",
+          "spans": [
+            {
+              "index": 224,
+              "start": 6,
+              "end": 18
+            },
+            {
+              "index": 224,
+              "start": 77,
+              "end": 86
+            },
+            {
+              "index": 224,
+              "start": 101,
+              "end": 112
+            }
+          ],
+          "observation": "La ficha asocia esta persona a la pieza de mascarillas y la clasifica como condenada. El fallo enlazado permite precisar el alcance para cada persona."
+        }
+      ],
+      "f05-km-aldama": [
+        {
+          "range": [
+            225,
+            226
+          ],
+          "time": "Línea 226",
+          "spans": [
+            {
+              "index": 225,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 225,
+              "start": 58,
+              "end": 67
+            },
+            {
+              "index": 225,
+              "start": 82,
+              "end": 93
+            }
+          ],
+          "observation": "La ficha asocia esta persona a la pieza de mascarillas y la clasifica como condenada. El fallo enlazado permite precisar el alcance para cada persona."
+        }
+      ]
+    },
+    "ideas": [
+      {
+        "id": "idea-f05-rev-exclusion",
+        "title": "Una mención puede delimitar a quién se excluye",
+        "statement": "Una persona puede aparecer en la descripción de una pieza precisamente porque el editor aclara que queda fuera de una imputación. Al indexar el nombre debe conservarse el sentido de esa aclaración.",
+        "kind": "concepto",
+        "domain": "Lectura de expedientes",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F05",
+          "title": "Mapa de la corrupción del PSOE",
+          "location": "Línea 55",
+          "exactQuote": false
+        },
+        "inquiry": "¿La frase atribuye una condición procesal o descarta expresamente su aplicación a esta persona?",
+        "evidence": [
+          {
+            "sourceId": "F05",
+            "anchor": "Línea 55",
+            "characterRange": [
+              8303,
+              9287
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El portal distingue a la persona que da nombre a la causa matriz de las personas a las que atribuye una imputación en esta pieza."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "r-f05-rev-exclusion",
+        "from": "idea-f05-rev-exclusion",
+        "to": "idea-0205",
+        "kind": "complementa",
+        "note": "La ficha de Red.es muestra por qué la situación se identifica por persona y por pieza.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F05",
+            "anchor": "Línea 55",
+            "characterRange": [
+              8303,
+              9287
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El portal distingue a la persona que da nombre a la causa matriz de las personas a las que atribuye una imputación en esta pieza."
+          }
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "name": "Pedro Sánchez",
+        "id": "on-pedro-sanchez",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "José Luis Rodríguez Zapatero",
+        "id": "on-jose-luis-rodriguez-zapatero",
+        "disposition": "alta en la fuente",
+        "occurrences": 2
+      },
+      {
+        "name": "Begoña Gómez",
+        "id": "vf150-begona-gomez",
+        "disposition": "alta en la fuente",
+        "occurrences": 6
+      },
+      {
+        "name": "Leire Díez",
+        "id": "cv26-leire-diez",
+        "disposition": "alta en la fuente",
+        "occurrences": 5
+      },
+      {
+        "name": "Javier Pérez Dolset",
+        "id": "cv26-dolset",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Santos Cerdán",
+        "id": "f05-cerdan",
+        "disposition": "variante",
+        "occurrences": 3
+      },
+      {
+        "name": "Koldo García",
+        "id": "f05-koldo-garcia",
+        "disposition": "variante",
+        "occurrences": 6
+      },
+      {
+        "name": "José Luis Ábalos",
+        "id": "f05-abalos",
+        "disposition": "variante",
+        "occurrences": 4
+      },
+      {
+        "name": "Víctor de Aldama",
+        "id": "f05-victor-aldama",
+        "disposition": "variante",
+        "occurrences": 4
+      }
+    ]
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
