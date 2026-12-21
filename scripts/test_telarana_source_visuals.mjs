@@ -251,7 +251,14 @@ for(const [code,review] of Object.entries(additions)){
  for(const n of active.nodes)assert(entities.has(n.id),source+" falta perfil "+n.id);
  for(const e of active.edges)assert(relations.has(e.id)||e.relationEvidence?.some(v=>relations.has(v.id)),source+" falta vínculo "+e.id);
  const projected=new Set(active.edges.flatMap(e=>[e.id,...(e.relationEvidence||[]).map(ev=>ev.id)]));
- for(const e of review.edges)assert(projected.has(e.id),source+" el filtro perdió el vínculo "+e.id);
+ for(const e of map.entries.filter(item=>item.type==="relacion"))assert(projected.has(e.id),source+" el filtro perdió el vínculo "+e.id);
+ if(code==="05"){
+  for(const year of ["2020","2025"]){
+   const key="f05-hc-borme-"+year;
+   assert(active.nodes.some(n=>n.id===key&&n.name.includes(year)&&n.source.includes("BORME-A-"+year)),"F05 asiento perdido "+year);
+  }
+  assert(active.edges.some(e=>e.id==="f05-audit8-3"&&e.a!==e.b),"F05 sucesión registral sin extremos distintos");
+ }
  for(const event of f01timeline.values())if(event.investigation?.sourceOrder===Number(code))assert(events.has(event.id),source+" falta hito "+event.id);
  const covered=map.entries.flatMap(e=>(e.conceptLinks||[]).map(edge=>edge.id));
  const expected=window.IDEALAB_IDEAS_GRAPH.edges.flatMap(edge=>edge.evidence.filter(e=>e.sourceId===source).map(()=>edge.id));
