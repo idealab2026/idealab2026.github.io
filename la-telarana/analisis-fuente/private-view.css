@@ -96,3 +96,10 @@
 }
 
 .evidence-source .column-head[hidden]{display:none}
+/* A document line may contain an entire case with many distinct references. */
+.aligned-passages .native-results:has(>.inventory-card:nth-child(3)) .inventory-card:not([open]) .inventory-observation{display:none}
+@media(min-width:821px){
+ .evidence-source .document-passages .native-results{position:static;grid-column:4;align-self:start;margin:3px 0;gap:3px;width:100%}
+ .document-passages .native-results .inventory-card:not([open]) .inventory-observation{display:none}
+ .document-passages .native-results .inventory-card summary{padding:3px 6px}
+}

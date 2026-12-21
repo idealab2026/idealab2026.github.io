@@ -103,7 +103,7 @@ async function readEvidenceJSON(url){
 }
 async function renderPublishedEvidence(transcript){
  const embedded=document.getElementById("private-published-analysis");
- const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-f07`);
+ const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-f08`);
  const expected=map.counts;
  const categories=["entidad","relacion","idea","acontecimiento"];
  const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
@@ -127,6 +127,8 @@ async function renderPublishedEvidence(transcript){
  document.body.style.setProperty("--f01-gutter",`${Math.max(78,48+lanes*9)}px`);
  const total=Object.values(expected).reduce((a,b)=>a+b,0);
  const hasText=transcript.captions.length>0;
+ rows.classList.toggle("aligned-passages",!!map.passageAudit&&hasText);
+ rows.classList.toggle("document-passages",!!map.passageAudit&&hasText&&!!source.documentary);
  // The public companion retains the locators and links between passages,
  // but never reads the text or the marked words from the private copy.
  if(!hasText&&map.passageAudit){
@@ -384,15 +386,35 @@ function layoutF01Evidence(groups,references,lines){
  const wide=matchMedia("(min-width:821px)").matches;
  const origin=rows.getBoundingClientRect();
  let next=0,padding=0;
- if(wide){
-  const measures=groups.filter(group=>!group.right.hidden).map(group=>({right:group.right,top:group.line.getBoundingClientRect().top-origin.top,height:group.right.getBoundingClientRect().height}));
-  for(const {right,top,height} of measures){
+ const alignedText=rows.classList.contains("aligned-passages");
+ if(wide&&!rows.classList.contains("document-passages")){
+  // Keep the text compact. Allow a short offset for nearby cards, then
+  // reserve only the extra space required to avoid cumulative drift.
+  let oldSpacing=0,spacing=0;
+  const measures=groups.map(({line,right})=>{
+   oldSpacing+=Number(line.dataset.extraSpace||0);
+   return {line,right,top:line.getBoundingClientRect().top-origin.top-oldSpacing,height:right.getBoundingClientRect().height};
+  });
+  for(const {line,right,top:base,height} of measures){
+   const extra=alignedText&&!right.hidden?Math.ceil(Math.max(0,next-base-spacing-62)):0;
+   if(Number(line.dataset.extraSpace||0)!==extra){
+    line.style.marginTop=extra?extra+"px":"";
+    line.dataset.extraSpace=String(extra);
+   }
+   if(right.hidden)continue;
+   spacing+=extra;
+   const top=base+spacing;
    const aligned=Math.max(top+2,next);
    right.style.top=`${aligned-top}px`;
    next=aligned+height+6;
   }
   const last=lines.get(lines.size-1).line;
   padding=Math.max(0,Math.ceil(next-(last.getBoundingClientRect().bottom-origin.top)));
+ }else if(alignedText){
+  for(const {line} of groups)if(line.dataset.extraSpace){
+   line.style.marginTop="";
+   delete line.dataset.extraSpace;
+  }
  }
  if(rows.style.paddingBottom!==`${padding}px`)rows.style.paddingBottom=`${padding}px`;
  const laneCount=references.reduce((max,reference)=>Math.max(max,reference.lane+1),1);
@@ -415,7 +437,7 @@ function drawF01Connector({reference,first,last,gutter,card},origin,wide,laneCou
  const firstY=multiline?first.top+2:(first.top+first.bottom)/2;
  const lastY=multiline?last.bottom-2:firstY;
  const center=(firstY+lastY)/2;
- const cardY=wide?card.top+12:center+(multiline?(reference.lane%2?7:-7):0);
+ const cardY=wide||rows.classList.contains("aligned-passages")?card.top+12:center+(multiline?(reference.lane%2?7:-7):0);
  const top=Math.min(firstY,cardY)-9;
  const height=Math.max(lastY,cardY)-top+9;
  const y1=firstY-top,y2=lastY-top,mid=center-top,target=cardY-top;
