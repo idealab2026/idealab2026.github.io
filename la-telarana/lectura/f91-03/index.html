@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-snazh3w8T7NcHUz4ICqNO9vdqURNuBHlgJBDoMV0tEA='; style-src 'self' 'unsafe-inline'; frame-src blob:; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#0c1b27">
+<title>F91 · España tiene solución · Capítulo 3 · La Telaraña</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./lector.css?v=1">
+<script src="./lector.js?v=1" defer></script>
+</head>
+<body>
+<header>
+ <a href="../../" class="brand">La Telaraña</a>
+ <button id="options" type="button" class="quiet" hidden aria-controls="access">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
+  Acceso privado
+ </button>
+</header>
+<main id="stage">
+ <section id="setup" aria-labelledby="book">
+  <p class="label">F91 · Capítulo 3</p>
+  <h1 id="book">España tiene solución</h1>
+  <p class="author">Iván Espinosa de los Monteros</p>
+  <p id="status" role="status">Comprobando la copia de este navegador…</p>
+  <noscript>Activa JavaScript para consultar las fichas y los pasajes.</noscript>
+  <div id="importer" hidden>
+   <h2>Vincula tu copia privada</h2>
+   <p>Selecciona el archivo HTML del capítulo 3. Se abre en este dispositivo y no se envía a la web.</p>
+   <label class="picker">
+    <input id="file" type="file" aria-label="Elegir el HTML privado del capítulo 3">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h4"/></svg>
+    <span id="filename">Elegir archivo HTML</span>
+   </label>
+   <details>
+    <summary>Cómo abrirlo en el iPad</summary>
+    <p>Guarda el HTML privado de Drive en Archivos. Pulsa «Elegir archivo HTML» y selecciónalo allí. Usa siempre el mismo navegador y perfil.</p>
+   </details>
+  </div>
+  <form id="unlock" hidden>
+   <label>Contraseña de esta copia<input id="password" type="password" autocomplete="current-password" required></label>
+   <button class="primary" type="submit">Abrir capítulo</button>
+   <button id="recover" class="quiet" type="button">Volver a vincular el HTML original</button>
+  </form>
+  <form id="access" hidden>
+   <fieldset>
+    <legend>Acceso en este navegador</legend>
+    <label class="choice"><input name="access" type="radio" value="auto" checked>
+     <span>Abrir directamente<small>Quien use este perfil podrá leer el capítulo sin contraseña.</small></span></label>
+    <label class="choice"><input name="access" type="radio" value="password">
+     <span>Pedir contraseña al abrir<small>Protege la copia guardada en este navegador. El archivo original no cambia.</small></span></label>
+    <div id="credentials" hidden>
+     <label>Nueva contraseña<input type="password" id="secret" autocomplete="new-password" minlength="12" placeholder="12 caracteres como mínimo"></label>
+     <label>Repetir contraseña<input type="password" id="repeat" autocomplete="new-password"></label>
+    </div>
+    <label class="choice"><input name="access" type="radio" value="once">
+     <span>Abrir solo esta vez<small>No guardar una copia en este navegador.</small></span></label>
+   </fieldset>
+   <button type="submit" class="primary" id="save" disabled>Abrir capítulo</button>
+   <button type="button" class="quiet" id="forget" hidden>Eliminar la copia de este navegador</button>
+  </form>
+  <div id="remove" hidden>
+   <p>Para volver a leer el capítulo aquí tendrás que seleccionar tu archivo HTML. Se conservará el original.</p>
+   <button type="button" id="confirm" class="primary">Eliminar la copia local</button>
+  </div>
+  <p id="message" role="alert" hidden></p>
+  <button id="cancel" class="quiet" type="button" hidden>Cancelar</button>
+ </section>
+ <iframe title="Análisis visual del capítulo 3 de España tiene solución" id="reader" referrerpolicy="no-referrer" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" hidden></iframe>
+</main>
+</body>
+</html>
