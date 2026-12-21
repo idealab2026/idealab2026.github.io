@@ -132,6 +132,9 @@ function reviewedAnchor(item,note){
 }
 function locate(item,type){
  const note=podcastNote(item);
+ // Estos pasajes tienen límites editoriales propios y, a veces, varias
+ // referencias separadas. No se debe anteponer una coincidencia automática.
+ if(additions.passages[item.id]?.[0].support)return {index:null,mode:"revisado",note};
  const reviewed=reviewedAnchor(item,note);
  if(reviewed)return reviewed;
  if(type==="entidad"){
@@ -185,6 +188,13 @@ for(const id of progress.timelineEventIds){
 }
 const counts=Object.fromEntries(["entidad","relacion","idea","acontecimiento"].map(type=>[type,new Set(entries.filter(e=>e.type===type).map(e=>e.id)).size]));
 applyPassages(additions,entries,captions,graph,"01");
+for(const entry of entries.filter(e=>e.support)){
+ const change=additions.revisedRelations[entry.id];
+ // Un vínculo corregido explica qué cambió. No duplicar la observación ni
+ // recuperar el antiguo minutaje del texto de la ficha.
+ entry.detail=change?.reason||"";
+ if(change)entry.subtitle=change.type;
+}
 counts.entidad=review.nodes.length+additions.nodes.length;
 counts.relacion=review.edges.length+additions.edges.length;
 assert.equal(counts.idea,79+additions.ideas.length);

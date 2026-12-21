@@ -82,6 +82,42 @@ assert.equal(f01.captionCount,4146);
 assert.equal(f01.entries.filter(item=>item.type==="idea").length,122+additions["01"].ideas.length,"Deben estar todas las referencias F01 de las ideas");
 const f01captions=JSON.parse(fs.readFileSync(root+"analisis-fuente/f01-transcript.json","utf8")).captions;
 const textAt=span=>f01captions[span.index].text.slice(span.start,span.end);
+// Los antiguos localizadores de F01 deben tener evidencia tanto en la
+// transcripción como en el grafo, incluso cuando hay más de un pasaje.
+const revised=f01.entries.filter(e=>e.support);
+const reviewedItems=new Map([...f01review.nodes,...f01review.edges].map(e=>[e.id,e]));
+assert(!f01.entries.some(e=>["temporal","pendiente"].includes(e.mode)));
+assert.equal(new Set(revised.filter(e=>e.type==="entidad").map(e=>e.id)).size,48);
+assert.equal(new Set(revised.filter(e=>e.type==="relacion").map(e=>e.id)).size,119);
+assert(revised.length>=208);
+const revisedKeys=new Set();
+for(const e of revised){
+ const [start,end]=e.range,key=e.id+"#"+e.reference;
+ assert(!revisedKeys.has(key),key);
+ revisedKeys.add(key);
+ assert(e.mode==="revisado"&&e.spans.length&&e.spans.every(s=>textAt(s).trim()),key);
+ assert.equal(e.time,f01captions[start].time,key);
+ const seconds=e.time.split(":").reduce((n,t)=>n*60+Number(t),0);
+ assert.equal(e.url,f01review.metadata.url+"&t="+seconds+"s",key);
+ const note=reviewedItems.get(e.id).podcastNotes.filter(n=>n.f01Passage)[e.reference-1];
+ assert(note&&note.source===e.url&&note.text===e.observation&&!note.audioVerified,key);
+ assert.equal(note.transcriptLocator.segmentIndex,start,key);
+ assert.equal(note.transcriptLocator.endSegmentExclusive,end,key);
+ if(e.support==="mixta")assert(e.documentEvidence?.url.startsWith("https://"),key);
+ if(e.support==="episodio")assert(e.episodeEvidence?.contribution,key);
+}
+const reviewedRanges=id=>revised.filter(e=>e.id===id).map(e=>e.range);
+assert.deepEqual(reviewedRanges("cv26-begona-gomez"),[[1183,1184]]);
+assert.deepEqual(reviewedRanges("cv26-edge-039"),[[179,186],[952,958]]);
+assert.deepEqual(reviewedRanges("cv26-edge-077"),[[2182,2184]]);
+assert.deepEqual(reviewedRanges("cv26-edge-093"),[[404,414],[414,421]]);
+assert.deepEqual(reviewedRanges("cv26-edge-094"),[[2485,2497],[2521,2530]]);
+assert.equal(reviewedItems.get("cv26-edge-077").a,"cv26-pedro-banos");
+assert.equal(reviewedItems.get("cv26-edge-093").a,"cv26-villarejo");
+assert.match(reviewedItems.get("cv26-edge-094").note,/no identifica a Bono/i);
+for(const id of ["cv26-hsi","cv26-ariza","cv26-dgse","cv26-pujol-ferrusola"]){
+ assert.equal(revised.find(e=>e.id===id).status,"identidad_por_contrastar",id);
+}
 const host=f01.entries.find(item=>item.id==="cv26-pedro-banos");
 assert.equal(host.mode,"revisado");
 assert.deepEqual(host.range,[62,68]);
@@ -122,7 +158,7 @@ assert(externalOnly.length>0);
 assert(externalOnly.every(item=>item.index===null&&item.url&&!item.url.startsWith(f01review.metadata.url)),"El contexto externo no debe anclarse falsamente al vídeo");
 assert(visual.includes('f${code}-analysis-map.json')&&visual.includes('Contrastes y contexto externo'));
 const links=fs.readFileSync(root+"source-analysis-links.js","utf8");
-for(const code of ["01","95","96","97"])assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(code==="01"?"colores-por-tipo":"publica-20261215")+'"'));
+for(const code of ["01","95","96","97"])assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(code==="01"?"pasajes-01167":"publica-20261215")+'"'));
 const progress=JSON.parse(fs.readFileSync(root+"progreso-fuentes.json","utf8"));
 for(const [code,modules] of Object.entries(newModules)){
  const source=config[code],id="F"+code;
