@@ -578,102 +578,67 @@
   },
   {
     "code": "10",
-    "file": "f10-de-prada-novela-e-historia.png",
+    "file": "f10-resumen-de-prada-division-azul-y-posguerra.png",
     "tags": "HISTORIA  ·  F10",
-    "title": "De la novela\na la historia",
-    "credit": "Pedro Baños entrevista a Juan Manuel de Prada",
+    "title": "La División Azul y\nla España de hoy",
+    "credit": "Juan Manuel de Prada y Pedro Baños\nEl Canal del Coronel",
     "accent": "624658",
     "tint": "EEE4E9",
-    "thesis": "Juan Manuel de Prada parte de un personaje de ficción para hablar de la División Azul y la posguerra. Después, la conversación se abre al presente.",
-    "section": "Seis claves de la conversación",
+    "thesis": "En «Me hallará la muerte», un estafador se alista para huir de la policía. Sobrevive al frente ruso y al cautiverio. Ya en Madrid, lleva sus engaños a la alta sociedad.",
+    "section": "De la posguerra al poder de los partidos",
     "keys": [
       {
-        "title": "Un protagonista ficticio",
-        "body": "De Prada explica cómo un pícaro se convierte en el hilo narrativo de su novela.",
-        "icon": "book"
+        "title": "El reclutamiento",
+        "period": "5:13",
+        "body": "De Prada recuerda lo que le contó su abuelo. Tras el entusiasmo inicial costaba cubrir las bajas y en los cuarteles se animaba a los reclutas a ofrecerse voluntarios.",
+        "icon": "person.3"
       },
       {
-        "title": "La División Azul",
-        "body": "La novela sitúa parte de la trama en la unidad. El autor enlaza ficción y contexto histórico.",
-        "icon": "map"
-      },
-      {
-        "title": "Cautiverio y regreso",
-        "body": "El relato menciona el retorno de prisioneros en el Semíramis e incorpora ese episodio a la trama.",
+        "title": "El cautiverio",
+        "period": "7:27",
+        "body": "En Krasny Bor, el Ejército Rojo captura a más de doscientos españoles, según De Prada. Las memorias de los prisioneros le sirvieron para narrar el hambre en los campos.",
         "icon": "archivebox"
       },
       {
-        "title": "Madrid de posguerra",
-        "body": "El escritor describe un Madrid que conserva huellas de la posguerra y empieza a abrirse al mundo.",
+        "title": "Regreso a Barcelona",
+        "period": "10:49",
+        "body": "El Semíramis trae a los supervivientes. Muñoz Grandes los recibe y Franco se ausenta. De Prada vincula ese gesto al acercamiento del régimen a los aliados.",
+        "icon": "ferry"
+      },
+      {
+        "title": "La política de Franco",
+        "period": "24:00",
+        "body": "De Prada cree que Franco buscó despolitizar la sociedad. Destaca la vivienda social y el empleo estable, a la vez que señala el culto al líder.",
+        "icon": "house"
+      },
+      {
+        "title": "El poder de los partidos",
+        "period": "31:24",
+        "body": "De Prada cree que los partidos extendieron su control a las cajas de ahorros y las universidades. A su juicio, repartir puestos por afinidad alimenta el clientelismo.",
         "icon": "building.columns"
       },
       {
-        "title": "De ayer a hoy",
-        "body": "Los interlocutores usan analogías históricas para interpretar la política contemporánea.",
-        "icon": "clock"
-      },
-      {
-        "title": "El apagón ibérico",
-        "body": "El episodio apunta posibles causas. El informe europeo estudia varios factores que interactuaron.",
-        "icon": "bolt"
-      }
-    ],
-    "topics": [
-      {
-        "title": "Juan Manuel de Prada",
-        "body": "",
-        "icon": "person"
-      },
-      {
-        "title": "Novela picaresca",
-        "body": "",
-        "icon": "book"
-      },
-      {
-        "title": "División Azul",
-        "body": "",
+        "title": "Ceuta y Melilla",
+        "period": "58:23",
+        "body": "Las tensiones entre Estados Unidos y Dinamarca llevan a De Prada a dudar de que la OTAN defendiera Ceuta y Melilla si Marruecos las reclamara.",
         "icon": "map"
-      },
-      {
-        "title": "Semíramis",
-        "body": "",
-        "icon": "sailboat"
-      },
-      {
-        "title": "Madrid",
-        "body": "",
-        "icon": "building.columns"
-      },
-      {
-        "title": "Posguerra",
-        "body": "",
-        "icon": "calendar"
-      },
-      {
-        "title": "Memoria pública",
-        "body": "",
-        "icon": "archivebox"
-      },
-      {
-        "title": "Apagón ibérico",
-        "body": "",
-        "icon": "bolt"
       }
     ],
-    "reading": "Ficción y prueba histórica",
+    "topics": [],
+    "reading": "Dos debates de actualidad",
     "notes": [
       {
-        "title": "La novela y su contexto",
-        "body": "La entrevista explica cómo se construye un personaje dentro de un marco histórico. Las fechas y sucesos se cotejan con el archivo.",
-        "icon": "book"
+        "title": "La guerra en Ucrania",
+        "body": "Atribuye a Rusia una capacidad de resistir años de guerra que duda que tengan los países de Europa occidental.",
+        "icon": "globe.europe.africa"
       },
       {
-        "title": "El presente exige datos",
-        "body": "El informe europeo sobre el apagón analiza varios factores, entre ellos las oscilaciones y el control de tensión.",
-        "icon": "doc.text"
+        "title": "El tren y el apagón",
+        "body": "De Prada pide más inversión en las vías y reprocha al Gobierno la falta de explicaciones sobre el apagón.",
+        "icon": "train.side.front.car"
       }
     ],
-    "footer": "La ficción propone una mirada sobre el pasado. La interpretación histórica gana precisión cuando se apoya en documentos."
+    "footer": "De Prada cree que el CIS llega a votantes que otras encuestas pasan por alto, entre ellos los nacionalizados españoles que viven en el extranjero."
   },
   {
     "code": "95",

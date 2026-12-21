@@ -71,7 +71,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
   "10":{
     title:"La historia oculta de España · Juan Manuel de Prada",
     url:"https://www.youtube.com/watch?v=_pK1VQpH5X4",evidence:true,referencesOnly:true,captionCount:2294,
-    infographic:"/la-telarana/infografias/f10-de-prada-novela-e-historia.png"
+    infographic:"/la-telarana/infografias/f10-resumen-de-prada-division-azul-y-posguerra.png"
   },
   "95":{
     title:"Joe Lonsdale entrevista a Alex Karp",
