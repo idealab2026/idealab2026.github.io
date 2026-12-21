@@ -12747,9 +12747,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 859,
+    "committedVerifiedEvents": 861,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 543,
+    "fromSourceInReview": 545,
     "fromBibliography": 183,
     "publishedInPages": false,
     "eventsBySource": {
@@ -13143,7 +13143,9 @@
         "study-v7-mocion-censura-2018",
         "study-v7-premio-chicote-apm-2019",
         "study-v7-supremo-guertel-2020",
-        "study-v7-supremo-ausbanc-manos-limpias-2024"
+        "study-v7-supremo-ausbanc-manos-limpias-2024",
+        "study-v7-watergate-1972",
+        "study-v7-nixon-dimision-1974"
       ],
       "8": [
         "study-v8-archivo-causa-financiacion-podemos-2022",
@@ -18595,7 +18597,7 @@
         "curatedBiographies": 8,
         "portraitLookupCandidates": 9,
         "portraitRuntimeVerified": 0,
-        "timelineVerifiedEvents": 5,
+        "timelineVerifiedEvents": 7,
         "analysisCoverage": {
           "percent": 71,
           "state": "en_revision",
@@ -18603,8 +18605,8 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 25,
-            "relations": 25,
+            "entities": 48,
+            "relations": 51,
             "biographies": 8,
             "statements": 25,
             "independentChecks": 4,
@@ -18795,6 +18797,23 @@
             }
           ],
           "readbackCharacters": 501075
+        },
+        "passageReview": {
+          "readAt": "2026-12-21",
+          "priorCounts": {
+            "entidad": 25,
+            "relacion": 25,
+            "idea": 254,
+            "acontecimiento": 5
+          },
+          "nameCases": 21,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 48,
+            "relacion": 51,
+            "idea": 255,
+            "acontecimiento": 7
+          }
         }
       },
       {

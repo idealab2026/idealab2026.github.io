@@ -58,17 +58,28 @@ for(const id of ["twp312-javier-chicote","twp312-luis-roldan","twp312-miguel-ber
 assert.equal(photos["twp312-javier-chicote"]?.title,"Javier Chicote");
 assert(Object.keys(photos).filter(id=>id.startsWith("twp312-")).length>=9);
 const events=history.items.filter(x=>x.investigation?.sourceOrder===7);
-assert.equal(events.length,5);
+assert.equal(events.length,7);
+const supplemental={window:{}};
+vm.runInNewContext(fs.readFileSync("la-telarana/passage-reviews.js","utf8"),supplemental);
+const reviewed=supplemental.window.IDEA_TELARANA_PASSAGE_REVIEWS["07"];
+const graphIds=new Set([...ids,...reviewed.nodes.map(n=>n.id)]);
+for(const [id,date,host] of [["study-v7-watergate-1972","1972-06-17","www.senate.gov"],["study-v7-nixon-dimision-1974","1974-08-09","www.archives.gov"]]){
+ const item=events.find(e=>e.id===id).investigation;
+ assert.equal(item.date,date);
+ assert.equal(new URL(item.confirmedBy.url).hostname,host);
+ assert.equal(item.podcastTranscriptAnchor.timecode,reviewed.passages[id][0].time);
+ assert(item.relatedTelarana.includes("f07-watergate"));
+}
 assert(events.every(x=>x.investigation.status==="hecho_documentado"));
 assert(events.every(x=>x.investigation.sourceUrl===graph.metadata.url));
-assert(events.every(x=>x.investigation.relatedTelarana.every(id=>ids.has(id))));
+assert(events.every(x=>x.investigation.relatedTelarana.every(id=>graphIds.has(id))));
 assert(events.some(x=>x.investigation.date==="2020-10-14"&&/título lucrativo/i.test(x.t)));
 assert(events.some(x=>x.investigation.date==="2024-03-15"&&/absuelve/i.test(x.t)));
 const row=progress.sourceCatalog.entries.find(x=>x.order===7);
 assert(row.tracking.docTranscriptionCreated===true&&row.tracking.transcriptContentImported===true);
 assert(row.reviewComplete===false&&progress.inReview.find(x=>x.order===7)?.transcriptDocHasFullText===true,"El texto integral ahora está recuperado, pero el audio y las afirmaciones no están comprobados");
 assert.equal(progress.timeline.committedVerifiedEvents,history.items.length,"Timeline global can grow when subsequent sources are reviewed");
-assert.equal(progress.timeline.eventsBySource["7"].length,5);
+assert.deepEqual([...progress.timeline.eventsBySource["7"]].sort(),events.map(e=>e.id).sort());
 assert(row.tracking.timecodedTranscriptStoredInDrive&&row.tracking.timecodedTranscriptReadbackVerified);
 assert(row.tracking.timecodedTranscriptEditorialReviewComplete===false);
 const timed=graph.nodes.flatMap(n=>n.podcastNotes||[]).filter(x=>Number.isFinite(x.timeSec));

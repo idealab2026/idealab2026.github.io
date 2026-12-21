@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-21",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -25746,6 +25746,80 @@
           }
         ],
         "methodologicalLimits": "El comunicado no especifica importe ni plazo. Los proyectos citados no acreditan una sustitución efectiva. F75 motiva la investigación. La fecha y el hecho proceden del documento enlazado."
+      }
+    },
+    {
+      "id": "study-v7-watergate-1972",
+      "y": 1972.4590163934427,
+      "t": "Entrada en la sede del Partido Demócrata en el complejo Watergate",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 07 · contraste documental",
+      "d": "El 17 de junio de 1972, cinco personas entraron en las oficinas del Comité Nacional Demócrata en Washington. Un vigilante detectó la intrusión. El Senado estadounidense reconstruye este episodio al explicar el origen de la investigación parlamentaria.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1972-06-17",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 7,
+        "sourceTitle": "The Wild Project #312 - Javi Chicote | Guantánamo, espías y corrupción",
+        "sourceUrl": "https://www.youtube.com/watch?v=oGIlCmHsc4g",
+        "confirmedBy": {
+          "label": "Senado de Estados Unidos · investigación del caso Watergate",
+          "url": "https://www.senate.gov/about/powers-procedures/investigations/watergate.htm"
+        },
+        "relatedTelarana": [
+          "twp312-journalism",
+          "twp312-episode",
+          "f07-watergate"
+        ],
+        "methodologicalLimits": "La fecha de la entrada se toma de la reseña del Senado. Las valoraciones del invitado sobre el papel de la prensa pertenecen al episodio.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:52:26",
+          "seconds": 3146,
+          "videoUrl": "https://www.youtube.com/watch?v=oGIlCmHsc4g&t=3146s",
+          "sourceOrder": 7,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El relato sitúa la intrusión a principios de junio de 1972. La reseña del Senado permite corregir el día al 17 de junio."
+        }
+      }
+    },
+    {
+      "id": "study-v7-nixon-dimision-1974",
+      "y": 1974.6027397260275,
+      "t": "Dimisión de Richard Nixon como presidente de Estados Unidos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 07 · contraste documental",
+      "d": "La dimisión de Richard Nixon se hizo efectiva el 9 de agosto de 1974. La cronología de los Archivos Nacionales de Estados Unidos distingue esta fecha del anuncio de la víspera y de la apertura del caso Watergate en 1972.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1974-08-09",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 7,
+        "sourceTitle": "The Wild Project #312 - Javi Chicote | Guantánamo, espías y corrupción",
+        "sourceUrl": "https://www.youtube.com/watch?v=oGIlCmHsc4g",
+        "confirmedBy": {
+          "label": "Archivos Nacionales de Estados Unidos · cronología de Watergate",
+          "url": "https://www.archives.gov/education/lessons/watergate-constitution/chronology.html"
+        },
+        "relatedTelarana": [
+          "sf1821-richard-nixon",
+          "f07-watergate",
+          "twp312-episode"
+        ],
+        "methodologicalLimits": "La cronología fija la fecha de la dimisión. La explicación que el episodio ofrece sobre el peso relativo de periodistas e investigadores es una interpretación.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:52:47",
+          "seconds": 3167,
+          "videoUrl": "https://www.youtube.com/watch?v=oGIlCmHsc4g&t=3167s",
+          "sourceOrder": 7,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El invitado recuerda la dimisión al comentar la investigación. La fecha exacta procede de los Archivos Nacionales."
+        }
       }
     }
   ]
