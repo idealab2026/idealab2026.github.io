@@ -22534,6 +22534,2316 @@ const reviews = {
           ],
           "observation": "El invitado interpreta la finalidad de la información. La mención del caso no prueba esa finalidad."
         }
+      ],
+      "twp253-lo2-1986": [
+        {
+          "range": [
+            115,
+            122
+          ],
+          "time": "00:05:07",
+          "spans": [
+            {
+              "index": 117,
+              "start": 6,
+              "end": 32
+            },
+            {
+              "index": 120,
+              "start": 16,
+              "end": 30
+            },
+            {
+              "index": 121,
+              "start": 14,
+              "end": 40
+            }
+          ],
+          "observation": "Villarejo identifica los dos cuerpos y describe su integración. La disposición transitoria citada precisa la base legal y la fecha.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo1-3": [
+        {
+          "range": [
+            115,
+            122
+          ],
+          "time": "00:05:07",
+          "spans": [
+            {
+              "index": 117,
+              "start": 6,
+              "end": 32
+            },
+            {
+              "index": 120,
+              "start": 16,
+              "end": 30
+            },
+            {
+              "index": 121,
+              "start": 14,
+              "end": 40
+            }
+          ],
+          "observation": "Villarejo identifica los dos cuerpos y describe su integración. La disposición transitoria citada precisa la base legal y la fecha.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo1-1": [
+        {
+          "range": [
+            223,
+            230
+          ],
+          "time": "00:09:57",
+          "spans": [
+            {
+              "index": 225,
+              "start": 12,
+              "end": 38
+            },
+            {
+              "index": 226,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 228,
+              "start": 12,
+              "end": 26
+            }
+          ],
+          "observation": "El entrevistado se atribuye la secretaría del sindicato y relata su participación en una huelga.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            966,
+            975
+          ],
+          "time": "00:42:31",
+          "spans": [
+            {
+              "index": 966,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 967,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 972,
+              "start": 8,
+              "end": 24
+            }
+          ],
+          "observation": "Al preguntarle por su cargo sindical, explica también el modelo de dirección que intentó organizar.",
+          "support": "testimonio"
+        }
+      ],
+      "twp253-drive-bps": [
+        {
+          "range": [
+            265,
+            272
+          ],
+          "time": "00:11:44",
+          "spans": [
+            {
+              "index": 266,
+              "start": 28,
+              "end": 36
+            },
+            {
+              "index": 267,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 268,
+              "start": 0,
+              "end": 31
+            },
+            {
+              "index": 271,
+              "start": 0,
+              "end": 26
+            }
+          ],
+          "observation": "Distingue la denominación de prensa de la que usaba en el cuerpo y afirma haber pertenecido a esa brigada. La pertenencia por sí sola no acredita una actuación concreta.",
+          "support": "testimonio"
+        }
+      ],
+      "twp253-drive-audit-edge-twp253-drive-bps": [
+        {
+          "range": [
+            265,
+            272
+          ],
+          "time": "00:11:44",
+          "spans": [
+            {
+              "index": 266,
+              "start": 28,
+              "end": 36
+            },
+            {
+              "index": 267,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 268,
+              "start": 0,
+              "end": 31
+            },
+            {
+              "index": 271,
+              "start": 0,
+              "end": 26
+            }
+          ],
+          "observation": "Distingue la denominación de prensa de la que usaba en el cuerpo y afirma haber pertenecido a esa brigada. La pertenencia por sí sola no acredita una actuación concreta.",
+          "support": "testimonio"
+        }
+      ],
+      "twp253-drive-audit-edge-twp253-drive-conesa": [
+        {
+          "range": [
+            270,
+            274
+          ],
+          "time": "00:11:56",
+          "spans": [
+            {
+              "index": 271,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 272,
+              "start": 21,
+              "end": 40
+            },
+            {
+              "index": 273,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "Villarejo explica su paso por la brigada y divide el nombre del compañero entre dos subtítulos. Afirma que trabajaron juntos.",
+          "support": "testimonio"
+        }
+      ],
+      "twp253-tramo2-0": [
+        {
+          "range": [
+            530,
+            536
+          ],
+          "time": "00:23:25",
+          "spans": [
+            {
+              "index": 530,
+              "start": 18,
+              "end": 28
+            },
+            {
+              "index": 532,
+              "start": 20,
+              "end": 39
+            },
+            {
+              "index": 533,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 534,
+              "start": 30,
+              "end": 37
+            }
+          ],
+          "observation": "El nombre se transcribe de forma aproximada en un relato de viaje. La identificación se contrasta con la documentación de extradición, que no da fe del viaje.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-rtve-1981": [
+        {
+          "range": [
+            975,
+            982
+          ],
+          "time": "00:42:55",
+          "spans": [
+            {
+              "index": 979,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 980,
+              "start": 8,
+              "end": 18
+            },
+            {
+              "index": 981,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El invitado recuerda el programa, la presentadora y la entrevista. La ficha de RTVE aporta la fecha y precisa en qué calidad intervino.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo3-0": [
+        {
+          "range": [
+            975,
+            982
+          ],
+          "time": "00:42:55",
+          "spans": [
+            {
+              "index": 979,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 980,
+              "start": 8,
+              "end": 18
+            },
+            {
+              "index": 981,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El invitado recuerda el programa, la presentadora y la entrevista. La ficha de RTVE aporta la fecha y precisa en qué calidad intervino.",
+          "support": "mixta"
+        }
+      ],
+      "study-twp253-rtve-1981": [
+        {
+          "range": [
+            975,
+            982
+          ],
+          "time": "00:42:55",
+          "spans": [
+            {
+              "index": 979,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 980,
+              "start": 8,
+              "end": 18
+            },
+            {
+              "index": 981,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El invitado recuerda el programa, la presentadora y la entrevista. La ficha de RTVE aporta la fecha y precisa en qué calidad intervino.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-excedencia": [
+        {
+          "range": [
+            990,
+            997
+          ],
+          "time": "00:43:37",
+          "spans": [
+            {
+              "index": 992,
+              "start": 7,
+              "end": 24
+            },
+            {
+              "index": 994,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 995,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "El invitado sitúa el trabajo en seguros durante la excedencia. La fecha de inicio se contrasta con la prensa.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1511,
+            1526
+          ],
+          "time": "01:06:39",
+          "spans": [
+            {
+              "index": 1512,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 1514,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1523,
+              "start": 0,
+              "end": 33
+            },
+            {
+              "index": 1525,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "La pregunta identifica la situación administrativa. En su respuesta Villarejo describe para quién dice que trabajaba durante esa etapa.",
+          "support": "testimonio"
+        }
+      ],
+      "twp253-tramo1-2": [
+        {
+          "range": [
+            990,
+            997
+          ],
+          "time": "00:43:37",
+          "spans": [
+            {
+              "index": 992,
+              "start": 7,
+              "end": 24
+            },
+            {
+              "index": 994,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 995,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "El invitado sitúa el trabajo en seguros durante la excedencia. La fecha de inicio se contrasta con la prensa.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1511,
+            1526
+          ],
+          "time": "01:06:39",
+          "spans": [
+            {
+              "index": 1512,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 1514,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1523,
+              "start": 0,
+              "end": 33
+            },
+            {
+              "index": 1525,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "La pregunta identifica la situación administrativa. En su respuesta Villarejo describe para quién dice que trabajaba durante esa etapa.",
+          "support": "testimonio"
+        }
+      ],
+      "twp253-grabaciones": [
+        {
+          "range": [
+            1464,
+            1476
+          ],
+          "time": "01:04:35",
+          "spans": [
+            {
+              "index": 1470,
+              "start": 9,
+              "end": 36
+            },
+            {
+              "index": 1472,
+              "start": 23,
+              "end": 34
+            },
+            {
+              "index": 1474,
+              "start": 20,
+              "end": 38
+            }
+          ],
+          "observation": "Villarejo relata cómo habría obtenido información de archivos y cómo se discutió el acceso a un correo. Es su versión sobre la procedencia.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1477,
+            1487
+          ],
+          "time": "01:05:05",
+          "spans": [
+            {
+              "index": 1479,
+              "start": 31,
+              "end": 34
+            },
+            {
+              "index": 1480,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1481,
+              "start": 35,
+              "end": 38
+            },
+            {
+              "index": 1482,
+              "start": 7,
+              "end": 28
+            },
+            {
+              "index": 1484,
+              "start": 23,
+              "end": 37
+            },
+            {
+              "index": 1486,
+              "start": 19,
+              "end": 29
+            }
+          ],
+          "observation": "Atribuye la grabación a terceros y explica que pide copias para comprobar la autenticidad.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            6652,
+            6656
+          ],
+          "time": "04:49:15",
+          "spans": [
+            {
+              "index": 6653,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 6654,
+              "start": 11,
+              "end": 17
+            },
+            {
+              "index": 6655,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "El invitado atribuye al CNI la posesión de las grabaciones y explica dónde dice haberlas guardado. El pasaje por sí solo no establece la cadena de custodia.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            6773,
+            6784
+          ],
+          "time": "04:54:19",
+          "spans": [
+            {
+              "index": 6775,
+              "start": 11,
+              "end": 29
+            },
+            {
+              "index": 6776,
+              "start": 20,
+              "end": 33
+            },
+            {
+              "index": 6777,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 6779,
+              "start": 21,
+              "end": 35
+            },
+            {
+              "index": 6781,
+              "start": 7,
+              "end": 18
+            }
+          ],
+          "observation": "Al final del episodio distingue las grabaciones que dice haber hecho de las que atribuye a una activación remota.",
+          "support": "testimonio"
+        }
+      ],
+      "twp253-edge-materials": [
+        {
+          "range": [
+            1464,
+            1476
+          ],
+          "time": "01:04:35",
+          "spans": [
+            {
+              "index": 1470,
+              "start": 9,
+              "end": 36
+            },
+            {
+              "index": 1472,
+              "start": 23,
+              "end": 34
+            },
+            {
+              "index": 1474,
+              "start": 20,
+              "end": 38
+            }
+          ],
+          "observation": "Villarejo relata cómo habría obtenido información de archivos y cómo se discutió el acceso a un correo. Es su versión sobre la procedencia.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1477,
+            1487
+          ],
+          "time": "01:05:05",
+          "spans": [
+            {
+              "index": 1479,
+              "start": 31,
+              "end": 34
+            },
+            {
+              "index": 1480,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1481,
+              "start": 35,
+              "end": 38
+            },
+            {
+              "index": 1482,
+              "start": 7,
+              "end": 28
+            },
+            {
+              "index": 1484,
+              "start": 23,
+              "end": 37
+            },
+            {
+              "index": 1486,
+              "start": 19,
+              "end": 29
+            }
+          ],
+          "observation": "Atribuye la grabación a terceros y explica que pide copias para comprobar la autenticidad.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            6652,
+            6656
+          ],
+          "time": "04:49:15",
+          "spans": [
+            {
+              "index": 6653,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 6654,
+              "start": 11,
+              "end": 17
+            },
+            {
+              "index": 6655,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "El invitado atribuye al CNI la posesión de las grabaciones y explica dónde dice haberlas guardado. El pasaje por sí solo no establece la cadena de custodia.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            6773,
+            6784
+          ],
+          "time": "04:54:19",
+          "spans": [
+            {
+              "index": 6775,
+              "start": 11,
+              "end": 29
+            },
+            {
+              "index": 6776,
+              "start": 20,
+              "end": 33
+            },
+            {
+              "index": 6777,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 6779,
+              "start": 21,
+              "end": 35
+            },
+            {
+              "index": 6781,
+              "start": 7,
+              "end": 18
+            }
+          ],
+          "observation": "Al final del episodio distingue las grabaciones que dice haber hecho de las que atribuye a una activación remota.",
+          "support": "testimonio"
+        }
+      ],
+      "twp253-edge-intel-materials": [
+        {
+          "range": [
+            6652,
+            6656
+          ],
+          "time": "04:49:15",
+          "spans": [
+            {
+              "index": 6653,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 6654,
+              "start": 11,
+              "end": 17
+            },
+            {
+              "index": 6655,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "El invitado atribuye al CNI la posesión de las grabaciones y explica dónde dice haberlas guardado. El pasaje por sí solo no establece la cadena de custodia.",
+          "support": "testimonio"
+        }
+      ],
+      "twp253-tramo4-3": [
+        {
+          "range": [
+            1725,
+            1731
+          ],
+          "time": "01:15:52",
+          "spans": [
+            {
+              "index": 1726,
+              "start": 24,
+              "end": 35
+            },
+            {
+              "index": 1728,
+              "start": 9,
+              "end": 28
+            },
+            {
+              "index": 1729,
+              "start": 22,
+              "end": 32
+            },
+            {
+              "index": 1730,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "Villarejo asocia la financiación de la Contra con el narcotráfico. El informe externo examina una controversia más delimitada y permite acotar esa afirmación.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo4-4": [
+        {
+          "range": [
+            1733,
+            1742
+          ],
+          "time": "01:16:10",
+          "spans": [
+            {
+              "index": 1734,
+              "start": 11,
+              "end": 17
+            },
+            {
+              "index": 1736,
+              "start": 12,
+              "end": 32
+            },
+            {
+              "index": 1737,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "El invitado alude al tráfico de armas en México. El nombre de la operación procede del contraste documental. El pasaje no identifica el expediente ni demuestra el motivo que atribuye.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo5-0": [
+        {
+          "range": [
+            1819,
+            1827
+          ],
+          "time": "01:19:52",
+          "spans": [
+            {
+              "index": 1820,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1822,
+              "start": 3,
+              "end": 19
+            },
+            {
+              "index": 1822,
+              "start": 25,
+              "end": 35
+            },
+            {
+              "index": 1823,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 1825,
+              "start": 14,
+              "end": 22
+            }
+          ],
+          "observation": "El ejemplo contrapone la idea de blanqueo del invitado con el manejo de efectivo. La ley citada sirve para valorar esa interpretación.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-casteleiro-2022": [
+        {
+          "range": [
+            2069,
+            2076
+          ],
+          "time": "01:30:50",
+          "spans": [
+            {
+              "index": 2071,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 2073,
+              "start": 9,
+              "end": 18
+            }
+          ],
+          "observation": "El cargo y el nombre de pila aparecen en tramos distintos de la transcripción. El decreto permite completar la identidad y acreditar el nombramiento. Las demás alusiones son del entrevistado.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo5-2": [
+        {
+          "range": [
+            2069,
+            2076
+          ],
+          "time": "01:30:50",
+          "spans": [
+            {
+              "index": 2071,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 2073,
+              "start": 9,
+              "end": 18
+            }
+          ],
+          "observation": "El cargo y el nombre de pila aparecen en tramos distintos de la transcripción. El decreto permite completar la identidad y acreditar el nombramiento. Las demás alusiones son del entrevistado.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-secretos-1968": [
+        {
+          "range": [
+            2096,
+            2109
+          ],
+          "time": "01:32:00",
+          "spans": [
+            {
+              "index": 2098,
+              "start": 17,
+              "end": 31
+            },
+            {
+              "index": 2099,
+              "start": 16,
+              "end": 32
+            },
+            {
+              "index": 2101,
+              "start": 21,
+              "end": 25
+            },
+            {
+              "index": 2105,
+              "start": 15,
+              "end": 25
+            },
+            {
+              "index": 2108,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "El invitado asocia una norma de 1968 con la clasificación y la fiscalización de operaciones. El texto legal delimita su alcance.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo5-1": [
+        {
+          "range": [
+            2096,
+            2109
+          ],
+          "time": "01:32:00",
+          "spans": [
+            {
+              "index": 2098,
+              "start": 17,
+              "end": 31
+            },
+            {
+              "index": 2099,
+              "start": 16,
+              "end": 32
+            },
+            {
+              "index": 2101,
+              "start": 21,
+              "end": 25
+            },
+            {
+              "index": 2105,
+              "start": 15,
+              "end": 25
+            },
+            {
+              "index": 2108,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "El invitado asocia una norma de 1968 con la clasificación y la fiscalización de operaciones. El texto legal delimita su alcance.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-doctrina-botin": [
+        {
+          "range": [
+            2257,
+            2264
+          ],
+          "time": "01:39:25",
+          "spans": [
+            {
+              "index": 2258,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 2260,
+              "start": 11,
+              "end": 37
+            },
+            {
+              "index": 2261,
+              "start": 10,
+              "end": 30
+            }
+          ],
+          "observation": "El entrevistado nombra la doctrina e interpreta el papel de la acusación. La sentencia permite contrastar los requisitos procesales precisos.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo5-3": [
+        {
+          "range": [
+            2257,
+            2264
+          ],
+          "time": "01:39:25",
+          "spans": [
+            {
+              "index": 2258,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 2260,
+              "start": 11,
+              "end": 37
+            },
+            {
+              "index": 2261,
+              "start": 10,
+              "end": 30
+            }
+          ],
+          "observation": "El entrevistado nombra la doctrina e interpreta el papel de la acusación. La sentencia permite contrastar los requisitos procesales precisos.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo2-3": [
+        {
+          "range": [
+            666,
+            672
+          ],
+          "time": "00:29:37",
+          "spans": [
+            {
+              "index": 667,
+              "start": 4,
+              "end": 30
+            },
+            {
+              "index": 668,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "index": 669,
+              "start": 9,
+              "end": 29
+            }
+          ],
+          "observation": "Villarejo explica qué función atribuye a sus empresas y cómo dice haber utilizado los beneficios. La identificación del grupo investigado en Tándem se documenta por separado.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo3-1": [
+        {
+          "range": [
+            1042,
+            1056
+          ],
+          "time": "00:45:54",
+          "spans": [
+            {
+              "index": 1045,
+              "start": 35,
+              "end": 39
+            },
+            {
+              "index": 1046,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 1049,
+              "start": 11,
+              "end": 24
+            },
+            {
+              "index": 1052,
+              "start": 7,
+              "end": 24
+            }
+          ],
+          "observation": "La respuesta expresa una opinión sobre los GAL. La sentencia de Marey se aporta como contraste judicial de ese contexto y se refiere a hechos y personas concretas.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo3-2": [
+        {
+          "range": [
+            1360,
+            1368
+          ],
+          "time": "00:59:57",
+          "spans": [
+            {
+              "index": 1360,
+              "start": 27,
+              "end": 37
+            },
+            {
+              "index": 1361,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "index": 1364,
+              "start": 8,
+              "end": 28
+            },
+            {
+              "index": 1364,
+              "start": 36,
+              "end": 38
+            },
+            {
+              "index": 1365,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1367,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "El entrevistado presenta su atribución como una convicción. La nota diplomática de contraste documenta la reacción al atentado y no demuestra esa tesis.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            1373,
+            1380
+          ],
+          "time": "01:00:28",
+          "spans": [
+            {
+              "index": 1375,
+              "start": 0,
+              "end": 27
+            },
+            {
+              "index": 1375,
+              "start": 28,
+              "end": 36
+            }
+          ],
+          "observation": "Se delimita el indicio que aduce sobre la agenda de Kissinger. El memorando enlazado trata las consecuencias del atentado.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-cia-1947": [
+        {
+          "range": [
+            1390,
+            1395
+          ],
+          "time": "01:01:16",
+          "spans": [
+            {
+              "index": 1391,
+              "start": 14,
+              "end": 31
+            },
+            {
+              "index": 1393,
+              "start": 14,
+              "end": 39
+            },
+            {
+              "index": 1394,
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "observation": "El invitado describe el paso de un servicio anterior a la CIA. Su identificación como OSS y el instrumento legal de creación proceden de la historia institucional.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo4-0": [
+        {
+          "range": [
+            1390,
+            1395
+          ],
+          "time": "01:01:16",
+          "spans": [
+            {
+              "index": 1391,
+              "start": 14,
+              "end": 31
+            },
+            {
+              "index": 1393,
+              "start": 14,
+              "end": 39
+            },
+            {
+              "index": 1394,
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "observation": "El invitado describe el paso de un servicio anterior a la CIA. Su identificación como OSS y el instrumento legal de creación proceden de la historia institucional.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo4-1": [
+        {
+          "range": [
+            1651,
+            1666
+          ],
+          "time": "01:12:43",
+          "spans": [
+            {
+              "index": 1653,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 1659,
+              "start": 28,
+              "end": 40
+            },
+            {
+              "index": 1660,
+              "start": 30,
+              "end": 37
+            },
+            {
+              "index": 1661,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 1662,
+              "start": 27,
+              "end": 37
+            }
+          ],
+          "observation": "La clasificación del personal y los porcentajes son estimaciones del entrevistado. La ley citada sirve para contrastar las funciones de la institución.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-cni-filtraciones-2023": [
+        {
+          "range": [
+            1689,
+            1696
+          ],
+          "time": "01:14:23",
+          "spans": [
+            {
+              "index": 1690,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "index": 1691,
+              "start": 21,
+              "end": 31
+            },
+            {
+              "index": 1692,
+              "start": 10,
+              "end": 32
+            }
+          ],
+          "observation": "El invitado alude a una noticia sobre dos personas en una conversación sobre inteligencia. La fuente externa identifica la investigación y su fecha. Esa noticia no acredita la generalización anterior.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo4-2": [
+        {
+          "range": [
+            1689,
+            1696
+          ],
+          "time": "01:14:23",
+          "spans": [
+            {
+              "index": 1690,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "index": 1691,
+              "start": 21,
+              "end": 31
+            },
+            {
+              "index": 1692,
+              "start": 10,
+              "end": 32
+            }
+          ],
+          "observation": "El invitado alude a una noticia sobre dos personas en una conversación sobre inteligencia. La fuente externa identifica la investigación y su fecha. Esa noticia no acredita la generalización anterior.",
+          "support": "mixta"
+        }
+      ],
+      "study-twp253-cni-filtraciones-2023": [
+        {
+          "range": [
+            1689,
+            1696
+          ],
+          "time": "01:14:23",
+          "spans": [
+            {
+              "index": 1690,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "index": 1691,
+              "start": 21,
+              "end": 31
+            },
+            {
+              "index": 1692,
+              "start": 10,
+              "end": 32
+            }
+          ],
+          "observation": "El invitado alude a una noticia sobre dos personas en una conversación sobre inteligencia. La fuente externa identifica la investigación y su fecha. Esa noticia no acredita la generalización anterior.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-kitchen-declaracion-villarejo-2021": [
+        {
+          "range": [
+            2564,
+            2572
+          ],
+          "time": "01:52:57",
+          "spans": [
+            {
+              "index": 2566,
+              "start": 3,
+              "end": 30
+            },
+            {
+              "index": 2567,
+              "start": 24,
+              "end": 40
+            },
+            {
+              "index": 2568,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2569,
+              "start": 4,
+              "end": 14
+            }
+          ],
+          "observation": "Villarejo relata lo que afirma haber declarado y atribuye a Rajoy un contacto por mensajes. La identificación de la comparecencia sobre Kitchen y la versión discrepante proceden de los diarios de sesiones.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo6-0": [
+        {
+          "range": [
+            2564,
+            2572
+          ],
+          "time": "01:52:57",
+          "spans": [
+            {
+              "index": 2566,
+              "start": 3,
+              "end": 30
+            },
+            {
+              "index": 2567,
+              "start": 24,
+              "end": 40
+            },
+            {
+              "index": 2568,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2569,
+              "start": 4,
+              "end": 14
+            }
+          ],
+          "observation": "Villarejo relata lo que afirma haber declarado y atribuye a Rajoy un contacto por mensajes. La identificación de la comparecencia sobre Kitchen y la versión discrepante proceden de los diarios de sesiones.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo6-1": [
+        {
+          "range": [
+            2564,
+            2572
+          ],
+          "time": "01:52:57",
+          "spans": [
+            {
+              "index": 2566,
+              "start": 3,
+              "end": 30
+            },
+            {
+              "index": 2567,
+              "start": 24,
+              "end": 40
+            },
+            {
+              "index": 2568,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2569,
+              "start": 4,
+              "end": 14
+            }
+          ],
+          "observation": "Villarejo relata lo que afirma haber declarado y atribuye a Rajoy un contacto por mensajes. La identificación de la comparecencia sobre Kitchen y la versión discrepante proceden de los diarios de sesiones.",
+          "support": "mixta"
+        }
+      ],
+      "study-twp253-kitchen-declaracion-villarejo-2021": [
+        {
+          "range": [
+            2564,
+            2572
+          ],
+          "time": "01:52:57",
+          "spans": [
+            {
+              "index": 2566,
+              "start": 3,
+              "end": 30
+            },
+            {
+              "index": 2567,
+              "start": 24,
+              "end": 40
+            },
+            {
+              "index": 2568,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2569,
+              "start": 4,
+              "end": 14
+            }
+          ],
+          "observation": "Villarejo relata lo que afirma haber declarado y atribuye a Rajoy un contacto por mensajes. La identificación de la comparecencia sobre Kitchen y la versión discrepante proceden de los diarios de sesiones.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo6-2": [
+        {
+          "range": [
+            2446,
+            2455
+          ],
+          "time": "01:47:53",
+          "spans": [
+            {
+              "index": 2446,
+              "start": 21,
+              "end": 32
+            },
+            {
+              "index": 2452,
+              "start": 13,
+              "end": 40
+            },
+            {
+              "index": 2453,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El entrevistado interpreta el uso de la información en Gürtel. El contraste documental trata la recuperación de fondos, cuyo importe y fecha no aparecen en este fragmento.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-nicolas-absolucion-firme-2023": [
+        {
+          "range": [
+            2719,
+            2727
+          ],
+          "time": "01:59:39",
+          "spans": [
+            {
+              "index": 2719,
+              "start": 30,
+              "end": 39
+            },
+            {
+              "index": 2720,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 2721,
+              "start": 4,
+              "end": 7
+            },
+            {
+              "index": 2721,
+              "start": 19,
+              "end": 35
+            },
+            {
+              "index": 2723,
+              "start": 33,
+              "end": 40
+            },
+            {
+              "index": 2724,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "El relato localiza la investigación sobre el origen de una grabación. La referencia de contraste precisa el alcance de su desenlace.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            2780,
+            2787
+          ],
+          "time": "02:02:14",
+          "spans": [
+            {
+              "index": 2781,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 2782,
+              "start": 20,
+              "end": 26
+            },
+            {
+              "index": 2783,
+              "start": 9,
+              "end": 24
+            },
+            {
+              "index": 2783,
+              "start": 27,
+              "end": 39
+            }
+          ],
+          "observation": "El invitado relata la absolución al terminar su explicación sobre la llamada. La firmeza y la fecha se acreditan en la noticia citada.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            4181,
+            4186
+          ],
+          "time": "03:03:33",
+          "spans": [
+            {
+              "index": 4183,
+              "start": 12,
+              "end": 27
+            },
+            {
+              "index": 4184,
+              "start": 16,
+              "end": 37
+            }
+          ],
+          "observation": "En una segunda mención reúne el nombre del asunto y el sentido del fallo. La noticia externa precisa su firmeza.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo6-3": [
+        {
+          "range": [
+            2719,
+            2727
+          ],
+          "time": "01:59:39",
+          "spans": [
+            {
+              "index": 2719,
+              "start": 30,
+              "end": 39
+            },
+            {
+              "index": 2720,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 2721,
+              "start": 4,
+              "end": 7
+            },
+            {
+              "index": 2721,
+              "start": 19,
+              "end": 35
+            },
+            {
+              "index": 2723,
+              "start": 33,
+              "end": 40
+            },
+            {
+              "index": 2724,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "El relato localiza la investigación sobre el origen de una grabación. La referencia de contraste precisa el alcance de su desenlace.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            2780,
+            2787
+          ],
+          "time": "02:02:14",
+          "spans": [
+            {
+              "index": 2781,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 2782,
+              "start": 20,
+              "end": 26
+            },
+            {
+              "index": 2783,
+              "start": 9,
+              "end": 24
+            },
+            {
+              "index": 2783,
+              "start": 27,
+              "end": 39
+            }
+          ],
+          "observation": "El invitado relata la absolución al terminar su explicación sobre la llamada. La firmeza y la fecha se acreditan en la noticia citada.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            4181,
+            4186
+          ],
+          "time": "03:03:33",
+          "spans": [
+            {
+              "index": 4183,
+              "start": 12,
+              "end": 27
+            },
+            {
+              "index": 4184,
+              "start": 16,
+              "end": 37
+            }
+          ],
+          "observation": "En una segunda mención reúne el nombre del asunto y el sentido del fallo. La noticia externa precisa su firmeza.",
+          "support": "mixta"
+        }
+      ],
+      "study-twp253-nicolas-absolucion-firme-2023": [
+        {
+          "range": [
+            2780,
+            2787
+          ],
+          "time": "02:02:14",
+          "spans": [
+            {
+              "index": 2781,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 2782,
+              "start": 20,
+              "end": 26
+            },
+            {
+              "index": 2783,
+              "start": 9,
+              "end": 24
+            },
+            {
+              "index": 2783,
+              "start": 27,
+              "end": 39
+            }
+          ],
+          "observation": "El invitado relata la absolución al terminar su explicación sobre la llamada. La firmeza y la fecha se acreditan en la noticia citada.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-edge-pujol-topic": [
+        {
+          "range": [
+            2791,
+            2800
+          ],
+          "time": "02:02:46",
+          "spans": [
+            {
+              "index": 2791,
+              "start": 23,
+              "end": 32
+            },
+            {
+              "index": 2792,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2796,
+              "start": 19,
+              "end": 33
+            },
+            {
+              "index": 2798,
+              "start": 3,
+              "end": 16
+            }
+          ],
+          "observation": "La pregunta identifica la operación y la hipótesis que se plantea al invitado. La respuesta posterior concreta la referencia a la familia.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            2802,
+            2808
+          ],
+          "time": "02:03:16",
+          "spans": [
+            {
+              "index": 2804,
+              "start": 21,
+              "end": 29
+            },
+            {
+              "index": 2805,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2805,
+              "start": 26,
+              "end": 38
+            },
+            {
+              "index": 2806,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 2806,
+              "start": 18,
+              "end": 37
+            }
+          ],
+          "observation": "Villarejo enmarca el asunto en sus supuestas notas sobre la familia. Esta referencia es colectiva.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2892,
+            2900
+          ],
+          "time": "02:07:19",
+          "spans": [
+            {
+              "index": 2892,
+              "start": 9,
+              "end": 17
+            },
+            {
+              "index": 2895,
+              "start": 3,
+              "end": 14
+            },
+            {
+              "index": 2894,
+              "start": 30,
+              "end": 40
+            },
+            {
+              "index": 2898,
+              "start": 17,
+              "end": 39
+            }
+          ],
+          "observation": "La alusión al mayor de la familia se interpreta en el contexto de la conversación política y la documentación sobre Jordi Pujol. El encuentro y las intenciones atribuidas son la versión del invitado.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-jordi-pujol": [
+        {
+          "range": [
+            2892,
+            2900
+          ],
+          "time": "02:07:19",
+          "spans": [
+            {
+              "index": 2892,
+              "start": 9,
+              "end": 17
+            },
+            {
+              "index": 2895,
+              "start": 3,
+              "end": 14
+            },
+            {
+              "index": 2894,
+              "start": 30,
+              "end": 40
+            },
+            {
+              "index": 2898,
+              "start": 17,
+              "end": 39
+            }
+          ],
+          "observation": "La alusión al mayor de la familia se interpreta en el contexto de la conversación política y la documentación sobre Jordi Pujol. El encuentro y las intenciones atribuidas son la versión del invitado.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo7-2": [
+        {
+          "range": [
+            2844,
+            2858
+          ],
+          "time": "02:05:07",
+          "spans": [
+            {
+              "index": 2845,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 2846,
+              "start": 6,
+              "end": 14
+            },
+            {
+              "index": 2852,
+              "start": 10,
+              "end": 23
+            },
+            {
+              "index": 2856,
+              "start": 14,
+              "end": 29
+            }
+          ],
+          "observation": "El invitado evoca el caso Banca Catalana y la respuesta política. La identificación de Jordi Pujol y la decisión judicial proceden de la hemeroteca.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-elecciones-catalunya-2012": [
+        {
+          "range": [
+            2900,
+            2911
+          ],
+          "time": "02:07:41",
+          "spans": [
+            {
+              "index": 2901,
+              "start": 25,
+              "end": 35
+            },
+            {
+              "index": 2902,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2904,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "index": 2908,
+              "start": 22,
+              "end": 38
+            },
+            {
+              "index": 2910,
+              "start": 36,
+              "end": 39
+            }
+          ],
+          "observation": "El invitado enlaza la difusión de un borrador y la pérdida de escaños. Los datos del Parlament sitúan la elección y el resultado. La secuencia temporal no prueba causalidad.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo7-3": [
+        {
+          "range": [
+            2900,
+            2911
+          ],
+          "time": "02:07:41",
+          "spans": [
+            {
+              "index": 2901,
+              "start": 25,
+              "end": 35
+            },
+            {
+              "index": 2902,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2904,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "index": 2908,
+              "start": 22,
+              "end": 38
+            },
+            {
+              "index": 2910,
+              "start": 36,
+              "end": 39
+            }
+          ],
+          "observation": "El invitado enlaza la difusión de un borrador y la pérdida de escaños. Los datos del Parlament sitúan la elección y el resultado. La secuencia temporal no prueba causalidad.",
+          "support": "mixta"
+        }
+      ],
+      "study-twp253-elecciones-catalunya-2012": [
+        {
+          "range": [
+            2900,
+            2911
+          ],
+          "time": "02:07:41",
+          "spans": [
+            {
+              "index": 2901,
+              "start": 25,
+              "end": 35
+            },
+            {
+              "index": 2902,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2904,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "index": 2908,
+              "start": 22,
+              "end": 38
+            },
+            {
+              "index": 2910,
+              "start": 36,
+              "end": 39
+            }
+          ],
+          "observation": "El invitado enlaza la difusión de un borrador y la pérdida de escaños. Los datos del Parlament sitúan la elección y el resultado. La secuencia temporal no prueba causalidad.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo7-4": [
+        {
+          "range": [
+            2947,
+            2956
+          ],
+          "time": "02:09:50",
+          "spans": [
+            {
+              "index": 2949,
+              "start": 26,
+              "end": 33
+            },
+            {
+              "index": 2951,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2951,
+              "start": 21,
+              "end": 32
+            },
+            {
+              "index": 2948,
+              "start": 4,
+              "end": 17
+            }
+          ],
+          "observation": "Se recoge la hipótesis financiera que atribuye a Oleguer. La referencia de contraste documenta el desenlace procesal y permite distinguirlo de esa hipótesis.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo7-5": [
+        {
+          "range": [
+            3081,
+            3088
+          ],
+          "time": "02:15:48",
+          "spans": [
+            {
+              "index": 3082,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 3083,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3084,
+              "start": 17,
+              "end": 31
+            }
+          ],
+          "observation": "La entrevista propone una conexión entre cuentas. La memoria fiscal documenta movimientos distintos, sin acreditar la cuenta compartida que se sugiere aquí.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-rosell-querella-archivo-2023": [
+        {
+          "range": [
+            3314,
+            3322
+          ],
+          "time": "02:26:09",
+          "spans": [
+            {
+              "index": 3317,
+              "start": 14,
+              "end": 39
+            },
+            {
+              "index": 3318,
+              "start": 17,
+              "end": 26
+            },
+            {
+              "index": 3320,
+              "start": 7,
+              "end": 12
+            },
+            {
+              "index": 3320,
+              "start": 30,
+              "end": 40
+            }
+          ],
+          "observation": "Villarejo alude al cierre de una causa relacionada con Rosell. La referencia de prensa identifica la querella y el archivo, distintos del proceso contra Rosell.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo8-3": [
+        {
+          "range": [
+            3314,
+            3322
+          ],
+          "time": "02:26:09",
+          "spans": [
+            {
+              "index": 3317,
+              "start": 14,
+              "end": 39
+            },
+            {
+              "index": 3318,
+              "start": 17,
+              "end": 26
+            },
+            {
+              "index": 3320,
+              "start": 7,
+              "end": 12
+            },
+            {
+              "index": 3320,
+              "start": 30,
+              "end": 40
+            }
+          ],
+          "observation": "Villarejo alude al cierre de una causa relacionada con Rosell. La referencia de prensa identifica la querella y el archivo, distintos del proceso contra Rosell.",
+          "support": "mixta"
+        }
+      ],
+      "study-twp253-rosell-querella-archivo-2023": [
+        {
+          "range": [
+            3314,
+            3322
+          ],
+          "time": "02:26:09",
+          "spans": [
+            {
+              "index": 3317,
+              "start": 14,
+              "end": 39
+            },
+            {
+              "index": 3318,
+              "start": 17,
+              "end": 26
+            },
+            {
+              "index": 3320,
+              "start": 7,
+              "end": 12
+            },
+            {
+              "index": 3320,
+              "start": 30,
+              "end": 40
+            }
+          ],
+          "observation": "Villarejo alude al cierre de una causa relacionada con Rosell. La referencia de prensa identifica la querella y el archivo, distintos del proceso contra Rosell.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo8-2": [
+        {
+          "range": [
+            3333,
+            3346
+          ],
+          "time": "02:26:59",
+          "spans": [
+            {
+              "index": 3334,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 3334,
+              "start": 27,
+              "end": 38
+            },
+            {
+              "index": 3335,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 3345,
+              "start": 20,
+              "end": 26
+            }
+          ],
+          "observation": "El pasaje trata la prisión que recuerda el entrevistado. El resultado absolutorio de ese procedimiento y su confirmación se documentan aparte.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo8-5": [
+        {
+          "range": [
+            3373,
+            3383
+          ],
+          "time": "02:28:44",
+          "spans": [
+            {
+              "index": 3375,
+              "start": 10,
+              "end": 18
+            },
+            {
+              "index": 3375,
+              "start": 31,
+              "end": 39
+            },
+            {
+              "index": 3378,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "index": 3381,
+              "start": 35,
+              "end": 39
+            },
+            {
+              "index": 3382,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "La entrevista atribuye encargos de informes a personas vinculadas al club. La declaración de contraste trata otros encargos y no demuestra la supuesta intervención de la presidencia.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            3462,
+            3470
+          ],
+          "time": "02:32:41",
+          "spans": [
+            {
+              "index": 3465,
+              "start": 5,
+              "end": 13
+            },
+            {
+              "index": 3467,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3467,
+              "start": 23,
+              "end": 31
+            },
+            {
+              "index": 3468,
+              "start": 23,
+              "end": 31
+            }
+          ],
+          "observation": "Al volver sobre los informes, el invitado menciona a un detective cuyo nombre dice no recordar. La referencia judicial aporta contexto sin identificar ambos relatos como un mismo hecho.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo8-6": [
+        {
+          "range": [
+            3557,
+            3574
+          ],
+          "time": "02:36:55",
+          "spans": [
+            {
+              "index": 3557,
+              "start": 16,
+              "end": 31
+            },
+            {
+              "index": 3558,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3558,
+              "start": 21,
+              "end": 31
+            },
+            {
+              "index": 3564,
+              "start": 33,
+              "end": 38
+            },
+            {
+              "index": 3565,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 3567,
+              "start": 7,
+              "end": 13
+            }
+          ],
+          "observation": "El invitado alega irregularidades electorales. La sentencia civil permite contrastar la regla del voto por correo y no demuestra la falsificación que él atribuye.",
+          "support": "mixta"
+        }
+      ],
+      "twp253-tramo8-7": [
+        {
+          "range": [
+            3540,
+            3550
+          ],
+          "time": "02:36:05",
+          "spans": [
+            {
+              "index": 3542,
+              "start": 17,
+              "end": 25
+            },
+            {
+              "index": 3545,
+              "start": 28,
+              "end": 36
+            },
+            {
+              "index": 3546,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 3548,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "El presentador formula la pregunta sobre Negreira y el invitado limita expresamente su conocimiento. Las testificales de la ficha son posteriores.",
+          "support": "mixta"
+        }
       ]
     },
     "ideas": [
@@ -22647,7 +24957,8 @@ const reviews = {
         "disposition": "alta en la fuente",
         "occurrences": 1
       }
-    ]
+    ],
+    "passageAudit": true
   },
   "07": {
     "metadata": {

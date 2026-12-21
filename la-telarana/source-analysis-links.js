@@ -10,7 +10,7 @@ var publicViews={
   3:"/la-telarana/analisis-fuente/?f=03&v=pasajes-f03",
   4:"/la-telarana/analisis-fuente/?f=04&v=pasajes-f04",
   5:"/la-telarana/analisis-fuente/?f=05&v=pasajes-f05",
-  6:"/la-telarana/analisis-fuente/?f=06&v=evidencia-literal",
+  6:"/la-telarana/analisis-fuente/?f=06&v=pasajes-f06",
   7:"/la-telarana/analisis-fuente/?f=07&v=evidencia-literal",
   8:"/la-telarana/analisis-fuente/?f=08&v=evidencia-literal",
   9:"/la-telarana/analisis-fuente/?f=09&v=evidencia-literal",
