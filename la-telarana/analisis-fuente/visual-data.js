@@ -95,7 +95,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
   "96":{
     title:"Ross Douthat entrevista a Peter Thiel",
     lead:"El diálogo cruza estancamiento, salud, inteligencia artificial y poder político. Las flechas muestran qué idea se extrajo y qué entidad contextualiza cada pasaje.",
-    infographic:"/la-telarana/infografias/f96-progreso-ia-poder.png",
+    infographic:"/la-telarana/infografias/f96-resumen-thiel-progreso-ia-y-control.png",
     captionCount:530,
     method:"Transcripción original en inglés, sin corregir. Las declaraciones se mantienen atribuidas; el audio y la revisión editorial integral siguen pendientes.",
     review:"IDEA_TELARANA_F96_REVIEW",
