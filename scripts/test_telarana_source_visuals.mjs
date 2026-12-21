@@ -188,6 +188,7 @@ for(const [code,modules] of Object.entries(newModules)){
    const key=e.id+"#"+(e.reference||1);
    assert(!keys.has(key),id+" referencia repetida "+key);
    keys.add(key);
+   if(Number(code)>=5&&e.locatorTime)assert(Number.isInteger(e.lineCount)&&e.lineCount>=1,key+" sin extensión del pasaje");
    if(!e.support)continue;
    assert(e.observation&&e.url&&(e.range?e.spans?.length:e.locatorTime),key);
    if(code!=="05"){
@@ -334,7 +335,8 @@ for(const [code,review] of Object.entries(additions)){
  }
  for(const [id,pins] of Object.entries(review.passages)){
   for(const pin of pins){
-   const locator=code==="05"?"Líneas "+(pin.range[0]+1)+"–"+pin.range[1]+" de la copia privada":pin.time;
+   const first=pin.range[0]+1,last=pin.range[1];
+   const locator=code==="05"?(first===last&&review.passageAudit?"Línea "+first:"Líneas "+first+"–"+last)+" de la copia privada":pin.time;
    assert(map.entries.some(e=>e.id===id&&e.observation===pin.observation&&(e.range?String(e.range)===String(pin.range):e.locatorTime?.startsWith(locator))),source+" pasaje perdido "+id);
   }
  }

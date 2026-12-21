@@ -103,7 +103,7 @@ async function readEvidenceJSON(url){
 }
 async function renderPublishedEvidence(transcript){
  const embedded=document.getElementById("private-published-analysis");
- const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-f04`);
+ const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-f05`);
  const expected=map.counts;
  const categories=["entidad","relacion","idea","acontecimiento"];
  const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
@@ -127,6 +127,15 @@ async function renderPublishedEvidence(transcript){
  document.body.style.setProperty("--f01-gutter",`${Math.max(78,48+lanes*9)}px`);
  const total=Object.values(expected).reduce((a,b)=>a+b,0);
  const hasText=transcript.captions.length>0;
+ // The public companion retains the locators and links between passages,
+ // but never reads the text or the marked words from the private copy.
+ if(!hasText&&map.passageAudit){
+  for(const item of map.entries){
+   if(!item.lineCount||!item.locatorTime)continue;
+   if(!related.has(item.id))related.set(item.id,[]);
+   related.get(item.id).push({item,time:item.locatorTime});
+  }
+ }
  document.getElementById("source-lead").textContent=hasText?`${source.documentary?"Copia documental privada":"Subtítulos completos"} y ${total} elementos del análisis publicado.`:`${total} elementos del análisis publicado, con localizadores, fuentes y contrastes.`;
  document.getElementById("method").textContent=hasText?`${source.method||"Subtítulos automáticos. Audio pendiente de cotejo."} La flecha marca una línea y la llave abarca un pasaje. Turquesa para entidades, violeta para ideas y ámbar para relaciones.`:
   source.referencesOnly?"La vista pública reúne las extracciones y enlaza al momento correspondiente del vídeo. El texto íntegro con las marcas se conserva en Drive institucional.":source.method;
@@ -268,18 +277,18 @@ async function renderPublishedEvidence(transcript){
  function makeCard(item,reference){
   const card=inventoryCard(item,reference);
   allCards.push(card);
-  if(!reference)return card;
   const siblings=related.get(item.id);
   if(siblings?.length>1){
    const links=node("div","inventory-other-passages");
    for(const ref of siblings){
-    if(ref===reference)continue;
+    if(ref.item===item)continue;
     const link=node("a","inventory-field","Ver también · "+ref.time);
     link.href="#"+evidenceCardId(ref.item);
     links.append(link);
    }
    card.querySelector(".inventory-detail").append(links);
   }
+  if(!reference)return card;
   card.addEventListener("toggle",()=>{
    if(card.open){
     if(focused&&focused!==reference)focused.card.open=false;
@@ -470,7 +479,7 @@ function inventoryCard(item,reference){
  if(item.reference>1)summary.append(node("small",""," · ref. "+item.reference));
  const provenance={revisado:"Pasaje revisado",mencion:"Mención literal",temporal:`Localizador editorial · ${item.locatorTime}`,tramo:"Pasaje del análisis",ficha:"Identificación editorial",archivo:item.locatorTime||"Localizador documental","pasaje-privado":item.locatorTime,pendiente:"Pasaje por delimitar",externo:"Referencia externa",documental:"Referencia de la cronología"}[item.mode];
  if(provenance){
-  const lineCount=item.range?item.range[1]-item.range[0]:0;
+  const lineCount=item.range?item.range[1]-item.range[0]:item.lineCount||0;
   const support={contexto:"Mención contextual",literal:"Mención literal",testimonio:"Testimonio",mixta:"Texto y documentación",episodio:"Intervención en el episodio"};
   const parts=[support[item.support]||provenance];
   if(reference)parts.push(reference.time);
@@ -479,7 +488,7 @@ function inventoryCard(item,reference){
   if(item.documentEvidence&&item.support!=="mixta")parts.push("Contraste externo");
   summary.append(node("small","inventory-provenance",parts.join(" · ")));
  }
- if(reference&&item.observation)summary.append(node("span","inventory-observation",item.observation));
+ if((reference||item.support)&&item.observation)summary.append(node("span","inventory-observation",item.observation));
  for(const edge of item.conceptLinks||[]){
   summary.append(node("span","inventory-observation","Vínculo conceptual · "+edge.from+" → "+edge.to));
  }
