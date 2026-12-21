@@ -32,6 +32,18 @@ function renderEntities(source){
   cell.appendChild(el("span","sources-unknown","Sin entidades registradas"));
   return cell;
  }
+ if(source.catalogChapter&&source.chapterEntities?.length){
+  var chapter=new Set(source.chapterEntities),list=el("div");
+  global.IdeaLabSourceFilters.chapterSwitch(cell,source.catalogChapter,chapter.size,function(only){
+   list.replaceChildren();
+   fillEntities(list,source,only?names.filter(name=>chapter.has(name)):names,true);
+  });
+  cell.appendChild(list);
+  fillEntities(list,source,names,false);
+ }else fillEntities(cell,source,names,false);
+ return cell;
+}
+function fillEntities(cell,source,names,expanded){
  var preview=el("ul","sources-entity-list"),limit=3;
  names.slice(0,limit).forEach(function(name){preview.appendChild(el("li",null,name))});
  cell.appendChild(preview);
@@ -44,7 +56,7 @@ function renderEntities(source){
    var action=details.open?"Ocultar entidades de ":"Ver "+more+" "+(more===1?"entidad más de ":"entidades más de ");
    summary.setAttribute("aria-label",action+sourceId);
   }
-  details.open=false;
+  details.open=expanded;
   labelDisclosure();
   details.addEventListener("toggle",labelDisclosure);
   var remaining=el("ul","sources-entity-list");
@@ -53,7 +65,6 @@ function renderEntities(source){
   details.appendChild(remaining);
   cell.appendChild(details);
  }
- return cell;
 }
 function mount(opts){
  var engine=opts.engine,details=opts.details,body=opts.body,search=opts.search,type=opts.type,

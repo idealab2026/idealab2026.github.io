@@ -10,6 +10,14 @@ function infographicPath(order){
  var prefix="/la-telarana/infografias/f"+code+"-";
  return typeof path==="string"&&path.startsWith(prefix)&&/^[a-z0-9-]+\.(?:png|webp|jpg|svg)$/.test(path.slice(prefix.length))?path:null;
 }
+function chapterSwitch(cell,number,count,onChange){
+ var label=document.createElement("label"),box=document.createElement("input"),title=document.createElement("span");
+ label.className="sources-chapter-filter";
+ box.type="checkbox";box.autocomplete="off";box.checked=false;
+ title.textContent="Solo capítulo "+number+" ("+count+")";
+ label.appendChild(box);label.appendChild(title);cell.appendChild(label);
+ box.addEventListener("change",function(){onChange(box.checked)});
+}
 function infographicCell(order){
  var cell=document.createElement("td"),path=infographicPath(order);
  if(path){
@@ -182,16 +190,21 @@ function createTracker(sourceCatalog,bibliography){
    var progress=s.book?s.progress:scoreProgress(s.progressV2,{nodes:canonical?canonical.nodes.size:0,edges:canonical?canonical.edges.size:0,claims:canonical?canonical.claims.size:0,references:canonical?canonical.references.size:0});
    var meta=sourceMeta.get(s.id)||{creator:null,participants:[]};
    var people=Array.from(new Set(s.participants.concat(meta.participants)));
-   var entities=new Set();
+   var entities=new Set(),chapterEntities=new Set();
+   var bookMentions=s.catalogChapter?new Map(s.entities.map(item=>[norm(item.name),item])):null;
    if(canonical)canonical.nodes.forEach(function(id){
     var node=graphNodes.get(id);
     if(!node||!node.name)return;
-    if(entityType(node)==="Fuente"&&sameOriginal(node.source,s.sourceUrl))return;
+    var mention=bookMentions&&bookMentions.get(norm(node.name));
+    // Una obra citada puede compartir la URL de la ficha del libro que la menciona.
+    if(!mention&&entityType(node)==="Fuente"&&sameOriginal(node.source,s.sourceUrl))return;
+    if(mention?.chapterReferences?.some(ref=>ref.chapter===s.catalogChapter))chapterEntities.add(node.name);
     entities.add(node.name);
    });
    return {id:s.id,order:s.order,book:s.book,title:s.title,duplicateOf:s.duplicateOf,nodes:count,edges:relations,
     available:count>0||relations>0,extra:false,percent:s.percent,progress:progress,editorialScore:progress?progress.score:s.percent,percentInherited:s.percentInherited,
     sourceUrl:s.sourceUrl,type:s.type,creator:s.creator||meta.creator||null,participants:people,
+    catalogChapter:s.catalogChapter,chapterEntities:Array.from(chapterEntities),
     entities:Array.from(entities).sort(function(a,b){return a.localeCompare(b,"es")})};
   });
   membership.forEach(function(p,id){
@@ -393,5 +406,5 @@ function filterBySelection(nodes,edges,selection){
  return{nodes,edges};
 }
 
-global.IdeaLabSourceFilters={infographicPath:infographicPath,infographicCell:infographicCell,scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,entityTypes:ENTITY_TYPES,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
+global.IdeaLabSourceFilters={chapterSwitch:chapterSwitch,infographicPath:infographicPath,infographicCell:infographicCell,scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,entityTypes:ENTITY_TYPES,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
 })(window);
