@@ -103,6 +103,7 @@ function mount(opts){
      var p=s.progress,b=p.parts;
      if(webText)coverage.appendChild(el("small",null,p.closed?"Web archivada · revisión editorial cerrada":"Web archivada · contraste pendiente"));
      else if(pdfText)coverage.appendChild(el("small",null,p.closed?"PDF archivado · revisión editorial cerrada":"PDF archivado · revisión editorial pendiente"));
+     else if(s.type==="Podcast / entrevista"&&s.percent===0&&p.textCoverage===null&&!p.originalUnavailable)coverage.appendChild(el("small",null,"Pendiente de transcripción"));
      else if(p.textBasis==="caption_segments"&&p.strictAudit&&!p.strictAudit.complete)coverage.appendChild(el("small",null,"El porcentaje mide la lectura del texto. La revisión de las extracciones sigue abierta."));
      else coverage.appendChild(el("small",null,p.originalUnavailable?"Original no localizado":"Texto: "+(p.textCoverage===null?"sin medir":p.textCoverage+" %"+(p.textBasis==="caption_segments"?" de segmentos":""))+(p.closed?" · cierre editorial":"")));
      if(p.strictAudit)coverage.appendChild(el("small",null,p.strictAudit.reviewedSegments+"/"+p.strictAudit.totalSegments+" segmentos · "+(p.strictAudit.complete?"cierre integral":p.strictAudit.reviewedSegments===p.strictAudit.totalSegments?"texto completo · audio/QA pendientes":"auditoría secuencial en curso")));

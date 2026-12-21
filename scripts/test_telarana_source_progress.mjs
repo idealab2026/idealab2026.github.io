@@ -1,4 +1,4 @@
-/* Registro editorial interno: inventario 88, controles dinámicos y privacidad. */
+/* Registro editorial interno: inventario, controles dinámicos y privacidad. */
 import assert from "node:assert/strict";
 import fs from "node:fs";
 const feed=JSON.parse(fs.readFileSync("la-telarana/progreso-fuentes.json","utf8"));
@@ -9,9 +9,29 @@ const rows=feed.sourceCatalog.entries;
 const next=rows.find(e=>e.order===feed.nextSource?.order);
 assert(next && next.videoId===feed.nextSource.videoId,"La siguiente fuente no corresponde al catálogo");
 assert.equal(feed.originalCatalogTotal,33);
-assert.equal(feed.total,88);
+assert.equal(feed.total,94);
 assert.equal(rows.length,feed.total);
-assert.deepEqual(rows.filter(e=>e.order>=95).map(e=>[e.order,e.videoId]),[[95,"TEfTVozgiNs"],[96,"vV7YgnPUxcU"],[97,"ZNk047sMs04"]]);
+const recentVideoIds=["TEfTVozgiNs","vV7YgnPUxcU","ZNk047sMs04","pJ9MGbOUY4M","g-6OuKIq36Q","GvoE0215Lr4","B7yl7fEHeKM","PsRqc0LqGXY","bcXWez_dYMc"];
+const timestamps=new Map([[100,"4359s"],[103,"1662s"]]);
+const publicCatalog=JSON.parse(fs.readFileSync("la-telarana/source-catalog-public.js","utf8").split("window.IDEA_TELARANA_PUBLIC_SOURCES = ")[1].trim().slice(0,-1));
+for(const [i,videoId] of recentVideoIds.entries()){
+ const order=95+i;
+ const source=rows.find(r=>r.order===order);
+ assert.equal(source.videoId,videoId);
+ const matching=publicCatalog.filter(s=>s.sourceUrl&&new URL(s.sourceUrl).searchParams.get("v")===videoId);
+ assert.deepEqual(matching.map(s=>s.order),[order],"El minuto del enlace no crea otro vídeo");
+ assert.equal(matching[0].sourceUrl,source.sourceUrl);
+ if(timestamps.has(order))assert.equal(new URL(source.sourceUrl).searchParams.get("t"),timestamps.get(order));
+ if(order<98||source.tracking.transcriptContentImported)continue;
+ const pending=feed.pendingSources.find(s=>s.order===order);
+ const task=feed.analysisProgress.manualTranscriptionQueue.find(q=>q.sourceOrder===order);
+ assert(pending?.videoId===videoId&&!pending.rawTranscriptAvailable&&!pending.transcriptDocHasFullText);
+ assert(task?.videoId===videoId&&task.state==="awaiting_manual_transcription"&&task.plannedWeekStart==="2026-12-28");
+ assert(!source.tracking.initiated&&!source.tracking.inReview&&!source.tracking.driveReadbackVerified);
+ assert.equal(source.analysisCoverage.percent,0);
+ assert.equal(matching[0].progressV2.textCoverage,null);
+ assert.equal(matching[0].percent,0);
+}
 const f92=rows.find(e=>e.order===92),review92=feed.inReview.find(e=>e.order===92);
 assert(f92&&review92&&f92.videoId==='gfoj5hBq-Rs'&&f92.tracking.docTranscriptionCreated&&f92.tracking.transcriptContentImported);
 assert(f92.tracking.docTranscriptionUrl===null&&f92.tracking.timecodedTranscriptSegments===638&&!f92.tracking.timecodedTranscriptAudioVerified);
@@ -78,7 +98,7 @@ assert.equal(feed.counts.notStarted,feed.total-reviewed.size-inReview.size);
 assert.equal(feed.counts.pending,feed.total-reviewed.size);
 assert.equal(feed.counts.missingOriginalUrl,rows.filter(e=>!e.originalUrl).length);
 assert.equal(feed.counts.duplicateEntries,rows.filter(e=>e.duplicateOf!==null).length);
-assert.equal(feed.counts.uniqueSources,85);
+assert.equal(feed.counts.uniqueSources,feed.total-feed.counts.duplicateEntries);
 assert.equal(feed.inventory.notebooks.length,8);
 assert.equal(feed.inventory.notebooks.reduce((n,x)=>n+x.count,0),67);
 assert.equal(feed.inventory.recoveredOriginalEntries,33);
@@ -216,7 +236,7 @@ for(const i of [8,26,27,28,29,30,31,75]){
 assert(inReview.has(31)&&page.includes('fuente-31-revision-inicial.js')&&
  workflow.includes('cp la-telarana/fuente-31-revision-inicial.js dist/'),
  "F31 debe figurar abierta y distribuida en Pages");
-console.log("OK: 88 fuentes, "+reviewed.size+" revisadas, "+inReview.size+" en revisión; seguimiento sin enlaces privados");
+console.log("OK: "+feed.total+" fuentes, "+reviewed.size+" revisadas, "+inReview.size+" en revisión; seguimiento sin enlaces privados");
 
 const f94=rows.find(e=>e.order===94);
 assert(f94&&f94.videoId==='yIUOejRifIQ'&&f94.analysisCoverage.percent===100&&f94.tracking.transcriptContentImported&&!f94.reviewComplete);
