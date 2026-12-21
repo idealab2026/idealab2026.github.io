@@ -4,7 +4,7 @@
   "channelId": "UC_Z6Sw20aaDQYg49671pzzg",
   "channelUrl": "https://www.youtube.com/channel/UC_Z6Sw20aaDQYg49671pzzg",
   "source": "YouTube public playlists; supplemented by initially verified vidIQ catalog",
-  "lastSynced": "2026-12-15",
+  "lastSynced": "2026-12-21",
   "books": [
     {
       "slug": "conde-montecristo",
@@ -1639,7 +1639,7 @@
       "title": "España tiene solución",
       "author": "Iván Espinosa de los Monteros",
       "topic": "Ensayo · sociedad",
-      "playlist": "",
+      "playlist": "https://www.youtube.com/playlist?list=PLJlSbG96gCR0",
       "chapters": [
         {
           "id": "q5bQrqF08Ro",
@@ -1667,6 +1667,15 @@
           "date": "2026-10-09T17:03:25Z",
           "duration": "PT10M33S",
           "url": "https://www.youtube.com/watch?v=V2dHYG3YhDA"
+        },
+        {
+          "id": "rhNsuZzm_Fg",
+          "number": 4,
+          "title": "España tiene solución — Capítulo 4: España desde la Transición",
+          "description": "📚 La Biblioteca de Montecristo es un proyecto de IDEA LAB.\nExplora la estantería y sus infografías → https://idealab2026.github.io/biblioteca-montecristo/\nDescubre más proyectos de IDEA LAB → https://idealab2026.github.io/\n\nCapítulo 4 de España tiene solución, de Iván Espinosa de los Monteros. El resumen recorre los acuerdos de la Transición, el conflicto en Cataluña, los indultos de 2021 y la ley de amnistía de 2024. También aborda la memoria de las víctimas de ETA y las propuestas del autor sobre cohesión e instituciones.\n\nFicha del capítulo e infografía → https://idealab2026.github.io/biblioteca-montecristo/?libro=espana-solucion&video=rhNsuZzm_Fg\nLista de reproducción del libro → https://www.youtube.com/playlist?list=PLJlSbG96gCR0\nCapítulo anterior → https://www.youtube.com/watch?v=V2dHYG3YhDA\n\nFuente · Iván Espinosa de los Monteros, España tiene solución, Almuzara, pp. 83–119.\nVídeo-resumen generado con NotebookLM y revisado para La Biblioteca de Montecristo.\n\n#EspañaTieneSolución #TransiciónEspañola #HistoriaDeEspaña #BibliotecaDeMontecristo",
+          "date": "2026-12-21T15:44:58Z",
+          "duration": "PT6M54S",
+          "url": "https://www.youtube.com/watch?v=rhNsuZzm_Fg"
         }
       ],
       "amazonUrl": "https://www.amazon.es/s?i=stripbooks&k=Espa%C3%B1a%20tiene%20soluci%C3%B3n%20Iv%C3%A1n%20Espinosa%20de%20los%20Monteros"
