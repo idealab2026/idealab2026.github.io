@@ -843,6 +843,1175 @@ const reviews = {
         "occurrences": 2
       }
     ]
+  },
+  "03": {
+    "metadata": {
+      "id": "vaquero-145-joaquin-abad-2026-09-10",
+      "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+      "url": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+      "publishedAt": "2026-09-10"
+    },
+    "nodes": [
+      {
+        "id": "on-felipe-gonzalez",
+        "name": "Felipe González",
+        "kind": "Persona",
+        "subtitle": "Persona · F03",
+        "note": "Felipe González sirve de referencia temporal para situar una conversación sobre la presidencia de las Cortes.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "vf150-alicia-sanz",
+        "name": "Alicia Sanz",
+        "kind": "Persona",
+        "subtitle": "Persona · F03",
+        "note": "Alicia Sanz se presenta en el espacio de publicidad de la entrevista.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "vf150-fernando-grande-marlaska",
+        "name": "Fernando Grande-Marlaska",
+        "kind": "Persona",
+        "subtitle": "Persona · F03",
+        "note": "Grande-Marlaska figura en dos enumeraciones de los interlocutores. La inclusión en una lista carece por sí sola de valor probatorio sobre vínculos personales.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-robles",
+        "name": "Margarita Robles",
+        "kind": "Persona",
+        "subtitle": "Persona · F03",
+        "note": "El interlocutor expresa dudas al mencionar a Margarita Robles. El pasaje solo permite registrar que la nombra.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f73-luis-planas",
+        "name": "Luis Planas",
+        "kind": "Persona",
+        "subtitle": "Persona · F03",
+        "note": "Se nombra a Planas en una enumeración de políticos a propósito de Marruecos. La valoración es de los participantes.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f78-irene-montero",
+        "name": "Irene Montero",
+        "kind": "Persona",
+        "subtitle": "Persona · F03",
+        "note": "Se menciona a Irene Montero en una conversación sobre el espacio electoral de Podemos y el PSOE.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f78-alfonso-guerra",
+        "name": "Alfonso Guerra",
+        "kind": "Persona",
+        "subtitle": "Persona · F03",
+        "note": "El invitado atribuye una reacción a Alfonso Guerra al contar su versión del congreso socialista. El entrevistador pide que se aclare ese motivo.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f79-oscar-puente",
+        "name": "Óscar Puente",
+        "kind": "Persona",
+        "subtitle": "Persona · F03",
+        "note": "Se cita a Óscar Puente al interpretar unas palabras públicas sobre la sucesión. La existencia de un pacto previo es una conjetura.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f03-rev-gonzalez",
+        "a": "rv145-episodio",
+        "b": "on-felipe-gonzalez",
+        "type": "Mención en el episodio",
+        "note": "Felipe González sirve de referencia temporal para situar una conversación sobre la presidencia de las Cortes.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f03-rev-marlaska",
+        "a": "rv145-episodio",
+        "b": "vf150-fernando-grande-marlaska",
+        "type": "Mención en el episodio",
+        "note": "Grande-Marlaska figura en dos enumeraciones de los interlocutores. La inclusión en una lista carece por sí sola de valor probatorio sobre vínculos personales.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f03-rev-robles",
+        "a": "rv145-episodio",
+        "b": "cv26-robles",
+        "type": "Mención en el episodio",
+        "note": "El interlocutor expresa dudas al mencionar a Margarita Robles. El pasaje solo permite registrar que la nombra.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f03-rev-planas",
+        "a": "rv145-episodio",
+        "b": "f73-luis-planas",
+        "type": "Mención en el episodio",
+        "note": "Se nombra a Planas en una enumeración de políticos a propósito de Marruecos. La valoración es de los participantes.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f03-rev-montero",
+        "a": "rv145-episodio",
+        "b": "f78-irene-montero",
+        "type": "Mención en el episodio",
+        "note": "Se menciona a Irene Montero en una conversación sobre el espacio electoral de Podemos y el PSOE.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f03-rev-comunicacion",
+        "a": "vf150-alicia-sanz",
+        "b": "rv145-roberto-vaquero",
+        "type": "Trabajo de comunicación descrito en publicidad",
+        "note": "En el anuncio, Sanz indica que ha gestionado canales y campañas de Roberto Vaquero.",
+        "confidence": "documentado",
+        "claimStatus": "autopresentacion_publicitaria"
+      },
+      {
+        "id": "f03-rev-congreso",
+        "a": "f78-alfonso-guerra",
+        "b": "rv145-congreso-psoe-2000",
+        "type": "Reacción atribuida en un relato del congreso",
+        "note": "El invitado atribuye una reacción a Guerra. La versión del entrevistado carece aquí de confirmación independiente.",
+        "confidence": "documentado",
+        "claimStatus": "relato_del_invitado"
+      },
+      {
+        "id": "f03-rev-oratoria",
+        "a": "f78-alfonso-guerra",
+        "b": "f79-oscar-puente",
+        "type": "Comparación de estilos oratorios",
+        "note": "Los participantes contrastan la oratoria de los dos políticos. La valoración expresa una preferencia personal.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "on-felipe-gonzalez": [
+        {
+          "range": [
+            79,
+            80
+          ],
+          "time": "00:02:18",
+          "spans": [
+            {
+              "index": 79,
+              "start": 23,
+              "end": 38
+            }
+          ],
+          "observation": "Felipe González sirve de referencia temporal para situar una conversación sobre la presidencia de las Cortes."
+        },
+        {
+          "range": [
+            80,
+            81
+          ],
+          "time": "00:02:21",
+          "spans": [
+            {
+              "index": 80,
+              "start": 24,
+              "end": 39
+            }
+          ],
+          "observation": "Felipe González sirve de referencia temporal para situar una conversación sobre la presidencia de las Cortes."
+        },
+        {
+          "range": [
+            513,
+            515
+          ],
+          "time": "00:15:44",
+          "spans": [
+            {
+              "index": 513,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 514,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Los interlocutores incluyen a González en una enumeración sobre Marruecos. Es una valoración de los participantes."
+        }
+      ],
+      "vf150-alicia-sanz": [
+        {
+          "range": [
+            2054,
+            2055
+          ],
+          "time": "00:59:14",
+          "spans": [
+            {
+              "index": 2054,
+              "start": 23,
+              "end": 34
+            }
+          ],
+          "observation": "Alicia Sanz se presenta en el espacio de publicidad de la entrevista."
+        },
+        {
+          "range": [
+            2064,
+            2065
+          ],
+          "time": "00:59:35",
+          "spans": [
+            {
+              "index": 2064,
+              "start": 10,
+              "end": 21
+            }
+          ],
+          "observation": "La segunda aparición corresponde al nombre de su agencia de comunicación."
+        }
+      ],
+      "vf150-fernando-grande-marlaska": [
+        {
+          "range": [
+            512,
+            514
+          ],
+          "time": "00:15:42",
+          "spans": [
+            {
+              "index": 512,
+              "start": 29,
+              "end": 37
+            },
+            {
+              "index": 513,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "Grande-Marlaska figura en dos enumeraciones de los interlocutores. La inclusión en una lista carece por sí sola de valor probatorio sobre vínculos personales."
+        },
+        {
+          "range": [
+            522,
+            524
+          ],
+          "time": "00:15:59",
+          "spans": [
+            {
+              "index": 522,
+              "start": 27,
+              "end": 35
+            },
+            {
+              "index": 523,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "Grande-Marlaska figura en dos enumeraciones de los interlocutores. La inclusión en una lista carece por sí sola de valor probatorio sobre vínculos personales."
+        }
+      ],
+      "cv26-robles": [
+        {
+          "range": [
+            672,
+            673
+          ],
+          "time": "00:20:22",
+          "spans": [
+            {
+              "index": 672,
+              "start": 22,
+              "end": 38
+            }
+          ],
+          "observation": "El interlocutor expresa dudas al mencionar a Margarita Robles. El pasaje solo permite registrar que la nombra."
+        }
+      ],
+      "f73-luis-planas": [
+        {
+          "range": [
+            509,
+            510
+          ],
+          "time": "00:15:37",
+          "spans": [
+            {
+              "index": 509,
+              "start": 20,
+              "end": 31
+            }
+          ],
+          "observation": "Se nombra a Planas en una enumeración de políticos a propósito de Marruecos. La valoración es de los participantes."
+        }
+      ],
+      "f78-irene-montero": [
+        {
+          "range": [
+            1065,
+            1066
+          ],
+          "time": "00:30:43",
+          "spans": [
+            {
+              "index": 1065,
+              "start": 15,
+              "end": 28
+            }
+          ],
+          "observation": "Se menciona a Irene Montero en una conversación sobre el espacio electoral de Podemos y el PSOE."
+        }
+      ],
+      "f78-alfonso-guerra": [
+        {
+          "range": [
+            1674,
+            1675
+          ],
+          "time": "00:48:46",
+          "spans": [
+            {
+              "index": 1674,
+              "start": 9,
+              "end": 23
+            }
+          ],
+          "observation": "El invitado atribuye una reacción a Alfonso Guerra al contar su versión del congreso socialista. El entrevistador pide que se aclare ese motivo."
+        },
+        {
+          "range": [
+            1684,
+            1685
+          ],
+          "time": "00:49:01",
+          "spans": [
+            {
+              "index": 1684,
+              "start": 15,
+              "end": 29
+            }
+          ],
+          "observation": "El invitado atribuye una reacción a Alfonso Guerra al contar su versión del congreso socialista. El entrevistador pide que se aclare ese motivo."
+        },
+        {
+          "range": [
+            1866,
+            1872
+          ],
+          "time": "00:54:06",
+          "spans": [
+            {
+              "index": 1866,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1870,
+              "start": 19,
+              "end": 27
+            }
+          ],
+          "observation": "El apellido de Guerra reaparece al valorar su forma de hablar en público."
+        }
+      ],
+      "f79-oscar-puente": [
+        {
+          "range": [
+            712,
+            713
+          ],
+          "time": "00:21:25",
+          "spans": [
+            {
+              "index": 712,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Se cita a Óscar Puente al interpretar unas palabras públicas sobre la sucesión. La existencia de un pacto previo es una conjetura."
+        },
+        {
+          "range": [
+            716,
+            717
+          ],
+          "time": "00:21:32",
+          "spans": [
+            {
+              "index": 716,
+              "start": 3,
+              "end": 15
+            }
+          ],
+          "observation": "Se cita a Óscar Puente al interpretar unas palabras públicas sobre la sucesión. La existencia de un pacto previo es una conjetura."
+        },
+        {
+          "range": [
+            1872,
+            1873
+          ],
+          "time": "00:54:16",
+          "spans": [
+            {
+              "index": 1872,
+              "start": 20,
+              "end": 32
+            }
+          ],
+          "observation": "Puente sirve de término de comparación en la valoración de la oratoria de Guerra."
+        }
+      ],
+      "f03-rev-gonzalez": [
+        {
+          "range": [
+            79,
+            80
+          ],
+          "time": "00:02:18",
+          "spans": [
+            {
+              "index": 79,
+              "start": 23,
+              "end": 38
+            }
+          ],
+          "observation": "Felipe González sirve de referencia temporal para situar una conversación sobre la presidencia de las Cortes."
+        },
+        {
+          "range": [
+            80,
+            81
+          ],
+          "time": "00:02:21",
+          "spans": [
+            {
+              "index": 80,
+              "start": 24,
+              "end": 39
+            }
+          ],
+          "observation": "Felipe González sirve de referencia temporal para situar una conversación sobre la presidencia de las Cortes."
+        },
+        {
+          "range": [
+            513,
+            515
+          ],
+          "time": "00:15:44",
+          "spans": [
+            {
+              "index": 513,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 514,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Los interlocutores incluyen a González en una enumeración sobre Marruecos. Es una valoración de los participantes."
+        }
+      ],
+      "f03-rev-marlaska": [
+        {
+          "range": [
+            512,
+            514
+          ],
+          "time": "00:15:42",
+          "spans": [
+            {
+              "index": 512,
+              "start": 29,
+              "end": 37
+            },
+            {
+              "index": 513,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "Grande-Marlaska figura en dos enumeraciones de los interlocutores. La inclusión en una lista carece por sí sola de valor probatorio sobre vínculos personales."
+        },
+        {
+          "range": [
+            522,
+            524
+          ],
+          "time": "00:15:59",
+          "spans": [
+            {
+              "index": 522,
+              "start": 27,
+              "end": 35
+            },
+            {
+              "index": 523,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "Grande-Marlaska figura en dos enumeraciones de los interlocutores. La inclusión en una lista carece por sí sola de valor probatorio sobre vínculos personales."
+        }
+      ],
+      "f03-rev-robles": [
+        {
+          "range": [
+            672,
+            673
+          ],
+          "time": "00:20:22",
+          "spans": [
+            {
+              "index": 672,
+              "start": 22,
+              "end": 38
+            }
+          ],
+          "observation": "El interlocutor expresa dudas al mencionar a Margarita Robles. El pasaje solo permite registrar que la nombra."
+        }
+      ],
+      "f03-rev-planas": [
+        {
+          "range": [
+            509,
+            510
+          ],
+          "time": "00:15:37",
+          "spans": [
+            {
+              "index": 509,
+              "start": 20,
+              "end": 31
+            }
+          ],
+          "observation": "Se nombra a Planas en una enumeración de políticos a propósito de Marruecos. La valoración es de los participantes."
+        }
+      ],
+      "f03-rev-montero": [
+        {
+          "range": [
+            1065,
+            1066
+          ],
+          "time": "00:30:43",
+          "spans": [
+            {
+              "index": 1065,
+              "start": 15,
+              "end": 28
+            }
+          ],
+          "observation": "Se menciona a Irene Montero en una conversación sobre el espacio electoral de Podemos y el PSOE."
+        }
+      ],
+      "f03-rev-comunicacion": [
+        {
+          "range": [
+            2053,
+            2066
+          ],
+          "time": "00:59:13",
+          "spans": [
+            {
+              "index": 2054,
+              "start": 23,
+              "end": 34
+            },
+            {
+              "index": 2056,
+              "start": 15,
+              "end": 27
+            },
+            {
+              "index": 2057,
+              "start": 13,
+              "end": 28
+            },
+            {
+              "index": 2064,
+              "start": 10,
+              "end": 28
+            }
+          ],
+          "observation": "Sanz distingue su trabajo para el presentador del lanzamiento de su agencia. Interviene en el anuncio."
+        }
+      ],
+      "f03-rev-congreso": [
+        {
+          "range": [
+            1664,
+            1679
+          ],
+          "time": "00:48:23",
+          "spans": [
+            {
+              "index": 1665,
+              "start": 25,
+              "end": 33
+            },
+            {
+              "index": 1666,
+              "start": 16,
+              "end": 25
+            },
+            {
+              "index": 1674,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 1677,
+              "start": 13,
+              "end": 21
+            }
+          ],
+          "observation": "El invitado identifica a los contendientes del congreso y propone un motivo para el resultado. La documentación acredita la elección, mientras que los motivos se atribuyen al invitado."
+        }
+      ],
+      "study-f03-congreso-psoe-2000": [
+        {
+          "range": [
+            1664,
+            1679
+          ],
+          "time": "00:48:23",
+          "spans": [
+            {
+              "index": 1665,
+              "start": 25,
+              "end": 33
+            },
+            {
+              "index": 1666,
+              "start": 16,
+              "end": 25
+            },
+            {
+              "index": 1674,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 1677,
+              "start": 13,
+              "end": 21
+            }
+          ],
+          "observation": "El invitado identifica a los contendientes del congreso y propone un motivo para el resultado. La documentación acredita la elección, mientras que los motivos se atribuyen al invitado."
+        }
+      ],
+      "rv145-congreso-psoe-2000": [
+        {
+          "range": [
+            1664,
+            1679
+          ],
+          "time": "00:48:23",
+          "spans": [
+            {
+              "index": 1665,
+              "start": 25,
+              "end": 33
+            },
+            {
+              "index": 1666,
+              "start": 16,
+              "end": 25
+            },
+            {
+              "index": 1674,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 1677,
+              "start": 13,
+              "end": 21
+            }
+          ],
+          "observation": "El invitado identifica a los contendientes del congreso y propone un motivo para el resultado. La documentación acredita la elección, mientras que los motivos se atribuyen al invitado."
+        }
+      ],
+      "f03-rev-oratoria": [
+        {
+          "range": [
+            1866,
+            1875
+          ],
+          "time": "00:54:06",
+          "spans": [
+            {
+              "index": 1866,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1870,
+              "start": 19,
+              "end": 27
+            },
+            {
+              "index": 1872,
+              "start": 20,
+              "end": 32
+            }
+          ],
+          "observation": "Se compara cómo hablan dos políticos. La comparación se limita al estilo al hablar."
+        }
+      ],
+      "study-f03-incendio-cronica-1985": [
+        {
+          "range": [
+            2493,
+            2501
+          ],
+          "time": "01:11:09",
+          "spans": [
+            {
+              "index": 2494,
+              "start": 27,
+              "end": 37
+            },
+            {
+              "index": 2495,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2499,
+              "start": 9,
+              "end": 14
+            }
+          ],
+          "observation": "Abad cuenta el incendio y la reparación. El nombre del periódico y la fecha se completan con la referencia documental."
+        }
+      ],
+      "rv145-incendio-cronica": [
+        {
+          "range": [
+            2493,
+            2501
+          ],
+          "time": "01:11:09",
+          "spans": [
+            {
+              "index": 2494,
+              "start": 27,
+              "end": 37
+            },
+            {
+              "index": 2495,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2499,
+              "start": 9,
+              "end": 14
+            }
+          ],
+          "observation": "Abad cuenta el incendio y la reparación. El nombre del periódico y la fecha se completan con la referencia documental."
+        }
+      ],
+      "rv145-tramo8-edge-9": [
+        {
+          "range": [
+            2493,
+            2501
+          ],
+          "time": "01:11:09",
+          "spans": [
+            {
+              "index": 2494,
+              "start": 27,
+              "end": 37
+            },
+            {
+              "index": 2495,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2499,
+              "start": 9,
+              "end": 14
+            }
+          ],
+          "observation": "Abad cuenta el incendio y la reparación. El nombre del periódico y la fecha se completan con la referencia documental."
+        }
+      ],
+      "study-f03-mocion-2023": [
+        {
+          "range": [
+            1772,
+            1776
+          ],
+          "time": "00:51:34",
+          "spans": [
+            {
+              "index": 1773,
+              "start": 17,
+              "end": 34
+            },
+            {
+              "index": 1774,
+              "start": 3,
+              "end": 10
+            }
+          ],
+          "observation": "Los participantes identifican la moción por el candidato. El resultado y la fecha corresponden a la crónica parlamentaria."
+        }
+      ],
+      "rv145-mocion-2023": [
+        {
+          "range": [
+            1772,
+            1776
+          ],
+          "time": "00:51:34",
+          "spans": [
+            {
+              "index": 1773,
+              "start": 17,
+              "end": 34
+            },
+            {
+              "index": 1774,
+              "start": 3,
+              "end": 10
+            }
+          ],
+          "observation": "Los participantes identifican la moción por el candidato. El resultado y la fecha corresponden a la crónica parlamentaria."
+        }
+      ],
+      "rv145-tramo6-edge-1": [
+        {
+          "range": [
+            1772,
+            1776
+          ],
+          "time": "00:51:34",
+          "spans": [
+            {
+              "index": 1773,
+              "start": 17,
+              "end": 34
+            },
+            {
+              "index": 1774,
+              "start": 3,
+              "end": 10
+            }
+          ],
+          "observation": "Los participantes identifican la moción por el candidato. El resultado y la fecha corresponden a la crónica parlamentaria."
+        }
+      ],
+      "rv145-tamames": [
+        {
+          "range": [
+            1772,
+            1776
+          ],
+          "time": "00:51:34",
+          "spans": [
+            {
+              "index": 1773,
+              "start": 17,
+              "end": 34
+            },
+            {
+              "index": 1774,
+              "start": 3,
+              "end": 10
+            }
+          ],
+          "observation": "Los participantes identifican la moción por el candidato. El resultado y la fecha corresponden a la crónica parlamentaria."
+        }
+      ],
+      "study-f03-botsuana-2012": [
+        {
+          "range": [
+            1324,
+            1328
+          ],
+          "time": "00:38:30",
+          "spans": [
+            {
+              "index": 1325,
+              "start": 17,
+              "end": 25
+            },
+            {
+              "index": 1326,
+              "start": 19,
+              "end": 35
+            }
+          ],
+          "observation": "La conversación identifica el viaje por la cacería. Las disculpas y su fecha proceden de la documentación enlazada."
+        }
+      ],
+      "rv145-botsuana-2012": [
+        {
+          "range": [
+            1324,
+            1328
+          ],
+          "time": "00:38:30",
+          "spans": [
+            {
+              "index": 1325,
+              "start": 17,
+              "end": 25
+            },
+            {
+              "index": 1326,
+              "start": 19,
+              "end": 35
+            }
+          ],
+          "observation": "La conversación identifica el viaje por la cacería. Las disculpas y su fecha proceden de la documentación enlazada."
+        }
+      ],
+      "study-f03-perejil-formalizacion-2002": [
+        {
+          "range": [
+            3181,
+            3189
+          ],
+          "time": "01:30:16",
+          "spans": [
+            {
+              "index": 3182,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3184,
+              "start": 9,
+              "end": 18
+            },
+            {
+              "index": 3185,
+              "start": 9,
+              "end": 25
+            },
+            {
+              "index": 3188,
+              "start": 11,
+              "end": 18
+            }
+          ],
+          "observation": "Se comenta un acuerdo en torno al islote. La fecha y las partes se documentan aparte. Las condiciones citadas reflejan la versión oral."
+        }
+      ],
+      "rv145-perejil-2002": [
+        {
+          "range": [
+            3181,
+            3189
+          ],
+          "time": "01:30:16",
+          "spans": [
+            {
+              "index": 3182,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3184,
+              "start": 9,
+              "end": 18
+            },
+            {
+              "index": 3185,
+              "start": 9,
+              "end": 25
+            },
+            {
+              "index": 3188,
+              "start": 11,
+              "end": 18
+            }
+          ],
+          "observation": "Se comenta un acuerdo en torno al islote. La fecha y las partes se documentan aparte. Las condiciones citadas reflejan la versión oral."
+        }
+      ]
+    },
+    "ideas": [
+      {
+        "id": "idea-f03-rev-sucesion",
+        "title": "Hablar de sucesión no prueba un acuerdo interno",
+        "statement": "El comentario público de un dirigente da pie a una hipótesis sobre una decisión colectiva. Para sostenerla haría falta documentar quién pactó qué y cuándo.",
+        "kind": "concepto",
+        "domain": "Interpretación del discurso político",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F03",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "location": "00:21:25–00:21:36",
+          "exactQuote": false
+        },
+        "inquiry": "¿Existe una decisión previa que pueda contrastarse con las palabras públicas?",
+        "evidence": [
+          {
+            "sourceId": "F03",
+            "anchor": "00:21:25–00:21:36",
+            "segmentRange": [
+              712,
+              719
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "De unas declaraciones sobre sucesión, el interlocutor infiere un acuerdo interno. El pasaje no aporta la conversación privada."
+          }
+        ]
+      },
+      {
+        "id": "idea-f03-rev-impresion",
+        "title": "La impresión alternativa permite mantener la publicación",
+        "statement": "Abad cuenta que el daño a la rotativa duró meses. Encargar la impresión fuera permitió que el periódico siguiera saliendo durante la reparación.",
+        "kind": "concepto",
+        "domain": "Continuidad de la prensa",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F03",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "location": "01:11:10–01:11:22",
+          "exactQuote": false
+        },
+        "inquiry": "¿Qué ediciones salieron de otra imprenta durante la reparación?",
+        "evidence": [
+          {
+            "sourceId": "F03",
+            "anchor": "01:11:10–01:11:22",
+            "segmentRange": [
+              2494,
+              2505
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El invitado distingue el tiempo que tardó la reparación del tiempo de interrupción de la publicación."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "r-f03-rev-sucesion",
+        "from": "idea-f03-rev-sucesion",
+        "to": "idea-0064",
+        "kind": "complementa",
+        "note": "La predicción sobre una futura sucesión se puede evaluar por separado de la hipótesis del acuerdo previo.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F03",
+            "anchor": "00:21:25–00:21:36",
+            "segmentRange": [
+              712,
+              719
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "De unas declaraciones sobre sucesión, el interlocutor infiere un acuerdo interno. El pasaje no aporta la conversación privada."
+          }
+        ]
+      },
+      {
+        "id": "r-f03-rev-impresion",
+        "from": "idea-f03-rev-impresion",
+        "to": "idea-0144",
+        "kind": "complementa",
+        "note": "El recurso a una segunda imprenta concreta cómo se sostuvo la publicación ante la intimidación.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F03",
+            "anchor": "01:11:10–01:11:22",
+            "segmentRange": [
+              2494,
+              2505
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El invitado distingue el tiempo que tardó la reparación del tiempo de interrupción de la publicación."
+          }
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "name": "Felipe González",
+        "id": "on-felipe-gonzalez",
+        "disposition": "alta en la fuente",
+        "occurrences": 3
+      },
+      {
+        "name": "Alicia Sanz",
+        "id": "vf150-alicia-sanz",
+        "disposition": "alta en la fuente",
+        "occurrences": 2
+      },
+      {
+        "name": "Fernando Grande-Marlaska",
+        "id": "vf150-fernando-grande-marlaska",
+        "disposition": "alta en la fuente",
+        "occurrences": 2
+      },
+      {
+        "name": "Margarita Robles",
+        "id": "cv26-robles",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Luis Planas",
+        "id": "f73-luis-planas",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Irene Montero",
+        "id": "f78-irene-montero",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Alfonso Guerra",
+        "id": "f78-alfonso-guerra",
+        "disposition": "alta en la fuente",
+        "occurrences": 2
+      },
+      {
+        "name": "Óscar Puente",
+        "id": "f79-oscar-puente",
+        "disposition": "alta en la fuente",
+        "occurrences": 3
+      }
+    ]
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
