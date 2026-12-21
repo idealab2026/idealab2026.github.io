@@ -115,7 +115,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
   "97":{
     title:"Tucker Carlson entrevista a Abbas Araghchi",
     lead:"El ministro iraní expone propuestas, cifras y acusaciones. La vista mantiene esas posiciones atribuidas y señala las fuentes independientes que harían falta para confirmarlas.",
-    infographic:"/la-telarana/infografias/f97-iran-negociacion-prueba.png",
+    infographic:"/la-telarana/infografias/f97-resumen-araghchi-ormuz-y-la-negociacion.png",
     captionCount:1296,
     method:"Transcripción original en inglés, sin corregir. Las acusaciones y cifras se mantienen atribuidas; el audio y la revisión editorial integral siguen pendientes.",
     review:"IDEA_TELARANA_F97_REVIEW",
