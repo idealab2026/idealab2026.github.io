@@ -2012,6 +2012,581 @@ const reviews = {
         "occurrences": 3
       }
     ]
+  },
+  "04": {
+    "metadata": {
+      "id": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+      "url": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "publishedAt": "2024-04-04"
+    },
+    "nodes": [],
+    "edges": [],
+    "passages": {
+      "f04-tramo6-edge-1": [
+        {
+          "range": [
+            1459,
+            1465
+          ],
+          "time": "00:51:44",
+          "spans": [
+            {
+              "index": 1461,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1462,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 1463,
+              "start": 3,
+              "end": 20
+            }
+          ],
+          "observation": "La historiadora menciona a Calderón entre los colaboradores del duque. La valoración de los encargos es suya."
+        }
+      ],
+      "f04-red-patronazgo-lerma": [
+        {
+          "range": [
+            1562,
+            1570
+          ],
+          "time": "00:55:07",
+          "spans": [
+            {
+              "index": 1563,
+              "start": 18,
+              "end": 25
+            },
+            {
+              "index": 1564,
+              "start": 11,
+              "end": 21
+            },
+            {
+              "index": 1567,
+              "start": 13,
+              "end": 27
+            }
+          ],
+          "observation": "La invitada explica qué papel atribuye a los allegados en las compras. La cuota de suelo que menciona necesitaría un registro de propiedades."
+        }
+      ],
+      "f04-tramo5-edge-3": [
+        {
+          "range": [
+            1562,
+            1570
+          ],
+          "time": "00:55:07",
+          "spans": [
+            {
+              "index": 1563,
+              "start": 18,
+              "end": 25
+            },
+            {
+              "index": 1564,
+              "start": 11,
+              "end": 21
+            },
+            {
+              "index": 1567,
+              "start": 13,
+              "end": 27
+            }
+          ],
+          "observation": "La invitada explica qué papel atribuye a los allegados en las compras. La cuota de suelo que menciona necesitaría un registro de propiedades."
+        }
+      ],
+      "study-v4-corte-traslado-valladolid-1601": [
+        {
+          "range": [
+            1570,
+            1577
+          ],
+          "time": "00:55:27",
+          "spans": [
+            {
+              "index": 1570,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "index": 1571,
+              "start": 0,
+              "end": 35
+            },
+            {
+              "index": 1576,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La invitada atribuye al duque la propuesta de trasladar la Corte. Los subtítulos deforman el topónimo y el título. La fecha se documenta aparte."
+        }
+      ],
+      "f04-edge-lerma-court": [
+        {
+          "range": [
+            1570,
+            1577
+          ],
+          "time": "00:55:27",
+          "spans": [
+            {
+              "index": 1570,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "index": 1571,
+              "start": 0,
+              "end": 35
+            },
+            {
+              "index": 1576,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La invitada atribuye al duque la propuesta de trasladar la Corte. Los subtítulos deforman el topónimo y el título. La fecha se documenta aparte."
+        }
+      ],
+      "f04-corte-valladolid": [
+        {
+          "range": [
+            1570,
+            1577
+          ],
+          "time": "00:55:27",
+          "spans": [
+            {
+              "index": 1570,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "index": 1571,
+              "start": 0,
+              "end": 35
+            },
+            {
+              "index": 1576,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La invitada atribuye al duque la propuesta de trasladar la Corte. Los subtítulos deforman el topónimo y el título. La fecha se documenta aparte."
+        },
+        {
+          "range": [
+            1615,
+            1621
+          ],
+          "time": "00:57:12",
+          "spans": [
+            {
+              "index": 1615,
+              "start": 32,
+              "end": 39
+            },
+            {
+              "index": 1616,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 1618,
+              "start": 14,
+              "end": 30
+            }
+          ],
+          "observation": "Se escenifica la propuesta de regreso y se cuenta la vuelta de la Corte. La fecha efectiva se toma de la documentación, separada de la fecha que se da para las compras."
+        }
+      ],
+      "study-f04-corte-regreso-madrid-1606": [
+        {
+          "range": [
+            1615,
+            1621
+          ],
+          "time": "00:57:12",
+          "spans": [
+            {
+              "index": 1615,
+              "start": 32,
+              "end": 39
+            },
+            {
+              "index": 1616,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 1618,
+              "start": 14,
+              "end": 30
+            }
+          ],
+          "observation": "Se escenifica la propuesta de regreso y se cuenta la vuelta de la Corte. La fecha efectiva se toma de la documentación, separada de la fecha que se da para las compras."
+        }
+      ],
+      "study-f04-lerma-caida-1618": [
+        {
+          "range": [
+            1680,
+            1688
+          ],
+          "time": "00:59:36",
+          "spans": [
+            {
+              "index": 1681,
+              "start": 3,
+              "end": 29
+            },
+            {
+              "index": 1685,
+              "start": 0,
+              "end": 37
+            },
+            {
+              "index": 1686,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "La historiadora vincula la caída del duque con su hijo Uceda. La cronología documenta el relevo. La interpretación de los motivos es de la invitada."
+        }
+      ],
+      "f04-tramo6-edge-3": [
+        {
+          "range": [
+            1680,
+            1688
+          ],
+          "time": "00:59:36",
+          "spans": [
+            {
+              "index": 1681,
+              "start": 3,
+              "end": 29
+            },
+            {
+              "index": 1685,
+              "start": 0,
+              "end": 37
+            },
+            {
+              "index": 1686,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "La historiadora vincula la caída del duque con su hijo Uceda. La cronología documenta el relevo. La interpretación de los motivos es de la invitada."
+        }
+      ],
+      "f04-tramo7-edge-3": [
+        {
+          "range": [
+            1793,
+            1798
+          ],
+          "time": "01:03:31",
+          "spans": [
+            {
+              "index": 1793,
+              "start": 25,
+              "end": 30
+            },
+            {
+              "index": 1794,
+              "start": 4,
+              "end": 8
+            },
+            {
+              "index": 1795,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1796,
+              "start": 10,
+              "end": 17
+            }
+          ],
+          "observation": "La explicación de la minoría de edad de Isabel II sitúa a su madre al frente de la regencia."
+        }
+      ],
+      "f04-tramo7-edge-8": [
+        {
+          "range": [
+            1911,
+            1916
+          ],
+          "time": "01:07:49",
+          "spans": [
+            {
+              "index": 1911,
+              "start": 7,
+              "end": 23
+            },
+            {
+              "index": 1914,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "La historiadora menciona una partida de fondos al comentar los negocios de la regente. La finalidad que le atribuye requeriría justificar cada pago."
+        }
+      ],
+      "f04-negocios-regencia": [
+        {
+          "range": [
+            1913,
+            1922
+          ],
+          "time": "01:07:56",
+          "spans": [
+            {
+              "index": 1914,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 1915,
+              "start": 13,
+              "end": 37
+            },
+            {
+              "index": 1920,
+              "start": 10,
+              "end": 28
+            }
+          ],
+          "observation": "La invitada distingue el acceso a la información que atribuye a la regente de la gestión que adjudica al marido. Las operaciones concretas se documentan aparte."
+        }
+      ],
+      "f04-edge-regent-business": [
+        {
+          "range": [
+            1913,
+            1922
+          ],
+          "time": "01:07:56",
+          "spans": [
+            {
+              "index": 1914,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 1915,
+              "start": 13,
+              "end": 37
+            },
+            {
+              "index": 1920,
+              "start": 10,
+              "end": 28
+            }
+          ],
+          "observation": "La invitada distingue el acceso a la información que atribuye a la regente de la gestión que adjudica al marido. Las operaciones concretas se documentan aparte."
+        }
+      ],
+      "f04-edge-munoz-business": [
+        {
+          "range": [
+            1913,
+            1922
+          ],
+          "time": "01:07:56",
+          "spans": [
+            {
+              "index": 1914,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 1915,
+              "start": 13,
+              "end": 37
+            },
+            {
+              "index": 1920,
+              "start": 10,
+              "end": 28
+            }
+          ],
+          "observation": "La invitada distingue el acceso a la información que atribuye a la regente de la gestión que adjudica al marido. Las operaciones concretas se documentan aparte."
+        }
+      ],
+      "study-f04-gloriosa-1868": [
+        {
+          "range": [
+            1941,
+            1943
+          ],
+          "time": "01:08:54",
+          "spans": [
+            {
+              "index": 1941,
+              "start": 18,
+              "end": 29
+            },
+            {
+              "index": 1942,
+              "start": 19,
+              "end": 35
+            }
+          ],
+          "observation": "Se identifica la revolución por su nombre, el año y la salida de los Borbones. La fecha de inicio se toma de la cronología."
+        }
+      ],
+      "f04-edge-strauss-scandal": [
+        {
+          "range": [
+            2169,
+            2179
+          ],
+          "time": "01:17:08",
+          "spans": [
+            {
+              "index": 2170,
+              "start": 23,
+              "end": 30
+            },
+            {
+              "index": 2171,
+              "start": 24,
+              "end": 30
+            },
+            {
+              "index": 2173,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 2178,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El cierre del juego da lugar a una reclamación del promotor. La carta que se dramatiza aquí no permite fechar la denuncia parlamentaria."
+        }
+      ],
+      "f04-edge-lerroux-scandal": [
+        {
+          "range": [
+            2062,
+            2069
+          ],
+          "time": "01:13:01",
+          "spans": [
+            {
+              "index": 2062,
+              "start": 26,
+              "end": 35
+            },
+            {
+              "index": 2067,
+              "start": 16,
+              "end": 27
+            }
+          ],
+          "observation": "Al presentar la ruleta, la historiadora la vincula con la caída del político. La referencia histórica permite resolver la deformación del apellido."
+        }
+      ],
+      "study-f04-lerroux-cese-ministro-1935": [
+        {
+          "range": [
+            2264,
+            2275
+          ],
+          "time": "01:20:33",
+          "spans": [
+            {
+              "index": 2265,
+              "start": 3,
+              "end": 12
+            },
+            {
+              "index": 2267,
+              "start": 9,
+              "end": 38
+            },
+            {
+              "index": 2271,
+              "start": 13,
+              "end": 20
+            }
+          ],
+          "observation": "Se representa la salida de Lerroux a raíz del escándalo. La cartera y la fecha se acreditan con el documento de cese. El diálogo es una recreación."
+        }
+      ]
+    },
+    "ideas": [
+      {
+        "id": "idea-f04-rev-capacidad",
+        "title": "El coste de acoger a la Corte recae también en la ciudad",
+        "statement": "La llegada de la Corte obliga a alojar y alimentar a quienes se trasladan con ella. El episodio pone ese coste colectivo junto a las ganancias que atribuye a los propietarios de inmuebles.",
+        "kind": "concepto",
+        "domain": "Historia urbana",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F04",
+          "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+          "location": "00:56:23–00:56:38",
+          "exactQuote": false
+        },
+        "inquiry": "¿Cómo cambiaron los alquileres, el abastecimiento y las cuentas municipales con el traslado?",
+        "evidence": [
+          {
+            "sourceId": "F04",
+            "anchor": "00:56:23–00:56:38",
+            "segmentRange": [
+              1594,
+              1603
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "La historiadora explica la dificultad de abastecer a la población desplazada. La cifra que propone queda como estimación de la invitada."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "r-f04-rev-capacidad",
+        "from": "idea-f04-rev-capacidad",
+        "to": "idea-0194",
+        "kind": "complementa",
+        "note": "La revalorización de inmuebles y el coste de acoger a los recién llegados recaen en grupos distintos.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F04",
+            "anchor": "00:56:23–00:56:38",
+            "segmentRange": [
+              1594,
+              1603
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "La historiadora explica la dificultad de abastecer a la población desplazada. La cifra que propone queda como estimación de la invitada."
+          }
+        ]
+      }
+    ],
+    "decisions": []
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
