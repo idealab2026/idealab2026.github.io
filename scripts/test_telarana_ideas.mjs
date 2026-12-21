@@ -84,6 +84,7 @@ const context={window:{}};
 vm.runInNewContext(fs.readFileSync("la-telarana/biblioteca-capitulos.js","utf8"),context);
 vm.runInNewContext(fs.readFileSync("la-telarana/fuentes-biblioteca.js","utf8"),context);
 vm.runInNewContext(dataset,context,{timeout:3000});
+vm.runInNewContext(fs.readFileSync("la-telarana/passage-reviews.js","utf8"),context);
 const books=context.window.IdeaLabBibliography;
 const bookIds=new Set(books.map(b=>b.id));
 const isSource=id=>/^F\d{2,}$/.test(id)||bookIds.has(id);
