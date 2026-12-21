@@ -31,6 +31,9 @@
     .nav {display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,1.9vw,30px);flex-wrap:wrap}
     .nav a {font-family:system-ui,-apple-system,sans-serif;text-decoration:none;font-size:.84rem;font-weight:650;color:#495a70}
     .nav a:hover,.textlink:hover {color:#97763c}
+    .nav-social {display:flex;gap:4px;padding-left:12px;border-left:1px solid var(--line)}
+    .nav-social a {display:grid;place-items:center;width:38px;height:38px;color:var(--navy)}
+    .card-social {display:flex;flex-wrap:wrap;gap:.65rem 1.4rem;margin-top:auto}
     .eyebrow {font:800 .72rem/1.5 system-ui,-apple-system,sans-serif;color:#96783d;letter-spacing:.14em;text-transform:uppercase}
     .hero {display:block;width:100%;padding-block:clamp(28px,4.4vw,64px);border-bottom:1px solid var(--line)}
     h1 {font-size:clamp(2.35rem,4.8vw,5.1rem);line-height:1.08;letter-spacing:-.04em;margin:0 0 1.1rem;color:var(--navy);font-weight:700;width:100%;max-width:none}
@@ -64,7 +67,7 @@
     .note {background:var(--paper);padding:1rem 1.25rem;border:1px solid var(--line);border-radius:10px;color:#5f6e83;font-size:.91rem}
     .footer {border-top:1px solid var(--line);padding-block:28px 40px;font: .84rem/1.6 system-ui,sans-serif;color:#53667f}
     @media(max-width:880px){.hero{padding-block:34px 30px}.values{grid-template-columns:1fr;gap:.8rem}}
-    @media(max-width:620px){.headinner{align-items:flex-start;min-height:0;padding-block:12px;flex-wrap:wrap}.nav{justify-content:flex-start;width:100%;gap:14px}.cards{grid-template-columns:1fr}.card{min-height:0}h1{letter-spacing:-.025em}.container{padding-inline:15px}}
+    @media(max-width:620px){.headinner{position:relative;align-items:flex-start;min-height:0;padding-block:12px;flex-wrap:wrap}.nav{justify-content:flex-start;width:100%;gap:14px}.nav-social{position:absolute;top:12px;right:15px;border:0;padding:0}.cards{grid-template-columns:1fr}.card{min-height:0}h1{letter-spacing:-.025em}.container{padding-inline:15px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
     /* Estadísticas · fuente agregada y exclusiva de IDEA LAB */
@@ -130,7 +133,17 @@
 <body>
   <header class="header"><div class="container headinner">
     <a class="brand" href="/" aria-label="IDEA LAB · Inicio"><img src="/logo-idea-lab.svg" width="208" height="50" alt="IDEA LAB"></a>
-    <nav class="nav" aria-label="Menú principal"><a href="#proyectos">Proyectos</a><a href="#metodo">Metodología</a><a href="#nosotros">Quiénes somos</a><a href="https://x.com/IdeaLabES" target="_blank" rel="noopener noreferrer">Canal en X</a></nav>
+    <nav class="nav" aria-label="Menú principal">
+      <a href="#proyectos">Proyectos</a><a href="#metodo">Metodología</a><a href="#nosotros">Quiénes somos</a>
+      <span class="nav-social">
+        <a href="https://x.com/IdeaLabES" target="_blank" rel="noopener noreferrer" aria-label="IDEA LAB en X" title="IDEA LAB en X">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M18.9 2H22l-7.5 8.6L23.3 22h-6.9L11 14.9 4.8 22H1.7l7.8-8.9L1 2h7.1l4.9 6.5ZM17.5 20h1.9L7 3.9H5Z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/idealabes/" target="_blank" rel="noopener noreferrer" aria-label="IDEA LAB en Instagram" title="IDEA LAB en Instagram">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.5" cy="6.5" r="1.15" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </span>
+    </nav>
   </div></header>
   <main class="container">
     <section class="hero" aria-labelledby="main-title">
@@ -143,7 +156,13 @@
       <p class="sectionintro">Los proyectos abiertos al público se distinguen de las líneas de investigación experimentales. La publicación de un modelo no acredita, por sí sola, capacidad predictiva.</p>
       <div class="cards">
         <article class="card"><div class="cardtop with-project-icon"><div class="project-icon-title"><img src="/project-icons/espana-en-datos.svg" alt="" width="60" height="60" loading="lazy" decoding="async"><h3>España en Datos</h3></div><span class="status">OBSERVATORIO PÚBLICO</span></div><p>Observatorio económico, social e institucional de España. Series históricas, indicadores oficiales y visualizaciones del origen y destino de los recursos públicos.</p><a class="textlink" href="https://idealab2026.github.io/dashboard-gobierno/">Abrir el observatorio ↗</a></article>
-        <article class="card"><div class="cardtop with-project-icon"><div class="project-icon-title"><img src="/favicon.svg" alt="" width="60" height="60" loading="lazy" decoding="async"><h3>IDEA LAB en X</h3></div><span class="status">CANAL EDITORIAL</span></div><p>Compartimos gráficos y análisis de España en Datos, MIDAS y Psicohistoria. Explicamos qué muestran los datos y qué queda por comprobar.</p><a class="textlink" href="https://x.com/IdeaLabES" target="_blank" rel="noopener noreferrer">Ver publicaciones de @IdeaLabES ↗</a></article>
+        <article class="card"><div class="cardtop with-project-icon"><div class="project-icon-title"><img src="/favicon.svg" alt="" width="60" height="60" loading="lazy" decoding="async"><h3>IDEA LAB en redes</h3></div><span class="status">CANALES EDITORIALES</span></div>
+          <p>Compartimos vídeos breves, gráficos y análisis de España en Datos, MIDAS y Psicohistoria. Explicamos qué muestran los datos y qué queda por comprobar.</p>
+          <div class="card-social">
+            <a class="textlink" href="https://x.com/IdeaLabES" target="_blank" rel="noopener noreferrer">X · @IdeaLabES ↗</a>
+            <a class="textlink" href="https://www.instagram.com/idealabes/" target="_blank" rel="noopener noreferrer">Instagram · @idealabes ↗</a>
+          </div>
+        </article>
         <article class="card"><div class="cardtop with-project-icon"><div class="project-icon-title"><img src="/project-icons/psicohistoria.svg" alt="" width="60" height="60" loading="lazy" decoding="async"><h3>PSICOHISTORIA</h3></div><span class="status">INVESTIGACIÓN</span></div><p>Modelización de fenómenos colectivos, dinámicas sociales y riesgos sistémicos. Los modelos requieren validación independiente y evaluación fuera de muestra.</p><a class="textlink" href="https://idealab2026.github.io/psicohistoria/">Explorar PSICOHISTORIA ↗</a></article>
         <article class="card"><div class="cardtop with-project-icon"><div class="project-icon-title"><img src="/project-icons/midas.svg" alt="" width="60" height="60" loading="lazy" decoding="async"><h3>MIDAS</h3></div><span class="status">INVESTIGACIÓN</span></div><p>Evaluación de algoritmos, estrategias simuladas y modelos predictivos. Los experimentos paper no representan resultados de inversión real ni garantizan desempeño futuro.</p><a class="textlink" href="https://idealab2026.github.io/laboratorio-cuantitativo/">Explorar MIDAS ↗</a></article>
         <article class="card"><div class="cardtop with-project-icon"><div class="project-icon-title"><img src="/linea-historia/favicon.png" alt="" width="60" height="60" loading="lazy" decoding="async"><h3>Línea de la Historia</h3></div><span class="status">ATLAS INTERACTIVO</span></div><p>Más de 1.400 referencias importadas de un archivo histórico: acontecimientos, protagonistas, ideas, literatura y cine. Navegación temporal y fichas de contexto.</p><a class="textlink" href="/linea-historia/">Explorar la cronología ↗</a></article>
