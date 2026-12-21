@@ -610,7 +610,7 @@ assert.equal(bySource[2],17,"Diecisiete hitos contrastados de la fuente 02");
 assert.equal(bySource[4],34,"Treinta y cuatro hitos de historia española de la fuente 04");
 assert.equal(bySource[5],163,"163 hitos de F05 sin duplicar otros hitos");
 assert.equal(bySource[6],34,"34 hitos de F06 conservados con sus identificadores");
-assert.equal(bySource[7],5,"Cinco hechos independientes documentados de la fuente 07");
+assert.equal(bySource[7],7,"F07 incluye los cinco hitos iniciales más Watergate y la dimisión de Nixon");
 assert.equal(bySource[8],2,"Archivo de 2022 y declaracion de culpabilidad Carvajal 2025, independientes del episodio F08");
 assert.equal(bySource.suplementaria,7,"Siete hechos contrastados de fuente no numerada");
 assert.equal(progress.timeline.committedVerifiedEvents,feed.items.length,"Progreso histórico inconsistente");

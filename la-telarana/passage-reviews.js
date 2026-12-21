@@ -5191,6 +5191,2784 @@ const reviews = {
         "occurrences": 1
       }
     ]
+  },
+  "07": {
+    "metadata": {
+      "id": "wild-project-312-javi-chicote-2025",
+      "title": "The Wild Project #312 - Javi Chicote | Guantánamo, espías y corrupción",
+      "url": "https://www.youtube.com/watch?v=oGIlCmHsc4g",
+      "publishedAt": "2025-01-23"
+    },
+    "nodes": [
+      {
+        "id": "on-donald-trump",
+        "name": "Donald Trump",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Trump aparece en el debate sobre política estadounidense y la interpretación de resultados electorales.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-elon-musk",
+        "name": "Elon Musk",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Musk aparece junto a Trump como ejemplo de las referencias utilizadas en el debate público.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-felipe-gonzalez",
+        "name": "Felipe González",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "González aparece en ejemplos sobre política española.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-nicolas-maduro",
+        "name": "Nicolás Maduro",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Maduro aparece en una broma sobre un posible combate. El intercambio es hipotético.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-villarejo",
+        "name": "José Manuel Villarejo",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Los interlocutores identifican al comisario Villarejo durante el relato del caso Ausbanc.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-santos-cerdan",
+        "name": "Santos Cerdán",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Se menciona a Cerdán al reconstruir la trayectoria de Koldo García.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-risto-mejide",
+        "name": "Risto Mejide",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Chicote recuerda una pregunta que le hizo Mejide durante una intervención en televisión.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-suarez",
+        "name": "Adolfo Suárez",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Suárez aparece en la comparación sobre el papel de las parejas de presidentes.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "rv145-sofia",
+        "name": "Sofía de Grecia",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Se cita a Sofía de Grecia al explicar la sucesión hereditaria en la Corona.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "rv145-blas-pinar",
+        "name": "Blas Piñar",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "El invitado utiliza la referencia a Piñar y a Fuerza Nueva al describir una trayectoria política.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f75-david-jimenez",
+        "name": "David Jiménez",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Se alude al periodista David Jiménez y a sus críticas al ejercicio de la profesión.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f78-torcuato",
+        "name": "Torcuato Fernández-Miranda",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "El invitado recurre a una metáfora cinematográfica para explicar el papel que atribuye a Fernández-Miranda en la reforma política.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f79-oscar-puente",
+        "name": "Óscar Puente",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Puente es uno de los ministros empleados como ejemplo al comparar estilos de intervención pública.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f79-carlos-cuerpo",
+        "name": "Carlos Cuerpo",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "El invitado menciona al ministro Cuerpo para ilustrar un estilo de comunicación que valora como moderado.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-felipe-vi",
+        "name": "Felipe VI",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Se debate la diferencia entre el desempeño de Felipe VI y el sistema de acceso al cargo.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-fidel-castro",
+        "name": "Fidel Castro",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "El invitado atribuye a Castro una protesta sobre el pago por la base estadounidense en Cuba.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-richard-nixon",
+        "name": "Richard Nixon",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Se cita a Nixon al narrar el desenlace del caso Watergate.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-jeff-bezos",
+        "name": "Jeff Bezos",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Se menciona a Bezos en una pregunta sobre la presencia pública de empresarios en actos de Trump.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f80-isabel-diaz-ayuso",
+        "name": "Isabel Díaz Ayuso",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Se nombra a Ayuso al identificar el puesto de su jefe de gabinete.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f82-yolanda-diaz",
+        "name": "Yolanda Díaz",
+        "kind": "Persona",
+        "subtitle": "Persona · F07",
+        "note": "Díaz aparece en un ejemplo hipotético sobre etiquetas ideológicas. El ejemplo no le atribuye la frase.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "rv145-fuerza-nueva",
+        "name": "Fuerza Nueva",
+        "kind": "Organización",
+        "subtitle": "Organización · F07",
+        "note": "La organización se cita al explicar una referencia política de Miguel Bernad.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f07-watergate",
+        "name": "Caso Watergate",
+        "kind": "Acontecimiento",
+        "subtitle": "Acontecimiento · F07",
+        "note": "El episodio usa Watergate para explicar la investigación periodística, el trato con informantes y el desenlace político del caso.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-kitchen",
+        "name": "Operación Kitchen",
+        "kind": "Trama",
+        "subtitle": "Trama · F07",
+        "note": "La entrevista utiliza Kitchen en una comparación con un caso estadounidense.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f07-rev-trump",
+        "a": "twp312-episode",
+        "b": "on-donald-trump",
+        "type": "Mención en la entrevista",
+        "note": "Trump aparece en el debate sobre política estadounidense y la interpretación de resultados electorales.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-musk",
+        "a": "twp312-episode",
+        "b": "on-elon-musk",
+        "type": "Mención en la entrevista",
+        "note": "Musk aparece junto a Trump como ejemplo de las referencias utilizadas en el debate público.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-gonzalez",
+        "a": "twp312-episode",
+        "b": "on-felipe-gonzalez",
+        "type": "Mención en la entrevista",
+        "note": "González aparece en ejemplos sobre política española.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-maduro",
+        "a": "twp312-episode",
+        "b": "on-nicolas-maduro",
+        "type": "Broma en la conversación",
+        "note": "Maduro aparece en una broma sobre un posible combate. El intercambio es hipotético.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-villarejo",
+        "a": "twp312-episode",
+        "b": "cv26-villarejo",
+        "type": "Mención en la entrevista",
+        "note": "Los interlocutores identifican al comisario Villarejo durante el relato del caso Ausbanc.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-cerdan",
+        "a": "twp312-episode",
+        "b": "cv26-santos-cerdan",
+        "type": "Mención en la entrevista",
+        "note": "Se menciona a Cerdán al reconstruir la trayectoria de Koldo García.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-mejide",
+        "a": "twp312-episode",
+        "b": "cv26-risto-mejide",
+        "type": "Mención en la entrevista",
+        "note": "Chicote recuerda una pregunta que le hizo Mejide durante una intervención en televisión.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-suarez",
+        "a": "twp312-episode",
+        "b": "cv26-suarez",
+        "type": "Mención en la entrevista",
+        "note": "Suárez aparece en la comparación sobre el papel de las parejas de presidentes.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-sofia",
+        "a": "twp312-episode",
+        "b": "rv145-sofia",
+        "type": "Mención en la entrevista",
+        "note": "Se cita a Sofía de Grecia al explicar la sucesión hereditaria en la Corona.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-pinar",
+        "a": "twp312-episode",
+        "b": "rv145-blas-pinar",
+        "type": "Mención en la entrevista",
+        "note": "El invitado utiliza la referencia a Piñar y a Fuerza Nueva al describir una trayectoria política.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-jimenez",
+        "a": "twp312-episode",
+        "b": "f75-david-jimenez",
+        "type": "Mención en la entrevista",
+        "note": "Se alude al periodista David Jiménez y a sus críticas al ejercicio de la profesión.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-miranda",
+        "a": "twp312-episode",
+        "b": "f78-torcuato",
+        "type": "Mención en la entrevista",
+        "note": "El invitado recurre a una metáfora cinematográfica para explicar el papel que atribuye a Fernández-Miranda en la reforma política.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-puente",
+        "a": "twp312-episode",
+        "b": "f79-oscar-puente",
+        "type": "Mención en la entrevista",
+        "note": "Puente es uno de los ministros empleados como ejemplo al comparar estilos de intervención pública.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-cuerpo",
+        "a": "twp312-episode",
+        "b": "f79-carlos-cuerpo",
+        "type": "Mención en la entrevista",
+        "note": "El invitado menciona al ministro Cuerpo para ilustrar un estilo de comunicación que valora como moderado.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-felipe",
+        "a": "twp312-episode",
+        "b": "sf1821-felipe-vi",
+        "type": "Mención en la entrevista",
+        "note": "Se debate la diferencia entre el desempeño de Felipe VI y el sistema de acceso al cargo.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-castro",
+        "a": "twp312-episode",
+        "b": "sf1821-fidel-castro",
+        "type": "Mención en la entrevista",
+        "note": "El invitado atribuye a Castro una protesta sobre el pago por la base estadounidense en Cuba.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-nixon",
+        "a": "twp312-episode",
+        "b": "sf1821-richard-nixon",
+        "type": "Mención en la entrevista",
+        "note": "Se cita a Nixon al narrar el desenlace del caso Watergate.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-bezos",
+        "a": "twp312-episode",
+        "b": "sf1821-jeff-bezos",
+        "type": "Mención en la entrevista",
+        "note": "Se menciona a Bezos en una pregunta sobre la presencia pública de empresarios en actos de Trump.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-ayuso",
+        "a": "twp312-episode",
+        "b": "f80-isabel-diaz-ayuso",
+        "type": "Mención en la entrevista",
+        "note": "Se nombra a Ayuso al identificar el puesto de su jefe de gabinete.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-diaz",
+        "a": "twp312-episode",
+        "b": "f82-yolanda-diaz",
+        "type": "Ejemplo hipotético",
+        "note": "Díaz aparece en un ejemplo hipotético sobre etiquetas ideológicas. El ejemplo no le atribuye la frase.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-transicion",
+        "a": "cv26-suarez",
+        "b": "f78-torcuato",
+        "type": "Reparto de funciones en la interpretación de Chicote",
+        "note": "El invitado compara el papel político de Suárez con la elaboración de la reforma que atribuye a Fernández-Miranda.",
+        "confidence": "documentado",
+        "claimStatus": "interpretacion_del_invitado"
+      },
+      {
+        "id": "f07-rev-filiacion",
+        "a": "rv145-sofia",
+        "b": "sf1821-felipe-vi",
+        "type": "Madre e hijo",
+        "note": "Los progenitores de Felipe VI se identifican en una explicación del carácter hereditario del cargo.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-fuerza",
+        "a": "rv145-blas-pinar",
+        "b": "rv145-fuerza-nueva",
+        "type": "Referencia política en el relato",
+        "note": "El pasaje identifica a Piñar y a Fuerza Nueva al explicar una trayectoria política.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-parentesco",
+        "a": "twp312-begona-gomez",
+        "b": "twp312-pedro-sanchez",
+        "type": "Contexto familiar en la entrevista",
+        "note": "El programa identifica a Gómez como esposa del presidente y a Sánchez como ocupante del cargo. Este parentesco no implica responsabilidad por actos de otra persona.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-nixon-watergate",
+        "a": "sf1821-richard-nixon",
+        "b": "f07-watergate",
+        "type": "Dimisión en el contexto de Watergate",
+        "note": "La cronología de los Archivos Nacionales sitúa la dimisión el 9 de agosto de 1974. La entrevista interpreta el peso de la investigación periodística.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f07-rev-comparacion",
+        "a": "f07-watergate",
+        "b": "cv26-kitchen",
+        "type": "Analogía propuesta en la conversación",
+        "note": "El invitado utiliza un caso español como referencia al explicar Watergate. La comparación no acredita conexiones operativas.",
+        "confidence": "documentado",
+        "claimStatus": "comparacion"
+      }
+    ],
+    "passages": {
+      "on-donald-trump": [
+        {
+          "range": [
+            1032,
+            1034
+          ],
+          "time": "00:36:27",
+          "spans": [
+            {
+              "index": 1032,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 1033,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "La pregunta abre el debate sobre el regreso de Trump a la Casa Blanca."
+        },
+        {
+          "range": [
+            1035,
+            1036
+          ],
+          "time": "00:36:34",
+          "spans": [
+            {
+              "index": 1035,
+              "start": 17,
+              "end": 29
+            }
+          ],
+          "observation": "Trump aparece en el debate sobre política estadounidense y la interpretación de resultados electorales."
+        },
+        {
+          "range": [
+            1108,
+            1110
+          ],
+          "time": "00:39:04",
+          "spans": [
+            {
+              "index": 1108,
+              "start": 34,
+              "end": 40
+            },
+            {
+              "index": 1109,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El invitado expresa una previsión sobre Canadá y Groenlandia."
+        },
+        {
+          "range": [
+            1440,
+            1441
+          ],
+          "time": "00:50:44",
+          "spans": [
+            {
+              "index": 1440,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Se pregunta por el acercamiento público de empresarios a Trump."
+        },
+        {
+          "range": [
+            1630,
+            1632
+          ],
+          "time": "00:57:58",
+          "spans": [
+            {
+              "index": 1630,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 1631,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "Trump aparece en el debate sobre política estadounidense y la interpretación de resultados electorales."
+        },
+        {
+          "range": [
+            1797,
+            1799
+          ],
+          "time": "01:04:03",
+          "spans": [
+            {
+              "index": 1797,
+              "start": 29,
+              "end": 35
+            },
+            {
+              "index": 1798,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El presentador pregunta por las relaciones entre España y Estados Unidos."
+        }
+      ],
+      "on-elon-musk": [
+        {
+          "range": [
+            1135,
+            1137
+          ],
+          "time": "00:40:03",
+          "spans": [
+            {
+              "index": 1135,
+              "start": 36,
+              "end": 40
+            },
+            {
+              "index": 1136,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "observation": "Musk aparece junto a Trump como ejemplo de las referencias utilizadas en el debate público."
+        },
+        {
+          "range": [
+            1449,
+            1453
+          ],
+          "time": "00:51:06",
+          "spans": [
+            {
+              "index": 1449,
+              "start": 19,
+              "end": 28
+            },
+            {
+              "index": 1451,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 1452,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El contexto de Tesla aclara el apellido deformado por el subtítulo."
+        }
+      ],
+      "on-felipe-gonzalez": [
+        {
+          "range": [
+            217,
+            218
+          ],
+          "time": "00:07:55",
+          "spans": [
+            {
+              "index": 217,
+              "start": 17,
+              "end": 32
+            }
+          ],
+          "observation": "Chicote explica el origen de una investigación sobre la generación de González."
+        },
+        {
+          "range": [
+            286,
+            287
+          ],
+          "time": "00:10:15",
+          "spans": [
+            {
+              "index": 286,
+              "start": 5,
+              "end": 20
+            }
+          ],
+          "observation": "González aparece en ejemplos sobre política española."
+        },
+        {
+          "range": [
+            1905,
+            1906
+          ],
+          "time": "01:07:49",
+          "spans": [
+            {
+              "index": 1905,
+              "start": 16,
+              "end": 31
+            }
+          ],
+          "observation": "El invitado evoca un criterio sobre presupuestos que atribuye a González."
+        },
+        {
+          "range": [
+            3881,
+            3883
+          ],
+          "time": "02:19:58",
+          "spans": [
+            {
+              "index": 3881,
+              "start": 31,
+              "end": 37
+            },
+            {
+              "index": 3882,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "La mención forma parte de una comparación sobre el papel de las parejas de presidentes."
+        },
+        {
+          "range": [
+            6824,
+            6826
+          ],
+          "time": "04:11:59",
+          "spans": [
+            {
+              "index": 6824,
+              "start": 26,
+              "end": 32
+            },
+            {
+              "index": 6825,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Se menciona a González entre los interlocutores de una serie de encuentros relatados."
+        }
+      ],
+      "on-nicolas-maduro": [
+        {
+          "range": [
+            3362,
+            3363
+          ],
+          "time": "02:01:35",
+          "spans": [
+            {
+              "index": 3362,
+              "start": 4,
+              "end": 18
+            }
+          ],
+          "observation": "Maduro aparece en una broma sobre un posible combate. El intercambio es hipotético."
+        }
+      ],
+      "cv26-villarejo": [
+        {
+          "range": [
+            4201,
+            4202
+          ],
+          "time": "02:32:08",
+          "spans": [
+            {
+              "index": 4201,
+              "start": 6,
+              "end": 27
+            }
+          ],
+          "observation": "Los interlocutores identifican al comisario Villarejo durante el relato del caso Ausbanc."
+        }
+      ],
+      "cv26-santos-cerdan": [
+        {
+          "range": [
+            2944,
+            2945
+          ],
+          "time": "01:46:14",
+          "spans": [
+            {
+              "index": 2944,
+              "start": 6,
+              "end": 19
+            }
+          ],
+          "observation": "Se menciona a Cerdán al reconstruir la trayectoria de Koldo García."
+        },
+        {
+          "range": [
+            5421,
+            5422
+          ],
+          "time": "03:18:53",
+          "spans": [
+            {
+              "index": 5421,
+              "start": 18,
+              "end": 31
+            }
+          ],
+          "observation": "El invitado atribuye a Cerdán la dirección de un gabinete de crisis."
+        }
+      ],
+      "cv26-risto-mejide": [
+        {
+          "range": [
+            3227,
+            3228
+          ],
+          "time": "01:56:45",
+          "spans": [
+            {
+              "index": 3227,
+              "start": 15,
+              "end": 27
+            }
+          ],
+          "observation": "Chicote recuerda una pregunta que le hizo Mejide durante una intervención en televisión."
+        }
+      ],
+      "cv26-suarez": [
+        {
+          "range": [
+            3882,
+            3883
+          ],
+          "time": "02:20:02",
+          "spans": [
+            {
+              "index": 3882,
+              "start": 12,
+              "end": 25
+            }
+          ],
+          "observation": "Suárez aparece en la comparación sobre el papel de las parejas de presidentes."
+        },
+        {
+          "range": [
+            6880,
+            6881
+          ],
+          "time": "04:14:21",
+          "spans": [
+            {
+              "index": 6880,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El periodista menciona a Suárez en un relato sobre una entrega de dinero. El pasaje solo acredita la atribución."
+        },
+        {
+          "range": [
+            7032,
+            7037
+          ],
+          "time": "04:20:05",
+          "spans": [
+            {
+              "index": 7034,
+              "start": 25,
+              "end": 31
+            },
+            {
+              "index": 7035,
+              "start": 2,
+              "end": 28
+            }
+          ],
+          "observation": "El invitado compara las funciones de Suárez y de Fernández-Miranda en la Transición."
+        }
+      ],
+      "twp312-luis-roldan": [
+        {
+          "range": [
+            170,
+            171
+          ],
+          "time": "00:06:02",
+          "spans": [
+            {
+              "index": 170,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "El nombre abreviado y el cargo en la Guardia Civil corresponden a Luis Roldán Ibáñez, ya registrado."
+        }
+      ],
+      "rv145-sofia": [
+        {
+          "range": [
+            7095,
+            7096
+          ],
+          "time": "04:22:35",
+          "spans": [
+            {
+              "index": 7095,
+              "start": 23,
+              "end": 38
+            }
+          ],
+          "observation": "Se cita a Sofía de Grecia al explicar la sucesión hereditaria en la Corona."
+        }
+      ],
+      "rv145-blas-pinar": [
+        {
+          "range": [
+            3956,
+            3957
+          ],
+          "time": "02:22:46",
+          "spans": [
+            {
+              "index": 3956,
+              "start": 16,
+              "end": 26
+            }
+          ],
+          "observation": "El invitado utiliza la referencia a Piñar y a Fuerza Nueva al describir una trayectoria política."
+        }
+      ],
+      "f75-david-jimenez": [
+        {
+          "range": [
+            531,
+            532
+          ],
+          "time": "00:18:39",
+          "spans": [
+            {
+              "index": 531,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Se alude al periodista David Jiménez y a sus críticas al ejercicio de la profesión."
+        },
+        {
+          "range": [
+            4423,
+            4424
+          ],
+          "time": "02:40:52",
+          "spans": [
+            {
+              "index": 4423,
+              "start": 19,
+              "end": 32
+            }
+          ],
+          "observation": "La conversación se detiene en el libro de Jiménez."
+        },
+        {
+          "range": [
+            4424,
+            4425
+          ],
+          "time": "02:40:55",
+          "spans": [
+            {
+              "index": 4424,
+              "start": 15,
+              "end": 28
+            }
+          ],
+          "observation": "Se comenta el uso de nombres ficticios en el libro."
+        },
+        {
+          "range": [
+            7203,
+            7204
+          ],
+          "time": "04:26:24",
+          "spans": [
+            {
+              "index": 7203,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Se alude al periodista David Jiménez y a sus críticas al ejercicio de la profesión."
+        },
+        {
+          "range": [
+            8325,
+            8326
+          ],
+          "time": "05:09:51",
+          "spans": [
+            {
+              "index": 8325,
+              "start": 8,
+              "end": 21
+            }
+          ],
+          "observation": "Se alude al periodista David Jiménez y a sus críticas al ejercicio de la profesión."
+        },
+        {
+          "range": [
+            8343,
+            8344
+          ],
+          "time": "05:10:30",
+          "spans": [
+            {
+              "index": 8343,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El invitado explica sus reservas sobre aludir a personas reconocibles mediante seudónimos."
+        }
+      ],
+      "f78-torcuato": [
+        {
+          "range": [
+            7035,
+            7036
+          ],
+          "time": "04:20:13",
+          "spans": [
+            {
+              "index": 7035,
+              "start": 2,
+              "end": 28
+            }
+          ],
+          "observation": "El invitado recurre a una metáfora cinematográfica para explicar el papel que atribuye a Fernández-Miranda en la reforma política."
+        }
+      ],
+      "f79-oscar-puente": [
+        {
+          "range": [
+            1853,
+            1854
+          ],
+          "time": "01:05:59",
+          "spans": [
+            {
+              "index": 1853,
+              "start": 19,
+              "end": 31
+            }
+          ],
+          "observation": "Puente es uno de los ministros empleados como ejemplo al comparar estilos de intervención pública."
+        }
+      ],
+      "f79-carlos-cuerpo": [
+        {
+          "range": [
+            1863,
+            1864
+          ],
+          "time": "01:06:22",
+          "spans": [
+            {
+              "index": 1863,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El invitado menciona al ministro Cuerpo para ilustrar un estilo de comunicación que valora como moderado."
+        }
+      ],
+      "sf1821-felipe-vi": [
+        {
+          "range": [
+            7084,
+            7085
+          ],
+          "time": "04:22:07",
+          "spans": [
+            {
+              "index": 7084,
+              "start": 16,
+              "end": 25
+            }
+          ],
+          "observation": "Se debate la diferencia entre el desempeño de Felipe VI y el sistema de acceso al cargo."
+        },
+        {
+          "range": [
+            7091,
+            7092
+          ],
+          "time": "04:22:28",
+          "spans": [
+            {
+              "index": 7091,
+              "start": 7,
+              "end": 16
+            }
+          ],
+          "observation": "La alusión introduce la cuestión del carácter hereditario del cargo."
+        },
+        {
+          "range": [
+            7100,
+            7101
+          ],
+          "time": "04:22:49",
+          "spans": [
+            {
+              "index": 7100,
+              "start": 14,
+              "end": 23
+            }
+          ],
+          "observation": "La comparación con una república es hipotética."
+        }
+      ],
+      "sf1821-fidel-castro": [
+        {
+          "range": [
+            7463,
+            7464
+          ],
+          "time": "04:36:14",
+          "spans": [
+            {
+              "index": 7463,
+              "start": 9,
+              "end": 21
+            }
+          ],
+          "observation": "El invitado atribuye a Castro una protesta sobre el pago por la base estadounidense en Cuba."
+        }
+      ],
+      "sf1821-richard-nixon": [
+        {
+          "range": [
+            1500,
+            1501
+          ],
+          "time": "00:52:55",
+          "spans": [
+            {
+              "index": 1500,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "index": 1500,
+              "start": 23,
+              "end": 36
+            }
+          ],
+          "observation": "Se cita a Nixon al narrar el desenlace del caso Watergate."
+        },
+        {
+          "range": [
+            6263,
+            6264
+          ],
+          "time": "03:50:36",
+          "spans": [
+            {
+              "index": 6263,
+              "start": 12,
+              "end": 25
+            }
+          ],
+          "observation": "La segunda explicación se centra en el papel de una fuente confidencial."
+        }
+      ],
+      "sf1821-jeff-bezos": [
+        {
+          "range": [
+            1441,
+            1443
+          ],
+          "time": "00:50:46",
+          "spans": [
+            {
+              "index": 1441,
+              "start": 33,
+              "end": 37
+            },
+            {
+              "index": 1442,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "Se menciona a Bezos en una pregunta sobre la presencia pública de empresarios en actos de Trump."
+        },
+        {
+          "range": [
+            1483,
+            1486
+          ],
+          "time": "00:52:15",
+          "spans": [
+            {
+              "index": 1483,
+              "start": 10,
+              "end": 15
+            },
+            {
+              "index": 1484,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "El apellido se repite al hablar de la propiedad del diario."
+        }
+      ],
+      "f80-isabel-diaz-ayuso": [
+        {
+          "range": [
+            5050,
+            5051
+          ],
+          "time": "03:04:39",
+          "spans": [
+            {
+              "index": 5050,
+              "start": 20,
+              "end": 37
+            }
+          ],
+          "observation": "Se nombra a Ayuso al identificar el puesto de su jefe de gabinete."
+        }
+      ],
+      "f82-yolanda-diaz": [
+        {
+          "range": [
+            1583,
+            1584
+          ],
+          "time": "00:56:09",
+          "spans": [
+            {
+              "index": 1583,
+              "start": 5,
+              "end": 17
+            }
+          ],
+          "observation": "Díaz aparece en un ejemplo hipotético sobre etiquetas ideológicas. El ejemplo no le atribuye la frase."
+        }
+      ],
+      "f07-rev-trump": [
+        {
+          "range": [
+            1032,
+            1034
+          ],
+          "time": "00:36:27",
+          "spans": [
+            {
+              "index": 1032,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 1033,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "La pregunta abre el debate sobre el regreso de Trump a la Casa Blanca."
+        },
+        {
+          "range": [
+            1035,
+            1036
+          ],
+          "time": "00:36:34",
+          "spans": [
+            {
+              "index": 1035,
+              "start": 17,
+              "end": 29
+            }
+          ],
+          "observation": "Trump aparece en el debate sobre política estadounidense y la interpretación de resultados electorales."
+        },
+        {
+          "range": [
+            1108,
+            1110
+          ],
+          "time": "00:39:04",
+          "spans": [
+            {
+              "index": 1108,
+              "start": 34,
+              "end": 40
+            },
+            {
+              "index": 1109,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El invitado expresa una previsión sobre Canadá y Groenlandia."
+        },
+        {
+          "range": [
+            1440,
+            1441
+          ],
+          "time": "00:50:44",
+          "spans": [
+            {
+              "index": 1440,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Se pregunta por el acercamiento público de empresarios a Trump."
+        },
+        {
+          "range": [
+            1630,
+            1632
+          ],
+          "time": "00:57:58",
+          "spans": [
+            {
+              "index": 1630,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 1631,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "Trump aparece en el debate sobre política estadounidense y la interpretación de resultados electorales."
+        },
+        {
+          "range": [
+            1797,
+            1799
+          ],
+          "time": "01:04:03",
+          "spans": [
+            {
+              "index": 1797,
+              "start": 29,
+              "end": 35
+            },
+            {
+              "index": 1798,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El presentador pregunta por las relaciones entre España y Estados Unidos."
+        }
+      ],
+      "f07-rev-musk": [
+        {
+          "range": [
+            1135,
+            1137
+          ],
+          "time": "00:40:03",
+          "spans": [
+            {
+              "index": 1135,
+              "start": 36,
+              "end": 40
+            },
+            {
+              "index": 1136,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "observation": "Musk aparece junto a Trump como ejemplo de las referencias utilizadas en el debate público."
+        }
+      ],
+      "f07-rev-gonzalez": [
+        {
+          "range": [
+            217,
+            218
+          ],
+          "time": "00:07:55",
+          "spans": [
+            {
+              "index": 217,
+              "start": 17,
+              "end": 32
+            }
+          ],
+          "observation": "Chicote explica el origen de una investigación sobre la generación de González."
+        },
+        {
+          "range": [
+            286,
+            287
+          ],
+          "time": "00:10:15",
+          "spans": [
+            {
+              "index": 286,
+              "start": 5,
+              "end": 20
+            }
+          ],
+          "observation": "González aparece en ejemplos sobre política española."
+        },
+        {
+          "range": [
+            1905,
+            1906
+          ],
+          "time": "01:07:49",
+          "spans": [
+            {
+              "index": 1905,
+              "start": 16,
+              "end": 31
+            }
+          ],
+          "observation": "El invitado evoca un criterio sobre presupuestos que atribuye a González."
+        },
+        {
+          "range": [
+            3881,
+            3883
+          ],
+          "time": "02:19:58",
+          "spans": [
+            {
+              "index": 3881,
+              "start": 31,
+              "end": 37
+            },
+            {
+              "index": 3882,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "La mención forma parte de una comparación sobre el papel de las parejas de presidentes."
+        },
+        {
+          "range": [
+            6824,
+            6826
+          ],
+          "time": "04:11:59",
+          "spans": [
+            {
+              "index": 6824,
+              "start": 26,
+              "end": 32
+            },
+            {
+              "index": 6825,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Se menciona a González entre los interlocutores de una serie de encuentros relatados."
+        }
+      ],
+      "f07-rev-maduro": [
+        {
+          "range": [
+            3362,
+            3363
+          ],
+          "time": "02:01:35",
+          "spans": [
+            {
+              "index": 3362,
+              "start": 4,
+              "end": 18
+            }
+          ],
+          "observation": "Maduro aparece en una broma sobre un posible combate. El intercambio es hipotético."
+        }
+      ],
+      "f07-rev-villarejo": [
+        {
+          "range": [
+            4201,
+            4202
+          ],
+          "time": "02:32:08",
+          "spans": [
+            {
+              "index": 4201,
+              "start": 6,
+              "end": 27
+            }
+          ],
+          "observation": "Los interlocutores identifican al comisario Villarejo durante el relato del caso Ausbanc."
+        }
+      ],
+      "f07-rev-cerdan": [
+        {
+          "range": [
+            2944,
+            2945
+          ],
+          "time": "01:46:14",
+          "spans": [
+            {
+              "index": 2944,
+              "start": 6,
+              "end": 19
+            }
+          ],
+          "observation": "Se menciona a Cerdán al reconstruir la trayectoria de Koldo García."
+        },
+        {
+          "range": [
+            5421,
+            5422
+          ],
+          "time": "03:18:53",
+          "spans": [
+            {
+              "index": 5421,
+              "start": 18,
+              "end": 31
+            }
+          ],
+          "observation": "El invitado atribuye a Cerdán la dirección de un gabinete de crisis."
+        }
+      ],
+      "f07-rev-mejide": [
+        {
+          "range": [
+            3227,
+            3228
+          ],
+          "time": "01:56:45",
+          "spans": [
+            {
+              "index": 3227,
+              "start": 15,
+              "end": 27
+            }
+          ],
+          "observation": "Chicote recuerda una pregunta que le hizo Mejide durante una intervención en televisión."
+        }
+      ],
+      "f07-rev-suarez": [
+        {
+          "range": [
+            3882,
+            3883
+          ],
+          "time": "02:20:02",
+          "spans": [
+            {
+              "index": 3882,
+              "start": 12,
+              "end": 25
+            }
+          ],
+          "observation": "Suárez aparece en la comparación sobre el papel de las parejas de presidentes."
+        },
+        {
+          "range": [
+            6880,
+            6881
+          ],
+          "time": "04:14:21",
+          "spans": [
+            {
+              "index": 6880,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El periodista menciona a Suárez en un relato sobre una entrega de dinero. El pasaje solo acredita la atribución."
+        }
+      ],
+      "f07-rev-sofia": [
+        {
+          "range": [
+            7095,
+            7096
+          ],
+          "time": "04:22:35",
+          "spans": [
+            {
+              "index": 7095,
+              "start": 23,
+              "end": 38
+            }
+          ],
+          "observation": "Se cita a Sofía de Grecia al explicar la sucesión hereditaria en la Corona."
+        }
+      ],
+      "f07-rev-pinar": [
+        {
+          "range": [
+            3956,
+            3957
+          ],
+          "time": "02:22:46",
+          "spans": [
+            {
+              "index": 3956,
+              "start": 16,
+              "end": 26
+            }
+          ],
+          "observation": "El invitado utiliza la referencia a Piñar y a Fuerza Nueva al describir una trayectoria política."
+        }
+      ],
+      "f07-rev-jimenez": [
+        {
+          "range": [
+            531,
+            532
+          ],
+          "time": "00:18:39",
+          "spans": [
+            {
+              "index": 531,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Se alude al periodista David Jiménez y a sus críticas al ejercicio de la profesión."
+        },
+        {
+          "range": [
+            4423,
+            4424
+          ],
+          "time": "02:40:52",
+          "spans": [
+            {
+              "index": 4423,
+              "start": 19,
+              "end": 32
+            }
+          ],
+          "observation": "La conversación se detiene en el libro de Jiménez."
+        },
+        {
+          "range": [
+            4424,
+            4425
+          ],
+          "time": "02:40:55",
+          "spans": [
+            {
+              "index": 4424,
+              "start": 15,
+              "end": 28
+            }
+          ],
+          "observation": "Se comenta el uso de nombres ficticios en el libro."
+        },
+        {
+          "range": [
+            7203,
+            7204
+          ],
+          "time": "04:26:24",
+          "spans": [
+            {
+              "index": 7203,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Se alude al periodista David Jiménez y a sus críticas al ejercicio de la profesión."
+        },
+        {
+          "range": [
+            8325,
+            8326
+          ],
+          "time": "05:09:51",
+          "spans": [
+            {
+              "index": 8325,
+              "start": 8,
+              "end": 21
+            }
+          ],
+          "observation": "Se alude al periodista David Jiménez y a sus críticas al ejercicio de la profesión."
+        },
+        {
+          "range": [
+            8343,
+            8344
+          ],
+          "time": "05:10:30",
+          "spans": [
+            {
+              "index": 8343,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El invitado explica sus reservas sobre aludir a personas reconocibles mediante seudónimos."
+        }
+      ],
+      "f07-rev-miranda": [
+        {
+          "range": [
+            7035,
+            7036
+          ],
+          "time": "04:20:13",
+          "spans": [
+            {
+              "index": 7035,
+              "start": 2,
+              "end": 28
+            }
+          ],
+          "observation": "El invitado recurre a una metáfora cinematográfica para explicar el papel que atribuye a Fernández-Miranda en la reforma política."
+        }
+      ],
+      "f07-rev-puente": [
+        {
+          "range": [
+            1853,
+            1854
+          ],
+          "time": "01:05:59",
+          "spans": [
+            {
+              "index": 1853,
+              "start": 19,
+              "end": 31
+            }
+          ],
+          "observation": "Puente es uno de los ministros empleados como ejemplo al comparar estilos de intervención pública."
+        }
+      ],
+      "f07-rev-cuerpo": [
+        {
+          "range": [
+            1863,
+            1864
+          ],
+          "time": "01:06:22",
+          "spans": [
+            {
+              "index": 1863,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El invitado menciona al ministro Cuerpo para ilustrar un estilo de comunicación que valora como moderado."
+        }
+      ],
+      "f07-rev-felipe": [
+        {
+          "range": [
+            7084,
+            7085
+          ],
+          "time": "04:22:07",
+          "spans": [
+            {
+              "index": 7084,
+              "start": 16,
+              "end": 25
+            }
+          ],
+          "observation": "Se debate la diferencia entre el desempeño de Felipe VI y el sistema de acceso al cargo."
+        },
+        {
+          "range": [
+            7091,
+            7092
+          ],
+          "time": "04:22:28",
+          "spans": [
+            {
+              "index": 7091,
+              "start": 7,
+              "end": 16
+            }
+          ],
+          "observation": "La alusión introduce la cuestión del carácter hereditario del cargo."
+        },
+        {
+          "range": [
+            7100,
+            7101
+          ],
+          "time": "04:22:49",
+          "spans": [
+            {
+              "index": 7100,
+              "start": 14,
+              "end": 23
+            }
+          ],
+          "observation": "La comparación con una república es hipotética."
+        }
+      ],
+      "f07-rev-castro": [
+        {
+          "range": [
+            7463,
+            7464
+          ],
+          "time": "04:36:14",
+          "spans": [
+            {
+              "index": 7463,
+              "start": 9,
+              "end": 21
+            }
+          ],
+          "observation": "El invitado atribuye a Castro una protesta sobre el pago por la base estadounidense en Cuba."
+        }
+      ],
+      "f07-rev-nixon": [
+        {
+          "range": [
+            1500,
+            1501
+          ],
+          "time": "00:52:55",
+          "spans": [
+            {
+              "index": 1500,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "index": 1500,
+              "start": 23,
+              "end": 36
+            }
+          ],
+          "observation": "Se cita a Nixon al narrar el desenlace del caso Watergate."
+        },
+        {
+          "range": [
+            6263,
+            6264
+          ],
+          "time": "03:50:36",
+          "spans": [
+            {
+              "index": 6263,
+              "start": 12,
+              "end": 25
+            }
+          ],
+          "observation": "La segunda explicación se centra en el papel de una fuente confidencial."
+        }
+      ],
+      "f07-rev-bezos": [
+        {
+          "range": [
+            1441,
+            1443
+          ],
+          "time": "00:50:46",
+          "spans": [
+            {
+              "index": 1441,
+              "start": 33,
+              "end": 37
+            },
+            {
+              "index": 1442,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "Se menciona a Bezos en una pregunta sobre la presencia pública de empresarios en actos de Trump."
+        }
+      ],
+      "f07-rev-ayuso": [
+        {
+          "range": [
+            5050,
+            5051
+          ],
+          "time": "03:04:39",
+          "spans": [
+            {
+              "index": 5050,
+              "start": 20,
+              "end": 37
+            }
+          ],
+          "observation": "Se nombra a Ayuso al identificar el puesto de su jefe de gabinete."
+        }
+      ],
+      "f07-rev-diaz": [
+        {
+          "range": [
+            1583,
+            1584
+          ],
+          "time": "00:56:09",
+          "spans": [
+            {
+              "index": 1583,
+              "start": 5,
+              "end": 17
+            }
+          ],
+          "observation": "Díaz aparece en un ejemplo hipotético sobre etiquetas ideológicas. El ejemplo no le atribuye la frase."
+        }
+      ],
+      "twp312-edge-roldan": [
+        {
+          "range": [
+            169,
+            174
+          ],
+          "time": "00:06:01",
+          "spans": [
+            {
+              "index": 170,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 170,
+              "start": 12,
+              "end": 28
+            },
+            {
+              "index": 171,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El cargo permite identificar a la persona utilizada como ejemplo al discutir las oportunidades de corrupción."
+        }
+      ],
+      "f07-rev-transicion": [
+        {
+          "range": [
+            7032,
+            7041
+          ],
+          "time": "04:20:05",
+          "spans": [
+            {
+              "index": 7034,
+              "start": 25,
+              "end": 31
+            },
+            {
+              "index": 7035,
+              "start": 11,
+              "end": 28
+            },
+            {
+              "index": 7039,
+              "start": 20,
+              "end": 37
+            },
+            {
+              "index": 7040,
+              "start": 28,
+              "end": 38
+            }
+          ],
+          "observation": "La analogía distingue a quien impulsa una transformación de quien diseña su vía legislativa."
+        }
+      ],
+      "f07-rev-filiacion": [
+        {
+          "range": [
+            7091,
+            7096
+          ],
+          "time": "04:22:28",
+          "spans": [
+            {
+              "index": 7091,
+              "start": 7,
+              "end": 16
+            },
+            {
+              "index": 7094,
+              "start": 13,
+              "end": 17
+            },
+            {
+              "index": 7095,
+              "start": 23,
+              "end": 38
+            }
+          ],
+          "observation": "El parentesco aparece expresamente en el razonamiento sobre la sucesión."
+        }
+      ],
+      "study-v7-supremo-guertel-2020": [
+        {
+          "range": [
+            6075,
+            6086
+          ],
+          "time": "03:43:41",
+          "spans": [
+            {
+              "index": 6076,
+              "start": 3,
+              "end": 5
+            },
+            {
+              "index": 6077,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 6079,
+              "start": 13,
+              "end": 31
+            },
+            {
+              "index": 6081,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "El invitado comenta el alcance económico de la sentencia de Gürtel. El fallo enlazado precisa los importes y el resultado del recurso."
+        }
+      ],
+      "twp312-edge-pp-case": [
+        {
+          "range": [
+            6075,
+            6086
+          ],
+          "time": "03:43:41",
+          "spans": [
+            {
+              "index": 6076,
+              "start": 3,
+              "end": 5
+            },
+            {
+              "index": 6077,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 6079,
+              "start": 13,
+              "end": 31
+            },
+            {
+              "index": 6081,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "El invitado comenta el alcance económico de la sentencia de Gürtel. El fallo enlazado precisa los importes y el resultado del recurso."
+        }
+      ],
+      "twp312-edge-gurtel-topic": [
+        {
+          "range": [
+            6075,
+            6086
+          ],
+          "time": "03:43:41",
+          "spans": [
+            {
+              "index": 6076,
+              "start": 3,
+              "end": 5
+            },
+            {
+              "index": 6077,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 6079,
+              "start": 13,
+              "end": 31
+            },
+            {
+              "index": 6081,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "El invitado comenta el alcance económico de la sentencia de Gürtel. El fallo enlazado precisa los importes y el resultado del recurso."
+        }
+      ],
+      "twp312-gurtel": [
+        {
+          "range": [
+            6075,
+            6086
+          ],
+          "time": "03:43:41",
+          "spans": [
+            {
+              "index": 6076,
+              "start": 3,
+              "end": 5
+            },
+            {
+              "index": 6077,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 6079,
+              "start": 13,
+              "end": 31
+            },
+            {
+              "index": 6081,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "El invitado comenta el alcance económico de la sentencia de Gürtel. El fallo enlazado precisa los importes y el resultado del recurso."
+        }
+      ],
+      "study-v7-supremo-ausbanc-manos-limpias-2024": [
+        {
+          "range": [
+            4221,
+            4229
+          ],
+          "time": "02:32:59",
+          "spans": [
+            {
+              "index": 4222,
+              "start": 17,
+              "end": 35
+            },
+            {
+              "index": 4223,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 4226,
+              "start": 20,
+              "end": 27
+            },
+            {
+              "index": 4228,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El invitado distingue la condena inicial de la absolución posterior. La sentencia aporta la fecha y la identidad de todos los absueltos."
+        }
+      ],
+      "twp312-absolucion-2024": [
+        {
+          "range": [
+            4221,
+            4229
+          ],
+          "time": "02:32:59",
+          "spans": [
+            {
+              "index": 4222,
+              "start": 17,
+              "end": 35
+            },
+            {
+              "index": 4223,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 4226,
+              "start": 20,
+              "end": 27
+            },
+            {
+              "index": 4228,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El invitado distingue la condena inicial de la absolución posterior. La sentencia aporta la fecha y la identidad de todos los absueltos."
+        }
+      ],
+      "twp312-edge-pineda-abs": [
+        {
+          "range": [
+            4221,
+            4229
+          ],
+          "time": "02:32:59",
+          "spans": [
+            {
+              "index": 4222,
+              "start": 17,
+              "end": 35
+            },
+            {
+              "index": 4223,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 4226,
+              "start": 20,
+              "end": 27
+            },
+            {
+              "index": 4228,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El invitado distingue la condena inicial de la absolución posterior. La sentencia aporta la fecha y la identidad de todos los absueltos."
+        }
+      ],
+      "twp312-edge-bernad-abs": [
+        {
+          "range": [
+            4344,
+            4350
+          ],
+          "time": "02:38:01",
+          "spans": [
+            {
+              "index": 4347,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 4348,
+              "start": 6,
+              "end": 13
+            }
+          ],
+          "observation": "El apellido de Bernad aparece deformado cuando se retoma la absolución. La resolución judicial confirma la identidad."
+        }
+      ],
+      "rv145-fuerza-nueva": [
+        {
+          "range": [
+            3956,
+            3958
+          ],
+          "time": "02:22:46",
+          "spans": [
+            {
+              "index": 3956,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 3957,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "La denominación de la organización queda repartida en dos segmentos."
+        }
+      ],
+      "f07-rev-fuerza": [
+        {
+          "range": [
+            3953,
+            3958
+          ],
+          "time": "02:22:39",
+          "spans": [
+            {
+              "index": 3954,
+              "start": 3,
+              "end": 17
+            },
+            {
+              "index": 3956,
+              "start": 16,
+              "end": 26
+            },
+            {
+              "index": 3956,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 3957,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El invitado asocia a Piñar con la organización al describir la trayectoria de Bernad. El pasaje por sí solo no acredita un cargo concreto."
+        }
+      ],
+      "f07-rev-parentesco": [
+        {
+          "range": [
+            3659,
+            3663
+          ],
+          "time": "02:12:29",
+          "spans": [
+            {
+              "index": 3660,
+              "start": 6,
+              "end": 18
+            },
+            {
+              "index": 3661,
+              "start": 11,
+              "end": 31
+            }
+          ],
+          "observation": "Se nombra a Gómez y se indica el cargo de su esposo. La otra referencia identifica al presidente del que se habla."
+        },
+        {
+          "range": [
+            3827,
+            3833
+          ],
+          "time": "02:18:10",
+          "spans": [
+            {
+              "index": 3830,
+              "start": 7,
+              "end": 20
+            },
+            {
+              "index": 3831,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "El entrevistado nombra a Sánchez y el cargo al que se refiere al comentar el personal de confianza."
+        }
+      ],
+      "twp312-pedro-sanchez-contexto": [
+        {
+          "range": [
+            3827,
+            3833
+          ],
+          "time": "02:18:10",
+          "spans": [
+            {
+              "index": 3830,
+              "start": 7,
+              "end": 20
+            },
+            {
+              "index": 3831,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "El entrevistado nombra a Sánchez y el cargo al que se refiere al comentar el personal de confianza."
+        }
+      ],
+      "f07-watergate": [
+        {
+          "range": [
+            1489,
+            1490
+          ],
+          "time": "00:52:28",
+          "spans": [
+            {
+              "index": 1489,
+              "start": 20,
+              "end": 29
+            }
+          ],
+          "observation": "El invitado vuelve al caso al tratar la historia de la investigación periodística."
+        },
+        {
+          "range": [
+            1495,
+            1496
+          ],
+          "time": "00:52:44",
+          "spans": [
+            {
+              "index": 1495,
+              "start": 3,
+              "end": 12
+            }
+          ],
+          "observation": "El invitado vuelve al caso al tratar la historia de la investigación periodística."
+        },
+        {
+          "range": [
+            6213,
+            6214
+          ],
+          "time": "03:48:46",
+          "spans": [
+            {
+              "index": 6213,
+              "start": 13,
+              "end": 22
+            }
+          ],
+          "observation": "El invitado vuelve al caso al tratar la historia de la investigación periodística."
+        },
+        {
+          "range": [
+            6302,
+            6303
+          ],
+          "time": "03:52:23",
+          "spans": [
+            {
+              "index": 6302,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El invitado vuelve al caso al tratar la historia de la investigación periodística."
+        },
+        {
+          "range": [
+            6311,
+            6312
+          ],
+          "time": "03:52:45",
+          "spans": [
+            {
+              "index": 6311,
+              "start": 22,
+              "end": 31
+            }
+          ],
+          "observation": "El invitado vuelve al caso al tratar la historia de la investigación periodística."
+        },
+        {
+          "range": [
+            6313,
+            6314
+          ],
+          "time": "03:52:48",
+          "spans": [
+            {
+              "index": 6313,
+              "start": 21,
+              "end": 30
+            }
+          ],
+          "observation": "El invitado vuelve al caso al tratar la historia de la investigación periodística."
+        },
+        {
+          "range": [
+            6315,
+            6316
+          ],
+          "time": "03:52:53",
+          "spans": [
+            {
+              "index": 6315,
+              "start": 15,
+              "end": 24
+            }
+          ],
+          "observation": "El invitado vuelve al caso al tratar la historia de la investigación periodística."
+        },
+        {
+          "range": [
+            6337,
+            6338
+          ],
+          "time": "03:53:50",
+          "spans": [
+            {
+              "index": 6337,
+              "start": 28,
+              "end": 37
+            }
+          ],
+          "observation": "El invitado vuelve al caso al tratar la historia de la investigación periodística."
+        },
+        {
+          "range": [
+            6790,
+            6791
+          ],
+          "time": "04:10:40",
+          "spans": [
+            {
+              "index": 6790,
+              "start": 9,
+              "end": 18
+            }
+          ],
+          "observation": "El invitado vuelve al caso al tratar la historia de la investigación periodística."
+        }
+      ],
+      "f07-rev-nixon-watergate": [
+        {
+          "range": [
+            1495,
+            1503
+          ],
+          "time": "00:52:44",
+          "spans": [
+            {
+              "index": 1495,
+              "start": 3,
+              "end": 12
+            },
+            {
+              "index": 1500,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "index": 1501,
+              "start": 33,
+              "end": 40
+            }
+          ],
+          "observation": "El relato coloca la dimisión después de la investigación. La cronología aporta la fecha exacta."
+        }
+      ],
+      "cv26-kitchen": [
+        {
+          "range": [
+            6314,
+            6315
+          ],
+          "time": "03:52:51",
+          "spans": [
+            {
+              "index": 6314,
+              "start": 26,
+              "end": 33
+            }
+          ],
+          "observation": "El caso español se usa como referencia para una comparación."
+        }
+      ],
+      "f07-rev-comparacion": [
+        {
+          "range": [
+            6311,
+            6316
+          ],
+          "time": "03:52:45",
+          "spans": [
+            {
+              "index": 6311,
+              "start": 22,
+              "end": 31
+            },
+            {
+              "index": 6314,
+              "start": 3,
+              "end": 18
+            },
+            {
+              "index": 6314,
+              "start": 26,
+              "end": 33
+            }
+          ],
+          "observation": "La semejanza se presenta como limitada. Se conservan separados los dos casos."
+        }
+      ],
+      "study-v7-watergate-1972": [
+        {
+          "range": [
+            1488,
+            1497
+          ],
+          "time": "00:52:26",
+          "spans": [
+            {
+              "index": 1489,
+              "start": 15,
+              "end": 29
+            },
+            {
+              "index": 1492,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 1493,
+              "start": 12,
+              "end": 38
+            },
+            {
+              "index": 1495,
+              "start": 3,
+              "end": 12
+            }
+          ],
+          "observation": "El relato sitúa la intrusión a principios de junio de 1972. La reseña del Senado permite corregir el día al 17 de junio."
+        }
+      ],
+      "study-v7-nixon-dimision-1974": [
+        {
+          "range": [
+            1496,
+            1504
+          ],
+          "time": "00:52:47",
+          "spans": [
+            {
+              "index": 1496,
+              "start": 31,
+              "end": 39
+            },
+            {
+              "index": 1500,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "index": 1501,
+              "start": 33,
+              "end": 40
+            }
+          ],
+          "observation": "El invitado recuerda la dimisión al comentar la investigación. La fecha exacta procede de los Archivos Nacionales."
+        }
+      ]
+    },
+    "ideas": [
+      {
+        "id": "idea-f07-rev-propiedad",
+        "title": "Un cambio de propietario obliga a fechar las comparaciones entre etapas de un periódico",
+        "statement": "El ejemplo del Washington Post enlaza a su propietario actual con el recuerdo de Watergate. Para atribuir una línea editorial a un dueño resulta decisivo comprobar a qué etapa corresponde cada decisión.",
+        "kind": "concepto",
+        "domain": "Historia del periodismo",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F07",
+          "title": "The Wild Project #312 - Javi Chicote | Guantánamo, espías y corrupción",
+          "location": "00:52:15–00:52:29",
+          "exactQuote": false
+        },
+        "inquiry": "¿Quién era propietario y qué equipo dirigía la redacción en la fecha investigada?",
+        "evidence": [
+          {
+            "sourceId": "F07",
+            "anchor": "00:52:15–00:52:29",
+            "segmentRange": [
+              1483,
+              1491
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El invitado pasa de la propiedad actual del periódico a una investigación realizada bajo otra dirección."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "r-f07-rev-propiedad",
+        "from": "idea-f07-rev-propiedad",
+        "to": "idea-0328",
+        "kind": "complementa",
+        "note": "Atribuir un alineamiento político al propietario exige situar cada decisión en su periodo.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F07",
+            "anchor": "00:52:15–00:52:29",
+            "segmentRange": [
+              1483,
+              1491
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El invitado pasa de la propiedad actual del periódico a una investigación realizada bajo otra dirección."
+          }
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "name": "Donald Trump",
+        "id": "on-donald-trump",
+        "disposition": "alta en la fuente",
+        "occurrences": 6
+      },
+      {
+        "name": "Elon Musk",
+        "id": "on-elon-musk",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Felipe González",
+        "id": "on-felipe-gonzalez",
+        "disposition": "alta en la fuente",
+        "occurrences": 5
+      },
+      {
+        "name": "Nicolás Maduro",
+        "id": "on-nicolas-maduro",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "José Manuel Villarejo",
+        "id": "cv26-villarejo",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Santos Cerdán",
+        "id": "cv26-santos-cerdan",
+        "disposition": "alta en la fuente",
+        "occurrences": 2
+      },
+      {
+        "name": "Risto Mejide",
+        "id": "cv26-risto-mejide",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Adolfo Suárez",
+        "id": "cv26-suarez",
+        "disposition": "alta en la fuente",
+        "occurrences": 2
+      },
+      {
+        "name": "Luis Roldán",
+        "id": "twp312-luis-roldan",
+        "disposition": "variante",
+        "occurrences": 1
+      },
+      {
+        "name": "Sofía de Grecia",
+        "id": "rv145-sofia",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Blas Piñar",
+        "id": "rv145-blas-pinar",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "David Jiménez",
+        "id": "f75-david-jimenez",
+        "disposition": "alta en la fuente",
+        "occurrences": 6
+      },
+      {
+        "name": "Torcuato Fernández-Miranda",
+        "id": "f78-torcuato",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Óscar Puente",
+        "id": "f79-oscar-puente",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Carlos Cuerpo",
+        "id": "f79-carlos-cuerpo",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Felipe VI",
+        "id": "sf1821-felipe-vi",
+        "disposition": "alta en la fuente",
+        "occurrences": 3
+      },
+      {
+        "name": "Fidel Castro",
+        "id": "sf1821-fidel-castro",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Richard Nixon",
+        "id": "sf1821-richard-nixon",
+        "disposition": "alta en la fuente",
+        "occurrences": 3
+      },
+      {
+        "name": "Jeff Bezos",
+        "id": "sf1821-jeff-bezos",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Isabel Díaz Ayuso",
+        "id": "f80-isabel-diaz-ayuso",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Yolanda Díaz",
+        "id": "f82-yolanda-diaz",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      }
+    ]
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
