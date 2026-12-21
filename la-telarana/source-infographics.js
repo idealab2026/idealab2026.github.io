@@ -4,7 +4,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "02": "/la-telarana/infografias/f02-resumen-ceuta-frontera-y-elecciones.png",
   "03": "/la-telarana/infografias/f03-resumen-joaquin-abad-prensa-y-poder.png",
   "04": "/la-telarana/infografias/f04-seis-casos-de-corrupcion-en-espana.png",
-  "05": "/la-telarana/infografias/f05-mapa-politico-y-prueba-judicial.png",
+  "05": "/la-telarana/infografias/f05-resumen-mapa-del-pp-en-cifras.png",
   "06": "/la-telarana/infografias/f06-villarejo-testimonio-y-prueba.png",
   "07": "/la-telarana/infografias/f07-chicote-periodismo-de-investigacion.png",
   "08": "/la-telarana/infografias/f08-venezuela-villarejo-documentos.png",
