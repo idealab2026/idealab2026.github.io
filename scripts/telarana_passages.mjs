@@ -39,9 +39,16 @@ export function applyPassages(review,entries,captions,graph,code){
    if(base.type==="acontecimiento"||base.mode==="externo"){
     if(base.url&&!base.url.startsWith(metadata.url))value.documentEvidence={url:base.url,label:base.sourceLabel||"Fuente de contraste"};
    }
+   if(code!=="01"&&pin.support&&base.mode==="ficha"){
+    value.status="mencion_en_la_transcripcion";
+    value.detail="";
+   }
    delete value.sourceLabel;delete value.locatorTime;
    value.url=code==="05"?metadata.url:metadata.url+"&t="+pin.time.split(":").reduce((n,s)=>n*60+Number(s),0)+"s";
-   if(number===0&&!keep)Object.assign(rec,value);else entries.push(value);
+   if(number===0&&!keep){
+    if(code!=="01"&&pin.support){delete rec.sourceLabel;delete rec.locatorTime;}
+    Object.assign(rec,value);
+   }else entries.push(value);
   }
  }
  for(const item of [...review.nodes,...review.edges]){
