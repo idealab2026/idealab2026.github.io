@@ -1,6 +1,6 @@
 /* Material gráfico editorial de fuentes; solo rutas públicas propias, sin enlaces privados ni cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
-  "01": "/la-telarana/infografias/f01-villarejo-archivos-y-poder.png",
+  "01": "/la-telarana/infografias/f01-resumen-villarejo-y-los-archivos.png",
   "02": "/la-telarana/infografias/f02-ceuta-entrevista-y-documentos.png",
   "03": "/la-telarana/infografias/f03-entrevista-y-evidencia.png",
   "04": "/la-telarana/infografias/f04-seis-casos-de-corrupcion-en-espana.png",

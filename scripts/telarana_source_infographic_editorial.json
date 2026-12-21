@@ -1,102 +1,67 @@
 [
   {
     "code": "01",
-    "file": "f01-villarejo-archivos-y-poder.png",
+    "file": "f01-resumen-villarejo-y-los-archivos.png",
     "tags": "PÓDCAST  ·  F01",
-    "title": "Villarejo, archivos\ny poder",
-    "credit": "Pedro Baños entrevista a José Manuel Villarejo",
+    "title": "Villarejo y sus\narchivos secretos",
+    "credit": "José Manuel Villarejo y Pedro Baños\nEl Canal del Coronel",
     "accent": "294754",
     "tint": "E0E9E9",
-    "thesis": "Villarejo reconstruye su trayectoria y su papel en casos públicos. La entrevista permite seguir su versión y preguntar qué documentos sostienen cada afirmación.",
-    "section": "Seis claves de la entrevista",
+    "thesis": "Villarejo guardaba en una caja fuerte cuatro décadas de información. Tras su detención, la disputa pasó a ser quién podía consultar los archivos y qué parte se hacía pública.",
+    "section": "De la caja fuerte al juzgado",
     "keys": [
       {
-        "title": "La voz del invitado",
-        "body": "Villarejo relata su carrera policial y sus vínculos con servicios de inteligencia.",
-        "icon": "person.text.rectangle"
+        "title": "Los 14 terabytes",
+        "period": "4:13",
+        "body": "Dice que en 2017 se llevaron de su casa teléfonos y discos duros. Reclama para su defensa una copia íntegra de los archivos que la Fiscalía podía usar para acusarlo.",
+        "icon": "externaldrive"
       },
       {
-        "title": "Archivos y custodia",
-        "body": "El acceso a las grabaciones importa tanto como su origen, integridad y custodia.",
-        "icon": "archivebox"
+        "title": "Dos servicios",
+        "period": "26:29",
+        "body": "Villarejo defiende separar el espionaje exterior del interior. Sostiene que un servicio civil habría hecho de contrapeso al poder del CESID y de su sucesor, el CNI.",
+        "icon": "network"
       },
       {
-        "title": "Tándem y Kitchen",
-        "body": "El invitado cuenta su versión de procedimientos en los que está directamente interesado.",
-        "icon": "folder"
+        "title": "La operación Kitchen",
+        "period": "43:59",
+        "body": "Villarejo justifica las pesquisas sobre el dinero de Luis Bárcenas. Años después, dice, supo que Rajoy buscaba audios comprometedores. Admite que nunca los oyó.",
+        "icon": "magnifyingglass"
       },
       {
-        "title": "Control de la inteligencia",
-        "body": "La charla plantea cómo se supervisa el uso de información sensible.",
-        "icon": "eye"
+        "title": "El destino de un informe",
+        "period": "49:40",
+        "body": "Describe su tarea como reunir datos de informadores y contrastarlos. Quien recibía el informe decidía si lo archivaba, actuaba o lo llevaba ante un juez.",
+        "icon": "doc.text"
       },
       {
-        "title": "Monarquía y 23-F",
-        "body": "Los recuerdos e interpretaciones se leen junto al contexto histórico documentado.",
-        "icon": "building.columns"
+        "title": "Prisión preventiva",
+        "period": "55:13",
+        "body": "Pasó más de tres años en prisión preventiva. Cuenta que desde allí apenas podía defenderse y que, al salir, pidió al juez que explicara por qué se llevaron sus diarios.",
+        "icon": "lock"
       },
       {
-        "title": "Las hipótesis sobre el 11-M",
-        "body": "La entrevista recoge atribuciones cuya responsabilidad exige pruebas propias.",
-        "icon": "questionmark.diamond"
+        "title": "Su hipótesis del 11-M",
+        "period": "1:30:11",
+        "body": "Atribuye a Francia y Marruecos un plan para frenar la influencia española en el Mediterráneo. Es una acusación de Villarejo sin pruebas que acrediten esa autoría.",
+        "icon": "globe.europe.africa"
       }
     ],
-    "topics": [
-      {
-        "title": "Inteligencia",
-        "body": "",
-        "icon": "eye"
-      },
-      {
-        "title": "Prueba judicial",
-        "body": "",
-        "icon": "checkmark.seal"
-      },
-      {
-        "title": "Grabaciones",
-        "body": "",
-        "icon": "waveform"
-      },
-      {
-        "title": "Archivos",
-        "body": "",
-        "icon": "archivebox"
-      },
-      {
-        "title": "Monarquía",
-        "body": "",
-        "icon": "building.columns"
-      },
-      {
-        "title": "Control institucional",
-        "body": "",
-        "icon": "lock.shield"
-      },
-      {
-        "title": "Tándem",
-        "body": "",
-        "icon": "folder"
-      },
-      {
-        "title": "Relato autobiográfico",
-        "body": "",
-        "icon": "person.text.rectangle"
-      }
-    ],
-    "reading": "Entrevista y expediente",
+    "topics": [],
+    "reading": "Las escuchas y la Corona",
     "notes": [
       {
-        "title": "Lo que aporta el episodio",
-        "body": "Identifica las posiciones del presentador y del invitado, los asuntos planteados y el lenguaje con que se defienden.",
-        "icon": "mic"
+        "title": "El teléfono de Juan Carlos I",
+        "body": "Villarejo denunció que el CESID escuchaba al rey. Años después cambió de opinión y atribuyó las escuchas a un intento de protegerlo.",
+        "icon": "phone"
       },
       {
-        "title": "Lo que aporta un documento",
-        "body": "Una resolución o un registro con fecha permite comprobar una actuación concreta. Su alcance depende del caso y de lo que acredita.",
-        "icon": "doc.text.magnifyingglass"
+        "title": "La función de Felipe VI",
+        "body": "Propone que, en una crisis extrema, el rey pueda disolver las Cortes y convocar elecciones por iniciativa propia.",
+        "icon": "crown"
       }
     ],
-    "footer": "Para seguir una afirmación, localiza quién la hace, en qué momento y qué evidencia permite comprobarla."
+    "footer": "Villarejo admite que aceptó que se registrara su actividad las 24 horas. Confiaba en que aquellas grabaciones nunca saldrían a la luz."
   },
   {
     "code": "02",
