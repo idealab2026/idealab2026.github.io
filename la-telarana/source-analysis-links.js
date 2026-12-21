@@ -2,7 +2,7 @@
 (function(global){
 "use strict";
 // La dirección solo identifica el capítulo. La lectura se resuelve en el equipo del propietario.
-var privateViews={91:"idealab-telarana://lectura/f91/3"};
+var privateViews={91:"/la-telarana/lectura/f91-03/"};
 var previousReports={
   91:"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view"
 };
@@ -29,18 +29,18 @@ function cell(source){
   var a=document.createElement("a");
   a.className="sources-open-link";
   a.href=url;
-  if(!privateViews[source.order])a.target="_blank";
+  a.target="_blank";
   a.rel="noopener noreferrer";
   a.textContent=privateViews[source.order]?"Ver análisis privado ↗":"Ver análisis visual ↗";
   var label="F"+String(source.order).padStart(2,"0");
-  a.setAttribute("aria-label",privateViews[source.order]?"Abrir el análisis visual privado de "+label+" · capítulo 3 en el lector local":source.order===5?"Abrir el análisis y las referencias documentales de "+label:locatorsOnly?"Abrir las extracciones y localizadores de "+label:"Abrir la vista pública de "+label+" con transcripción íntegra");
+  a.setAttribute("aria-label",privateViews[source.order]?"Abrir el análisis visual privado de "+label+" · capítulo 3 en otra pestaña":source.order===5?"Abrir el análisis y las referencias documentales de "+label:locatorsOnly?"Abrir las extracciones y localizadores de "+label:"Abrir la vista pública de "+label+" con transcripción íntegra");
   td.appendChild(a);
  }
  var note=document.createElement("small");
  note.className="sources-analysis-note";
  note.textContent=source.book?"Texto no público por derechos de autor; acceso solo del propietario.":source.order===5?"Análisis documental público. La copia literal se conserva en privado.":locatorsOnly?"Localizadores públicos. La transcripción íntegra está en Drive institucional.":url?"Transcripción íntegra pública con extracciones señaladas.":"Vista de análisis en preparación.";
  if(previousReports[source.order]){
-  note.textContent="Capítulo 3 · Requiere el lector local del propietario. ";
+  note.textContent="Capítulo 3 · Copia privada del propietario. ";
   var previous=document.createElement("a");
   previous.href=previousReports[source.order];
   previous.target="_blank";previous.rel="noopener noreferrer";

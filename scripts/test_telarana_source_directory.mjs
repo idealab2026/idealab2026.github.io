@@ -169,17 +169,32 @@ table.mount({engine:withBooks,details:new Elem("details"),body:booksBody,search:
 assert.deepEqual(booksBody.children.map(row=>row.children[0].textContent),["F83","F84","F85","F86","F87","F88","F89","F90","F91"]);
 assert(booksBody.children.every(row=>row.children[3].textContent==="Libro"));
 const f91Analysis=booksBody.children.find(row=>row.children[0].textContent==="F91").children[9];
-assert.equal(f91Analysis.children[0].href,"idealab-telarana://lectura/f91/3");
-assert.equal(f91Analysis.children[0].target,undefined,"No abrir otra pestaña vacía al invocar el lector");
+assert.equal(f91Analysis.children[0].href,"/la-telarana/lectura/f91-03/");
+assert.equal(f91Analysis.children[0].target,"_blank","El lector se abre en una pestaña independiente");
 assert.match(f91Analysis.children[0].attrs["aria-label"],/F91 .*capítulo 3/);
+assert.equal(f91Analysis.children[0].rel,"noopener noreferrer");
+{
+ const folder="la-telarana/lectura/f91-03/";
+ const frame=fs.readFileSync(folder+"index.html","utf8");
+ const code=fs.readFileSync(folder+"lector.js","utf8");
+ const files=fs.readdirSync(folder).sort();
+ assert.deepEqual(files,["index.html","lector.css","lector.js"],"El visor público solo distribuye su interfaz");
+ assert(frame.includes("connect-src 'none'")&&frame.includes("form-action 'none'"));
+ assert(frame.includes('type="file"')&&frame.includes('type="password"'));
+ assert(frame.includes('sandbox="allow-scripts')&&!frame.includes("allow-same-origin"));
+ assert(!/drive\.google|docs\.google|<script[^>]+application\/json|file:\/\/|idealab-telarana:|fetch\(|XMLHttpRequest|sendBeacon/i.test(frame+code));
+ assert(code.includes('crypto.subtle.digest("SHA-256"')&&code.includes('crypto.subtle.encrypt('));
+ assert(code.includes("indexedDB.open(")&&code.includes("crypto.subtle.deriveKey("));
+ assert(fs.readFileSync(".github/workflows/pages.yml","utf8").includes("cp "+folder+"{index.html,lector.css,lector.js}"));
+}
 assert.equal(f91Analysis.children[1].children[0].href,"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view");
-assert(f91Analysis.children[1].textContent.includes("lector local del propietario"));
+assert(f91Analysis.children[1].textContent.includes("Copia privada del propietario"));
 for(const row of booksBody.children.slice(0,-1)){
  assert.equal(row.children[9].children.length,1);
  assert(row.children[9].children[0].textContent.includes("no público por derechos de autor"));
 }
 for(const file of ["index.html","ideas/index.html"]){
- assert(fs.readFileSync(root+file,"utf8").includes("source-analysis-links.js?v=f91-c03-local"));
+ assert(fs.readFileSync(root+file,"utf8").includes("source-analysis-links.js?v=f91-c03-web"));
 }
 assert.equal(table.rowsFor(withBooks.entries(),"F84","todas","order-asc")[0].id,sapiens.id);
 const bookDisclosure=booksBody.children.find(row=>row.children[0].textContent==="F84").children[1].children[0];
