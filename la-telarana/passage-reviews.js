@@ -8888,6 +8888,1895 @@ const reviews = {
           ],
           "observation": "El invitado nombra al CNI como supuesto conocedor de una reunión. Esta declaración no acredita el contenido de un informe."
         }
+      ],
+      "ce26-ceuta-crisis": [
+        {
+          "range": [
+            1651,
+            1656
+          ],
+          "time": "01:03:43",
+          "spans": [
+            {
+              "index": 1652,
+              "start": 3,
+              "end": 30
+            },
+            {
+              "index": 1653,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "El invitado califica la entrada en Ceuta como una prueba para el Gobierno. La cronología oficial aporta las fechas y las vías de entrada. La expresión que emplea es una valoración.",
+          "support": "mixta"
+        }
+      ],
+      "study-v2-ceuta-crisis-2026": [
+        {
+          "range": [
+            1651,
+            1656
+          ],
+          "time": "01:03:43",
+          "spans": [
+            {
+              "index": 1652,
+              "start": 3,
+              "end": 30
+            },
+            {
+              "index": 1653,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "El invitado califica la entrada en Ceuta como una prueba para el Gobierno. La cronología oficial aporta las fechas y las vías de entrada. La expresión que emplea es una valoración.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-espana-gobierno": [
+        {
+          "range": [
+            278,
+            285
+          ],
+          "time": "00:11:12",
+          "spans": [
+            {
+              "index": 280,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 281,
+              "start": 20,
+              "end": 40
+            },
+            {
+              "index": 282,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 283,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Baños plantea una posible connivencia en una pregunta. El fragmento identifica al Gobierno español y recoge una sospecha sin acreditar un acuerdo.",
+          "support": "testimonio"
+        }
+      ],
+      "ce26-interior": [
+        {
+          "range": [
+            499,
+            506
+          ],
+          "time": "00:19:55",
+          "spans": [
+            {
+              "index": 504,
+              "start": 24,
+              "end": 37
+            },
+            {
+              "index": 505,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "Se menciona la Secretaría de Estado de Interior al recordar una conversación. La referencia identifica el área ministerial, sin precisar el contenido de un expediente.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-policia": [
+        {
+          "range": [
+            268,
+            276
+          ],
+          "time": "00:10:54",
+          "spans": [
+            {
+              "index": 272,
+              "start": 0,
+              "end": 37
+            },
+            {
+              "index": 273,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 273,
+              "start": 10,
+              "end": 27
+            }
+          ],
+          "observation": "Baños enumera servicios de información y distingue el de la policía del de la Guardia Civil. La denominación institucional procede del contraste.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-dgst": [
+        {
+          "range": [
+            1217,
+            1224
+          ],
+          "time": "00:47:41",
+          "spans": [
+            {
+              "index": 1220,
+              "start": 16,
+              "end": 32
+            },
+            {
+              "index": 1221,
+              "start": 0,
+              "end": 35
+            }
+          ],
+          "observation": "El relato diferencia dos servicios marroquíes por sus funciones. Las siglas oficiales se obtienen del documento enlazado. El pasaje no detalla los destinatarios de una nota.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-dged": [
+        {
+          "range": [
+            1217,
+            1224
+          ],
+          "time": "00:47:41",
+          "spans": [
+            {
+              "index": 1220,
+              "start": 16,
+              "end": 32
+            },
+            {
+              "index": 1221,
+              "start": 0,
+              "end": 35
+            }
+          ],
+          "observation": "El relato diferencia dos servicios marroquíes por sus funciones. Las siglas oficiales se obtienen del documento enlazado. El pasaje no detalla los destinatarios de una nota.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-avisos": [
+        {
+          "range": [
+            1247,
+            1255
+          ],
+          "time": "00:48:51",
+          "spans": [
+            {
+              "index": 1247,
+              "start": 9,
+              "end": 38
+            },
+            {
+              "index": 1248,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1250,
+              "start": 12,
+              "end": 39
+            }
+          ],
+          "observation": "El diálogo afirma que el CNI transmitió información al Gobierno. El registro documental identifica los avisos concretos de julio. La fecha de marzo se refiere a una supuesta reunión.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-edge-8": [
+        {
+          "range": [
+            1247,
+            1255
+          ],
+          "time": "00:48:51",
+          "spans": [
+            {
+              "index": 1247,
+              "start": 9,
+              "end": 38
+            },
+            {
+              "index": 1248,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1250,
+              "start": 12,
+              "end": 39
+            }
+          ],
+          "observation": "El diálogo afirma que el CNI transmitió información al Gobierno. El registro documental identifica los avisos concretos de julio. La fecha de marzo se refiere a una supuesta reunión.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-debate-alertas": [
+        {
+          "range": [
+            111,
+            117
+          ],
+          "time": "00:04:13",
+          "spans": [
+            {
+              "index": 112,
+              "start": 28,
+              "end": 40
+            },
+            {
+              "index": 113,
+              "start": 0,
+              "end": 39
+            },
+            {
+              "index": 114,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 114,
+              "start": 26,
+              "end": 39
+            },
+            {
+              "index": 115,
+              "start": 16,
+              "end": 26
+            }
+          ],
+          "observation": "Villarejo cuestiona que los servicios ignoraran lo que se preparaba. Distinguir conocimiento previo y alerta formal exige consultar las comunicaciones.",
+          "support": "testimonio"
+        }
+      ],
+      "ce26-edge-3": [
+        {
+          "range": [
+            111,
+            117
+          ],
+          "time": "00:04:13",
+          "spans": [
+            {
+              "index": 112,
+              "start": 28,
+              "end": 40
+            },
+            {
+              "index": 113,
+              "start": 0,
+              "end": 39
+            },
+            {
+              "index": 114,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 114,
+              "start": 26,
+              "end": 39
+            },
+            {
+              "index": 115,
+              "start": 16,
+              "end": 26
+            }
+          ],
+          "observation": "Villarejo cuestiona que los servicios ignoraran lo que se preparaba. Distinguir conocimiento previo y alerta formal exige consultar las comunicaciones.",
+          "support": "testimonio"
+        }
+      ],
+      "ce26-edge-14": [
+        {
+          "range": [
+            111,
+            117
+          ],
+          "time": "00:04:13",
+          "spans": [
+            {
+              "index": 112,
+              "start": 28,
+              "end": 40
+            },
+            {
+              "index": 113,
+              "start": 0,
+              "end": 39
+            },
+            {
+              "index": 114,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 114,
+              "start": 26,
+              "end": 39
+            },
+            {
+              "index": 115,
+              "start": 16,
+              "end": 26
+            }
+          ],
+          "observation": "Villarejo cuestiona que los servicios ignoraran lo que se preparaba. Distinguir conocimiento previo y alerta formal exige consultar las comunicaciones.",
+          "support": "testimonio"
+        }
+      ],
+      "ce26-hipotesis-marruecos": [
+        {
+          "range": [
+            1253,
+            1270
+          ],
+          "time": "00:49:00",
+          "spans": [
+            {
+              "index": 1253,
+              "start": 16,
+              "end": 31
+            },
+            {
+              "index": 1254,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 1260,
+              "start": 6,
+              "end": 34
+            },
+            {
+              "index": 1261,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 1262,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1268,
+              "start": 17,
+              "end": 40
+            },
+            {
+              "index": 1269,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Villarejo describe una supuesta reunión preparatoria y sostiene que el CNI conocía sus detalles. El relato no prueba que un servicio extranjero organizara la entrada.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1273,
+            1279
+          ],
+          "time": "00:49:43",
+          "spans": [
+            {
+              "index": 1274,
+              "start": 33,
+              "end": 39
+            },
+            {
+              "index": 1275,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 1276,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "La continuación sitúa la discusión en Ceuta y da paso a una propuesta de respuesta. Por sí sola no acredita la hipótesis sobre la preparación.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1304,
+            1315
+          ],
+          "time": "00:50:51",
+          "spans": [
+            {
+              "index": 1306,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 1309,
+              "start": 4,
+              "end": 23
+            },
+            {
+              "index": 1311,
+              "start": 12,
+              "end": 27
+            },
+            {
+              "index": 1312,
+              "start": 9,
+              "end": 25
+            }
+          ],
+          "observation": "El invitado interpreta la retirada como indicio de planificación militar. La secuencia que describe es su argumento, sin verificación independiente.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1323,
+            1329
+          ],
+          "time": "00:51:39",
+          "spans": [
+            {
+              "index": 1324,
+              "start": 25,
+              "end": 36
+            },
+            {
+              "index": 1325,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1325,
+              "start": 24,
+              "end": 37
+            },
+            {
+              "index": 1327,
+              "start": 0,
+              "end": 37
+            }
+          ],
+          "observation": "Villarejo afirma que se identificó a militares y a personal de inteligencia. La atribución de responsabilidades sigue siendo su hipótesis.",
+          "support": "testimonio"
+        }
+      ],
+      "ce26-edge-17": [
+        {
+          "range": [
+            1253,
+            1270
+          ],
+          "time": "00:49:00",
+          "spans": [
+            {
+              "index": 1253,
+              "start": 16,
+              "end": 31
+            },
+            {
+              "index": 1254,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 1260,
+              "start": 6,
+              "end": 34
+            },
+            {
+              "index": 1261,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 1262,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1268,
+              "start": 17,
+              "end": 40
+            },
+            {
+              "index": 1269,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Villarejo describe una supuesta reunión preparatoria y sostiene que el CNI conocía sus detalles. El relato no prueba que un servicio extranjero organizara la entrada.",
+          "support": "testimonio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F02",
+            "url": "https://zarza.com/podcasts/el-canal-del-coronel-7082028/episodio/elecciones-2026-el-escandalo-que-podria-sacudir-espana/",
+            "contribution": "La publicación identifica al presentador y al invitado y sitúa los temas de la conversación. Las afirmaciones corresponden a los interlocutores."
+          }
+        },
+        {
+          "range": [
+            1273,
+            1279
+          ],
+          "time": "00:49:43",
+          "spans": [
+            {
+              "index": 1274,
+              "start": 33,
+              "end": 39
+            },
+            {
+              "index": 1275,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 1276,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "La continuación sitúa la discusión en Ceuta y da paso a una propuesta de respuesta. Por sí sola no acredita la hipótesis sobre la preparación.",
+          "support": "contexto",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F02",
+            "url": "https://zarza.com/podcasts/el-canal-del-coronel-7082028/episodio/elecciones-2026-el-escandalo-que-podria-sacudir-espana/",
+            "contribution": "La publicación identifica al presentador y al invitado y sitúa los temas de la conversación. Las afirmaciones corresponden a los interlocutores."
+          }
+        },
+        {
+          "range": [
+            1304,
+            1315
+          ],
+          "time": "00:50:51",
+          "spans": [
+            {
+              "index": 1306,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 1309,
+              "start": 4,
+              "end": 23
+            },
+            {
+              "index": 1311,
+              "start": 12,
+              "end": 27
+            },
+            {
+              "index": 1312,
+              "start": 9,
+              "end": 25
+            }
+          ],
+          "observation": "El invitado interpreta la retirada como indicio de planificación militar. La secuencia que describe es su argumento, sin verificación independiente.",
+          "support": "testimonio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F02",
+            "url": "https://zarza.com/podcasts/el-canal-del-coronel-7082028/episodio/elecciones-2026-el-escandalo-que-podria-sacudir-espana/",
+            "contribution": "La publicación identifica al presentador y al invitado y sitúa los temas de la conversación. Las afirmaciones corresponden a los interlocutores."
+          }
+        },
+        {
+          "range": [
+            1323,
+            1329
+          ],
+          "time": "00:51:39",
+          "spans": [
+            {
+              "index": 1324,
+              "start": 25,
+              "end": 36
+            },
+            {
+              "index": 1325,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1325,
+              "start": 24,
+              "end": 37
+            },
+            {
+              "index": 1327,
+              "start": 0,
+              "end": 37
+            }
+          ],
+          "observation": "Villarejo afirma que se identificó a militares y a personal de inteligencia. La atribución de responsabilidades sigue siendo su hipótesis.",
+          "support": "testimonio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F02",
+            "url": "https://zarza.com/podcasts/el-canal-del-coronel-7082028/episodio/elecciones-2026-el-escandalo-que-podria-sacudir-espana/",
+            "contribution": "La publicación identifica al presentador y al invitado y sitúa los temas de la conversación. Las afirmaciones corresponden a los interlocutores."
+          }
+        }
+      ],
+      "ce26-narcotrafico": [
+        {
+          "range": [
+            1056,
+            1062
+          ],
+          "time": "00:41:38",
+          "spans": [
+            {
+              "index": 1056,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1057,
+              "start": 7,
+              "end": 13
+            },
+            {
+              "index": 1059,
+              "start": 12,
+              "end": 40
+            },
+            {
+              "index": 1061,
+              "start": 16,
+              "end": 30
+            }
+          ],
+          "observation": "El invitado atribuye el control del narcotráfico al Majzén y pasa a hablar de España. Es otro tema de la entrevista. No demuestra una relación causal con la entrada en Ceuta.",
+          "support": "testimonio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F02",
+            "url": "https://zarza.com/podcasts/el-canal-del-coronel-7082028/episodio/elecciones-2026-el-escandalo-que-podria-sacudir-espana/",
+            "contribution": "La publicación identifica al presentador y al invitado y sitúa los temas de la conversación. Las afirmaciones corresponden a los interlocutores."
+          }
+        }
+      ],
+      "ce26-edge-18": [
+        {
+          "range": [
+            1056,
+            1062
+          ],
+          "time": "00:41:38",
+          "spans": [
+            {
+              "index": 1056,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1057,
+              "start": 7,
+              "end": 13
+            },
+            {
+              "index": 1059,
+              "start": 12,
+              "end": 40
+            },
+            {
+              "index": 1061,
+              "start": 16,
+              "end": 30
+            }
+          ],
+          "observation": "El invitado atribuye el control del narcotráfico al Majzén y pasa a hablar de España. Es otro tema de la entrevista. No demuestra una relación causal con la entrada en Ceuta.",
+          "support": "testimonio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F02",
+            "url": "https://zarza.com/podcasts/el-canal-del-coronel-7082028/episodio/elecciones-2026-el-escandalo-que-podria-sacudir-espana/",
+            "contribution": "La publicación identifica al presentador y al invitado y sitúa los temas de la conversación. Las afirmaciones corresponden a los interlocutores."
+          }
+        }
+      ],
+      "ce26-casteleiro": [
+        {
+          "range": [
+            150,
+            151
+          ],
+          "time": "00:05:52",
+          "spans": [
+            {
+              "index": 150,
+              "start": 14,
+              "end": 37
+            }
+          ],
+          "observation": "El invitado nombra a la directora por su nombre de pila. El pasaje sobre la comisión precisa el servicio y la documentación aporta el apellido y el nombramiento.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            157,
+            165
+          ],
+          "time": "00:06:12",
+          "spans": [
+            {
+              "index": 161,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 159,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "Se precisa el cargo de la persona de la que se venía hablando. La explicación de su ausencia es la versión del invitado.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-full-a14": [
+        {
+          "range": [
+            150,
+            151
+          ],
+          "time": "00:05:52",
+          "spans": [
+            {
+              "index": 150,
+              "start": 14,
+              "end": 37
+            }
+          ],
+          "observation": "El invitado nombra a la directora por su nombre de pila. El pasaje sobre la comisión precisa el servicio y la documentación aporta el apellido y el nombramiento.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            157,
+            165
+          ],
+          "time": "00:06:12",
+          "spans": [
+            {
+              "index": 161,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 159,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "Se precisa el cargo de la persona de la que se venía hablando. La explicación de su ausencia es la versión del invitado.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-moulay-hassan": [
+        {
+          "range": [
+            965,
+            971
+          ],
+          "time": "00:38:01",
+          "spans": [
+            {
+              "index": 969,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 970,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 970,
+              "start": 24,
+              "end": 34
+            }
+          ],
+          "observation": "El diálogo identifica al rey y al heredero por su título. La referencia institucional aporta el nombre del heredero. La insinuación sobre filiación carece de respaldo en el pasaje.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-full-a19": [
+        {
+          "range": [
+            965,
+            971
+          ],
+          "time": "00:38:01",
+          "spans": [
+            {
+              "index": 969,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 970,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 970,
+              "start": 24,
+              "end": 34
+            }
+          ],
+          "observation": "El diálogo identifica al rey y al heredero por su título. La referencia institucional aporta el nombre del heredero. La insinuación sobre filiación carece de respaldo en el pasaje.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-elecciones-29n": [
+        {
+          "range": [
+            315,
+            323
+          ],
+          "time": "00:12:42",
+          "spans": [
+            {
+              "index": 316,
+              "start": 4,
+              "end": 17
+            },
+            {
+              "index": 319,
+              "start": 8,
+              "end": 33
+            },
+            {
+              "index": 320,
+              "start": 0,
+              "end": 33
+            }
+          ],
+          "observation": "Se atribuye a Sánchez la convocatoria. El motivo que propone Villarejo es su interpretación. El decreto aporta la fecha y el alcance de la convocatoria.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            2321,
+            2322
+          ],
+          "time": "01:28:01",
+          "spans": [
+            {
+              "index": 2321,
+              "start": 14,
+              "end": 40
+            }
+          ],
+          "observation": "El presentador utiliza el 29 de noviembre como horizonte del diálogo. La identificación del día como fecha electoral procede del documento de convocatoria.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-full-a15": [
+        {
+          "range": [
+            315,
+            323
+          ],
+          "time": "00:12:42",
+          "spans": [
+            {
+              "index": 316,
+              "start": 4,
+              "end": 17
+            },
+            {
+              "index": 319,
+              "start": 8,
+              "end": 33
+            },
+            {
+              "index": 320,
+              "start": 0,
+              "end": 33
+            }
+          ],
+          "observation": "Se atribuye a Sánchez la convocatoria. El motivo que propone Villarejo es su interpretación. El decreto aporta la fecha y el alcance de la convocatoria.",
+          "support": "mixta"
+        }
+      ],
+      "study-v2-elecciones-convocatoria-2026": [
+        {
+          "range": [
+            315,
+            323
+          ],
+          "time": "00:12:42",
+          "spans": [
+            {
+              "index": 316,
+              "start": 4,
+              "end": 17
+            },
+            {
+              "index": 319,
+              "start": 8,
+              "end": 33
+            },
+            {
+              "index": 320,
+              "start": 0,
+              "end": 33
+            }
+          ],
+          "observation": "Se atribuye a Sánchez la convocatoria. El motivo que propone Villarejo es su interpretación. El decreto aporta la fecha y el alcance de la convocatoria.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            2321,
+            2322
+          ],
+          "time": "01:28:01",
+          "spans": [
+            {
+              "index": 2321,
+              "start": 14,
+              "end": 40
+            }
+          ],
+          "observation": "El presentador utiliza el 29 de noviembre como horizonte del diálogo. La identificación del día como fecha electoral procede del documento de convocatoria.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-cifras-retornos-ceuta": [
+        {
+          "range": [
+            1328,
+            1336
+          ],
+          "time": "00:51:51",
+          "spans": [
+            {
+              "index": 1329,
+              "start": 3,
+              "end": 18
+            },
+            {
+              "index": 1330,
+              "start": 5,
+              "end": 17
+            },
+            {
+              "index": 1329,
+              "start": 4,
+              "end": 9
+            },
+            {
+              "index": 1333,
+              "start": 24,
+              "end": 37
+            }
+          ],
+          "observation": "Villarejo contrapone varias cifras sobre quienes se habrían marchado o seguirían en Ceuta. Son estimaciones del relato. El balance documentado se consulta por separado.",
+          "support": "testimonio"
+        }
+      ],
+      "ce26-extra-cifras-crisis": [
+        {
+          "range": [
+            1328,
+            1336
+          ],
+          "time": "00:51:51",
+          "spans": [
+            {
+              "index": 1329,
+              "start": 3,
+              "end": 18
+            },
+            {
+              "index": 1330,
+              "start": 5,
+              "end": 17
+            },
+            {
+              "index": 1329,
+              "start": 4,
+              "end": 9
+            },
+            {
+              "index": 1333,
+              "start": 24,
+              "end": 37
+            }
+          ],
+          "observation": "Villarejo contrapone varias cifras sobre quienes se habrían marchado o seguirían en Ceuta. Son estimaciones del relato. El balance documentado se consulta por separado.",
+          "support": "testimonio"
+        }
+      ],
+      "ce26-luis-roldan": [
+        {
+          "range": [
+            134,
+            140
+          ],
+          "time": "00:05:09",
+          "spans": [
+            {
+              "index": 134,
+              "start": 17,
+              "end": 33
+            },
+            {
+              "index": 136,
+              "start": 21,
+              "end": 32
+            },
+            {
+              "index": 138,
+              "start": 23,
+              "end": 27
+            }
+          ],
+          "observation": "El caso se identifica por el apellido y la referencia a Laos. La acusación que formula el invitado sobre un informe requiere prueba independiente.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-comision-gastos-reservados": [
+        {
+          "range": [
+            160,
+            166
+          ],
+          "time": "00:06:20",
+          "spans": [
+            {
+              "index": 161,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 162,
+              "start": 8,
+              "end": 28
+            },
+            {
+              "index": 165,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "La entrevista emplea el nombre coloquial de la comisión al hablar de la directora del CNI. La fuente institucional precisa la denominación y las competencias.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-audit1-edge-37": [
+        {
+          "range": [
+            160,
+            166
+          ],
+          "time": "00:06:20",
+          "spans": [
+            {
+              "index": 161,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 162,
+              "start": 8,
+              "end": 28
+            },
+            {
+              "index": 165,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "La entrevista emplea el nombre coloquial de la comisión al hablar de la directora del CNI. La fuente institucional precisa la denominación y las competencias.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-las-saunas": [
+        {
+          "range": [
+            554,
+            555
+          ],
+          "time": "00:22:07",
+          "spans": [
+            {
+              "index": 554,
+              "start": 26,
+              "end": 36
+            }
+          ],
+          "observation": "El invitado da el título del libro en esta línea.",
+          "support": "literal"
+        }
+      ],
+      "ce26-audit2-edge-41": [
+        {
+          "range": [
+            553,
+            556
+          ],
+          "time": "00:22:04",
+          "spans": [
+            {
+              "index": 553,
+              "start": 11,
+              "end": 39
+            },
+            {
+              "index": 554,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 554,
+              "start": 26,
+              "end": 36
+            }
+          ],
+          "observation": "Villarejo da el título y dice que lo escribió con Joaquín. La referencia bibliográfica completa el apellido del coautor.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-audit2-edge-42": [
+        {
+          "range": [
+            553,
+            556
+          ],
+          "time": "00:22:04",
+          "spans": [
+            {
+              "index": 553,
+              "start": 11,
+              "end": 39
+            },
+            {
+              "index": 554,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 554,
+              "start": 26,
+              "end": 36
+            }
+          ],
+          "observation": "Villarejo da el título y dice que lo escribió con Joaquín. La referencia bibliográfica completa el apellido del coautor.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-fuerzas-armadas": [
+        {
+          "range": [
+            655,
+            665
+          ],
+          "time": "00:26:13",
+          "spans": [
+            {
+              "index": 655,
+              "start": 19,
+              "end": 28
+            },
+            {
+              "index": 656,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 661,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 664,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El invitado compara al ejército español con el marroquí. La ficha agrupa la referencia bajo Fuerzas Armadas. Las valoraciones sobre su capacidad son del hablante.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-regulares-ceuta": [
+        {
+          "range": [
+            756,
+            764
+          ],
+          "time": "00:30:12",
+          "spans": [
+            {
+              "index": 757,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 761,
+              "start": 19,
+              "end": 37
+            },
+            {
+              "index": 762,
+              "start": 8,
+              "end": 33
+            },
+            {
+              "index": 763,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "Se menciona a los Regulares de Ceuta. La identificación de la unidad, su número y su adscripción militar proceden del registro institucional.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-audit2-edge-43": [
+        {
+          "range": [
+            756,
+            764
+          ],
+          "time": "00:30:12",
+          "spans": [
+            {
+              "index": 757,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 761,
+              "start": 19,
+              "end": 37
+            },
+            {
+              "index": 762,
+              "start": 8,
+              "end": 33
+            },
+            {
+              "index": 763,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "Se menciona a los Regulares de Ceuta. La identificación de la unidad, su número y su adscripción militar proceden del registro institucional.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-sanz-roldan": [
+        {
+          "range": [
+            852,
+            862
+          ],
+          "time": "00:33:42",
+          "spans": [
+            {
+              "index": 852,
+              "start": 16,
+              "end": 26
+            },
+            {
+              "index": 853,
+              "start": 13,
+              "end": 34
+            },
+            {
+              "index": 854,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 858,
+              "start": 23,
+              "end": 31
+            },
+            {
+              "index": 861,
+              "start": 19,
+              "end": 28
+            }
+          ],
+          "observation": "El apellido aparece deformado en los subtítulos. El cargo y la empresa permiten contrastar la identidad. El permiso de compatibilidad procede del registro, no de la acusación del invitado.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-audit2-edge-45": [
+        {
+          "range": [
+            852,
+            862
+          ],
+          "time": "00:33:42",
+          "spans": [
+            {
+              "index": 852,
+              "start": 16,
+              "end": 26
+            },
+            {
+              "index": 853,
+              "start": 13,
+              "end": 34
+            },
+            {
+              "index": 854,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 858,
+              "start": 23,
+              "end": 31
+            },
+            {
+              "index": 861,
+              "start": 19,
+              "end": 28
+            }
+          ],
+          "observation": "El apellido aparece deformado en los subtítulos. El cargo y la empresa permiten contrastar la identidad. El permiso de compatibilidad procede del registro, no de la acusación del invitado.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-iran-contra": [
+        {
+          "range": [
+            1099,
+            1108
+          ],
+          "time": "00:43:11",
+          "spans": [
+            {
+              "index": 1101,
+              "start": 17,
+              "end": 25
+            },
+            {
+              "index": 1102,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 1105,
+              "start": 20,
+              "end": 29
+            },
+            {
+              "index": 1107,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Villarejo emplea el nombre alternativo Irangate y menciona a Nicaragua y a Oliver North. El episodio se identifica por esas referencias. Su explicación de la financiación queda atribuida.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-audit2-edge-50": [
+        {
+          "range": [
+            1099,
+            1108
+          ],
+          "time": "00:43:11",
+          "spans": [
+            {
+              "index": 1101,
+              "start": 17,
+              "end": 25
+            },
+            {
+              "index": 1102,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 1105,
+              "start": 20,
+              "end": 29
+            },
+            {
+              "index": 1107,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Villarejo emplea el nombre alternativo Irangate y menciona a Nicaragua y a Oliver North. El episodio se identifica por esas referencias. Su explicación de la financiación queda atribuida.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-constitucion-1978": [
+        {
+          "range": [
+            714,
+            715
+          ],
+          "time": "00:28:34",
+          "spans": [
+            {
+              "index": 714,
+              "start": 0,
+              "end": 36
+            }
+          ],
+          "observation": "La Constitución aparece en una distinción entre lealtades institucionales. El año y el alcance normativo proceden del texto legal.",
+          "support": "contexto"
+        }
+      ],
+      "ce26-interconexion-electrica": [
+        {
+          "range": [
+            1769,
+            1775
+          ],
+          "time": "01:08:00",
+          "spans": [
+            {
+              "index": 1770,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "index": 1773,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 1774,
+              "start": 3,
+              "end": 20
+            }
+          ],
+          "observation": "Villarejo presenta distintas vías de presión sobre Marruecos. Este tramo fija el país al que se refiere al enumerar después las conexiones energéticas.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1780,
+            1786
+          ],
+          "time": "01:08:24",
+          "spans": [
+            {
+              "index": 1780,
+              "start": 19,
+              "end": 30
+            },
+            {
+              "index": 1781,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 1784,
+              "start": 10,
+              "end": 16
+            }
+          ],
+          "observation": "El invitado incluye la interconexión eléctrica en su enumeración y la distingue del suministro de gas. La referencia técnica describe la infraestructura.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-audit2-edge-51": [
+        {
+          "range": [
+            1769,
+            1775
+          ],
+          "time": "01:08:00",
+          "spans": [
+            {
+              "index": 1770,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "index": 1773,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 1774,
+              "start": 3,
+              "end": 20
+            }
+          ],
+          "observation": "Villarejo presenta distintas vías de presión sobre Marruecos. Este tramo fija el país al que se refiere al enumerar después las conexiones energéticas.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1780,
+            1786
+          ],
+          "time": "01:08:24",
+          "spans": [
+            {
+              "index": 1780,
+              "start": 19,
+              "end": 30
+            },
+            {
+              "index": 1781,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 1784,
+              "start": 10,
+              "end": 16
+            }
+          ],
+          "observation": "El invitado incluye la interconexión eléctrica en su enumeración y la distingue del suministro de gas. La referencia técnica describe la infraestructura.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-edge-2": [
+        {
+          "range": [
+            47,
+            54
+          ],
+          "time": "00:01:46",
+          "spans": [
+            {
+              "index": 48,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 49,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 50,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 52,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "La presentación identifica al invitado y anuncia Ceuta como asunto central. Su intervención posterior contiene la valoración de la crisis.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F02",
+            "url": "https://zarza.com/podcasts/el-canal-del-coronel-7082028/episodio/elecciones-2026-el-escandalo-que-podria-sacudir-espana/",
+            "contribution": "La publicación identifica al presentador y al invitado y sitúa los temas de la conversación. Las afirmaciones corresponden a los interlocutores."
+          }
+        },
+        {
+          "range": [
+            1651,
+            1656
+          ],
+          "time": "01:03:43",
+          "spans": [
+            {
+              "index": 1652,
+              "start": 10,
+              "end": 30
+            },
+            {
+              "index": 1653,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1654,
+              "start": 25,
+              "end": 38
+            }
+          ],
+          "observation": "El invitado evalúa la respuesta del Gobierno ante la entrada. La ficha registra su intervención como entrevistado.",
+          "support": "testimonio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F02",
+            "url": "https://zarza.com/podcasts/el-canal-del-coronel-7082028/episodio/elecciones-2026-el-escandalo-que-podria-sacudir-espana/",
+            "contribution": "La publicación identifica al presentador y al invitado y sitúa los temas de la conversación. Las afirmaciones corresponden a los interlocutores."
+          }
+        }
+      ],
+      "ce26-edge-13": [
+        {
+          "range": [
+            171,
+            179
+          ],
+          "time": "00:06:50",
+          "spans": [
+            {
+              "index": 175,
+              "start": 0,
+              "end": 35
+            },
+            {
+              "index": 176,
+              "start": 9,
+              "end": 16
+            }
+          ],
+          "observation": "Villarejo incluye la inteligencia militar entre los servicios que trabajaron en la crisis. El nombre completo y la hora de recepción de una comunicación proceden del registro.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-edge-16": [
+        {
+          "range": [
+            128,
+            135
+          ],
+          "time": "00:04:56",
+          "spans": [
+            {
+              "index": 132,
+              "start": 0,
+              "end": 39
+            }
+          ],
+          "observation": "El invitado cuestiona la desclasificación y menciona una cifra de memoria. El documento oficial permite distinguir los informes publicados de su estimación.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-edge-19": [
+        {
+          "range": [
+            397,
+            404
+          ],
+          "time": "00:16:11",
+          "spans": [
+            {
+              "index": 398,
+              "start": 26,
+              "end": 37
+            },
+            {
+              "index": 399,
+              "start": 0,
+              "end": 33
+            },
+            {
+              "index": 400,
+              "start": 15,
+              "end": 34
+            },
+            {
+              "index": 401,
+              "start": 11,
+              "end": 36
+            }
+          ],
+          "observation": "Villarejo alega una filtración hacia un servicio marroquí. La entrevista no aporta el informe que menciona.",
+          "support": "testimonio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F02",
+            "url": "https://zarza.com/podcasts/el-canal-del-coronel-7082028/episodio/elecciones-2026-el-escandalo-que-podria-sacudir-espana/",
+            "contribution": "La publicación identifica al presentador y al invitado y sitúa los temas de la conversación. Las afirmaciones corresponden a los interlocutores."
+          }
+        },
+        {
+          "range": [
+            436,
+            442
+          ],
+          "time": "00:17:51",
+          "spans": [
+            {
+              "index": 436,
+              "start": 12,
+              "end": 36
+            },
+            {
+              "index": 437,
+              "start": 17,
+              "end": 37
+            }
+          ],
+          "observation": "En la continuación identifica al CNI como supuesto emisor del aviso. La mención no demuestra una infiltración del propio CNI.",
+          "support": "testimonio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F02",
+            "url": "https://zarza.com/podcasts/el-canal-del-coronel-7082028/episodio/elecciones-2026-el-escandalo-que-podria-sacudir-espana/",
+            "contribution": "La publicación identifica al presentador y al invitado y sitúa los temas de la conversación. Las afirmaciones corresponden a los interlocutores."
+          }
+        }
+      ],
+      "ce26-full-a17": [
+        {
+          "range": [
+            450,
+            457
+          ],
+          "time": "00:18:15",
+          "spans": [
+            {
+              "index": 450,
+              "start": 3,
+              "end": 27
+            },
+            {
+              "index": 452,
+              "start": 28,
+              "end": 35
+            },
+            {
+              "index": 453,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "El diálogo vincula el teléfono del presidente con Pegasus en 2021. La documentación identifica al afectado. El relato sobre la ruta del vuelo no determina quién realizó el ataque.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-extra-barcos-derecho": [
+        {
+          "range": [
+            1279,
+            1290
+          ],
+          "time": "00:49:59",
+          "spans": [
+            {
+              "index": 1280,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 1284,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 1288,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "La propuesta de traslado colectivo es del invitado. La comparación con las garantías de devolución corresponde al análisis jurídico externo.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-audit1-edge-35": [
+        {
+          "range": [
+            134,
+            145
+          ],
+          "time": "00:05:09",
+          "spans": [
+            {
+              "index": 134,
+              "start": 17,
+              "end": 33
+            },
+            {
+              "index": 140,
+              "start": 32,
+              "end": 40
+            },
+            {
+              "index": 141,
+              "start": 0,
+              "end": 31
+            },
+            {
+              "index": 142,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 143,
+              "start": 0,
+              "end": 31
+            }
+          ],
+          "observation": "El entrevistado sitúa a Robles y al entonces director de la Policía en su relato sobre Laos. El nombramiento y las fechas se documentan aparte. La coincidencia institucional no prueba la acusación.",
+          "support": "mixta"
+        }
+      ],
+      "ce26-audit2-edge-40": [
+        {
+          "range": [
+            495,
+            502
+          ],
+          "time": "00:19:46",
+          "spans": [
+            {
+              "index": 496,
+              "start": 3,
+              "end": 19
+            },
+            {
+              "index": 499,
+              "start": 9,
+              "end": 19
+            },
+            {
+              "index": 500,
+              "start": 14,
+              "end": 36
+            },
+            {
+              "index": 501,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "Villarejo menciona el acceso de Sánchez a la secretaría general y el año. El registro del partido completa la fecha de ratificación.",
+          "support": "mixta"
+        }
+      ],
+      "study-f02-psoe-ratificacion-2014": [
+        {
+          "range": [
+            495,
+            502
+          ],
+          "time": "00:19:46",
+          "spans": [
+            {
+              "index": 496,
+              "start": 3,
+              "end": 19
+            },
+            {
+              "index": 499,
+              "start": 9,
+              "end": 19
+            },
+            {
+              "index": 500,
+              "start": 14,
+              "end": 36
+            },
+            {
+              "index": 501,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "Villarejo menciona el acceso de Sánchez a la secretaría general y el año. El registro del partido completa la fecha de ratificación.",
+          "support": "mixta"
+        }
       ]
     },
     "ideas": [
@@ -8953,7 +10842,8 @@ const reviews = {
         "disposition": "variante",
         "occurrences": 2
       }
-    ]
+    ],
+    "passageAudit": true
   },
   "03": {
     "metadata": {
@@ -20948,7 +22838,49 @@ function reconcileF01(study,review){
  }
 }
 reconcileF01(global.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO,reviews["01"]);
+// Incorporar los pasajes complementarios sin sustituir el documento de
+// contraste ni atribuir al invitado datos que solo constan en ese documento.
+const originals={
+ "02":["IDEA_TELARANA_EPISODE_CEUTA_2026","IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW"],
+ "03":["IDEA_TELARANA_SOURCE03_EDITORIAL"],"04":["IDEA_TELARANA_SOURCE04_HISTORICAL"],
+ "05":["IDEA_TELARANA_SOURCE05_EDITORIAL"],"06":["IDEA_TELARANA_SOURCE06_PODCAST"],
+ "07":["IDEA_TELARANA_SOURCE07_PODCAST"],"08":["IDEA_TELARANA_SOURCE08_EDITORIAL"],
+ "09":["IDEA_TELARANA_SOURCE09_REVIEW"],"10":["IDEA_TELARANA_F10_REVIEW"]
+};
+function addReviewedSources(code,review){
+ if(!review.passageAudit)return;
+ for(const name of originals[code]){
+  const study=global[name];
+  if(!study)continue;
+  for(const record of [...study.nodes,...study.edges]){
+   const refs=review.passages[record.id]?.filter(pin=>pin.support);
+   if(!refs?.length)continue;
+   const description=refs.map(pin=>pin.observation).join(" ");
+   const notes=(record.podcastNotes||[]).filter(n=>n.passageReview!==code);
+   if(refs.some(pin=>pin.episodeEvidence)&&/sinopsis|resumen.editorial|no transcrita/i.test([record.note,record.claimStatus,notes[0]?.status].join(" "))){
+    record.note=description;
+    record.claimStatus="mencion_en_la_transcripcion";
+    for(const n of notes)if(/sinopsis|resumen.editorial|no transcrita/i.test(n.status+" "+n.title)){
+     n.text=description;
+     n.status="referencia_editorial";
+    }
+   }
+   const exact=refs.map(pin=>{
+    const timeSec=code==="05"?null:pin.time.split(":").reduce((n,t)=>n*60+Number(t),0);
+    const source=review.metadata.url+(timeSec===null?"":"&t="+timeSec+"s");
+    const [start,end]=pin.range;
+    const location=timeSec===null?"Líneas "+(start+1)+"–"+end:pin.time;
+    return {passageReview:code,episodeId:review.metadata.id,sourceOrder:Number(code),
+     publishedAt:review.metadata.publishedAt,title:"F"+code+" · "+location+" · "+(record.name||record.type),
+     text:pin.observation,status:pin.support,source,timeSec,transcriptVerified:true,audioVerified:false,minuteVerified:false,
+     transcriptLocator:{unit:timeSec===null?"document_lines":"caption_segments",segmentIndex:start,endSegmentExclusive:end,timecode:pin.time,indexBasis:"zero_based"}};
+   });
+   record.podcastNotes=[...exact,...notes];
+  }
+ }
+}
 for(const [code,review] of Object.entries(reviews)){
+ addReviewedSources(code,review);
  const {metadata,passages}=review;
  // Mantener separada la red conceptual. No añadir sus nodos al grafo de entidades.
  const graph=global.IDEALAB_IDEAS_GRAPH;

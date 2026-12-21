@@ -227,7 +227,8 @@ const f01Row=opts.body.children.find(item=>item.children[0].textContent==="F01")
 assert.equal(f01Row.children[9].children[0].href,f01Analysis.children[0].href);
 for(const code of ["02","03","04","05"]){
  const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);
- assert.equal(row.children[9].children[0].href,"/la-telarana/analisis-fuente/?f="+code+"&v=evidencia");
+ const map=JSON.parse(fs.readFileSync("la-telarana/analisis-fuente/f"+code+"-analysis-map.json","utf8"));
+ assert.equal(row.children[9].children[0].href,"/la-telarana/analisis-fuente/?f="+code+"&v="+(map.passageAudit?"pasajes-f"+code:"evidencia"));
 }
 for(const code of [95,96,97]){
  const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);

@@ -162,7 +162,7 @@ for(const code of ["01","95","96","97"])assert(links.includes(Number(code)+':"/l
 const progress=JSON.parse(fs.readFileSync(root+"progreso-fuentes.json","utf8"));
 for(const [code,modules] of Object.entries(newModules)){
  const source=config[code],id="F"+code;
- assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(Number(code)>=6?"evidencia-literal":"evidencia")+'"'));
+ assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(additions[code].passageAudit?"pasajes-f"+code:Number(code)>=6?"evidencia-literal":"evidencia")+'"'));
  assert(html.includes('data-source="'+code+'"'));
  const mapText=fs.readFileSync(root+`analisis-fuente/f${code}-analysis-map.json`,"utf8");
  assert(!/drive\.google\.com|docs\.google\.com|notebooklm\.google\.com|ide[a]?lab\.research2026@gmail\.com/i.test(mapText),`Identificador privado en ${id}`);
@@ -178,6 +178,24 @@ for(const [code,modules] of Object.entries(newModules)){
  }
  assert.equal(map.source,id);
  assert.equal(map.referenceCount,map.entries.length);
+ if(additions[code].passageAudit){
+  const linked=new Set(map.entries.filter(e=>e.range||e.locatorTime).map(e=>e.id));
+  const total=Object.values(map.counts).reduce((a,b)=>a+b,0);
+  assert.deepEqual(map.passageAudit,{linked:linked.size,documentary:total-linked.size},id);
+  assert(!map.entries.some(e=>["temporal","pendiente"].includes(e.mode)),id);
+  const keys=new Set();
+  for(const e of map.entries){
+   const key=e.id+"#"+(e.reference||1);
+   assert(!keys.has(key),id+" referencia repetida "+key);
+   keys.add(key);
+   if(!e.support)continue;
+   assert(e.observation&&e.url&&(e.range?e.spans?.length:e.locatorTime),key);
+   if(code!=="05"){
+    const time=e.time||e.locatorTime.slice(0,8);
+    assert.equal(new URL(e.url).searchParams.get("t"),time.split(":").reduce((n,x)=>n*60+Number(x),0)+"s",key);
+   }
+  }
+ }
  assert.equal(map.entries.filter(x=>x.type==="idea").length,refs.length);
  const textPath=root+`analisis-fuente/f${code}-transcript.json`;
  if(code==="05"){

@@ -103,7 +103,7 @@ async function readEvidenceJSON(url){
 }
 async function renderPublishedEvidence(transcript){
  const embedded=document.getElementById("private-published-analysis");
- const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-01167`);
+ const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-f02`);
  const expected=map.counts;
  const categories=["entidad","relacion","idea","acontecimiento"];
  const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
@@ -119,7 +119,7 @@ async function renderPublishedEvidence(transcript){
  const {references,byIndex,spansByIndex,rangesByIndex}=indexF01Evidence(map.entries,transcript.captions);
  const related=new Map();
  for(const ref of references){
-  if(!ref.item.support)continue;
+  if(!map.passageAudit&&!ref.item.support)continue;
   if(!related.has(ref.item.id))related.set(ref.item.id,[]);
   related.get(ref.item.id).push(ref);
  }
@@ -140,6 +140,11 @@ async function renderPublishedEvidence(transcript){
  const linkedItems=new Set(references.map(reference=>reference.item.id));
  const outsideItems=new Set(map.entries.filter(item=>!linkedItems.has(item.id)&&["documental","externo","ficha","archivo","pasaje-privado"].includes(item.mode)).map(item=>item.id));
  const coverage=node("span","inventory-coverage",`${linkedItems.size} con pasaje · ${outsideItems.size} con referencia externa, editorial o privada · ${total-linkedItems.size-outsideItems.size} con pasaje por delimitar`);
+ if(map.passageAudit){
+  const {linked,documentary}=map.passageAudit;
+  if(linked+documentary!==total)throw Error("Faltan elementos de la revisión");
+  coverage.textContent=linked+(hasText?" con pasaje":" con pasaje en la copia privada")+" · "+documentary+" solo con referencia documental o editorial · "+(total-linked-documentary)+" con pasaje por delimitar";
+ }
  document.getElementById("trace-count").append(document.createTextNode(" "),coverage);
  const filter=document.createElement("nav");filter.className="inventory-filter";filter.setAttribute("aria-label","Filtrar elementos del análisis");
  for(const [type,label,count] of [["todas","Todos",total],["entidad","Entidades",expected.entidad],["relacion","Relaciones",expected.relacion],["idea","Ideas",expected.idea],["acontecimiento","Acontecimientos",expected.acontecimiento]]){

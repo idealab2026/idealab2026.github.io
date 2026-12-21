@@ -278,6 +278,11 @@ function build(code,raw){
   return {...entry,index:null,mode:documentary?"archivo":"pasaje-privado",locatorTime,observation};
  }):entries;
  const map={source:sourceId,captionCount:privateText?0:captions.length,counts,referenceCount:entries.length,entries:publicEntries};
+ if(additions[code].passageAudit){
+  const linked=new Set(entries.filter(e=>e.range).map(e=>e.id));
+  assert(!entries.some(e=>["temporal","pendiente"].includes(e.mode)),sourceId+" conserva minutajes sin revisar");
+  map.passageAudit={linked:linked.size,documentary:new Set(entries.filter(e=>!linked.has(e.id)).map(e=>e.id)).size};
+ }
  const transcript={source:sourceId,captionCount:captions.length,captions:captions.map(({index,time,end,text})=>({index,time,end,text})),sourceTextSha256:archiveHash};
  return {privateText,transcript,map,privateMap:{...map,captionCount:captions.length,entries}};
 }
