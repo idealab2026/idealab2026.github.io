@@ -33536,6 +33536,1592 @@ const reviews = {
           ],
           "observation": "El rango y el canal acompañan a un apellido incompleto. La identificación como Pedro Baños sigue siendo provisional."
         }
+      ],
+      "f09-sanchez": [
+        {
+          "range": [
+            186,
+            195
+          ],
+          "time": "00:07:48",
+          "spans": [
+            {
+              "index": 187,
+              "start": 14,
+              "end": 38
+            },
+            {
+              "index": 188,
+              "start": 3,
+              "end": 16
+            },
+            {
+              "index": 192,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 193,
+              "start": 18,
+              "end": 33
+            }
+          ],
+          "observation": "El pasaje identifica el proceso político y recoge lo que atribuye el entrevistado a una fundación. El resultado electoral se documenta en la ficha de la cronología.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            226,
+            233
+          ],
+          "time": "00:09:35",
+          "spans": [
+            {
+              "index": 226,
+              "start": 27,
+              "end": 34
+            },
+            {
+              "index": 227,
+              "start": 27,
+              "end": 30
+            },
+            {
+              "index": 230,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 230,
+              "start": 14,
+              "end": 26
+            }
+          ],
+          "observation": "Villarejo menciona un informe y una denuncia que sitúa en momentos distintos. El subtítulo abrevia el nombre del partido. El relato no permite verificar esos trámites.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1595,
+            1600
+          ],
+          "time": "01:06:51",
+          "spans": [
+            {
+              "index": 1595,
+              "start": 10,
+              "end": 23
+            },
+            {
+              "index": 1596,
+              "start": 10,
+              "end": 23
+            },
+            {
+              "index": 1597,
+              "start": 3,
+              "end": 11
+            }
+          ],
+          "observation": "El entrevistado se refiere a una petición para que se vuelva a citar a Cospedal. Se recoge su versión sobre una eventual diligencia.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2014,
+            2023
+          ],
+          "time": "01:24:17",
+          "spans": [
+            {
+              "index": 2015,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 2019,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 2021,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "El comentario sobre la trayectoria de Sánchez incluye a la persona a la que Villarejo atribuye un papel en sus inicios políticos.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3541,
+            3546
+          ],
+          "time": "02:27:42",
+          "spans": [
+            {
+              "index": 3542,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 3543,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3543,
+              "start": 28,
+              "end": 38
+            },
+            {
+              "index": 3544,
+              "start": 0,
+              "end": 34
+            }
+          ],
+          "observation": "Los subtítulos reúnen el nombre del político, el cargo y la denominación del partido. El contexto es la sucesión interna de 2014, distinta de las primarias de 2017.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            2024,
+            2035
+          ],
+          "time": "01:24:43",
+          "spans": [
+            {
+              "index": 2028,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 2028,
+              "start": 18,
+              "end": 29
+            },
+            {
+              "index": 2029,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2032,
+              "start": 28,
+              "end": 35
+            },
+            {
+              "index": 2033,
+              "start": 27,
+              "end": 34
+            }
+          ],
+          "observation": "El entrevistador plantea una hipótesis sobre el origen de la información. La formulación de la pregunta no prueba que se obtuvieran grabaciones.",
+          "support": "contexto"
+        }
+      ],
+      "f09-edge-sanchez": [
+        {
+          "range": [
+            186,
+            195
+          ],
+          "time": "00:07:48",
+          "spans": [
+            {
+              "index": 187,
+              "start": 14,
+              "end": 38
+            },
+            {
+              "index": 188,
+              "start": 3,
+              "end": 16
+            },
+            {
+              "index": 192,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 193,
+              "start": 18,
+              "end": 33
+            }
+          ],
+          "observation": "El pasaje identifica el proceso político y recoge lo que atribuye el entrevistado a una fundación. El resultado electoral se documenta en la ficha de la cronología.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            226,
+            233
+          ],
+          "time": "00:09:35",
+          "spans": [
+            {
+              "index": 226,
+              "start": 27,
+              "end": 34
+            },
+            {
+              "index": 227,
+              "start": 27,
+              "end": 30
+            },
+            {
+              "index": 230,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 230,
+              "start": 14,
+              "end": 26
+            }
+          ],
+          "observation": "Villarejo menciona un informe y una denuncia que sitúa en momentos distintos. El subtítulo abrevia el nombre del partido. El relato no permite verificar esos trámites.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1595,
+            1600
+          ],
+          "time": "01:06:51",
+          "spans": [
+            {
+              "index": 1595,
+              "start": 10,
+              "end": 23
+            },
+            {
+              "index": 1596,
+              "start": 10,
+              "end": 23
+            },
+            {
+              "index": 1597,
+              "start": 3,
+              "end": 11
+            }
+          ],
+          "observation": "El entrevistado se refiere a una petición para que se vuelva a citar a Cospedal. Se recoge su versión sobre una eventual diligencia.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2014,
+            2023
+          ],
+          "time": "01:24:17",
+          "spans": [
+            {
+              "index": 2015,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 2019,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 2021,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "El comentario sobre la trayectoria de Sánchez incluye a la persona a la que Villarejo atribuye un papel en sus inicios políticos.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3541,
+            3546
+          ],
+          "time": "02:27:42",
+          "spans": [
+            {
+              "index": 3542,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 3543,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3543,
+              "start": 28,
+              "end": 38
+            },
+            {
+              "index": 3544,
+              "start": 0,
+              "end": 34
+            }
+          ],
+          "observation": "Los subtítulos reúnen el nombre del político, el cargo y la denominación del partido. El contexto es la sucesión interna de 2014, distinta de las primarias de 2017.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            2024,
+            2035
+          ],
+          "time": "01:24:43",
+          "spans": [
+            {
+              "index": 2028,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 2028,
+              "start": 18,
+              "end": 29
+            },
+            {
+              "index": 2029,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2032,
+              "start": 28,
+              "end": 35
+            },
+            {
+              "index": 2033,
+              "start": 27,
+              "end": 34
+            }
+          ],
+          "observation": "El entrevistador plantea una hipótesis sobre el origen de la información. La formulación de la pregunta no prueba que se obtuvieran grabaciones.",
+          "support": "contexto"
+        }
+      ],
+      "f09-psoe": [
+        {
+          "range": [
+            226,
+            233
+          ],
+          "time": "00:09:35",
+          "spans": [
+            {
+              "index": 226,
+              "start": 27,
+              "end": 34
+            },
+            {
+              "index": 227,
+              "start": 27,
+              "end": 30
+            },
+            {
+              "index": 230,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 230,
+              "start": 14,
+              "end": 26
+            }
+          ],
+          "observation": "Villarejo menciona un informe y una denuncia que sitúa en momentos distintos. El subtítulo abrevia el nombre del partido. El relato no permite verificar esos trámites.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1497,
+            1506
+          ],
+          "time": "01:02:38",
+          "spans": [
+            {
+              "index": 1499,
+              "start": 27,
+              "end": 38
+            },
+            {
+              "index": 1500,
+              "start": 7,
+              "end": 30
+            },
+            {
+              "index": 1504,
+              "start": 33,
+              "end": 40
+            },
+            {
+              "index": 1505,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "Esta mención literal corresponde a un aviso de suscripción del programa. La frase habla de la financiación del propio canal y no fundamenta alegaciones sobre las cuentas del partido.",
+          "support": "literal"
+        },
+        {
+          "range": [
+            3541,
+            3546
+          ],
+          "time": "02:27:42",
+          "spans": [
+            {
+              "index": 3542,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 3543,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3543,
+              "start": 28,
+              "end": 38
+            },
+            {
+              "index": 3544,
+              "start": 0,
+              "end": 34
+            }
+          ],
+          "observation": "Los subtítulos reúnen el nombre del político, el cargo y la denominación del partido. El contexto es la sucesión interna de 2014, distinta de las primarias de 2017.",
+          "support": "contexto"
+        }
+      ],
+      "f09-edge-psoe": [
+        {
+          "range": [
+            226,
+            233
+          ],
+          "time": "00:09:35",
+          "spans": [
+            {
+              "index": 226,
+              "start": 27,
+              "end": 34
+            },
+            {
+              "index": 227,
+              "start": 27,
+              "end": 30
+            },
+            {
+              "index": 230,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 230,
+              "start": 14,
+              "end": 26
+            }
+          ],
+          "observation": "Villarejo menciona un informe y una denuncia que sitúa en momentos distintos. El subtítulo abrevia el nombre del partido. El relato no permite verificar esos trámites.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1497,
+            1506
+          ],
+          "time": "01:02:38",
+          "spans": [
+            {
+              "index": 1499,
+              "start": 27,
+              "end": 38
+            },
+            {
+              "index": 1500,
+              "start": 7,
+              "end": 30
+            },
+            {
+              "index": 1504,
+              "start": 33,
+              "end": 40
+            },
+            {
+              "index": 1505,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "Esta mención literal corresponde a un aviso de suscripción del programa. La frase habla de la financiación del propio canal y no fundamenta alegaciones sobre las cuentas del partido.",
+          "support": "literal"
+        },
+        {
+          "range": [
+            3541,
+            3546
+          ],
+          "time": "02:27:42",
+          "spans": [
+            {
+              "index": 3542,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 3543,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3543,
+              "start": 28,
+              "end": 38
+            },
+            {
+              "index": 3544,
+              "start": 0,
+              "end": 34
+            }
+          ],
+          "observation": "Los subtítulos reúnen el nombre del político, el cargo y la denominación del partido. El contexto es la sucesión interna de 2014, distinta de las primarias de 2017.",
+          "support": "contexto"
+        }
+      ],
+      "f09-cni": [
+        {
+          "range": [
+            26,
+            30
+          ],
+          "time": "00:00:57",
+          "spans": [
+            {
+              "index": 27,
+              "start": 35,
+              "end": 38
+            },
+            {
+              "index": 28,
+              "start": 11,
+              "end": 32
+            }
+          ],
+          "observation": "En el avance se atribuye al CNI la conservación de archivos. La referencia identifica al organismo, sin acreditar la existencia o el contenido de esos archivos.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1399,
+            1404
+          ],
+          "time": "00:58:29",
+          "spans": [
+            {
+              "index": 1399,
+              "start": 17,
+              "end": 39
+            },
+            {
+              "index": 1400,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1401,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 1401,
+              "start": 10,
+              "end": 18
+            },
+            {
+              "index": 1401,
+              "start": 28,
+              "end": 36
+            },
+            {
+              "index": 1402,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Villarejo describe su papel y afirma que recibía encargos de dos instituciones. Es una declaración sobre su propia actividad.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2637,
+            2646
+          ],
+          "time": "01:49:44",
+          "spans": [
+            {
+              "index": 2637,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 2638,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2639,
+              "start": 3,
+              "end": 17
+            },
+            {
+              "index": 2641,
+              "start": 23,
+              "end": 36
+            },
+            {
+              "index": 2644,
+              "start": 24,
+              "end": 39
+            }
+          ],
+          "observation": "A la pregunta por la salida de Carvajal de Venezuela sigue la versión del entrevistado sobre una supuesta ayuda. Se mantiene la atribución al invitado.",
+          "support": "testimonio"
+        }
+      ],
+      "f09-edge-cni": [
+        {
+          "range": [
+            26,
+            30
+          ],
+          "time": "00:00:57",
+          "spans": [
+            {
+              "index": 27,
+              "start": 35,
+              "end": 38
+            },
+            {
+              "index": 28,
+              "start": 11,
+              "end": 32
+            }
+          ],
+          "observation": "En el avance se atribuye al CNI la conservación de archivos. La referencia identifica al organismo, sin acreditar la existencia o el contenido de esos archivos.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1399,
+            1404
+          ],
+          "time": "00:58:29",
+          "spans": [
+            {
+              "index": 1399,
+              "start": 17,
+              "end": 39
+            },
+            {
+              "index": 1400,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1401,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 1401,
+              "start": 10,
+              "end": 18
+            },
+            {
+              "index": 1401,
+              "start": 28,
+              "end": 36
+            },
+            {
+              "index": 1402,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Villarejo describe su papel y afirma que recibía encargos de dos instituciones. Es una declaración sobre su propia actividad.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2637,
+            2646
+          ],
+          "time": "01:49:44",
+          "spans": [
+            {
+              "index": 2637,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 2638,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2639,
+              "start": 3,
+              "end": 17
+            },
+            {
+              "index": 2641,
+              "start": 23,
+              "end": 36
+            },
+            {
+              "index": 2644,
+              "start": 24,
+              "end": 39
+            }
+          ],
+          "observation": "A la pregunta por la salida de Carvajal de Venezuela sigue la versión del entrevistado sobre una supuesta ayuda. Se mantiene la atribución al invitado.",
+          "support": "testimonio"
+        }
+      ],
+      "f09-marruecos": [
+        {
+          "range": [
+            627,
+            632
+          ],
+          "time": "00:26:10",
+          "spans": [
+            {
+              "index": 628,
+              "start": 3,
+              "end": 19
+            },
+            {
+              "index": 628,
+              "start": 28,
+              "end": 37
+            },
+            {
+              "index": 629,
+              "start": 0,
+              "end": 34
+            },
+            {
+              "index": 630,
+              "start": 0,
+              "end": 34
+            }
+          ],
+          "observation": "El entrevistado identifica por su denominación al servicio marroquí al que atribuye información. El testimonio no permite verificar la custodia del material.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            757,
+            761
+          ],
+          "time": "00:31:43",
+          "spans": [
+            {
+              "index": 758,
+              "start": 35,
+              "end": 38
+            },
+            {
+              "index": 759,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 759,
+              "start": 20,
+              "end": 29
+            },
+            {
+              "index": 760,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "La cifra y el país se mencionan en una pregunta sobre inversión ferroviaria. El pasaje tiene un sentido distinto del bloque sobre inteligencia.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            2024,
+            2035
+          ],
+          "time": "01:24:43",
+          "spans": [
+            {
+              "index": 2028,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 2028,
+              "start": 18,
+              "end": 29
+            },
+            {
+              "index": 2029,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2032,
+              "start": 28,
+              "end": 35
+            },
+            {
+              "index": 2033,
+              "start": 27,
+              "end": 34
+            }
+          ],
+          "observation": "El entrevistador plantea una hipótesis sobre el origen de la información. La formulación de la pregunta no prueba que se obtuvieran grabaciones.",
+          "support": "contexto"
+        }
+      ],
+      "f09-edge-marruecos": [
+        {
+          "range": [
+            627,
+            632
+          ],
+          "time": "00:26:10",
+          "spans": [
+            {
+              "index": 628,
+              "start": 3,
+              "end": 19
+            },
+            {
+              "index": 628,
+              "start": 28,
+              "end": 37
+            },
+            {
+              "index": 629,
+              "start": 0,
+              "end": 34
+            },
+            {
+              "index": 630,
+              "start": 0,
+              "end": 34
+            }
+          ],
+          "observation": "El entrevistado identifica por su denominación al servicio marroquí al que atribuye información. El testimonio no permite verificar la custodia del material.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            757,
+            761
+          ],
+          "time": "00:31:43",
+          "spans": [
+            {
+              "index": 758,
+              "start": 35,
+              "end": 38
+            },
+            {
+              "index": 759,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 759,
+              "start": 20,
+              "end": 29
+            },
+            {
+              "index": 760,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "La cifra y el país se mencionan en una pregunta sobre inversión ferroviaria. El pasaje tiene un sentido distinto del bloque sobre inteligencia.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            2024,
+            2035
+          ],
+          "time": "01:24:43",
+          "spans": [
+            {
+              "index": 2028,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 2028,
+              "start": 18,
+              "end": 29
+            },
+            {
+              "index": 2029,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2032,
+              "start": 28,
+              "end": 35
+            },
+            {
+              "index": 2033,
+              "start": 27,
+              "end": 34
+            }
+          ],
+          "observation": "El entrevistador plantea una hipótesis sobre el origen de la información. La formulación de la pregunta no prueba que se obtuvieran grabaciones.",
+          "support": "contexto"
+        }
+      ],
+      "f09-carvajal": [
+        {
+          "range": [
+            334,
+            338
+          ],
+          "time": "00:14:06",
+          "spans": [
+            {
+              "index": 335,
+              "start": 22,
+              "end": 40
+            },
+            {
+              "index": 336,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 336,
+              "start": 17,
+              "end": 38
+            }
+          ],
+          "observation": "El entrevistado usa el apodo y el nombre completo al hablar de su encuentro. Los dos subtítulos permiten asociarlos con la misma persona.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            401,
+            410
+          ],
+          "time": "00:16:37",
+          "spans": [
+            {
+              "index": 402,
+              "start": 7,
+              "end": 33
+            },
+            {
+              "index": 403,
+              "start": 33,
+              "end": 40
+            },
+            {
+              "index": 404,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 406,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 407,
+              "start": 25,
+              "end": 34
+            }
+          ],
+          "observation": "Al retomar el encuentro, el entrevistado añade cuánto duró y dónde dice haber coincidido con Carvajal.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            433,
+            437
+          ],
+          "time": "00:17:48",
+          "spans": [
+            {
+              "index": 433,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 433,
+              "start": 15,
+              "end": 30
+            },
+            {
+              "index": 434,
+              "start": 12,
+              "end": 24
+            },
+            {
+              "index": 436,
+              "start": 2,
+              "end": 9
+            }
+          ],
+          "observation": "El invitado atribuye a Carvajal información sobre presuntos pagos. El texto documenta la atribución y no permite verificar transferencias.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2637,
+            2646
+          ],
+          "time": "01:49:44",
+          "spans": [
+            {
+              "index": 2637,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 2638,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2639,
+              "start": 3,
+              "end": 17
+            },
+            {
+              "index": 2641,
+              "start": 23,
+              "end": 36
+            },
+            {
+              "index": 2644,
+              "start": 24,
+              "end": 39
+            }
+          ],
+          "observation": "A la pregunta por la salida de Carvajal de Venezuela sigue la versión del entrevistado sobre una supuesta ayuda. Se mantiene la atribución al invitado.",
+          "support": "testimonio"
+        }
+      ],
+      "f09-edge-carvajal": [
+        {
+          "range": [
+            334,
+            338
+          ],
+          "time": "00:14:06",
+          "spans": [
+            {
+              "index": 335,
+              "start": 22,
+              "end": 40
+            },
+            {
+              "index": 336,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 336,
+              "start": 17,
+              "end": 38
+            }
+          ],
+          "observation": "El entrevistado usa el apodo y el nombre completo al hablar de su encuentro. Los dos subtítulos permiten asociarlos con la misma persona.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            401,
+            410
+          ],
+          "time": "00:16:37",
+          "spans": [
+            {
+              "index": 402,
+              "start": 7,
+              "end": 33
+            },
+            {
+              "index": 403,
+              "start": 33,
+              "end": 40
+            },
+            {
+              "index": 404,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 406,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 407,
+              "start": 25,
+              "end": 34
+            }
+          ],
+          "observation": "Al retomar el encuentro, el entrevistado añade cuánto duró y dónde dice haber coincidido con Carvajal.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            433,
+            437
+          ],
+          "time": "00:17:48",
+          "spans": [
+            {
+              "index": 433,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 433,
+              "start": 15,
+              "end": 30
+            },
+            {
+              "index": 434,
+              "start": 12,
+              "end": 24
+            },
+            {
+              "index": 436,
+              "start": 2,
+              "end": 9
+            }
+          ],
+          "observation": "El invitado atribuye a Carvajal información sobre presuntos pagos. El texto documenta la atribución y no permite verificar transferencias.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2637,
+            2646
+          ],
+          "time": "01:49:44",
+          "spans": [
+            {
+              "index": 2637,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 2638,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2639,
+              "start": 3,
+              "end": 17
+            },
+            {
+              "index": 2641,
+              "start": 23,
+              "end": 36
+            },
+            {
+              "index": 2644,
+              "start": 24,
+              "end": 39
+            }
+          ],
+          "observation": "A la pregunta por la salida de Carvajal de Venezuela sigue la versión del entrevistado sobre una supuesta ayuda. Se mantiene la atribución al invitado.",
+          "support": "testimonio"
+        }
+      ],
+      "f09-garcia": [
+        {
+          "range": [
+            252,
+            259
+          ],
+          "time": "00:10:45",
+          "spans": [
+            {
+              "index": 254,
+              "start": 22,
+              "end": 38
+            },
+            {
+              "index": 255,
+              "start": 14,
+              "end": 27
+            },
+            {
+              "index": 257,
+              "start": 7,
+              "end": 28
+            }
+          ],
+          "observation": "Se identifica a la persona y la declaración que el invitado reproduce de memoria. El contenido atribuido requiere la fuente original.",
+          "support": "testimonio"
+        }
+      ],
+      "f09-edge-garcia": [
+        {
+          "range": [
+            252,
+            259
+          ],
+          "time": "00:10:45",
+          "spans": [
+            {
+              "index": 254,
+              "start": 22,
+              "end": 38
+            },
+            {
+              "index": 255,
+              "start": 14,
+              "end": 27
+            },
+            {
+              "index": 257,
+              "start": 7,
+              "end": 28
+            }
+          ],
+          "observation": "Se identifica a la persona y la declaración que el invitado reproduce de memoria. El contenido atribuido requiere la fuente original.",
+          "support": "testimonio"
+        }
+      ],
+      "f09-rubalcaba": [
+        {
+          "range": [
+            3552,
+            3559
+          ],
+          "time": "02:28:15",
+          "spans": [
+            {
+              "index": 3552,
+              "start": 34,
+              "end": 38
+            },
+            {
+              "index": 3556,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 3557,
+              "start": 0,
+              "end": 30
+            },
+            {
+              "index": 3558,
+              "start": 3,
+              "end": 9
+            }
+          ],
+          "observation": "El entrevistado vincula dos acontecimientos de 2014 y atribuye un acuerdo a Rubalcaba y Rajoy. Es su interpretación sobre la abdicación.",
+          "support": "testimonio"
+        }
+      ],
+      "f09-edge-rubalcaba": [
+        {
+          "range": [
+            3552,
+            3559
+          ],
+          "time": "02:28:15",
+          "spans": [
+            {
+              "index": 3552,
+              "start": 34,
+              "end": 38
+            },
+            {
+              "index": 3556,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 3557,
+              "start": 0,
+              "end": 30
+            },
+            {
+              "index": 3558,
+              "start": 3,
+              "end": 9
+            }
+          ],
+          "observation": "El entrevistado vincula dos acontecimientos de 2014 y atribuye un acuerdo a Rubalcaba y Rajoy. Es su interpretación sobre la abdicación.",
+          "support": "testimonio"
+        }
+      ],
+      "f09-rey": [
+        {
+          "range": [
+            2431,
+            2438
+          ],
+          "time": "01:41:18",
+          "spans": [
+            {
+              "index": 2431,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "index": 2431,
+              "start": 31,
+              "end": 36
+            },
+            {
+              "index": 2432,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 2432,
+              "start": 22,
+              "end": 29
+            },
+            {
+              "index": 2436,
+              "start": 27,
+              "end": 37
+            }
+          ],
+          "observation": "El contexto identifica a dos reyes distintos en un comentario sobre la familia real. Las opiniones sobre la familia se atribuyen al entrevistado.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3471,
+            3477
+          ],
+          "time": "02:24:49",
+          "spans": [
+            {
+              "index": 3471,
+              "start": 3,
+              "end": 16
+            },
+            {
+              "index": 3473,
+              "start": 8,
+              "end": 11
+            },
+            {
+              "index": 3474,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 3474,
+              "start": 25,
+              "end": 36
+            }
+          ],
+          "observation": "El presentador evoca lo dicho en una entrevista anterior al introducir el tema de Corinna Larsen y Juan Carlos I.",
+          "support": "contexto"
+        }
+      ],
+      "f09-edge-rey": [
+        {
+          "range": [
+            2431,
+            2438
+          ],
+          "time": "01:41:18",
+          "spans": [
+            {
+              "index": 2431,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "index": 2431,
+              "start": 31,
+              "end": 36
+            },
+            {
+              "index": 2432,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 2432,
+              "start": 22,
+              "end": 29
+            },
+            {
+              "index": 2436,
+              "start": 27,
+              "end": 37
+            }
+          ],
+          "observation": "El contexto identifica a dos reyes distintos en un comentario sobre la familia real. Las opiniones sobre la familia se atribuyen al entrevistado.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3471,
+            3477
+          ],
+          "time": "02:24:49",
+          "spans": [
+            {
+              "index": 3471,
+              "start": 3,
+              "end": 16
+            },
+            {
+              "index": 3473,
+              "start": 8,
+              "end": 11
+            },
+            {
+              "index": 3474,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 3474,
+              "start": 25,
+              "end": 36
+            }
+          ],
+          "observation": "El presentador evoca lo dicho en una entrevista anterior al introducir el tema de Corinna Larsen y Juan Carlos I.",
+          "support": "contexto"
+        }
+      ],
+      "f09-marlaska": [
+        {
+          "range": [
+            974,
+            982
+          ],
+          "time": "00:40:33",
+          "spans": [
+            {
+              "index": 974,
+              "start": 11,
+              "end": 17
+            },
+            {
+              "index": 978,
+              "start": 15,
+              "end": 23
+            },
+            {
+              "index": 978,
+              "start": 32,
+              "end": 40
+            },
+            {
+              "index": 979,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "El invitado atribuye una orden a Marlaska al narrar su estancia penitenciaria. El texto permite identificar al aludido y mantiene la orden como alegación.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3449,
+            3452
+          ],
+          "time": "02:23:43",
+          "spans": [
+            {
+              "index": 3450,
+              "start": 3,
+              "end": 17
+            },
+            {
+              "index": 3450,
+              "start": 19,
+              "end": 40
+            }
+          ],
+          "observation": "La segunda mención usa otra grafía del apellido. El hablante formula una previsión sobre el regreso a la judicatura.",
+          "support": "contexto"
+        }
+      ],
+      "f09-edge-marlaska": [
+        {
+          "range": [
+            974,
+            982
+          ],
+          "time": "00:40:33",
+          "spans": [
+            {
+              "index": 974,
+              "start": 11,
+              "end": 17
+            },
+            {
+              "index": 978,
+              "start": 15,
+              "end": 23
+            },
+            {
+              "index": 978,
+              "start": 32,
+              "end": 40
+            },
+            {
+              "index": 979,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "El invitado atribuye una orden a Marlaska al narrar su estancia penitenciaria. El texto permite identificar al aludido y mantiene la orden como alegación.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3449,
+            3452
+          ],
+          "time": "02:23:43",
+          "spans": [
+            {
+              "index": 3450,
+              "start": 3,
+              "end": 17
+            },
+            {
+              "index": 3450,
+              "start": 19,
+              "end": 40
+            }
+          ],
+          "observation": "La segunda mención usa otra grafía del apellido. El hablante formula una previsión sobre el regreso a la judicatura.",
+          "support": "contexto"
+        }
       ]
     },
     "ideas": [
@@ -33613,7 +35199,8 @@ const reviews = {
         "disposition": "alta en la fuente",
         "occurrences": 1
       }
-    ]
+    ],
+    "passageAudit": true
   },
   "10": {
     "metadata": {
