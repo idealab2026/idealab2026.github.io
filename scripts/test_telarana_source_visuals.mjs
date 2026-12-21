@@ -21,6 +21,8 @@ const newModules={
 for(const name of ["ideas/data.js","podcast-coronel-villarejo-2026.js","fuente-95-alex-karp.js","fuente-96-thiel-douthat.js","fuente-97-araghchi-carlson.js","ideas/data-f95-review.js","ideas/data-f96-review.js","ideas/data-f97-review.js","analisis-fuente/visual-data.js",...Object.values(newModules).flat().map(x=>x[0])])
  vm.runInNewContext(fs.readFileSync(root+name,"utf8"),context,{timeout:10000,filename:name});
 
+import {loadPassageReviews} from "./telarana_passages.mjs";
+const additions=loadPassageReviews(context);
 const config=window.IDEA_TELARANA_SOURCE_VISUALS;
 assert(!("privateVisual" in config["95"]),"La vista F95 ya no depende de la previsualización PDF de Drive");
 assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","06","07","08","09","10","95","96","97"]);
@@ -65,8 +67,8 @@ const f01review=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;
 const f01progress=JSON.parse(fs.readFileSync(root+"progreso-fuentes.json","utf8")).reviewed.find(row=>row.order===1);
 const f01timeline=new Map(JSON.parse(fs.readFileSync("linea-historia/estudios-telarana.json","utf8")).items.map(event=>[event.id,event]));
 const inventory={
- entidad:f01review.nodes.map(item=>item.id),
- relacion:f01review.edges.map(item=>item.id),
+ entidad:[...f01review.nodes,...additions["01"].nodes].map(item=>item.id),
+ relacion:[...f01review.edges,...additions["01"].edges].map(item=>item.id),
  idea:window.IDEALAB_IDEAS_GRAPH.nodes.filter(item=>item.evidence?.some(e=>e.sourceId==="F01")).map(item=>item.id),
  acontecimiento:f01progress.timelineEventIds
 };
@@ -77,7 +79,7 @@ for(const [type,ids] of Object.entries(inventory)){
  assert(mapped.every(item=>item.index===null||Number.isInteger(item.index)&&item.index>=0&&item.index<f01.captionCount));
 }
 assert.equal(f01.captionCount,4146);
-assert.equal(f01.entries.filter(item=>item.type==="idea").length,122,"Deben estar todas las referencias F01 de las ideas");
+assert.equal(f01.entries.filter(item=>item.type==="idea").length,122+additions["01"].ideas.length,"Deben estar todas las referencias F01 de las ideas");
 const f01captions=JSON.parse(fs.readFileSync(root+"analisis-fuente/f01-transcript.json","utf8")).captions;
 const textAt=span=>f01captions[span.index].text.slice(span.start,span.end);
 const host=f01.entries.find(item=>item.id==="cv26-pedro-banos");
@@ -111,8 +113,9 @@ for(const item of f01.entries){
 }
 for(const item of f01.entries.filter(item=>item.type==="acontecimiento")){
  const event=f01timeline.get(item.id);
- assert(event?.investigation?.confirmedBy?.url===item.url,`Contraste externo ausente en ${item.id}`);
- assert.equal(item.index,null,"Un vínculo a una entidad del episodio no es un localizador del acontecimiento");
+ assert(event?.investigation?.confirmedBy?.url===(item.documentEvidence?.url||item.url),`Contraste externo ausente en ${item.id}`);
+ if(item.range)assert(additions["01"].passages[item.id]?.some(p=>String(p.range)===String(item.range))&&item.spans?.length,"Exigir pasaje propio para el acontecimiento");
+ else assert.equal(item.index,null,"Un vínculo a una entidad del episodio no es un localizador del acontecimiento");
 }
 const externalOnly=f01.entries.filter(item=>item.mode==="externo");
 assert(externalOnly.length>0);
@@ -129,6 +132,7 @@ for(const [code,modules] of Object.entries(newModules)){
  assert(!/drive\.google\.com|docs\.google\.com|notebooklm\.google\.com|ide[a]?lab\.research2026@gmail\.com/i.test(mapText),`Identificador privado en ${id}`);
  const map=JSON.parse(mapText);
  const raw=modules.map(([,key])=>window[key]);
+ if(additions[code])raw.push(additions[code]);
  const refs=window.IDEALAB_IDEAS_GRAPH.nodes.flatMap(idea=>(idea.evidence||[]).filter(e=>e.sourceId===id).map((e,index)=>[idea.id,index+1,e]));
  const recordIds={entidad:raw.flatMap(x=>x.nodes.map(n=>n.id)),relacion:raw.flatMap(x=>x.edges.map(n=>n.id)),idea:refs.map(x=>x[0]),acontecimiento:progress.timeline.eventsBySource[String(Number(code))]};
  for(const [type,rawIds] of Object.entries(recordIds)){
@@ -235,6 +239,36 @@ for(const [code,modules] of Object.entries(newModules)){
   assert((item.spans||[]).every(span=>span.index>=start&&span.index<end&&span.start>=0&&span.end>span.start&&span.end<=txt.captions[span.index].text.length));
  }
 }
+// Compare against the graph after all modules and aliases have loaded, including
+// profiles that were absent from the source's original standalone script.
+const joined=loadTelaranaGraph();
+for(const [code,review] of Object.entries(additions)){
+ const source="F"+code;
+ const map=JSON.parse(fs.readFileSync(root+"analisis-fuente/f"+code+"-analysis-map.json","utf8"));
+ const active=joined.tracker.filter(joined.nodes,joined.edges,new Set(["f"+Number(code)]));
+ const ids=type=>new Set(map.entries.filter(e=>e.type===type).map(e=>joined.aliases[e.id]||e.id));
+ const entities=ids("entidad"),relations=ids("relacion"),events=ids("acontecimiento");
+ for(const n of active.nodes)assert(entities.has(n.id),source+" falta perfil "+n.id);
+ for(const e of active.edges)assert(relations.has(e.id)||e.relationEvidence?.some(v=>relations.has(v.id)),source+" falta vínculo "+e.id);
+ for(const event of f01timeline.values())if(event.investigation?.sourceOrder===Number(code))assert(events.has(event.id),source+" falta hito "+event.id);
+ const covered=map.entries.flatMap(e=>(e.conceptLinks||[]).map(edge=>edge.id));
+ const expected=window.IDEALAB_IDEAS_GRAPH.edges.flatMap(edge=>edge.evidence.filter(e=>e.sourceId===source).map(()=>edge.id));
+ assert.deepEqual(covered.sort(),Array.from(expected).sort(),source+" relaciones conceptuales");
+ const audit=progress.sourceCatalog.entries.find(s=>s.order===Number(code)).passageReview;
+ assert.deepEqual(map.counts,audit.inventory);
+ assert.equal(review.decisions.length,audit.nameCases);
+ for(const {id,name} of review.decisions){
+  assert(entities.has(joined.aliases[id]||id),source+" identidad ausente para "+name);
+  assert(review.passages[id]?.length,source+" falta referencia para "+name);
+ }
+ for(const [id,pins] of Object.entries(review.passages)){
+  for(const pin of pins){
+   assert(map.entries.some(e=>e.id===id&&(e.range?String(e.range)===String(pin.range):e.locatorTime?.startsWith(pin.time))),source+" pasaje perdido "+id);
+  }
+ }
+}
+assert(additions["01"].decisions.some(e=>e.id==="f01-hospital-maranon"&&e.name==="Gregorio Marañón"));
+assert(!f01.entries.some(e=>e.id==="f12-maranon"));
 const transcript=JSON.parse(fs.readFileSync(root+"analisis-fuente/f95-transcript.json","utf8"));
 assert.equal(transcript.captions[0].time,"0:00");
 assert.equal(transcript.captions.at(-1).time,"50:54");

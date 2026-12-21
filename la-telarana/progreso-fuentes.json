@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: 1.296/1.296 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. La transcripción de F95 se muestra públicamente por instrucción expresa del propietario; los libros y demás datos privados permanecen fuera de la web.",
   "total": 88,
   "counts": {
@@ -13936,8 +13936,8 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 116,
-            "relations": 136,
+            "entities": 118,
+            "relations": 138,
             "biographies": 0,
             "statements": 396,
             "independentChecks": 220,
@@ -14145,6 +14145,23 @@
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "offsetUnit": "caption_segments",
             "lastReviewed": "2026-12-01"
+          }
+        },
+        "passageReview": {
+          "readAt": "2026-12-21",
+          "priorCounts": {
+            "entidad": 116,
+            "relacion": 136,
+            "idea": 79,
+            "acontecimiento": 99
+          },
+          "nameCases": 2,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 118,
+            "relacion": 138,
+            "idea": 80,
+            "acontecimiento": 99
           }
         }
       },

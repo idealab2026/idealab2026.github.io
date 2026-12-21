@@ -505,6 +505,7 @@ jobs:
           node scripts/select-central-catalog.mjs dist/la-telarana/source-catalog-public.js dist/la-telarana/source-origin.json
           cp la-telarana/source-filter.js dist/la-telarana/source-filter.js
           cp la-telarana/source-directory.js dist/la-telarana/source-directory.js
+          cp la-telarana/passage-reviews.js dist/la-telarana/passage-reviews.js
           cp la-telarana/source-analysis-links.js dist/la-telarana/source-analysis-links.js
           mkdir -p dist/la-telarana/analisis-fuente
           cp la-telarana/analisis-fuente/index.html la-telarana/analisis-fuente/styles.css la-telarana/analisis-fuente/private-view.css la-telarana/analisis-fuente/visual-data.js la-telarana/analisis-fuente/visual.js la-telarana/analisis-fuente/f01-transcript.json la-telarana/analisis-fuente/f01-analysis-map.json la-telarana/analisis-fuente/f95-transcript.json la-telarana/analisis-fuente/f96-transcript.json la-telarana/analisis-fuente/f97-transcript.json dist/la-telarana/analisis-fuente/

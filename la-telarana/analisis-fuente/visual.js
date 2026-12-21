@@ -103,13 +103,14 @@ async function readEvidenceJSON(url){
 }
 async function renderPublishedEvidence(transcript){
  const embedded=document.getElementById("private-published-analysis");
- const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=referencias-20261220`);
+ const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-01`);
  const expected=map.counts;
  const categories=["entidad","relacion","idea","acontecimiento"];
  const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
  if(map.source!=="F"+code||map.captionCount!==transcript.captionCount||categories.some(type=>ids(type).size!==expected[type]))throw Error("El inventario no coincide con el análisis publicado: F"+code);
  if(code==="01"){
-  for(const [type,items] of [["entidad",review.nodes],["relacion",review.edges]]){
+  const extra=window.IDEA_TELARANA_PASSAGE_REVIEWS?.[code];
+  for(const [type,items] of [["entidad",review.nodes.concat(extra?.nodes||[])],["relacion",review.edges.concat(extra?.edges||[])]]){
    const found=ids(type);
    if(found.size!==items.length||items.some(item=>!found.has(item.id)))throw Error("Inventario incompleto: "+type);
   }
@@ -453,9 +454,15 @@ function inventoryCard(item,reference){
   summary.append(node("small","inventory-provenance",parts.join(" · ")));
  }
  if(reference&&item.observation)summary.append(node("span","inventory-observation",item.observation));
+ for(const edge of item.conceptLinks||[]){
+  summary.append(node("span","inventory-observation","Vínculo conceptual · "+edge.from+" → "+edge.to));
+ }
  card.append(summary);
  const body=node("div","inventory-detail");
  if(item.subtitle)body.append(node("p","",item.subtitle));
+ for(const edge of item.conceptLinks||[]){
+  body.append(node("b","inventory-field","Relación entre ideas · "+edge.kind.replaceAll("_"," ")),node("p","",edge.note));
+ }
  if(item.observation){
   const time=reference?.time||item.locatorTime;
   body.append(node("b","inventory-field",reference?"Qué aporta el pasaje":"Referencia registrada"),node("p","",time?`${time} · ${item.observation}`:item.observation));

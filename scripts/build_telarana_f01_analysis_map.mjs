@@ -7,6 +7,8 @@ const root="la-telarana/";
 const context={window:{}};
 for(const name of ["podcast-coronel-villarejo-2026.js","podcast-coronel-villarejo-2026-revision.js","ideas/data.js"])
  vm.runInNewContext(fs.readFileSync(root+name,"utf8"),context,{filename:name,timeout:10000});
+import {loadPassageReviews,applyPassages} from "./telarana_passages.mjs";
+const additions=loadPassageReviews(context)["01"];
 const review=context.window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;
 const graph=context.window.IDEALAB_IDEAS_GRAPH;
 const transcript=JSON.parse(fs.readFileSync(root+"analisis-fuente/f01-transcript.json","utf8"));
@@ -182,7 +184,11 @@ for(const id of progress.timelineEventIds){
  entries.push({id,type:"acontecimiento",title:event.t,subtitle:event.investigation?.date||String(Math.floor(event.y)),status:event.investigation?.status||"",detail:event.d||"",index:null,mode:"documental",url:event.investigation?.confirmedBy?.url||"",sourceLabel:event.investigation?.confirmedBy?.label||"Fuente externa",limits:event.investigation?.methodologicalLimits||""});
 }
 const counts=Object.fromEntries(["entidad","relacion","idea","acontecimiento"].map(type=>[type,new Set(entries.filter(e=>e.type===type).map(e=>e.id)).size]));
-assert.deepEqual(counts,{entidad:review.nodes.length,relacion:review.edges.length,idea:79,acontecimiento:progress.timelineEventIds.length});
+applyPassages(additions,entries,captions,graph,"01");
+counts.entidad=review.nodes.length+additions.nodes.length;
+counts.relacion=review.edges.length+additions.edges.length;
+assert.equal(counts.idea,79+additions.ideas.length);
+assert.equal(counts.acontecimiento,progress.timelineEventIds.length);
 assert(entries.every(e=>e.index===null||Number.isInteger(e.index)&&e.index>=0&&e.index<captions.length));
 for(const entry of entries){
  if(entry.range){

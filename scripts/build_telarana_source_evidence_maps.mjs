@@ -24,6 +24,8 @@ for(const file of ["ideas/data.js",...Object.values(modules).flat().map(([file])
 }
 const progress=JSON.parse(fs.readFileSync(path.join(root,"progreso-fuentes.json"),"utf8"));
 const timeline=new Map(JSON.parse(fs.readFileSync("linea-historia/estudios-telarana.json","utf8")).items.map(x=>[x.id,x]));
+import {loadPassageReviews,applyPassages} from "./telarana_passages.mjs";
+const additions=loadPassageReviews(context);
 const ideas=context.window.IDEALAB_IDEAS_GRAPH.nodes;
 const sha256=input=>crypto.createHash("sha256").update(input).digest("hex");
 const seconds=time=>time.split(":").reduce((n,value)=>n*60+Number(value),0);
@@ -260,6 +262,7 @@ function build(code,raw){
    observation:pin.observation,url:asrAnchor(pin.range),documentEvidence:{label:sourceLabel,url}}:{index:null,mode:"documental",url,sourceLabel};
   entries.push({id,type:"acontecimiento",title:event.t,subtitle:info.date||String(Math.floor(event.y)),status:info.status,detail:event.d||"",limits:info.methodologicalLimits||"",...anchor});
  }
+ applyPassages(additions[code],entries,captions,context.window.IDEALAB_IDEAS_GRAPH,code);
  const counts=Object.fromEntries(["entidad","relacion","idea","acontecimiento"].map(type=>[type,new Set(entries.filter(x=>x.type===type).map(x=>x.id)).size]));
  assert(!entries.some(x=>x.index!==null&&(x.index!==x.range[0]||x.range[1]>captions.length||!x.observation)));
  const privateText=documentary||number>=6;
