@@ -14211,8 +14211,8 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 52,
-            "relations": 51,
+            "entities": 68,
+            "relations": 71,
             "biographies": 13,
             "statements": 78,
             "independentChecks": 42,
@@ -14343,6 +14343,23 @@
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",
             "offsetUnit": "caption_segments",
             "lastReviewed": "2026-12-01"
+          }
+        },
+        "passageReview": {
+          "readAt": "2026-12-21",
+          "priorCounts": {
+            "entidad": 68,
+            "relacion": 70,
+            "idea": 85,
+            "acontecimiento": 17
+          },
+          "nameCases": 1,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 68,
+            "relacion": 71,
+            "idea": 86,
+            "acontecimiento": 17
           }
         }
       },
