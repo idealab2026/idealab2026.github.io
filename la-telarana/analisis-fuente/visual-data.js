@@ -40,7 +40,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
     title:"La cara oculta de la Historia · Corrupción política en España",
     url:"https://www.youtube.com/watch?v=DLgQ78xC-54",evidence:true,captionCount:2347,example:"f04-edge-guest",
     method:"Subtítulos automáticos. Los comienzos de capítulo funcionan como localizadores editoriales. La cronología distingue hechos documentados e interpretaciones.",
-    infographic:"/la-telarana/infografias/f04-corrupcion-en-la-historia-de-espana.png"
+    infographic:"/la-telarana/infografias/f04-seis-casos-de-corrupcion-en-espana.png"
   },
   "05":{
     title:"Mapa de la corrupción del PSOE · Análisis de la publicación del Partido Popular",

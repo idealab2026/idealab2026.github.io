@@ -3,6 +3,7 @@ import fs from "node:fs";
 import vm from "node:vm";
 import {createHash} from "node:crypto";
 import {inflateSync} from "node:zlib";
+import {execFileSync} from "node:child_process";
 
 const root = new URL("../", import.meta.url);
 const read = file => fs.readFileSync(new URL(file, root));
@@ -12,6 +13,14 @@ for (const file of ["la-telarana/source-infographics.js", "la-telarana/analisis-
 }
 const registry = window.IDEA_TELARANA_SOURCE_INFOGRAPHICS;
 const posters = JSON.parse(read("scripts/telarana_source_infographic_editorial.json"));
+// En la revisión de cada fuente, comprobar también su redacción aunque conserve el diseño anterior.
+const base = process.argv[2];
+const previous = new Map();
+if (base && !/^0+$/.test(base)) {
+    assert(/^(?:[0-9a-f]{40}|origin\/main)$/.test(base), "Referencia editorial no válida");
+    const raw = execFileSync("git", ["show", base + ":scripts/telarana_source_infographic_editorial.json"], {cwd: root});
+    for (const poster of JSON.parse(raw)) previous.set(poster.code, poster);
+}
 const referenceCode = "94";
 const referenceHash = "8437715fef12ef89cee4306da4543fab45e09d03240b4a5f54c0ad5b8af7a632";
 const posterCodes = posters.map(poster => poster.code);
@@ -58,11 +67,22 @@ for (const poster of posters) {
     assert([tags, title, credit, thesis, section, reading, footer].every(hasText), `F${code}: falta un bloque editorial`);
     assert(tags.endsWith("F" + code), `F${code}: el rótulo identifica otra fuente`);
     assert([accent, tint].every(color => /^[0-9a-f]{6}$/i.test(color)), `F${code}: color editorial inválido`);
-    for (const [tiles, count, textRequired] of [[keys, 6, true], [topics, 8, false], [notes, 2, true]]) {
+    const timeline = keys.some(tile => tile.period !== undefined);
+    if (timeline) assert(keys.every(tile => hasText(tile.period)), `F${code}: falta una fecha en la cronología`);
+    if (poster.quoteCredit !== undefined) {
+        assert(hasText(poster.quoteCredit) && /^«.+»$/u.test(footer), `F${code}: comprobar cita y atribución`);
+    }
+    for (const [tiles, count, textRequired] of [[keys, 6, true], [topics, timeline ? 0 : 8, false], [notes, 2, true]]) {
         assert(Array.isArray(tiles) && tiles.length === count, `F${code}: número incorrecto de bloques`);
         assert(tiles.every(tile => hasText(tile.title) && hasText(tile.icon) && (!textRequired || hasText(tile.body))),
             `F${code}: bloque editorial vacío`);
         assert.equal(new Set(tiles.map(tile => tile.title.trim())).size, count, `F${code}: bloque editorial repetido`);
+    }
+    const changed = previous.size && JSON.stringify(previous.get(code)) !== JSON.stringify(poster);
+    if (code === "04" || timeline || changed) {
+        const copy = [title, thesis, section, reading, footer, ...[...keys,...topics,...notes].flatMap(t => [t.title, t.body])];
+        const presentation = /\b(?:(?:la entrevista|el episodio|el p[oó]dcast|la conversaci[oó]n|el libro|el documental)\s+(?:trata|habla|aborda|explora|repasa|recorre|re[uú]ne|presenta|evoca|gira|permite|ofrece|analiza)|(?:en la entrevista|en el episodio|en el p[oó]dcast)\s+se\s+(?:habla|trata|aborda|repasa)|claves (?:de la entrevista|para (?:leer|seguir))|qu[eé] permiten comprobar los archivos|sirve para explorar)\b/iu;
+        for (const line of copy) assert.doesNotMatch(line, presentation, `F${code}: contar el contenido directamente. Revisar «${line}»`);
     }
 }
 

@@ -298,102 +298,68 @@
   },
   {
     "code": "04",
-    "file": "f04-corrupcion-en-la-historia-de-espana.png",
+    "file": "f04-seis-casos-de-corrupcion-en-espana.png",
     "tags": "HISTORIA  ·  F04",
     "title": "Corrupción en la\nhistoria de España",
-    "credit": "Pedro Baños entrevista a Margarita Torres Sevilla",
+    "credit": "Margarita Torres Sevilla y Pedro Baños\nEl Canal del Coronel",
     "accent": "713D32",
     "tint": "F0E2D6",
-    "thesis": "El episodio recorre seis casos, de las cuentas del Gran Capitán al estraperlo. Cada uno muestra una forma distinta de entrelazar poder, dinero y favores.",
-    "section": "Seis casos, de la Corte a las Cortes",
+    "thesis": "Fernando el Católico le exigió al Gran Capitán que justificara cada gasto. Un siglo después, el duque de Lerma hizo fortuna con dos traslados de la Corte de Felipe III.",
+    "section": "Del dinero de las tropas a la ruleta trucada",
     "keys": [
       {
         "title": "El Gran Capitán",
-        "body": "El episodio evoca la leyenda de sus cuentas. El archivo conserva cuentas de sus campañas en Italia.",
+        "period": "Siglo XVI",
+        "body": "Gonzalo Fernández de Córdoba entregó las cuentas de Italia. Cuenta la leyenda que, para burlarse del rey, anotó cien millones de ducados solo en picos, palas y azadones.",
         "icon": "doc.text"
       },
       {
         "title": "Antonio Pérez",
-        "body": "El secretario de Felipe II y la princesa de Éboli fueron detenidos en 1579.",
-        "icon": "lock"
-      },
-      {
-        "title": "Pedro de Villamizar",
-        "body": "Un asesinato en León en 1607 sirve para explorar rivalidades entre regidores.",
-        "icon": "building.columns"
+        "period": "1578–1579",
+        "body": "Según Torres, Pérez manipuló cartas contra don Juan de Austria. Tras el asesinato de Escobedo, secretario de don Juan, Felipe II hizo detener a Pérez y a la princesa de Éboli.",
+        "icon": "envelope"
       },
       {
         "title": "El duque de Lerma",
-        "body": "El valido de Felipe III ilustra el patronazgo cortesano y las operaciones patrimoniales.",
+        "period": "1601–1606",
+        "body": "Compró palacios en Valladolid antes de que llegara la Corte y los vendió cuando subió la demanda. Según Torres, repitió la jugada en Madrid al anticipar el regreso de Felipe III.",
         "icon": "house"
       },
       {
-        "title": "María Cristina",
-        "body": "La regencia y el matrimonio con Fernando Muñoz dan paso a sus negocios y su patrimonio.",
-        "icon": "person.2"
-      },
-      {
-        "title": "El estraperlo",
-        "body": "Una ruleta promovida por Daniel Strauss llegó a las Cortes como escándalo político en 1935.",
-        "icon": "circle.grid.3x3"
-      }
-    ],
-    "topics": [
-      {
-        "title": "Cuentas y leyenda",
-        "body": "",
-        "icon": "doc.text"
-      },
-      {
-        "title": "Secretaría real",
-        "body": "",
-        "icon": "archivebox"
-      },
-      {
-        "title": "Concejo de León",
-        "body": "",
+        "title": "Pedro de Villamizar",
+        "period": "1607",
+        "body": "Según Torres, denunció ante el concejo de León que otros regidores se quedaban con el dinero de las tropas. Una noche lo mataron a estocadas a las puertas de la catedral.",
         "icon": "building.columns"
       },
       {
-        "title": "Valimiento",
-        "body": "",
-        "icon": "person.2"
-      },
-      {
-        "title": "Patronazgo",
-        "body": "",
-        "icon": "network"
-      },
-      {
-        "title": "Regencia",
-        "body": "",
+        "title": "María Cristina de Borbón",
+        "period": "Siglo XIX",
+        "body": "Torres vincula a la regente y a su marido, Fernando Muñoz, con la trata de esclavos en Cuba. Cuenta que él creó sociedades con su segundo apellido, bajo el nombre de Agustín Sánchez.",
         "icon": "crown"
       },
       {
-        "title": "Negocios y patrimonio",
-        "body": "",
-        "icon": "house"
-      },
-      {
-        "title": "Estraperlo",
-        "body": "",
-        "icon": "magnifyingglass"
+        "title": "El estraperlo",
+        "period": "1934–1935",
+        "body": "Daniel Strauss ofreció una parte de las ganancias a cambio de permisos para instalar una ruleta trucada. Con un botón, la banca podía decidir dónde se detenía la bola.",
+        "icon": "circle.grid.3x3"
       }
     ],
-    "reading": "Qué permiten comprobar los archivos",
+    "topics": [],
+    "reading": "Quién rompió el silencio",
     "notes": [
       {
-        "title": "Poder y patrimonio",
-        "body": "Simancas conserva escrituras de compra y venta de Lerma. Los estudios sobre María Cristina y Muñoz reconstruyen sus inversiones.",
-        "icon": "archivebox"
+        "title": "La viuda de Villamizar",
+        "body": "Reclamó justicia durante décadas. Según Torres, la confesión escrita de uno de los implicados fue decisiva en el pleito.",
+        "icon": "doc.text"
       },
       {
-        "title": "Testimonios y expedientes",
-        "body": "El Archivo Histórico Nacional documenta las detenciones de 1579. Las Cortes conservan el expediente de la ruleta de Strauss.",
-        "icon": "doc.text.magnifyingglass"
+        "title": "La policía de San Sebastián",
+        "body": "Los agentes cerraron la sala. Strauss reclamó su dinero y denunció los sobornos. Alejandro Lerroux salió del Gobierno.",
+        "icon": "shield"
       }
     ],
-    "footer": "La entrevista reúne relatos de épocas distintas. Para compararlos, importa quién tenía el poder, cómo se usó y qué dejaron escrito los documentos."
+    "footer": "«Si quieres saber cómo es Juanín, dale un carguín»",
+    "quoteCredit": "Refrán citado por Margarita Torres  ·  04:26"
   },
   {
     "code": "05",

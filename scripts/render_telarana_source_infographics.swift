@@ -4,6 +4,7 @@ import AppKit
 // Las ilustraciones se pasan como F01.png, F02.png, etc.
 struct Tile: Decodable {
     let title: String
+    let period: String?
     let body: String
     let icon: String
 }
@@ -23,6 +24,7 @@ struct Poster: Decodable {
     let reading: String
     let notes: [Tile]
     let footer: String
+    let quoteCredit: String?
 }
 
 let page = NSSize(width: 1440, height: 2016)
@@ -130,6 +132,51 @@ func header(_ item: Poster, _ illustration: NSImage, _ accent: NSColor) {
     panel(rect(0, 423, page.width, 3), accent)
 }
 
+func keyGrid(_ item: Poster, _ accent: NSColor, _ tint: NSColor) {
+    let cardWidth: CGFloat = 436
+    let cardHeight: CGFloat = 211
+    for (index, key) in item.keys.enumerated() {
+        let x = 50 + CGFloat(index % 3) * 452
+        let y = 732 + CGFloat(index / 3) * 224
+        panel(rect(x, y, cardWidth, cardHeight), index % 2 == 0 ? white : cream, radius: 20, stroke: lightRule)
+        panel(rect(x + 22, y + 23, 35, 35), accent, radius: 17.5)
+        type(String(index + 1), rect(x + 22, y + 23, 35, 35), 19, white, face: "Arial Bold",
+             align: .center, spacing: 0, centerVertically: true)
+        symbol(key.icon, rect(x + 362, y + 25, 50, 50), accent)
+        type(key.title, rect(x + 70, y + 20, 282, 66), 28, ink, face: "Georgia Bold", spacing: 0)
+        type(key.body, rect(x + 23, y + 91, 389, 104), 25, ink, spacing: 1)
+    }
+
+    heading("Temas principales", 1202, "square.stack.3d.up", accent)
+    for (index, topic) in item.topics.enumerated() {
+        let x = 50 + CGFloat(index % 4) * 339
+        let y = 1273 + CGFloat(index / 4) * 72
+        panel(rect(x, y, 323, 62), tint, radius: 13)
+        symbol(topic.icon, rect(x + 18, y + 16, 29, 29), accent)
+        type(topic.title, rect(x + 57, y + 2, 254, 58), 23, accent, face: "Arial Bold",
+             spacing: 0, centerVertically: true)
+    }
+}
+
+// En las cronologías la fecha y el caso comparten cabecera. La segunda
+// columna de la retícula permite contar la consecuencia junto a cada hecho.
+func chronology(_ keys: [Tile], _ accent: NSColor, _ tint: NSColor) {
+    for (index, key) in keys.enumerated() {
+        let row = index / 2
+        let x = 50 + CGFloat(index % 2) * 678
+        let y = 728 + CGFloat(row) * 234
+        let fill = (row + index) % 2 == 0 ? white : cream
+        panel(rect(x, y, 662, 220), fill, radius: 20, stroke: lightRule)
+        symbol(key.icon, rect(x + 24, y + 20, 35, 35), accent)
+        type(key.title, rect(x + 74, y + 16, 402, 44), 30, ink,
+             face: "Georgia Bold", spacing: 0, centerVertically: true)
+        panel(rect(x + 489, y + 18, 150, 40), tint, radius: 12)
+        type(key.period!, rect(x + 490, y + 18, 148, 40), 23, accent,
+             face: "Arial Bold", align: .center, spacing: 0, centerVertically: true)
+        type(key.body, rect(x + 24, y + 71, 614, 135), 26, ink, spacing: 2)
+    }
+}
+
 func compose(_ item: Poster, _ art: NSImage) -> NSImage {
     let accent = pigment(item.accent)
     let tint = pigment(item.tint)
@@ -144,29 +191,11 @@ func compose(_ item: Poster, _ art: NSImage) -> NSImage {
         type("Idea central", rect(65, 532, 205, 47), 31, white, face: "Georgia Bold", align: .center)
         type(item.thesis, rect(317, 465, 1040, 145), 34, centerVertically: true)
 
-        heading(item.section, 655, "key", accent)
-        let cardWidth: CGFloat = 436
-        let cardHeight: CGFloat = 211
-        for (index, key) in item.keys.enumerated() {
-            let x = 50 + CGFloat(index % 3) * 452
-            let y = 732 + CGFloat(index / 3) * 224
-            panel(rect(x, y, cardWidth, cardHeight), index % 2 == 0 ? white : cream, radius: 20, stroke: lightRule)
-            panel(rect(x + 22, y + 23, 35, 35), accent, radius: 17.5)
-            type(String(index + 1), rect(x + 22, y + 23, 35, 35), 19, white, face: "Arial Bold",
-                 align: .center, spacing: 0, centerVertically: true)
-            symbol(key.icon, rect(x + 362, y + 25, 50, 50), accent)
-            type(key.title, rect(x + 70, y + 20, 282, 66), 28, ink, face: "Georgia Bold", spacing: 0)
-            type(key.body, rect(x + 23, y + 91, 389, 104), 25, ink, spacing: 1)
-        }
-
-        heading("Temas principales", 1202, "square.stack.3d.up", accent)
-        for (index, topic) in item.topics.enumerated() {
-            let x = 50 + CGFloat(index % 4) * 339
-            let y = 1273 + CGFloat(index / 4) * 72
-            panel(rect(x, y, 323, 62), tint, radius: 13)
-            symbol(topic.icon, rect(x + 18, y + 16, 29, 29), accent)
-            type(topic.title, rect(x + 57, y + 2, 254, 58), 23, accent, face: "Arial Bold",
-                 spacing: 0, centerVertically: true)
+        heading(item.section, 655, item.topics.isEmpty ? "clock" : "key", accent)
+        if item.topics.isEmpty {
+            chronology(item.keys, accent, tint)
+        } else {
+            keyGrid(item, accent, tint)
         }
 
         heading(item.reading, 1440, "text.magnifyingglass", accent)
@@ -180,8 +209,15 @@ func compose(_ item: Poster, _ art: NSImage) -> NSImage {
         }
 
         panel(rect(50, 1786, 1340, 136), accent, radius: 21)
-        symbol("scope", rect(77, 1830, 50, 50), white)
-        type(item.footer, rect(151, 1793, 1198, 118), 31, white, face: "Georgia Italic", centerVertically: true)
+        if let credit = item.quoteCredit {
+            type(item.footer, rect(72, 1795, 1296, 70), 39, white, face: "Georgia Italic",
+                 align: .center, spacing: 0, centerVertically: true)
+            type(credit, rect(72, 1866, 1296, 37), 23, tint, face: "Arial Bold",
+                 align: .center, spacing: 0, centerVertically: true)
+        } else {
+            symbol("scope", rect(77, 1830, 50, 50), white)
+            type(item.footer, rect(151, 1793, 1198, 118), 31, white, face: "Georgia Italic", centerVertically: true)
+        }
         panel(rect(50, 1964, 420, 1.5), accent.withAlphaComponent(0.55))
         panel(rect(970, 1964, 420, 1.5), accent.withAlphaComponent(0.55))
         type("IDEA LAB  ·  LA TELARAÑA", rect(470, 1941, 500, 48), 22, accent,
@@ -199,7 +235,10 @@ precondition(!posters.isEmpty, "El guion no contiene la fuente solicitada")
 let illustrations = URL(fileURLWithPath: arguments[2], isDirectory: true)
 let output = URL(fileURLWithPath: arguments[3], isDirectory: true)
 for poster in posters {
-    precondition(poster.keys.count == 6 && poster.topics.count == 8 && poster.notes.count == 2)
+    precondition(poster.keys.count == 6 && poster.notes.count == 2)
+    precondition(poster.topics.isEmpty
+        ? poster.keys.allSatisfy { !($0.period ?? "").isEmpty }
+        : poster.topics.count == 8)
     guard let art = NSImage(contentsOf: illustrations.appendingPathComponent("F" + poster.code + ".png")) else {
         fatalError("Ilustración ausente para F" + poster.code)
     }

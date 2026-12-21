@@ -64,8 +64,10 @@ jobs:
           node scripts/test_telarana_source07.mjs
           node scripts/test_telarana_source08.mjs
       - name: Validar guiones, infografías editoriales y enlaces del catálogo
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          node scripts/test_telarana_infographics.mjs
+          node scripts/test_telarana_infographics.mjs "$BASE_SHA"
           node scripts/test_telarana_source_directory.mjs
       - name: Validar inventarios y pasajes de las vistas de análisis
         run: node scripts/test_telarana_source_visuals.mjs
