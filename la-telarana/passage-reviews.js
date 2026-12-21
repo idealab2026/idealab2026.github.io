@@ -440,6 +440,409 @@ const reviews = {
         "occurrences": 1
       }
     ]
+  },
+  "02": {
+    "metadata": {
+      "id": "coronel-villarejo-ceuta-2026-10-12",
+      "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+      "url": "https://www.youtube.com/watch?v=qARZpON9_j0",
+      "publishedAt": "2026-10-12"
+    },
+    "nodes": [],
+    "edges": [
+      {
+        "id": "f02-rev-vivienda",
+        "a": "ce26-villarejo",
+        "b": "ce26-pablo-iglesias",
+        "type": "Ejemplo empleado en una pregunta sobre vivienda",
+        "note": "El invitado pregunta por las condiciones de una transmisión de vivienda protegida y duda del plazo aplicable. La pregunta deja la legalidad del caso sin determinar.",
+        "confidence": "documentado",
+        "claimStatus": "pregunta_sin_contrastar"
+      }
+    ],
+    "passages": {
+      "ce26-pablo-iglesias": [
+        {
+          "range": [
+            1565,
+            1566
+          ],
+          "time": "01:00:20",
+          "spans": [
+            {
+              "index": 1565,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El invitado se compara de forma irónica con Pablo Iglesias al hablar de sus estudios."
+        },
+        {
+          "range": [
+            2196,
+            2197
+          ],
+          "time": "01:23:26",
+          "spans": [
+            {
+              "index": 2196,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "Pablo Iglesias vuelve a aparecer en una pregunta sobre una vivienda de protección oficial."
+        }
+      ],
+      "ce26-full-a25": [
+        {
+          "range": [
+            1562,
+            1569
+          ],
+          "time": "01:00:14",
+          "spans": [
+            {
+              "index": 1563,
+              "start": 22,
+              "end": 30
+            },
+            {
+              "index": 1564,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 1565,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 1566,
+              "start": 15,
+              "end": 33
+            }
+          ],
+          "observation": "La comparación es irónica. Este pasaje solo sostiene la alusión a Iglesias, sin atribuirle una posición sobre la Guerra Civil."
+        }
+      ],
+      "f02-rev-vivienda": [
+        {
+          "range": [
+            2195,
+            2202
+          ],
+          "time": "01:23:24",
+          "spans": [
+            {
+              "index": 2196,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 2197,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 2199,
+              "start": 17,
+              "end": 37
+            },
+            {
+              "index": 2200,
+              "start": 11,
+              "end": 18
+            },
+            {
+              "index": 2201,
+              "start": 2,
+              "end": 9
+            }
+          ],
+          "observation": "Se menciona a Iglesias al preguntar por la venta. El propio interlocutor duda de las restricciones que seguían vigentes."
+        }
+      ],
+      "ce26-angel-olivares": [
+        {
+          "range": [
+            140,
+            143
+          ],
+          "time": "00:05:23",
+          "spans": [
+            {
+              "index": 141,
+              "start": 15,
+              "end": 28
+            },
+            {
+              "index": 142,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El cargo y el apellido sitúan a Olivares como director de la Policía. Su nombre completo consta en la documentación."
+        }
+      ],
+      "ce26-audit1-edge-36": [
+        {
+          "range": [
+            136,
+            145
+          ],
+          "time": "00:05:13",
+          "spans": [
+            {
+              "index": 136,
+              "start": 21,
+              "end": 32
+            },
+            {
+              "index": 138,
+              "start": 23,
+              "end": 27
+            },
+            {
+              "index": 141,
+              "start": 21,
+              "end": 28
+            },
+            {
+              "index": 142,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Se habla del caso Roldán y del director de la Policía de la época. La acusación sobre un informe requiere prueba aparte."
+        }
+      ],
+      "ce26-juan-jesus-vivas": [
+        {
+          "range": [
+            299,
+            300
+          ],
+          "time": "00:12:05",
+          "spans": [
+            {
+              "index": 299,
+              "start": 30,
+              "end": 35
+            }
+          ],
+          "observation": "El apellido se menciona al hablar de los avisos. La identidad completa procede de la referencia externa."
+        }
+      ],
+      "ce26-audit1-edge-38": [
+        {
+          "range": [
+            296,
+            302
+          ],
+          "time": "00:11:59",
+          "spans": [
+            {
+              "index": 296,
+              "start": 24,
+              "end": 31
+            },
+            {
+              "index": 297,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "index": 299,
+              "start": 30,
+              "end": 35
+            },
+            {
+              "index": 301,
+              "start": 4,
+              "end": 20
+            }
+          ],
+          "observation": "La entrevista atribuye a Vivas una reacción a los avisos. El diálogo reconstruido es la versión del entrevistado."
+        }
+      ],
+      "ce26-audit2-edge-44": [
+        {
+          "range": [
+            852,
+            862
+          ],
+          "time": "00:33:42",
+          "spans": [
+            {
+              "index": 852,
+              "start": 16,
+              "end": 26
+            },
+            {
+              "index": 853,
+              "start": 13,
+              "end": 34
+            },
+            {
+              "index": 854,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 858,
+              "start": 23,
+              "end": 31
+            },
+            {
+              "index": 861,
+              "start": 19,
+              "end": 28
+            }
+          ],
+          "observation": "La alusión al antiguo director relaciona el apellido deformado por el subtítulo con la asesoría a Iberdrola. La incompatibilidad alegada requiere otro contraste."
+        }
+      ],
+      "study-f02-sanz-roldan-iberdrola-2020": [
+        {
+          "range": [
+            852,
+            862
+          ],
+          "time": "00:33:42",
+          "spans": [
+            {
+              "index": 852,
+              "start": 16,
+              "end": 26
+            },
+            {
+              "index": 858,
+              "start": 23,
+              "end": 31
+            },
+            {
+              "index": 861,
+              "start": 19,
+              "end": 28
+            }
+          ],
+          "observation": "El relato alude al paso a la empresa. La fecha y las condiciones del nombramiento proceden de la información publicada."
+        }
+      ],
+      "study-f02-reforma-arrendamientos-1985": [
+        {
+          "range": [
+            2001,
+            2005
+          ],
+          "time": "01:16:42",
+          "spans": [
+            {
+              "index": 2001,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "index": 2003,
+              "start": 27,
+              "end": 37
+            },
+            {
+              "index": 2004,
+              "start": 10,
+              "end": 15
+            }
+          ],
+          "observation": "El entrevistado evoca la reforma por el apellido del ministro. El texto legal aporta fecha y alcance."
+        }
+      ],
+      "ce26-rdl-boyer": [
+        {
+          "range": [
+            2003,
+            2005
+          ],
+          "time": "01:16:47",
+          "spans": [
+            {
+              "index": 2003,
+              "start": 27,
+              "end": 37
+            },
+            {
+              "index": 2004,
+              "start": 10,
+              "end": 15
+            }
+          ],
+          "observation": "El entrevistado identifica un cambio del régimen de alquileres con Boyer. El número de la norma procede del documento."
+        }
+      ]
+    },
+    "ideas": [
+      {
+        "id": "idea-f02-rev-plazo-vivienda",
+        "title": "Una restricción de venta puede tener plazo",
+        "statement": "Un ejemplo sobre viviendas protegidas exige identificar el régimen de la vivienda y la fecha de transmisión. El propio invitado deja abierta la posibilidad de que una limitación inicial hubiera caducado.",
+        "kind": "concepto",
+        "domain": "Vivienda y regulación",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F02",
+          "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+          "location": "01:23:14–01:23:37",
+          "exactQuote": false
+        },
+        "inquiry": "¿Qué régimen, plazo y fecha constan en la calificación y en la transmisión?",
+        "evidence": [
+          {
+            "sourceId": "F02",
+            "anchor": "01:23:14–01:23:37",
+            "segmentRange": [
+              2191,
+              2202
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El interlocutor pasa de afirmar una prohibición a dudar de si aún seguía en vigor para el caso concreto."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "r-f02-rev-plazo-vivienda",
+        "from": "idea-f02-rev-plazo-vivienda",
+        "to": "idea-0119",
+        "kind": "complementa",
+        "note": "El fin social de la vivienda se analiza por separado de las restricciones aplicables en cada fecha.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F02",
+            "anchor": "01:23:14–01:23:37",
+            "segmentRange": [
+              2191,
+              2202
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El interlocutor pasa de afirmar una prohibición a dudar de si aún seguía en vigor para el caso concreto."
+          }
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "name": "Pablo Iglesias",
+        "id": "ce26-pablo-iglesias",
+        "disposition": "variante",
+        "occurrences": 2
+      }
+    ]
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
