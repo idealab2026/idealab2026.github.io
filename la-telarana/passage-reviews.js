@@ -15133,6 +15133,1727 @@ const reviews = {
           ],
           "observation": "Se representa la salida de Lerroux a raíz del escándalo. La cartera y la fecha se acreditan con el documento de cese. El diálogo es una recreación."
         }
+      ],
+      "f04-ventas-1601": [
+        {
+          "range": [
+            1563,
+            1577
+          ],
+          "time": "00:55:09",
+          "spans": [
+            {
+              "index": 1563,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 1564,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 1565,
+              "start": 13,
+              "end": 21
+            },
+            {
+              "index": 1571,
+              "start": 0,
+              "end": 35
+            },
+            {
+              "index": 1574,
+              "start": 14,
+              "end": 37
+            },
+            {
+              "index": 1576,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La historiadora relaciona la adquisición previa de terrenos y palacios con la demanda que generó el traslado. Las escrituras precisan qué inmuebles compró la Corona y cuándo. Las estimaciones de precios son de la entrevistada.",
+          "support": "mixta"
+        }
+      ],
+      "f04-edge-lerma-sales": [
+        {
+          "range": [
+            1563,
+            1577
+          ],
+          "time": "00:55:09",
+          "spans": [
+            {
+              "index": 1563,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 1564,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 1565,
+              "start": 13,
+              "end": 21
+            },
+            {
+              "index": 1571,
+              "start": 0,
+              "end": 35
+            },
+            {
+              "index": 1574,
+              "start": 14,
+              "end": 37
+            },
+            {
+              "index": 1576,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La historiadora relaciona la adquisición previa de terrenos y palacios con la demanda que generó el traslado. Las escrituras precisan qué inmuebles compró la Corona y cuándo. Las estimaciones de precios son de la entrevistada.",
+          "support": "mixta"
+        }
+      ],
+      "f04-edge-sales-royal": [
+        {
+          "range": [
+            1563,
+            1577
+          ],
+          "time": "00:55:09",
+          "spans": [
+            {
+              "index": 1563,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 1564,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 1565,
+              "start": 13,
+              "end": 21
+            },
+            {
+              "index": 1571,
+              "start": 0,
+              "end": 35
+            },
+            {
+              "index": 1574,
+              "start": 14,
+              "end": 37
+            },
+            {
+              "index": 1576,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La historiadora relaciona la adquisición previa de terrenos y palacios con la demanda que generó el traslado. Las escrituras precisan qué inmuebles compró la Corona y cuándo. Las estimaciones de precios son de la entrevistada.",
+          "support": "mixta"
+        }
+      ],
+      "f04-edge-court-sales": [
+        {
+          "range": [
+            1563,
+            1577
+          ],
+          "time": "00:55:09",
+          "spans": [
+            {
+              "index": 1563,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 1564,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 1565,
+              "start": 13,
+              "end": 21
+            },
+            {
+              "index": 1571,
+              "start": 0,
+              "end": 35
+            },
+            {
+              "index": 1574,
+              "start": 14,
+              "end": 37
+            },
+            {
+              "index": 1576,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La historiadora relaciona la adquisición previa de terrenos y palacios con la demanda que generó el traslado. Las escrituras precisan qué inmuebles compró la Corona y cuándo. Las estimaciones de precios son de la entrevistada.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            1543,
+            1552
+          ],
+          "time": "00:54:26",
+          "spans": [
+            {
+              "index": 1543,
+              "start": 22,
+              "end": 26
+            },
+            {
+              "index": 1544,
+              "start": 18,
+              "end": 34
+            },
+            {
+              "index": 1545,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 1550,
+              "start": 20,
+              "end": 38
+            }
+          ],
+          "observation": "La historiadora sitúa en 1601 la propuesta al rey de trasladar la corte desde Madrid. La justificación higiénica es parte de su relato.",
+          "support": "testimonio"
+        }
+      ],
+      "study-v4-lerma-venta-corona-1601": [
+        {
+          "range": [
+            1563,
+            1577
+          ],
+          "time": "00:55:09",
+          "spans": [
+            {
+              "index": 1563,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 1564,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 1565,
+              "start": 13,
+              "end": 21
+            },
+            {
+              "index": 1571,
+              "start": 0,
+              "end": 35
+            },
+            {
+              "index": 1574,
+              "start": 14,
+              "end": 37
+            },
+            {
+              "index": 1576,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La historiadora relaciona la adquisición previa de terrenos y palacios con la demanda que generó el traslado. Las escrituras precisan qué inmuebles compró la Corona y cuándo. Las estimaciones de precios son de la entrevistada.",
+          "support": "mixta"
+        }
+      ],
+      "f04-enrique-iv": [
+        {
+          "range": [
+            714,
+            726
+          ],
+          "time": "00:25:03",
+          "spans": [
+            {
+              "index": 714,
+              "start": 10,
+              "end": 23
+            },
+            {
+              "index": 714,
+              "start": 38,
+              "end": 40
+            },
+            {
+              "index": 715,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 724,
+              "start": 24,
+              "end": 37
+            },
+            {
+              "index": 725,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La historiadora alude al rey de Francia sin nombrarlo. El registro de autoridad aporta la identificación del monarca. La propuesta militar que relata requiere contraste propio.",
+          "support": "contexto"
+        }
+      ],
+      "f04-villamizar-1607": [
+        {
+          "range": [
+            1000,
+            1017
+          ],
+          "time": "00:35:30",
+          "spans": [
+            {
+              "index": 1000,
+              "start": 26,
+              "end": 34
+            },
+            {
+              "index": 1001,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 1001,
+              "start": 32,
+              "end": 40
+            },
+            {
+              "index": 1002,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1009,
+              "start": 28,
+              "end": 40
+            },
+            {
+              "index": 1010,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 1015,
+              "start": 10,
+              "end": 20
+            },
+            {
+              "index": 1016,
+              "start": 10,
+              "end": 21
+            }
+          ],
+          "observation": "El relato sitúa la emboscada ante la catedral de León e identifica a la víctima por el apellido. El estudio histórico permite contrastar la identificación y la fecha.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            1197,
+            1200
+          ],
+          "time": "00:42:28",
+          "spans": [
+            {
+              "index": 1197,
+              "start": 28,
+              "end": 36
+            },
+            {
+              "index": 1198,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1199,
+              "start": 3,
+              "end": 7
+            }
+          ],
+          "observation": "El cierre del relato proporciona el nombre y el año en varias líneas. La correspondencia con el personaje del estudio se considera probable.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo4-edge-1": [
+        {
+          "range": [
+            1000,
+            1017
+          ],
+          "time": "00:35:30",
+          "spans": [
+            {
+              "index": 1000,
+              "start": 26,
+              "end": 34
+            },
+            {
+              "index": 1001,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 1001,
+              "start": 32,
+              "end": 40
+            },
+            {
+              "index": 1002,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1009,
+              "start": 28,
+              "end": 40
+            },
+            {
+              "index": 1010,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 1015,
+              "start": 10,
+              "end": 20
+            },
+            {
+              "index": 1016,
+              "start": 10,
+              "end": 21
+            }
+          ],
+          "observation": "El relato sitúa la emboscada ante la catedral de León e identifica a la víctima por el apellido. El estudio histórico permite contrastar la identificación y la fecha.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            1197,
+            1200
+          ],
+          "time": "00:42:28",
+          "spans": [
+            {
+              "index": 1197,
+              "start": 28,
+              "end": 36
+            },
+            {
+              "index": 1198,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1199,
+              "start": 3,
+              "end": 7
+            }
+          ],
+          "observation": "El cierre del relato proporciona el nombre y el año en varias líneas. La correspondencia con el personaje del estudio se considera probable.",
+          "support": "mixta"
+        }
+      ],
+      "study-f04-villamizar-1607": [
+        {
+          "range": [
+            1000,
+            1017
+          ],
+          "time": "00:35:30",
+          "spans": [
+            {
+              "index": 1000,
+              "start": 26,
+              "end": 34
+            },
+            {
+              "index": 1001,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 1001,
+              "start": 32,
+              "end": 40
+            },
+            {
+              "index": 1002,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1009,
+              "start": 28,
+              "end": 40
+            },
+            {
+              "index": 1010,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 1015,
+              "start": 10,
+              "end": 20
+            },
+            {
+              "index": 1016,
+              "start": 10,
+              "end": 21
+            }
+          ],
+          "observation": "El relato sitúa la emboscada ante la catedral de León e identifica a la víctima por el apellido. El estudio histórico permite contrastar la identificación y la fecha.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            1197,
+            1200
+          ],
+          "time": "00:42:28",
+          "spans": [
+            {
+              "index": 1197,
+              "start": 28,
+              "end": 36
+            },
+            {
+              "index": 1198,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1199,
+              "start": 3,
+              "end": 7
+            }
+          ],
+          "observation": "El cierre del relato proporciona el nombre y el año en varias líneas. La correspondencia con el personaje del estudio se considera probable.",
+          "support": "mixta"
+        }
+      ],
+      "f04-suspension-pagos-1607": [
+        {
+          "range": [
+            1448,
+            1454
+          ],
+          "time": "00:51:24",
+          "spans": [
+            {
+              "index": 1449,
+              "start": 0,
+              "end": 36
+            },
+            {
+              "index": 1450,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1450,
+              "start": 18,
+              "end": 39
+            }
+          ],
+          "observation": "Se describe una crisis de pagos en la etapa de Lerma. La identificación de la suspensión de 1607 y su alcance proceden del estudio histórico. El pasaje no fecha la medida.",
+          "support": "contexto"
+        }
+      ],
+      "f04-tramo6-edge-7": [
+        {
+          "range": [
+            1448,
+            1454
+          ],
+          "time": "00:51:24",
+          "spans": [
+            {
+              "index": 1449,
+              "start": 0,
+              "end": 36
+            },
+            {
+              "index": 1450,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1450,
+              "start": 18,
+              "end": 39
+            }
+          ],
+          "observation": "Se describe una crisis de pagos en la etapa de Lerma. La identificación de la suspensión de 1607 y su alcance proceden del estudio histórico. El pasaje no fecha la medida.",
+          "support": "contexto"
+        }
+      ],
+      "study-f04-suspension-pagos-1607": [
+        {
+          "range": [
+            1448,
+            1454
+          ],
+          "time": "00:51:24",
+          "spans": [
+            {
+              "index": 1449,
+              "start": 0,
+              "end": 36
+            },
+            {
+              "index": 1450,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1450,
+              "start": 18,
+              "end": 39
+            }
+          ],
+          "observation": "Se describe una crisis de pagos en la etapa de Lerma. La identificación de la suspensión de 1607 y su alcance proceden del estudio histórico. El pasaje no fecha la medida.",
+          "support": "contexto"
+        }
+      ],
+      "f04-luisa-fernanda": [
+        {
+          "range": [
+            1770,
+            1775
+          ],
+          "time": "01:02:43",
+          "spans": [
+            {
+              "index": 1770,
+              "start": 4,
+              "end": 18
+            },
+            {
+              "index": 1772,
+              "start": 20,
+              "end": 34
+            }
+          ],
+          "observation": "El relato cuenta dos hijas sin nombrar aquí a la segunda. La ficha de archivo identifica a María Luisa Fernanda y precisa la filiación.",
+          "support": "contexto"
+        }
+      ],
+      "f04-tramo7-edge-4": [
+        {
+          "range": [
+            1770,
+            1775
+          ],
+          "time": "01:02:43",
+          "spans": [
+            {
+              "index": 1770,
+              "start": 4,
+              "end": 18
+            },
+            {
+              "index": 1772,
+              "start": 20,
+              "end": 34
+            }
+          ],
+          "observation": "El relato cuenta dos hijas sin nombrar aquí a la segunda. La ficha de archivo identifica a María Luisa Fernanda y precisa la filiación.",
+          "support": "contexto"
+        }
+      ],
+      "f04-tramo7-edge-5": [
+        {
+          "range": [
+            1770,
+            1775
+          ],
+          "time": "01:02:43",
+          "spans": [
+            {
+              "index": 1770,
+              "start": 4,
+              "end": 18
+            },
+            {
+              "index": 1772,
+              "start": 20,
+              "end": 34
+            }
+          ],
+          "observation": "El relato cuenta dos hijas sin nombrar aquí a la segunda. La ficha de archivo identifica a María Luisa Fernanda y precisa la filiación.",
+          "support": "contexto"
+        }
+      ],
+      "f04-jose-valdivia": [
+        {
+          "range": [
+            2153,
+            2160
+          ],
+          "time": "01:16:34",
+          "spans": [
+            {
+              "index": 2156,
+              "start": 14,
+              "end": 32
+            },
+            {
+              "index": 2157,
+              "start": 10,
+              "end": 39
+            }
+          ],
+          "observation": "La historiadora se refiere al cargo. El nombre del responsable procede del dictamen. Lo que afirma sobre pagos no queda probado por la identificación del cargo.",
+          "support": "contexto"
+        }
+      ],
+      "f04-edge-perez-king": [
+        {
+          "range": [
+            395,
+            401
+          ],
+          "time": "00:13:48",
+          "spans": [
+            {
+              "index": 396,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 398,
+              "start": 23,
+              "end": 36
+            },
+            {
+              "index": 399,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "La frase atribuye a Antonio Pérez el cargo de secretario del rey. La grafía incompleta del ordinal se resuelve con la referencia histórica.",
+          "support": "mixta"
+        }
+      ],
+      "f04-edge-perez-aragon": [
+        {
+          "range": [
+            649,
+            656
+          ],
+          "time": "00:22:49",
+          "spans": [
+            {
+              "index": 651,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 652,
+              "start": 21,
+              "end": 39
+            },
+            {
+              "index": 653,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 653,
+              "start": 20,
+              "end": 38
+            }
+          ],
+          "observation": "La historiadora explica el recurso de Pérez al fuero aragonés. La controversia sobre la jurisdicción precede al relato de la revuelta.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            671,
+            678
+          ],
+          "time": "00:23:38",
+          "spans": [
+            {
+              "index": 672,
+              "start": 23,
+              "end": 36
+            },
+            {
+              "index": 674,
+              "start": 10,
+              "end": 34
+            },
+            {
+              "index": 676,
+              "start": 16,
+              "end": 35
+            },
+            {
+              "index": 677,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "En este tramo se unen el lugar, la intervención regia y el nombre de la revuelta. La cronología aporta el año.",
+          "support": "mixta"
+        }
+      ],
+      "study-v4-alteraciones-aragon-1591": [
+        {
+          "range": [
+            649,
+            656
+          ],
+          "time": "00:22:49",
+          "spans": [
+            {
+              "index": 651,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 652,
+              "start": 21,
+              "end": 39
+            },
+            {
+              "index": 653,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 653,
+              "start": 20,
+              "end": 38
+            }
+          ],
+          "observation": "La historiadora explica el recurso de Pérez al fuero aragonés. La controversia sobre la jurisdicción precede al relato de la revuelta.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            671,
+            678
+          ],
+          "time": "00:23:38",
+          "spans": [
+            {
+              "index": 672,
+              "start": 23,
+              "end": 36
+            },
+            {
+              "index": 674,
+              "start": 10,
+              "end": 34
+            },
+            {
+              "index": 676,
+              "start": 16,
+              "end": 35
+            },
+            {
+              "index": 677,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "En este tramo se unen el lugar, la intervención regia y el nombre de la revuelta. La cronología aporta el año.",
+          "support": "mixta"
+        }
+      ],
+      "f04-edge-king-aragon": [
+        {
+          "range": [
+            671,
+            678
+          ],
+          "time": "00:23:38",
+          "spans": [
+            {
+              "index": 672,
+              "start": 23,
+              "end": 36
+            },
+            {
+              "index": 674,
+              "start": 10,
+              "end": 34
+            },
+            {
+              "index": 676,
+              "start": 16,
+              "end": 35
+            },
+            {
+              "index": 677,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "En este tramo se unen el lugar, la intervención regia y el nombre de la revuelta. La cronología aporta el año.",
+          "support": "mixta"
+        }
+      ],
+      "f04-edge-king-lerma": [
+        {
+          "range": [
+            1312,
+            1324
+          ],
+          "time": "00:46:34",
+          "spans": [
+            {
+              "index": 1316,
+              "start": 3,
+              "end": 25
+            },
+            {
+              "index": 1318,
+              "start": 20,
+              "end": 39
+            },
+            {
+              "index": 1319,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1320,
+              "start": 11,
+              "end": 23
+            }
+          ],
+          "observation": "La entrevistada explica la influencia de Lerma por el acceso al príncipe y la confianza adquirida. El título de valido y la identificación del monarca proceden del contraste histórico.",
+          "support": "contexto"
+        }
+      ],
+      "f04-edge-court-monarchy": [
+        {
+          "range": [
+            1543,
+            1552
+          ],
+          "time": "00:54:26",
+          "spans": [
+            {
+              "index": 1543,
+              "start": 22,
+              "end": 26
+            },
+            {
+              "index": 1544,
+              "start": 18,
+              "end": 34
+            },
+            {
+              "index": 1545,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 1550,
+              "start": 20,
+              "end": 38
+            }
+          ],
+          "observation": "La historiadora sitúa en 1601 la propuesta al rey de trasladar la corte desde Madrid. La justificación higiénica es parte de su relato.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1570,
+            1573
+          ],
+          "time": "00:55:27",
+          "spans": [
+            {
+              "index": 1570,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "index": 1571,
+              "start": 0,
+              "end": 35
+            }
+          ],
+          "observation": "El destino se identifica en la continuación. El documento aporta la identificación del monarca como Felipe III.",
+          "support": "mixta"
+        }
+      ],
+      "f04-edge-couple": [
+        {
+          "range": [
+            1781,
+            1786
+          ],
+          "time": "01:03:06",
+          "spans": [
+            {
+              "index": 1782,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1783,
+              "start": 29,
+              "end": 36
+            },
+            {
+              "index": 1784,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 1785,
+              "start": 8,
+              "end": 25
+            }
+          ],
+          "observation": "El nombre del guardia se completa en dos líneas. El título aparece deformado en los subtítulos. La fuente documental identifica a los cónyuges.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            1808,
+            1812
+          ],
+          "time": "01:04:10",
+          "spans": [
+            {
+              "index": 1809,
+              "start": 19,
+              "end": 34
+            },
+            {
+              "index": 1810,
+              "start": 11,
+              "end": 33
+            },
+            {
+              "index": 1811,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "La continuación identifica el matrimonio de la regente y el día. Hay que distinguir la boda de su formalización pública posterior.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo3-edge-1": [
+        {
+          "range": [
+            619,
+            624
+          ],
+          "time": "00:21:45",
+          "spans": [
+            {
+              "index": 621,
+              "start": 10,
+              "end": 34
+            },
+            {
+              "index": 622,
+              "start": 4,
+              "end": 39
+            },
+            {
+              "index": 623,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "La entrevistada sitúa las dos detenciones en la misma causa. El archivo permite reconocer a la princesa de Éboli pese a la grafía del subtítulo.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo3-edge-4": [
+        {
+          "range": [
+            769,
+            779
+          ],
+          "time": "00:27:02",
+          "spans": [
+            {
+              "index": 772,
+              "start": 19,
+              "end": 34
+            },
+            {
+              "index": 773,
+              "start": 8,
+              "end": 35
+            },
+            {
+              "index": 777,
+              "start": 30,
+              "end": 37
+            },
+            {
+              "index": 778,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "Se nombra la obra que dejó Pérez y se comenta su influencia. La atribución de esa influencia es una interpretación de la historiadora.",
+          "support": "literal"
+        }
+      ],
+      "f04-tramo4-edge-2": [
+        {
+          "range": [
+            1247,
+            1250
+          ],
+          "time": "00:44:15",
+          "spans": [
+            {
+              "index": 1247,
+              "start": 30,
+              "end": 38
+            },
+            {
+              "index": 1248,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1249,
+              "start": 0,
+              "end": 27
+            }
+          ],
+          "observation": "Se identifica a Juana como hija de los Reyes Católicos. El documento permite desglosar el título colectivo en los dos progenitores.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo4-edge-3": [
+        {
+          "range": [
+            1247,
+            1250
+          ],
+          "time": "00:44:15",
+          "spans": [
+            {
+              "index": 1247,
+              "start": 30,
+              "end": 38
+            },
+            {
+              "index": 1248,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1249,
+              "start": 0,
+              "end": 27
+            }
+          ],
+          "observation": "Se identifica a Juana como hija de los Reyes Católicos. El documento permite desglosar el título colectivo en los dos progenitores.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo4-edge-4": [
+        {
+          "range": [
+            1270,
+            1279
+          ],
+          "time": "00:45:03",
+          "spans": [
+            {
+              "index": 1271,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1275,
+              "start": 10,
+              "end": 35
+            },
+            {
+              "index": 1278,
+              "start": 8,
+              "end": 25
+            }
+          ],
+          "observation": "El relato menciona a Juana, a su marido y el sobrenombre de Felipe. Se marca el parentesco sin asumir las valoraciones de la entrevistada.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo4-edge-5": [
+        {
+          "range": [
+            1247,
+            1249
+          ],
+          "time": "00:44:15",
+          "spans": [
+            {
+              "index": 1247,
+              "start": 30,
+              "end": 38
+            },
+            {
+              "index": 1248,
+              "start": 0,
+              "end": 33
+            }
+          ],
+          "observation": "La frase da el nombre de la madre y el del hijo. La ficha de Carlos reúne sus dos títulos.",
+          "support": "literal"
+        }
+      ],
+      "f04-tramo5-edge-1": [
+        {
+          "range": [
+            1377,
+            1380
+          ],
+          "time": "00:48:54",
+          "spans": [
+            {
+              "index": 1377,
+              "start": 31,
+              "end": 39
+            },
+            {
+              "index": 1378,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 1378,
+              "start": 14,
+              "end": 30
+            }
+          ],
+          "observation": "El vínculo conyugal aparece al presentar a la reina. El ordinal es confuso en el subtítulo y la referencia histórica identifica a Felipe III.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo5-edge-2": [
+        {
+          "range": [
+            1374,
+            1386
+          ],
+          "time": "00:48:46",
+          "spans": [
+            {
+              "index": 1374,
+              "start": 22,
+              "end": 34
+            },
+            {
+              "index": 1377,
+              "start": 34,
+              "end": 39
+            },
+            {
+              "index": 1378,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 1379,
+              "start": 29,
+              "end": 40
+            },
+            {
+              "index": 1380,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 1381,
+              "start": 25,
+              "end": 36
+            }
+          ],
+          "observation": "La historiadora describe la oposición de Margarita a la actuación del duque y el aviso a su esposo. La conversación que recrea es una dramatización.",
+          "support": "testimonio"
+        }
+      ],
+      "f04-tramo5-edge-4": [
+        {
+          "range": [
+            1398,
+            1403
+          ],
+          "time": "00:49:37",
+          "spans": [
+            {
+              "index": 1399,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 1400,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1400,
+              "start": 28,
+              "end": 40
+            },
+            {
+              "index": 1401,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "La historiadora atribuye a Lerma un papel decisivo. El contraste histórico distingue el apoyo del valido de la decisión de la Corona y sus órganos.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1438,
+            1440
+          ],
+          "time": "00:51:05",
+          "spans": [
+            {
+              "index": 1438,
+              "start": 24,
+              "end": 40
+            },
+            {
+              "index": 1439,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "La entrevistada fecha la expulsión. El reinado y el procedimiento de decisión se precisan mediante el documento.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo5-edge-5": [
+        {
+          "range": [
+            1398,
+            1403
+          ],
+          "time": "00:49:37",
+          "spans": [
+            {
+              "index": 1399,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 1400,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1400,
+              "start": 28,
+              "end": 40
+            },
+            {
+              "index": 1401,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "La historiadora atribuye a Lerma un papel decisivo. El contraste histórico distingue el apoyo del valido de la decisión de la Corona y sus órganos.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1438,
+            1440
+          ],
+          "time": "00:51:05",
+          "spans": [
+            {
+              "index": 1438,
+              "start": 24,
+              "end": 40
+            },
+            {
+              "index": 1439,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "La entrevistada fecha la expulsión. El reinado y el procedimiento de decisión se precisan mediante el documento.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo6-edge-5": [
+        {
+          "range": [
+            1650,
+            1657
+          ],
+          "time": "00:58:33",
+          "spans": [
+            {
+              "index": 1650,
+              "start": 25,
+              "end": 39
+            },
+            {
+              "index": 1655,
+              "start": 9,
+              "end": 36
+            },
+            {
+              "index": 1656,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Se describe la concesión del capelo a Lerma. El documento identifica al pontífice y permite fechar la investidura.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo6-edge-6": [
+        {
+          "range": [
+            1650,
+            1657
+          ],
+          "time": "00:58:33",
+          "spans": [
+            {
+              "index": 1650,
+              "start": 25,
+              "end": 39
+            },
+            {
+              "index": 1655,
+              "start": 9,
+              "end": 36
+            },
+            {
+              "index": 1656,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Se describe la concesión del capelo a Lerma. El documento identifica al pontífice y permite fechar la investidura.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo7-edge-2": [
+        {
+          "range": [
+            1753,
+            1757
+          ],
+          "time": "01:02:07",
+          "spans": [
+            {
+              "index": 1753,
+              "start": 10,
+              "end": 24
+            },
+            {
+              "index": 1754,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 1755,
+              "start": 14,
+              "end": 25
+            }
+          ],
+          "observation": "El subtítulo dice Fernando VI. La referencia biográfica identifica al esposo de María Cristina como Fernando VII. El vínculo paterno se completa con la mención a Isabel.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1793,
+            1798
+          ],
+          "time": "01:03:31",
+          "spans": [
+            {
+              "index": 1793,
+              "start": 0,
+              "end": 30
+            },
+            {
+              "index": 1794,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1795,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1796,
+              "start": 10,
+              "end": 17
+            }
+          ],
+          "observation": "La continuación identifica a la hija y la regencia materna. El documento de filiación permite precisar la paternidad sin reproducir el error del ordinal.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo7-edge-6": [
+        {
+          "range": [
+            1821,
+            1826
+          ],
+          "time": "01:04:36",
+          "spans": [
+            {
+              "index": 1822,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1823,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 1825,
+              "start": 0,
+              "end": 39
+            }
+          ],
+          "observation": "La historiadora enumera honores y atribuye la concesión a la hijastra de Muñoz. La ficha precisa la forma del título.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo7-edge-15": [
+        {
+          "range": [
+            1941,
+            1946
+          ],
+          "time": "01:08:54",
+          "spans": [
+            {
+              "index": 1942,
+              "start": 31,
+              "end": 35
+            },
+            {
+              "index": 1943,
+              "start": 17,
+              "end": 30
+            },
+            {
+              "index": 1944,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1944,
+              "start": 26,
+              "end": 30
+            }
+          ],
+          "observation": "La alusión al candidato de Saboya y a su valedor aparece deformada en el subtítulo. La referencia del Congreso identifica a Amadeo y a Prim. El año 1868 corresponde al cambio previo de régimen.",
+          "support": "contexto"
+        }
+      ],
+      "study-f04-amadeo-eleccion-1870": [
+        {
+          "range": [
+            1941,
+            1946
+          ],
+          "time": "01:08:54",
+          "spans": [
+            {
+              "index": 1942,
+              "start": 31,
+              "end": 35
+            },
+            {
+              "index": 1943,
+              "start": 17,
+              "end": 30
+            },
+            {
+              "index": 1944,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1944,
+              "start": 26,
+              "end": 30
+            }
+          ],
+          "observation": "La alusión al candidato de Saboya y a su valedor aparece deformada en el subtítulo. La referencia del Congreso identifica a Amadeo y a Prim. El año 1868 corresponde al cambio previo de régimen.",
+          "support": "contexto"
+        }
+      ],
+      "f04-tramo8-edge-1": [
+        {
+          "range": [
+            2072,
+            2077
+          ],
+          "time": "01:13:31",
+          "spans": [
+            {
+              "index": 2074,
+              "start": 9,
+              "end": 32
+            },
+            {
+              "index": 2075,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2075,
+              "start": 19,
+              "end": 29
+            }
+          ],
+          "observation": "La historiadora presenta a los promotores como socios al explicar el nombre de la ruleta. La grafía de ambos apellidos se contrasta con el expediente.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo8-edge-2": [
+        {
+          "range": [
+            2105,
+            2109
+          ],
+          "time": "01:14:46",
+          "spans": [
+            {
+              "index": 2106,
+              "start": 13,
+              "end": 23
+            },
+            {
+              "index": 2107,
+              "start": 7,
+              "end": 16
+            }
+          ],
+          "observation": "Al hablar de los intermediarios, el relato establece el parentesco con Alejandro. Más adelante se precisa el nombre del sobrino.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2147,
+            2153
+          ],
+          "time": "01:16:20",
+          "spans": [
+            {
+              "index": 2149,
+              "start": 30,
+              "end": 37
+            },
+            {
+              "index": 2150,
+              "start": 10,
+              "end": 37
+            }
+          ],
+          "observation": "Se nombra a Aurelio y se identifica el parentesco. El vínculo adoptivo se documenta por separado. El porcentaje que se menciona procede del relato.",
+          "support": "mixta"
+        }
+      ],
+      "f04-tramo8-edge-12": [
+        {
+          "range": [
+            2163,
+            2172
+          ],
+          "time": "01:16:55",
+          "spans": [
+            {
+              "index": 2166,
+              "start": 12,
+              "end": 35
+            },
+            {
+              "index": 2169,
+              "start": 21,
+              "end": 29
+            },
+            {
+              "index": 2170,
+              "start": 23,
+              "end": 30
+            }
+          ],
+          "observation": "El episodio sitúa el juego en el casino de San Sebastián y describe una intervención policial. La referencia parlamentaria respalda la explotación de la sala.",
+          "support": "mixta"
+        }
+      ],
+      "study-f04-juana-reclusion-1509": [
+        {
+          "range": [
+            1261,
+            1266
+          ],
+          "time": "00:44:45",
+          "spans": [
+            {
+              "index": 1261,
+              "start": 7,
+              "end": 12
+            },
+            {
+              "index": 1263,
+              "start": 17,
+              "end": 36
+            },
+            {
+              "index": 1264,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1265,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "El topónimo se reparte entre dos líneas. La historiadora sitúa allí la reclusión de Juana. La cronología precisa la fecha.",
+          "support": "mixta"
+        }
       ]
     },
     "ideas": [
@@ -15191,7 +16912,8 @@ const reviews = {
         ]
       }
     ],
-    "decisions": []
+    "decisions": [],
+    "passageAudit": true
   },
   "05": {
     "metadata": {
