@@ -9171,6 +9171,2288 @@ const reviews = {
         "occurrences": 1
       }
     ]
+  },
+  "09": {
+    "metadata": {
+      "id": "idealab-f09-villarejo-vaquero",
+      "title": "Villarejo · saunas y espionaje marroquí · Vaquero Podcast",
+      "url": "https://www.youtube.com/watch?v=10vGOskN6hY",
+      "publishedAt": "2026-02-03"
+    },
+    "nodes": [
+      {
+        "id": "f09-patricia-lopez-por-identificar",
+        "name": "Patricia López (identidad por aclarar en F09)",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El entrevistado pronuncia el nombre en un relato sobre una aparición televisiva. El pasaje carece de datos suficientes para identificar con seguridad a la persona.",
+        "claimStatus": "identidad_pendiente",
+        "referenceOnly": true
+      },
+      {
+        "id": "f50-julio-cesar",
+        "name": "Julio César",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El invitado recurre a Julio César como ejemplo histórico en un razonamiento sobre la deslealtad entre personas cercanas.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f75-feijoo",
+        "name": "Alberto Núñez Feijóo",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El entrevistado opina sobre Feijóo y comenta su uso de un informe. La transcripción deforma el apellido.",
+        "claimStatus": "opinion_atribuida",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-nicolas-maduro",
+        "name": "Nicolás Maduro",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-jose-luis-rodriguez-zapatero",
+        "name": "José Luis Rodríguez Zapatero",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-corinna-larsen",
+        "name": "Corinna Larsen",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El apellido y la referencia al rey distinguen a Larsen de otras personas llamadas Corina. La grafía se normaliza en la ficha.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-felipe-vi",
+        "name": "Felipe VI",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El título de rey y el contexto familiar completan la identificación de Felipe VI.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-letizia-ortiz",
+        "name": "Letizia Ortiz",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El intercambio sobre la familia real utiliza la forma Leticia en el subtítulo. El perfil del episodio normaliza el nombre.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "rv145-sofia",
+        "name": "Sofía de Grecia",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El título de reina, el nombre y la referencia inmediata a Juan Carlos identifican a Sofía.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-joaquin-abad",
+        "name": "Joaquín Abad",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El invitado menciona una presentación junto a Joaquín Abad.",
+        "claimStatus": "mencion_contextual",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-robles",
+        "name": "Margarita Robles",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El nombre de Robles aparece en comentarios cuya veracidad no se puede establecer a partir de la sola entrevista.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-cospedal",
+        "name": "María Dolores de Cospedal",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "La mención a Cospedal acompaña un comentario sobre unos audios. El nombre completo procede del perfil del episodio.",
+        "claimStatus": "mencion_contextual",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-carmen-calvo",
+        "name": "Carmen Calvo",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El entrevistado recuerda una expresión que atribuye a Calvo.",
+        "claimStatus": "mencion_contextual",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-risto-mejide",
+        "name": "Risto Mejide",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El perfil asocia el nombre de pila al presentador. La vacilación del hablante queda recogida y requiere cotejo de audio.",
+        "claimStatus": "mencion_contextual",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-javier-ruiz",
+        "name": "Javier Ruiz",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El perfil resuelve la forma diminutiva y el apellido en el contexto de una intervención en televisión.",
+        "claimStatus": "opinion_atribuida",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-alberto-pozas",
+        "name": "Alberto Pozas",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El contexto de la campaña y el nombre de pila explican la normalización del apellido incompleto del subtítulo.",
+        "claimStatus": "declaracion_de_parte",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-dina-bousselham",
+        "name": "Dina Bousselham",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "La referencia al móvil y a Iglesias sitúa el nombre de Dina en el caso. El apellido se completa con el perfil del episodio.",
+        "claimStatus": "declaracion_de_parte",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-rajoy",
+        "name": "Mariano Rajoy",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "La conversación identifica a Rajoy por su apellido. La interpretación de motivos que lo rodea pertenece al invitado.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-felipe-gonzalez",
+        "name": "Felipe González",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "González aparece en el relato del entrevistado sobre Cuba. La mención no corrobora los pagos de los que habla.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-fidel-castro",
+        "name": "Fidel Castro",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El invitado nombra a Castro en su versión de lo ocurrido en Cuba.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-carrero",
+        "name": "Luis Carrero Blanco",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El apellido compuesto identifica a Carrero Blanco en un relato sobre la amnistía y el extrañamiento.",
+        "claimStatus": "mencion_contextual",
+        "referenceOnly": true
+      },
+      {
+        "id": "vf150-francisco-franco",
+        "name": "Francisco Franco",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "La muerte de Franco aparece como referencia temporal de la conversación.",
+        "claimStatus": "mencion_contextual",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-bono",
+        "name": "José Bono",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El perfil del episodio completa el apellido Bono en un comentario de carácter patrimonial. Se mantiene la atribución al entrevistado.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-javier-lopez-madrid",
+        "name": "Javier López Madrid",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El apellido compuesto de López Madrid aparece repartido entre dos segmentos. El perfil del episodio concreta el nombre de pila.",
+        "claimStatus": "alegacion_no_verificada",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-pedro-banos",
+        "name": "Pedro Baños",
+        "kind": "Persona",
+        "subtitle": "Persona · F09",
+        "note": "El apellido incompleto, el rango y la referencia al canal explican la posible identificación. Pendiente de cotejo de audio.",
+        "claimStatus": "identidad_pendiente",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f09-rev-homonima",
+        "a": "f09-episodio",
+        "b": "f09-patricia-lopez-por-identificar",
+        "type": "Nombre pendiente de desambiguación",
+        "note": "Se conserva la mención literal en un registro separado. Haría falta cotejar el audio y la referencia televisiva para identificar a la persona.",
+        "confidence": "hipotesis",
+        "claimStatus": "identidad_pendiente"
+      },
+      {
+        "id": "f09-rev-cesar",
+        "a": "f09-episodio",
+        "b": "f50-julio-cesar",
+        "type": "Alusión histórica",
+        "note": "La referencia a César sirve como analogía. La cita y su literalidad quedan sin verificar.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "sf9-f75-feijoo",
+        "a": "f09-episodio",
+        "b": "f75-feijoo",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El entrevistado opina sobre Feijóo y comenta su uso de un informe. La transcripción deforma el apellido.",
+        "claimStatus": "opinion_atribuida",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-on-nicolas-maduro",
+        "a": "f09-episodio",
+        "b": "on-nicolas-maduro",
+        "type": "Mención de persona en la fuente 9",
+        "note": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-on-jose-luis-rodriguez-zapatero",
+        "a": "f09-episodio",
+        "b": "on-jose-luis-rodriguez-zapatero",
+        "type": "Mención de persona en la fuente 9",
+        "note": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-sf1821-corinna-larsen",
+        "a": "f09-episodio",
+        "b": "sf1821-corinna-larsen",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El apellido y la referencia al rey distinguen a Larsen de otras personas llamadas Corina. La grafía se normaliza en la ficha.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-sf1821-felipe-vi",
+        "a": "f09-episodio",
+        "b": "sf1821-felipe-vi",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El título de rey y el contexto familiar completan la identificación de Felipe VI.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-sf1821-letizia-ortiz",
+        "a": "f09-episodio",
+        "b": "sf1821-letizia-ortiz",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El intercambio sobre la familia real utiliza la forma Leticia en el subtítulo. El perfil del episodio normaliza el nombre.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-rv145-sofia",
+        "a": "f09-episodio",
+        "b": "rv145-sofia",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El título de reina, el nombre y la referencia inmediata a Juan Carlos identifican a Sofía.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-cv26-joaquin-abad",
+        "a": "f09-episodio",
+        "b": "cv26-joaquin-abad",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El invitado menciona una presentación junto a Joaquín Abad.",
+        "claimStatus": "mencion_contextual",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-cv26-robles",
+        "a": "f09-episodio",
+        "b": "cv26-robles",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El nombre de Robles aparece en comentarios cuya veracidad no se puede establecer a partir de la sola entrevista.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-cv26-cospedal",
+        "a": "f09-episodio",
+        "b": "cv26-cospedal",
+        "type": "Mención de persona en la fuente 9",
+        "note": "La mención a Cospedal acompaña un comentario sobre unos audios. El nombre completo procede del perfil del episodio.",
+        "claimStatus": "mencion_contextual",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-cv26-carmen-calvo",
+        "a": "f09-episodio",
+        "b": "cv26-carmen-calvo",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El entrevistado recuerda una expresión que atribuye a Calvo.",
+        "claimStatus": "mencion_contextual",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-cv26-risto-mejide",
+        "a": "f09-episodio",
+        "b": "cv26-risto-mejide",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El perfil asocia el nombre de pila al presentador. La vacilación del hablante queda recogida y requiere cotejo de audio.",
+        "claimStatus": "mencion_contextual",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-sf1821-javier-ruiz",
+        "a": "f09-episodio",
+        "b": "sf1821-javier-ruiz",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El perfil resuelve la forma diminutiva y el apellido en el contexto de una intervención en televisión.",
+        "claimStatus": "opinion_atribuida",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-sf1821-alberto-pozas",
+        "a": "f09-episodio",
+        "b": "sf1821-alberto-pozas",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El contexto de la campaña y el nombre de pila explican la normalización del apellido incompleto del subtítulo.",
+        "claimStatus": "declaracion_de_parte",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-sf1821-dina-bousselham",
+        "a": "f09-episodio",
+        "b": "sf1821-dina-bousselham",
+        "type": "Mención de persona en la fuente 9",
+        "note": "La referencia al móvil y a Iglesias sitúa el nombre de Dina en el caso. El apellido se completa con el perfil del episodio.",
+        "claimStatus": "declaracion_de_parte",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-cv26-rajoy",
+        "a": "f09-episodio",
+        "b": "cv26-rajoy",
+        "type": "Mención de persona en la fuente 9",
+        "note": "La conversación identifica a Rajoy por su apellido. La interpretación de motivos que lo rodea pertenece al invitado.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-on-felipe-gonzalez",
+        "a": "f09-episodio",
+        "b": "on-felipe-gonzalez",
+        "type": "Mención de persona en la fuente 9",
+        "note": "González aparece en el relato del entrevistado sobre Cuba. La mención no corrobora los pagos de los que habla.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-sf1821-fidel-castro",
+        "a": "f09-episodio",
+        "b": "sf1821-fidel-castro",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El invitado nombra a Castro en su versión de lo ocurrido en Cuba.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-cv26-carrero",
+        "a": "f09-episodio",
+        "b": "cv26-carrero",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El apellido compuesto identifica a Carrero Blanco en un relato sobre la amnistía y el extrañamiento.",
+        "claimStatus": "mencion_contextual",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-vf150-francisco-franco",
+        "a": "f09-episodio",
+        "b": "vf150-francisco-franco",
+        "type": "Mención de persona en la fuente 9",
+        "note": "La muerte de Franco aparece como referencia temporal de la conversación.",
+        "claimStatus": "mencion_contextual",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-cv26-bono",
+        "a": "f09-episodio",
+        "b": "cv26-bono",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El perfil del episodio completa el apellido Bono en un comentario de carácter patrimonial. Se mantiene la atribución al entrevistado.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-sf1821-javier-lopez-madrid",
+        "a": "f09-episodio",
+        "b": "sf1821-javier-lopez-madrid",
+        "type": "Mención de persona en la fuente 9",
+        "note": "El apellido compuesto de López Madrid aparece repartido entre dos segmentos. El perfil del episodio concreta el nombre de pila.",
+        "claimStatus": "alegacion_no_verificada",
+        "confidence": "documentado",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf9-cv26-pedro-banos",
+        "a": "f09-episodio",
+        "b": "cv26-pedro-banos",
+        "type": "Posible identidad citada en la fuente 9",
+        "note": "El apellido incompleto, el rango y la referencia al canal explican la posible identificación. Pendiente de cotejo de audio.",
+        "claimStatus": "identidad_pendiente",
+        "confidence": "hipotesis",
+        "referenceOnly": true
+      }
+    ],
+    "passages": {
+      "f09-iglesias": [
+        {
+          "range": [
+            312,
+            314
+          ],
+          "time": "00:13:13",
+          "spans": [
+            {
+              "index": 312,
+              "start": 26,
+              "end": 31
+            },
+            {
+              "index": 313,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "La forma breve se corresponde con la ficha de Pablo Iglesias Turrión en este episodio. Se registra la mención y se mantienen las afirmaciones atribuidas."
+        },
+        {
+          "range": [
+            328,
+            329
+          ],
+          "time": "00:13:50",
+          "spans": [
+            {
+              "index": 328,
+              "start": 3,
+              "end": 17
+            }
+          ],
+          "observation": "La forma breve se corresponde con la ficha de Pablo Iglesias Turrión en este episodio. Se registra la mención y se mantienen las afirmaciones atribuidas."
+        },
+        {
+          "range": [
+            1103,
+            1104
+          ],
+          "time": "00:45:49",
+          "spans": [
+            {
+              "index": 1103,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La forma breve se corresponde con la ficha de Pablo Iglesias Turrión en este episodio. Se registra la mención y se mantienen las afirmaciones atribuidas."
+        },
+        {
+          "range": [
+            1220,
+            1221
+          ],
+          "time": "00:50:56",
+          "spans": [
+            {
+              "index": 1220,
+              "start": 22,
+              "end": 36
+            }
+          ],
+          "observation": "La forma breve se corresponde con la ficha de Pablo Iglesias Turrión en este episodio. Se registra la mención y se mantienen las afirmaciones atribuidas."
+        },
+        {
+          "range": [
+            1408,
+            1409
+          ],
+          "time": "00:58:53",
+          "spans": [
+            {
+              "index": 1408,
+              "start": 18,
+              "end": 32
+            }
+          ],
+          "observation": "La forma breve se corresponde con la ficha de Pablo Iglesias Turrión en este episodio. Se registra la mención y se mantienen las afirmaciones atribuidas."
+        }
+      ],
+      "f09-edge-iglesias": [
+        {
+          "range": [
+            312,
+            314
+          ],
+          "time": "00:13:13",
+          "spans": [
+            {
+              "index": 312,
+              "start": 26,
+              "end": 31
+            },
+            {
+              "index": 313,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "La forma breve se corresponde con la ficha de Pablo Iglesias Turrión en este episodio. Se registra la mención y se mantienen las afirmaciones atribuidas."
+        },
+        {
+          "range": [
+            328,
+            329
+          ],
+          "time": "00:13:50",
+          "spans": [
+            {
+              "index": 328,
+              "start": 3,
+              "end": 17
+            }
+          ],
+          "observation": "La forma breve se corresponde con la ficha de Pablo Iglesias Turrión en este episodio. Se registra la mención y se mantienen las afirmaciones atribuidas."
+        },
+        {
+          "range": [
+            1103,
+            1104
+          ],
+          "time": "00:45:49",
+          "spans": [
+            {
+              "index": 1103,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La forma breve se corresponde con la ficha de Pablo Iglesias Turrión en este episodio. Se registra la mención y se mantienen las afirmaciones atribuidas."
+        },
+        {
+          "range": [
+            1220,
+            1221
+          ],
+          "time": "00:50:56",
+          "spans": [
+            {
+              "index": 1220,
+              "start": 22,
+              "end": 36
+            }
+          ],
+          "observation": "La forma breve se corresponde con la ficha de Pablo Iglesias Turrión en este episodio. Se registra la mención y se mantienen las afirmaciones atribuidas."
+        },
+        {
+          "range": [
+            1408,
+            1409
+          ],
+          "time": "00:58:53",
+          "spans": [
+            {
+              "index": 1408,
+              "start": 18,
+              "end": 32
+            }
+          ],
+          "observation": "La forma breve se corresponde con la ficha de Pablo Iglesias Turrión en este episodio. Se registra la mención y se mantienen las afirmaciones atribuidas."
+        }
+      ],
+      "f09-patricia-lopez-por-identificar": [
+        {
+          "range": [
+            2545,
+            2546
+          ],
+          "time": "01:46:05",
+          "spans": [
+            {
+              "index": 2545,
+              "start": 15,
+              "end": 29
+            }
+          ],
+          "observation": "El entrevistado pronuncia el nombre en un relato sobre una aparición televisiva. El pasaje carece de datos suficientes para identificar con seguridad a la persona."
+        }
+      ],
+      "f09-rev-homonima": [
+        {
+          "range": [
+            2542,
+            2548
+          ],
+          "time": "01:45:57",
+          "spans": [
+            {
+              "index": 2542,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 2545,
+              "start": 15,
+              "end": 29
+            }
+          ],
+          "observation": "El nombre aparece en el relato sobre una rectificación. La coincidencia del nombre es insuficiente para asignar el relato a otra ficha."
+        }
+      ],
+      "f50-julio-cesar": [
+        {
+          "range": [
+            2873,
+            2874
+          ],
+          "time": "01:59:41",
+          "spans": [
+            {
+              "index": 2873,
+              "start": 15,
+              "end": 26
+            }
+          ],
+          "observation": "El invitado recurre a Julio César como ejemplo histórico en un razonamiento sobre la deslealtad entre personas cercanas."
+        }
+      ],
+      "f09-rev-cesar": [
+        {
+          "range": [
+            2869,
+            2878
+          ],
+          "time": "01:59:33",
+          "spans": [
+            {
+              "index": 2869,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 2873,
+              "start": 15,
+              "end": 26
+            },
+            {
+              "index": 2876,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "Se usa una analogía sobre la caída de un dirigente. El episodio no establece con ella quién intervino en el caso contemporáneo."
+        }
+      ],
+      "f75-feijoo": [
+        {
+          "range": [
+            3462,
+            3463
+          ],
+          "time": "02:24:25",
+          "spans": [
+            {
+              "index": 3462,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El entrevistado opina sobre Feijóo y comenta su uso de un informe. La transcripción deforma el apellido."
+        },
+        {
+          "range": [
+            276,
+            277
+          ],
+          "time": "00:11:44",
+          "spans": [
+            {
+              "index": 276,
+              "start": 30,
+              "end": 35
+            }
+          ],
+          "observation": "El entrevistado opina sobre Feijóo y comenta su uso de un informe. La transcripción deforma el apellido."
+        },
+        {
+          "range": [
+            680,
+            681
+          ],
+          "time": "00:28:26",
+          "spans": [
+            {
+              "index": 680,
+              "start": 4,
+              "end": 9
+            }
+          ],
+          "observation": "El entrevistado opina sobre Feijóo y comenta su uso de un informe. La transcripción deforma el apellido."
+        },
+        {
+          "range": [
+            687,
+            688
+          ],
+          "time": "00:28:44",
+          "spans": [
+            {
+              "index": 687,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El entrevistado opina sobre Feijóo y comenta su uso de un informe. La transcripción deforma el apellido."
+        }
+      ],
+      "sf9-f75-feijoo": [
+        {
+          "range": [
+            3462,
+            3463
+          ],
+          "time": "02:24:25",
+          "spans": [
+            {
+              "index": 3462,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El entrevistado opina sobre Feijóo y comenta su uso de un informe. La transcripción deforma el apellido."
+        },
+        {
+          "range": [
+            276,
+            277
+          ],
+          "time": "00:11:44",
+          "spans": [
+            {
+              "index": 276,
+              "start": 30,
+              "end": 35
+            }
+          ],
+          "observation": "El entrevistado opina sobre Feijóo y comenta su uso de un informe. La transcripción deforma el apellido."
+        },
+        {
+          "range": [
+            680,
+            681
+          ],
+          "time": "00:28:26",
+          "spans": [
+            {
+              "index": 680,
+              "start": 4,
+              "end": 9
+            }
+          ],
+          "observation": "El entrevistado opina sobre Feijóo y comenta su uso de un informe. La transcripción deforma el apellido."
+        },
+        {
+          "range": [
+            687,
+            688
+          ],
+          "time": "00:28:44",
+          "spans": [
+            {
+              "index": 687,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El entrevistado opina sobre Feijóo y comenta su uso de un informe. La transcripción deforma el apellido."
+        }
+      ],
+      "on-nicolas-maduro": [
+        {
+          "range": [
+            338,
+            339
+          ],
+          "time": "00:14:15",
+          "spans": [
+            {
+              "index": 338,
+              "start": 34,
+              "end": 40
+            }
+          ],
+          "observation": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste."
+        },
+        {
+          "range": [
+            518,
+            519
+          ],
+          "time": "00:21:30",
+          "spans": [
+            {
+              "index": 518,
+              "start": 28,
+              "end": 34
+            }
+          ],
+          "observation": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste."
+        },
+        {
+          "range": [
+            2661,
+            2662
+          ],
+          "time": "01:50:46",
+          "spans": [
+            {
+              "index": 2661,
+              "start": 12,
+              "end": 18
+            }
+          ],
+          "observation": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste."
+        },
+        {
+          "range": [
+            2708,
+            2709
+          ],
+          "time": "01:52:59",
+          "spans": [
+            {
+              "index": 2708,
+              "start": 27,
+              "end": 33
+            }
+          ],
+          "observation": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste."
+        },
+        {
+          "range": [
+            2807,
+            2808
+          ],
+          "time": "01:56:58",
+          "spans": [
+            {
+              "index": 2807,
+              "start": 9,
+              "end": 15
+            }
+          ],
+          "observation": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste."
+        },
+        {
+          "range": [
+            2635,
+            2641
+          ],
+          "time": "01:49:41",
+          "spans": [
+            {
+              "index": 2638,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2639,
+              "start": 9,
+              "end": 17
+            }
+          ],
+          "observation": "El entrevistador plantea las consecuencias de la salida de Carvajal para el Gobierno de Maduro."
+        },
+        {
+          "range": [
+            2877,
+            2883
+          ],
+          "time": "01:59:50",
+          "spans": [
+            {
+              "index": 2878,
+              "start": 4,
+              "end": 13
+            },
+            {
+              "index": 2879,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "Se atribuye una supuesta oferta a terceros. Es un testimonio indirecto."
+        }
+      ],
+      "sf9-on-nicolas-maduro": [
+        {
+          "range": [
+            338,
+            339
+          ],
+          "time": "00:14:15",
+          "spans": [
+            {
+              "index": 338,
+              "start": 34,
+              "end": 40
+            }
+          ],
+          "observation": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste."
+        },
+        {
+          "range": [
+            518,
+            519
+          ],
+          "time": "00:21:30",
+          "spans": [
+            {
+              "index": 518,
+              "start": 28,
+              "end": 34
+            }
+          ],
+          "observation": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste."
+        },
+        {
+          "range": [
+            2661,
+            2662
+          ],
+          "time": "01:50:46",
+          "spans": [
+            {
+              "index": 2661,
+              "start": 12,
+              "end": 18
+            }
+          ],
+          "observation": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste."
+        },
+        {
+          "range": [
+            2708,
+            2709
+          ],
+          "time": "01:52:59",
+          "spans": [
+            {
+              "index": 2708,
+              "start": 27,
+              "end": 33
+            }
+          ],
+          "observation": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste."
+        },
+        {
+          "range": [
+            2807,
+            2808
+          ],
+          "time": "01:56:58",
+          "spans": [
+            {
+              "index": 2807,
+              "start": 9,
+              "end": 15
+            }
+          ],
+          "observation": "La conversación se refiere a Maduro tanto al valorar la salida de Carvajal como al especular sobre una posible oferta. Los hechos narrados requieren contraste."
+        },
+        {
+          "range": [
+            2635,
+            2641
+          ],
+          "time": "01:49:41",
+          "spans": [
+            {
+              "index": 2638,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2639,
+              "start": 9,
+              "end": 17
+            }
+          ],
+          "observation": "El entrevistador plantea las consecuencias de la salida de Carvajal para el Gobierno de Maduro."
+        },
+        {
+          "range": [
+            2877,
+            2883
+          ],
+          "time": "01:59:50",
+          "spans": [
+            {
+              "index": 2878,
+              "start": 4,
+              "end": 13
+            },
+            {
+              "index": 2879,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "Se atribuye una supuesta oferta a terceros. Es un testimonio indirecto."
+        }
+      ],
+      "on-jose-luis-rodriguez-zapatero": [
+        {
+          "range": [
+            339,
+            340
+          ],
+          "time": "00:14:17",
+          "spans": [
+            {
+              "index": 339,
+              "start": 2,
+              "end": 10
+            }
+          ],
+          "observation": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores."
+        },
+        {
+          "range": [
+            847,
+            848
+          ],
+          "time": "00:35:28",
+          "spans": [
+            {
+              "index": 847,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores."
+        },
+        {
+          "range": [
+            3327,
+            3328
+          ],
+          "time": "02:18:53",
+          "spans": [
+            {
+              "index": 3327,
+              "start": 25,
+              "end": 33
+            }
+          ],
+          "observation": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores."
+        },
+        {
+          "range": [
+            3435,
+            3436
+          ],
+          "time": "02:23:03",
+          "spans": [
+            {
+              "index": 3435,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores."
+        },
+        {
+          "range": [
+            3445,
+            3446
+          ],
+          "time": "02:23:31",
+          "spans": [
+            {
+              "index": 3445,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores."
+        },
+        {
+          "range": [
+            3362,
+            3370
+          ],
+          "time": "02:20:09",
+          "spans": [
+            {
+              "index": 3362,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 3364,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3368,
+              "start": 27,
+              "end": 32
+            }
+          ],
+          "observation": "El interlocutor recurre al relato de un tercero sobre una carta. El documento no se reproduce en el pasaje."
+        }
+      ],
+      "sf9-on-jose-luis-rodriguez-zapatero": [
+        {
+          "range": [
+            339,
+            340
+          ],
+          "time": "00:14:17",
+          "spans": [
+            {
+              "index": 339,
+              "start": 2,
+              "end": 10
+            }
+          ],
+          "observation": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores."
+        },
+        {
+          "range": [
+            847,
+            848
+          ],
+          "time": "00:35:28",
+          "spans": [
+            {
+              "index": 847,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores."
+        },
+        {
+          "range": [
+            3327,
+            3328
+          ],
+          "time": "02:18:53",
+          "spans": [
+            {
+              "index": 3327,
+              "start": 25,
+              "end": 33
+            }
+          ],
+          "observation": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores."
+        },
+        {
+          "range": [
+            3435,
+            3436
+          ],
+          "time": "02:23:03",
+          "spans": [
+            {
+              "index": 3435,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores."
+        },
+        {
+          "range": [
+            3445,
+            3446
+          ],
+          "time": "02:23:31",
+          "spans": [
+            {
+              "index": 3445,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "La transcripción identifica al expresidente por el apellido. Las afirmaciones sobre Venezuela se atribuyen a los interlocutores."
+        },
+        {
+          "range": [
+            3362,
+            3370
+          ],
+          "time": "02:20:09",
+          "spans": [
+            {
+              "index": 3362,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 3364,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3368,
+              "start": 27,
+              "end": 32
+            }
+          ],
+          "observation": "El interlocutor recurre al relato de un tercero sobre una carta. El documento no se reproduce en el pasaje."
+        }
+      ],
+      "sf1821-corinna-larsen": [
+        {
+          "range": [
+            538,
+            539
+          ],
+          "time": "00:22:18",
+          "spans": [
+            {
+              "index": 538,
+              "start": 24,
+              "end": 37
+            }
+          ],
+          "observation": "El apellido y la referencia al rey distinguen a Larsen de otras personas llamadas Corina. La grafía se normaliza en la ficha."
+        },
+        {
+          "range": [
+            539,
+            540
+          ],
+          "time": "00:22:21",
+          "spans": [
+            {
+              "index": 539,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El apellido y la referencia al rey distinguen a Larsen de otras personas llamadas Corina. La grafía se normaliza en la ficha."
+        }
+      ],
+      "sf9-sf1821-corinna-larsen": [
+        {
+          "range": [
+            538,
+            539
+          ],
+          "time": "00:22:18",
+          "spans": [
+            {
+              "index": 538,
+              "start": 24,
+              "end": 37
+            }
+          ],
+          "observation": "El apellido y la referencia al rey distinguen a Larsen de otras personas llamadas Corina. La grafía se normaliza en la ficha."
+        },
+        {
+          "range": [
+            539,
+            540
+          ],
+          "time": "00:22:21",
+          "spans": [
+            {
+              "index": 539,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El apellido y la referencia al rey distinguen a Larsen de otras personas llamadas Corina. La grafía se normaliza en la ficha."
+        }
+      ],
+      "sf1821-felipe-vi": [
+        {
+          "range": [
+            2436,
+            2437
+          ],
+          "time": "01:41:30",
+          "spans": [
+            {
+              "index": 2436,
+              "start": 27,
+              "end": 37
+            }
+          ],
+          "observation": "El título de rey y el contexto familiar completan la identificación de Felipe VI."
+        }
+      ],
+      "sf9-sf1821-felipe-vi": [
+        {
+          "range": [
+            2436,
+            2437
+          ],
+          "time": "01:41:30",
+          "spans": [
+            {
+              "index": 2436,
+              "start": 27,
+              "end": 37
+            }
+          ],
+          "observation": "El título de rey y el contexto familiar completan la identificación de Felipe VI."
+        }
+      ],
+      "sf1821-letizia-ortiz": [
+        {
+          "range": [
+            2432,
+            2433
+          ],
+          "time": "01:41:20",
+          "spans": [
+            {
+              "index": 2432,
+              "start": 22,
+              "end": 29
+            }
+          ],
+          "observation": "El intercambio sobre la familia real utiliza la forma Leticia en el subtítulo. El perfil del episodio normaliza el nombre."
+        },
+        {
+          "range": [
+            2440,
+            2441
+          ],
+          "time": "01:41:43",
+          "spans": [
+            {
+              "index": 2440,
+              "start": 12,
+              "end": 19
+            }
+          ],
+          "observation": "El intercambio sobre la familia real utiliza la forma Leticia en el subtítulo. El perfil del episodio normaliza el nombre."
+        }
+      ],
+      "sf9-sf1821-letizia-ortiz": [
+        {
+          "range": [
+            2432,
+            2433
+          ],
+          "time": "01:41:20",
+          "spans": [
+            {
+              "index": 2432,
+              "start": 22,
+              "end": 29
+            }
+          ],
+          "observation": "El intercambio sobre la familia real utiliza la forma Leticia en el subtítulo. El perfil del episodio normaliza el nombre."
+        },
+        {
+          "range": [
+            2440,
+            2441
+          ],
+          "time": "01:41:43",
+          "spans": [
+            {
+              "index": 2440,
+              "start": 12,
+              "end": 19
+            }
+          ],
+          "observation": "El intercambio sobre la familia real utiliza la forma Leticia en el subtítulo. El perfil del episodio normaliza el nombre."
+        }
+      ],
+      "rv145-sofia": [
+        {
+          "range": [
+            2431,
+            2433
+          ],
+          "time": "01:41:18",
+          "spans": [
+            {
+              "index": 2431,
+              "start": 31,
+              "end": 36
+            },
+            {
+              "index": 2432,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El título de reina, el nombre y la referencia inmediata a Juan Carlos identifican a Sofía."
+        }
+      ],
+      "sf9-rv145-sofia": [
+        {
+          "range": [
+            2431,
+            2433
+          ],
+          "time": "01:41:18",
+          "spans": [
+            {
+              "index": 2431,
+              "start": 31,
+              "end": 36
+            },
+            {
+              "index": 2432,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El título de reina, el nombre y la referencia inmediata a Juan Carlos identifican a Sofía."
+        }
+      ],
+      "cv26-joaquin-abad": [
+        {
+          "range": [
+            184,
+            185
+          ],
+          "time": "00:07:43",
+          "spans": [
+            {
+              "index": 184,
+              "start": 6,
+              "end": 18
+            }
+          ],
+          "observation": "El invitado menciona una presentación junto a Joaquín Abad."
+        }
+      ],
+      "sf9-cv26-joaquin-abad": [
+        {
+          "range": [
+            184,
+            185
+          ],
+          "time": "00:07:43",
+          "spans": [
+            {
+              "index": 184,
+              "start": 6,
+              "end": 18
+            }
+          ],
+          "observation": "El invitado menciona una presentación junto a Joaquín Abad."
+        }
+      ],
+      "cv26-robles": [
+        {
+          "range": [
+            23,
+            24
+          ],
+          "time": "00:00:50",
+          "spans": [
+            {
+              "index": 23,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "El nombre de Robles aparece en comentarios cuya veracidad no se puede establecer a partir de la sola entrevista."
+        },
+        {
+          "range": [
+            792,
+            793
+          ],
+          "time": "00:33:12",
+          "spans": [
+            {
+              "index": 792,
+              "start": 3,
+              "end": 19
+            }
+          ],
+          "observation": "El nombre de Robles aparece en comentarios cuya veracidad no se puede establecer a partir de la sola entrevista."
+        },
+        {
+          "range": [
+            794,
+            795
+          ],
+          "time": "00:33:17",
+          "spans": [
+            {
+              "index": 794,
+              "start": 10,
+              "end": 26
+            }
+          ],
+          "observation": "El nombre de Robles aparece en comentarios cuya veracidad no se puede establecer a partir de la sola entrevista."
+        },
+        {
+          "range": [
+            2037,
+            2038
+          ],
+          "time": "01:25:12",
+          "spans": [
+            {
+              "index": 2037,
+              "start": 3,
+              "end": 19
+            }
+          ],
+          "observation": "El nombre de Robles aparece en comentarios cuya veracidad no se puede establecer a partir de la sola entrevista."
+        }
+      ],
+      "sf9-cv26-robles": [
+        {
+          "range": [
+            23,
+            24
+          ],
+          "time": "00:00:50",
+          "spans": [
+            {
+              "index": 23,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "El nombre de Robles aparece en comentarios cuya veracidad no se puede establecer a partir de la sola entrevista."
+        },
+        {
+          "range": [
+            792,
+            793
+          ],
+          "time": "00:33:12",
+          "spans": [
+            {
+              "index": 792,
+              "start": 3,
+              "end": 19
+            }
+          ],
+          "observation": "El nombre de Robles aparece en comentarios cuya veracidad no se puede establecer a partir de la sola entrevista."
+        },
+        {
+          "range": [
+            794,
+            795
+          ],
+          "time": "00:33:17",
+          "spans": [
+            {
+              "index": 794,
+              "start": 10,
+              "end": 26
+            }
+          ],
+          "observation": "El nombre de Robles aparece en comentarios cuya veracidad no se puede establecer a partir de la sola entrevista."
+        },
+        {
+          "range": [
+            2037,
+            2038
+          ],
+          "time": "01:25:12",
+          "spans": [
+            {
+              "index": 2037,
+              "start": 3,
+              "end": 19
+            }
+          ],
+          "observation": "El nombre de Robles aparece en comentarios cuya veracidad no se puede establecer a partir de la sola entrevista."
+        }
+      ],
+      "cv26-cospedal": [
+        {
+          "range": [
+            1597,
+            1598
+          ],
+          "time": "01:06:57",
+          "spans": [
+            {
+              "index": 1597,
+              "start": 3,
+              "end": 11
+            }
+          ],
+          "observation": "La mención a Cospedal acompaña un comentario sobre unos audios. El nombre completo procede del perfil del episodio."
+        }
+      ],
+      "sf9-cv26-cospedal": [
+        {
+          "range": [
+            1597,
+            1598
+          ],
+          "time": "01:06:57",
+          "spans": [
+            {
+              "index": 1597,
+              "start": 3,
+              "end": 11
+            }
+          ],
+          "observation": "La mención a Cospedal acompaña un comentario sobre unos audios. El nombre completo procede del perfil del episodio."
+        }
+      ],
+      "cv26-carmen-calvo": [
+        {
+          "range": [
+            1785,
+            1786
+          ],
+          "time": "01:15:03",
+          "spans": [
+            {
+              "index": 1785,
+              "start": 27,
+              "end": 39
+            }
+          ],
+          "observation": "El entrevistado recuerda una expresión que atribuye a Calvo."
+        }
+      ],
+      "sf9-cv26-carmen-calvo": [
+        {
+          "range": [
+            1785,
+            1786
+          ],
+          "time": "01:15:03",
+          "spans": [
+            {
+              "index": 1785,
+              "start": 27,
+              "end": 39
+            }
+          ],
+          "observation": "El entrevistado recuerda una expresión que atribuye a Calvo."
+        }
+      ],
+      "cv26-risto-mejide": [
+        {
+          "range": [
+            665,
+            667
+          ],
+          "time": "00:27:50",
+          "spans": [
+            {
+              "index": 665,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 666,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "La referencia al periodista alterna dos formas de su nombre. El apellido procede del perfil."
+        }
+      ],
+      "sf9-cv26-risto-mejide": [
+        {
+          "range": [
+            665,
+            667
+          ],
+          "time": "00:27:50",
+          "spans": [
+            {
+              "index": 665,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 666,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "La referencia al periodista alterna dos formas de su nombre. El apellido procede del perfil."
+        }
+      ],
+      "sf1821-javier-ruiz": [
+        {
+          "range": [
+            684,
+            686
+          ],
+          "time": "00:28:36",
+          "spans": [
+            {
+              "index": 684,
+              "start": 6,
+              "end": 20
+            },
+            {
+              "index": 685,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "El entrevistado emplea un diminutivo al referirse a una intervención televisiva."
+        }
+      ],
+      "sf9-sf1821-javier-ruiz": [
+        {
+          "range": [
+            684,
+            686
+          ],
+          "time": "00:28:36",
+          "spans": [
+            {
+              "index": 684,
+              "start": 6,
+              "end": 20
+            },
+            {
+              "index": 685,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "El entrevistado emplea un diminutivo al referirse a una intervención televisiva."
+        }
+      ],
+      "sf1821-alberto-pozas": [
+        {
+          "range": [
+            1410,
+            1418
+          ],
+          "time": "00:59:00",
+          "spans": [
+            {
+              "index": 1413,
+              "start": 12,
+              "end": 19
+            },
+            {
+              "index": 1415,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "El relato identifica a un periodista y describe la función que le atribuye. La ficha completa la grafía."
+        }
+      ],
+      "sf9-sf1821-alberto-pozas": [
+        {
+          "range": [
+            1410,
+            1418
+          ],
+          "time": "00:59:00",
+          "spans": [
+            {
+              "index": 1413,
+              "start": 12,
+              "end": 19
+            },
+            {
+              "index": 1415,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "El relato identifica a un periodista y describe la función que le atribuye. La ficha completa la grafía."
+        }
+      ],
+      "sf1821-dina-bousselham": [
+        {
+          "range": [
+            1106,
+            1110
+          ],
+          "time": "00:45:57",
+          "spans": [
+            {
+              "index": 1108,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1108,
+              "start": 14,
+              "end": 27
+            }
+          ],
+          "observation": "La pregunta del entrevistador relaciona dos nombres con el asunto del teléfono."
+        }
+      ],
+      "sf9-sf1821-dina-bousselham": [
+        {
+          "range": [
+            1106,
+            1110
+          ],
+          "time": "00:45:57",
+          "spans": [
+            {
+              "index": 1108,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1108,
+              "start": 14,
+              "end": 27
+            }
+          ],
+          "observation": "La pregunta del entrevistador relaciona dos nombres con el asunto del teléfono."
+        }
+      ],
+      "cv26-rajoy": [
+        {
+          "range": [
+            3536,
+            3537
+          ],
+          "time": "02:27:29",
+          "spans": [
+            {
+              "index": 3536,
+              "start": 26,
+              "end": 31
+            }
+          ],
+          "observation": "La conversación identifica a Rajoy por su apellido. La interpretación de motivos que lo rodea pertenece al invitado."
+        }
+      ],
+      "sf9-cv26-rajoy": [
+        {
+          "range": [
+            3536,
+            3537
+          ],
+          "time": "02:27:29",
+          "spans": [
+            {
+              "index": 3536,
+              "start": 26,
+              "end": 31
+            }
+          ],
+          "observation": "La conversación identifica a Rajoy por su apellido. La interpretación de motivos que lo rodea pertenece al invitado."
+        }
+      ],
+      "on-felipe-gonzalez": [
+        {
+          "range": [
+            2940,
+            2941
+          ],
+          "time": "02:02:31",
+          "spans": [
+            {
+              "index": 2940,
+              "start": 13,
+              "end": 28
+            }
+          ],
+          "observation": "González aparece en el relato del entrevistado sobre Cuba. La mención no corrobora los pagos de los que habla."
+        }
+      ],
+      "sf9-on-felipe-gonzalez": [
+        {
+          "range": [
+            2940,
+            2941
+          ],
+          "time": "02:02:31",
+          "spans": [
+            {
+              "index": 2940,
+              "start": 13,
+              "end": 28
+            }
+          ],
+          "observation": "González aparece en el relato del entrevistado sobre Cuba. La mención no corrobora los pagos de los que habla."
+        }
+      ],
+      "sf1821-fidel-castro": [
+        {
+          "range": [
+            2944,
+            2945
+          ],
+          "time": "02:02:43",
+          "spans": [
+            {
+              "index": 2944,
+              "start": 7,
+              "end": 19
+            }
+          ],
+          "observation": "El invitado nombra a Castro en su versión de lo ocurrido en Cuba."
+        }
+      ],
+      "sf9-sf1821-fidel-castro": [
+        {
+          "range": [
+            2944,
+            2945
+          ],
+          "time": "02:02:43",
+          "spans": [
+            {
+              "index": 2944,
+              "start": 7,
+              "end": 19
+            }
+          ],
+          "observation": "El invitado nombra a Castro en su versión de lo ocurrido en Cuba."
+        }
+      ],
+      "cv26-carrero": [
+        {
+          "range": [
+            2935,
+            2936
+          ],
+          "time": "02:02:18",
+          "spans": [
+            {
+              "index": 2935,
+              "start": 9,
+              "end": 23
+            }
+          ],
+          "observation": "El apellido compuesto identifica a Carrero Blanco en un relato sobre la amnistía y el extrañamiento."
+        }
+      ],
+      "sf9-cv26-carrero": [
+        {
+          "range": [
+            2935,
+            2936
+          ],
+          "time": "02:02:18",
+          "spans": [
+            {
+              "index": 2935,
+              "start": 9,
+              "end": 23
+            }
+          ],
+          "observation": "El apellido compuesto identifica a Carrero Blanco en un relato sobre la amnistía y el extrañamiento."
+        }
+      ],
+      "vf150-francisco-franco": [
+        {
+          "range": [
+            1836,
+            1837
+          ],
+          "time": "01:17:04",
+          "spans": [
+            {
+              "index": 1836,
+              "start": 16,
+              "end": 22
+            }
+          ],
+          "observation": "La muerte de Franco aparece como referencia temporal de la conversación."
+        }
+      ],
+      "sf9-vf150-francisco-franco": [
+        {
+          "range": [
+            1836,
+            1837
+          ],
+          "time": "01:17:04",
+          "spans": [
+            {
+              "index": 1836,
+              "start": 16,
+              "end": 22
+            }
+          ],
+          "observation": "La muerte de Franco aparece como referencia temporal de la conversación."
+        }
+      ],
+      "cv26-bono": [
+        {
+          "range": [
+            2012,
+            2013
+          ],
+          "time": "01:24:13",
+          "spans": [
+            {
+              "index": 2012,
+              "start": 17,
+              "end": 21
+            }
+          ],
+          "observation": "El perfil del episodio completa el apellido Bono en un comentario de carácter patrimonial. Se mantiene la atribución al entrevistado."
+        }
+      ],
+      "sf9-cv26-bono": [
+        {
+          "range": [
+            2012,
+            2013
+          ],
+          "time": "01:24:13",
+          "spans": [
+            {
+              "index": 2012,
+              "start": 17,
+              "end": 21
+            }
+          ],
+          "observation": "El perfil del episodio completa el apellido Bono en un comentario de carácter patrimonial. Se mantiene la atribución al entrevistado."
+        }
+      ],
+      "sf1821-javier-lopez-madrid": [
+        {
+          "range": [
+            2275,
+            2277
+          ],
+          "time": "01:35:21",
+          "spans": [
+            {
+              "index": 2275,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 2276,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El apellido compuesto de López Madrid aparece repartido entre dos segmentos. El perfil del episodio concreta el nombre de pila."
+        }
+      ],
+      "sf9-sf1821-javier-lopez-madrid": [
+        {
+          "range": [
+            2275,
+            2277
+          ],
+          "time": "01:35:21",
+          "spans": [
+            {
+              "index": 2275,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 2276,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El apellido compuesto de López Madrid aparece repartido entre dos segmentos. El perfil del episodio concreta el nombre de pila."
+        }
+      ],
+      "cv26-pedro-banos": [
+        {
+          "range": [
+            3338,
+            3342
+          ],
+          "time": "02:19:18",
+          "spans": [
+            {
+              "index": 3339,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 3340,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3341,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El rango y el canal acompañan a un apellido incompleto. La identificación como Pedro Baños sigue siendo provisional."
+        }
+      ],
+      "sf9-cv26-pedro-banos": [
+        {
+          "range": [
+            3338,
+            3342
+          ],
+          "time": "02:19:18",
+          "spans": [
+            {
+              "index": 3339,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 3340,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3341,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El rango y el canal acompañan a un apellido incompleto. La identificación como Pedro Baños sigue siendo provisional."
+        }
+      ]
+    },
+    "ideas": [
+      {
+        "id": "idea-f09-rev-cercania",
+        "title": "La cercanía a un dirigente permite plantear hipótesis sobre una caída",
+        "statement": "La analogía con César propone que un colaborador cercano puede tener acceso y motivos para desplazar al dirigente. La comparación deja sin probar quién actuó en el caso comentado.",
+        "kind": "concepto",
+        "domain": "Análisis de analogías históricas",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F09",
+          "title": "Villarejo · saunas y espionaje marroquí · Vaquero Podcast",
+          "location": "01:59:33–01:59:50",
+          "exactQuote": false
+        },
+        "inquiry": "¿Qué actuaciones y comunicaciones propias del caso permiten comprobar la hipótesis?",
+        "evidence": [
+          {
+            "sourceId": "F09",
+            "anchor": "01:59:33–01:59:50",
+            "segmentRange": [
+              2869,
+              2878
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "Se usa una analogía sobre la caída de un dirigente. El episodio no establece con ella quién intervino en el caso contemporáneo."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "r-f09-rev-cercania",
+        "from": "idea-f09-rev-cercania",
+        "to": "idea-0128",
+        "kind": "complementa",
+        "note": "Al pasar de la analogía a versiones de terceros conviene separar hipótesis y testimonios comprobables.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F09",
+            "anchor": "01:59:33–01:59:50",
+            "segmentRange": [
+              2869,
+              2878
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "Se usa una analogía sobre la caída de un dirigente. El episodio no establece con ella quién intervino en el caso contemporáneo."
+          }
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "name": "Pablo Iglesias",
+        "id": "f09-iglesias",
+        "disposition": "variante",
+        "occurrences": 5
+      },
+      {
+        "name": "Patricia López",
+        "id": "f09-patricia-lopez-por-identificar",
+        "disposition": "mención sin identificar, separada del perfil homónimo",
+        "occurrences": 1
+      },
+      {
+        "name": "Julio César",
+        "id": "f50-julio-cesar",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      }
+    ]
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;

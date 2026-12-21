@@ -19101,8 +19101,8 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 13,
-            "relations": 12,
+            "entities": 38,
+            "relations": 37,
             "biographies": 0,
             "statements": 37,
             "independentChecks": 5,
@@ -19334,6 +19334,23 @@
               "findings": "Tramo final: cierra su versión sobre un aplazamiento procesal, agradece la entrevista y presenta sus publicaciones. Leídos también promoción y despedida. Sigue pendiente cotejo de voces y audio, revisión editorial integral y verificación independiente de las afirmaciones."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-21",
+          "priorCounts": {
+            "entidad": 13,
+            "relacion": 12,
+            "idea": 100,
+            "acontecimiento": 1
+          },
+          "nameCases": 3,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 38,
+            "relacion": 37,
+            "idea": 101,
+            "acontecimiento": 1
+          }
         }
       },
       {
