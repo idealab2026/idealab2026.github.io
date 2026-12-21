@@ -14,7 +14,7 @@ var publicViews={
   7:"/la-telarana/analisis-fuente/?f=07&v=pasajes-f07",
   8:"/la-telarana/analisis-fuente/?f=08&v=pasajes-f08",
   9:"/la-telarana/analisis-fuente/?f=09&v=pasajes-f09",
-  10:"/la-telarana/analisis-fuente/?f=10&v=evidencia-literal",
+  10:"/la-telarana/analisis-fuente/?f=10&v=pasajes-f10",
   95:"/la-telarana/analisis-fuente/?f=95&v=publica-20261215",
   96:"/la-telarana/analisis-fuente/?f=96&v=publica-20261215",
   97:"/la-telarana/analisis-fuente/?f=97&v=publica-20261215"

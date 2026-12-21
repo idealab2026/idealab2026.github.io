@@ -36486,6 +36486,1292 @@ const reviews = {
           ],
           "observation": "Se identifican el barco, la ciudad y la persona que recibe a los retornados. La fecha se verifica en la ficha de la fotografía."
         }
+      ],
+      "f10-prada": [
+        {
+          "range": [
+            42,
+            46
+          ],
+          "time": "00:01:28",
+          "spans": [
+            {
+              "index": 42,
+              "start": 19,
+              "end": 33
+            },
+            {
+              "index": 44,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "La presentación inicial proporciona el nombre del invitado y sitúa su regreso al canal.",
+          "support": "literal"
+        },
+        {
+          "range": [
+            72,
+            76
+          ],
+          "time": "00:02:37",
+          "spans": [
+            {
+              "index": 72,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 73,
+              "start": 8,
+              "end": 18
+            },
+            {
+              "index": 75,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "El saludo por el nombre completo y la respuesta permiten distinguir quién recibe la bienvenida.",
+          "support": "literal"
+        },
+        {
+          "range": [
+            2277,
+            2285
+          ],
+          "time": "01:30:52",
+          "spans": [
+            {
+              "index": 2279,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 2280,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 2283,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "La despedida identifica al autor, recomienda la reedición y cierra su intervención.",
+          "support": "contexto"
+        }
+      ],
+      "f10-mention-prada": [
+        {
+          "range": [
+            42,
+            46
+          ],
+          "time": "00:01:28",
+          "spans": [
+            {
+              "index": 42,
+              "start": 19,
+              "end": 33
+            },
+            {
+              "index": 44,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "La presentación inicial proporciona el nombre del invitado y sitúa su regreso al canal.",
+          "support": "literal"
+        },
+        {
+          "range": [
+            72,
+            76
+          ],
+          "time": "00:02:37",
+          "spans": [
+            {
+              "index": 72,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 73,
+              "start": 8,
+              "end": 18
+            },
+            {
+              "index": 75,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "El saludo por el nombre completo y la respuesta permiten distinguir quién recibe la bienvenida.",
+          "support": "literal"
+        },
+        {
+          "range": [
+            2277,
+            2285
+          ],
+          "time": "01:30:52",
+          "spans": [
+            {
+              "index": 2279,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 2280,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 2283,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "La despedida identifica al autor, recomienda la reedición y cierra su intervención.",
+          "support": "contexto"
+        }
+      ],
+      "f10-banos": [
+        {
+          "range": [
+            72,
+            77
+          ],
+          "time": "00:02:37",
+          "spans": [
+            {
+              "index": 72,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 73,
+              "start": 8,
+              "end": 18
+            },
+            {
+              "index": 75,
+              "start": 19,
+              "end": 34
+            },
+            {
+              "index": 76,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El invitado responde al saludo con el tratamiento y el apellido del presentador, separados en dos subtítulos. La ficha del canal proporciona el nombre Pedro.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F10",
+            "url": "https://www.youtube.com/watch?v=_pK1VQpH5X4",
+            "contribution": "La ficha permite identificar a los participantes y el asunto del episodio. La atribución de cada declaración depende del diálogo."
+          }
+        }
+      ],
+      "f10-editorial-f10-banos": [
+        {
+          "range": [
+            72,
+            77
+          ],
+          "time": "00:02:37",
+          "spans": [
+            {
+              "index": 72,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 73,
+              "start": 8,
+              "end": 18
+            },
+            {
+              "index": 75,
+              "start": 19,
+              "end": 34
+            },
+            {
+              "index": 76,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El invitado responde al saludo con el tratamiento y el apellido del presentador, separados en dos subtítulos. La ficha del canal proporciona el nombre Pedro.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F10",
+            "url": "https://www.youtube.com/watch?v=_pK1VQpH5X4",
+            "contribution": "La ficha permite identificar a los participantes y el asunto del episodio. La atribución de cada declaración depende del diálogo."
+          }
+        }
+      ],
+      "f10-division-azul": [
+        {
+          "range": [
+            61,
+            66
+          ],
+          "time": "00:02:13",
+          "spans": [
+            {
+              "index": 62,
+              "start": 22,
+              "end": 28
+            },
+            {
+              "index": 64,
+              "start": 0,
+              "end": 29
+            }
+          ],
+          "observation": "El presentador introduce la unidad militar como parte de la trama de la novela.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            115,
+            123
+          ],
+          "time": "00:04:21",
+          "spans": [
+            {
+              "index": 116,
+              "start": 24,
+              "end": 35
+            },
+            {
+              "index": 117,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 117,
+              "start": 8,
+              "end": 24
+            },
+            {
+              "index": 117,
+              "start": 31,
+              "end": 39
+            },
+            {
+              "index": 118,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 120,
+              "start": 23,
+              "end": 29
+            }
+          ],
+          "observation": "El autor explica el motivo del personaje y sitúa la acción en 1942. El año de alistamiento ficticio es distinto del de constitución de la unidad.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            123,
+            130
+          ],
+          "time": "00:04:39",
+          "spans": [
+            {
+              "index": 123,
+              "start": 12,
+              "end": 25
+            },
+            {
+              "index": 124,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "index": 125,
+              "start": 10,
+              "end": 16
+            },
+            {
+              "index": 126,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "De Prada sitúa la formación de la unidad en el contexto de la ofensiva alemana y describe cómo interpreta la respuesta inicial.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            137,
+            147
+          ],
+          "time": "00:05:16",
+          "spans": [
+            {
+              "index": 138,
+              "start": 8,
+              "end": 29
+            },
+            {
+              "index": 140,
+              "start": 3,
+              "end": 16
+            },
+            {
+              "index": 142,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 144,
+              "start": 3,
+              "end": 27
+            }
+          ],
+          "observation": "La respuesta distingue la caracterización del reclutamiento de un recuerdo familiar sobre la captación en los cuarteles.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            310,
+            320
+          ],
+          "time": "00:11:37",
+          "spans": [
+            {
+              "index": 310,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "index": 312,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 312,
+              "start": 7,
+              "end": 32
+            },
+            {
+              "index": 318,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 317,
+              "start": 19,
+              "end": 30
+            }
+          ],
+          "observation": "En el mismo pasaje aparecen la retirada que el invitado fecha en 1943 y su explicación de quién reclutaba a los voluntarios.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            426,
+            435
+          ],
+          "time": "00:16:15",
+          "spans": [
+            {
+              "index": 426,
+              "start": 19,
+              "end": 32
+            },
+            {
+              "index": 429,
+              "start": 7,
+              "end": 14
+            },
+            {
+              "index": 433,
+              "start": 4,
+              "end": 17
+            }
+          ],
+          "observation": "Al retomar el origen de la unidad, De Prada identifica el movimiento político y a quien atribuye el impulso inicial.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            580,
+            590
+          ],
+          "time": "00:21:47",
+          "spans": [
+            {
+              "index": 581,
+              "start": 21,
+              "end": 39
+            },
+            {
+              "index": 582,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 583,
+              "start": 7,
+              "end": 31
+            },
+            {
+              "index": 585,
+              "start": 12,
+              "end": 24
+            }
+          ],
+          "observation": "El presentador pasa de la novela a la actualidad y propone una analogía. La pregunta no acredita la existencia de una nueva unidad.",
+          "support": "contexto"
+        }
+      ],
+      "f10-mention-division-azul": [
+        {
+          "range": [
+            61,
+            66
+          ],
+          "time": "00:02:13",
+          "spans": [
+            {
+              "index": 62,
+              "start": 22,
+              "end": 28
+            },
+            {
+              "index": 64,
+              "start": 0,
+              "end": 29
+            }
+          ],
+          "observation": "El presentador introduce la unidad militar como parte de la trama de la novela.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            115,
+            123
+          ],
+          "time": "00:04:21",
+          "spans": [
+            {
+              "index": 116,
+              "start": 24,
+              "end": 35
+            },
+            {
+              "index": 117,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 117,
+              "start": 8,
+              "end": 24
+            },
+            {
+              "index": 117,
+              "start": 31,
+              "end": 39
+            },
+            {
+              "index": 118,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 120,
+              "start": 23,
+              "end": 29
+            }
+          ],
+          "observation": "El autor explica el motivo del personaje y sitúa la acción en 1942. El año de alistamiento ficticio es distinto del de constitución de la unidad.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            123,
+            130
+          ],
+          "time": "00:04:39",
+          "spans": [
+            {
+              "index": 123,
+              "start": 12,
+              "end": 25
+            },
+            {
+              "index": 124,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "index": 125,
+              "start": 10,
+              "end": 16
+            },
+            {
+              "index": 126,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "De Prada sitúa la formación de la unidad en el contexto de la ofensiva alemana y describe cómo interpreta la respuesta inicial.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            137,
+            147
+          ],
+          "time": "00:05:16",
+          "spans": [
+            {
+              "index": 138,
+              "start": 8,
+              "end": 29
+            },
+            {
+              "index": 140,
+              "start": 3,
+              "end": 16
+            },
+            {
+              "index": 142,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 144,
+              "start": 3,
+              "end": 27
+            }
+          ],
+          "observation": "La respuesta distingue la caracterización del reclutamiento de un recuerdo familiar sobre la captación en los cuarteles.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            310,
+            320
+          ],
+          "time": "00:11:37",
+          "spans": [
+            {
+              "index": 310,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "index": 312,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 312,
+              "start": 7,
+              "end": 32
+            },
+            {
+              "index": 318,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 317,
+              "start": 19,
+              "end": 30
+            }
+          ],
+          "observation": "En el mismo pasaje aparecen la retirada que el invitado fecha en 1943 y su explicación de quién reclutaba a los voluntarios.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            426,
+            435
+          ],
+          "time": "00:16:15",
+          "spans": [
+            {
+              "index": 426,
+              "start": 19,
+              "end": 32
+            },
+            {
+              "index": 429,
+              "start": 7,
+              "end": 14
+            },
+            {
+              "index": 433,
+              "start": 4,
+              "end": 17
+            }
+          ],
+          "observation": "Al retomar el origen de la unidad, De Prada identifica el movimiento político y a quien atribuye el impulso inicial.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            580,
+            590
+          ],
+          "time": "00:21:47",
+          "spans": [
+            {
+              "index": 581,
+              "start": 21,
+              "end": 39
+            },
+            {
+              "index": 582,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 583,
+              "start": 7,
+              "end": 31
+            },
+            {
+              "index": 585,
+              "start": 12,
+              "end": 24
+            }
+          ],
+          "observation": "El presentador pasa de la novela a la actualidad y propone una analogía. La pregunta no acredita la existencia de una nueva unidad.",
+          "support": "contexto"
+        }
+      ],
+      "f10-hitler": [
+        {
+          "range": [
+            123,
+            130
+          ],
+          "time": "00:04:39",
+          "spans": [
+            {
+              "index": 123,
+              "start": 12,
+              "end": 25
+            },
+            {
+              "index": 124,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "index": 125,
+              "start": 10,
+              "end": 16
+            },
+            {
+              "index": 126,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "De Prada sitúa la formación de la unidad en el contexto de la ofensiva alemana y describe cómo interpreta la respuesta inicial.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1841,
+            1848
+          ],
+          "time": "01:13:06",
+          "spans": [
+            {
+              "index": 1842,
+              "start": 3,
+              "end": 8
+            },
+            {
+              "index": 1843,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "index": 1844,
+              "start": 8,
+              "end": 25
+            }
+          ],
+          "observation": "Esta segunda referencia a Hitler forma parte de una comparación contemporánea que el interlocutor critica.",
+          "support": "contexto"
+        }
+      ],
+      "f10-mention-hitler": [
+        {
+          "range": [
+            123,
+            130
+          ],
+          "time": "00:04:39",
+          "spans": [
+            {
+              "index": 123,
+              "start": 12,
+              "end": 25
+            },
+            {
+              "index": 124,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "index": 125,
+              "start": 10,
+              "end": 16
+            },
+            {
+              "index": 126,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "De Prada sitúa la formación de la unidad en el contexto de la ofensiva alemana y describe cómo interpreta la respuesta inicial.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1841,
+            1848
+          ],
+          "time": "01:13:06",
+          "spans": [
+            {
+              "index": 1842,
+              "start": 3,
+              "end": 8
+            },
+            {
+              "index": 1843,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "index": 1844,
+              "start": 8,
+              "end": 25
+            }
+          ],
+          "observation": "Esta segunda referencia a Hitler forma parte de una comparación contemporánea que el interlocutor critica.",
+          "support": "contexto"
+        }
+      ],
+      "f10-rusia": [
+        {
+          "range": [
+            131,
+            137
+          ],
+          "time": "00:05:01",
+          "spans": [
+            {
+              "index": 131,
+              "start": 9,
+              "end": 15
+            },
+            {
+              "index": 133,
+              "start": 12,
+              "end": 28
+            },
+            {
+              "index": 135,
+              "start": 4,
+              "end": 12
+            }
+          ],
+          "observation": "El autor relaciona las bajas y el retorno de combatientes con el problema de cubrir las vacantes.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            580,
+            590
+          ],
+          "time": "00:21:47",
+          "spans": [
+            {
+              "index": 581,
+              "start": 21,
+              "end": 39
+            },
+            {
+              "index": 582,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 583,
+              "start": 7,
+              "end": 31
+            },
+            {
+              "index": 585,
+              "start": 12,
+              "end": 24
+            }
+          ],
+          "observation": "El presentador pasa de la novela a la actualidad y propone una analogía. La pregunta no acredita la existencia de una nueva unidad.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1897,
+            1906
+          ],
+          "time": "01:15:15",
+          "spans": [
+            {
+              "index": 1898,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 1900,
+              "start": 21,
+              "end": 33
+            },
+            {
+              "index": 1901,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1902,
+              "start": 19,
+              "end": 36
+            },
+            {
+              "index": 1903,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El entrevistado explica el sentido cultural en el que incluye a Rusia en Europa.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1929,
+            1940
+          ],
+          "time": "01:16:42",
+          "spans": [
+            {
+              "index": 1929,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 1934,
+              "start": 22,
+              "end": 40
+            },
+            {
+              "index": 1938,
+              "start": 0,
+              "end": 37
+            },
+            {
+              "index": 1939,
+              "start": 0,
+              "end": 39
+            }
+          ],
+          "observation": "De Prada distingue las tensiones políticas del intercambio cultural y expone la conclusión que extrae de esa distinción.",
+          "support": "testimonio"
+        }
+      ],
+      "f10-mention-rusia": [
+        {
+          "range": [
+            131,
+            137
+          ],
+          "time": "00:05:01",
+          "spans": [
+            {
+              "index": 131,
+              "start": 9,
+              "end": 15
+            },
+            {
+              "index": 133,
+              "start": 12,
+              "end": 28
+            },
+            {
+              "index": 135,
+              "start": 4,
+              "end": 12
+            }
+          ],
+          "observation": "El autor relaciona las bajas y el retorno de combatientes con el problema de cubrir las vacantes.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            580,
+            590
+          ],
+          "time": "00:21:47",
+          "spans": [
+            {
+              "index": 581,
+              "start": 21,
+              "end": 39
+            },
+            {
+              "index": 582,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 583,
+              "start": 7,
+              "end": 31
+            },
+            {
+              "index": 585,
+              "start": 12,
+              "end": 24
+            }
+          ],
+          "observation": "El presentador pasa de la novela a la actualidad y propone una analogía. La pregunta no acredita la existencia de una nueva unidad.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1897,
+            1906
+          ],
+          "time": "01:15:15",
+          "spans": [
+            {
+              "index": 1898,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 1900,
+              "start": 21,
+              "end": 33
+            },
+            {
+              "index": 1901,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1902,
+              "start": 19,
+              "end": 36
+            },
+            {
+              "index": 1903,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El entrevistado explica el sentido cultural en el que incluye a Rusia en Europa.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1929,
+            1940
+          ],
+          "time": "01:16:42",
+          "spans": [
+            {
+              "index": 1929,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 1934,
+              "start": 22,
+              "end": 40
+            },
+            {
+              "index": 1938,
+              "start": 0,
+              "end": 37
+            },
+            {
+              "index": 1939,
+              "start": 0,
+              "end": 39
+            }
+          ],
+          "observation": "De Prada distingue las tensiones políticas del intercambio cultural y expone la conclusión que extrae de esa distinción.",
+          "support": "testimonio"
+        }
+      ],
+      "f10-franco": [
+        {
+          "range": [
+            283,
+            292
+          ],
+          "time": "00:10:45",
+          "spans": [
+            {
+              "index": 284,
+              "start": 22,
+              "end": 31
+            },
+            {
+              "index": 287,
+              "start": 8,
+              "end": 17
+            },
+            {
+              "index": 289,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 290,
+              "start": 5,
+              "end": 17
+            }
+          ],
+          "observation": "El invitado contrapone la presencia de Muñoz Grandes y la ausencia que atribuye a Franco en el recibimiento de los repatriados.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            295,
+            301
+          ],
+          "time": "00:11:09",
+          "spans": [
+            {
+              "index": 298,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 299,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 300,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 300,
+              "start": 12,
+              "end": 36
+            }
+          ],
+          "observation": "El invitado interpreta la evolución de la postura de Franco y la relaciona con su expectativa sobre el resultado de la guerra.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            310,
+            320
+          ],
+          "time": "00:11:37",
+          "spans": [
+            {
+              "index": 310,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "index": 312,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 312,
+              "start": 7,
+              "end": 32
+            },
+            {
+              "index": 318,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 317,
+              "start": 19,
+              "end": 30
+            }
+          ],
+          "observation": "En el mismo pasaje aparecen la retirada que el invitado fecha en 1943 y su explicación de quién reclutaba a los voluntarios.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            486,
+            492
+          ],
+          "time": "00:18:18",
+          "spans": [
+            {
+              "index": 486,
+              "start": 12,
+              "end": 18
+            },
+            {
+              "index": 489,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 490,
+              "start": 0,
+              "end": 24
+            }
+          ],
+          "observation": "El autor interpreta la afinidad política de Franco y menciona una correspondencia. El pasaje cubre la atribución completa.",
+          "support": "testimonio"
+        }
+      ],
+      "f10-mention-franco": [
+        {
+          "range": [
+            283,
+            292
+          ],
+          "time": "00:10:45",
+          "spans": [
+            {
+              "index": 284,
+              "start": 22,
+              "end": 31
+            },
+            {
+              "index": 287,
+              "start": 8,
+              "end": 17
+            },
+            {
+              "index": 289,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 290,
+              "start": 5,
+              "end": 17
+            }
+          ],
+          "observation": "El invitado contrapone la presencia de Muñoz Grandes y la ausencia que atribuye a Franco en el recibimiento de los repatriados.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            295,
+            301
+          ],
+          "time": "00:11:09",
+          "spans": [
+            {
+              "index": 298,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 299,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 300,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 300,
+              "start": 12,
+              "end": 36
+            }
+          ],
+          "observation": "El invitado interpreta la evolución de la postura de Franco y la relaciona con su expectativa sobre el resultado de la guerra.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            310,
+            320
+          ],
+          "time": "00:11:37",
+          "spans": [
+            {
+              "index": 310,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "index": 312,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 312,
+              "start": 7,
+              "end": 32
+            },
+            {
+              "index": 318,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 317,
+              "start": 19,
+              "end": 30
+            }
+          ],
+          "observation": "En el mismo pasaje aparecen la retirada que el invitado fecha en 1943 y su explicación de quién reclutaba a los voluntarios.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            486,
+            492
+          ],
+          "time": "00:18:18",
+          "spans": [
+            {
+              "index": 486,
+              "start": 12,
+              "end": 18
+            },
+            {
+              "index": 489,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 490,
+              "start": 0,
+              "end": 24
+            }
+          ],
+          "observation": "El autor interpreta la afinidad política de Franco y menciona una correspondencia. El pasaje cubre la atribución completa.",
+          "support": "testimonio"
+        }
       ]
     },
     "ideas": [
@@ -36544,7 +37830,8 @@ const reviews = {
         ]
       }
     ],
-    "decisions": []
+    "decisions": [],
+    "passageAudit": true
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
