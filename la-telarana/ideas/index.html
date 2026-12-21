@@ -493,6 +493,8 @@ body.graph-expanded{overflow:hidden}
 .sources-unknown{color:#8fa7bb;font-size:.7rem}
 .sources-analysis-note{display:block;color:#a2b6c6;font-size:.66rem;margin-top:5px}
 .sources-none{text-align:center;color:#b3c7d8!important;padding:28px!important}
+.sources-chapter-filter{display:flex;align-items:center;gap:6px;margin:0 0 7px;font-weight:650;color:#abd7f1;cursor:pointer}
+.sources-chapter-filter input{margin:0;width:15px;height:15px;flex-shrink:0;accent-color:#efbe84;cursor:pointer}
 .sources-entity-list{margin:0;padding-inline-start:1.15em}
 .sources-entity-list li+li{margin-top:3px}
 .book-chapters summary{cursor:pointer;color:inherit;font-weight:750}
@@ -730,10 +732,10 @@ body.graph-expanded{overflow:hidden}
 <script src="../local-relations-2d.js?v=20261208-ideas-local"></script>
 <script src="../source-catalog-public.js"></script>
 <script src="../source-infographics.js?v=resumen-f95"></script>
-<script src="../source-analysis-links.js?v=pasajes-f10"></script>
-<script src="../source-filter.js?v=f02-f05-evidencia"></script>
+<script src="../source-analysis-links.js?v=f91-c03-local"></script>
+<script src="../source-filter.js?v=f91-c03"></script>
 <script src="../biblioteca-capitulos.js?v=20261215-f89-anexo"></script>
-<script src="../fuentes-biblioteca.js?v=20261215-f83-c48"></script>
+<script src="../fuentes-biblioteca.js?v=f91-c03"></script>
 <script src="./data.js?v=20261215-palantir"></script>
 <script src="../passage-reviews.js?v=pasajes-f10"></script>
 <script src="./data-f84-review.js?v=20261214-f84-audit"></script>
@@ -746,7 +748,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./data-f83-review.js?v=20261215-f83-c48"></script>
 <script src="./data-f89-review.js?v=20261215-completo"></script>
 <script src="./data-f90-review.js?v=20261215-completo"></script>
-<script src="./data-f91-review.js?v=20261215-texto"></script>
+<script src="./data-f91-review.js?v=f91-c03"></script>
 <script>
 (function(){
 "use strict";
@@ -1038,7 +1040,26 @@ function drawSources(){
   else if(progress[id])cell.appendChild(dom("small",null,progress[id].batches.at(-1).end+" / "+progress[id].totalUnits+" unidades"));
   tr.appendChild(cell);
   tr.appendChild(dom("td","sources-type",s.type||"—"));tr.appendChild(dom("td","sources-creator",s.creator||"—"));tr.appendChild(dom("td",null,(s.participants||[]).join(", ")||"—"));
-  var ideaCell=dom("td","sources-entities");ideaCell.appendChild(dom("strong",null,ideas.length));if(ideas.length){var details=dom("details","sources-entity-details"),summary=dom("summary",null,"Ver ideas"),ul=dom("ul","sources-entity-list");details.appendChild(summary);ideas.forEach(n=>ul.appendChild(dom("li",null,n.title)));details.appendChild(ul);ideaCell.appendChild(details)}tr.appendChild(ideaCell);
+  var ideaCell=dom("td","sources-entities"),total=dom("strong",null,ideas.length);
+  if(ideas.length){
+   var details=dom("details","sources-entity-details"),summary=dom("summary",null,"Ver ideas"),ul=dom("ul","sources-entity-list");
+   function showIdeas(list){
+    total.textContent=String(list.length);
+    ul.replaceChildren();
+    list.forEach(n=>ul.appendChild(dom("li",null,n.title)));
+   }
+   if(s.catalogChapter){
+    const chapterIdeas=ideas.filter(n=>n.evidence.some(e=>e.sourceId===id&&e.chapter===s.catalogChapter));
+    if(chapterIdeas.length)window.IdeaLabSourceFilters.chapterSwitch(ideaCell,s.catalogChapter,chapterIdeas.length,only=>{
+     showIdeas(only?chapterIdeas:ideas);
+     details.open=true;
+    });
+   }
+   showIdeas(ideas);details.appendChild(summary);details.appendChild(ul);
+  }
+  ideaCell.appendChild(total);
+  if(ideas.length)ideaCell.appendChild(details);
+  tr.appendChild(ideaCell);
   var original=dom("td");if(s.sourceUrl&&/^https:\/\//.test(s.sourceUrl)){var link=dom("a","sources-open-link","Abrir ↗");link.href=s.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";original.appendChild(link)}else original.textContent="—";tr.appendChild(original);tr.appendChild(window.IdeaLabSourceFilters.infographicCell(s.order));tr.appendChild(window.IdeaLabSourceAnalysis.cell(s));body.appendChild(tr)
  });
 }

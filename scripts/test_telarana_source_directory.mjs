@@ -169,8 +169,18 @@ table.mount({engine:withBooks,details:new Elem("details"),body:booksBody,search:
 assert.deepEqual(booksBody.children.map(row=>row.children[0].textContent),["F83","F84","F85","F86","F87","F88","F89","F90","F91"]);
 assert(booksBody.children.every(row=>row.children[3].textContent==="Libro"));
 const f91Analysis=booksBody.children.find(row=>row.children[0].textContent==="F91").children[9];
-assert.equal(f91Analysis.children[0].href,"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view");
-assert(f91Analysis.children[1].textContent.includes("no público por derechos de autor"));
+assert.equal(f91Analysis.children[0].href,"idealab-telarana://lectura/f91/3");
+assert.equal(f91Analysis.children[0].target,undefined,"No abrir otra pestaña vacía al invocar el lector");
+assert.match(f91Analysis.children[0].attrs["aria-label"],/F91 .*capítulo 3/);
+assert.equal(f91Analysis.children[1].children[0].href,"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view");
+assert(f91Analysis.children[1].textContent.includes("lector local del propietario"));
+for(const row of booksBody.children.slice(0,-1)){
+ assert.equal(row.children[9].children.length,1);
+ assert(row.children[9].children[0].textContent.includes("no público por derechos de autor"));
+}
+for(const file of ["index.html","ideas/index.html"]){
+ assert(fs.readFileSync(root+file,"utf8").includes("source-analysis-links.js?v=f91-c03-local"));
+}
 assert.equal(table.rowsFor(withBooks.entries(),"F84","todas","order-asc")[0].id,sapiens.id);
 const bookDisclosure=booksBody.children.find(row=>row.children[0].textContent==="F84").children[1].children[0];
 assert.equal(bookDisclosure.tagName,"details");
