@@ -1,6 +1,7 @@
 // Revisión temática por ID canónico. Cada entrada contiene [tema, criterio].
 // Se edita junto con las fuentes; scripts/test_telarana_themes.mjs valida el inventario real.
 window.IDEA_TELARANA_THEME_REVIEW = {
+  "f08-joseph-fouche": ["historia","contexto_historico"],
   "f07-watergate": ["historia","contexto_historico"],
   "f01-hospital-maranon": ["sociedad","identidad: Hospital mencionado como destino de un traslado en F01."],
   "autor-conde-montecristo": [

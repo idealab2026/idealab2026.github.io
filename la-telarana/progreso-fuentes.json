@@ -18883,8 +18883,8 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 10,
-            "relations": 9,
+            "entities": 20,
+            "relations": 18,
             "biographies": 7,
             "statements": 18,
             "independentChecks": 2,
@@ -19033,6 +19033,23 @@
               "findings": "Comunicaciones intervenidas según los interlocutores, rutinas en prisión, última palabra, compatibilidades y cierre. Se conserva la atribución, se distinguen opiniones y hechos verificables y se excluyen detalles íntimos o de terceros innecesarios. Incluye la despedida."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-21",
+          "priorCounts": {
+            "entidad": 10,
+            "relacion": 9,
+            "idea": 90,
+            "acontecimiento": 2
+          },
+          "nameCases": 8,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 20,
+            "relacion": 18,
+            "idea": 92,
+            "acontecimiento": 2
+          }
         }
       },
       {
