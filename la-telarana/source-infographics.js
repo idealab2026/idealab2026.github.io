@@ -12,6 +12,6 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "10": "/la-telarana/infografias/f10-resumen-de-prada-division-azul-y-posguerra.png",
   "94": "/la-telarana/infografias/f94-obama-ia-confianza-democratica.png",
   "95": "/la-telarana/infografias/f95-resumen-karp-palantir-y-las-compras-de-defensa.png",
-  "96": "/la-telarana/infografias/f96-progreso-ia-poder.png",
+  "96": "/la-telarana/infografias/f96-resumen-thiel-progreso-ia-y-control.png",
   "97": "/la-telarana/infografias/f97-iran-negociacion-prueba.png"
 };
