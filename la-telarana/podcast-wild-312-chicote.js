@@ -262,7 +262,7 @@ window.IDEA_TELARANA_SOURCE07_PODCAST = {
       "name": "The Wild Project #312 · entrevista a Javi Chicote",
       "kind": "Publicación",
       "subtitle": "23 de enero de 2025 · 5 horas y 14 minutos",
-      "note": "Entrevista publicada por The Wild Project el 23 de enero de 2025, presentada por Jordi Wild y con Javier Chicote como invitado. Existe una transcripción automática íntegra consultable externamente, con marcas temporales, pero el texto literal completo aún no se ha incorporado al Drive de IDEA LAB. Las notas del grafo son paráfrasis y referencias a capítulos; no se inventan declaraciones exactas.",
+      "note": "Jordi Wild entrevista a Javier Chicote en The Wild Project el 23 de enero de 2025. La revisión utiliza los 8.451 segmentos con marcas de tiempo de la copia institucional. Las fichas distinguen las declaraciones del periodista de los datos de contraste. El audio sigue pendiente de cotejo.",
       "photo": "",
       "source": "https://www.youtube.com/watch?v=oGIlCmHsc4g",
       "topic3d": "historia",
@@ -274,7 +274,7 @@ window.IDEA_TELARANA_SOURCE07_PODCAST = {
           "timeSec": 0,
           "source": "https://www.youtube.com/watch?v=oGIlCmHsc4g",
           "status": "hecho_editorial",
-          "text": "Entrevista publicada por The Wild Project el 23 de enero de 2025, presentada por Jordi Wild y con Javier Chicote como invitado. Existe una transcripción automática íntegra consultable externamente, con marcas temporales, pero el texto literal completo aún no se ha incorporado al Drive de IDEA LAB. Las notas del grafo son paráfrasis y referencias a capítulos; no se inventan declaraciones exactas."
+          "text": "Jordi Wild entrevista a Javier Chicote en The Wild Project el 23 de enero de 2025. La revisión utiliza los 8.451 segmentos con marcas de tiempo de la copia institucional. Las fichas distinguen las declaraciones del periodista de los datos de contraste. El audio sigue pendiente de cotejo."
         }
       ]
     },

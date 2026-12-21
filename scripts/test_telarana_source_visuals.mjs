@@ -184,6 +184,10 @@ for(const [code,modules] of Object.entries(newModules)){
   assert.deepEqual(map.passageAudit,{linked:linked.size,documentary:total-linked.size},id);
   assert(!map.entries.some(e=>["temporal","pendiente"].includes(e.mode)),id);
   const keys=new Set();
+  for(const [key,note] of Object.entries(additions[code].documentNotes||{})){
+   const entry=map.entries.find(e=>e.id===key);
+   assert(entry?.documentNote===note&&entry.url&&!entry.locatorTime&&!entry.range,key+" documento independiente");
+  }
   for(const e of map.entries){
    const key=e.id+"#"+(e.reference||1);
    assert(!keys.has(key),id+" referencia repetida "+key);

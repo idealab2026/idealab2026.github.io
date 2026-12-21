@@ -103,7 +103,7 @@ async function readEvidenceJSON(url){
 }
 async function renderPublishedEvidence(transcript){
  const embedded=document.getElementById("private-published-analysis");
- const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-f06`);
+ const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-f07`);
  const expected=map.counts;
  const categories=["entidad","relacion","idea","acontecimiento"];
  const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
@@ -489,6 +489,7 @@ function inventoryCard(item,reference){
   summary.append(node("small","inventory-provenance",parts.join(" · ")));
  }
  if((reference||item.support)&&item.observation)summary.append(node("span","inventory-observation",item.observation));
+ if(item.documentNote)summary.append(node("span","inventory-observation",item.documentNote));
  for(const edge of item.conceptLinks||[]){
   summary.append(node("span","inventory-observation","Vínculo conceptual · "+edge.from+" → "+edge.to));
  }
