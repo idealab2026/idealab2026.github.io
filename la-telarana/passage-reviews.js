@@ -7969,6 +7969,1208 @@ const reviews = {
         "occurrences": 1
       }
     ]
+  },
+  "08": {
+    "metadata": {
+      "id": "vaquero-67-villarejo-2025-10",
+      "title": "VILLAREJO DESTAPA TODA la VERDAD sobre MADURO, ZAPATERO e IGLESIAS | Comisario Villarejo #67",
+      "url": "https://www.youtube.com/watch?v=i4aTDf0yBac",
+      "publishedAt": ""
+    },
+    "nodes": [
+      {
+        "id": "on-donald-trump",
+        "name": "Donald Trump",
+        "kind": "Persona",
+        "subtitle": "Persona · F08",
+        "note": "Trump aparece en el comentario sobre un indulto y, después, en una opinión del invitado sobre su personalidad.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-pedro-sanchez",
+        "name": "Pedro Sánchez",
+        "kind": "Persona",
+        "subtitle": "Persona · F08",
+        "note": "El invitado se refiere a Sánchez en su valoración de la política española.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-felipe-gonzalez",
+        "name": "Felipe González",
+        "kind": "Persona",
+        "subtitle": "Persona · F08",
+        "note": "El invitado recuerda conversaciones con González sobre la organización de la Policía.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "vf150-alberto-saiz",
+        "name": "Alberto Saiz",
+        "kind": "Persona",
+        "subtitle": "Persona · F08",
+        "note": "El apellido de Saiz figura con tilde en el subtítulo. La referencia a su cargo permite resolver la variante.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-florentino",
+        "name": "Florentino Pérez",
+        "kind": "Persona",
+        "subtitle": "Persona · F08",
+        "note": "El invitado menciona una denuncia que atribuye a Pérez. El pasaje por sí solo no acredita los hechos denunciados.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-carrillo",
+        "name": "Santiago Carrillo",
+        "kind": "Persona",
+        "subtitle": "Persona · F08",
+        "note": "Villarejo dice que comió con Carrillo y recuerda un apoyo recibido durante una huelga.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "cv26-curiel",
+        "name": "Enrique Curiel",
+        "kind": "Persona",
+        "subtitle": "Persona · F08",
+        "note": "El invitado identifica a Curiel como interlocutor de confianza en sus contactos políticos.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f50-napoleon",
+        "name": "Napoleón Bonaparte",
+        "kind": "Persona",
+        "subtitle": "Persona · F08",
+        "note": "El invitado menciona a Napoleón al recordar el recorrido de Fouché durante los cambios de régimen en Francia.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "libro-conde-montecristo-revolucion-francesa",
+        "name": "Revolución francesa",
+        "kind": "Acontecimiento",
+        "subtitle": "Acontecimiento · F08",
+        "note": "La Revolución francesa aparece como referencia histórica en una analogía sobre el servicio a gobiernos distintos.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f08-joseph-fouche",
+        "name": "Joseph Fouché",
+        "kind": "Persona",
+        "subtitle": "Persona · F08",
+        "note": "El subtítulo deforma el apellido. El cargo policial, la referencia a Francia y la mención de Napoleón permiten identificar al ministro con la ficha de la Asamblea Nacional francesa.",
+        "claimStatus": "identificacion_contextual",
+        "referenceOnly": true,
+        "source": "https://www2.assemblee-nationale.fr/sycomore/fiche/10237"
+      }
+    ],
+    "edges": [
+      {
+        "id": "f08-rev-trump",
+        "a": "f08-episode",
+        "b": "on-donald-trump",
+        "type": "Mención en el episodio",
+        "note": "Trump aparece en el comentario sobre un indulto y, después, en una opinión del invitado sobre su personalidad.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f08-rev-sanchez",
+        "a": "f08-episode",
+        "b": "on-pedro-sanchez",
+        "type": "Mención en el episodio",
+        "note": "El invitado se refiere a Sánchez en su valoración de la política española.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f08-rev-saiz",
+        "a": "f08-episode",
+        "b": "vf150-alberto-saiz",
+        "type": "Mención en el episodio",
+        "note": "El apellido de Saiz figura con tilde en el subtítulo. La referencia a su cargo permite resolver la variante.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f08-rev-perez",
+        "a": "f08-episode",
+        "b": "cv26-florentino",
+        "type": "Mención en el episodio",
+        "note": "El invitado menciona una denuncia que atribuye a Pérez. El pasaje por sí solo no acredita los hechos denunciados.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f08-rev-gonzalez",
+        "a": "f08-villarejo",
+        "b": "on-felipe-gonzalez",
+        "type": "Cena relatada por el entrevistado",
+        "note": "Villarejo rememora una conversación sobre la Policía al comienzo de la etapa socialista.",
+        "confidence": "documentado",
+        "claimStatus": "testimonio"
+      },
+      {
+        "id": "f08-rev-carrillo",
+        "a": "f08-villarejo",
+        "b": "cv26-carrillo",
+        "type": "Encuentro recordado por el invitado",
+        "note": "Villarejo relata un encuentro con Carrillo y lo sitúa en el contexto de su actividad sindical.",
+        "confidence": "documentado",
+        "claimStatus": "testimonio"
+      },
+      {
+        "id": "f08-rev-curiel",
+        "a": "f08-villarejo",
+        "b": "cv26-curiel",
+        "type": "Interlocución descrita por el invitado",
+        "note": "El entrevistado presenta a Curiel como una vía de contacto en el entorno de Carrillo.",
+        "confidence": "documentado",
+        "claimStatus": "testimonio"
+      },
+      {
+        "id": "f08-rev-napoleon",
+        "a": "f08-joseph-fouche",
+        "b": "f50-napoleon",
+        "type": "Ejemplo sobre continuidad política",
+        "note": "La entrevista utiliza la carrera de Fouché como ejemplo de adaptación al poder de Bonaparte. La biografía parlamentaria aporta el contexto histórico.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f08-rev-revolucion",
+        "a": "f08-joseph-fouche",
+        "b": "libro-conde-montecristo-revolucion-francesa",
+        "type": "Periodo citado en la comparación",
+        "note": "El ejemplo comienza con la Revolución francesa y se prolonga hasta la etapa napoleónica. El pasaje resume una trayectoria.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "on-donald-trump": [
+        {
+          "range": [
+            754,
+            755
+          ],
+          "time": "00:31:42",
+          "spans": [
+            {
+              "index": 754,
+              "start": 21,
+              "end": 33
+            }
+          ],
+          "observation": "Trump aparece en el comentario sobre un indulto y, después, en una opinión del invitado sobre su personalidad."
+        },
+        {
+          "range": [
+            762,
+            764
+          ],
+          "time": "00:32:00",
+          "spans": [
+            {
+              "index": 762,
+              "start": 29,
+              "end": 35
+            },
+            {
+              "index": 763,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "Trump aparece en el comentario sobre un indulto y, después, en una opinión del invitado sobre su personalidad."
+        }
+      ],
+      "on-pedro-sanchez": [
+        {
+          "range": [
+            201,
+            202
+          ],
+          "time": "00:08:17",
+          "spans": [
+            {
+              "index": 201,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "La mención se refiere al equipo de una campaña electoral."
+        },
+        {
+          "range": [
+            479,
+            480
+          ],
+          "time": "00:19:59",
+          "spans": [
+            {
+              "index": 479,
+              "start": 6,
+              "end": 19
+            }
+          ],
+          "observation": "El invitado se refiere a Sánchez en su valoración de la política española."
+        },
+        {
+          "range": [
+            902,
+            903
+          ],
+          "time": "00:37:27",
+          "spans": [
+            {
+              "index": 902,
+              "start": 10,
+              "end": 23
+            }
+          ],
+          "observation": "El invitado se refiere a Sánchez en su valoración de la política española."
+        },
+        {
+          "range": [
+            924,
+            925
+          ],
+          "time": "00:38:34",
+          "spans": [
+            {
+              "index": 924,
+              "start": 21,
+              "end": 34
+            }
+          ],
+          "observation": "El invitado se refiere a Sánchez en su valoración de la política española."
+        },
+        {
+          "range": [
+            928,
+            929
+          ],
+          "time": "00:38:43",
+          "spans": [
+            {
+              "index": 928,
+              "start": 13,
+              "end": 26
+            }
+          ],
+          "observation": "Villarejo afirma que Sánchez lo nombró en una intervención. Se conserva la atribución."
+        }
+      ],
+      "on-felipe-gonzalez": [
+        {
+          "range": [
+            1421,
+            1422
+          ],
+          "time": "00:58:23",
+          "spans": [
+            {
+              "index": 1421,
+              "start": 4,
+              "end": 19
+            }
+          ],
+          "observation": "El invitado recuerda conversaciones con González sobre la organización de la Policía."
+        },
+        {
+          "range": [
+            1523,
+            1524
+          ],
+          "time": "01:02:23",
+          "spans": [
+            {
+              "index": 1523,
+              "start": 3,
+              "end": 18
+            }
+          ],
+          "observation": "El invitado recuerda conversaciones con González sobre la organización de la Policía."
+        },
+        {
+          "range": [
+            1610,
+            1611
+          ],
+          "time": "01:06:05",
+          "spans": [
+            {
+              "index": 1610,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "El invitado recuerda conversaciones con González sobre la organización de la Policía."
+        }
+      ],
+      "vf150-alberto-saiz": [
+        {
+          "range": [
+            1283,
+            1284
+          ],
+          "time": "00:52:48",
+          "spans": [
+            {
+              "index": 1283,
+              "start": 15,
+              "end": 27
+            }
+          ],
+          "observation": "El apellido de Saiz figura con tilde en el subtítulo. La referencia a su cargo permite resolver la variante."
+        }
+      ],
+      "f08-iglesias": [
+        {
+          "range": [
+            65,
+            66
+          ],
+          "time": "00:02:30",
+          "spans": [
+            {
+              "index": 65,
+              "start": 13,
+              "end": 27
+            }
+          ],
+          "observation": "La forma breve remite a la persona identificada en la ficha como Pablo Iglesias Turrión."
+        },
+        {
+          "range": [
+            176,
+            177
+          ],
+          "time": "00:07:13",
+          "spans": [
+            {
+              "index": 176,
+              "start": 9,
+              "end": 23
+            }
+          ],
+          "observation": "La forma breve remite a la persona identificada en la ficha como Pablo Iglesias Turrión."
+        },
+        {
+          "range": [
+            251,
+            252
+          ],
+          "time": "00:10:31",
+          "spans": [
+            {
+              "index": 251,
+              "start": 23,
+              "end": 37
+            }
+          ],
+          "observation": "La forma breve remite a la persona identificada en la ficha como Pablo Iglesias Turrión."
+        },
+        {
+          "range": [
+            463,
+            464
+          ],
+          "time": "00:19:16",
+          "spans": [
+            {
+              "index": 463,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "La alusión distingue lo que Villarejo afirma conocer de primera mano de sus conjeturas sobre la campaña."
+        },
+        {
+          "range": [
+            1248,
+            1249
+          ],
+          "time": "00:51:16",
+          "spans": [
+            {
+              "index": 1248,
+              "start": 9,
+              "end": 23
+            }
+          ],
+          "observation": "El invitado vuelve a mencionar a Iglesias al hablar del informe PISA."
+        },
+        {
+          "range": [
+            176,
+            182
+          ],
+          "time": "00:07:13",
+          "spans": [
+            {
+              "index": 176,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 177,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 180,
+              "start": 0,
+              "end": 26
+            }
+          ],
+          "observation": "Se discute el sentido de una respuesta en una entrevista previa. La identidad completa figura en la ficha promocional."
+        }
+      ],
+      "cv26-florentino": [
+        {
+          "range": [
+            2071,
+            2072
+          ],
+          "time": "01:24:35",
+          "spans": [
+            {
+              "index": 2071,
+              "start": 13,
+              "end": 29
+            }
+          ],
+          "observation": "El invitado menciona una denuncia que atribuye a Pérez. El pasaje por sí solo no acredita los hechos denunciados."
+        }
+      ],
+      "cv26-carrillo": [
+        {
+          "range": [
+            1317,
+            1318
+          ],
+          "time": "00:54:10",
+          "spans": [
+            {
+              "index": 1317,
+              "start": 20,
+              "end": 37
+            }
+          ],
+          "observation": "Villarejo dice que comió con Carrillo y recuerda un apoyo recibido durante una huelga."
+        }
+      ],
+      "cv26-curiel": [
+        {
+          "range": [
+            1358,
+            1359
+          ],
+          "time": "00:55:48",
+          "spans": [
+            {
+              "index": 1358,
+              "start": 4,
+              "end": 18
+            }
+          ],
+          "observation": "El invitado identifica a Curiel como interlocutor de confianza en sus contactos políticos."
+        }
+      ],
+      "f08-rev-trump": [
+        {
+          "range": [
+            754,
+            755
+          ],
+          "time": "00:31:42",
+          "spans": [
+            {
+              "index": 754,
+              "start": 21,
+              "end": 33
+            }
+          ],
+          "observation": "Trump aparece en el comentario sobre un indulto y, después, en una opinión del invitado sobre su personalidad."
+        },
+        {
+          "range": [
+            762,
+            764
+          ],
+          "time": "00:32:00",
+          "spans": [
+            {
+              "index": 762,
+              "start": 29,
+              "end": 35
+            },
+            {
+              "index": 763,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "Trump aparece en el comentario sobre un indulto y, después, en una opinión del invitado sobre su personalidad."
+        }
+      ],
+      "f08-rev-sanchez": [
+        {
+          "range": [
+            201,
+            202
+          ],
+          "time": "00:08:17",
+          "spans": [
+            {
+              "index": 201,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "La mención se refiere al equipo de una campaña electoral."
+        },
+        {
+          "range": [
+            479,
+            480
+          ],
+          "time": "00:19:59",
+          "spans": [
+            {
+              "index": 479,
+              "start": 6,
+              "end": 19
+            }
+          ],
+          "observation": "El invitado se refiere a Sánchez en su valoración de la política española."
+        },
+        {
+          "range": [
+            902,
+            903
+          ],
+          "time": "00:37:27",
+          "spans": [
+            {
+              "index": 902,
+              "start": 10,
+              "end": 23
+            }
+          ],
+          "observation": "El invitado se refiere a Sánchez en su valoración de la política española."
+        },
+        {
+          "range": [
+            924,
+            925
+          ],
+          "time": "00:38:34",
+          "spans": [
+            {
+              "index": 924,
+              "start": 21,
+              "end": 34
+            }
+          ],
+          "observation": "El invitado se refiere a Sánchez en su valoración de la política española."
+        },
+        {
+          "range": [
+            928,
+            929
+          ],
+          "time": "00:38:43",
+          "spans": [
+            {
+              "index": 928,
+              "start": 13,
+              "end": 26
+            }
+          ],
+          "observation": "Villarejo afirma que Sánchez lo nombró en una intervención. Se conserva la atribución."
+        }
+      ],
+      "f08-rev-saiz": [
+        {
+          "range": [
+            1283,
+            1284
+          ],
+          "time": "00:52:48",
+          "spans": [
+            {
+              "index": 1283,
+              "start": 15,
+              "end": 27
+            }
+          ],
+          "observation": "El apellido de Saiz figura con tilde en el subtítulo. La referencia a su cargo permite resolver la variante."
+        }
+      ],
+      "f08-rev-perez": [
+        {
+          "range": [
+            2071,
+            2072
+          ],
+          "time": "01:24:35",
+          "spans": [
+            {
+              "index": 2071,
+              "start": 13,
+              "end": 29
+            }
+          ],
+          "observation": "El invitado menciona una denuncia que atribuye a Pérez. El pasaje por sí solo no acredita los hechos denunciados."
+        }
+      ],
+      "f08-rev-gonzalez": [
+        {
+          "range": [
+            1419,
+            1426
+          ],
+          "time": "00:58:14",
+          "spans": [
+            {
+              "index": 1419,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1420,
+              "start": 33,
+              "end": 37
+            },
+            {
+              "index": 1421,
+              "start": 4,
+              "end": 19
+            }
+          ],
+          "observation": "La identidad del interlocutor y la ocasión proceden del propio relato del invitado."
+        }
+      ],
+      "f08-rev-carrillo": [
+        {
+          "range": [
+            1316,
+            1322
+          ],
+          "time": "00:54:06",
+          "spans": [
+            {
+              "index": 1317,
+              "start": 9,
+              "end": 37
+            },
+            {
+              "index": 1320,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1321,
+              "start": 3,
+              "end": 20
+            }
+          ],
+          "observation": "El invitado dice haber tenido un encuentro personal y evoca el apoyo recibido durante una huelga."
+        }
+      ],
+      "f08-rev-curiel": [
+        {
+          "range": [
+            1355,
+            1362
+          ],
+          "time": "00:55:39",
+          "spans": [
+            {
+              "index": 1357,
+              "start": 5,
+              "end": 17
+            },
+            {
+              "index": 1358,
+              "start": 4,
+              "end": 18
+            },
+            {
+              "index": 1361,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El entrevistado identifica a Curiel como intermediario. El pasaje distingue el interlocutor habitual de la persona de la que se está hablando."
+        }
+      ],
+      "f08-edge-iglesias": [
+        {
+          "range": [
+            176,
+            182
+          ],
+          "time": "00:07:13",
+          "spans": [
+            {
+              "index": 176,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 177,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 180,
+              "start": 0,
+              "end": 26
+            }
+          ],
+          "observation": "Se discute el sentido de una respuesta en una entrevista previa. La identidad completa figura en la ficha promocional."
+        }
+      ],
+      "f08-maduro": [
+        {
+          "range": [
+            14,
+            15
+          ],
+          "time": "00:00:35",
+          "spans": [
+            {
+              "index": 14,
+              "start": 27,
+              "end": 33
+            }
+          ],
+          "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        }
+      ],
+      "f08-edge-maduro": [
+        {
+          "range": [
+            14,
+            15
+          ],
+          "time": "00:00:35",
+          "spans": [
+            {
+              "index": 14,
+              "start": 27,
+              "end": 33
+            }
+          ],
+          "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        }
+      ],
+      "f08-zapatero": [
+        {
+          "range": [
+            15,
+            16
+          ],
+          "time": "00:00:37",
+          "spans": [
+            {
+              "index": 15,
+              "start": 15,
+              "end": 23
+            }
+          ],
+          "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        }
+      ],
+      "f08-edge-zapatero": [
+        {
+          "range": [
+            15,
+            16
+          ],
+          "time": "00:00:37",
+          "spans": [
+            {
+              "index": 15,
+              "start": 15,
+              "end": 23
+            }
+          ],
+          "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        }
+      ],
+      "f08-podemos": [
+        {
+          "range": [
+            400,
+            401
+          ],
+          "time": "00:16:13",
+          "spans": [
+            {
+              "index": 400,
+              "start": 10,
+              "end": 17
+            }
+          ],
+          "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        }
+      ],
+      "f08-edge-podemos": [
+        {
+          "range": [
+            400,
+            401
+          ],
+          "time": "00:16:13",
+          "spans": [
+            {
+              "index": 400,
+              "start": 10,
+              "end": 17
+            }
+          ],
+          "observation": "Además de la referencia promocional, el nombre se pronuncia en la conversación. Esta mención por sí sola no prueba una relación con las demás personas citadas."
+        }
+      ],
+      "f50-napoleon": [
+        {
+          "range": [
+            608,
+            609
+          ],
+          "time": "00:25:24",
+          "spans": [
+            {
+              "index": 608,
+              "start": 28,
+              "end": 36
+            }
+          ],
+          "observation": "El nombre se refiere a Napoleón en la comparación sobre el ministro francés."
+        }
+      ],
+      "libro-conde-montecristo-revolucion-francesa": [
+        {
+          "range": [
+            608,
+            609
+          ],
+          "time": "00:25:24",
+          "spans": [
+            {
+              "index": 608,
+              "start": 3,
+              "end": 22
+            }
+          ],
+          "observation": "Se nombra el periodo histórico sin fechar un episodio concreto."
+        }
+      ],
+      "f08-joseph-fouche": [
+        {
+          "range": [
+            605,
+            610
+          ],
+          "time": "00:25:17",
+          "spans": [
+            {
+              "index": 605,
+              "start": 32,
+              "end": 37
+            },
+            {
+              "index": 606,
+              "start": 24,
+              "end": 32
+            },
+            {
+              "index": 607,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 608,
+              "start": 3,
+              "end": 22
+            },
+            {
+              "index": 608,
+              "start": 28,
+              "end": 36
+            }
+          ],
+          "observation": "La grafía del subtítulo se resuelve mediante el cargo y el contexto histórico. La ficha de la Asamblea Nacional francesa aporta el nombre completo.",
+          "documentEvidence": {
+            "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/10237",
+            "label": "Asamblea Nacional francesa · Joseph Fouché"
+          }
+        }
+      ],
+      "f08-rev-napoleon": [
+        {
+          "range": [
+            605,
+            610
+          ],
+          "time": "00:25:17",
+          "spans": [
+            {
+              "index": 605,
+              "start": 32,
+              "end": 37
+            },
+            {
+              "index": 606,
+              "start": 24,
+              "end": 32
+            },
+            {
+              "index": 607,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 608,
+              "start": 3,
+              "end": 22
+            },
+            {
+              "index": 608,
+              "start": 28,
+              "end": 36
+            }
+          ],
+          "observation": "La grafía del subtítulo se resuelve mediante el cargo y el contexto histórico. La ficha de la Asamblea Nacional francesa aporta el nombre completo.",
+          "documentEvidence": {
+            "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/10237",
+            "label": "Asamblea Nacional francesa · Joseph Fouché"
+          }
+        }
+      ],
+      "f08-rev-revolucion": [
+        {
+          "range": [
+            605,
+            610
+          ],
+          "time": "00:25:17",
+          "spans": [
+            {
+              "index": 605,
+              "start": 32,
+              "end": 37
+            },
+            {
+              "index": 606,
+              "start": 24,
+              "end": 32
+            },
+            {
+              "index": 607,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 608,
+              "start": 3,
+              "end": 22
+            },
+            {
+              "index": 608,
+              "start": 28,
+              "end": 36
+            }
+          ],
+          "observation": "La grafía del subtítulo se resuelve mediante el cargo y el contexto histórico. La ficha de la Asamblea Nacional francesa aporta el nombre completo.",
+          "documentEvidence": {
+            "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/10237",
+            "label": "Asamblea Nacional francesa · Joseph Fouché"
+          }
+        }
+      ]
+    },
+    "ideas": [
+      {
+        "id": "idea-f08-rev-interlocucion",
+        "title": "Un testigo puede alternar contacto directo e intermediación",
+        "statement": "El invitado recuerda una reunión personal y también identifica la vía que utilizaba para mantener el contacto. La procedencia de cada mensaje se debe establecer por separado.",
+        "kind": "concepto",
+        "domain": "Procedencia de testimonios",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F08",
+          "title": "VILLAREJO DESTAPA TODA la VERDAD sobre MADURO, ZAPATERO e IGLESIAS | Comisario Villarejo #67",
+          "location": "00:55:39–00:55:53",
+          "exactQuote": false
+        },
+        "inquiry": "¿Qué parte de la información atribuye el testigo a una conversación personal y cuál recibió por otra vía?",
+        "evidence": [
+          {
+            "sourceId": "F08",
+            "anchor": "00:54:06–00:54:21",
+            "segmentRange": [
+              1316,
+              1322
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El invitado dice haber tenido un encuentro personal y evoca el apoyo recibido durante una huelga."
+          },
+          {
+            "sourceId": "F08",
+            "anchor": "00:55:39–00:55:53",
+            "segmentRange": [
+              1355,
+              1362
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El entrevistado identifica a Curiel como intermediario. El pasaje distingue el interlocutor habitual de la persona de la que se está hablando."
+          }
+        ]
+      },
+      {
+        "id": "idea-f08-rev-permanencia",
+        "title": "Permanecer tras un cambio de gobierno admite distintas explicaciones",
+        "statement": "El invitado atribuye su continuidad al valor de sus capacidades. El ejemplo de Fouché plantea otra cuestión, la de cuánto depende esa continuidad del conocimiento acumulado o de la adaptación política.",
+        "kind": "concepto",
+        "domain": "Continuidad institucional",
+        "status": "marco_analitico",
+        "origin": "desglose_editorial",
+        "source": {
+          "sourceId": "F08",
+          "title": "VILLAREJO DESTAPA TODA la VERDAD sobre MADURO, ZAPATERO e IGLESIAS | Comisario Villarejo #67",
+          "location": "00:25:17–00:25:50",
+          "exactQuote": false
+        },
+        "inquiry": "¿Qué funciones se mantuvieron y qué motivos alegó cada gobierno para conservarlas?",
+        "evidence": [
+          {
+            "sourceId": "F08",
+            "anchor": "00:25:17–00:25:50",
+            "segmentRange": [
+              605,
+              619
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El entrevistado pasa del ejemplo histórico a su propia experiencia. Explica la continuidad desde su perspectiva personal."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "r-f08-rev-interlocucion",
+        "from": "idea-f08-rev-interlocucion",
+        "to": "idea-0128",
+        "kind": "complementa",
+        "note": "Identificar a la persona que hizo de intermediaria permite delimitar el conocimiento directo del testigo.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F08",
+            "anchor": "00:55:39–00:55:53",
+            "segmentRange": [
+              1355,
+              1362
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El entrevistado identifica a Curiel como intermediario. El pasaje distingue el interlocutor habitual de la persona de la que se está hablando."
+          }
+        ]
+      },
+      {
+        "id": "r-f08-rev-permanencia",
+        "from": "idea-f08-rev-permanencia",
+        "to": "idea-0086",
+        "kind": "complementa",
+        "note": "La permanencia de un profesional a través de cambios políticos abre la pregunta por la misión a la que sirve.",
+        "strength": "conceptual",
+        "evidence": [
+          {
+            "sourceId": "F08",
+            "anchor": "00:25:17–00:25:50",
+            "segmentRange": [
+              605,
+              619
+            ],
+            "role": "interpretacion_editorial",
+            "verifiedFromCanonical": true,
+            "readAt": "2026-12-21",
+            "description": "El entrevistado pasa del ejemplo histórico a su propia experiencia. Explica la continuidad desde su perspectiva personal."
+          }
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "name": "Donald Trump",
+        "id": "on-donald-trump",
+        "disposition": "alta en la fuente",
+        "occurrences": 2
+      },
+      {
+        "name": "Pedro Sánchez",
+        "id": "on-pedro-sanchez",
+        "disposition": "alta en la fuente",
+        "occurrences": 5
+      },
+      {
+        "name": "Felipe González",
+        "id": "on-felipe-gonzalez",
+        "disposition": "alta en la fuente",
+        "occurrences": 3
+      },
+      {
+        "name": "Alberto Saiz",
+        "id": "vf150-alberto-saiz",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Pablo Iglesias",
+        "id": "f08-iglesias",
+        "disposition": "variante",
+        "occurrences": 5
+      },
+      {
+        "name": "Florentino Pérez",
+        "id": "cv26-florentino",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Santiago Carrillo",
+        "id": "cv26-carrillo",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      },
+      {
+        "name": "Enrique Curiel",
+        "id": "cv26-curiel",
+        "disposition": "alta en la fuente",
+        "occurrences": 1
+      }
+    ]
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
