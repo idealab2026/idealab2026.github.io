@@ -17978,6 +17978,3135 @@ const reviews = {
           ],
           "observation": "La ficha asocia esta persona a la pieza de mascarillas y la clasifica como condenada. El fallo enlazado permite precisar el alcance para cada persona."
         }
+      ],
+      "f05-portal": [
+        {
+          "range": [
+            9,
+            14
+          ],
+          "time": "Línea 10",
+          "spans": [
+            {
+              "index": 9,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 10,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 11,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 12,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 13,
+              "start": 0,
+              "end": 45
+            }
+          ],
+          "observation": "El encabezado y la descripción identifican el portal y el criterio de selección de las fichas.",
+          "support": "literal"
+        }
+      ],
+      "f05-audit": [
+        {
+          "range": [
+            29,
+            31
+          ],
+          "time": "Línea 30",
+          "spans": [
+            {
+              "index": 30,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 30,
+              "start": 28,
+              "end": 53
+            }
+          ],
+          "observation": "El aviso del editor exige distinguir las causas abiertas de las que tienen sentencia firme. La atribución individual requiere consultar cada resolución.",
+          "support": "literal"
+        },
+        {
+          "range": [
+            23,
+            29
+          ],
+          "time": "Línea 24",
+          "spans": [
+            {
+              "index": 24,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 26,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 28,
+              "start": 0,
+              "end": 24
+            }
+          ],
+          "observation": "El propio recuento separa tres situaciones procesales. La lista reúne categorías distintas.",
+          "support": "literal"
+        }
+      ],
+      "f05-edge-audit": [
+        {
+          "range": [
+            29,
+            31
+          ],
+          "time": "Línea 30",
+          "spans": [
+            {
+              "index": 30,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 30,
+              "start": 28,
+              "end": 53
+            }
+          ],
+          "observation": "El aviso del editor exige distinguir las causas abiertas de las que tienen sentencia firme. La atribución individual requiere consultar cada resolución.",
+          "support": "literal"
+        },
+        {
+          "range": [
+            23,
+            29
+          ],
+          "time": "Línea 24",
+          "spans": [
+            {
+              "index": 24,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 26,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 28,
+              "start": 0,
+              "end": 24
+            }
+          ],
+          "observation": "El propio recuento separa tres situaciones procesales. La lista reúne categorías distintas.",
+          "support": "literal"
+        }
+      ],
+      "f05-auditoria-inventario-historico-2026": [
+        {
+          "range": [
+            15,
+            23
+          ],
+          "time": "Línea 16",
+          "spans": [
+            {
+              "index": 17,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 18,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 19,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "index": 20,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 21,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 22,
+              "start": 0,
+              "end": 32
+            }
+          ],
+          "observation": "La portada combina un recuento de personas y una suma de máximos. La conciliación con versiones anteriores requiere el índice de cada fecha.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            141,
+            149
+          ],
+          "time": "Línea 142",
+          "spans": [
+            {
+              "index": 144,
+              "start": 103,
+              "end": 114
+            },
+            {
+              "index": 148,
+              "start": 177,
+              "end": 189
+            },
+            {
+              "index": 144,
+              "start": 6,
+              "end": 21
+            },
+            {
+              "index": 148,
+              "start": 195,
+              "end": 216
+            }
+          ],
+          "observation": "En el mismo bloque aparecen dos bases distintas, 97 y 131 personas. El texto explica la operación, pero deja sin justificar el cambio de denominador.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            208,
+            214
+          ],
+          "time": "Línea 209",
+          "spans": [
+            {
+              "index": 211,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 212,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 213,
+              "start": 62,
+              "end": 111
+            }
+          ],
+          "observation": "El directorio define las unidades del recuento. El contraste con el índice histórico y la comprobación de duplicados pertenecen a la auditoría.",
+          "support": "mixta"
+        }
+      ],
+      "f05-audit7-inventario": [
+        {
+          "range": [
+            15,
+            23
+          ],
+          "time": "Línea 16",
+          "spans": [
+            {
+              "index": 17,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 18,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 19,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "index": 20,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 21,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 22,
+              "start": 0,
+              "end": 32
+            }
+          ],
+          "observation": "La portada combina un recuento de personas y una suma de máximos. La conciliación con versiones anteriores requiere el índice de cada fecha.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            141,
+            149
+          ],
+          "time": "Línea 142",
+          "spans": [
+            {
+              "index": 144,
+              "start": 103,
+              "end": 114
+            },
+            {
+              "index": 148,
+              "start": 177,
+              "end": 189
+            },
+            {
+              "index": 144,
+              "start": 6,
+              "end": 21
+            },
+            {
+              "index": 148,
+              "start": 195,
+              "end": 216
+            }
+          ],
+          "observation": "En el mismo bloque aparecen dos bases distintas, 97 y 131 personas. El texto explica la operación, pero deja sin justificar el cambio de denominador.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            208,
+            214
+          ],
+          "time": "Línea 209",
+          "spans": [
+            {
+              "index": 211,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 212,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 213,
+              "start": 62,
+              "end": 111
+            }
+          ],
+          "observation": "El directorio define las unidades del recuento. El contraste con el índice histórico y la comprobación de duplicados pertenecen a la auditoría.",
+          "support": "mixta"
+        }
+      ],
+      "f05-auditoria-baremo-penal-2026": [
+        {
+          "range": [
+            141,
+            149
+          ],
+          "time": "Línea 142",
+          "spans": [
+            {
+              "index": 144,
+              "start": 103,
+              "end": 114
+            },
+            {
+              "index": 148,
+              "start": 177,
+              "end": 189
+            },
+            {
+              "index": 144,
+              "start": 6,
+              "end": 21
+            },
+            {
+              "index": 148,
+              "start": 195,
+              "end": 216
+            }
+          ],
+          "observation": "En el mismo bloque aparecen dos bases distintas, 97 y 131 personas. El texto explica la operación, pero deja sin justificar el cambio de denominador.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            149,
+            152
+          ],
+          "time": "Línea 150",
+          "spans": [
+            {
+              "index": 149,
+              "start": 4,
+              "end": 27
+            },
+            {
+              "index": 150,
+              "start": 23,
+              "end": 35
+            },
+            {
+              "index": 151,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "La primera fila permite ver cómo asigna el editor un máximo a un delito. Su comprobación jurídica requiere el texto legal citado por la auditoría.",
+          "support": "mixta"
+        }
+      ],
+      "f05-causa-fiscal": [
+        {
+          "range": [
+            39,
+            40
+          ],
+          "time": "Línea 40",
+          "spans": [
+            {
+              "index": 39,
+              "start": 5,
+              "end": 35
+            },
+            {
+              "index": 39,
+              "start": 116,
+              "end": 135
+            },
+            {
+              "index": 39,
+              "start": 476,
+              "end": 510
+            }
+          ],
+          "observation": "La primera ficha identifica al afectado, el tribunal y la resolución. La numeración de la causa y de la sentencia procede de la documentación de contraste.",
+          "support": "mixta"
+        }
+      ],
+      "f05-sts-1000-2025": [
+        {
+          "range": [
+            39,
+            40
+          ],
+          "time": "Línea 40",
+          "spans": [
+            {
+              "index": 39,
+              "start": 5,
+              "end": 35
+            },
+            {
+              "index": 39,
+              "start": 116,
+              "end": 135
+            },
+            {
+              "index": 39,
+              "start": 476,
+              "end": 510
+            }
+          ],
+          "observation": "La primera ficha identifica al afectado, el tribunal y la resolución. La numeración de la causa y de la sentencia procede de la documentación de contraste.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            307,
+            308
+          ],
+          "time": "Línea 308",
+          "spans": [
+            {
+              "index": 307,
+              "start": 6,
+              "end": 25
+            },
+            {
+              "index": 307,
+              "start": 165,
+              "end": 195
+            },
+            {
+              "index": 307,
+              "start": 245,
+              "end": 258
+            },
+            {
+              "index": 307,
+              "start": 262,
+              "end": 281
+            }
+          ],
+          "observation": "La entrada individual precisa el artículo y la pena que atribuye al fallo. El documento de contraste identifica la sentencia.",
+          "support": "mixta"
+        }
+      ],
+      "f05-caso-portal": [
+        {
+          "range": [
+            39,
+            40
+          ],
+          "time": "Línea 40",
+          "spans": [
+            {
+              "index": 39,
+              "start": 5,
+              "end": 35
+            },
+            {
+              "index": 39,
+              "start": 116,
+              "end": 135
+            },
+            {
+              "index": 39,
+              "start": 476,
+              "end": 510
+            }
+          ],
+          "observation": "La primera ficha identifica al afectado, el tribunal y la resolución. La numeración de la causa y de la sentencia procede de la documentación de contraste.",
+          "support": "mixta"
+        }
+      ],
+      "f05-edge-sts": [
+        {
+          "range": [
+            39,
+            40
+          ],
+          "time": "Línea 40",
+          "spans": [
+            {
+              "index": 39,
+              "start": 5,
+              "end": 35
+            },
+            {
+              "index": 39,
+              "start": 116,
+              "end": 135
+            },
+            {
+              "index": 39,
+              "start": 476,
+              "end": 510
+            }
+          ],
+          "observation": "La primera ficha identifica al afectado, el tribunal y la resolución. La numeración de la causa y de la sentencia procede de la documentación de contraste.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            307,
+            308
+          ],
+          "time": "Línea 308",
+          "spans": [
+            {
+              "index": 307,
+              "start": 6,
+              "end": 25
+            },
+            {
+              "index": 307,
+              "start": 165,
+              "end": 195
+            },
+            {
+              "index": 307,
+              "start": 245,
+              "end": 258
+            },
+            {
+              "index": 307,
+              "start": 262,
+              "end": 281
+            }
+          ],
+          "observation": "La entrada individual precisa el artículo y la pena que atribuye al fallo. El documento de contraste identifica la sentencia.",
+          "support": "mixta"
+        }
+      ],
+      "f05-causa-david": [
+        {
+          "range": [
+            41,
+            42
+          ],
+          "time": "Línea 42",
+          "spans": [
+            {
+              "index": 41,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "index": 41,
+              "start": 83,
+              "end": 104
+            },
+            {
+              "index": 41,
+              "start": 262,
+              "end": 295
+            }
+          ],
+          "observation": "La ficha delimita la investigación sobre la contratación y menciona la institución provincial.",
+          "support": "literal"
+        }
+      ],
+      "f05-diputacion-badajoz": [
+        {
+          "range": [
+            41,
+            42
+          ],
+          "time": "Línea 42",
+          "spans": [
+            {
+              "index": 41,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "index": 41,
+              "start": 83,
+              "end": 104
+            },
+            {
+              "index": 41,
+              "start": 262,
+              "end": 295
+            }
+          ],
+          "observation": "La ficha delimita la investigación sobre la contratación y menciona la institución provincial.",
+          "support": "literal"
+        }
+      ],
+      "f05-edge-portal-david": [
+        {
+          "range": [
+            41,
+            42
+          ],
+          "time": "Línea 42",
+          "spans": [
+            {
+              "index": 41,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "index": 41,
+              "start": 83,
+              "end": 104
+            },
+            {
+              "index": 41,
+              "start": 262,
+              "end": 295
+            }
+          ],
+          "observation": "La ficha delimita la investigación sobre la contratación y menciona la institución provincial.",
+          "support": "literal"
+        }
+      ],
+      "f05-edge-david-diputacion": [
+        {
+          "range": [
+            41,
+            42
+          ],
+          "time": "Línea 42",
+          "spans": [
+            {
+              "index": 41,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "index": 41,
+              "start": 83,
+              "end": 104
+            },
+            {
+              "index": 41,
+              "start": 262,
+              "end": 295
+            }
+          ],
+          "observation": "La ficha delimita la investigación sobre la contratación y menciona la institución provincial.",
+          "support": "literal"
+        }
+      ],
+      "f05-audiencia-badajoz": [
+        {
+          "range": [
+            41,
+            42
+          ],
+          "time": "Línea 42",
+          "spans": [
+            {
+              "index": 41,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "index": 41,
+              "start": 413,
+              "end": 448
+            },
+            {
+              "index": 41,
+              "start": 451,
+              "end": 484
+            }
+          ],
+          "observation": "El pie de la ficha distingue el juzgado de instrucción de la audiencia ante la que sitúa el juicio.",
+          "support": "mixta"
+        }
+      ],
+      "f05-edge-david-audiencia": [
+        {
+          "range": [
+            41,
+            42
+          ],
+          "time": "Línea 42",
+          "spans": [
+            {
+              "index": 41,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "index": 41,
+              "start": 413,
+              "end": 448
+            },
+            {
+              "index": 41,
+              "start": 451,
+              "end": 484
+            }
+          ],
+          "observation": "El pie de la ficha distingue el juzgado de instrucción de la audiencia ante la que sitúa el juicio.",
+          "support": "mixta"
+        }
+      ],
+      "f05-sentencia-david-2026": [
+        {
+          "range": [
+            236,
+            238
+          ],
+          "time": "Línea 237",
+          "spans": [
+            {
+              "index": 236,
+              "start": 6,
+              "end": 19
+            },
+            {
+              "index": 237,
+              "start": 6,
+              "end": 27
+            },
+            {
+              "index": 236,
+              "start": 108,
+              "end": 117
+            },
+            {
+              "index": 236,
+              "start": 179,
+              "end": 199
+            }
+          ],
+          "observation": "El directorio registra la condena de ambos en el mismo caso. La fecha, las penas concretas y el carácter recurrible se documentan aparte.",
+          "support": "mixta"
+        }
+      ],
+      "f05-edge-audiencia-sentencia-david": [
+        {
+          "range": [
+            236,
+            238
+          ],
+          "time": "Línea 237",
+          "spans": [
+            {
+              "index": 236,
+              "start": 6,
+              "end": 19
+            },
+            {
+              "index": 237,
+              "start": 6,
+              "end": 27
+            },
+            {
+              "index": 236,
+              "start": 108,
+              "end": 117
+            },
+            {
+              "index": 236,
+              "start": 179,
+              "end": 199
+            }
+          ],
+          "observation": "El directorio registra la condena de ambos en el mismo caso. La fecha, las penas concretas y el carácter recurrible se documentan aparte.",
+          "support": "mixta"
+        }
+      ],
+      "f05-edge-causa-david-sentencia": [
+        {
+          "range": [
+            236,
+            238
+          ],
+          "time": "Línea 237",
+          "spans": [
+            {
+              "index": 236,
+              "start": 6,
+              "end": 19
+            },
+            {
+              "index": 237,
+              "start": 6,
+              "end": 27
+            },
+            {
+              "index": 236,
+              "start": 108,
+              "end": 117
+            },
+            {
+              "index": 236,
+              "start": 179,
+              "end": 199
+            }
+          ],
+          "observation": "El directorio registra la condena de ambos en el mismo caso. La fecha, las penas concretas y el carácter recurrible se documentan aparte.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-david-sentencia-2026": [
+        {
+          "range": [
+            236,
+            238
+          ],
+          "time": "Línea 237",
+          "spans": [
+            {
+              "index": 236,
+              "start": 6,
+              "end": 19
+            },
+            {
+              "index": 237,
+              "start": 6,
+              "end": 27
+            },
+            {
+              "index": 236,
+              "start": 108,
+              "end": 117
+            },
+            {
+              "index": 236,
+              "start": 179,
+              "end": 199
+            }
+          ],
+          "observation": "El directorio registra la condena de ambos en el mismo caso. La fecha, las penas concretas y el carácter recurrible se documentan aparte.",
+          "support": "mixta"
+        }
+      ],
+      "f05-km-portal": [
+        {
+          "range": [
+            42,
+            43
+          ],
+          "time": "Línea 43",
+          "spans": [
+            {
+              "index": 42,
+              "start": 5,
+              "end": 29
+            },
+            {
+              "index": 42,
+              "start": 58,
+              "end": 81
+            },
+            {
+              "index": 42,
+              "start": 193,
+              "end": 219
+            }
+          ],
+          "observation": "La cuarta ficha identifica la pieza de contratos sanitarios y explica qué adjudicaciones agrupa.",
+          "support": "literal"
+        }
+      ],
+      "f05-sts-418-2026": [
+        {
+          "range": [
+            221,
+            222
+          ],
+          "time": "Línea 222",
+          "spans": [
+            {
+              "index": 221,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 221,
+              "start": 276,
+              "end": 309
+            },
+            {
+              "index": 221,
+              "start": 329,
+              "end": 362
+            }
+          ],
+          "observation": "La ficha individual de Ábalos sitúa la sentencia de mascarillas y la pena que le atribuye. La copia del fallo permite identificar su número.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            224,
+            226
+          ],
+          "time": "Línea 225",
+          "spans": [
+            {
+              "index": 224,
+              "start": 6,
+              "end": 28
+            },
+            {
+              "index": 225,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 224,
+              "start": 329,
+              "end": 362
+            }
+          ],
+          "observation": "Las otras dos entradas citan la misma resolución sobre mascarillas. El alcance del fallo se comprueba por separado para cada acusado.",
+          "support": "mixta"
+        }
+      ],
+      "f05-km-sentencia": [
+        {
+          "range": [
+            221,
+            222
+          ],
+          "time": "Línea 222",
+          "spans": [
+            {
+              "index": 221,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 221,
+              "start": 276,
+              "end": 309
+            },
+            {
+              "index": 221,
+              "start": 329,
+              "end": 362
+            }
+          ],
+          "observation": "La ficha individual de Ábalos sitúa la sentencia de mascarillas y la pena que le atribuye. La copia del fallo permite identificar su número.",
+          "support": "mixta"
+        },
+        {
+          "range": [
+            224,
+            226
+          ],
+          "time": "Línea 225",
+          "spans": [
+            {
+              "index": 224,
+              "start": 6,
+              "end": 28
+            },
+            {
+              "index": 225,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 224,
+              "start": 329,
+              "end": 362
+            }
+          ],
+          "observation": "Las otras dos entradas citan la misma resolución sobre mascarillas. El alcance del fallo se comprueba por separado para cada acusado.",
+          "support": "mixta"
+        }
+      ],
+      "f05-an-jci2": [
+        {
+          "range": [
+            226,
+            227
+          ],
+          "time": "Línea 227",
+          "spans": [
+            {
+              "index": 226,
+              "start": 66,
+              "end": 90
+            },
+            {
+              "index": 226,
+              "start": 93,
+              "end": 119
+            }
+          ],
+          "observation": "El directorio menciona expresamente el juzgado central número 2. Su competencia en otras piezas depende de la documentación judicial.",
+          "support": "mixta"
+        }
+      ],
+      "f05-koldo-obras": [
+        {
+          "range": [
+            42,
+            44
+          ],
+          "time": "Línea 43",
+          "spans": [
+            {
+              "index": 42,
+              "start": 5,
+              "end": 29
+            },
+            {
+              "index": 43,
+              "start": 5,
+              "end": 30
+            },
+            {
+              "index": 43,
+              "start": 112,
+              "end": 144
+            },
+            {
+              "index": 43,
+              "start": 175,
+              "end": 196
+            }
+          ],
+          "observation": "Las dos fichas consecutivas distinguen las compras sanitarias de la investigación sobre obras. La fecha y el contenido del auto de separación se consultan en el documento citado.",
+          "support": "mixta"
+        }
+      ],
+      "f05-op-portal": [
+        {
+          "range": [
+            42,
+            44
+          ],
+          "time": "Línea 43",
+          "spans": [
+            {
+              "index": 42,
+              "start": 5,
+              "end": 29
+            },
+            {
+              "index": 43,
+              "start": 5,
+              "end": 30
+            },
+            {
+              "index": 43,
+              "start": 112,
+              "end": 144
+            },
+            {
+              "index": 43,
+              "start": 175,
+              "end": 196
+            }
+          ],
+          "observation": "Las dos fichas consecutivas distinguen las compras sanitarias de la investigación sobre obras. La fecha y el contenido del auto de separación se consultan en el documento citado.",
+          "support": "mixta"
+        }
+      ],
+      "f05-op-separacion": [
+        {
+          "range": [
+            42,
+            44
+          ],
+          "time": "Línea 43",
+          "spans": [
+            {
+              "index": 42,
+              "start": 5,
+              "end": 29
+            },
+            {
+              "index": 43,
+              "start": 5,
+              "end": 30
+            },
+            {
+              "index": 43,
+              "start": 112,
+              "end": 144
+            },
+            {
+              "index": 43,
+              "start": 175,
+              "end": 196
+            }
+          ],
+          "observation": "Las dos fichas consecutivas distinguen las compras sanitarias de la investigación sobre obras. La fecha y el contenido del auto de separación se consultan en el documento citado.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-koldo-separacion-obras-2025": [
+        {
+          "range": [
+            42,
+            44
+          ],
+          "time": "Línea 43",
+          "spans": [
+            {
+              "index": 42,
+              "start": 5,
+              "end": 29
+            },
+            {
+              "index": 43,
+              "start": 5,
+              "end": 30
+            },
+            {
+              "index": 43,
+              "start": 112,
+              "end": 144
+            },
+            {
+              "index": 43,
+              "start": 175,
+              "end": 196
+            }
+          ],
+          "observation": "Las dos fichas consecutivas distinguen las compras sanitarias de la investigación sobre obras. La fecha y el contenido del auto de separación se consultan en el documento citado.",
+          "support": "mixta"
+        }
+      ],
+      "f05-acciona-construccion": [
+        {
+          "range": [
+            289,
+            292
+          ],
+          "time": "Línea 290",
+          "spans": [
+            {
+              "index": 289,
+              "start": 32,
+              "end": 52
+            },
+            {
+              "index": 290,
+              "start": 6,
+              "end": 23
+            },
+            {
+              "index": 291,
+              "start": 6,
+              "end": 34
+            },
+            {
+              "index": 289,
+              "start": 69,
+              "end": 94
+            }
+          ],
+          "observation": "El directorio menciona a Acciona al describir los cargos de tres personas. La razón social precisa y su participación en contratos requieren fuentes externas.",
+          "support": "mixta"
+        }
+      ],
+      "f05-financiacion-psoe": [
+        {
+          "range": [
+            44,
+            45
+          ],
+          "time": "Línea 45",
+          "spans": [
+            {
+              "index": 44,
+              "start": 32,
+              "end": 56
+            },
+            {
+              "index": 44,
+              "start": 142,
+              "end": 168
+            },
+            {
+              "index": 44,
+              "start": 206,
+              "end": 218
+            }
+          ],
+          "observation": "La sexta ficha identifica una línea separada de investigación sobre pagos en efectivo. Su apertura y su cronología constan en la fuente de contraste.",
+          "support": "mixta"
+        }
+      ],
+      "f05-fin-portal": [
+        {
+          "range": [
+            44,
+            45
+          ],
+          "time": "Línea 45",
+          "spans": [
+            {
+              "index": 44,
+              "start": 32,
+              "end": 56
+            },
+            {
+              "index": 44,
+              "start": 142,
+              "end": 168
+            },
+            {
+              "index": 44,
+              "start": 206,
+              "end": 218
+            }
+          ],
+          "observation": "La sexta ficha identifica una línea separada de investigación sobre pagos en efectivo. Su apertura y su cronología constan en la fuente de contraste.",
+          "support": "mixta"
+        }
+      ],
+      "f05-fin-apertura-noviembre-2025": [
+        {
+          "range": [
+            44,
+            45
+          ],
+          "time": "Línea 45",
+          "spans": [
+            {
+              "index": 44,
+              "start": 32,
+              "end": 56
+            },
+            {
+              "index": 44,
+              "start": 142,
+              "end": 168
+            },
+            {
+              "index": 44,
+              "start": 206,
+              "end": 218
+            }
+          ],
+          "observation": "La sexta ficha identifica una línea separada de investigación sobre pagos en efectivo. Su apertura y su cronología constan en la fuente de contraste.",
+          "support": "mixta"
+        }
+      ],
+      "f05-fin-audit4-1": [
+        {
+          "range": [
+            44,
+            45
+          ],
+          "time": "Línea 45",
+          "spans": [
+            {
+              "index": 44,
+              "start": 32,
+              "end": 56
+            },
+            {
+              "index": 44,
+              "start": 142,
+              "end": 168
+            },
+            {
+              "index": 44,
+              "start": 206,
+              "end": 218
+            }
+          ],
+          "observation": "La sexta ficha identifica una línea separada de investigación sobre pagos en efectivo. Su apertura y su cronología constan en la fuente de contraste.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-fin-apertura-noviembre-2025": [
+        {
+          "range": [
+            44,
+            45
+          ],
+          "time": "Línea 45",
+          "spans": [
+            {
+              "index": 44,
+              "start": 32,
+              "end": 56
+            },
+            {
+              "index": 44,
+              "start": 142,
+              "end": 168
+            },
+            {
+              "index": 44,
+              "start": 206,
+              "end": 218
+            }
+          ],
+          "observation": "La sexta ficha identifica una línea separada de investigación sobre pagos en efectivo. Su apertura y su cronología constan en la fuente de contraste.",
+          "support": "mixta"
+        }
+      ],
+      "f05-hidrocarburos": [
+        {
+          "range": [
+            45,
+            46
+          ],
+          "time": "Línea 46",
+          "spans": [
+            {
+              "index": 45,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "index": 45,
+              "start": 73,
+              "end": 103
+            },
+            {
+              "index": 45,
+              "start": 413,
+              "end": 431
+            }
+          ],
+          "observation": "El editor delimita la investigación tributaria por el impuesto y el sector. La identificación de la sociedad concreta procede del expediente externo.",
+          "support": "mixta"
+        }
+      ],
+      "f05-hc-portal": [
+        {
+          "range": [
+            45,
+            46
+          ],
+          "time": "Línea 46",
+          "spans": [
+            {
+              "index": 45,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "index": 45,
+              "start": 73,
+              "end": 103
+            },
+            {
+              "index": 45,
+              "start": 413,
+              "end": 431
+            }
+          ],
+          "observation": "El editor delimita la investigación tributaria por el impuesto y el sector. La identificación de la sociedad concreta procede del expediente externo.",
+          "support": "mixta"
+        }
+      ],
+      "f05-an-jci5": [
+        {
+          "range": [
+            225,
+            226
+          ],
+          "time": "Línea 226",
+          "spans": [
+            {
+              "index": 225,
+              "start": 96,
+              "end": 114
+            },
+            {
+              "index": 225,
+              "start": 156,
+              "end": 161
+            }
+          ],
+          "observation": "La entrada individual incluye hidrocarburos y el juzgado central número 5. La documentación externa precisa la competencia y las actuaciones.",
+          "support": "mixta"
+        }
+      ],
+      "f05-hc-organo": [
+        {
+          "range": [
+            225,
+            226
+          ],
+          "time": "Línea 226",
+          "spans": [
+            {
+              "index": 225,
+              "start": 96,
+              "end": 114
+            },
+            {
+              "index": 225,
+              "start": 156,
+              "end": 161
+            }
+          ],
+          "observation": "La entrada individual incluye hidrocarburos y el juzgado central número 5. La documentación externa precisa la competencia y las actuaciones.",
+          "support": "mixta"
+        }
+      ],
+      "f05-hc-aldama": [
+        {
+          "range": [
+            225,
+            226
+          ],
+          "time": "Línea 226",
+          "spans": [
+            {
+              "index": 225,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 225,
+              "start": 96,
+              "end": 114
+            },
+            {
+              "index": 225,
+              "start": 367,
+              "end": 394
+            }
+          ],
+          "observation": "La ficha distingue la investigación de hidrocarburos del fallo sobre mascarillas. La medida cautelar en la primera causa procede de la referencia externa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-leire-causa": [
+        {
+          "range": [
+            46,
+            47
+          ],
+          "time": "Línea 47",
+          "spans": [
+            {
+              "index": 46,
+              "start": 5,
+              "end": 25
+            },
+            {
+              "index": 46,
+              "start": 28,
+              "end": 42
+            },
+            {
+              "index": 46,
+              "start": 176,
+              "end": 208
+            },
+            {
+              "index": 46,
+              "start": 384,
+              "end": 418
+            }
+          ],
+          "observation": "La ficha identifica la presunta interferencia y el juzgado inicial. La fecha de incoación procede de la noticia enlazada.",
+          "support": "mixta"
+        }
+      ],
+      "f05-leire-madrid9": [
+        {
+          "range": [
+            46,
+            47
+          ],
+          "time": "Línea 47",
+          "spans": [
+            {
+              "index": 46,
+              "start": 5,
+              "end": 25
+            },
+            {
+              "index": 46,
+              "start": 28,
+              "end": 42
+            },
+            {
+              "index": 46,
+              "start": 176,
+              "end": 208
+            },
+            {
+              "index": 46,
+              "start": 384,
+              "end": 418
+            }
+          ],
+          "observation": "La ficha identifica la presunta interferencia y el juzgado inicial. La fecha de incoación procede de la noticia enlazada.",
+          "support": "mixta"
+        }
+      ],
+      "f05-ld-portal": [
+        {
+          "range": [
+            46,
+            47
+          ],
+          "time": "Línea 47",
+          "spans": [
+            {
+              "index": 46,
+              "start": 5,
+              "end": 25
+            },
+            {
+              "index": 46,
+              "start": 28,
+              "end": 42
+            },
+            {
+              "index": 46,
+              "start": 176,
+              "end": 208
+            },
+            {
+              "index": 46,
+              "start": 384,
+              "end": 418
+            }
+          ],
+          "observation": "La ficha identifica la presunta interferencia y el juzgado inicial. La fecha de incoación procede de la noticia enlazada.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-leire-apertura-2025": [
+        {
+          "range": [
+            46,
+            47
+          ],
+          "time": "Línea 47",
+          "spans": [
+            {
+              "index": 46,
+              "start": 5,
+              "end": 25
+            },
+            {
+              "index": 46,
+              "start": 28,
+              "end": 42
+            },
+            {
+              "index": 46,
+              "start": 176,
+              "end": 208
+            },
+            {
+              "index": 46,
+              "start": 384,
+              "end": 418
+            }
+          ],
+          "observation": "La ficha identifica la presunta interferencia y el juzgado inicial. La fecha de incoación procede de la noticia enlazada.",
+          "support": "mixta"
+        }
+      ],
+      "f05-sepi-hirurok": [
+        {
+          "range": [
+            47,
+            48
+          ],
+          "time": "Línea 48",
+          "spans": [
+            {
+              "index": 47,
+              "start": 5,
+              "end": 24
+            },
+            {
+              "index": 47,
+              "start": 122,
+              "end": 156
+            },
+            {
+              "index": 47,
+              "start": 401,
+              "end": 421
+            }
+          ],
+          "observation": "La novena ficha identifica las diligencias y describe el objeto de la investigación como una hipótesis.",
+          "support": "literal"
+        }
+      ],
+      "f05-sepi-hir-portal": [
+        {
+          "range": [
+            47,
+            48
+          ],
+          "time": "Línea 48",
+          "spans": [
+            {
+              "index": 47,
+              "start": 5,
+              "end": 24
+            },
+            {
+              "index": 47,
+              "start": 122,
+              "end": 156
+            },
+            {
+              "index": 47,
+              "start": 401,
+              "end": 421
+            }
+          ],
+          "observation": "La novena ficha identifica las diligencias y describe el objeto de la investigación como una hipótesis.",
+          "support": "literal"
+        }
+      ],
+      "f05-sepi-tubos-prestamo": [
+        {
+          "range": [
+            320,
+            321
+          ],
+          "time": "Línea 321",
+          "spans": [
+            {
+              "index": 320,
+              "start": 36,
+              "end": 61
+            },
+            {
+              "index": 320,
+              "start": 64,
+              "end": 83
+            }
+          ],
+          "observation": "El directorio agrupa la operación de Tubos Reunidos con las pesquisas de Hirurok. El instrumento financiero y sus condiciones se identifican en documentación aparte.",
+          "support": "mixta"
+        }
+      ],
+      "f05-sepi-hir-tubos": [
+        {
+          "range": [
+            320,
+            321
+          ],
+          "time": "Línea 321",
+          "spans": [
+            {
+              "index": 320,
+              "start": 36,
+              "end": 61
+            },
+            {
+              "index": 320,
+              "start": 64,
+              "end": 83
+            }
+          ],
+          "observation": "El directorio agrupa la operación de Tubos Reunidos con las pesquisas de Hirurok. El instrumento financiero y sus condiciones se identifican en documentación aparte.",
+          "support": "mixta"
+        }
+      ],
+      "f05-pu-rescate": [
+        {
+          "range": [
+            48,
+            49
+          ],
+          "time": "Línea 49",
+          "spans": [
+            {
+              "index": 48,
+              "start": 5,
+              "end": 20
+            },
+            {
+              "index": 48,
+              "start": 122,
+              "end": 164
+            },
+            {
+              "index": 48,
+              "start": 231,
+              "end": 250
+            },
+            {
+              "index": 48,
+              "start": 684,
+              "end": 710
+            }
+          ],
+          "observation": "La ficha distingue el apoyo financiero y las pesquisas posteriores sobre la operación. Las condiciones y la fecha de autorización se obtienen del acuerdo citado.",
+          "support": "mixta"
+        }
+      ],
+      "f05-pu-causa": [
+        {
+          "range": [
+            48,
+            49
+          ],
+          "time": "Línea 49",
+          "spans": [
+            {
+              "index": 48,
+              "start": 5,
+              "end": 20
+            },
+            {
+              "index": 48,
+              "start": 122,
+              "end": 164
+            },
+            {
+              "index": 48,
+              "start": 231,
+              "end": 250
+            },
+            {
+              "index": 48,
+              "start": 684,
+              "end": 710
+            }
+          ],
+          "observation": "La ficha distingue el apoyo financiero y las pesquisas posteriores sobre la operación. Las condiciones y la fecha de autorización se obtienen del acuerdo citado.",
+          "support": "mixta"
+        }
+      ],
+      "f05-pu-causa-rescate": [
+        {
+          "range": [
+            48,
+            49
+          ],
+          "time": "Línea 49",
+          "spans": [
+            {
+              "index": 48,
+              "start": 5,
+              "end": 20
+            },
+            {
+              "index": 48,
+              "start": 122,
+              "end": 164
+            },
+            {
+              "index": 48,
+              "start": 231,
+              "end": 250
+            },
+            {
+              "index": 48,
+              "start": 684,
+              "end": 710
+            }
+          ],
+          "observation": "La ficha distingue el apoyo financiero y las pesquisas posteriores sobre la operación. Las condiciones y la fecha de autorización se obtienen del acuerdo citado.",
+          "support": "mixta"
+        }
+      ],
+      "f05-pu-causa-portal": [
+        {
+          "range": [
+            48,
+            49
+          ],
+          "time": "Línea 49",
+          "spans": [
+            {
+              "index": 48,
+              "start": 5,
+              "end": 20
+            },
+            {
+              "index": 48,
+              "start": 122,
+              "end": 164
+            },
+            {
+              "index": 48,
+              "start": 231,
+              "end": 250
+            },
+            {
+              "index": 48,
+              "start": 684,
+              "end": 710
+            }
+          ],
+          "observation": "La ficha distingue el apoyo financiero y las pesquisas posteriores sobre la operación. Las condiciones y la fecha de autorización se obtienen del acuerdo citado.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-pu-rescate-2021": [
+        {
+          "range": [
+            48,
+            49
+          ],
+          "time": "Línea 49",
+          "spans": [
+            {
+              "index": 48,
+              "start": 5,
+              "end": 20
+            },
+            {
+              "index": 48,
+              "start": 122,
+              "end": 164
+            },
+            {
+              "index": 48,
+              "start": 231,
+              "end": 250
+            },
+            {
+              "index": 48,
+              "start": 684,
+              "end": 710
+            }
+          ],
+          "observation": "La ficha distingue el apoyo financiero y las pesquisas posteriores sobre la operación. Las condiciones y la fecha de autorización se obtienen del acuerdo citado.",
+          "support": "mixta"
+        }
+      ],
+      "f05-mediador-principal": [
+        {
+          "range": [
+            50,
+            51
+          ],
+          "time": "Línea 51",
+          "spans": [
+            {
+              "index": 50,
+              "start": 5,
+              "end": 31
+            },
+            {
+              "index": 50,
+              "start": 82,
+              "end": 90
+            },
+            {
+              "index": 50,
+              "start": 239,
+              "end": 268
+            }
+          ],
+          "observation": "La ficha identifica el asunto por sus dos nombres, la zona y uno de los investigados. La delimitación procesal de las distintas piezas figura en la documentación externa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-mediador-portal": [
+        {
+          "range": [
+            50,
+            51
+          ],
+          "time": "Línea 51",
+          "spans": [
+            {
+              "index": 50,
+              "start": 5,
+              "end": 31
+            },
+            {
+              "index": 50,
+              "start": 82,
+              "end": 90
+            },
+            {
+              "index": 50,
+              "start": 239,
+              "end": 268
+            }
+          ],
+          "observation": "La ficha identifica el asunto por sus dos nombres, la zona y uno de los investigados. La delimitación procesal de las distintas piezas figura en la documentación externa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-ae-rescate": [
+        {
+          "range": [
+            51,
+            52
+          ],
+          "time": "Línea 52",
+          "spans": [
+            {
+              "index": 51,
+              "start": 271,
+              "end": 300
+            },
+            {
+              "index": 51,
+              "start": 311,
+              "end": 358
+            }
+          ],
+          "observation": "El editor identifica la financiación de Air Europa y la entidad que la concedió. La fecha, el desglose y las condiciones se documentan en el acuerdo citado.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-ae-rescate-2020": [
+        {
+          "range": [
+            51,
+            52
+          ],
+          "time": "Línea 52",
+          "spans": [
+            {
+              "index": 51,
+              "start": 271,
+              "end": 300
+            },
+            {
+              "index": 51,
+              "start": 311,
+              "end": 358
+            }
+          ],
+          "observation": "El editor identifica la financiación de Air Europa y la entidad que la concedió. La fecha, el desglose y las condiciones se documentan en el acuerdo citado.",
+          "support": "mixta"
+        }
+      ],
+      "f05-ae-causa": [
+        {
+          "range": [
+            51,
+            52
+          ],
+          "time": "Línea 52",
+          "spans": [
+            {
+              "index": 51,
+              "start": 122,
+              "end": 160
+            },
+            {
+              "index": 51,
+              "start": 179,
+              "end": 205
+            },
+            {
+              "index": 51,
+              "start": 211,
+              "end": 220
+            },
+            {
+              "index": 51,
+              "start": 394,
+              "end": 412
+            }
+          ],
+          "observation": "La ficha atribuye al juzgado la admisión de querellas sobre el rescate y la petición del expediente. Se distingue la fecha del auto de la publicación de la noticia.",
+          "support": "mixta"
+        }
+      ],
+      "f05-ae-causa-rescate": [
+        {
+          "range": [
+            51,
+            52
+          ],
+          "time": "Línea 52",
+          "spans": [
+            {
+              "index": 51,
+              "start": 122,
+              "end": 160
+            },
+            {
+              "index": 51,
+              "start": 179,
+              "end": 205
+            },
+            {
+              "index": 51,
+              "start": 211,
+              "end": 220
+            },
+            {
+              "index": 51,
+              "start": 394,
+              "end": 412
+            }
+          ],
+          "observation": "La ficha atribuye al juzgado la admisión de querellas sobre el rescate y la petición del expediente. Se distingue la fecha del auto de la publicación de la noticia.",
+          "support": "mixta"
+        }
+      ],
+      "f05-ae-causa-portal": [
+        {
+          "range": [
+            51,
+            52
+          ],
+          "time": "Línea 52",
+          "spans": [
+            {
+              "index": 51,
+              "start": 122,
+              "end": 160
+            },
+            {
+              "index": 51,
+              "start": 179,
+              "end": 205
+            },
+            {
+              "index": 51,
+              "start": 211,
+              "end": 220
+            },
+            {
+              "index": 51,
+              "start": 394,
+              "end": 412
+            }
+          ],
+          "observation": "La ficha atribuye al juzgado la admisión de querellas sobre el rescate y la petición del expediente. Se distingue la fecha del auto de la publicación de la noticia.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-ae-apertura-2026": [
+        {
+          "range": [
+            51,
+            52
+          ],
+          "time": "Línea 52",
+          "spans": [
+            {
+              "index": 51,
+              "start": 122,
+              "end": 160
+            },
+            {
+              "index": 51,
+              "start": 179,
+              "end": 205
+            },
+            {
+              "index": 51,
+              "start": 211,
+              "end": 220
+            },
+            {
+              "index": 51,
+              "start": 394,
+              "end": 412
+            }
+          ],
+          "observation": "La ficha atribuye al juzgado la admisión de querellas sobre el rescate y la petición del expediente. Se distingue la fecha del auto de la publicación de la noticia.",
+          "support": "mixta"
+        }
+      ],
+      "f05-forest-ucoma-hipotesis": [
+        {
+          "range": [
+            49,
+            50
+          ],
+          "time": "Línea 50",
+          "spans": [
+            {
+              "index": 49,
+              "start": 5,
+              "end": 26
+            },
+            {
+              "index": 49,
+              "start": 93,
+              "end": 110
+            },
+            {
+              "index": 49,
+              "start": 333,
+              "end": 349
+            }
+          ],
+          "observation": "El editor recoge una sospecha de contraprestaciones por licencias. La cuantía y la atribución policial se encuentran en la documentación citada y siguen sujetas a contraste.",
+          "support": "mixta"
+        }
+      ],
+      "f05-ld-organo": [
+        {
+          "range": [
+            341,
+            343
+          ],
+          "time": "Línea 342",
+          "spans": [
+            {
+              "index": 341,
+              "start": 81,
+              "end": 101
+            },
+            {
+              "index": 341,
+              "start": 104,
+              "end": 130
+            },
+            {
+              "index": 342,
+              "start": 36,
+              "end": 73
+            }
+          ],
+          "observation": "Las dos entradas sitúan este asunto en el juzgado central número 5. La evolución desde el juzgado madrileño se explica en la documentación procesal.",
+          "support": "mixta"
+        }
+      ],
+      "f05-ld-correos": [
+        {
+          "range": [
+            247,
+            248
+          ],
+          "time": "Línea 248",
+          "spans": [
+            {
+              "index": 247,
+              "start": 6,
+              "end": 16
+            },
+            {
+              "index": 247,
+              "start": 125,
+              "end": 145
+            },
+            {
+              "index": 247,
+              "start": 147,
+              "end": 159
+            }
+          ],
+          "observation": "La misma persona aparece en dos procedimientos diferenciados. El registro compartido permite identificar la coincidencia sin equiparar los hechos.",
+          "support": "literal"
+        }
+      ],
+      "f05-leire-nacionalidad-villalobos": [
+        {
+          "range": [
+            348,
+            349
+          ],
+          "time": "Línea 349",
+          "spans": [
+            {
+              "index": 348,
+              "start": 35,
+              "end": 73
+            },
+            {
+              "index": 348,
+              "start": 110,
+              "end": 125
+            },
+            {
+              "index": 348,
+              "start": 142,
+              "end": 162
+            }
+          ],
+          "observation": "El editor conecta la gestión de la nacionalidad con el caso. Las diligencias y las fechas de citación se consultan en la referencia externa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-fin-audit4-7": [
+        {
+          "range": [
+            348,
+            349
+          ],
+          "time": "Línea 349",
+          "spans": [
+            {
+              "index": 348,
+              "start": 35,
+              "end": 73
+            },
+            {
+              "index": 348,
+              "start": 110,
+              "end": 125
+            },
+            {
+              "index": 348,
+              "start": 142,
+              "end": 162
+            }
+          ],
+          "observation": "El editor conecta la gestión de la nacionalidad con el caso. Las diligencias y las fechas de citación se consultan en la referencia externa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-leire-guardia-civil-2026": [
+        {
+          "range": [
+            346,
+            347
+          ],
+          "time": "Línea 347",
+          "spans": [
+            {
+              "index": 346,
+              "start": 6,
+              "end": 21
+            },
+            {
+              "index": 346,
+              "start": 24,
+              "end": 62
+            },
+            {
+              "index": 346,
+              "start": 65,
+              "end": 76
+            },
+            {
+              "index": 346,
+              "start": 79,
+              "end": 99
+            }
+          ],
+          "observation": "El directorio incluye al exdirector como investigado. La fecha y la secuencia de incorporación al procedimiento corresponden a la comunicación de prensa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-audit10-2": [
+        {
+          "range": [
+            346,
+            347
+          ],
+          "time": "Línea 347",
+          "spans": [
+            {
+              "index": 346,
+              "start": 6,
+              "end": 21
+            },
+            {
+              "index": 346,
+              "start": 24,
+              "end": 62
+            },
+            {
+              "index": 346,
+              "start": 65,
+              "end": 76
+            },
+            {
+              "index": 346,
+              "start": 79,
+              "end": 99
+            }
+          ],
+          "observation": "El directorio incluye al exdirector como investigado. La fecha y la secuencia de incorporación al procedimiento corresponden a la comunicación de prensa.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-leire-guardia-civil-2026": [
+        {
+          "range": [
+            346,
+            347
+          ],
+          "time": "Línea 347",
+          "spans": [
+            {
+              "index": 346,
+              "start": 6,
+              "end": 21
+            },
+            {
+              "index": 346,
+              "start": 24,
+              "end": 62
+            },
+            {
+              "index": 346,
+              "start": 65,
+              "end": 76
+            },
+            {
+              "index": 346,
+              "start": 79,
+              "end": 99
+            }
+          ],
+          "observation": "El directorio incluye al exdirector como investigado. La fecha y la secuencia de incorporación al procedimiento corresponden a la comunicación de prensa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-moscoso-causa-portal": [
+        {
+          "range": [
+            52,
+            53
+          ],
+          "time": "Línea 53",
+          "spans": [
+            {
+              "index": 52,
+              "start": 5,
+              "end": 40
+            },
+            {
+              "index": 52,
+              "start": 106,
+              "end": 128
+            },
+            {
+              "index": 52,
+              "start": 63,
+              "end": 79
+            }
+          ],
+          "observation": "Esta es la etiqueta que usa el editor. La referencia de contraste describe un nombramiento de jueza de paz. La coincidencia del nombre no permite equiparar ambos motivos.",
+          "support": "mixta"
+        }
+      ],
+      "f05-joyas-causa": [
+        {
+          "range": [
+            53,
+            54
+          ],
+          "time": "Línea 54",
+          "spans": [
+            {
+              "index": 53,
+              "start": 48,
+              "end": 82
+            },
+            {
+              "index": 53,
+              "start": 108,
+              "end": 135
+            },
+            {
+              "index": 53,
+              "start": 28,
+              "end": 33
+            }
+          ],
+          "observation": "La ficha distingue la pieza de joyas de la investigación principal, con una hipótesis propia. La fecha de apertura se obtiene de la comunicación externa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-joyas-pu": [
+        {
+          "range": [
+            53,
+            54
+          ],
+          "time": "Línea 54",
+          "spans": [
+            {
+              "index": 53,
+              "start": 48,
+              "end": 82
+            },
+            {
+              "index": 53,
+              "start": 108,
+              "end": 135
+            },
+            {
+              "index": 53,
+              "start": 28,
+              "end": 33
+            }
+          ],
+          "observation": "La ficha distingue la pieza de joyas de la investigación principal, con una hipótesis propia. La fecha de apertura se obtiene de la comunicación externa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-joyas-portal": [
+        {
+          "range": [
+            53,
+            54
+          ],
+          "time": "Línea 54",
+          "spans": [
+            {
+              "index": 53,
+              "start": 48,
+              "end": 82
+            },
+            {
+              "index": 53,
+              "start": 108,
+              "end": 135
+            },
+            {
+              "index": 53,
+              "start": 28,
+              "end": 33
+            }
+          ],
+          "observation": "La ficha distingue la pieza de joyas de la investigación principal, con una hipótesis propia. La fecha de apertura se obtiene de la comunicación externa.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-joyas-apertura-2026": [
+        {
+          "range": [
+            53,
+            54
+          ],
+          "time": "Línea 54",
+          "spans": [
+            {
+              "index": 53,
+              "start": 48,
+              "end": 82
+            },
+            {
+              "index": 53,
+              "start": 108,
+              "end": 135
+            },
+            {
+              "index": 53,
+              "start": 28,
+              "end": 33
+            }
+          ],
+          "observation": "La ficha distingue la pieza de joyas de la investigación principal, con una hipótesis propia. La fecha de apertura se obtiene de la comunicación externa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-redes-exp044": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 352,
+              "end": 384
+            },
+            {
+              "index": 54,
+              "start": 444,
+              "end": 467
+            },
+            {
+              "index": 54,
+              "start": 524,
+              "end": 535
+            },
+            {
+              "index": 54,
+              "start": 602,
+              "end": 606
+            }
+          ],
+          "observation": "La adjudicación y los participantes identifican el contrato. La referencia oficial precisa el expediente y el importe de adjudicación, que difiere de la cifra que da el portal.",
+          "support": "mixta"
+        }
+      ],
+      "f05-redes-pieza-exp": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 352,
+              "end": 384
+            },
+            {
+              "index": 54,
+              "start": 444,
+              "end": 467
+            },
+            {
+              "index": 54,
+              "start": 524,
+              "end": 535
+            },
+            {
+              "index": 54,
+              "start": 602,
+              "end": 606
+            }
+          ],
+          "observation": "La adjudicación y los participantes identifican el contrato. La referencia oficial precisa el expediente y el importe de adjudicación, que difiere de la cifra que da el portal.",
+          "support": "mixta"
+        }
+      ],
+      "f05-redes-pieza-portal": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 352,
+              "end": 384
+            },
+            {
+              "index": 54,
+              "start": 444,
+              "end": 467
+            },
+            {
+              "index": 54,
+              "start": 524,
+              "end": 535
+            },
+            {
+              "index": 54,
+              "start": 602,
+              "end": 606
+            }
+          ],
+          "observation": "La adjudicación y los participantes identifican el contrato. La referencia oficial precisa el expediente y el importe de adjudicación, que difiere de la cifra que da el portal.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-redes-adjudicacion-2021": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 352,
+              "end": 384
+            },
+            {
+              "index": 54,
+              "start": 444,
+              "end": 467
+            },
+            {
+              "index": 54,
+              "start": 524,
+              "end": 535
+            },
+            {
+              "index": 54,
+              "start": 602,
+              "end": 606
+            }
+          ],
+          "observation": "La adjudicación y los participantes identifican el contrato. La referencia oficial precisa el expediente y el importe de adjudicación, que difiere de la cifra que da el portal.",
+          "support": "mixta"
+        }
+      ],
+      "f05-redes-ute": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 475,
+              "end": 501
+            },
+            {
+              "index": 54,
+              "start": 524,
+              "end": 535
+            },
+            {
+              "index": 54,
+              "start": 602,
+              "end": 606
+            }
+          ],
+          "observation": "La ficha nombra a las dos empresas de la unión adjudicataria. La denominación administrativa se contrasta con el anuncio de formalización.",
+          "support": "mixta"
+        }
+      ],
+      "f05-redes-adj-ute": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 475,
+              "end": 501
+            },
+            {
+              "index": 54,
+              "start": 524,
+              "end": 535
+            },
+            {
+              "index": 54,
+              "start": 602,
+              "end": 606
+            }
+          ],
+          "observation": "La ficha nombra a las dos empresas de la unión adjudicataria. La denominación administrativa se contrasta con el anuncio de formalización.",
+          "support": "mixta"
+        }
+      ],
+      "f05-redes-uco": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 801,
+              "end": 853
+            }
+          ],
+          "observation": "El editor menciona el informe policial y el aspecto de las ofertas que examinaba.",
+          "support": "literal"
+        }
+      ],
+      "f05-redes-uco-pieza": [
+        {
+          "range": [
+            54,
+            55
+          ],
+          "time": "Línea 55",
+          "spans": [
+            {
+              "index": 54,
+              "start": 801,
+              "end": 853
+            }
+          ],
+          "observation": "El editor menciona el informe policial y el aspecto de las ofertas que examinaba.",
+          "support": "literal"
+        }
+      ],
+      "f05-cloacas-cuentas": [
+        {
+          "range": [
+            55,
+            56
+          ],
+          "time": "Línea 56",
+          "spans": [
+            {
+              "index": 55,
+              "start": 409,
+              "end": 428
+            },
+            {
+              "index": 55,
+              "start": 443,
+              "end": 460
+            },
+            {
+              "index": 55,
+              "start": 532,
+              "end": 547
+            }
+          ],
+          "observation": "El texto identifica la diligencia bancaria dentro de la pieza económica. La referencia judicial delimita su alcance.",
+          "support": "mixta"
+        }
+      ],
+      "f05-cloacas-cuentas-pieza": [
+        {
+          "range": [
+            55,
+            56
+          ],
+          "time": "Línea 56",
+          "spans": [
+            {
+              "index": 55,
+              "start": 409,
+              "end": 428
+            },
+            {
+              "index": 55,
+              "start": 443,
+              "end": 460
+            },
+            {
+              "index": 55,
+              "start": 532,
+              "end": 547
+            }
+          ],
+          "observation": "El texto identifica la diligencia bancaria dentro de la pieza económica. La referencia judicial delimita su alcance.",
+          "support": "mixta"
+        }
+      ],
+      "f05-cloacas-pieza-leire": [
+        {
+          "range": [
+            55,
+            56
+          ],
+          "time": "Línea 56",
+          "spans": [
+            {
+              "index": 55,
+              "start": 5,
+              "end": 19
+            },
+            {
+              "index": 55,
+              "start": 273,
+              "end": 290
+            },
+            {
+              "index": 55,
+              "start": 123,
+              "end": 149
+            },
+            {
+              "index": 55,
+              "start": 532,
+              "end": 547
+            }
+          ],
+          "observation": "La ficha explica la separación de la investigación de pagos y su conexión con el procedimiento anterior.",
+          "support": "literal"
+        }
+      ],
+      "f05-cloacas-pieza-portal": [
+        {
+          "range": [
+            55,
+            56
+          ],
+          "time": "Línea 56",
+          "spans": [
+            {
+              "index": 55,
+              "start": 5,
+              "end": 19
+            },
+            {
+              "index": 55,
+              "start": 273,
+              "end": 290
+            },
+            {
+              "index": 55,
+              "start": 123,
+              "end": 149
+            },
+            {
+              "index": 55,
+              "start": 532,
+              "end": 547
+            }
+          ],
+          "observation": "La ficha explica la separación de la investigación de pagos y su conexión con el procedimiento anterior.",
+          "support": "literal"
+        }
+      ],
+      "f05-ceuta-causa": [
+        {
+          "range": [
+            56,
+            57
+          ],
+          "time": "Línea 57",
+          "spans": [
+            {
+              "index": 56,
+              "start": 61,
+              "end": 97
+            },
+            {
+              "index": 56,
+              "start": 107,
+              "end": 131
+            },
+            {
+              "index": 56,
+              "start": 133,
+              "end": 167
+            }
+          ],
+          "observation": "El portal fecha el episodio fronterizo e identifica al órgano instructor. La decisión de asumir la competencia se fecha en la documentación externa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-ceuta-portal": [
+        {
+          "range": [
+            56,
+            57
+          ],
+          "time": "Línea 57",
+          "spans": [
+            {
+              "index": 56,
+              "start": 61,
+              "end": 97
+            },
+            {
+              "index": 56,
+              "start": 107,
+              "end": 131
+            },
+            {
+              "index": 56,
+              "start": 133,
+              "end": 167
+            }
+          ],
+          "observation": "El portal fecha el episodio fronterizo e identifica al órgano instructor. La decisión de asumir la competencia se fecha en la documentación externa.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-ceuta-competencia-2026": [
+        {
+          "range": [
+            56,
+            57
+          ],
+          "time": "Línea 57",
+          "spans": [
+            {
+              "index": 56,
+              "start": 61,
+              "end": 97
+            },
+            {
+              "index": 56,
+              "start": 107,
+              "end": 131
+            },
+            {
+              "index": 56,
+              "start": 133,
+              "end": 167
+            }
+          ],
+          "observation": "El portal fecha el episodio fronterizo e identifica al órgano instructor. La decisión de asumir la competencia se fecha en la documentación externa.",
+          "support": "mixta"
+        }
+      ],
+      "f05-ceuta-citacion-triano": [
+        {
+          "range": [
+            56,
+            57
+          ],
+          "time": "Línea 57",
+          "spans": [
+            {
+              "index": 56,
+              "start": 465,
+              "end": 477
+            },
+            {
+              "index": 56,
+              "start": 520,
+              "end": 558
+            },
+            {
+              "index": 56,
+              "start": 560,
+              "end": 585
+            }
+          ],
+          "observation": "El texto identifica al exdelegado y su situación procesal según el portal. La citación y su fecha constan en la fuente de contraste.",
+          "support": "mixta"
+        }
+      ],
+      "f05-ceuta-tri-causa": [
+        {
+          "range": [
+            56,
+            57
+          ],
+          "time": "Línea 57",
+          "spans": [
+            {
+              "index": 56,
+              "start": 465,
+              "end": 477
+            },
+            {
+              "index": 56,
+              "start": 520,
+              "end": 558
+            },
+            {
+              "index": 56,
+              "start": 560,
+              "end": 585
+            }
+          ],
+          "observation": "El texto identifica al exdelegado y su situación procesal según el portal. La citación y su fecha constan en la fuente de contraste.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-ceuta-citacion-2026": [
+        {
+          "range": [
+            56,
+            57
+          ],
+          "time": "Línea 57",
+          "spans": [
+            {
+              "index": 56,
+              "start": 465,
+              "end": 477
+            },
+            {
+              "index": 56,
+              "start": 520,
+              "end": 558
+            },
+            {
+              "index": 56,
+              "start": 560,
+              "end": 585
+            }
+          ],
+          "observation": "El texto identifica al exdelegado y su situación procesal según el portal. La citación y su fecha constan en la fuente de contraste.",
+          "support": "mixta"
+        }
+      ],
+      "f05-leire-correos": [
+        {
+          "range": [
+            57,
+            58
+          ],
+          "time": "Línea 58",
+          "spans": [
+            {
+              "index": 57,
+              "start": 5,
+              "end": 17
+            },
+            {
+              "index": 57,
+              "start": 61,
+              "end": 93
+            },
+            {
+              "index": 57,
+              "start": 99,
+              "end": 126
+            }
+          ],
+          "observation": "El editor separa la investigación de estos pagos e identifica a las dos personas citadas.",
+          "support": "literal"
+        }
+      ],
+      "f05-correos-portal": [
+        {
+          "range": [
+            57,
+            58
+          ],
+          "time": "Línea 58",
+          "spans": [
+            {
+              "index": 57,
+              "start": 5,
+              "end": 17
+            },
+            {
+              "index": 57,
+              "start": 61,
+              "end": 93
+            },
+            {
+              "index": 57,
+              "start": 99,
+              "end": 126
+            }
+          ],
+          "observation": "El editor separa la investigación de estos pagos e identifica a las dos personas citadas.",
+          "support": "literal"
+        }
+      ],
+      "f05-correos-auto": [
+        {
+          "range": [
+            57,
+            58
+          ],
+          "time": "Línea 58",
+          "spans": [
+            {
+              "index": 57,
+              "start": 158,
+              "end": 179
+            },
+            {
+              "index": 57,
+              "start": 286,
+              "end": 324
+            },
+            {
+              "index": 57,
+              "start": 587,
+              "end": 601
+            }
+          ],
+          "observation": "La ficha describe la apertura de la pieza y la convocatoria a declarar. La fecha del auto y la vía procesal de admisión se documentan aparte.",
+          "support": "mixta"
+        }
+      ],
+      "f05-correos-auto-causa": [
+        {
+          "range": [
+            57,
+            58
+          ],
+          "time": "Línea 58",
+          "spans": [
+            {
+              "index": 57,
+              "start": 158,
+              "end": 179
+            },
+            {
+              "index": 57,
+              "start": 286,
+              "end": 324
+            },
+            {
+              "index": 57,
+              "start": 587,
+              "end": 601
+            }
+          ],
+          "observation": "La ficha describe la apertura de la pieza y la convocatoria a declarar. La fecha del auto y la vía procesal de admisión se documentan aparte.",
+          "support": "mixta"
+        }
+      ],
+      "study-f05-correos-apertura-2026": [
+        {
+          "range": [
+            57,
+            58
+          ],
+          "time": "Línea 58",
+          "spans": [
+            {
+              "index": 57,
+              "start": 158,
+              "end": 179
+            },
+            {
+              "index": 57,
+              "start": 286,
+              "end": 324
+            },
+            {
+              "index": 57,
+              "start": 587,
+              "end": 601
+            }
+          ],
+          "observation": "La ficha describe la apertura de la pieza y la convocatoria a declarar. La fecha del auto y la vía procesal de admisión se documentan aparte.",
+          "support": "mixta"
+        }
       ]
     },
     "ideas": [
@@ -18091,7 +21220,8 @@ const reviews = {
         "disposition": "variante",
         "occurrences": 4
       }
-    ]
+    ],
+    "passageAudit": true
   },
   "06": {
     "metadata": {
