@@ -11853,6 +11853,2609 @@ const reviews = {
           ],
           "observation": "Se comenta un acuerdo en torno al islote. La fecha y las partes se documentan aparte. Las condiciones citadas reflejan la versión oral."
         }
+      ],
+      "rv145-felipe-vi": [
+        {
+          "range": [
+            1404,
+            1412
+          ],
+          "time": "00:40:53",
+          "spans": [
+            {
+              "index": 1405,
+              "start": 0,
+              "end": 28
+            },
+            {
+              "index": 1409,
+              "start": 25,
+              "end": 37
+            },
+            {
+              "index": 1410,
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "observation": "Abad nombra a Felipe al hablar de su formación como rey. La ficha identifica a Felipe VI. La valoración sobre su carácter es del entrevistado.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F03",
+            "url": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
+            "contribution": "La ficha permite identificar a los participantes y el asunto del episodio. La atribución de cada declaración depende del diálogo."
+          },
+          "documentEvidence": {
+            "label": "RTVE · biografía de Felipe VI",
+            "url": "https://www.rtve.es/noticias/proclamacion-felipe-vi/biografia/"
+          }
+        }
+      ],
+      "rv145-edge-royal-title": [
+        {
+          "range": [
+            1404,
+            1412
+          ],
+          "time": "00:40:53",
+          "spans": [
+            {
+              "index": 1405,
+              "start": 0,
+              "end": 28
+            },
+            {
+              "index": 1409,
+              "start": 25,
+              "end": 37
+            },
+            {
+              "index": 1410,
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "observation": "Abad nombra a Felipe al hablar de su formación como rey. La ficha identifica a Felipe VI. La valoración sobre su carácter es del entrevistado.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F03",
+            "url": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
+            "contribution": "La ficha permite identificar a los participantes y el asunto del episodio. La atribución de cada declaración depende del diálogo."
+          }
+        }
+      ],
+      "rv145-episodio": [
+        {
+          "range": [
+            30,
+            35
+          ],
+          "time": "00:00:58",
+          "spans": [
+            {
+              "index": 31,
+              "start": 12,
+              "end": 27
+            },
+            {
+              "index": 34,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "La bienvenida da el nombre del programa y el del invitado. El número y la fecha se obtienen de la publicación.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F03",
+            "url": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
+            "contribution": "La ficha permite identificar a los participantes y el asunto del episodio. La atribución de cada declaración depende del diálogo."
+          }
+        }
+      ],
+      "rv145-alegaciones-vigilancia": [
+        {
+          "range": [
+            242,
+            252
+          ],
+          "time": "00:07:38",
+          "spans": [
+            {
+              "index": 244,
+              "start": 20,
+              "end": 36
+            },
+            {
+              "index": 247,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 249,
+              "start": 10,
+              "end": 32
+            }
+          ],
+          "observation": "El invitado describe un supuesto intercambio de vigilancia por protección. Se registra la alegación, sin dar por comprobados el acuerdo ni las grabaciones.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F03",
+            "url": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
+            "contribution": "La sinopsis identifica el tema de las grabaciones. El relato y las preguntas se distinguen en los subtítulos."
+          }
+        },
+        {
+          "range": [
+            252,
+            260
+          ],
+          "time": "00:07:55",
+          "spans": [
+            {
+              "index": 254,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 255,
+              "start": 31,
+              "end": 39
+            },
+            {
+              "index": 258,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "El presentador pregunta por la supuesta finalidad de la grabación. La respuesta generaliza sobre los servicios secretos sin aportar una prueba del caso.",
+          "support": "testimonio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F03",
+            "url": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
+            "contribution": "La sinopsis identifica el tema de las grabaciones. El relato y las preguntas se distinguen en los subtítulos."
+          }
+        }
+      ],
+      "rv145-edge-reported-topic": [
+        {
+          "range": [
+            242,
+            252
+          ],
+          "time": "00:07:38",
+          "spans": [
+            {
+              "index": 244,
+              "start": 20,
+              "end": 36
+            },
+            {
+              "index": 247,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 249,
+              "start": 10,
+              "end": 32
+            }
+          ],
+          "observation": "El invitado describe un supuesto intercambio de vigilancia por protección. Se registra la alegación, sin dar por comprobados el acuerdo ni las grabaciones.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F03",
+            "url": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
+            "contribution": "La sinopsis identifica el tema de las grabaciones. El relato y las preguntas se distinguen en los subtítulos."
+          }
+        },
+        {
+          "range": [
+            252,
+            260
+          ],
+          "time": "00:07:55",
+          "spans": [
+            {
+              "index": 254,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 255,
+              "start": 31,
+              "end": 39
+            },
+            {
+              "index": 258,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "El presentador pregunta por la supuesta finalidad de la grabación. La respuesta generaliza sobre los servicios secretos sin aportar una prueba del caso.",
+          "support": "testimonio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F03",
+            "url": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
+            "contribution": "La sinopsis identifica el tema de las grabaciones. El relato y las preguntas se distinguen en los subtítulos."
+          }
+        }
+      ],
+      "rv145-nueva-izquierda": [
+        {
+          "range": [
+            1036,
+            1045
+          ],
+          "time": "00:30:01",
+          "spans": [
+            {
+              "index": 1041,
+              "start": 15,
+              "end": 34
+            },
+            {
+              "index": 1042,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1042,
+              "start": 26,
+              "end": 39
+            },
+            {
+              "index": 1043,
+              "start": 0,
+              "end": 30
+            }
+          ],
+          "observation": "Se recuerda el paso al PSOE de una corriente vinculada a Izquierda Unida. La identificación como Nueva Izquierda y la aprobación formal proceden del documento enlazado.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo3-edge-3": [
+        {
+          "range": [
+            1036,
+            1045
+          ],
+          "time": "00:30:01",
+          "spans": [
+            {
+              "index": 1041,
+              "start": 15,
+              "end": 34
+            },
+            {
+              "index": 1042,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1042,
+              "start": 26,
+              "end": 39
+            },
+            {
+              "index": 1043,
+              "start": 0,
+              "end": 30
+            }
+          ],
+          "observation": "Se recuerda el paso al PSOE de una corriente vinculada a Izquierda Unida. La identificación como Nueva Izquierda y la aprobación formal proceden del documento enlazado.",
+          "support": "mixta"
+        }
+      ],
+      "study-f03-nueva-izquierda-2001": [
+        {
+          "range": [
+            1036,
+            1045
+          ],
+          "time": "00:30:01",
+          "spans": [
+            {
+              "index": 1041,
+              "start": 15,
+              "end": 34
+            },
+            {
+              "index": 1042,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1042,
+              "start": 26,
+              "end": 39
+            },
+            {
+              "index": 1043,
+              "start": 0,
+              "end": 30
+            }
+          ],
+          "observation": "Se recuerda el paso al PSOE de una corriente vinculada a Izquierda Unida. La identificación como Nueva Izquierda y la aprobación formal proceden del documento enlazado.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-almeida": [
+        {
+          "range": [
+            1041,
+            1044
+          ],
+          "time": "00:30:07",
+          "spans": [
+            {
+              "index": 1041,
+              "start": 15,
+              "end": 22
+            },
+            {
+              "index": 1042,
+              "start": 12,
+              "end": 16
+            },
+            {
+              "index": 1043,
+              "start": 15,
+              "end": 30
+            }
+          ],
+          "observation": "El apellido y la trayectoria política permiten identificar a Cristina Almeida mediante la referencia de contraste.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-lopez-garrido": [
+        {
+          "range": [
+            1041,
+            1044
+          ],
+          "time": "00:30:07",
+          "spans": [
+            {
+              "index": 1041,
+              "start": 27,
+              "end": 34
+            },
+            {
+              "index": 1042,
+              "start": 12,
+              "end": 16
+            },
+            {
+              "index": 1043,
+              "start": 15,
+              "end": 30
+            }
+          ],
+          "observation": "El apellido, junto a Almeida y al paso de la corriente al PSOE, permite identificar a Diego López Garrido en la documentación.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-elecciones-madrid-2021": [
+        {
+          "range": [
+            1007,
+            1013
+          ],
+          "time": "00:29:16",
+          "spans": [
+            {
+              "index": 1007,
+              "start": 23,
+              "end": 37
+            },
+            {
+              "index": 1009,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "index": 1010,
+              "start": 9,
+              "end": 21
+            }
+          ],
+          "observation": "El presentador alude a la candidatura de Iglesias frente a Ayuso en Madrid. El año y los resultados proceden del registro electoral.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo3-edge-8": [
+        {
+          "range": [
+            1007,
+            1013
+          ],
+          "time": "00:29:16",
+          "spans": [
+            {
+              "index": 1007,
+              "start": 23,
+              "end": 37
+            },
+            {
+              "index": 1009,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "index": 1010,
+              "start": 9,
+              "end": 21
+            }
+          ],
+          "observation": "El presentador alude a la candidatura de Iglesias frente a Ayuso en Madrid. El año y los resultados proceden del registro electoral.",
+          "support": "mixta"
+        }
+      ],
+      "study-f03-madrid-2021": [
+        {
+          "range": [
+            1007,
+            1013
+          ],
+          "time": "00:29:16",
+          "spans": [
+            {
+              "index": 1007,
+              "start": 23,
+              "end": 37
+            },
+            {
+              "index": 1009,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "index": 1010,
+              "start": 9,
+              "end": 21
+            }
+          ],
+          "observation": "El presentador alude a la candidatura de Iglesias frente a Ayuso en Madrid. El año y los resultados proceden del registro electoral.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-juan-carlos-i": [
+        {
+          "range": [
+            1228,
+            1231
+          ],
+          "time": "00:35:33",
+          "spans": [
+            {
+              "index": 1229,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 1229,
+              "start": 33,
+              "end": 37
+            },
+            {
+              "index": 1230,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El nombre se reparte entre dos líneas y se menciona en el contexto de la reina Sofía. La mención no confirma lo que luego se dice sobre su vida privada.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-pablo-i": [
+        {
+          "range": [
+            1136,
+            1137
+          ],
+          "time": "00:32:57",
+          "spans": [
+            {
+              "index": 1136,
+              "start": 0,
+              "end": 36
+            }
+          ],
+          "observation": "Se identifica a Pablo I y su parentesco con Sofía en la misma frase.",
+          "support": "literal"
+        }
+      ],
+      "rv145-tramo4-edge-3": [
+        {
+          "range": [
+            1136,
+            1137
+          ],
+          "time": "00:32:57",
+          "spans": [
+            {
+              "index": 1136,
+              "start": 0,
+              "end": 36
+            }
+          ],
+          "observation": "Se identifica a Pablo I y su parentesco con Sofía en la misma frase.",
+          "support": "literal"
+        }
+      ],
+      "rv145-federica": [
+        {
+          "range": [
+            1295,
+            1300
+          ],
+          "time": "00:37:36",
+          "spans": [
+            {
+              "index": 1296,
+              "start": 14,
+              "end": 22
+            },
+            {
+              "index": 1298,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "Abad alude a la madre de Sofía por su nombre de pila. La ficha biográfica completa la identificación. Solo se registra el parentesco.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-tramo4-edge-4": [
+        {
+          "range": [
+            1295,
+            1300
+          ],
+          "time": "00:37:36",
+          "spans": [
+            {
+              "index": 1296,
+              "start": 14,
+              "end": 22
+            },
+            {
+              "index": 1298,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "Abad alude a la madre de Sofía por su nombre de pila. La ficha biográfica completa la identificación. Solo se registra el parentesco.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-proclamacion-2014": [
+        {
+          "range": [
+            1357,
+            1365
+          ],
+          "time": "00:39:26",
+          "spans": [
+            {
+              "index": 1361,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1362,
+              "start": 29,
+              "end": 40
+            },
+            {
+              "index": 1363,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "observation": "Los interlocutores sitúan en 2014 el comienzo del reinado. La fecha exacta de proclamación se obtiene de la documentación institucional.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1404,
+            1412
+          ],
+          "time": "00:40:53",
+          "spans": [
+            {
+              "index": 1405,
+              "start": 0,
+              "end": 28
+            },
+            {
+              "index": 1409,
+              "start": 25,
+              "end": 37
+            },
+            {
+              "index": 1410,
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "observation": "El diálogo precisa que se refiere a Felipe y a su formación como rey. El acto de proclamación no se describe aquí.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-tramo4-edge-8": [
+        {
+          "range": [
+            1357,
+            1365
+          ],
+          "time": "00:39:26",
+          "spans": [
+            {
+              "index": 1361,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1362,
+              "start": 29,
+              "end": 40
+            },
+            {
+              "index": 1363,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "observation": "Los interlocutores sitúan en 2014 el comienzo del reinado. La fecha exacta de proclamación se obtiene de la documentación institucional.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1404,
+            1412
+          ],
+          "time": "00:40:53",
+          "spans": [
+            {
+              "index": 1405,
+              "start": 0,
+              "end": 28
+            },
+            {
+              "index": 1409,
+              "start": 25,
+              "end": 37
+            },
+            {
+              "index": 1410,
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "observation": "El diálogo precisa que se refiere a Felipe y a su formación como rey. El acto de proclamación no se describe aquí.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-constitucion": [
+        {
+          "range": [
+            2964,
+            2970
+          ],
+          "time": "01:24:22",
+          "spans": [
+            {
+              "index": 2965,
+              "start": 7,
+              "end": 38
+            },
+            {
+              "index": 2967,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2967,
+              "start": 34,
+              "end": 40
+            },
+            {
+              "index": 2968,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Se cita expresamente el artículo 116 al hablar de la disolución de las Cortes. La interpretación de los interlocutores debe cotejarse con el texto legal.",
+          "support": "literal"
+        }
+      ],
+      "rv145-fuerzas-armadas": [
+        {
+          "range": [
+            3047,
+            3059
+          ],
+          "time": "01:26:33",
+          "spans": [
+            {
+              "index": 3048,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "index": 3050,
+              "start": 5,
+              "end": 12
+            },
+            {
+              "index": 3056,
+              "start": 6,
+              "end": 14
+            },
+            {
+              "index": 3057,
+              "start": 3,
+              "end": 15
+            }
+          ],
+          "observation": "El supuesto envío del ejército a Ceuta se plantea como una posibilidad. La ficha encuadra la mención bajo Fuerzas Armadas.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-gobierno": [
+        {
+          "range": [
+            1368,
+            1376
+          ],
+          "time": "00:39:46",
+          "spans": [
+            {
+              "index": 1369,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 1371,
+              "start": 11,
+              "end": 16
+            },
+            {
+              "index": 1372,
+              "start": 5,
+              "end": 26
+            }
+          ],
+          "observation": "Abad atribuye al Gobierno la autorización de un desplazamiento y menciona a Defensa. El motivo que sugiere no está documentado en el pasaje.",
+          "support": "testimonio"
+        }
+      ],
+      "rv145-letizia": [
+        {
+          "range": [
+            1423,
+            1426
+          ],
+          "time": "00:41:34",
+          "spans": [
+            {
+              "index": 1423,
+              "start": 19,
+              "end": 35
+            },
+            {
+              "index": 1424,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "La pregunta identifica a los dos contrayentes. La fecha y el lugar de celebración se obtienen de la documentación, sin validar conjeturas sobre la pareja.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-boda-2004": [
+        {
+          "range": [
+            1423,
+            1426
+          ],
+          "time": "00:41:34",
+          "spans": [
+            {
+              "index": 1423,
+              "start": 19,
+              "end": 35
+            },
+            {
+              "index": 1424,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "La pregunta identifica a los dos contrayentes. La fecha y el lugar de celebración se obtienen de la documentación, sin validar conjeturas sobre la pareja.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo5-edge-4": [
+        {
+          "range": [
+            1423,
+            1426
+          ],
+          "time": "00:41:34",
+          "spans": [
+            {
+              "index": 1423,
+              "start": 19,
+              "end": 35
+            },
+            {
+              "index": 1424,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "La pregunta identifica a los dos contrayentes. La fecha y el lugar de celebración se obtienen de la documentación, sin validar conjeturas sobre la pareja.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo5-edge-5": [
+        {
+          "range": [
+            1423,
+            1426
+          ],
+          "time": "00:41:34",
+          "spans": [
+            {
+              "index": 1423,
+              "start": 19,
+              "end": 35
+            },
+            {
+              "index": 1424,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "La pregunta identifica a los dos contrayentes. La fecha y el lugar de celebración se obtienen de la documentación, sin validar conjeturas sobre la pareja.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo5-edge-6": [
+        {
+          "range": [
+            1423,
+            1426
+          ],
+          "time": "00:41:34",
+          "spans": [
+            {
+              "index": 1423,
+              "start": 19,
+              "end": 35
+            },
+            {
+              "index": 1424,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "La pregunta identifica a los dos contrayentes. La fecha y el lugar de celebración se obtienen de la documentación, sin validar conjeturas sobre la pareja.",
+          "support": "mixta"
+        }
+      ],
+      "study-f03-boda-2004": [
+        {
+          "range": [
+            1423,
+            1426
+          ],
+          "time": "00:41:34",
+          "spans": [
+            {
+              "index": 1423,
+              "start": 19,
+              "end": 35
+            },
+            {
+              "index": 1424,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "La pregunta identifica a los dos contrayentes. La fecha y el lugar de celebración se obtienen de la documentación, sin validar conjeturas sobre la pareja.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-vera": [
+        {
+          "range": [
+            2018,
+            2021
+          ],
+          "time": "00:58:17",
+          "spans": [
+            {
+              "index": 2018,
+              "start": 38,
+              "end": 39
+            },
+            {
+              "index": 2019,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 2019,
+              "start": 13,
+              "end": 32
+            }
+          ],
+          "observation": "El apellido Vera aparece junto al de Barrionuevo en la discusión sobre los GAL. El registro judicial permite precisar el nombre.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-congreso": [
+        {
+          "range": [
+            1842,
+            1846
+          ],
+          "time": "00:53:23",
+          "spans": [
+            {
+              "index": 1844,
+              "start": 0,
+              "end": 39
+            },
+            {
+              "index": 1845,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Abad identifica la cámara en la que cubría la actividad parlamentaria.",
+          "support": "literal"
+        }
+      ],
+      "rv145-amnistia-2024": [
+        {
+          "range": [
+            1757,
+            1763
+          ],
+          "time": "00:51:07",
+          "spans": [
+            {
+              "index": 1757,
+              "start": 13,
+              "end": 20
+            },
+            {
+              "index": 1759,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 1760,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "observation": "Los interlocutores comentan la aprobación de la amnistía al evocar una rueda de prensa. La referencia legal aporta el número y la fecha, sin autenticar una cita de Bolaños.",
+          "support": "mixta"
+        }
+      ],
+      "study-f03-amnistia-2024": [
+        {
+          "range": [
+            1757,
+            1763
+          ],
+          "time": "00:51:07",
+          "spans": [
+            {
+              "index": 1757,
+              "start": 13,
+              "end": 20
+            },
+            {
+              "index": 1759,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 1760,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "observation": "Los interlocutores comentan la aprobación de la amnistía al evocar una rueda de prensa. La referencia legal aporta el número y la fecha, sin autenticar una cita de Bolaños.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-galindo": [
+        {
+          "range": [
+            1983,
+            1987
+          ],
+          "time": "00:57:20",
+          "spans": [
+            {
+              "index": 1984,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Se nombra a Galindo en el intercambio sobre los GAL. El documento aporta la identificación completa. La mención no relata una sentencia.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-stampa": [
+        {
+          "range": [
+            2201,
+            2206
+          ],
+          "time": "01:03:07",
+          "spans": [
+            {
+              "index": 2202,
+              "start": 28,
+              "end": 38
+            },
+            {
+              "index": 2203,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "Vaquero recuerda haber invitado al fiscal. El subtítulo altera el apellido Stampa. El nombre completo y el número de la entrevista se contrastan con la publicación.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-podcast-111": [
+        {
+          "range": [
+            2201,
+            2206
+          ],
+          "time": "01:03:07",
+          "spans": [
+            {
+              "index": 2202,
+              "start": 28,
+              "end": 38
+            },
+            {
+              "index": 2203,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "Vaquero recuerda haber invitado al fiscal. El subtítulo altera el apellido Stampa. El nombre completo y el número de la entrevista se contrastan con la publicación.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo7-edge-10": [
+        {
+          "range": [
+            2201,
+            2206
+          ],
+          "time": "01:03:07",
+          "spans": [
+            {
+              "index": 2202,
+              "start": 28,
+              "end": 38
+            },
+            {
+              "index": 2203,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "Vaquero recuerda haber invitado al fiscal. El subtítulo altera el apellido Stampa. El nombre completo y el número de la entrevista se contrastan con la publicación.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo7-edge-11": [
+        {
+          "range": [
+            2201,
+            2206
+          ],
+          "time": "01:03:07",
+          "spans": [
+            {
+              "index": 2202,
+              "start": 28,
+              "end": 38
+            },
+            {
+              "index": 2203,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "Vaquero recuerda haber invitado al fiscal. El subtítulo altera el apellido Stampa. El nombre completo y el número de la entrevista se contrastan con la publicación.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-podcast-67": [
+        {
+          "range": [
+            2127,
+            2136
+          ],
+          "time": "01:01:16",
+          "spans": [
+            {
+              "index": 2127,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 2130,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "index": 2134,
+              "start": 9,
+              "end": 17
+            }
+          ],
+          "observation": "Vaquero explica por qué aplazó una entrevista con Villarejo. El número 67 se identifica por la ficha del otro episodio.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            2139,
+            2146
+          ],
+          "time": "01:01:35",
+          "spans": [
+            {
+              "index": 2140,
+              "start": 12,
+              "end": 20
+            },
+            {
+              "index": 2141,
+              "start": 11,
+              "end": 38
+            }
+          ],
+          "observation": "La continuación confirma que hubo varias visitas. No permite identificar por sí sola cuál de ellas fue la número 67.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-tramo7-edge-8": [
+        {
+          "range": [
+            2127,
+            2136
+          ],
+          "time": "01:01:16",
+          "spans": [
+            {
+              "index": 2127,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 2130,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "index": 2134,
+              "start": 9,
+              "end": 17
+            }
+          ],
+          "observation": "Vaquero explica por qué aplazó una entrevista con Villarejo. El número 67 se identifica por la ficha del otro episodio.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            2139,
+            2146
+          ],
+          "time": "01:01:35",
+          "spans": [
+            {
+              "index": 2140,
+              "start": 12,
+              "end": 20
+            },
+            {
+              "index": 2141,
+              "start": 11,
+              "end": 38
+            }
+          ],
+          "observation": "La continuación confirma que hubo varias visitas. No permite identificar por sí sola cuál de ellas fue la número 67.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-tramo7-edge-9": [
+        {
+          "range": [
+            2127,
+            2136
+          ],
+          "time": "01:01:16",
+          "spans": [
+            {
+              "index": 2127,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 2130,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "index": 2134,
+              "start": 9,
+              "end": 17
+            }
+          ],
+          "observation": "Vaquero explica por qué aplazó una entrevista con Villarejo. El número 67 se identifica por la ficha del otro episodio.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            2139,
+            2146
+          ],
+          "time": "01:01:35",
+          "spans": [
+            {
+              "index": 2140,
+              "start": 12,
+              "end": 20
+            },
+            {
+              "index": 2141,
+              "start": 11,
+              "end": 38
+            }
+          ],
+          "observation": "La continuación confirma que hubo varias visitas. No permite identificar por sí sola cuál de ellas fue la número 67.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-cronica": [
+        {
+          "range": [
+            559,
+            565
+          ],
+          "time": "00:17:09",
+          "spans": [
+            {
+              "index": 560,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 563,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "observation": "Abad se identifica como director de La Crónica. El nombre completo de la cabecera se obtiene por contraste. No se fija la duración con las cifras vacilantes de la entrevista.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo7-edge-12": [
+        {
+          "range": [
+            559,
+            565
+          ],
+          "time": "00:17:09",
+          "spans": [
+            {
+              "index": 560,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 563,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "observation": "Abad se identifica como director de La Crónica. El nombre completo de la cabecera se obtiene por contraste. No se fija la duración con las cifras vacilantes de la entrevista.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-asensio": [
+        {
+          "range": [
+            848,
+            851
+          ],
+          "time": "00:25:00",
+          "spans": [
+            {
+              "index": 848,
+              "start": 14,
+              "end": 36
+            },
+            {
+              "index": 849,
+              "start": 16,
+              "end": 28
+            }
+          ],
+          "observation": "Abad nombra a la persona con la que dice haberse enfrentado. El alcance del litigio se documenta por separado.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2437,
+            2441
+          ],
+          "time": "01:09:17",
+          "spans": [
+            {
+              "index": 2438,
+              "start": 29,
+              "end": 33
+            },
+            {
+              "index": 2439,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2440,
+              "start": 3,
+              "end": 10
+            }
+          ],
+          "observation": "La pregunta y la respuesta recuperan el nombre completo, dividido entre dos líneas, y lo sitúan en Almería. La caracterización es del entrevistado.",
+          "support": "literal"
+        }
+      ],
+      "rv145-tramo8-edge-2": [
+        {
+          "range": [
+            848,
+            851
+          ],
+          "time": "00:25:00",
+          "spans": [
+            {
+              "index": 848,
+              "start": 14,
+              "end": 36
+            },
+            {
+              "index": 849,
+              "start": 16,
+              "end": 28
+            }
+          ],
+          "observation": "Abad nombra a la persona con la que dice haberse enfrentado. El alcance del litigio se documenta por separado.",
+          "support": "testimonio"
+        }
+      ],
+      "rv145-poulin": [
+        {
+          "range": [
+            2792,
+            2798
+          ],
+          "time": "01:19:28",
+          "spans": [
+            {
+              "index": 2792,
+              "start": 21,
+              "end": 27
+            },
+            {
+              "index": 2794,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "index": 2795,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 2796,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El subtítulo transcribe el apellido como Paulín. La referencia al homicidio instruido en Almería por Garzón y la crónica permiten identificar a Christian Poulin.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-caso-poulin": [
+        {
+          "range": [
+            2792,
+            2798
+          ],
+          "time": "01:19:28",
+          "spans": [
+            {
+              "index": 2792,
+              "start": 21,
+              "end": 27
+            },
+            {
+              "index": 2794,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "index": 2795,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 2796,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El subtítulo transcribe el apellido como Paulín. La referencia al homicidio instruido en Almería por Garzón y la crónica permiten identificar a Christian Poulin.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo8-edge-3": [
+        {
+          "range": [
+            2792,
+            2798
+          ],
+          "time": "01:19:28",
+          "spans": [
+            {
+              "index": 2792,
+              "start": 21,
+              "end": 27
+            },
+            {
+              "index": 2794,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "index": 2795,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 2796,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El subtítulo transcribe el apellido como Paulín. La referencia al homicidio instruido en Almería por Garzón y la crónica permiten identificar a Christian Poulin.",
+          "support": "mixta"
+        }
+      ],
+      "study-f03-poulin-1992": [
+        {
+          "range": [
+            2792,
+            2798
+          ],
+          "time": "01:19:28",
+          "spans": [
+            {
+              "index": 2792,
+              "start": 21,
+              "end": 27
+            },
+            {
+              "index": 2794,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "index": 2795,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 2796,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El subtítulo transcribe el apellido como Paulín. La referencia al homicidio instruido en Almería por Garzón y la crónica permiten identificar a Christian Poulin.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-garzon": [
+        {
+          "range": [
+            2743,
+            2746
+          ],
+          "time": "01:18:11",
+          "spans": [
+            {
+              "index": 2744,
+              "start": 18,
+              "end": 36
+            },
+            {
+              "index": 2745,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Se identifica al juez por apellido, profesión y destino. La fuente enlazada completa el nombre.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-ataque-abad-1989": [
+        {
+          "range": [
+            2542,
+            2547
+          ],
+          "time": "01:12:23",
+          "spans": [
+            {
+              "index": 2542,
+              "start": 8,
+              "end": 31
+            },
+            {
+              "index": 2545,
+              "start": 15,
+              "end": 38
+            },
+            {
+              "index": 2546,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El entrevistado distingue dos ataques. Identifica el primero por el trayecto hacia su domicilio en verano. La fecha procede de la crónica.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2554,
+            2567
+          ],
+          "time": "01:12:45",
+          "spans": [
+            {
+              "index": 2557,
+              "start": 22,
+              "end": 36
+            },
+            {
+              "index": 2558,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2560,
+              "start": 6,
+              "end": 16
+            },
+            {
+              "index": 2563,
+              "start": 5,
+              "end": 22
+            },
+            {
+              "index": 2566,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El coche detenido en el camino de casa y los agresores con el rostro cubierto permiten contrastar este episodio con la crónica de 1989. El pasaje no establece la autoría.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo8-edge-10": [
+        {
+          "range": [
+            2542,
+            2547
+          ],
+          "time": "01:12:23",
+          "spans": [
+            {
+              "index": 2542,
+              "start": 8,
+              "end": 31
+            },
+            {
+              "index": 2545,
+              "start": 15,
+              "end": 38
+            },
+            {
+              "index": 2546,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El entrevistado distingue dos ataques. Identifica el primero por el trayecto hacia su domicilio en verano. La fecha procede de la crónica.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2554,
+            2567
+          ],
+          "time": "01:12:45",
+          "spans": [
+            {
+              "index": 2557,
+              "start": 22,
+              "end": 36
+            },
+            {
+              "index": 2558,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2560,
+              "start": 6,
+              "end": 16
+            },
+            {
+              "index": 2563,
+              "start": 5,
+              "end": 22
+            },
+            {
+              "index": 2566,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El coche detenido en el camino de casa y los agresores con el rostro cubierto permiten contrastar este episodio con la crónica de 1989. El pasaje no establece la autoría.",
+          "support": "mixta"
+        }
+      ],
+      "study-f03-ataque-abad-1989": [
+        {
+          "range": [
+            2542,
+            2547
+          ],
+          "time": "01:12:23",
+          "spans": [
+            {
+              "index": 2542,
+              "start": 8,
+              "end": 31
+            },
+            {
+              "index": 2545,
+              "start": 15,
+              "end": 38
+            },
+            {
+              "index": 2546,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El entrevistado distingue dos ataques. Identifica el primero por el trayecto hacia su domicilio en verano. La fecha procede de la crónica.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2554,
+            2567
+          ],
+          "time": "01:12:45",
+          "spans": [
+            {
+              "index": 2557,
+              "start": 22,
+              "end": 36
+            },
+            {
+              "index": 2558,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2560,
+              "start": 6,
+              "end": 16
+            },
+            {
+              "index": 2563,
+              "start": 5,
+              "end": 22
+            },
+            {
+              "index": 2566,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El coche detenido en el camino de casa y los agresores con el rostro cubierto permiten contrastar este episodio con la crónica de 1989. El pasaje no establece la autoría.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-ataque-abad-1992": [
+        {
+          "range": [
+            2595,
+            2609
+          ],
+          "time": "01:13:49",
+          "spans": [
+            {
+              "index": 2596,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 2596,
+              "start": 20,
+              "end": 34
+            },
+            {
+              "index": 2597,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2599,
+              "start": 19,
+              "end": 27
+            },
+            {
+              "index": 2603,
+              "start": 0,
+              "end": 36
+            }
+          ],
+          "observation": "El segundo relato describe disparos en la ciudad cuando Abad circulaba con escolta. La crónica de 1992 sitúa el ataque en una vía urbana y aporta la fecha.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo8-edge-11": [
+        {
+          "range": [
+            2595,
+            2609
+          ],
+          "time": "01:13:49",
+          "spans": [
+            {
+              "index": 2596,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 2596,
+              "start": 20,
+              "end": 34
+            },
+            {
+              "index": 2597,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2599,
+              "start": 19,
+              "end": 27
+            },
+            {
+              "index": 2603,
+              "start": 0,
+              "end": 36
+            }
+          ],
+          "observation": "El segundo relato describe disparos en la ciudad cuando Abad circulaba con escolta. La crónica de 1992 sitúa el ataque en una vía urbana y aporta la fecha.",
+          "support": "mixta"
+        }
+      ],
+      "study-f03-ataque-abad-1992": [
+        {
+          "range": [
+            2595,
+            2609
+          ],
+          "time": "01:13:49",
+          "spans": [
+            {
+              "index": 2596,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 2596,
+              "start": 20,
+              "end": 34
+            },
+            {
+              "index": 2597,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2599,
+              "start": 19,
+              "end": 27
+            },
+            {
+              "index": 2603,
+              "start": 0,
+              "end": 36
+            }
+          ],
+          "observation": "El segundo relato describe disparos en la ciudad cuando Abad circulaba con escolta. La crónica de 1992 sitúa el ataque en una vía urbana y aporta la fecha.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-muerte-asensio": [
+        {
+          "range": [
+            2716,
+            2726
+          ],
+          "time": "01:17:29",
+          "spans": [
+            {
+              "index": 2716,
+              "start": 4,
+              "end": 11
+            },
+            {
+              "index": 2722,
+              "start": 2,
+              "end": 36
+            },
+            {
+              "index": 2723,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2725,
+              "start": 9,
+              "end": 26
+            }
+          ],
+          "observation": "Abad distingue la muerte posterior de Asensio del homicidio mencionado antes. La crónica aporta el año. Estas palabras no identifican al autor.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo8-edge-12": [
+        {
+          "range": [
+            2716,
+            2726
+          ],
+          "time": "01:17:29",
+          "spans": [
+            {
+              "index": 2716,
+              "start": 4,
+              "end": 11
+            },
+            {
+              "index": 2722,
+              "start": 2,
+              "end": 36
+            },
+            {
+              "index": 2723,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2725,
+              "start": 9,
+              "end": 26
+            }
+          ],
+          "observation": "Abad distingue la muerte posterior de Asensio del homicidio mencionado antes. La crónica aporta el año. Estas palabras no identifican al autor.",
+          "support": "mixta"
+        }
+      ],
+      "study-f03-asensio-2004": [
+        {
+          "range": [
+            2716,
+            2726
+          ],
+          "time": "01:17:29",
+          "spans": [
+            {
+              "index": 2716,
+              "start": 4,
+              "end": 11
+            },
+            {
+              "index": 2722,
+              "start": 2,
+              "end": 36
+            },
+            {
+              "index": 2723,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2725,
+              "start": 9,
+              "end": 26
+            }
+          ],
+          "observation": "Abad distingue la muerte posterior de Asensio del homicidio mencionado antes. La crónica aporta el año. Estas palabras no identifican al autor.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo4-edge-1": [
+        {
+          "range": [
+            1108,
+            1115
+          ],
+          "time": "00:32:08",
+          "spans": [
+            {
+              "index": 1110,
+              "start": 7,
+              "end": 33
+            },
+            {
+              "index": 1111,
+              "start": 8,
+              "end": 22
+            }
+          ],
+          "observation": "Se menciona al padre de Felipe sin nombrarlo. El nombre de Juan Carlos I y el parentesco proceden de la ficha biográfica.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-tramo4-edge-2": [
+        {
+          "range": [
+            1404,
+            1412
+          ],
+          "time": "00:40:53",
+          "spans": [
+            {
+              "index": 1405,
+              "start": 0,
+              "end": 28
+            },
+            {
+              "index": 1409,
+              "start": 25,
+              "end": 37
+            },
+            {
+              "index": 1410,
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "observation": "Abad identifica a Sofía al describir la educación de Felipe. La referencia biográfica confirma el parentesco.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-tramo4-edge-6": [
+        {
+          "range": [
+            1324,
+            1329
+          ],
+          "time": "00:38:30",
+          "spans": [
+            {
+              "index": 1325,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 1326,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 1327,
+              "start": 6,
+              "end": 12
+            }
+          ],
+          "observation": "El entrevistado evoca el viaje por el lugar y la cacería. La atribución a Juan Carlos I, la fecha y las disculpas se documentan aparte.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo5-edge-7": [
+        {
+          "range": [
+            1655,
+            1668
+          ],
+          "time": "00:48:09",
+          "spans": [
+            {
+              "index": 1656,
+              "start": 21,
+              "end": 30
+            },
+            {
+              "index": 1660,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1665,
+              "start": 25,
+              "end": 33
+            },
+            {
+              "index": 1666,
+              "start": 27,
+              "end": 40
+            },
+            {
+              "index": 1667,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Abad sitúa a Bono en un congreso para decidir la dirección del PSOE. El número del congreso y las cifras de votos se obtienen del registro del partido.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1674,
+            1683
+          ],
+          "time": "00:48:46",
+          "spans": [
+            {
+              "index": 1676,
+              "start": 19,
+              "end": 36
+            },
+            {
+              "index": 1677,
+              "start": 2,
+              "end": 21
+            }
+          ],
+          "observation": "Abad relata que se impuso Zapatero. El resultado se contrasta con la documentación. La intención que atribuye a los votantes es su interpretación.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo5-edge-8": [
+        {
+          "range": [
+            1655,
+            1668
+          ],
+          "time": "00:48:09",
+          "spans": [
+            {
+              "index": 1656,
+              "start": 21,
+              "end": 30
+            },
+            {
+              "index": 1660,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1665,
+              "start": 25,
+              "end": 33
+            },
+            {
+              "index": 1666,
+              "start": 27,
+              "end": 40
+            },
+            {
+              "index": 1667,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Abad sitúa a Bono en un congreso para decidir la dirección del PSOE. El número del congreso y las cifras de votos se obtienen del registro del partido.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1674,
+            1683
+          ],
+          "time": "00:48:46",
+          "spans": [
+            {
+              "index": 1676,
+              "start": 19,
+              "end": 36
+            },
+            {
+              "index": 1677,
+              "start": 2,
+              "end": 21
+            }
+          ],
+          "observation": "Abad relata que se impuso Zapatero. El resultado se contrasta con la documentación. La intención que atribuye a los votantes es su interpretación.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo5-edge-9": [
+        {
+          "range": [
+            1655,
+            1668
+          ],
+          "time": "00:48:09",
+          "spans": [
+            {
+              "index": 1656,
+              "start": 21,
+              "end": 30
+            },
+            {
+              "index": 1660,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 1665,
+              "start": 25,
+              "end": 33
+            },
+            {
+              "index": 1666,
+              "start": 27,
+              "end": 40
+            },
+            {
+              "index": 1667,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "Abad sitúa a Bono en un congreso para decidir la dirección del PSOE. El número del congreso y las cifras de votos se obtienen del registro del partido.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1674,
+            1683
+          ],
+          "time": "00:48:46",
+          "spans": [
+            {
+              "index": 1676,
+              "start": 19,
+              "end": 36
+            },
+            {
+              "index": 1677,
+              "start": 2,
+              "end": 21
+            }
+          ],
+          "observation": "Abad relata que se impuso Zapatero. El resultado se contrasta con la documentación. La intención que atribuye a los votantes es su interpretación.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo6-edge-3": [
+        {
+          "range": [
+            1771,
+            1788
+          ],
+          "time": "00:51:33",
+          "spans": [
+            {
+              "index": 1773,
+              "start": 10,
+              "end": 34
+            },
+            {
+              "index": 1774,
+              "start": 3,
+              "end": 10
+            },
+            {
+              "index": 1782,
+              "start": 19,
+              "end": 36
+            },
+            {
+              "index": 1783,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "observation": "Al comentar la moción de Tamames se identifica a Sánchez entre quienes respondieron. El papel formal del Gobierno se documenta en el registro parlamentario.",
+          "support": "testimonio"
+        }
+      ],
+      "rv145-tramo6-edge-9": [
+        {
+          "range": [
+            1802,
+            1809
+          ],
+          "time": "00:52:18",
+          "spans": [
+            {
+              "index": 1802,
+              "start": 17,
+              "end": 33
+            },
+            {
+              "index": 1806,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "El diálogo sitúa a Anguita en el contexto parlamentario. La condición de diputado y las legislaturas se obtienen de la ficha del Congreso.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-tramo6-edge-15": [
+        {
+          "range": [
+            2018,
+            2024
+          ],
+          "time": "00:58:17",
+          "spans": [
+            {
+              "index": 2019,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 2020,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 2022,
+              "start": 17,
+              "end": 37
+            }
+          ],
+          "observation": "La conversación alude a la salida de prisión de Vera y Barrionuevo. Los indultos parciales y su extensión se acreditan con los decretos. El motivo insinuado queda sin corroborar.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-tramo6-edge-16": [
+        {
+          "range": [
+            2018,
+            2024
+          ],
+          "time": "00:58:17",
+          "spans": [
+            {
+              "index": 2019,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 2020,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 2022,
+              "start": 17,
+              "end": 37
+            }
+          ],
+          "observation": "La conversación alude a la salida de prisión de Vera y Barrionuevo. Los indultos parciales y su extensión se acreditan con los decretos. El motivo insinuado queda sin corroborar.",
+          "support": "contexto"
+        }
+      ],
+      "study-f03-indultos-1998": [
+        {
+          "range": [
+            2018,
+            2024
+          ],
+          "time": "00:58:17",
+          "spans": [
+            {
+              "index": 2019,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 2020,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 2022,
+              "start": 17,
+              "end": 37
+            }
+          ],
+          "observation": "La conversación alude a la salida de prisión de Vera y Barrionuevo. Los indultos parciales y su extensión se acreditan con los decretos. El motivo insinuado queda sin corroborar.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-tramo8-edge-4": [
+        {
+          "range": [
+            2712,
+            2722
+          ],
+          "time": "01:17:22",
+          "spans": [
+            {
+              "index": 2713,
+              "start": 1,
+              "end": 16
+            },
+            {
+              "index": 2719,
+              "start": 1,
+              "end": 18
+            },
+            {
+              "index": 2717,
+              "start": 16,
+              "end": 23
+            }
+          ],
+          "observation": "Se atribuye a Asensio la muerte de una persona que aquí no se nombra. El nombre de la víctima aparece más adelante. Las fases procesales constan en la crónica.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2792,
+            2798
+          ],
+          "time": "01:19:28",
+          "spans": [
+            {
+              "index": 2792,
+              "start": 3,
+              "end": 10
+            },
+            {
+              "index": 2792,
+              "start": 21,
+              "end": 27
+            },
+            {
+              "index": 2794,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "index": 2796,
+              "start": 2,
+              "end": 8
+            }
+          ],
+          "observation": "Abad distingue instrucción y juicio. La documentación identifica a Poulin y permite comprobar la actuación del juez en el procedimiento contra Asensio.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo8-edge-5": [
+        {
+          "range": [
+            2792,
+            2798
+          ],
+          "time": "01:19:28",
+          "spans": [
+            {
+              "index": 2792,
+              "start": 3,
+              "end": 10
+            },
+            {
+              "index": 2792,
+              "start": 21,
+              "end": 27
+            },
+            {
+              "index": 2794,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "index": 2796,
+              "start": 2,
+              "end": 8
+            }
+          ],
+          "observation": "Abad distingue instrucción y juicio. La documentación identifica a Poulin y permite comprobar la actuación del juez en el procedimiento contra Asensio.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo8-edge-6": [
+        {
+          "range": [
+            2741,
+            2750
+          ],
+          "time": "01:18:08",
+          "spans": [
+            {
+              "index": 2741,
+              "start": 4,
+              "end": 10
+            },
+            {
+              "index": 2744,
+              "start": 29,
+              "end": 36
+            },
+            {
+              "index": 2745,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2748,
+              "start": 16,
+              "end": 36
+            }
+          ],
+          "observation": "El relato identifica a Garzón como juez destinado en Almería antes de su traslado. Los motivos que aduce el interlocutor no quedan acreditados.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2785,
+            2793
+          ],
+          "time": "01:19:14",
+          "spans": [
+            {
+              "index": 2787,
+              "start": 10,
+              "end": 36
+            },
+            {
+              "index": 2788,
+              "start": 0,
+              "end": 34
+            },
+            {
+              "index": 2791,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 2792,
+              "start": 21,
+              "end": 27
+            }
+          ],
+          "observation": "Se identifican los órganos de destino. El puesto y su fecha se precisan con el documento externo.",
+          "support": "mixta"
+        }
+      ],
+      "rv145-tramo9-edge-1": [
+        {
+          "range": [
+            3179,
+            3189
+          ],
+          "time": "01:30:13",
+          "spans": [
+            {
+              "index": 3179,
+              "start": 25,
+              "end": 36
+            },
+            {
+              "index": 3182,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3184,
+              "start": 9,
+              "end": 18
+            },
+            {
+              "index": 3185,
+              "start": 9,
+              "end": 25
+            }
+          ],
+          "observation": "Los participantes hablan de un acuerdo sobre Perejil. Los gobiernos intervinientes y los términos diplomáticos se identifican en el documento, sin atribuirles aquí una negociación secreta.",
+          "support": "contexto"
+        }
+      ],
+      "rv145-tramo9-edge-2": [
+        {
+          "range": [
+            3179,
+            3189
+          ],
+          "time": "01:30:13",
+          "spans": [
+            {
+              "index": 3179,
+              "start": 25,
+              "end": 36
+            },
+            {
+              "index": 3182,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3184,
+              "start": 9,
+              "end": 18
+            },
+            {
+              "index": 3185,
+              "start": 9,
+              "end": 25
+            }
+          ],
+          "observation": "Los participantes hablan de un acuerdo sobre Perejil. Los gobiernos intervinientes y los términos diplomáticos se identifican en el documento, sin atribuirles aquí una negociación secreta.",
+          "support": "contexto"
+        }
+      ],
+      "study-f03-abad-prision-1992": [
+        {
+          "range": [
+            2386,
+            2392
+          ],
+          "time": "01:07:56",
+          "spans": [
+            {
+              "index": 2387,
+              "start": 33,
+              "end": 35
+            },
+            {
+              "index": 2388,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 2389,
+              "start": 0,
+              "end": 21
+            }
+          ],
+          "observation": "Abad relata en primera persona su ingreso en prisión y el motivo. La fecha y la duración se contrastan con la prensa de la época.",
+          "support": "mixta"
+        }
       ]
     },
     "ideas": [
@@ -12012,7 +14615,8 @@ const reviews = {
         "disposition": "alta en la fuente",
         "occurrences": 3
       }
-    ]
+    ],
+    "passageAudit": true
   },
   "04": {
     "metadata": {
@@ -22857,10 +25461,10 @@ function addReviewedSources(code,review){
    if(!refs?.length)continue;
    const description=refs.map(pin=>pin.observation).join(" ");
    const notes=(record.podcastNotes||[]).filter(n=>n.passageReview!==code);
-   if(refs.some(pin=>pin.episodeEvidence)&&/sinopsis|resumen.editorial|no transcrita/i.test([record.note,record.claimStatus,notes[0]?.status].join(" "))){
+   if(refs.some(pin=>pin.episodeEvidence)&&/sinopsis|resumen.editorial|no transcrita|no se dispone todavía|hasta disponer del texto/i.test([record.note,record.claimStatus,notes[0]?.status].join(" "))){
     record.note=description;
     record.claimStatus="mencion_en_la_transcripcion";
-    for(const n of notes)if(/sinopsis|resumen.editorial|no transcrita/i.test(n.status+" "+n.title)){
+    for(const n of notes)if(/sinopsis|resumen.editorial|no transcrita|no se dispone todavía|hasta disponer del texto/i.test(n.status+" "+n.title+" "+n.text)){
      n.text=description;
      n.status="referencia_editorial";
     }
