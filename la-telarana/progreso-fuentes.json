@@ -14418,8 +14418,8 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 99,
-            "relations": 104,
+            "entities": 107,
+            "relations": 112,
             "biographies": 0,
             "statements": 0,
             "independentChecks": 63,
@@ -14560,6 +14560,23 @@
           "textComplete": true,
           "sha256": "8e91e352fc634dd8565ad46e303119ccf2e65bf3543924808e918255716dabbb",
           "hashBasis": "segmentos UTF8 del corpus TXT recuperado por líneas 6668–9891, LF entre líneas sin LF final"
+        },
+        "passageReview": {
+          "readAt": "2026-12-21",
+          "priorCounts": {
+            "entidad": 99,
+            "relacion": 104,
+            "idea": 107,
+            "acontecimiento": 26
+          },
+          "nameCases": 8,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 107,
+            "relacion": 112,
+            "idea": 109,
+            "acontecimiento": 26
+          }
         }
       },
       {
