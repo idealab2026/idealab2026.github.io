@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "06": "/la-telarana/infografias/f06-resumen-villarejo-encargos-y-archivos.png",
   "07": "/la-telarana/infografias/f07-resumen-chicote-del-indicio-a-la-portada.png",
   "08": "/la-telarana/infografias/f08-resumen-carvajal-y-villarejo.png",
-  "09": "/la-telarana/infografias/f09-inteligencia-archivos-y-adamuz.png",
+  "09": "/la-telarana/infografias/f09-resumen-villarejo-la-custodia-de-los-archivos.png",
   "10": "/la-telarana/infografias/f10-de-prada-novela-e-historia.png",
   "94": "/la-telarana/infografias/f94-obama-ia-confianza-democratica.png",
   "95": "/la-telarana/infografias/f95-palantir-promesa-prueba.png",

@@ -66,7 +66,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
   "09":{
     title:"Vaquero Podcast · Villarejo sobre inteligencia y archivos",
     url:"https://www.youtube.com/watch?v=10vGOskN6hY",evidence:true,referencesOnly:true,captionCount:3972,
-    infographic:"/la-telarana/infografias/f09-inteligencia-archivos-y-adamuz.png"
+    infographic:"/la-telarana/infografias/f09-resumen-villarejo-la-custodia-de-los-archivos.png"
   },
   "10":{
     title:"La historia oculta de España · Juan Manuel de Prada",

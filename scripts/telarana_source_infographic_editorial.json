@@ -514,102 +514,67 @@
   },
   {
     "code": "09",
-    "file": "f09-inteligencia-archivos-y-adamuz.png",
+    "file": "f09-resumen-villarejo-la-custodia-de-los-archivos.png",
     "tags": "PÓDCAST  ·  F09",
-    "title": "Inteligencia, archivos\ny versiones",
-    "credit": "Roberto Vaquero entrevista a José Manuel Villarejo",
+    "title": "¿Quién guarda\nlos archivos?",
+    "credit": "Roberto Vaquero y José Manuel Villarejo\nVaquero Podcast",
     "accent": "4E6254",
     "tint": "E8ECDD",
-    "thesis": "Villarejo discute inteligencia y política, cita fuentes indirectas y ofrece su lectura de Adamuz. Cada tema requiere un tipo diferente de comprobación.",
-    "section": "Qué se discute en el episodio",
+    "thesis": "Villarejo pidió al juez que entregara sus archivos al CNI para evitar filtraciones. Meses después se difundieron sus conversaciones con Corinna Larsen.",
+    "section": "La información que cambia de manos",
     "keys": [
       {
-        "title": "Inteligencia exterior",
-        "body": "El invitado menciona a servicios marroquíes. Sus versiones requieren corroboración.",
-        "icon": "globe"
-      },
-      {
-        "title": "Información privada",
-        "body": "Las alusiones personales se registran como alegaciones. Su difusión exige respaldo.",
-        "icon": "lock.shield"
-      },
-      {
-        "title": "Testimonio de terceros",
-        "body": "Parte del relato se apoya en información que Villarejo atribuye a otras personas.",
-        "icon": "person.2"
-      },
-      {
-        "title": "Archivos y control",
-        "body": "El diálogo plantea el acceso a materiales sensibles y quién debe custodiar esos archivos.",
-        "icon": "archivebox"
-      },
-      {
-        "title": "El accidente de Adamuz",
-        "body": "Villarejo propone una lectura política. La investigación técnica examina las causas.",
-        "icon": "train.side.front.car"
-      },
-      {
-        "title": "Qué aporta el registro",
-        "body": "Una ficha permite saber quién interviene y qué se menciona. La prueba se busca aparte.",
+        "title": "El informe PISA",
+        "period": "16:30",
+        "body": "Villarejo niega haber redactado el informe sobre la financiación de Podemos. Dice que intentó ampliar la información al coincidir con Hugo Carvajal en prisión.",
         "icon": "doc.text"
-      }
-    ],
-    "topics": [
-      {
-        "title": "Marruecos",
-        "body": "",
-        "icon": "globe"
       },
       {
-        "title": "Inteligencia",
-        "body": "",
-        "icon": "eye"
-      },
-      {
-        "title": "CNI",
-        "body": "",
-        "icon": "building.columns"
-      },
-      {
-        "title": "Fuentes indirectas",
-        "body": "",
-        "icon": "bubble.left"
-      },
-      {
-        "title": "Privacidad",
-        "body": "",
-        "icon": "lock.shield"
-      },
-      {
-        "title": "Archivos",
-        "body": "",
+        "title": "El archivo Jano",
+        "period": "21:51",
+        "body": "Según su versión, en 2015 le encargaron recuperar documentos del CNI. Creía que Juan Carlos I había entregado a Corinna Larsen parte del archivo como precaución.",
         "icon": "archivebox"
       },
       {
-        "title": "Adamuz",
-        "body": "",
+        "title": "Su aviso de 2014",
+        "period": "26:15",
+        "body": "Afirma que avisó al PP de que la inteligencia marroquí disponía de información privada sobre políticos españoles. No aporta pruebas de que Marruecos la utilizara.",
+        "icon": "globe"
+      },
+      {
+        "title": "Las vías de Adamuz",
+        "period": "32:20",
+        "body": "Villarejo reclama más inversión en las vías al crecer el tráfico tras la entrada de nuevos operadores. Su crítica al gasto no establece la causa del accidente.",
         "icon": "train.side.front.car"
       },
       {
-        "title": "Verificación",
-        "body": "",
-        "icon": "checkmark.seal"
+        "title": "Los archivos de Dina",
+        "period": "1:00:38",
+        "body": "Villarejo admite que recibió una copia de archivos del móvil de Dina Bousselham. Sostiene que la guardó para examinar su interés y niega haberla difundido.",
+        "icon": "phone"
+      },
+      {
+        "title": "Terceros grabados",
+        "period": "1:22:02",
+        "body": "Villarejo cuenta que las cámaras de las saunas grababan hasta el día siguiente. Así quedaron registradas personas ajenas al objetivo de la vigilancia.",
+        "icon": "eye"
       }
     ],
-    "reading": "Separar versión y constatación",
+    "topics": [],
+    "reading": "Dos estrategias de inteligencia",
     "notes": [
       {
-        "title": "Cómo leer una alusión",
-        "body": "Importa distinguir si el invitado vio el hecho, consultó un documento o se apoya en un tercero. Cada caso pide un contraste diferente.",
-        "icon": "mic"
+        "title": "La baza de Carvajal",
+        "body": "Villarejo cree que el exjefe de inteligencia venezolano podía reducir su pena en EE. UU. entregando más información.",
+        "icon": "person"
       },
       {
-        "title": "El comunicado inicial",
-        "body": "El comunicado de Transportes del 19 de enero documenta el descarrilamiento de Adamuz y las primeras actuaciones de la comisión.",
-        "icon": "doc.text"
+        "title": "La red cubana en Miami",
+        "body": "Atribuye a Cuba la capacidad de infiltrar informantes entre los opositores a Castro en Miami y de anticipar atentados.",
+        "icon": "network"
       }
     ],
-    "footer": "Una pista permite buscar evidencia. El alcance de una conclusión depende del documento, el testimonio y la verificación disponible."
+    "footer": "Tras perder el control de sus archivos, Villarejo decidió publicar notas y correos del encargo de 2015 para dejar constancia de lo que hizo."
   },
   {
     "code": "10",
