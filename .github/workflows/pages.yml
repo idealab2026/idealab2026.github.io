@@ -510,7 +510,8 @@ jobs:
           cp la-telarana/passage-reviews.js dist/la-telarana/passage-reviews.js
           cp la-telarana/source-analysis-links.js dist/la-telarana/source-analysis-links.js
           mkdir -p dist/la-telarana/lectura/f91-03
-          cp la-telarana/lectura/f91-03/{index.html,lector.css,lector.js} dist/la-telarana/lectura/f91-03/
+          cp la-telarana/lectura/f91-03/{lector.css,lector.js} dist/la-telarana/lectura/f91-03/
+          node scripts/pack_telarana_f91.mjs > dist/la-telarana/lectura/f91-03/index.html
           node --check dist/la-telarana/lectura/f91-03/lector.js
           mkdir -p dist/la-telarana/analisis-fuente
           cp la-telarana/analisis-fuente/index.html la-telarana/analisis-fuente/styles.css la-telarana/analisis-fuente/private-view.css la-telarana/analisis-fuente/visual-data.js la-telarana/analisis-fuente/visual.js la-telarana/analisis-fuente/f01-transcript.json la-telarana/analisis-fuente/f01-analysis-map.json la-telarana/analisis-fuente/f95-transcript.json la-telarana/analisis-fuente/f96-transcript.json la-telarana/analisis-fuente/f97-transcript.json dist/la-telarana/analisis-fuente/
