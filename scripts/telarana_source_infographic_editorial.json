@@ -450,102 +450,67 @@
   },
   {
     "code": "08",
-    "file": "f08-venezuela-villarejo-documentos.png",
+    "file": "f08-resumen-carvajal-y-villarejo.png",
     "tags": "PÓDCAST  ·  F08",
-    "title": "Venezuela según\nVillarejo",
-    "credit": "Roberto Vaquero · Vaquero Podcast #67",
+    "title": "Carvajal y\nVillarejo",
+    "credit": "José Manuel Villarejo y Roberto Vaquero\nVaquero Podcast #67",
     "accent": "784237",
     "tint": "F0E2DA",
-    "thesis": "Villarejo enlaza en su relato la política venezolana y la española. La entrevista permite distinguir sus pronósticos, sus versiones y los hechos contrastables.",
-    "section": "Seis claves para seguir el relato",
+    "thesis": "Villarejo compartió módulo en prisión con Hugo Carvajal, exjefe de la inteligencia venezolana. Dice que sus conversaciones le dieron pistas sobre pagos de la petrolera estatal.",
+    "section": "De Venezuela a los juzgados españoles",
     "keys": [
       {
-        "title": "Maduro y el futuro",
-        "body": "El entrevistador plantea qué pasaría si cambia el poder en Venezuela. Es un escenario.",
-        "icon": "globe"
-      },
-      {
-        "title": "Políticos españoles",
-        "body": "Zapatero e Iglesias aparecen en el episodio. Las menciones se comprueban por separado.",
-        "icon": "person.2"
-      },
-      {
-        "title": "El relato sobre Podemos",
-        "body": "El invitado describe supuestas reuniones en Venezuela. La versión queda atribuida a él.",
-        "icon": "bubble.left"
-      },
-      {
-        "title": "Carvajal y una carta",
-        "body": "Villarejo relata que tuvo noticia de una carta. La pieza original permitiría cotejarla.",
-        "icon": "envelope"
-      },
-      {
-        "title": "Acceso a la prueba",
-        "body": "La entrevista discute el acceso a documentación y el tiempo para preparar la defensa.",
-        "icon": "folder"
-      },
-      {
-        "title": "La vía judicial",
-        "body": "La Audiencia Nacional archivó las actuaciones sobre financiación ilegal de Podemos en 2022.",
-        "icon": "doc.text"
-      }
-    ],
-    "topics": [
-      {
-        "title": "Venezuela",
-        "body": "",
-        "icon": "globe"
-      },
-      {
-        "title": "Nicolás Maduro",
-        "body": "",
-        "icon": "person"
-      },
-      {
-        "title": "Política española",
-        "body": "",
-        "icon": "building.columns"
-      },
-      {
-        "title": "Podemos",
-        "body": "",
+        "title": "Los contactos políticos",
+        "period": "16:11",
+        "body": "Villarejo sostiene que veteranos comunistas facilitaron reuniones en Venezuela a miembros del futuro Podemos. Atribuye a Carvajal parte de su información.",
         "icon": "person.3"
       },
       {
-        "title": "Hugo Carvajal",
-        "body": "",
-        "icon": "person.text.rectangle"
+        "title": "La extradición",
+        "period": "19:30",
+        "body": "Villarejo aconsejó a Carvajal que ofreciera al PSOE información sobre Podemos para evitar la extradición a EE. UU. No consta que llegaran a un acuerdo.",
+        "icon": "airplane"
       },
       {
-        "title": "Pronósticos",
-        "body": "",
-        "icon": "chart.bar"
+        "title": "El futuro de Maduro",
+        "period": "28:29",
+        "body": "Villarejo pronosticó que la presión de Estados Unidos provocaría una ruptura en el círculo de Maduro. Apostaba por que sus propios colaboradores lo apartarían.",
+        "icon": "globe"
       },
       {
-        "title": "Acceso a documentos",
-        "body": "",
-        "icon": "folder"
+        "title": "Policía y empresario",
+        "period": "1:03:54",
+        "body": "Dice que siguió como policía en activo para que sus informes tuvieran validez. Trabajaba sin comisaría a su cargo, sin personal asignado y sin coche oficial.",
+        "icon": "briefcase"
       },
       {
-        "title": "Archivo judicial",
-        "body": "",
-        "icon": "doc.text"
+        "title": "Los correos de Guinea",
+        "period": "1:18:11",
+        "body": "Según Villarejo, los mensajes del CNI indicaban quién debía adelantar dinero y qué sociedad debía evitar. Los usó para defender que actuaba por encargo del Estado.",
+        "icon": "envelope"
+      },
+      {
+        "title": "Una empresa creíble",
+        "period": "1:19:29",
+        "body": "Una web vacía delata una tapadera, explica Villarejo. Para sostenerla necesitaba actividad real, empleados en nómina, alquileres, facturas e impuestos.",
+        "icon": "building.2"
       }
     ],
-    "reading": "De la mención al expediente",
+    "topics": [],
+    "reading": "La defensa desde la cárcel",
     "notes": [
       {
-        "title": "Relatos y documentos",
-        "body": "Un pronóstico se contrasta con hechos posteriores. Un relato de terceros necesita el documento o testimonio original.",
-        "icon": "magnifyingglass"
+        "title": "Acceso a los mensajes",
+        "body": "Villarejo dice que solo pudo entregar a su abogado la correspondencia con el CNI cuando recuperó la libertad.",
+        "icon": "lock"
       },
       {
-        "title": "El archivo de 2022",
-        "body": "La resolución acredita el cierre de un procedimiento concreto sobre financiación ilegal. Su alcance se lee en el expediente.",
-        "icon": "archivebox"
+        "title": "Los registros de la celda",
+        "body": "Según su relato, tras cada registro le daban veinte minutos para ordenar sus cosas. Si no terminaba a tiempo, le abrían un parte.",
+        "icon": "clock"
       }
     ],
-    "footer": "Para evaluar una afirmación del episodio conviene identificar el pasaje, la persona que la formula y la documentación que le corresponde."
+    "footer": "Villarejo cuenta que aprovechó su turno de última palabra para defender ante el tribunal que había actuado por patriotismo."
   },
   {
     "code": "09",
