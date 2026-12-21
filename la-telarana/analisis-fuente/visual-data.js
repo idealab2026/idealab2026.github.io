@@ -34,7 +34,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
     title:"Vaquero Podcast #145 · Entrevista a Joaquín Abad",
     url:"https://www.youtube.com/watch?v=vUxPc3dTw5Y",evidence:true,captionCount:3224,example:"rv145-edge-interview",
     method:"Subtítulos automáticos y declaraciones atribuidas. El título editorial y las especulaciones de los interlocutores no son pruebas. Audio pendiente de cotejo.",
-    infographic:"/la-telarana/infografias/f03-entrevista-y-evidencia.png"
+    infographic:"/la-telarana/infografias/f03-resumen-joaquin-abad-prensa-y-poder.png"
   },
   "04":{
     title:"La cara oculta de la Historia · Corrupción política en España",

@@ -2,7 +2,7 @@
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "01": "/la-telarana/infografias/f01-resumen-villarejo-y-los-archivos.png",
   "02": "/la-telarana/infografias/f02-resumen-ceuta-frontera-y-elecciones.png",
-  "03": "/la-telarana/infografias/f03-entrevista-y-evidencia.png",
+  "03": "/la-telarana/infografias/f03-resumen-joaquin-abad-prensa-y-poder.png",
   "04": "/la-telarana/infografias/f04-seis-casos-de-corrupcion-en-espana.png",
   "05": "/la-telarana/infografias/f05-mapa-politico-y-prueba-judicial.png",
   "06": "/la-telarana/infografias/f06-villarejo-testimonio-y-prueba.png",

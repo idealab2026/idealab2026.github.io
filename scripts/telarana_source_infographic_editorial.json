@@ -129,102 +129,67 @@
   },
   {
     "code": "03",
-    "file": "f03-entrevista-y-evidencia.png",
+    "file": "f03-resumen-joaquin-abad-prensa-y-poder.png",
     "tags": "PÓDCAST  ·  F03",
-    "title": "Joaquín Abad\nante el micrófono",
-    "credit": "Roberto Vaquero · Vaquero Podcast #145",
+    "title": "La prensa frente\nal poder",
+    "credit": "Joaquín Abad y Roberto Vaquero\nVaquero Podcast #145",
     "accent": "733C4C",
     "tint": "F0E2E5",
-    "thesis": "La entrevista reúne recuerdos, interpretaciones y afirmaciones de Joaquín Abad sobre política y monarquía. Cada clase de afirmación admite una comprobación distinta.",
-    "section": "Seis pistas para leer el episodio",
+    "thesis": "Joaquín Abad guardaba las grabaciones de sus entrevistas. Cuando un político negó las declaraciones que había publicado su diario, Abad sacó la cinta.",
+    "section": "Quién guarda la información y para qué",
     "keys": [
       {
-        "title": "La presentación",
-        "body": "Los subtítulos y la ficha editorial permiten identificar a Roberto Vaquero y a Joaquín Abad.",
-        "icon": "person.2"
-      },
-      {
-        "title": "Titular y conversación",
-        "body": "El título enmarca el episodio. Las posiciones concretas se atribuyen a quien las expresa.",
-        "icon": "text.alignleft"
-      },
-      {
-        "title": "Memoria del invitado",
-        "body": "Sus recuerdos abren preguntas sobre fechas, documentos y testigos.",
-        "icon": "bubble.left"
-      },
-      {
-        "title": "Nueva Izquierda",
-        "body": "La hemeroteca permite documentar la integración de Nueva Izquierda en el PSOE.",
-        "icon": "newspaper"
-      },
-      {
-        "title": "Proclamación de Felipe VI",
-        "body": "La biografía institucional de Casa Real sitúa este hito en la cronología pública.",
-        "icon": "calendar"
-      },
-      {
-        "title": "Lo que requiere respaldo",
-        "body": "Las imputaciones y los datos sensibles deben cotejarse con evidencia independiente.",
-        "icon": "magnifyingglass"
-      }
-    ],
-    "topics": [
-      {
-        "title": "Periodismo",
-        "body": "",
-        "icon": "newspaper"
-      },
-      {
-        "title": "Memoria",
-        "body": "",
-        "icon": "clock"
-      },
-      {
-        "title": "Monarquía",
-        "body": "",
-        "icon": "building.columns"
-      },
-      {
-        "title": "Partidos políticos",
-        "body": "",
-        "icon": "person.3"
-      },
-      {
-        "title": "Hemeroteca",
-        "body": "",
+        "title": "Las cintas de Madrid",
+        "period": "10:25",
+        "body": "Abad sostiene que se hicieron copias de grabaciones de unas saunas para la Policía y el CESID. Su versión sobre el uso político de esas cintas carece de prueba directa.",
         "icon": "archivebox"
       },
       {
-        "title": "Cronología pública",
-        "body": "",
-        "icon": "calendar"
+        "title": "El voto de la izquierda",
+        "period": "29:36",
+        "body": "Para Vaquero, al apoyar a Sumar, el PSOE debilitó a Podemos. Cree que podría atraer a parte de sus dirigentes, como hizo con Cristina Almeida y Diego López Garrido.",
+        "icon": "person.3"
       },
       {
-        "title": "Atribución",
-        "body": "",
-        "icon": "quote.bubble"
+        "title": "El silencio sobre el rey",
+        "period": "38:07",
+        "body": "Abad recuerda que llegaban avisos a las redacciones antes de publicar sobre la Casa Real. Sitúa en la cacería de Juan Carlos I en Botsuana la pérdida de esa protección.",
+        "icon": "crown"
       },
       {
-        "title": "Contraste",
-        "body": "",
-        "icon": "checkmark.seal"
+        "title": "El discurso filtrado",
+        "period": "51:34",
+        "body": "Tras filtrarse el discurso de su moción de censura, Ramón Tamames preparó otro. Según recuerdan Abad y Vaquero, sus rivales le respondieron al primero.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "Los encargos policiales",
+        "period": "1:00:02",
+        "body": "Vaquero pide identificar a quienes ordenaban a Villarejo los trabajos que hoy se le reprochan. Recuerda que el comisario trabajó bajo gobiernos de distinto signo.",
+        "icon": "building.columns"
+      },
+      {
+        "title": "Una pista con lagunas",
+        "period": "1:06:58",
+        "body": "Una fuente puede acertar en siete de cada diez datos y distorsionar el resto. Con ese ejemplo, ambos defienden investigar las pistas de Villarejo una por una.",
+        "icon": "magnifyingglass"
       }
     ],
-    "reading": "Del relato al registro",
+    "topics": [],
+    "reading": "De la imprenta a la frontera",
     "notes": [
       {
-        "title": "Pasajes y ficha del episodio",
-        "body": "Sirven para identificar interlocutores y recuperar el contexto de una declaración sin separar la frase de la pregunta que la precede.",
-        "icon": "mic"
+        "title": "Una rotativa quemada",
+        "body": "Abad cuenta que el arreglo llevó meses. Para que el periódico siguiera saliendo, encargó la impresión a otro taller.",
+        "icon": "newspaper"
       },
       {
-        "title": "Hemeroteca y fuentes públicas",
-        "body": "Servimedia y Casa Real documentan los antecedentes citados. Cada registro respalda el hito concreto al que se refiere.",
-        "icon": "doc.text"
+        "title": "Su hipótesis sobre Ceuta",
+        "body": "Abad cree que la crisis favorecía a Sánchez al desviar la atención de la corrupción. No aporta pruebas de un pacto con Rabat.",
+        "icon": "globe"
       }
     ],
-    "footer": "La fecha de un hecho público y la interpretación que se hace de él requieren lecturas distintas."
+    "footer": "Vaquero quiere volver a escuchar a Villarejo porque conoce los encargos desde dentro. Abad recuerda cuánto puede cambiar un relato según quién lo cuente."
   },
   {
     "code": "04",
